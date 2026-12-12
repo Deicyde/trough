@@ -59,7 +59,7 @@ Trough reads these sources. The catalog of libraries is `catalog/libraries.toml`
 
 ## The Stacks Project in Lean (Axiom)
 
-- `data/stacks/tags/`: each Stacks tag's declarations, with their tiers, attribute comments, docstrings, Lean statements and EGA and SGA references, and the declarations registered for it, from [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb), Apache-2.0. They are read from the source text, without Lean.
+- `data/stacks/tags/`: each Stacks tag's declarations, with their tiers, attribute comments, docstrings, Lean statements and EGA and SGA references, and the declarations registered for it, from [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e), Apache-2.0. They are read from the source text, without Lean.
 - `data/stacks/structure.json`: the parts, chapters and sections of the [Stacks Project](https://github.com/stacks/stacks-project), their numbers and titles, and the section each tag is in, at the commit the file records. The Stacks Project is under the GNU Free Documentation License; none of its text is copied beyond these titles.
 
 ## ATLAS (Meta)
@@ -151,7 +151,7 @@ Trough reads these sources. The catalog of libraries is `catalog/libraries.toml`
 - [OpenAI Math](https://github.com/openai/math) at 4eaee8754825: Research manuscripts produced by an OpenAI model, with Lean formalizations of some of their results (Hodge for CM abelian varieties; counterexamples to Hadwiger and Kaplansky).
 - [Classification of Finite Simple Groups (Axiom)](https://github.com/AxiomMath/CFSG) at 69cb972f587a: A sorry-free proof of the Classification of Finite Simple Groups, mostly first-generation, using TauCeti's ClassificationStatement; produced by AxiomProver.
 - [Lean Pool](https://github.com/LeanPool/lean-pool) at 96955412ac29: A pool of permissively licensed Lean projects outside Mathlib's scope, e.g. Navier-Stokes, CKN, Davis-Kahan, Conway-Soifer, Zeta5Irrational, MovingSofa.
-- [The Stacks Project in Lean (Axiom)](https://github.com/AxiomMath/Stacks) at ea58435651f8: A formalization of the Stacks Project, indexed by Stacks tag, in two tiers: StacksCore, human-reviewed, and StacksFrontier, drafted with AxiomProver and not yet reviewed. Declarations also carry the EGA and SGA items they prove.
+- [The Stacks Project in Lean (Axiom)](https://github.com/AxiomMath/Stacks) at 0fda22615cc6: A formalization of the Stacks Project, indexed by Stacks tag, in two tiers: StacksCore, human-reviewed, and StacksFrontier, drafted with AxiomProver and not yet reviewed. Declarations also carry the EGA and SGA items they prove.
 - [Riemann Hypothesis (Alpöge)](https://github.com/leanprover-community/riemann-hypothesis) at 2d0c622a3464: Lean source, announced on 2026-11-20, that claims proofs of the Riemann Hypothesis and of the Generalized Riemann Hypothesis for Dirichlet L-functions, mirrored with the files a Comparator check needs; the check is pending. Published without a license.
 
 ### Formal Frontier libraries

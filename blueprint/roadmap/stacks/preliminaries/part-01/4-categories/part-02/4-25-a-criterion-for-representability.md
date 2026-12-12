@@ -8,13 +8,13 @@ proof: formalized
 
 # 4.25 A criterion for representability
 
-Section 4.25 of the Stacks Project, [Tag 0AHM](https://stacks.math.columbia.edu/tag/0AHM). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier) and 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 4.25 of the Stacks Project, [Tag 0AHM](https://stacks.math.columbia.edu/tag/0AHM). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier) and 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0AHN, a lemma
 
 [Tag 0AHN](https://stacks.math.columbia.edu/tag/0AHN) in the Stacks Project.
 
-**`CategoryTheory.isCorepresentable_of_solutionSet`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Representable/SolutionSet.lean, line 273](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Representable/SolutionSet.lean#L273). References: SGA 4 I (8.12.8.1), “Sufficiency direction”.
+**`CategoryTheory.isCorepresentable_of_solutionSet`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Representable/SolutionSet.lean, line 273](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Representable/SolutionSet.lean#L273). References: SGA 4 I (8.12.8.1), “Sufficiency direction”.
 
 > **Stacks 0AHN** (Brown representability criterion).
 >
@@ -36,7 +36,7 @@ theorem isCorepresentable_of_solutionSet
 
 [Tag 0AHP](https://stacks.math.columbia.edu/tag/0AHP) in the Stacks Project.
 
-**`CategoryTheory.bijective_comp_freeGroup_of`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Representable/Applications.lean, line 57](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Representable/Applications.lean#L57). The attribute's comment: “the free group on a set”.
+**`CategoryTheory.bijective_comp_freeGroup_of`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Representable/Applications.lean, line 57](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Representable/Applications.lean#L57). The attribute's comment: “the free group on a set”.
 
 > **Stacks 0AHP**, the free group on a set.
 > The free group on `E` represents the functor `G ↦ Map(E, G)` on groups: composing a group
@@ -48,7 +48,7 @@ theorem bijective_comp_freeGroup_of (E : Type u) (G : Type v) [Group G] :
     Function.Bijective fun f : FreeGroup E →* G => (f : FreeGroup E → G) ∘ FreeGroup.of
 ```
 
-**`CategoryTheory.colimitHomEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Representable/Applications.lean, line 71](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Representable/Applications.lean#L71). The attribute's comment: “colimits of topological spaces”.
+**`CategoryTheory.colimitHomEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Representable/Applications.lean, line 71](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Representable/Applications.lean#L71). The attribute's comment: “colimits of topological spaces”.
 
 > **Stacks 0AHP**, colimits of topological spaces.
 > For a diagram `X : 𝓘 ⥤ Top` of topological spaces, a morphism out of the colimit of `X` is the
@@ -65,7 +65,7 @@ noncomputable def colimitHomEquiv {𝓘 : Type u} [SmallCategory 𝓘] (X : 𝓘
 
 Declarations registered for the tag:
 
-- [`FreeGroup.closure_range_of`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=FreeGroup.closure_range_of#doc) registered with `add_to_stacks` in [StacksFrontier/CategoryTheory/Representable/Applications.lean, line 61](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Representable/Applications.lean#L61) (StacksFrontier): “the free group on a set: the image of `E` generates `F_E`”.
+- [`FreeGroup.closure_range_of`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=FreeGroup.closure_range_of#doc) registered with `add_to_stacks` in [StacksFrontier/CategoryTheory/Representable/Applications.lean, line 61](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Representable/Applications.lean#L61) (StacksFrontier): “the free group on a set: the image of `E` generates `F_E`”.
 
 ## Tag 0AHQ, a theorem
 
@@ -73,7 +73,7 @@ Declarations registered for the tag:
 
 Declarations registered for the tag:
 
-- [`isRightAdjoint_of_preservesLimits_of_solutionSetCondition`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=isRightAdjoint_of_preservesLimits_of_solutionSetCondition#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/AdjointFunctors.lean, line 62](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/AdjointFunctors.lean#L62) (StacksCore).
+- [`isRightAdjoint_of_preservesLimits_of_solutionSetCondition`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=isRightAdjoint_of_preservesLimits_of_solutionSetCondition#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/AdjointFunctors.lean, line 62](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/AdjointFunctors.lean#L62) (StacksCore).
 
 ## Depends on
 
@@ -82,4 +82,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 4.25, Tag 0AHM](https://stacks.math.columbia.edu/tag/0AHM)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 30.6 Colimits and higher direct images
 
-Section 30.6 of the Stacks Project, [Tag 07TA](https://stacks.math.columbia.edu/tag/07TA). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 30.6 of the Stacks Project, [Tag 07TA](https://stacks.math.columbia.edu/tag/07TA). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 07TB, a lemma
 
 [Tag 07TB](https://stacks.math.columbia.edu/tag/07TB) in the Stacks Project.
 
-**`Stacks.Cohomology.SchemeColimits.higherDirectImage_preservesFilteredColimits`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/ColimitsHigherDirect/HigherDirectImage.lean, line 399](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Cohomology/ColimitsHigherDirect/HigherDirectImage.lean#L399).
+**`Stacks.Cohomology.SchemeColimits.higherDirectImage_preservesFilteredColimits`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/ColimitsHigherDirect/HigherDirectImage.lean, line 399](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Cohomology/ColimitsHigherDirect/HigherDirectImage.lean#L399).
 
 > For a quasi-compact and quasi-separated morphism of schemes, its `p`-th higher direct
 > image functor on sheaves of abelian groups preserves all filtered colimits.
@@ -34,4 +34,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 30.6, Tag 07TA](https://stacks.math.columbia.edu/tag/07TA)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

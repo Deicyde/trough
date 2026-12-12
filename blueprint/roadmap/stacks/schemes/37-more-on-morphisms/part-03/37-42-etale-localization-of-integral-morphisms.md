@@ -8,13 +8,13 @@ proof: formalized
 
 # 37.42 Étale localization of integral morphisms
 
-Section 37.42 of the Stacks Project, [Tag 0BUH](https://stacks.math.columbia.edu/tag/0BUH). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 37.42 of the Stacks Project, [Tag 0BUH](https://stacks.math.columbia.edu/tag/0BUH). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0BSR, a lemma
 
 [Tag 0BSR](https://stacks.math.columbia.edu/tag/0BSR) in the Stacks Project.
 
-**`Algebra.exists_etale_completeOrthogonalIdempotents_integral_isPurelyInseparable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Etale/IntegralSplitting.lean, line 1284](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Etale/IntegralSplitting.lean#L1284).
+**`Algebra.exists_etale_completeOrthogonalIdempotents_integral_isPurelyInseparable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Etale/IntegralSplitting.lean, line 1277](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Etale/IntegralSplitting.lean#L1277).
 
 > **Splitting an integral algebra after an étale extension.**
 > If an integral `R`-algebra `S` has finitely many primes over `p`, and the maximal separable
@@ -53,4 +53,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 37.42, Tag 0BUH](https://stacks.math.columbia.edu/tag/0BUH)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

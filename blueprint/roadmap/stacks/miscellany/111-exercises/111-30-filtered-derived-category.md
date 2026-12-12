@@ -8,7 +8,7 @@ proof: formalized
 
 # 111.30 Filtered derived category
 
-Section 111.30 of the Stacks Project, [Tag 0287](https://stacks.math.columbia.edu/tag/0287). 4 tags here are carried by 1 declaration of the repository (in StacksFrontier) and 3 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 111.30 of the Stacks Project, [Tag 0287](https://stacks.math.columbia.edu/tag/0287). 4 tags here are carried by 1 declaration of the repository (in StacksFrontier) and 3 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 028A, a definition
 
@@ -16,7 +16,7 @@ Section 111.30 of the Stacks Project, [Tag 0287](https://stacks.math.columbia.ed
 
 Declarations registered for the tag:
 
-- [`CategoryTheory.FilteredObject.IsFilteredInjective`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/DerivedCategory/Filtered/Defs.lean#L244), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/Exercises/FilteredObject.lean, line 47](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Exercises/FilteredObject.lean#L47) (StacksFrontier).
+- [`CategoryTheory.FilteredObject.IsFilteredInjective`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/DerivedCategory/Filtered/Defs.lean#L244), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/Exercises/FilteredObject.lean, line 47](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Exercises/FilteredObject.lean#L47) (StacksFrontier).
 
 ## Tag 028B, a definition
 
@@ -24,7 +24,7 @@ Declarations registered for the tag:
 
 Declarations registered for the tag:
 
-- [`CategoryTheory.FiniteFilteredObject`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/DerivedCategory/Filtered/Defs.lean#L237), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/Exercises/FilteredObject.lean, line 48](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Exercises/FilteredObject.lean#L48) (StacksFrontier).
+- [`CategoryTheory.FiniteFilteredObject`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/DerivedCategory/Filtered/Defs.lean#L237), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/Exercises/FilteredObject.lean, line 48](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Exercises/FilteredObject.lean#L48) (StacksFrontier).
 
 ## Tag 028D, a definition
 
@@ -32,13 +32,13 @@ Declarations registered for the tag:
 
 Declarations registered for the tag:
 
-- [`CochainComplex.filteredQuasiIso`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/DerivedCategory/Filtered/Defs.lean#L331), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/Exercises/FilteredObject.lean, line 49](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Exercises/FilteredObject.lean#L49) (StacksFrontier).
+- [`CochainComplex.filteredQuasiIso`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/DerivedCategory/Filtered/Defs.lean#L331), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/Exercises/FilteredObject.lean, line 49](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Exercises/FilteredObject.lean#L49) (StacksFrontier).
 
 ## Tag 028E, a definition
 
 [Tag 028E](https://stacks.math.columbia.edu/tag/028E) in the Stacks Project.
 
-**`CategoryTheory.FiniteFilteredObject.filteredAcyclic`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Exercises/FilteredObject.lean, line 58](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Exercises/FilteredObject.lean#L58).
+**`CategoryTheory.FiniteFilteredObject.filteredAcyclic`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Exercises/FilteredObject.lean, line 58](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Exercises/FilteredObject.lean#L58).
 
 > A complex of finite filtered objects is filtered acyclic when every graded-piece complex
 > is acyclic.
@@ -55,4 +55,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 111.30, Tag 0287](https://stacks.math.columbia.edu/tag/0287)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

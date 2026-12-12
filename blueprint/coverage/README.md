@@ -78,7 +78,7 @@ Each library is a row. A mapped library has one row per source it is mapped from
 | Lean Pool | `DECOMPOSED` | [519 project cards](../roadmap/lean-pool/README.md), one article per card. |
 | Fermat's Last Theorem (Anthropic) | `DECOMPOSED` | [49 landmark theorems](../roadmap/anthropic-flt/README.md) in the steps of PROOF-PATH.md, one article each; the other 29,462 theorems are counted, not mapped. |
 | Classification of Finite Simple Groups (Axiom) | `DECOMPOSED` | [The top theorem, its reduction to 9 cases and the theorem for each case, and 110 milestone modules](../roadmap/cfsg/README.md), one article each, with their Lean statements. |
-| The Stacks Project in Lean (Axiom) | `DECOMPOSED` | [2,906 sections of the Stacks Project](../roadmap/stacks/README.md) with a tag that a declaration carries, one article each, with a block per tag. |
+| The Stacks Project in Lean (Axiom) | `DECOMPOSED` | [2,908 sections of the Stacks Project](../roadmap/stacks/README.md) with a tag that a declaration carries, one article each, with a block per tag. |
 | ATLAS: textbook mathematics in Lean (Meta) | `DECOMPOSED` | [3,607 topics of ATLAS's vault](../roadmap/atlas/README.md), one article each, with a block per result. |
 | OpenAI Math: a model's research manuscripts and their Lean (OpenAI) | `DECOMPOSED` | [373 result families](../roadmap/openai-math/README.md), one article each, with a block per manuscript and per formalized result. |
 | CSLib | `INVENTORIED` | [332 modules](../roadmap/cslib/README.md), one article each, with a block per public declaration. |

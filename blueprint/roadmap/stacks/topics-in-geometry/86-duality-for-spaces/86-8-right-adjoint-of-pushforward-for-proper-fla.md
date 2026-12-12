@@ -8,13 +8,13 @@ proof: formalized
 
 # 86.8 Right adjoint of pushforward for proper flat morphisms
 
-Section 86.8 of the Stacks Project, [Tag 0E5S](https://stacks.math.columbia.edu/tag/0E5S). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 86.8 of the Stacks Project, [Tag 0E5S](https://stacks.math.columbia.edu/tag/0E5S). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0E5T, a lemma
 
 [Tag 0E5T](https://stacks.math.columbia.edu/tag/0E5T) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.preservesCoproducts_rightAdjoint_quasicoherentDerivedPushforward_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityRightAdjointDirectSums.lean, line 85](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityRightAdjointDirectSums.lean#L85).
+**`AlgebraicGeometry.Space.preservesCoproducts_rightAdjoint_quasicoherentDerivedPushforward_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityRightAdjointDirectSums.lean, line 85](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/DualityRightAdjointDirectSums.lean#L85).
 
 > Let `Y` be a quasi-compact and quasi-separated algebraic space and
 > `f : X ⟶ Y` a proper, flat morphism of finite presentation. Then the right adjoint `a` of
@@ -36,7 +36,7 @@ theorem preservesCoproducts_rightAdjoint_quasicoherentDerivedPushforward_of_isPr
 
 [Tag 0E5U](https://stacks.math.columbia.edu/tag/0E5U) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_quasicoherentDerivedCompareWithPullback_app_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityPullbackComparisonProperFlat.lean, line 50](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityPullbackComparisonProperFlat.lean#L50).
+**`AlgebraicGeometry.Space.isIso_quasicoherentDerivedCompareWithPullback_app_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityPullbackComparisonProperFlat.lean, line 50](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/DualityPullbackComparisonProperFlat.lean#L50).
 
 > Let `Y` be a quasi-compact and quasi-separated algebraic space and `f : X ⟶ Y` a proper,
 > flat morphism of finite presentation, with right adjoint `a` of
@@ -59,7 +59,7 @@ theorem isIso_quasicoherentDerivedCompareWithPullback_app_of_isProper
 
 [Tag 0E5V](https://stacks.math.columbia.edu/tag/0E5V) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isLE_derivedModulePushforward_affineRightAdjoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityRelativeDualizingAffineBounds.lean, line 56](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityRelativeDualizingAffineBounds.lean#L56). The attribute's comment: “(2)”.
+**`AlgebraicGeometry.Space.isLE_derivedModulePushforward_affineRightAdjoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityRelativeDualizingAffineBounds.lean, line 56](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/DualityRelativeDualizingAffineBounds.lean#L56). The attribute's comment: “(2)”.
 
 > **Stacks 0E5V (2).** For `Y` affine and `f : X ⟶ Y` proper, flat and of finite
 > presentation, `Rf_* a(𝒪_Y)` has vanishing cohomology sheaves in positive degrees.
@@ -73,7 +73,7 @@ theorem isLE_derivedModulePushforward_affineRightAdjoint (hf : IsProper B S hS f
         (derivedStructureSheaf B S hS Y.obj Y.property)).obj).IsLE 0
 ```
 
-**`AlgebraicGeometry.Space.isPerfectRelativeToCanonical_affineRightAdjoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeDualizingComplexAffinePerfect.lean, line 67](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeDualizingComplexAffinePerfect.lean#L67). The attribute's comment: “(1)”.
+**`AlgebraicGeometry.Space.isPerfectRelativeToCanonical_affineRightAdjoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeDualizingComplexAffinePerfect.lean, line 67](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeDualizingComplexAffinePerfect.lean#L67). The attribute's comment: “(1)”.
 
 > **Stacks 0E5V (1).** For `Y` affine and `f : X ⟶ Y` proper, flat and of finite
 > presentation, with `a` the right adjoint of `Rf_* : D_QCoh(𝒪_X) ⥤ D_QCoh(𝒪_Y)`, the object
@@ -88,7 +88,7 @@ theorem isPerfectRelativeToCanonical_affineRightAdjoint {X Y : AlgebraicSpaces B
           (derivedStructureSheaf B S hS Y.obj Y.property)).obj
 ```
 
-**`AlgebraicGeometry.Space.isIso_smallEtaleDerivedHomothety_affineRightAdjoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeDualizingComplexAffinePerfect.lean, line 122](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeDualizingComplexAffinePerfect.lean#L122). The attribute's comment: “(3)”.
+**`AlgebraicGeometry.Space.isIso_smallEtaleDerivedHomothety_affineRightAdjoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeDualizingComplexAffinePerfect.lean, line 122](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeDualizingComplexAffinePerfect.lean#L122). The attribute's comment: “(3)”.
 
 > **Stacks 0E5V (3).** For `Y` affine and `f : X ⟶ Y` proper, flat and of finite
 > presentation, with `a` the right adjoint of `Rf_* : D_QCoh(𝒪_X) ⥤ D_QCoh(𝒪_Y)`, the map
@@ -109,4 +109,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 86.8, Tag 0E5S](https://stacks.math.columbia.edu/tag/0E5S)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

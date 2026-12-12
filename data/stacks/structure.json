@@ -1,8 +1,8 @@
 {
  "schema": "trough-stacks/v1",
  "repo": "stacks/stacks-project",
- "rev": "a04446e57ec1fbc252a871afcec7752fb2807b14",
- "date": "2026-07-28T20:28:32Z",
+ "rev": "fd4431173546db2ec94521173c49f1fac3c0691b",
+ "date": "2026-12-11T17:11:31Z",
  "parts": [
   {
    "title": "Preliminaries",
@@ -17404,6 +17404,11 @@
        "number": 26,
        "title": "Duplicate and split out references",
        "tag": "09AQ"
+      },
+      {
+       "number": 27,
+       "title": "Tangent spaces of module-valued functors",
+       "tag": null
       }
      ]
     },
@@ -26760,7 +26765,7 @@
   "01OG": {
    "chapter": "divisors",
    "section": 33,
-   "order": 291,
+   "order": 292,
    "kind": "definition"
   },
   "01OK": {
@@ -31278,7 +31283,7 @@
   "02ND": {
    "chapter": "divisors",
    "section": 33,
-   "order": 299,
+   "order": 300,
    "kind": "lemma"
   },
   "02NE": {
@@ -31356,7 +31361,7 @@
   "02NS": {
    "chapter": "divisors",
    "section": 33,
-   "order": 303,
+   "order": 304,
    "kind": "lemma"
   },
   "02NT": {
@@ -31542,7 +31547,7 @@
   "02OS": {
    "chapter": "divisors",
    "section": 33,
-   "order": 294,
+   "order": 295,
    "kind": "lemma"
   },
   "02OT": {
@@ -32700,7 +32705,7 @@
   "02W8": {
    "chapter": "more-morphisms",
    "section": 57,
-   "order": 436,
+   "order": 438,
    "kind": "lemma"
   },
   "02W9": {
@@ -36228,25 +36233,25 @@
   "03GY": {
    "chapter": "more-morphisms",
    "section": 53,
-   "order": 415,
+   "order": 417,
    "kind": "lemma"
   },
   "03GZ": {
    "chapter": "more-morphisms",
    "section": 53,
-   "order": 417,
+   "order": 419,
    "kind": "lemma"
   },
   "03H0": {
    "chapter": "more-morphisms",
    "section": 53,
-   "order": 418,
+   "order": 420,
    "kind": "theorem"
   },
   "03H2": {
    "chapter": "more-morphisms",
    "section": 53,
-   "order": 419,
+   "order": 421,
    "kind": "theorem"
   },
   "03H4": {
@@ -45480,31 +45485,31 @@
   "053R": {
    "chapter": "more-morphisms",
    "section": 52,
-   "order": 405,
+   "order": 407,
    "kind": "lemma"
   },
   "053S": {
    "chapter": "more-morphisms",
    "section": 52,
-   "order": 406,
+   "order": 408,
    "kind": "lemma"
   },
   "053T": {
    "chapter": "more-morphisms",
    "section": 52,
-   "order": 407,
+   "order": 409,
    "kind": "lemma"
   },
   "053U": {
    "chapter": "more-morphisms",
    "section": 52,
-   "order": 408,
+   "order": 410,
    "kind": "lemma"
   },
   "053V": {
    "chapter": "more-morphisms",
    "section": 52,
-   "order": 409,
+   "order": 411,
    "kind": "remark"
   },
   "053W": {
@@ -47586,25 +47591,25 @@
   "05GT": {
    "chapter": "more-morphisms",
    "section": 52,
-   "order": 410,
+   "order": 412,
    "kind": "lemma"
   },
   "05GU": {
    "chapter": "more-morphisms",
    "section": 52,
-   "order": 411,
+   "order": 413,
    "kind": "lemma"
   },
   "05GV": {
    "chapter": "more-morphisms",
    "section": 52,
-   "order": 412,
+   "order": 414,
    "kind": "remark"
   },
   "05GW": {
    "chapter": "more-morphisms",
    "section": 52,
-   "order": 413,
+   "order": 415,
    "kind": "lemma"
   },
   "05GY": {
@@ -47628,7 +47633,7 @@
   "05H1": {
    "chapter": "more-morphisms",
    "section": 58,
-   "order": 438,
+   "order": 440,
    "kind": "definition"
   },
   "05H2": {
@@ -50226,7 +50231,7 @@
   "05Y6": {
    "chapter": "more-morphisms",
    "section": 68,
-   "order": 565,
+   "order": 567,
    "kind": "lemma"
   },
   "05Y7": {
@@ -52026,97 +52031,97 @@
   "067Y": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 467,
+   "order": 469,
    "kind": "lemma"
   },
   "067Z": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 468,
+   "order": 470,
    "kind": "definition"
   },
   "0680": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 469,
+   "order": 471,
    "kind": "lemma"
   },
   "0681": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 470,
+   "order": 472,
    "kind": "lemma"
   },
   "0682": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 471,
+   "order": 473,
    "kind": "lemma"
   },
   "0683": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 473,
+   "order": 475,
    "kind": "lemma"
   },
   "0684": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 475,
+   "order": 477,
    "kind": "lemma"
   },
   "0685": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 480,
+   "order": 482,
    "kind": "section"
   },
   "0686": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 481,
+   "order": 483,
    "kind": "lemma"
   },
   "0687": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 482,
+   "order": 484,
    "kind": "definition"
   },
   "0688": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 483,
+   "order": 485,
    "kind": "lemma"
   },
   "0689": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 484,
+   "order": 486,
    "kind": "lemma"
   },
   "068A": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 485,
+   "order": 487,
    "kind": "lemma"
   },
   "068B": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 486,
+   "order": 488,
    "kind": "lemma"
   },
   "068C": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 487,
+   "order": 489,
    "kind": "lemma"
   },
   "068D": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 488,
+   "order": 490,
    "kind": "lemma"
   },
   "068F": {
@@ -52272,115 +52277,115 @@
   "0695": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 472,
+   "order": 474,
    "kind": "lemma"
   },
   "0696": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 476,
+   "order": 478,
    "kind": "lemma"
   },
   "0697": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 477,
+   "order": 479,
    "kind": "lemma"
   },
   "0698": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 478,
+   "order": 480,
    "kind": "lemma"
   },
   "0699": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 479,
+   "order": 481,
    "kind": "lemma"
   },
   "069B": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 490,
+   "order": 492,
    "kind": "lemma"
   },
   "069C": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 491,
+   "order": 493,
    "kind": "lemma"
   },
   "069D": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 494,
+   "order": 496,
    "kind": "lemma"
   },
   "069E": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 497,
+   "order": 499,
    "kind": "lemma"
   },
   "069F": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 498,
+   "order": 500,
    "kind": "definition"
   },
   "069G": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 499,
+   "order": 501,
    "kind": "lemma"
   },
   "069H": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 500,
+   "order": 502,
    "kind": "lemma"
   },
   "069I": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 502,
+   "order": 504,
    "kind": "lemma"
   },
   "069J": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 503,
+   "order": 505,
    "kind": "lemma"
   },
   "069K": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 504,
+   "order": 506,
    "kind": "lemma"
   },
   "069L": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 505,
+   "order": 507,
    "kind": "lemma"
   },
   "069M": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 506,
+   "order": 508,
    "kind": "lemma"
   },
   "069N": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 515,
+   "order": 517,
    "kind": "lemma"
   },
   "069P": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 516,
+   "order": 518,
    "kind": "lemma"
   },
   "06A5": {
@@ -52476,19 +52481,19 @@
   "06B8": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 517,
+   "order": 519,
    "kind": "lemma"
   },
   "06B9": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 518,
+   "order": 520,
    "kind": "lemma"
   },
   "06BA": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 519,
+   "order": 521,
    "kind": "lemma"
   },
   "06BC": {
@@ -55632,13 +55637,13 @@
   "06VF": {
    "chapter": "adequate",
    "section": 5,
-   "order": 40,
+   "order": 36,
    "kind": "section"
   },
   "06VG": {
    "chapter": "adequate",
    "section": 5,
-   "order": 41,
+   "order": 37,
    "kind": "definition"
   },
   "06VH": {
@@ -55650,55 +55655,55 @@
   "06VI": {
    "chapter": "adequate",
    "section": 5,
-   "order": 42,
+   "order": 38,
    "kind": "lemma"
   },
   "06VJ": {
    "chapter": "adequate",
    "section": 5,
-   "order": 44,
+   "order": 40,
    "kind": "lemma"
   },
   "06VK": {
    "chapter": "adequate",
    "section": 5,
-   "order": 45,
+   "order": 41,
    "kind": "lemma"
   },
   "06VL": {
    "chapter": "adequate",
    "section": 5,
-   "order": 46,
+   "order": 42,
    "kind": "lemma"
   },
   "06VM": {
    "chapter": "adequate",
    "section": 5,
-   "order": 48,
+   "order": 44,
    "kind": "lemma"
   },
   "06VN": {
    "chapter": "adequate",
    "section": 5,
-   "order": 49,
+   "order": 45,
    "kind": "remark"
   },
   "06VP": {
    "chapter": "adequate",
    "section": 5,
-   "order": 50,
+   "order": 46,
    "kind": "lemma"
   },
   "06VQ": {
    "chapter": "adequate",
    "section": 5,
-   "order": 51,
+   "order": 47,
    "kind": "lemma"
   },
   "06VR": {
    "chapter": "adequate",
    "section": 5,
-   "order": 52,
+   "order": 48,
    "kind": "lemma"
   },
   "06VT": {
@@ -56248,63 +56253,63 @@
    "kind": "lemma"
   },
   "06Z8": {
-   "chapter": "adequate",
-   "section": 4,
-   "order": 29,
+   "chapter": "obsolete",
+   "section": 27,
+   "order": 172,
    "kind": "lemma"
   },
   "06ZA": {
-   "chapter": "adequate",
-   "section": 4,
-   "order": 31,
-   "kind": "lemma"
+   "chapter": "obsolete",
+   "section": 27,
+   "order": 174,
+   "kind": "example"
   },
   "06ZB": {
-   "chapter": "adequate",
-   "section": 4,
-   "order": 32,
+   "chapter": "obsolete",
+   "section": 27,
+   "order": 175,
    "kind": "lemma"
   },
   "06ZC": {
-   "chapter": "adequate",
-   "section": 4,
-   "order": 33,
+   "chapter": "obsolete",
+   "section": 27,
+   "order": 176,
    "kind": "item"
   },
   "06ZD": {
-   "chapter": "adequate",
-   "section": 4,
-   "order": 34,
+   "chapter": "obsolete",
+   "section": 27,
+   "order": 177,
    "kind": "item"
   },
   "06ZF": {
-   "chapter": "adequate",
-   "section": 4,
-   "order": 36,
+   "chapter": "obsolete",
+   "section": 27,
+   "order": 179,
    "kind": "lemma"
   },
   "06ZG": {
    "chapter": "adequate",
    "section": 4,
-   "order": 37,
+   "order": 34,
    "kind": "lemma"
   },
   "06ZH": {
    "chapter": "adequate",
    "section": 4,
-   "order": 38,
+   "order": 33,
    "kind": "lemma"
   },
   "06ZI": {
    "chapter": "adequate",
    "section": 4,
-   "order": 39,
+   "order": 35,
    "kind": "lemma"
   },
   "06ZJ": {
    "chapter": "adequate",
    "section": 5,
-   "order": 43,
+   "order": 39,
    "kind": "lemma"
   },
   "06ZL": {
@@ -56316,127 +56321,127 @@
   "06ZM": {
    "chapter": "adequate",
    "section": 6,
-   "order": 54,
+   "order": 50,
    "kind": "lemma"
   },
   "06ZN": {
    "chapter": "adequate",
    "section": 6,
-   "order": 55,
+   "order": 51,
    "kind": "lemma"
   },
   "06ZP": {
    "chapter": "adequate",
    "section": 6,
-   "order": 56,
+   "order": 52,
    "kind": "lemma"
   },
   "06ZQ": {
    "chapter": "adequate",
    "section": 7,
-   "order": 58,
+   "order": 54,
    "kind": "lemma"
   },
   "06ZR": {
    "chapter": "adequate",
    "section": 7,
-   "order": 59,
+   "order": 55,
    "kind": "lemma"
   },
   "06ZS": {
    "chapter": "adequate",
    "section": 7,
-   "order": 60,
+   "order": 56,
    "kind": "lemma"
   },
   "06ZT": {
    "chapter": "adequate",
    "section": 7,
-   "order": 61,
+   "order": 57,
    "kind": "equation"
   },
   "06ZU": {
    "chapter": "adequate",
    "section": 7,
-   "order": 62,
+   "order": 58,
    "kind": "lemma"
   },
   "06ZV": {
    "chapter": "adequate",
    "section": 7,
-   "order": 63,
+   "order": 59,
    "kind": "lemma"
   },
   "06ZW": {
    "chapter": "adequate",
    "section": 7,
-   "order": 65,
+   "order": 61,
    "kind": "lemma"
   },
   "06ZY": {
    "chapter": "adequate",
    "section": 8,
-   "order": 67,
+   "order": 63,
    "kind": "definition"
   },
   "06ZZ": {
    "chapter": "adequate",
    "section": 8,
-   "order": 68,
+   "order": 64,
    "kind": "lemma"
   },
   "0700": {
    "chapter": "adequate",
    "section": 8,
-   "order": 69,
+   "order": 65,
    "kind": "lemma"
   },
   "0701": {
    "chapter": "adequate",
    "section": 8,
-   "order": 70,
+   "order": 66,
    "kind": "lemma"
   },
   "0702": {
    "chapter": "adequate",
    "section": 8,
-   "order": 71,
+   "order": 67,
    "kind": "definition"
   },
   "0703": {
    "chapter": "adequate",
    "section": 8,
-   "order": 72,
+   "order": 68,
    "kind": "lemma"
   },
   "0704": {
    "chapter": "adequate",
    "section": 8,
-   "order": 73,
+   "order": 69,
    "kind": "lemma"
   },
   "0705": {
    "chapter": "adequate",
    "section": 8,
-   "order": 74,
+   "order": 70,
    "kind": "definition"
   },
   "0706": {
    "chapter": "adequate",
    "section": 8,
-   "order": 75,
+   "order": 71,
    "kind": "lemma"
   },
   "0708": {
    "chapter": "adequate",
    "section": 9,
-   "order": 77,
+   "order": 73,
    "kind": "lemma"
   },
   "0709": {
    "chapter": "adequate",
    "section": 9,
-   "order": 78,
+   "order": 74,
    "kind": "lemma"
   },
   "070B": {
@@ -56532,25 +56537,25 @@
   "070U": {
    "chapter": "adequate",
    "section": 10,
-   "order": 80,
+   "order": 76,
    "kind": "equation"
   },
   "070V": {
    "chapter": "adequate",
    "section": 10,
-   "order": 81,
+   "order": 77,
    "kind": "remark"
   },
   "070W": {
    "chapter": "adequate",
    "section": 10,
-   "order": 82,
+   "order": 78,
    "kind": "remark"
   },
   "070X": {
    "chapter": "adequate",
    "section": 10,
-   "order": 83,
+   "order": 79,
    "kind": "remark"
   },
   "070Y": {
@@ -57852,7 +57857,7 @@
   "07AH": {
    "chapter": "adequate",
    "section": 5,
-   "order": 47,
+   "order": 43,
    "kind": "definition"
   },
   "07AI": {
@@ -58284,7 +58289,7 @@
   "07DB": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 501,
+   "order": 503,
    "kind": "lemma"
   },
   "07DD": {
@@ -61812,127 +61817,127 @@
   "0802": {
    "chapter": "divisors",
    "section": 32,
-   "order": 287,
+   "order": 288,
    "kind": "lemma"
   },
   "0803": {
    "chapter": "divisors",
    "section": 32,
-   "order": 288,
+   "order": 289,
    "kind": "lemma"
   },
   "0804": {
    "chapter": "divisors",
    "section": 33,
-   "order": 292,
+   "order": 293,
    "kind": "lemma"
   },
   "0805": {
    "chapter": "divisors",
    "section": 33,
-   "order": 293,
+   "order": 294,
    "kind": "lemma"
   },
   "0806": {
    "chapter": "divisors",
    "section": 33,
-   "order": 295,
+   "order": 296,
    "kind": "lemma"
   },
   "0807": {
    "chapter": "divisors",
    "section": 33,
-   "order": 297,
+   "order": 298,
    "kind": "lemma"
   },
   "0808": {
    "chapter": "divisors",
    "section": 33,
-   "order": 298,
+   "order": 299,
    "kind": "lemma"
   },
   "0809": {
    "chapter": "divisors",
    "section": 33,
-   "order": 301,
+   "order": 302,
    "kind": "lemma"
   },
   "080A": {
    "chapter": "divisors",
    "section": 33,
-   "order": 302,
+   "order": 303,
    "kind": "lemma"
   },
   "080B": {
    "chapter": "divisors",
    "section": 33,
-   "order": 304,
+   "order": 305,
    "kind": "lemma"
   },
   "080D": {
    "chapter": "divisors",
    "section": 34,
-   "order": 306,
+   "order": 307,
    "kind": "definition"
   },
   "080E": {
    "chapter": "divisors",
    "section": 34,
-   "order": 307,
+   "order": 308,
    "kind": "lemma"
   },
   "080F": {
    "chapter": "divisors",
    "section": 34,
-   "order": 308,
+   "order": 309,
    "kind": "lemma"
   },
   "080G": {
    "chapter": "divisors",
    "section": 34,
-   "order": 309,
+   "order": 310,
    "kind": "lemma"
   },
   "080H": {
    "chapter": "divisors",
    "section": 34,
-   "order": 310,
+   "order": 311,
    "kind": "lemma"
   },
   "080I": {
    "chapter": "divisors",
    "section": 34,
-   "order": 311,
+   "order": 312,
    "kind": "lemma"
   },
   "080K": {
    "chapter": "divisors",
    "section": 35,
-   "order": 314,
+   "order": 315,
    "kind": "definition"
   },
   "080L": {
    "chapter": "divisors",
    "section": 35,
-   "order": 315,
+   "order": 316,
    "kind": "lemma"
   },
   "080M": {
    "chapter": "divisors",
    "section": 35,
-   "order": 316,
+   "order": 317,
    "kind": "lemma"
   },
   "080N": {
    "chapter": "divisors",
    "section": 35,
-   "order": 317,
+   "order": 318,
    "kind": "lemma"
   },
   "080P": {
    "chapter": "divisors",
    "section": 35,
-   "order": 318,
+   "order": 319,
    "kind": "lemma"
   },
   "080Q": {
@@ -61968,7 +61973,7 @@
   "080W": {
    "chapter": "divisors",
    "section": 34,
-   "order": 312,
+   "order": 313,
    "kind": "lemma"
   },
   "080Y": {
@@ -68676,67 +68681,67 @@
   "094Q": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 523,
+   "order": 525,
    "kind": "lemma"
   },
   "094R": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 524,
+   "order": 526,
    "kind": "lemma"
   },
   "094S": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 525,
+   "order": 527,
    "kind": "lemma"
   },
   "094T": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 526,
+   "order": 528,
    "kind": "lemma"
   },
   "094U": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 527,
+   "order": 529,
    "kind": "lemma"
   },
   "094V": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 528,
+   "order": 530,
    "kind": "lemma"
   },
   "094W": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 529,
+   "order": 531,
    "kind": "lemma"
   },
   "094X": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 530,
+   "order": 532,
    "kind": "lemma"
   },
   "094Y": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 531,
+   "order": 533,
    "kind": "lemma"
   },
   "094Z": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 532,
+   "order": 534,
    "kind": "lemma"
   },
   "0950": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 533,
+   "order": 535,
    "kind": "lemma"
   },
   "0952": {
@@ -68766,13 +68771,13 @@
   "0956": {
    "chapter": "dualizing",
    "section": 10,
-   "order": 67,
+   "order": 68,
    "kind": "lemma"
   },
   "0957": {
    "chapter": "dualizing",
    "section": 10,
-   "order": 68,
+   "order": 69,
    "kind": "lemma"
   },
   "0958": {
@@ -70836,13 +70841,13 @@
   "09IK": {
    "chapter": "more-morphisms",
    "section": 65,
-   "order": 538,
+   "order": 540,
    "kind": "equation"
   },
   "09IL": {
    "chapter": "more-morphisms",
    "section": 65,
-   "order": 539,
+   "order": 541,
    "kind": "theorem"
   },
   "09IM": {
@@ -72174,13 +72179,13 @@
   "09RK": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 495,
+   "order": 497,
    "kind": "lemma"
   },
   "09RL": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 508,
+   "order": 510,
    "kind": "lemma"
   },
   "09RN": {
@@ -72282,43 +72287,43 @@
   "09S6": {
    "chapter": "dga",
    "section": 37,
-   "order": 182,
+   "order": 183,
    "kind": "lemma"
   },
   "09S7": {
    "chapter": "dga",
    "section": 37,
-   "order": 183,
+   "order": 184,
    "kind": "lemma"
   },
   "09S8": {
    "chapter": "dga",
    "section": 37,
-   "order": 185,
+   "order": 186,
    "kind": "lemma"
   },
   "09S9": {
    "chapter": "dga",
    "section": 37,
-   "order": 186,
+   "order": 187,
    "kind": "remark"
   },
   "09SA": {
    "chapter": "dga",
    "section": 37,
-   "order": 187,
+   "order": 188,
    "kind": "proposition"
   },
   "09SC": {
    "chapter": "dga",
    "section": 37,
-   "order": 189,
+   "order": 190,
    "kind": "lemma"
   },
   "09SD": {
    "chapter": "dga",
    "section": 37,
-   "order": 190,
+   "order": 191,
    "kind": "remark"
   },
   "09SG": {
@@ -72378,7 +72383,7 @@
   "09SS": {
    "chapter": "dga",
    "section": 37,
-   "order": 184,
+   "order": 185,
    "kind": "remark"
   },
   "09SU": {
@@ -72450,49 +72455,49 @@
   "09T7": {
    "chapter": "more-morphisms",
    "section": 58,
-   "order": 439,
+   "order": 441,
    "kind": "lemma"
   },
   "09T8": {
    "chapter": "more-morphisms",
    "section": 58,
-   "order": 440,
+   "order": 442,
    "kind": "lemma"
   },
   "09T9": {
    "chapter": "more-morphisms",
    "section": 58,
-   "order": 441,
+   "order": 443,
    "kind": "lemma"
   },
   "09TA": {
    "chapter": "more-morphisms",
    "section": 58,
-   "order": 442,
+   "order": 444,
    "kind": "lemma"
   },
   "09TB": {
    "chapter": "more-morphisms",
    "section": 58,
-   "order": 443,
+   "order": 445,
    "kind": "lemma"
   },
   "09TC": {
    "chapter": "more-morphisms",
    "section": 58,
-   "order": 444,
+   "order": 446,
    "kind": "lemma"
   },
   "09TD": {
    "chapter": "more-morphisms",
    "section": 58,
-   "order": 445,
+   "order": 447,
    "kind": "lemma"
   },
   "09TE": {
    "chapter": "more-morphisms",
    "section": 58,
-   "order": 446,
+   "order": 448,
    "kind": "lemma"
   },
   "09TF": {
@@ -72636,73 +72641,73 @@
   "09UI": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 449,
+   "order": 451,
    "kind": "definition"
   },
   "09UJ": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 453,
+   "order": 455,
    "kind": "lemma"
   },
   "09UK": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 456,
+   "order": 458,
    "kind": "lemma"
   },
   "09UL": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 457,
+   "order": 459,
    "kind": "lemma"
   },
   "09UM": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 458,
+   "order": 460,
    "kind": "lemma"
   },
   "09UN": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 459,
+   "order": 461,
    "kind": "lemma"
   },
   "09UP": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 460,
+   "order": 462,
    "kind": "lemma"
   },
   "09UQ": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 461,
+   "order": 463,
    "kind": "lemma"
   },
   "09UR": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 462,
+   "order": 464,
    "kind": "lemma"
   },
   "09US": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 463,
+   "order": 465,
    "kind": "lemma"
   },
   "09UT": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 464,
+   "order": 466,
    "kind": "lemma"
   },
   "09UU": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 465,
+   "order": 467,
    "kind": "lemma"
   },
   "09UV": {
@@ -72792,31 +72797,31 @@
   "09VC": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 448,
+   "order": 450,
    "kind": "lemma"
   },
   "09VD": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 451,
+   "order": 453,
    "kind": "lemma"
   },
   "09VE": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 452,
+   "order": 454,
    "kind": "lemma"
   },
   "09VF": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 454,
+   "order": 456,
    "kind": "lemma"
   },
   "09VG": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 455,
+   "order": 457,
    "kind": "lemma"
   },
   "09VH": {
@@ -77730,25 +77735,25 @@
   "0AP6": {
    "chapter": "more-morphisms",
    "section": 66,
-   "order": 544,
+   "order": 546,
    "kind": "definition"
   },
   "0AP7": {
    "chapter": "more-morphisms",
    "section": 66,
-   "order": 549,
+   "order": 551,
    "kind": "lemma"
   },
   "0AP8": {
    "chapter": "more-morphisms",
    "section": 66,
-   "order": 550,
+   "order": 552,
    "kind": "lemma"
   },
   "0AP9": {
    "chapter": "more-morphisms",
    "section": 66,
-   "order": 551,
+   "order": 553,
    "kind": "lemma"
   },
   "0APA": {
@@ -78408,7 +78413,7 @@
   "0ASY": {
    "chapter": "more-morphisms",
    "section": 54,
-   "order": 425,
+   "order": 427,
    "kind": "lemma"
   },
   "0AT0": {
@@ -78960,19 +78965,19 @@
   "0AVX": {
    "chapter": "more-morphisms",
    "section": 60,
-   "order": 474,
+   "order": 476,
    "kind": "lemma"
   },
   "0AVZ": {
    "chapter": "dualizing",
    "section": 11,
-   "order": 70,
+   "order": 71,
    "kind": "lemma"
   },
   "0AW0": {
    "chapter": "dualizing",
-   "section": 11,
-   "order": 75,
+   "section": 10,
+   "order": 67,
    "kind": "lemma"
   },
   "0AW2": {
@@ -79386,7 +79391,7 @@
   "0AY8": {
    "chapter": "more-morphisms",
    "section": 53,
-   "order": 420,
+   "order": 422,
    "kind": "lemma"
   },
   "0AY9": {
@@ -79452,7 +79457,7 @@
   "0AYP": {
    "chapter": "divisors",
    "section": 37,
-   "order": 325,
+   "order": 326,
    "kind": "lemma"
   },
   "0AYR": {
@@ -80232,7 +80237,7 @@
   "0B3V": {
    "chapter": "divisors",
    "section": 32,
-   "order": 289,
+   "order": 290,
    "kind": "lemma"
   },
   "0B3X": {
@@ -80256,31 +80261,31 @@
   "0B42": {
    "chapter": "more-morphisms",
    "section": 49,
-   "order": 393,
+   "order": 395,
    "kind": "lemma"
   },
   "0B43": {
    "chapter": "more-morphisms",
    "section": 49,
-   "order": 394,
+   "order": 396,
    "kind": "lemma"
   },
   "0B44": {
    "chapter": "more-morphisms",
    "section": 50,
-   "order": 396,
+   "order": 398,
    "kind": "section"
   },
   "0B45": {
    "chapter": "more-morphisms",
    "section": 50,
-   "order": 397,
+   "order": 399,
    "kind": "lemma"
   },
   "0B46": {
    "chapter": "more-morphisms",
    "section": 50,
-   "order": 398,
+   "order": 400,
    "kind": "lemma"
   },
   "0B48": {
@@ -80706,7 +80711,7 @@
   "0B6G": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 493,
+   "order": 495,
    "kind": "lemma"
   },
   "0B6H": {
@@ -80940,7 +80945,7 @@
   "0B7M": {
    "chapter": "more-morphisms",
    "section": 67,
-   "order": 560,
+   "order": 562,
    "kind": "lemma"
   },
   "0B7N": {
@@ -82320,13 +82325,13 @@
   "0BFL": {
    "chapter": "divisors",
    "section": 33,
-   "order": 296,
+   "order": 297,
    "kind": "lemma"
   },
   "0BFM": {
    "chapter": "divisors",
    "section": 33,
-   "order": 300,
+   "order": 301,
    "kind": "lemma"
   },
   "0BFN": {
@@ -83244,31 +83249,31 @@
   "0BL1": {
    "chapter": "more-morphisms",
    "section": 68,
-   "order": 563,
+   "order": 565,
    "kind": "equation"
   },
   "0BL2": {
    "chapter": "more-morphisms",
    "section": 68,
-   "order": 564,
+   "order": 566,
    "kind": "equation"
   },
   "0BL3": {
    "chapter": "more-morphisms",
    "section": 68,
-   "order": 566,
+   "order": 568,
    "kind": "lemma"
   },
   "0BL4": {
    "chapter": "more-morphisms",
    "section": 68,
-   "order": 567,
+   "order": 569,
    "kind": "lemma"
   },
   "0BL5": {
    "chapter": "more-morphisms",
    "section": 68,
-   "order": 568,
+   "order": 570,
    "kind": "lemma"
   },
   "0BL7": {
@@ -84228,19 +84233,19 @@
   "0BRQ": {
    "chapter": "more-morphisms",
    "section": 65,
-   "order": 540,
+   "order": 542,
    "kind": "lemma"
   },
   "0BRR": {
    "chapter": "more-morphisms",
    "section": 65,
-   "order": 541,
+   "order": 543,
    "kind": "lemma"
   },
   "0BRS": {
    "chapter": "more-morphisms",
    "section": 65,
-   "order": 542,
+   "order": 544,
    "kind": "lemma"
   },
   "0BRT": {
@@ -84714,7 +84719,7 @@
   "0BUI": {
    "chapter": "more-morphisms",
    "section": 53,
-   "order": 421,
+   "order": 423,
    "kind": "lemma"
   },
   "0BUL": {
@@ -84762,25 +84767,25 @@
   "0BUV": {
    "chapter": "dualizing",
    "section": 11,
-   "order": 71,
+   "order": 72,
    "kind": "lemma"
   },
   "0BUW": {
    "chapter": "dualizing",
    "section": 11,
-   "order": 72,
+   "order": 73,
    "kind": "lemma"
   },
   "0BUX": {
    "chapter": "dualizing",
    "section": 11,
-   "order": 73,
+   "order": 74,
    "kind": "lemma"
   },
   "0BUY": {
    "chapter": "dualizing",
    "section": 11,
-   "order": 74,
+   "order": 75,
    "kind": "lemma"
   },
   "0BUZ": {
@@ -85260,7 +85265,7 @@
   "0BXL": {
    "chapter": "divisors",
    "section": 32,
-   "order": 286,
+   "order": 287,
    "kind": "lemma"
   },
   "0BXN": {
@@ -85542,13 +85547,13 @@
   "0BZ7": {
    "chapter": "dga",
    "section": 38,
-   "order": 193,
+   "order": 194,
    "kind": "lemma"
   },
   "0BZ8": {
    "chapter": "dga",
    "section": 38,
-   "order": 194,
+   "order": 195,
    "kind": "lemma"
   },
   "0BZ9": {
@@ -86598,7 +86603,7 @@
   "0C4V": {
    "chapter": "divisors",
    "section": 37,
-   "order": 326,
+   "order": 327,
    "kind": "lemma"
   },
   "0C4W": {
@@ -89250,13 +89255,13 @@
   "0CNZ": {
    "chapter": "more-morphisms",
    "section": 48,
-   "order": 388,
+   "order": 390,
    "kind": "lemma"
   },
   "0CP0": {
    "chapter": "more-morphisms",
    "section": 48,
-   "order": 389,
+   "order": 391,
    "kind": "lemma"
   },
   "0CP1": {
@@ -89688,7 +89693,7 @@
   "0CRM": {
    "chapter": "dga",
    "section": 38,
-   "order": 195,
+   "order": 196,
    "kind": "lemma"
   },
   "0CRP": {
@@ -89820,37 +89825,37 @@
   "0CSJ": {
    "chapter": "more-morphisms",
    "section": 69,
-   "order": 571,
+   "order": 573,
    "kind": "lemma"
   },
   "0CSK": {
    "chapter": "more-morphisms",
    "section": 69,
-   "order": 572,
+   "order": 574,
    "kind": "lemma"
   },
   "0CSL": {
    "chapter": "more-morphisms",
    "section": 69,
-   "order": 573,
+   "order": 575,
    "kind": "lemma"
   },
   "0CSN": {
    "chapter": "more-morphisms",
    "section": 70,
-   "order": 577,
+   "order": 579,
    "kind": "lemma"
   },
   "0CSP": {
    "chapter": "more-morphisms",
    "section": 70,
-   "order": 578,
+   "order": 580,
    "kind": "lemma"
   },
   "0CSQ": {
    "chapter": "more-morphisms",
    "section": 70,
-   "order": 579,
+   "order": 581,
    "kind": "lemma"
   },
   "0CSR": {
@@ -89874,7 +89879,7 @@
   "0CSU": {
    "chapter": "more-morphisms",
    "section": 59,
-   "order": 450,
+   "order": 452,
    "kind": "lemma"
   },
   "0CSW": {
@@ -89916,13 +89921,13 @@
   "0CT9": {
    "chapter": "more-morphisms",
    "section": 53,
-   "order": 423,
+   "order": 425,
    "kind": "lemma"
   },
   "0CTA": {
    "chapter": "more-morphisms",
    "section": 69,
-   "order": 570,
+   "order": 572,
    "kind": "lemma"
   },
   "0CTC": {
@@ -90912,7 +90917,7 @@
   "0CYY": {
    "chapter": "more-morphisms",
    "section": 67,
-   "order": 561,
+   "order": 563,
    "kind": "lemma"
   },
   "0CYZ": {
@@ -91068,13 +91073,13 @@
   "0CZP": {
    "chapter": "divisors",
    "section": 36,
-   "order": 321,
+   "order": 322,
    "kind": "lemma"
   },
   "0CZQ": {
    "chapter": "divisors",
    "section": 36,
-   "order": 322,
+   "order": 323,
    "kind": "lemma"
   },
   "0CZR": {
@@ -91608,7 +91613,7 @@
   "0D2S": {
    "chapter": "more-morphisms",
    "section": 50,
-   "order": 399,
+   "order": 401,
    "kind": "lemma"
   },
   "0D2U": {
@@ -93036,13 +93041,13 @@
   "0DBT": {
    "chapter": "more-morphisms",
    "section": 48,
-   "order": 390,
+   "order": 392,
    "kind": "lemma"
   },
   "0DBU": {
    "chapter": "more-morphisms",
    "section": 48,
-   "order": 391,
+   "order": 393,
    "kind": "remark"
   },
   "0DBV": {
@@ -94362,19 +94367,19 @@
   "0DJX": {
    "chapter": "more-morphisms",
    "section": 71,
-   "order": 581,
+   "order": 583,
    "kind": "lemma"
   },
   "0DJY": {
    "chapter": "more-morphisms",
    "section": 71,
-   "order": 582,
+   "order": 584,
    "kind": "lemma"
   },
   "0DJZ": {
    "chapter": "more-morphisms",
    "section": 71,
-   "order": 583,
+   "order": 585,
    "kind": "lemma"
   },
   "0DK0": {
@@ -96930,13 +96935,13 @@
   "0E0M": {
    "chapter": "more-morphisms",
    "section": 53,
-   "order": 416,
+   "order": 418,
    "kind": "lemma"
   },
   "0E0N": {
    "chapter": "more-morphisms",
    "section": 53,
-   "order": 422,
+   "order": 424,
    "kind": "lemma"
   },
   "0E0P": {
@@ -97206,25 +97211,25 @@
   "0E24": {
    "chapter": "more-morphisms",
    "section": 72,
-   "order": 592,
+   "order": 594,
    "kind": "lemma"
   },
   "0E25": {
    "chapter": "more-morphisms",
    "section": 67,
-   "order": 555,
+   "order": 557,
    "kind": "proposition"
   },
   "0E26": {
    "chapter": "more-morphisms",
    "section": 67,
-   "order": 556,
+   "order": 558,
    "kind": "lemma"
   },
   "0E27": {
    "chapter": "more-morphisms",
    "section": 67,
-   "order": 557,
+   "order": 559,
    "kind": "lemma"
   },
   "0E29": {
@@ -98124,43 +98129,43 @@
   "0E7F": {
    "chapter": "more-morphisms",
    "section": 72,
-   "order": 585,
+   "order": 587,
    "kind": "lemma"
   },
   "0E7G": {
    "chapter": "more-morphisms",
    "section": 72,
-   "order": 586,
+   "order": 588,
    "kind": "lemma"
   },
   "0E7H": {
    "chapter": "more-morphisms",
    "section": 72,
-   "order": 587,
+   "order": 589,
    "kind": "lemma"
   },
   "0E7I": {
    "chapter": "more-morphisms",
    "section": 72,
-   "order": 588,
+   "order": 590,
    "kind": "lemma"
   },
   "0E7J": {
    "chapter": "more-morphisms",
    "section": 72,
-   "order": 589,
+   "order": 591,
    "kind": "lemma"
   },
   "0E7K": {
    "chapter": "more-morphisms",
    "section": 72,
-   "order": 590,
+   "order": 592,
    "kind": "lemma"
   },
   "0E7L": {
    "chapter": "more-morphisms",
    "section": 72,
-   "order": 591,
+   "order": 593,
    "kind": "lemma"
   },
   "0E7N": {
@@ -98490,7 +98495,7 @@
   "0E9K": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 507,
+   "order": 509,
    "kind": "lemma"
   },
   "0E9L": {
@@ -98976,25 +98981,25 @@
   "0ECI": {
    "chapter": "more-morphisms",
    "section": 67,
-   "order": 553,
+   "order": 555,
    "kind": "situation"
   },
   "0ECJ": {
    "chapter": "more-morphisms",
    "section": 67,
-   "order": 554,
+   "order": 556,
    "kind": "lemma"
   },
   "0ECK": {
    "chapter": "more-morphisms",
    "section": 67,
-   "order": 558,
+   "order": 560,
    "kind": "lemma"
   },
   "0ECL": {
    "chapter": "more-morphisms",
    "section": 67,
-   "order": 559,
+   "order": 561,
    "kind": "lemma"
   },
   "0ECM": {
@@ -100104,7 +100109,7 @@
   "0EJY": {
    "chapter": "more-morphisms",
    "section": 49,
-   "order": 395,
+   "order": 397,
    "kind": "lemma"
   },
   "0EJZ": {
@@ -100188,25 +100193,25 @@
   "0EKF": {
    "chapter": "more-morphisms",
    "section": 51,
-   "order": 400,
+   "order": 402,
    "kind": "section"
   },
   "0EKG": {
    "chapter": "more-morphisms",
    "section": 51,
-   "order": 401,
+   "order": 403,
    "kind": "equation"
   },
   "0EKH": {
    "chapter": "more-morphisms",
    "section": 51,
-   "order": 402,
+   "order": 404,
    "kind": "equation"
   },
   "0EKI": {
    "chapter": "more-morphisms",
    "section": 51,
-   "order": 403,
+   "order": 405,
    "kind": "lemma"
   },
   "0EKJ": {
@@ -101328,13 +101333,13 @@
   "0ESL": {
    "chapter": "divisors",
    "section": 35,
-   "order": 319,
+   "order": 320,
    "kind": "lemma"
   },
   "0ESN": {
    "chapter": "divisors",
    "section": 36,
-   "order": 323,
+   "order": 324,
    "kind": "lemma"
   },
   "0ESP": {
@@ -102960,25 +102965,25 @@
   "0F1U": {
    "chapter": "more-morphisms",
    "section": 66,
-   "order": 545,
+   "order": 547,
    "kind": "lemma"
   },
   "0F1V": {
    "chapter": "more-morphisms",
    "section": 66,
-   "order": 546,
+   "order": 548,
    "kind": "lemma"
   },
   "0F1W": {
    "chapter": "more-morphisms",
    "section": 66,
-   "order": 547,
+   "order": 549,
    "kind": "lemma"
   },
   "0F1X": {
    "chapter": "more-morphisms",
    "section": 66,
-   "order": 548,
+   "order": 550,
    "kind": "lemma"
   },
   "0F1Y": {
@@ -103122,193 +103127,193 @@
   "0F2S": {
    "chapter": "more-morphisms",
    "section": 73,
-   "order": 594,
+   "order": 596,
    "kind": "definition"
   },
   "0F2T": {
    "chapter": "more-morphisms",
    "section": 73,
-   "order": 595,
+   "order": 597,
    "kind": "lemma"
   },
   "0F2U": {
    "chapter": "more-morphisms",
    "section": 73,
-   "order": 596,
+   "order": 598,
    "kind": "lemma"
   },
   "0F2V": {
    "chapter": "more-morphisms",
    "section": 73,
-   "order": 597,
+   "order": 599,
    "kind": "definition"
   },
   "0F2W": {
    "chapter": "more-morphisms",
    "section": 73,
-   "order": 598,
+   "order": 600,
    "kind": "lemma"
   },
   "0F2X": {
    "chapter": "more-morphisms",
    "section": 73,
-   "order": 599,
+   "order": 601,
    "kind": "lemma"
   },
   "0F2Y": {
    "chapter": "more-morphisms",
    "section": 73,
-   "order": 600,
+   "order": 602,
    "kind": "proposition"
   },
   "0F2Z": {
    "chapter": "more-morphisms",
    "section": 73,
-   "order": 601,
+   "order": 603,
    "kind": "example"
   },
   "0F31": {
    "chapter": "more-morphisms",
    "section": 74,
-   "order": 603,
+   "order": 605,
    "kind": "lemma"
   },
   "0F32": {
    "chapter": "more-morphisms",
    "section": 74,
-   "order": 604,
+   "order": 606,
    "kind": "lemma"
   },
   "0F33": {
    "chapter": "more-morphisms",
    "section": 74,
-   "order": 605,
+   "order": 607,
    "kind": "lemma"
   },
   "0F34": {
    "chapter": "more-morphisms",
    "section": 74,
-   "order": 606,
+   "order": 608,
    "kind": "lemma"
   },
   "0F35": {
    "chapter": "more-morphisms",
    "section": 74,
-   "order": 607,
+   "order": 609,
    "kind": "lemma"
   },
   "0F36": {
    "chapter": "more-morphisms",
    "section": 74,
-   "order": 608,
+   "order": 610,
    "kind": "lemma"
   },
   "0F37": {
    "chapter": "more-morphisms",
    "section": 74,
-   "order": 609,
+   "order": 611,
    "kind": "lemma"
   },
   "0F39": {
    "chapter": "more-morphisms",
    "section": 75,
-   "order": 611,
+   "order": 613,
    "kind": "lemma"
   },
   "0F3A": {
    "chapter": "more-morphisms",
    "section": 75,
-   "order": 612,
+   "order": 614,
    "kind": "definition"
   },
   "0F3B": {
    "chapter": "more-morphisms",
    "section": 75,
-   "order": 613,
+   "order": 615,
    "kind": "lemma"
   },
   "0F3C": {
    "chapter": "more-morphisms",
    "section": 75,
-   "order": 616,
+   "order": 618,
    "kind": "lemma"
   },
   "0F3D": {
    "chapter": "more-morphisms",
    "section": 75,
-   "order": 617,
+   "order": 619,
    "kind": "lemma"
   },
   "0F3E": {
    "chapter": "more-morphisms",
    "section": 75,
-   "order": 618,
+   "order": 620,
    "kind": "lemma"
   },
   "0F3G": {
    "chapter": "more-morphisms",
    "section": 76,
-   "order": 621,
+   "order": 623,
    "kind": "lemma"
   },
   "0F3H": {
    "chapter": "more-morphisms",
    "section": 76,
-   "order": 623,
+   "order": 625,
    "kind": "lemma"
   },
   "0F3I": {
    "chapter": "more-morphisms",
    "section": 76,
-   "order": 624,
+   "order": 626,
    "kind": "lemma"
   },
   "0F3J": {
    "chapter": "more-morphisms",
    "section": 76,
-   "order": 625,
+   "order": 627,
    "kind": "lemma"
   },
   "0F3K": {
    "chapter": "more-morphisms",
    "section": 76,
-   "order": 626,
+   "order": 628,
    "kind": "lemma"
   },
   "0F3L": {
    "chapter": "more-morphisms",
    "section": 76,
-   "order": 627,
+   "order": 629,
    "kind": "lemma"
   },
   "0F3M": {
    "chapter": "more-morphisms",
    "section": 76,
-   "order": 628,
+   "order": 630,
    "kind": "lemma"
   },
   "0F3N": {
    "chapter": "more-morphisms",
    "section": 76,
-   "order": 629,
+   "order": 631,
    "kind": "lemma"
   },
   "0F3P": {
    "chapter": "more-morphisms",
    "section": 76,
-   "order": 630,
+   "order": 632,
    "kind": "lemma"
   },
   "0F3R": {
    "chapter": "more-morphisms",
    "section": 77,
-   "order": 632,
+   "order": 634,
    "kind": "lemma"
   },
   "0F3S": {
    "chapter": "more-morphisms",
    "section": 77,
-   "order": 633,
+   "order": 635,
    "kind": "proposition"
   },
   "0F3U": {
@@ -103788,13 +103793,13 @@
   "0F6V": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 535,
+   "order": 537,
    "kind": "lemma"
   },
   "0F6W": {
    "chapter": "more-morphisms",
    "section": 64,
-   "order": 536,
+   "order": 538,
    "kind": "lemma"
   },
   "0F6X": {
@@ -105042,7 +105047,7 @@
   "0FDP": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 514,
+   "order": 516,
    "kind": "lemma"
   },
   "0FDR": {
@@ -105978,7 +105983,7 @@
   "0FJ2": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 509,
+   "order": 511,
    "kind": "lemma"
   },
   "0FJ7": {
@@ -106116,19 +106121,19 @@
   "0FK1": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 510,
+   "order": 512,
    "kind": "lemma"
   },
   "0FK2": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 512,
+   "order": 514,
    "kind": "lemma"
   },
   "0FK3": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 513,
+   "order": 515,
    "kind": "lemma"
   },
   "0FK7": {
@@ -107796,7 +107801,7 @@
   "0FV6": {
    "chapter": "more-morphisms",
    "section": 62,
-   "order": 511,
+   "order": 513,
    "kind": "lemma"
   },
   "0FV7": {
@@ -108912,7 +108917,7 @@
   "0G2E": {
    "chapter": "more-morphisms",
    "section": 61,
-   "order": 492,
+   "order": 494,
    "kind": "lemma"
   },
   "0G2F": {
@@ -110344,15 +110349,15 @@
    "kind": "remark"
   },
   "0GAC": {
-   "chapter": "local-cohomology",
-   "section": 22,
-   "order": 132,
+   "chapter": "obsolete",
+   "section": 4,
+   "order": 26,
    "kind": "lemma"
   },
   "0GAD": {
    "chapter": "local-cohomology",
    "section": 22,
-   "order": 133,
+   "order": 132,
    "kind": "lemma"
   },
   "0GAE": {
@@ -111138,13 +111143,13 @@
   "0GES": {
    "chapter": "more-morphisms",
    "section": 69,
-   "order": 574,
+   "order": 576,
    "kind": "lemma"
   },
   "0GET": {
    "chapter": "more-morphisms",
    "section": 69,
-   "order": 575,
+   "order": 577,
    "kind": "lemma"
   },
   "0GEU": {
@@ -112122,19 +112127,19 @@
   "0GK7": {
    "chapter": "more-morphisms",
    "section": 56,
-   "order": 434,
+   "order": 436,
    "kind": "lemma"
   },
   "0GK8": {
    "chapter": "more-morphisms",
    "section": 75,
-   "order": 614,
+   "order": 616,
    "kind": "lemma"
   },
   "0GK9": {
    "chapter": "more-morphisms",
    "section": 75,
-   "order": 615,
+   "order": 617,
    "kind": "lemma"
   },
   "0GKA": {
@@ -113574,61 +113579,61 @@
   "0GTI": {
    "chapter": "more-morphisms",
    "section": 78,
-   "order": 635,
+   "order": 637,
    "kind": "definition"
   },
   "0GTJ": {
    "chapter": "more-morphisms",
    "section": 78,
-   "order": 636,
+   "order": 638,
    "kind": "lemma"
   },
   "0GTK": {
    "chapter": "more-morphisms",
    "section": 78,
-   "order": 637,
+   "order": 639,
    "kind": "lemma"
   },
   "0GTL": {
    "chapter": "more-morphisms",
    "section": 78,
-   "order": 638,
+   "order": 640,
    "kind": "lemma"
   },
   "0GTM": {
    "chapter": "more-morphisms",
    "section": 78,
-   "order": 639,
+   "order": 641,
    "kind": "lemma"
   },
   "0GTP": {
    "chapter": "more-morphisms",
    "section": 79,
-   "order": 641,
+   "order": 643,
    "kind": "lemma"
   },
   "0GTQ": {
    "chapter": "more-morphisms",
    "section": 79,
-   "order": 642,
+   "order": 644,
    "kind": "lemma"
   },
   "0GTS": {
    "chapter": "more-morphisms",
    "section": 80,
-   "order": 644,
+   "order": 646,
    "kind": "lemma"
   },
   "0GTT": {
    "chapter": "more-morphisms",
    "section": 80,
-   "order": 645,
+   "order": 647,
    "kind": "lemma"
   },
   "0GTU": {
    "chapter": "more-morphisms",
    "section": 80,
-   "order": 646,
+   "order": 648,
    "kind": "proposition"
   },
   "0GTV": {
@@ -115116,25 +115121,25 @@
   "0H2P": {
    "chapter": "more-morphisms",
    "section": 81,
-   "order": 648,
+   "order": 650,
    "kind": "lemma"
   },
   "0H2Q": {
    "chapter": "more-morphisms",
    "section": 81,
-   "order": 649,
+   "order": 651,
    "kind": "lemma"
   },
   "0H2R": {
    "chapter": "more-morphisms",
    "section": 81,
-   "order": 650,
+   "order": 652,
    "kind": "lemma"
   },
   "0H2S": {
    "chapter": "more-morphisms",
    "section": 81,
-   "order": 651,
+   "order": 653,
    "kind": "lemma"
   },
   "0H2T": {
@@ -115350,31 +115355,31 @@
   "0H3Z": {
    "chapter": "more-morphisms",
    "section": 54,
-   "order": 426,
+   "order": 428,
    "kind": "lemma"
   },
   "0H40": {
    "chapter": "more-morphisms",
    "section": 54,
-   "order": 428,
+   "order": 430,
    "kind": "lemma"
   },
   "0H41": {
    "chapter": "more-morphisms",
    "section": 54,
-   "order": 429,
+   "order": 431,
    "kind": "lemma"
   },
   "0H43": {
    "chapter": "more-morphisms",
    "section": 55,
-   "order": 431,
+   "order": 433,
    "kind": "lemma"
   },
   "0H44": {
    "chapter": "more-morphisms",
    "section": 55,
-   "order": 432,
+   "order": 434,
    "kind": "lemma"
   },
   "0H45": {
@@ -116124,7 +116129,7 @@
   "0H89": {
    "chapter": "more-morphisms",
    "section": 54,
-   "order": 427,
+   "order": 429,
    "kind": "lemma"
   },
   "0H8A": {

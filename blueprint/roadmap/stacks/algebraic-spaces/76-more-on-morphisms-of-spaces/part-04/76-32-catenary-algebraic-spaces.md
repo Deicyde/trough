@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.32 Catenary algebraic spaces
 
-Section 76.32 of the Stacks Project, [Tag 0EDL](https://stacks.math.columbia.edu/tag/0EDL). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 76.32 of the Stacks Project, [Tag 0EDL](https://stacks.math.columbia.edu/tag/0EDL). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0EDM, a lemma
 
 [Tag 0EDM](https://stacks.math.columbia.edu/tag/0EDM) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_glueingSpace_factorization`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GlueingSpaceAway.lean, line 544](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GlueingSpaceAway.lean#L544).
+**`AlgebraicGeometry.Space.exists_glueingSpace_factorization`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GlueingSpaceAway.lean, line 544](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/GlueingSpaceAway.lean#L544).
 
 > **Stacks 0EDM.**  Let `f : X ⟶ Y` be an integral morphism of algebraic spaces over `S`, and
 > let `y : Spec k ⟶ Y` be a closed immersion.  Then `f` factors as `X ⟶ X' ⟶ Y` with
@@ -67,7 +67,7 @@ theorem exists_glueingSpace_factorization {X Y : AlgebraicSpaces B S hS} (f : X 
 
 [Tag 0EDN](https://stacks.math.columbia.edu/tag/0EDN) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_dimensionFunction_inducedDimensionValue`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/InducedDimensionFunction.lean, line 72](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/InducedDimensionFunction.lean#L72).
+**`AlgebraicGeometry.Space.exists_dimensionFunction_inducedDimensionValue`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/InducedDimensionFunction.lean, line 72](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/InducedDimensionFunction.lean#L72).
 
 > **Stacks 0EDN.** Let `Y` be a decent, locally Noetherian, universally catenary algebraic
 > space and `δ` a dimension function on `|Y|`. If `X` is a decent algebraic space and `f : X ⟶ Y`
@@ -93,4 +93,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.32, Tag 0EDL](https://stacks.math.columbia.edu/tag/0EDL)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

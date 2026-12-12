@@ -8,13 +8,13 @@ proof: formalized
 
 # 28.28 Affine and quasi-affine schemes
 
-Section 28.28 of the Stacks Project, [Tag 01QD](https://stacks.math.columbia.edu/tag/01QD). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 28.28 of the Stacks Project, [Tag 01QD](https://stacks.math.columbia.edu/tag/01QD). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 01QE, a lemma
 
 [Tag 01QE](https://stacks.math.columbia.edu/tag/01QE) in the Stacks Project.
 
-**`Stacks.Ample.isQuasiAffine_iff_isAmple`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/AmpleWire/Basic.lean, line 352](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/AmpleWire/Basic.lean#L352). References: EGA II (5.1.2), “more general”; EGA II (6.6.13).
+**`Stacks.Ample.isQuasiAffine_iff_isAmple`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/AmpleWire/Basic.lean, line 352](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/AmpleWire/Basic.lean#L352). References: EGA II (5.1.2), “more general”; EGA II (6.6.13).
 
 > **Stacks Tag 01QE, unconditionally.** A scheme is quasi-affine if and only if its structure
 > sheaf is ample. The hypothesis `∀ n, NonvanishingBasis (pow n)` of
@@ -35,4 +35,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 28.28, Tag 01QD](https://stacks.math.columbia.edu/tag/01QD)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

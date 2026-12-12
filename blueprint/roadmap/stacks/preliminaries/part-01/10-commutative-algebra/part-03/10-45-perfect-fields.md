@@ -8,13 +8,13 @@ proof: formalized
 
 # 10.45 Perfect fields
 
-Section 10.45 of the Stacks Project, [Tag 05DU](https://stacks.math.columbia.edu/tag/05DU). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier) and 6 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 10.45 of the Stacks Project, [Tag 05DU](https://stacks.math.columbia.edu/tag/05DU). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier) and 6 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 030R, a lemma
 
 [Tag 030R](https://stacks.math.columbia.edu/tag/030R) in the Stacks Project.
 
-**`exists_isPurelyInseparable_and_isTranscendentalSeparable_of_essFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/FieldTheory/PurelyInseparable/BaseChange.lean, line 981](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/FieldTheory/PurelyInseparable/BaseChange.lean#L981). References: EGA 0 (19.6.6).
+**`exists_isPurelyInseparable_and_isTranscendentalSeparable_of_essFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/FieldTheory/PurelyInseparable/BaseChange.lean, line 981](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/FieldTheory/PurelyInseparable/BaseChange.lean#L981). References: EGA 0 (19.6.6).
 
 > Let `K/k` be a finitely generated field extension and let `Ω/K` be a perfect field extension.
 > Then inside `Ω` there is a diagram
@@ -49,10 +49,10 @@ public theorem exists_isPurelyInseparable_and_isTranscendentalSeparable_of_essFi
 
 Declarations registered for the tag:
 
-- [`perfectClosure.isPurelyInseparable`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=perfectClosure.isPurelyInseparable#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch10.lean, line 292](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/MathlibRegistrations/Ch10.lean#L292) (StacksFrontier): “existence: the perfect closure of `k` in an algebraic closure is purely inseparable”.
-- [`perfectClosure.perfectField`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=perfectClosure.perfectField#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch10.lean, line 295](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/MathlibRegistrations/Ch10.lean#L295) (StacksFrontier): “existence: it is perfect (given a perfect ambient field, e.g. `IsAlgClosed.perfectField`)”.
-- [`IsPurelyInseparable.instNonemptyAlgHomOfPerfectField`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=IsPurelyInseparable.instNonemptyAlgHomOfPerfectField#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch10.lean, line 298](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/MathlibRegistrations/Ch10.lean#L298) (StacksFrontier): “uniqueness: a `k`-map into any perfect extension exists”.
-- [`instSubsingletonAlgHomOfIsPurelyInseparable`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=instSubsingletonAlgHomOfIsPurelyInseparable#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch10.lean, line 300](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/MathlibRegistrations/Ch10.lean#L300) (StacksFrontier): “uniqueness: such a `k`-map is unique”. References: EGA I (3.5.8), “special case”.
+- [`perfectClosure.isPurelyInseparable`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=perfectClosure.isPurelyInseparable#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch10.lean, line 292](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch10.lean#L292) (StacksFrontier): “existence: the perfect closure of `k` in an algebraic closure is purely inseparable”.
+- [`perfectClosure.perfectField`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=perfectClosure.perfectField#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch10.lean, line 295](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch10.lean#L295) (StacksFrontier): “existence: it is perfect (given a perfect ambient field, e.g. `IsAlgClosed.perfectField`)”.
+- [`IsPurelyInseparable.instNonemptyAlgHomOfPerfectField`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=IsPurelyInseparable.instNonemptyAlgHomOfPerfectField#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch10.lean, line 298](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch10.lean#L298) (StacksFrontier): “uniqueness: a `k`-map into any perfect extension exists”.
+- [`instSubsingletonAlgHomOfIsPurelyInseparable`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=instSubsingletonAlgHomOfIsPurelyInseparable#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch10.lean, line 300](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch10.lean#L300) (StacksFrontier): “uniqueness: such a `k`-map is unique”. References: EGA I (3.5.8), “special case”.
 
 ## Tag 046X, a definition
 
@@ -60,14 +60,14 @@ Declarations registered for the tag:
 
 Declarations registered for the tag:
 
-- [`perfectClosure`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=perfectClosure#doc) registered with `add_to_stacks` in [StacksFrontier/FieldTheory/PerfectClosure.lean, line 20](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/FieldTheory/PerfectClosure.lean#L20) (StacksFrontier): “the perfect closure of `k`, as the largest purely inseparable subextension of a given extension; the tag's `k^perf` is this taken inside an algebraic closure”.
-- [`perfectClosure.perfectField`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=perfectClosure.perfectField#doc) registered with `add_to_stacks` in [StacksFrontier/FieldTheory/PerfectClosure.lean, line 23](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/FieldTheory/PerfectClosure.lean#L23) (StacksFrontier): “that it is a perfect field”.
+- [`perfectClosure`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=perfectClosure#doc) registered with `add_to_stacks` in [StacksFrontier/FieldTheory/PerfectClosure.lean, line 20](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/FieldTheory/PerfectClosure.lean#L20) (StacksFrontier): “the perfect closure of `k`, as the largest purely inseparable subextension of a given extension; the tag's `k^perf` is this taken inside an algebraic closure”.
+- [`perfectClosure.perfectField`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=perfectClosure.perfectField#doc) registered with `add_to_stacks` in [StacksFrontier/FieldTheory/PerfectClosure.lean, line 23](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/FieldTheory/PerfectClosure.lean#L23) (StacksFrontier): “that it is a perfect field”.
 
 ## Tag 00I4, a lemma
 
 [Tag 00I4](https://stacks.math.columbia.edu/tag/00I4) in the Stacks Project.
 
-**`Algebra.IsGeometricallyReduced.of_perfectField`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean, line 133](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean#L133). The attribute's comment: “Clause (1): over a perfect field `k` every reduced `k`-algebra is geometrically reduced, stated with Mathlib's `Algebra.IsGeometricallyReduced` (equivalent to the source's Definition 030S by Lemma 030V); the source's form, reducedness of `K ⊗[k] S` for every field extension `K/k`, is `PerfectField.isReduced_tensorProduct_field`.”.
+**`Algebra.IsGeometricallyReduced.of_perfectField`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean, line 134](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean#L134). The attribute's comment: “Clause (1): over a perfect field `k` every reduced `k`-algebra is geometrically reduced, stated with Mathlib's `Algebra.IsGeometricallyReduced` (equivalent to the source's Definition 030S by Lemma 030V); the source's form, reducedness of `K ⊗[k] S` for every field extension `K/k`, is `PerfectField.isReduced_tensorProduct_field`.”.
 
 > Over a perfect field `k`, every reduced `k`-algebra is geometrically reduced.
 
@@ -77,7 +77,7 @@ public theorem Algebra.IsGeometricallyReduced.of_perfectField (k S : Type*) [Fie
     Algebra.IsGeometricallyReduced k S
 ```
 
-**`PerfectField.isReduced_tensorProduct`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean, line 145](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean#L145). The attribute's comment: “Clause (2): over a perfect field `k` the tensor product `R ⊗[k] S` of two reduced `k`-algebras is reduced.”.
+**`PerfectField.isReduced_tensorProduct`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean, line 146](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean#L146). The attribute's comment: “Clause (2): over a perfect field `k` the tensor product `R ⊗[k] S` of two reduced `k`-algebras is reduced.”.
 
 > Over a perfect field `k`, the tensor product of two reduced `k`-algebras is reduced.
 
@@ -87,7 +87,7 @@ public theorem PerfectField.isReduced_tensorProduct (k R S : Type*) [Field k] [P
     IsReduced (R ⊗[k] S)
 ```
 
-**`PerfectField.isReduced_tensorProduct_field`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean, line 156](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean#L156). The attribute's comment: “Clause (1) in the source's Definition 030S of geometric reducedness: over a perfect field `k`, for a reduced `k`-algebra `S`, the ring `K ⊗[k] S` is reduced for every field extension `K/k`.”.
+**`PerfectField.isReduced_tensorProduct_field`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean, line 157](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/GeometricallyReduced/TensorProduct.lean#L157). The attribute's comment: “Clause (1) in the source's Definition 030S of geometric reducedness: over a perfect field `k`, for a reduced `k`-algebra `S`, the ring `K ⊗[k] S` is reduced for every field extension `K/k`.”.
 
 > Over a perfect field `k`, a reduced `k`-algebra `S` is geometrically reduced in the sense of
 > Definition 030S: `K ⊗[k] S` is reduced for every field extension `K/k`.
@@ -105,4 +105,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 10.45, Tag 05DU](https://stacks.math.columbia.edu/tag/05DU)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

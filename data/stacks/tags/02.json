@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "ea58435651f8d008abd1b5ec5e534e75a56957bb",
+ "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
  "tags": [
   {
    "tag": "0200",
@@ -4279,7 +4279,7 @@
     {
      "name": "AlgebraicGeometry.exists_finite_affine_standardSyntomic_refinement",
      "kind": "theorem",
-     "line": 163,
+     "line": 162,
      "private": false,
      "doc": "**Stacks Project, Tag 0228.** A syntomic covering of an affine scheme has a finite\nrefinement by affine schemes which are standard syntomic over the target; each member of the\nrefinement is an open subscheme of a member of the original covering.",
      "statement": "public theorem exists_finite_affine_standardSyntomic_refinement\n    {T : Scheme.{u}} [IsAffine T] (U : PreZeroHypercover.{v} T)\n    (hU : IsSyntomicCovering U.X U.f) :\n    ∃ (V : T.AffineCover.{u} (@Syntomic.{u}))\n        (refinement : V.cover.toPreZeroHypercover.Hom U),\n      Finite V.I₀ ∧\n        (∀ j, IsStandardSyntomic (V.f j)) ∧\n          ∀ j, IsOpenImmersion (refinement.h₀ j)",
@@ -6551,7 +6551,7 @@
     {
      "name": "AlgebraicTopology.amitsurExtendedCochainComplex_acyclic_of_faithfullyFlat",
      "kind": "theorem",
-     "line": 1257,
+     "line": 1252,
      "private": false,
      "doc": "**Stacks Lemma 023M**, and **Stacks Lemma 03OA**.  The extended Amitsur cochain complex of a\nfaithfully flat algebra is exact for every module of coefficients.  Exactness of the extended\ncomplex `M → A ⊗[R] M → A ⊗[R] A ⊗[R] M → ⋯` says both that the unaugmented complex is exact in\npositive degrees and that its degree-zero cohomology is `M`, which is the form 03OA states.",
      "statement": "theorem amitsurExtendedCochainComplex_acyclic_of_faithfullyFlat\n    (R : Type u) (A : Type v) (M : Type w) [CommRing R] [CommRing A] [Algebra R A]\n    [AddCommGroup M] [Module R M] [Module.FaithfullyFlat R A] :\n    (amitsurExtendedCochainComplex R A M).Acyclic",
@@ -6737,7 +6737,7 @@
     {
      "name": "PrimeSpectrum.standardCoverCechDegreeEquiv",
      "kind": "def",
-     "line": 332,
+     "line": 330,
      "private": false,
      "doc": "In degree `d`, the Čech algebra of a standard cover is the product of the\nlocalizations at all `(d + 1)`-fold products of its covering elements.",
      "statement": "public noncomputable def standardCoverCechDegreeEquiv (d : ℕ) :\n    ((Arrow.mk (CommAlgCat.ofHom\n      (Algebra.ofId R (∀ i : Fin m, Localization.Away (f i))))).cechConerve).obj\n        (SimplexCategory.mk d) ≃ₐ[R]\n      (∀ i : Fin (d + 1) → Fin m, Localization.Away (∏ j, f (i j)))",
@@ -6753,7 +6753,7 @@
     {
      "name": "Stacks.Cohomology.Cech.isZero_cechCohomology_of_isStandardOpenCover",
      "file": "StacksFrontier/AlgebraicGeometry/Descent/Parasitic/StandardCoverAlgebra.lean",
-     "line": 341,
+     "line": 339,
      "tier": "StacksFrontier",
      "comment": "Čech cohomology vanishing",
      "ega": [],
@@ -9598,6 +9598,14 @@
       {
        "ref": "4 I 1.1.1",
        "comment": ""
+      },
+      {
+       "ref": "3 IV 4.3.1",
+       "comment": "special case"
+      },
+      {
+       "ref": "4 I 1.2",
+       "comment": "special case"
       }
      ]
     }
@@ -9749,7 +9757,7 @@
     {
      "name": "CategoryTheory.Functor.morRestrict_id",
      "kind": "lemma",
-     "line": 131,
+     "line": 128,
      "private": false,
      "doc": "Restricting a section of `Mor(x, y)` along an identity of `𝒮/U` leaves it unchanged.",
      "statement": "lemma morRestrict_id (x y : p.Fiber U) (g : Over U)\n    (m : pullbackFiber p x g.hom ⟶ pullbackFiber p y g.hom) :\n    morRestrict p x y (𝟙 g) m = m",
@@ -9763,7 +9771,7 @@
     {
      "name": "CategoryTheory.Functor.morRestrict_comp",
      "kind": "lemma",
-     "line": 139,
+     "line": 136,
      "private": false,
      "doc": "Restricting a section of `Mor(x, y)` along a composite is restricting along the two factors in\nturn.",
      "statement": "lemma morRestrict_comp (x y : p.Fiber U) {g₁ g₂ g₃ : Over U} (h₁ : g₁ ⟶ g₂) (h₂ : g₂ ⟶ g₃)\n    (m : pullbackFiber p x g₃.hom ⟶ pullbackFiber p y g₃.hom) :\n    morRestrict p x y (h₁ ≫ h₂) m = morRestrict p x y h₁ (morRestrict p x y h₂ m)",
@@ -9925,7 +9933,7 @@
     {
      "name": "CategoryTheory.Functor.pullbackFiberComparison_comp_compIso",
      "kind": "theorem",
-     "line": 113,
+     "line": 112,
      "private": false,
      "doc": "The comparison of two chosen pullbacks of a chosen pullback is the comparison of the two\nchosen pullbacks along the composites.",
      "statement": "theorem pullbackFiberComparison_comp_compIso {T : 𝒮} (y : p.Fiber T) {V W Z : 𝒮} {g : V ⟶ T}\n    {g' : W ⟶ T} (ε : Z ⟶ V) (ε' : Z ⟶ W) (heq : ε ≫ g = ε' ≫ g') :\n    (pullbackFiberComparison y ε ε' heq).hom ≫ (pullbackFiberCompIso y g' ε').hom =\n      (pullbackFiberCompIso y g ε).hom ≫ (pullbackFiberCongr y heq).hom",
@@ -9955,7 +9963,7 @@
     {
      "name": "CategoryTheory.Functor.SieveDescentDatum.ofFiber",
      "kind": "def",
-     "line": 55,
+     "line": 52,
      "private": false,
      "doc": "The descent datum of an object `x` of the fibre over `U`: its chosen pullbacks, glued by the\ncanonical comparisons of their iterated chosen pullbacks.",
      "statement": "noncomputable def ofFiber (x : p.Fiber U) (R : Sieve U) : SieveDescentDatum p R",
@@ -10282,7 +10290,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/RingTheory/Module/LocallyFree/SheafBridge.lean",
-      "line": 132
+      "line": 128
      }
     },
     {
@@ -11142,7 +11150,7 @@
     {
      "name": "FractionRing",
      "file": "StacksCore/RingTheory/Localization/FractionRing.lean",
-     "line": 16,
+     "line": 15,
      "tier": "StacksCore",
      "comment": "3",
      "ega": [
@@ -11172,7 +11180,7 @@
     {
      "name": "FractionRing.field",
      "file": "StacksCore/RingTheory/Localization/FractionRing.lean",
-     "line": 17,
+     "line": 16,
      "tier": "StacksCore",
      "comment": "4",
      "ega": [],
@@ -11290,10 +11298,6 @@
       {
        "ref": "0 1.2.6",
        "comment": "partial"
-      },
-      {
-       "ref": "0 1.2.6",
-       "comment": "partial"
       }
      ],
      "sga": []
@@ -11346,7 +11350,7 @@
     {
      "name": "Polynomial.monic_aeval_isFiniteLocallyFreeOfRank_int",
      "kind": "theorem",
-     "line": 142,
+     "line": 141,
      "private": false,
      "doc": "Substitution by a monic integral polynomial of positive degree is finite locally free\nof rank equal to its degree.",
      "statement": "theorem monic_aeval_isFiniteLocallyFreeOfRank_int (h : Polynomial ℤ)\n    (hh : h.Monic) (hd : 0 < h.natDegree) :\n    letI : Algebra (Polynomial ℤ) (Polynomial ℤ) := (Polynomial.aeval h).toRingHom.toAlgebra\n    letI : Module (Polynomial ℤ) (Polynomial ℤ) := Algebra.toModule\n    Module.IsFiniteLocallyFreeOfRank (Polynomial ℤ) (Polynomial ℤ) h.natDegree",
@@ -11360,7 +11364,7 @@
     {
      "name": "Polynomial.monic_aeval_isFiniteLocallyFreeOfRank_zmod",
      "kind": "theorem",
-     "line": 152,
+     "line": 151,
      "private": false,
      "doc": "After reduction modulo a prime, substitution by the reduced monic polynomial is\nfinite locally free of the original degree.",
      "statement": "theorem monic_aeval_isFiniteLocallyFreeOfRank_zmod (h : Polynomial ℤ)\n    (hh : h.Monic) (hd : 0 < h.natDegree) (p : ℕ) (hp : p.Prime) :\n    let g : Polynomial (ZMod p) := h.map (Int.castRingHom (ZMod p))\n    letI : Algebra (Polynomial (ZMod p)) (Polynomial (ZMod p)) :=\n      (Polynomial.aeval g).toRingHom.toAlgebra\n    letI : Module (Polynomial (ZMod p)) (Polynomial (ZMod p)) := Algebra.toModule\n    Module.IsFiniteLocallyFreeOfRank (Polynomial (ZMod p))\n      (Polynomial (ZMod p)) h.natDegree",
@@ -11825,7 +11829,7 @@
     {
      "name": "Stacks.LocallyFiniteCover.isColimitCofanProduct",
      "kind": "def",
-     "line": 395,
+     "line": 396,
      "private": false,
      "doc": "**Stacks Project, Tag 02FT, second displayed formula.** Let `X = ⋃ i, U i` be a locally\nfinite open covering of a topological space, let `j i : U i → X` be the inclusions and let\n`F i` be an abelian sheaf on `U i`. Then the product of the `(j i)_* (F i)`, equipped with\nthe canonical injections `deltaInj`, is a coproduct of the `(j i)_* (F i)`: that is\n`⨁ i, (j i)_* (F i) = ∏ i, (j i)_* (F i)`.",
      "statement": "noncomputable def isColimitCofanProduct (_hcov : IsOpenCover U)\n    (hlf : LocallyFinite fun i => (U i : Set X)) : IsColimit (productCofan U F)",
@@ -11839,7 +11843,7 @@
     {
      "name": "Stacks.LocallyFiniteCover.isIso_coproductToProduct",
      "kind": "theorem",
-     "line": 433,
+     "line": 434,
      "private": false,
      "doc": "**Stacks Project, Tag 02FT, second displayed formula.** For a locally finite open\ncovering the canonical map from the direct sum of the `(j i)_* (F i)` to their direct product\nis an isomorphism.",
      "statement": "theorem isIso_coproductToProduct (hcov : IsOpenCover U)\n    (hlf : LocallyFinite fun i => (U i : Set X)) : IsIso (coproductToProduct U F)",
@@ -11853,7 +11857,7 @@
     {
      "name": "Stacks.LocallyFiniteCover.isIso_sectionsComparison",
      "kind": "theorem",
-     "line": 458,
+     "line": 459,
      "private": false,
      "doc": "**Stacks Project, Tag 02FT, first displayed formula.** With `X = ⋃ i, U i` a locally\nfinite open covering and `𝒢 = ⨁ i, (j i)_* (F i)`, for every open `V` of `X` the canonical\ncomparison from `Γ (V, 𝒢)` to `∏ i, (F i) (V ∩ U i)` is an isomorphism: the sections of the\ndirect sum over `V` are the *product* of the groups `(F i) (V ∩ U i)`.\n\nThe comparison is the sections over `V` of the canonical map from the direct sum to the\nproduct, followed by the canonical comparison from the sections of a product of sheaves to\nthe product of their sections. The `i`-th factor of the target is\n`(sectionsFunctor V).obj (pushforwardOpen U F i)`, which is `(F i) (V ∩ U i)` by\n`Stacks.LocallyFiniteCover.sectionsFunctor_obj_pushforwardOpen`.",
      "statement": "theorem isIso_sectionsComparison (hcov : IsOpenCover U)\n    (hlf : LocallyFinite fun i => (U i : Set X)) (V : Opens X) :\n    IsIso ((sectionsFunctor V).map (coproductToProduct U F) ≫\n      piComparison (sectionsFunctor V) (fun i => pushforwardOpen U F i))",
@@ -11985,7 +11989,7 @@
     {
      "name": "AlgebraicGeometry.fiberMap_ringKrullDim_stalk_add_eq",
      "kind": "theorem",
-     "line": 208,
+     "line": 209,
      "private": false,
      "doc": "**Stacks Project, Tag 02FY part (2).** In a fibre product diagram with `f` locally of finite\ntype, the dimension of the local ring at `x'` of the fibre of the induced morphism of fibres, plus\nthe dimension of the local ring of `X_s` at `x = g' x'`, is the dimension of the local ring of\n`X'_{s'}` at `x'`.",
      "statement": "public theorem fiberMap_ringKrullDim_stalk_add_eq (hsq : IsPullback g' f' f g)\n    [LocallyOfFiniteType f] (x' : X') :\n    ringKrullDim (((fiberMap f' g' g f hsq.w (f' x')).fiber\n            (fiberMap f' g' g f hsq.w (f' x') (f'.asFiber x'))).presheaf.stalk\n          ((fiberMap f' g' g f hsq.w (f' x')).asFiber (f'.asFiber x'))) +\n        ringKrullDim ((f.fiber (g (f' x'))).presheaf.stalk\n          (fiberMap f' g' g f hsq.w (f' x') (f'.asFiber x'))) =\n      ringKrullDim ((f'.fiber (f' x')).presheaf.stalk (f'.asFiber x'))",
@@ -11999,7 +12003,7 @@
     {
      "name": "AlgebraicGeometry.fiberMap_ringKrullDim_stalk_add_trdeg_eq",
      "kind": "theorem",
-     "line": 229,
+     "line": 230,
      "private": false,
      "doc": "**Stacks Project, Tag 02FY part (2).** The same dimension is the loss of residue-field\ntranscendence degree: the dimension of the local ring at `x'` of the fibre of the induced\nmorphism of fibres, plus `trdeg_{κ(s')} κ(x')`, is `trdeg_{κ(s)} κ(x)`.",
      "statement": "public theorem fiberMap_ringKrullDim_stalk_add_trdeg_eq (hsq : IsPullback g' f' f g)\n    [LocallyOfFiniteType f] (x' : X') :\n    letI := (f.residueFieldMap (g' x')).hom.toAlgebra\n    letI := (f'.residueFieldMap x').hom.toAlgebra\n    ringKrullDim (((fiberMap f' g' g f hsq.w (f' x')).fiber\n            (fiberMap f' g' g f hsq.w (f' x') (f'.asFiber x'))).presheaf.stalk\n          ((fiberMap f' g' g f hsq.w (f' x')).asFiber (f'.asFiber x'))) +\n        (Cardinal.toENat (Algebra.trdeg ↥(S'.residueField (f' x')) ↥(X'.residueField x')) :\n          WithBot ℕ∞) =\n      (Cardinal.toENat (Algebra.trdeg ↥(S.residueField (f (g' x'))) ↥(X.residueField (g' x'))) :\n        WithBot ℕ∞)",
@@ -12013,7 +12017,7 @@
     {
      "name": "AlgebraicGeometry.ringKrullDim_stalk_fiber_le_of_baseChange",
      "kind": "theorem",
-     "line": 267,
+     "line": 268,
      "private": false,
      "doc": "**Stacks Project, Tag 02FY part (2).** The dimension of the local ring of a fibre cannot drop\nunder base change.",
      "statement": "public theorem ringKrullDim_stalk_fiber_le_of_baseChange (hsq : IsPullback g' f' f g)\n    [LocallyOfFiniteType f] (x' : X') :\n    ringKrullDim ((f.fiber (g (f' x'))).presheaf.stalk\n        (fiberMap f' g' g f hsq.w (f' x') (f'.asFiber x'))) ≤\n      ringKrullDim ((f'.fiber (f' x')).presheaf.stalk (f'.asFiber x'))",
@@ -12027,7 +12031,7 @@
     {
      "name": "AlgebraicGeometry.trdeg_residueField_le_of_baseChange",
      "kind": "theorem",
-     "line": 278,
+     "line": 279,
      "private": false,
      "doc": "**Stacks Project, Tag 02FY part (2).** The transcendence degree of the residue-field\nextension cannot grow under base change.",
      "statement": "public theorem trdeg_residueField_le_of_baseChange (hsq : IsPullback g' f' f g)\n    [LocallyOfFiniteType f] (x' : X') :\n    letI := (f.residueFieldMap (g' x')).hom.toAlgebra\n    letI := (f'.residueFieldMap x').hom.toAlgebra\n    Algebra.trdeg ↥(S'.residueField (f' x')) ↥(X'.residueField x') ≤\n      Algebra.trdeg ↥(S.residueField (f (g' x'))) ↥(X.residueField (g' x'))",
@@ -12041,7 +12045,7 @@
     {
      "name": "AlgebraicGeometry.exists_pullback_point_preserving_fibre_dimension_and_trdeg",
      "kind": "theorem",
-     "line": 358,
+     "line": 359,
      "private": false,
      "doc": "**Stacks Project, Tag 02FY part (3).** In a fibre product diagram with `f` locally of finite\ntype, let `s'` be a point of `S'` and `x` a point of `X` with the same image `s` in `S`. Then\nthere is a common lift `x'` of `x` and `s'` to `X'` at which neither the dimension of the local\nring of the fibre nor the transcendence degree of the residue-field extension changes.",
      "statement": "public theorem exists_pullback_point_preserving_fibre_dimension_and_trdeg\n    (hpb : IsPullback g' f' f g) [LocallyOfFiniteType f] (s' : S') (x : X) (h : f x = g s') :\n    ∃ (x' : X') (_hx : g' x' = x) (hs' : f' x' = s'),\n      ringKrullDim ((f'.fiber s').presheaf.stalk ((f'.fiberHomeo s').symm ⟨x', hs'⟩)) =\n          ringKrullDim ((f.fiber (g s')).presheaf.stalk\n            ((f.fiberHomeo (g s')).symm ⟨x, h⟩)) ∧\n        (letI := ((S.residueFieldCongr h).inv ≫ f.residueFieldMap x).hom.toAlgebra\n         letI := ((S'.residueFieldCongr hs').inv ≫ f'.residueFieldMap x').hom.toAlgebra\n         Algebra.trdeg ↥(S.residueField (g s')) ↥(X.residueField x) =\n           Algebra.trdeg ↥(S'.residueField s') ↥(X'.residueField x'))",
@@ -12497,7 +12501,7 @@
     {
      "name": "AlgebraicGeometry.finite_residueField_of_unramified",
      "kind": "instance",
-     "line": 294,
+     "line": 295,
      "private": false,
      "doc": "The residue field extension at a point of an unramified morphism is finite.",
      "statement": "public instance finite_residueField_of_unramified (f : X ⟶ S) [Unramified f] (x : X) :\n    letI := (f.residueFieldMap x).hom.toAlgebra\n    Module.Finite (S.residueField (f x)) (X.residueField x)",
@@ -12525,7 +12529,7 @@
     {
      "name": "AlgebraicGeometry.isSeparable_residueField_of_unramified",
      "kind": "instance",
-     "line": 320,
+     "line": 321,
      "private": false,
      "doc": "The residue field extension at a point of an unramified morphism is separable.",
      "statement": "public instance isSeparable_residueField_of_unramified (f : X ⟶ S) [Unramified f] (x : X) :\n    letI := (f.residueFieldMap x).hom.toAlgebra\n    Algebra.IsSeparable (S.residueField (f x)) (X.residueField x)",
@@ -12559,7 +12563,7 @@
     {
      "name": "AlgebraicGeometry.unramified_isStableUnderComposition",
      "kind": "instance",
-     "line": 235,
+     "line": 236,
      "private": false,
      "doc": "Unramified morphisms of schemes are stable under composition.",
      "statement": "public instance unramified_isStableUnderComposition :\n    MorphismProperty.IsStableUnderComposition (@Unramified.{u})",
@@ -12583,7 +12587,7 @@
     {
      "name": "AlgebraicGeometry.gUnramified_isStableUnderComposition",
      "kind": "instance",
-     "line": 243,
+     "line": 244,
      "private": false,
      "doc": "G-unramified morphisms of schemes are stable under composition.",
      "statement": "public instance gUnramified_isStableUnderComposition :\n    MorphismProperty.IsStableUnderComposition (@GUnramified.{u})",
@@ -12613,7 +12617,7 @@
     {
      "name": "AlgebraicGeometry.unramified_isStableUnderBaseChange",
      "kind": "instance",
-     "line": 251,
+     "line": 252,
      "private": false,
      "doc": "Unramified morphisms of schemes are stable under arbitrary base change.",
      "statement": "public instance unramified_isStableUnderBaseChange :\n    MorphismProperty.IsStableUnderBaseChange\n      (fun {X S : Scheme.{u}} (f : X ⟶ S) ↦ Unramified f)",
@@ -12632,7 +12636,7 @@
     {
      "name": "AlgebraicGeometry.gUnramified_isStableUnderBaseChange",
      "kind": "instance",
-     "line": 260,
+     "line": 261,
      "private": false,
      "doc": "G-unramified morphisms of schemes are stable under arbitrary base change.",
      "statement": "public instance gUnramified_isStableUnderBaseChange :\n    MorphismProperty.IsStableUnderBaseChange\n      (fun {X S : Scheme.{u}} (f : X ⟶ S) ↦ GUnramified f)",
@@ -12918,7 +12922,7 @@
     {
      "name": "AlgebraicGeometry.unramified_of_comp",
      "kind": "theorem",
-     "line": 269,
+     "line": 270,
      "private": false,
      "doc": "If the composite `X ⟶ Y ⟶ S` is unramified, then `X ⟶ Y` is unramified.",
      "statement": "public theorem unramified_of_comp {X Y S : Scheme.{u}} (f : X ⟶ Y) (g : Y ⟶ S)\n    [Unramified (f ≫ g)] : Unramified f",
@@ -12937,7 +12941,7 @@
     {
      "name": "AlgebraicGeometry.gUnramified_of_comp",
      "kind": "theorem",
-     "line": 281,
+     "line": 282,
      "private": false,
      "doc": "If the composite `X ⟶ Y ⟶ S` is G-unramified and `Y ⟶ S` is locally of finite type, then\n`X ⟶ Y` is G-unramified.",
      "statement": "public theorem gUnramified_of_comp {X Y S : Scheme.{u}} (f : X ⟶ Y) (g : Y ⟶ S)\n    [GUnramified (f ≫ g)] [LocallyOfFiniteType g] : GUnramified f",
@@ -13928,7 +13932,7 @@
     {
      "name": "AlgebraicGeometry.unramified_iff_locallyOfFiniteType_and_formallyUnramified",
      "kind": "theorem",
-     "line": 215,
+     "line": 216,
      "private": false,
      "doc": "A morphism of schemes is unramified if and only if it is locally of finite type and formally\nunramified.",
      "statement": "public theorem unramified_iff_locallyOfFiniteType_and_formallyUnramified (f : X ⟶ S) :\n    Unramified f ↔ (LocallyOfFiniteType f ∧ FormallyUnramified f)",
@@ -13955,7 +13959,7 @@
     {
      "name": "AlgebraicGeometry.gUnramified_iff_locallyOfFinitePresentation_and_formallyUnramified",
      "kind": "theorem",
-     "line": 227,
+     "line": 228,
      "private": false,
      "doc": "A morphism of schemes is G-unramified if and only if it is locally of finite presentation and\nformally unramified.",
      "statement": "public theorem gUnramified_iff_locallyOfFinitePresentation_and_formallyUnramified (f : X ⟶ S) :\n    GUnramified f ↔ (LocallyOfFinitePresentation f ∧ FormallyUnramified f)",
@@ -14247,7 +14251,7 @@
     {
      "name": "InfinitesimalLifting.IsSmallExtension",
      "kind": "def",
-     "line": 129,
+     "line": 122,
      "private": false,
      "doc": "A ring map `φ : B' → B` is a *small extension* (Stacks tag 02HS) if `B'` and\n`B` are local Artinian rings, `φ` is surjective, and the kernel `ker φ` has\nlength `1` as a `B'`-module.",
      "statement": "def IsSmallExtension {B' B : CommRingCat.{u}} (φ : B' ⟶ B) : Prop",
@@ -14320,7 +14324,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Smooth/InfinitesimalLifting.lean",
-      "line": 2697
+      "line": 2690
      }
     }
    ]
@@ -16185,7 +16189,7 @@
     {
      "name": "exists_isRegular_ofList_eq_ker_algebraMap_of_flat",
      "kind": "theorem",
-     "line": 616,
+     "line": 617,
      "private": false,
      "doc": "**Descent of regular sequences along a flat square of local rings.** Let\n```\nB ← S\n↑   ↑\nA ← R\n```\nbe a commutative square of rings in which `R` is a Cohen–Macaulay Noetherian local ring, `S` is\na Noetherian local ring, `A = R/I` and `B = S/J` are quotients, and `R → S` and `A → B` are flat.\nIf `J` is generated by a regular sequence, and the image `J̄` of `J` in `S̄ = S/𝔪_R S` is\ngenerated by a regular sequence, then `I` is generated by a regular sequence.\n\nThe quotients are encoded by the surjectivity of `R → A` and `S → B`, the ideals `I` and `J`\nbeing their kernels. See the module docstring.",
      "statement": "theorem exists_isRegular_ofList_eq_ker_algebraMap_of_flat\n    {R S A B : Type*} [CommRing R] [CommRing S] [CommRing A] [CommRing B]\n    [Algebra R S] [Algebra R A] [Algebra A B] [Algebra S B] [Algebra R B]\n    [IsScalarTower R A B] [IsScalarTower R S B]\n    [IsLocalRing R] [IsNoetherianRing R] [IsLocalRing S] [IsNoetherianRing S]\n    [Module.Flat R S] [Module.Flat A B]\n    (hR : Module.IsMaximalCohenMacaulay R R)\n    (hA : Function.Surjective (algebraMap R A)) (hB : Function.Surjective (algebraMap S B))\n    (hJ : ∃ rs : List S, IsRegular S rs ∧ Ideal.ofList rs = RingHom.ker (algebraMap S B))\n    (hJbar : ∃ rs : List (S ⧸ (maximalIdeal R).map (algebraMap R S)),\n      IsRegular (S ⧸ (maximalIdeal R).map (algebraMap R S)) rs ∧\n        Ideal.ofList rs = (RingHom.ker (algebraMap S B)).map (Ideal.Quotient.mk _)) :\n    ∃ rs : List R, IsRegular R rs ∧ Ideal.ofList rs = RingHom.ker (algebraMap R A)",
@@ -18927,7 +18931,7 @@
     {
      "name": "IsEmbeddedAssociatedPrimeStacks",
      "kind": "def",
-     "line": 932,
+     "line": 933,
      "private": false,
      "doc": "**Stacks 02M5 (1).** Let `R` be a ring and `M` an `R`-module. A prime `𝔭` is an\n*embedded associated prime of `M`* if it is an associated prime of `M` (Stacks 00LA: `𝔭` is\nexactly the annihilator of some element of `M`) which is not minimal among the associated\nprimes of `M`.",
      "statement": "def IsEmbeddedAssociatedPrimeStacks\n    (R M : Type*) [CommRing R] [AddCommGroup M] [Module R M] (𝔭 : Ideal R) : Prop",
@@ -18941,7 +18945,7 @@
     {
      "name": "IsEmbeddedPrimeStacks",
      "kind": "def",
-     "line": 939,
+     "line": 940,
      "private": false,
      "doc": "**Stacks 02M5 (2).** The *embedded primes of a ring* `R` are the embedded associated\nprimes of `R` regarded as a module over itself.",
      "statement": "def IsEmbeddedPrimeStacks (R : Type*) [CommRing R] (𝔭 : Ideal R) : Prop",
@@ -18961,7 +18965,7 @@
     {
      "name": "Module.exists_isGreatest_isNowhereDense_support",
      "kind": "theorem",
-     "line": 422,
+     "line": 423,
      "private": false,
      "doc": "Let `R` be a Noetherian ring and `M` a finite `R`-module. The set of `R`-submodules\n`K ⊆ M` whose support is nowhere dense in `Supp(M)` has a largest element `K`, and the\nquotient `M' = M / K` satisfies: (1) `Supp(M) = Supp(M')`; (2) every associated prime of `M'`\nis minimal among the associated primes of `M'`, that is, `M'` has no embedded associated\nprimes; (3) for every `f ∈ R` lying in all embedded associated primes of `M`, the localization\nof `M → M'` at the powers of `f` is bijective, so `M_f ≅ M'_f`.",
      "statement": "public theorem exists_isGreatest_isNowhereDense_support :\n    ∃ K : Submodule R M,\n      IsGreatest {K : Submodule R M |\n          IsNowhereDense (Subtype.val ⁻¹' support R ↥K : Set ↥(support R M))} K ∧\n        support R (M ⧸ K) = support R M ∧\n        (∀ p ∈ associatedPrimes R (M ⧸ K), Minimal (· ∈ associatedPrimes R (M ⧸ K)) p) ∧\n        ∀ f : R, (∀ p ∈ associatedPrimes R M, ¬ Minimal (· ∈ associatedPrimes R M) p → f ∈ p) →\n          Function.Bijective (LocalizedModule.map (Submonoid.powers f) K.mkQ)",
@@ -18981,7 +18985,7 @@
     {
      "name": "Module.isGreatest_isNowhereDense_support_localized'",
      "kind": "theorem",
-     "line": 861,
+     "line": 862,
      "private": false,
      "doc": "Let `R` be a Noetherian ring, `M` a finite `R`-module, and let `K ⊆ M` be the largest\n`R`-submodule whose support is nowhere dense in `Supp(M)`, as produced by\n`Module.exists_isGreatest_isNowhereDense_support`. Let `Rₚ` be the localization of `R` at a\nsubmonoid `p` and `g : M →ₗ[R] Mₚ` the localization of `M` at `p`. Then the localized submodule\n`Kₚ ⊆ Mₚ` is the largest `Rₚ`-submodule of `Mₚ` whose support is nowhere dense in `Supp(Mₚ)`.\nSince `(M ⧸ K)ₚ = Mₚ ⧸ Kₚ`, this says that removing the embedded associated primes commutes\nwith localization: `(M')ₚ = (Mₚ)'`.",
      "statement": "public theorem isGreatest_isNowhereDense_support_localized' (p : Submonoid R)\n    [IsLocalization p Rₚ] (g : M →ₗ[R] Mₚ) [IsLocalizedModule p g] {K : Submodule R M}\n    (hK : IsGreatest {K : Submodule R M |\n        IsNowhereDense (Subtype.val ⁻¹' support R ↥K : Set ↥(support R M))} K) :\n    IsGreatest {L : Submodule Rₚ Mₚ |\n        IsNowhereDense (Subtype.val ⁻¹' support Rₚ ↥L : Set ↥(support Rₚ Mₚ))}\n      (K.localized' Rₚ p g)",
@@ -19001,7 +19005,7 @@
     {
      "name": "hasNoEmbeddedAssociatedPrimes_quotient_annihilator",
      "kind": "theorem",
-     "line": 1028,
+     "line": 1029,
      "private": false,
      "doc": "**Theorem (Stacks Tag 02M8).** Let `R` be a Noetherian commutative ring and\n`M` a finite `R`-module having no embedded associated primes. Let `I` be the\nannihilator of `M`. Then `R ⧸ I`, viewed as a module over itself, has no embedded\nassociated primes (i.e. the ring `R ⧸ I` has no embedded primes, in the sense of\n`HasNoEmbeddedAssociatedPrimes`).",
      "statement": "theorem hasNoEmbeddedAssociatedPrimes_quotient_annihilator\n    (R M : Type*) [CommRing R] [IsNoetherianRing R]\n    [AddCommGroup M] [Module R M] [Module.Finite R M]\n    (hM : HasNoEmbeddedAssociatedPrimes R M) :\n    HasNoEmbeddedAssociatedPrimes (R ⧸ Module.annihilator R M) (R ⧸ Module.annihilator R M)",
@@ -19254,7 +19258,7 @@
     {
      "name": "Stacks.OrderOfVanishing.dist_map_eq_ord_det",
      "kind": "alias",
-     "line": 1308,
+     "line": 1297,
      "private": false,
      "doc": "**Stacks 02MI.** Let `R` be a Noetherian local domain of dimension `1` with\nfraction field `K`, let `V` be a finite dimensional `K`-vector space, and let\n`φ : V → V` be a `K`-linear isomorphism. Then for any lattice `M ⊆ V`,\n`d(M, φ(M)) = ord_R(det φ)`.",
      "statement": "alias dist_map_eq_ord_det",
@@ -19274,7 +19278,7 @@
     {
      "name": "finite_maximalSpectrum_and_ordInt_norm_eq_finsum_inertiaDeg_mul_ordInt",
      "kind": "theorem",
-     "line": 968,
+     "line": 966,
      "private": false,
      "doc": "**The order of vanishing of a norm** (Stacks 02MJ). Let `A` be a Noetherian local domain of\ndimension one, and let `A ⊆ B` be a finite extension of domains, with fraction fields `K ⊆ L`.\nThen `B` is semi-local, with maximal ideals `𝔪₁, …, 𝔪ₙ`, and for every `y ∈ L^*` (whose norm is\nnonzero, `L/K` being finite)\n\n`ord_A(Nm_{L/K}(y)) = ∑ᵢ [κ(𝔪ᵢ) : κ(𝔪_A)] · ord_{B_{𝔪ᵢ}}(y)`.\n\nOnly the source's hypotheses are assumed. Everything the right-hand side needs is constructed\nin the statement from them: `B` is Noetherian, being finite over `A`; each `B_{𝔪ᵢ}` is a\nNoetherian local domain of dimension at most one; and `B_{𝔪ᵢ}` sits inside `L` as the\nlocalisation of `B` at the larger submonoid `B ∖ {0}`, so that `L` is its fraction field and\n`B → B_{𝔪ᵢ} → L` is `B → L`.",
      "statement": "theorem finite_maximalSpectrum_and_ordInt_norm_eq_finsum_inertiaDeg_mul_ordInt\n    (A B : Type*) [CommRing A] [CommRing B] [IsDomain A] [IsDomain B]\n    [IsNoetherianRing A] [IsLocalRing A] [Ring.KrullDimLE 1 A]\n    [Algebra A B] [Module.Finite A B] (hAB : Function.Injective (algebraMap A B))\n    (K L : Type*) [Field K] [Field L]\n    [Algebra A K] [IsFractionRing A K] [Algebra B L] [IsFractionRing B L]\n    [Algebra K L] [Algebra A L] [IsScalarTower A K L] [IsScalarTower A B L] :\n    Finite (MaximalSpectrum B) ∧\n      ∀ (y : L) (hy : y ≠ 0),\n        haveI : Module.Finite K L := finiteDimensional_fractionRing_of_finite A B K L hAB\n        ordInt A (Algebra.norm K y) (Algebra.norm_ne_zero_iff.mpr hy) =\n          ∑ᶠ v : MaximalSpectrum B, (v.asIdeal.inertiaDeg A : ℤ) *\n            letI : Algebra (Localization.AtPrime v.asIdeal) L :=\n              IsLocalization.localizationAlgebraOfSubmonoidLe _ _ v.asIdeal.primeCompl\n                (nonZeroDivisors B) v.asIdeal.primeCompl_le_nonZeroDivisors\n            haveI : IsScalarTower B (Localization.AtPrime v.asIdeal) L :=\n              IsLocalization.localization_isScalarTower_of_submonoid_le _ _\n                v.asIdeal.primeCompl (nonZeroDivisors B) v.asIdeal.primeCompl_le_nonZeroDivisors\n            haveI : IsFractionRing (Localization.AtPrime v.asIdeal) L :=\n              IsFractionRing.isFractionRing_of_isDomain_of_isLocalization v.asIdeal.primeCompl _ _\n            haveI : IsNoetherianRing B := IsNoetherianRing.of_finite A B\n            haveI := Ring.krullDimLE_one_localization_atPrime_of_finite A B v.asIdeal\n            ordInt (Localization.AtPrime v.asIdeal) y hy",
@@ -19314,7 +19318,7 @@
     {
      "name": "Ring.finite_maximalSpectrum_and_sum_inertiaDeg_mul_ord_le_and_eq_iff_finite",
      "kind": "theorem",
-     "line": 920,
+     "line": 918,
      "private": false,
      "doc": "**The degree inequality for orders of vanishing.** Let `A ⊆ B` be an extension of domains\nwith `A` local Noetherian of dimension at most `1`, `B` of finite type over `A`, and the induced\nextension `L/K` of fraction fields finite. Then `B` is semi-local, and for every nonzero `x` in\nthe maximal ideal of `A` the sum over the maximal ideals `𝔪` of `B` of\n`[κ(𝔪) : κ(𝔪_A)] · ord_{B_𝔪}(x)` is at most `[L : K] · ord_A(x)`, with equality if and only if\n`A → B` is finite.",
      "statement": "public theorem Ring.finite_maximalSpectrum_and_sum_inertiaDeg_mul_ord_le_and_eq_iff_finite\n    {A B : Type*} [CommRing A] [IsDomain A] [IsLocalRing A] [IsNoetherianRing A]\n    [Ring.KrullDimLE 1 A] [CommRing B] [IsDomain B] [Algebra A B] [FaithfulSMul A B]\n    [Algebra.FiniteType A B] {K L : Type*} [Field K] [Field L] [Algebra A K] [IsFractionRing A K]\n    [Algebra B L] [IsFractionRing B L] [Algebra A L] [Algebra K L] [IsScalarTower A B L]\n    [IsScalarTower A K L] [Module.Finite K L] :\n    Finite (MaximalSpectrum B) ∧\n      ∀ x ∈ IsLocalRing.maximalIdeal A, x ≠ 0 →\n        (∑ᶠ m : MaximalSpectrum B, (m.asIdeal.inertiaDeg A : ℕ∞) *\n              Ring.ord (Localization.AtPrime m.asIdeal)\n                (algebraMap B (Localization.AtPrime m.asIdeal) (algebraMap A B x))\n            ≤ (Module.finrank K L : ℕ∞) * Ring.ord A x) ∧\n          ((∑ᶠ m : MaximalSpectrum B, (m.asIdeal.inertiaDeg A : ℕ∞) *\n                Ring.ord (Localization.AtPrime m.asIdeal)\n                  (algebraMap B (Localization.AtPrime m.asIdeal) (algebraMap A B x))\n              = (Module.finrank K L : ℕ∞) * Ring.ord A x) ↔ Module.Finite A B)",
@@ -24916,7 +24920,7 @@
     {
      "name": "AlgebraicGeometry.moduleSymbol_steinberg_prepare",
      "kind": "theorem",
-     "line": 985,
+     "line": 984,
      "private": false,
      "doc": "**Stacks Project, Tag 02Q8.** Let `A` be a Noetherian local ring, let `a b : A`, and let `M`\nbe a finite `A`-module of support dimension one on which each of `a`, `b` and `b - a` acts\ninjectively. Then\n\n`d_M(a, b - a) * d_M(b, b) = d_M(b, b - a) * d_M(a, b)`\n\nin the units of the residue field of `A`.",
      "statement": "theorem moduleSymbol_steinberg_prepare\n    {A : Type u} {M : Type v} [CommRing A] [IsNoetherianRing A]\n    [IsLocalRing A] [AddCommGroup M] [Module A M] [Module.Finite A M]\n    (a b : A) (ha : IsSMulRegular M a) (hb : IsSMulRegular M b)\n    (hba : IsSMulRegular M (b - a))\n    (hdim : Module.supportDim A M = 1) :\n    moduleSymbol a (b - a) ha hba hdim * moduleSymbol b b hb hb hdim =\n      moduleSymbol b (b - a) hb hba hdim * moduleSymbol a b ha hb hdim",
@@ -25725,7 +25729,7 @@
     {
      "name": "Stacks.Chow.properPushforward_comp",
      "kind": "theorem",
-     "line": 268,
+     "line": 269,
      "private": false,
      "doc": "**Stacks 02R5.** Proper pushforward of `k`-cycles is functorial: pushing forward along\n`f : X ⟶ Y` and then along `g : Y ⟶ Z` is pushing forward along the composite.",
      "statement": "theorem properPushforward_comp (C : ChowSituation.{u}) {X Y Z : Scheme.{u}} (sX : X ⟶ C.S)\n    [LocallyOfFiniteType sX] (sY : Y ⟶ C.S) [LocallyOfFiniteType sY] (sZ : Z ⟶ C.S)\n    [LocallyOfFiniteType sZ] (f : X ⟶ Y) [IsProper f] (g : Y ⟶ Z) [IsProper g]\n    (hf : f ≫ sY = sX) (hg : g ≫ sZ = sY) (k : ℤ) :\n    properPushforward C sY sZ g hg k ∘ properPushforward C sX sY f hf k =\n      properPushforward C sX sZ (f ≫ g) (by rw [Category.assoc, hg, hf]) k",
@@ -25974,7 +25978,7 @@
     {
      "name": "Stacks.Chow.cycleGroupRestrict_surjective",
      "kind": "theorem",
-     "line": 267,
+     "line": 266,
      "private": false,
      "doc": "Restriction of cycles along an open immersion is surjective.",
      "statement": "theorem cycleGroupRestrict_surjective (C : ChowSituation.{u}) {X U : Scheme.{u}}\n    (sX : X ⟶ C.S) [LocallyOfFiniteType sX] (sU : U ⟶ C.S) [LocallyOfFiniteType sU]\n    (j : U ⟶ X) [IsOpenImmersion j] (hj : j ≫ sX = sU) (k : ℤ) :\n    Function.Surjective (cycleGroupRestrict C sX sU j hj k)",
@@ -25988,7 +25992,7 @@
     {
      "name": "Stacks.Chow.cycleGroupRestrict_eq_zero_iff",
      "kind": "theorem",
-     "line": 318,
+     "line": 317,
      "private": false,
      "doc": "A cycle restricts to zero on the open complement exactly when it is the proper pushforward of\na cycle on the closed complement.",
      "statement": "theorem cycleGroupRestrict_eq_zero_iff (C : ChowSituation.{u}) {X Y U : Scheme.{u}}\n    (sX : X ⟶ C.S) [LocallyOfFiniteType sX] (sY : Y ⟶ C.S) [LocallyOfFiniteType sY]\n    (sU : U ⟶ C.S) [LocallyOfFiniteType sU] (i : Y ⟶ X) [IsClosedImmersion i]\n    (hi : i ≫ sX = sY) (j : U ⟶ X) [IsOpenImmersion j] (hj : j ≫ sX = sU)\n    (hcomplement : Set.range i.base = (Set.range j.base)ᶜ) (k : ℤ) (c : CycleGroup C sX k) :\n    cycleGroupRestrict C sX sU j hj k c = 0 ↔\n      ∃ d : CycleGroup C sY k, properPushforward C sY sX i hi k d = c",
@@ -27762,7 +27766,7 @@
     {
      "name": "Stacks.ChernCap42.firstChernClassCapOfInvertible_fundamentalCycle",
      "kind": "theorem",
-     "line": 405,
+     "line": 410,
      "private": false,
      "doc": "Let `X` be an integral scheme locally of finite type over the base of chapter 42, of\ndelta-dimension `n`, let `L` be an invertible `𝒪_X`-module and let `s` be a nonzero global section\nof `L`. Then the first Chern class of `L` capped with the fundamental cycle `[X]` of `X`, in\ndegree `n - 1 + 1`, is the class of the cycle of the zero scheme of `s`:\n`c₁(L) ∩ [X] = [Z(s)]_{n-1}` in `CH_{n-1}(X)`.",
      "statement": "theorem firstChernClassCapOfInvertible_fundamentalCycle (C : ChowSituation.{u}) (p : X ⟶ C.S)\n    [LocallyOfFiniteType p] [IsIntegral X] (n : ℤ)\n    (hn : schemeDeltaDimension C p = (n : EInt)) (L : X.Modules)\n    [AlgebraicGeometry.SheafOfModules.IsInvertible X.sheaf.obj X.ringCatSheaf.property L]\n    (s : Γ(L, ⊤)) (hs : s ≠ 0) :\n    firstChernClassCapOfInvertible C p (n - 1) L\n        (cycleAssociatedToClosedSubscheme C p (𝟙 X) (n - 1 + 1)) =\n      QuotientAddGroup.mk (cycleAssociatedToClosedSubscheme C p\n        (Stacks.Divisors.zeroScheme X L s).subschemeι (n - 1))",
@@ -30239,7 +30243,7 @@
     {
      "name": "AlgebraicGeometry.locallyOfFiniteType_of_unramified",
      "kind": "instance",
-     "line": 99,
+     "line": 100,
      "private": false,
      "doc": "An unramified morphism of schemes is locally of finite type.",
      "statement": "public instance locallyOfFiniteType_of_unramified (f : X ⟶ S) [Unramified f] :\n    LocallyOfFiniteType f",
@@ -30253,7 +30257,7 @@
     {
      "name": "AlgebraicGeometry.quasiFiniteAt_of_unramifiedAt",
      "kind": "theorem",
-     "line": 126,
+     "line": 127,
      "private": false,
      "doc": "**Stacks Project, Tag 02V5, the pointwise claim.** A morphism of schemes unramified at `x` is\nquasi-finite at `x`. No hypothesis beyond unramifiedness at the point: the affine chart witnessing\nit carries an unramified, hence finite-type, map of sections, which is finite type at the point\nand makes the stalk map both essentially of finite type and formally unramified, and such an\nalgebra is quasi-finite.",
      "statement": "public theorem quasiFiniteAt_of_unramifiedAt (f : X ⟶ S) {x : X} (h : UnramifiedAt f x) :\n    quasiFiniteAt f x",
@@ -30267,7 +30271,7 @@
     {
      "name": "AlgebraicGeometry.locallyQuasiFinite_of_unramified",
      "kind": "instance",
-     "line": 159,
+     "line": 160,
      "private": false,
      "doc": "The fibers of an unramified morphism are locally discrete.",
      "statement": "public instance locallyQuasiFinite_of_unramified (f : X ⟶ S) [Unramified f] :\n    LocallyQuasiFinite f",
@@ -32062,7 +32066,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/Properties.lean",
-      "line": 260
+      "line": 261
      }
     },
     {
@@ -32502,7 +32506,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/Properties.lean",
-      "line": 251
+      "line": 252
      }
     },
     {
@@ -33344,7 +33348,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/Properties.lean",
-      "line": 235
+      "line": 236
      }
     },
     {
@@ -33357,7 +33361,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/Properties.lean",
-      "line": 243
+      "line": 244
      }
     },
     {
@@ -35407,7 +35411,7 @@
     {
      "name": "CategoryTheory.Limits.CategoricalPullback.isEquivalence_diagComparison",
      "kind": "theorem",
-     "line": 234,
+     "line": 233,
      "private": false,
      "doc": "**Stacks 02XF.** The comparison functor `(𝒞 ×_𝒮 𝒞) ×_{𝒞 × 𝒞} 𝒞 ⥤ 𝒞 ×_{𝒮 × 𝒮} 𝒮` is an\nequivalence of categories. (The source asserts an isomorphism of categories; that is corrected to\nan equivalence per the Stacks comments #5394 and #5627, since the functor is in general not\nbijective on objects.)",
      "statement": "theorem isEquivalence_diagComparison : (diagComparison G₁ G₂).IsEquivalence",
@@ -36124,7 +36128,7 @@
     {
      "name": "CategoryTheory.Functor.isSplitFibered_iff_exists_isSplitCleavage",
      "kind": "theorem",
-     "line": 848,
+     "line": 845,
      "private": false,
      "doc": "**Stacks 02XX**, with the source's condition on a choice of pullbacks replaced by\n`CategoryTheory.Functor.ChoiceOfPullbacks.IsSplitCleavage`: a fibred category is split\n(Stacks 02XW) if and only if some choice of pullbacks (Stacks 02XN) has its two canonical\ncomparisons of Stacks 02XN equal to identities, i.e. has *chosen cartesian lifts* strictly\ncompatible with identities and composition.\n\nThe source states the condition on the pullback *functors*, as `(f ∘ g)^* = g^* ∘ f^*`, and that\nbiconditional is false: see the module docstring, and the two counterexamples\n`CategoryTheory.SplittingCounterexample.compatibleWithComp_not_isSplitting` and\n`CategoryTheory.SplitCleavageCounterexample.isSplitting_not_isSplitFibered` in\n`StacksFrontier/CategoryTheory/FiberedCategory/SplittingCounterexample.lean`.",
      "statement": "theorem Functor.isSplitFibered_iff_exists_isSplitCleavage {p : 𝒳 ⥤ 𝒮} :\n    p.IsSplitFibered ↔ ∃ c : p.ChoiceOfPullbacks, c.IsSplitCleavage",
@@ -36144,7 +36148,7 @@
     {
      "name": "CategoryTheory.Functor.exists_isFibredEquivalenceOver_presheafOfGroupoids",
      "kind": "theorem",
-     "line": 964,
+     "line": 963,
      "private": false,
      "doc": "**Stacks 02XY.**\nEvery category fibred in groupoids `p : 𝒳 ⥤ 𝒞` is equivalent, in the 2-category of fibred\ncategories over `𝒞`, to the category `𝒮_F` (Stacks 0049,\n`CategoryTheory.presheafOfGroupoids`) attached to a contravariant functor\n`F : 𝒞 ⥤ Groupoids`; in other words, every category fibred in groupoids is equivalent to a split\none.",
      "statement": "theorem exists_isFibredEquivalenceOver_presheafOfGroupoids (p : 𝒳 ⥤ 𝒞)\n    (hp : p.IsFiberedInGroupoids) :\n    ∃ (F : 𝒞ᵒᵖ ⥤ Grpd.{v₂, max u₁ u₂ v₁}) (Φ : 𝒳 ⥤ (presheafOfGroupoids F).obj),\n      IsFibredEquivalenceOver p (presheafOfGroupoids F).p Φ",
@@ -36258,7 +36262,7 @@
     {
      "name": "StacksRepresentableCFG.representable_iff",
      "kind": "theorem",
-     "line": 844,
+     "line": 843,
      "private": false,
      "doc": "**Stacks 02Y3** (part 1). A category fibred in groupoids `p : S ⥤ C` is representable\nif and only if `S` is fibred in setoids and its presheaf of isomorphism classes\n`\\overline{S}` is representable.",
      "statement": "theorem representable_iff (p : 𝒮 ⥤ 𝒞) :\n    IsRepresentable p ↔ (p.IsFiberedInSetoids ∧ IsoClassRepresentable p)",
@@ -37835,7 +37839,7 @@
     {
      "name": "AlgebraicGeometry.AffineLineTranslation.not_hasMonomorphicFieldRepresentative_genericQuotientPoint",
      "kind": "theorem",
-     "line": 631,
+     "line": 632,
      "private": false,
      "doc": "**Stacks 02Z7, part 3.** The generic point of the quotient `X = 𝔸¹_k/ℤ` has *no*\nmonomorphic field-valued representative: no monomorphism `Spec L ⟶ X` from the spectrum of a\nfield presents it.\n\nIf `p` were one, with field `L`, then `p` would lift to the line over an extension `M` of `L`\nof finite type, hence algebraic, and the coordinate `z` of that lift would agree, up to an\ninteger translation, with the indeterminate: so `z` is transcendental over `k`, and `L(z)` has\ntwo embeddings into a single field differing by one on `z`. Monomorphy of `p` forces those two\nembeddings to agree on `L`, which makes the minimal polynomial of `z` over `L` invariant under\ntranslating the variable by one. In characteristic zero no nonconstant polynomial is.",
      "statement": "theorem not_hasMonomorphicFieldRepresentative_genericQuotientPoint (k : Type u) [Field k]\n    [CharZero k] (B : BigFppfSite.{u}) (hS : B.Contains (Spec (.of k)))\n    (hG : B.Contains (Spec (.of (RatFunc k))))\n    [HasSheafify (BigFppfOver.topology B (Spec (.of k)) hS) (Type u)] :\n    ¬ Space.HasMonomorphicFieldRepresentative B (Spec (.of k)) hS\n      (translationQuotient k B hS (contains_affineLine k B hS))\n      ((genericQuotientPoint k B hS hG).class B (Spec (.of k)) hS\n        (translationQuotient k B hS (contains_affineLine k B hS)))",
@@ -37849,7 +37853,7 @@
     {
      "name": "AlgebraicGeometry.AffineLineTranslation.not_exists_mono_factorisation_genericQuotientPoint",
      "kind": "theorem",
-     "line": 725,
+     "line": 726,
      "private": false,
      "doc": "The generic point `γ : Spec k(x) ⟶ X = 𝔸¹_k/ℤ` factors through no monomorphism from the\nspectrum of a field: there is no field-valued point `p` of `X` whose presenting morphism\n`Spec L ⟶ X` is a monomorphism and through which `γ` factors.",
      "statement": "theorem not_exists_mono_factorisation_genericQuotientPoint (k : Type u) [Field k] [CharZero k]\n    (B : BigFppfSite.{u}) (hS : B.Contains (Spec (.of k)))\n    (hG : B.Contains (Spec (.of (RatFunc k))))\n    [HasSheafify (BigFppfOver.topology B (Spec (.of k)) hS) (Type u)] :\n    ¬ ∃ (p : Space.FieldValuedPoint B (Spec (.of k)) hS\n          (translationQuotient k B hS (contains_affineLine k B hS)))\n        (f : (genericQuotientPoint k B hS hG).siteObject B (Spec (.of k)) hS\n          (translationQuotient k B hS (contains_affineLine k B hS)) ⟶\n            p.siteObject B (Spec (.of k)) hS\n              (translationQuotient k B hS (contains_affineLine k B hS))),\n        Mono (Space.fieldMorphism B (Spec (.of k)) hS\n            (translationQuotient k B hS (contains_affineLine k B hS)) p) ∧\n          yoneda.map f ≫ Space.fieldMorphism B (Spec (.of k)) hS\n              (translationQuotient k B hS (contains_affineLine k B hS)) p =\n            Space.fieldMorphism B (Spec (.of k)) hS\n              (translationQuotient k B hS (contains_affineLine k B hS))\n              (genericQuotientPoint k B hS hG)",
@@ -38281,7 +38285,7 @@
     {
      "name": "CategoryTheory.strictMorPresheaf",
      "kind": "def",
-     "line": 1028,
+     "line": 1027,
      "private": false,
      "doc": "**The presheaf `Mor(x, y)` of a split fibred category**, Stacks 02ZA. For an honest functor\n`F : 𝒞ᵒᵖ ⥤ Cat` and objects `x`, `y` of `F(U)`, the presheaf on `𝒞/U` whose sections over\n`f : V ⟶ U` are the morphisms `F(f) x ⟶ F(f) y` of `F(V)`, and whose restriction maps are the\nfunctors `F(h)`. Because `F(h) ∘ F(f) = F(f ∘ h)` holds on the nose, the presheaf axioms are the\nfunctoriality of `F` and no comparison isomorphisms `α_{g, f}` are needed.",
      "statement": "def strictMorPresheaf (x y : F.obj (op U)) : (Over U)ᵒᵖ ⥤ Type v₃",
@@ -38366,7 +38370,7 @@
     {
      "name": "CategoryTheory.Functor.morPresheaf",
      "kind": "def",
-     "line": 150,
+     "line": 147,
      "private": false,
      "doc": "The presheaf `Mor(x, y)` on `𝒮/U` of a fibred category `p`: its sections over `f : V ⟶ U` are\nthe morphisms `f^* x ⟶ f^* y` of the fibre over `V`, and its restriction maps are\n`CategoryTheory.Functor.morRestrict`.",
      "statement": "noncomputable def morPresheaf (x y : p.Fiber U) : (Over U)ᵒᵖ ⥤ Type v₂",
@@ -38520,7 +38524,7 @@
     {
      "name": "CategoryTheory.Functor.isStack_iff_isEquivalence_toDescentData",
      "kind": "theorem",
-     "line": 382,
+     "line": 383,
      "private": false,
      "doc": "**Stacks 02ZF.** Let `p : 𝒳 ⥤ 𝒮` be a fibred category over a site `(𝒮, J)`. Then `p` is a stack\nif and only if, for every covering `𝒰 = {f i : U i ⟶ U}` of the site, the functor `𝒳_U ⥤ DD(𝒰)`\nsending an object of the fibre over `U` to its canonical descent datum relative to `𝒰` is an\nequivalence.",
      "statement": "theorem isStack_iff_isEquivalence_toDescentData (J : GrothendieckTopology 𝒮) :\n    p.IsStack J ↔ ∀ ⦃U : 𝒮⦄ (𝒰 : PreZeroHypercover.{max u₁ v₁} U), 𝒰.sieve₀ ∈ J U →\n      ((pullbackPseudofunctor p).toDescentData 𝒰.f).IsEquivalence",

@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "ea58435651f8d008abd1b5ec5e534e75a56957bb",
+ "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
  "tags": [
   {
    "tag": "0800",
@@ -315,7 +315,7 @@
     {
      "name": "Stacks.Blowup.isTerminal_blowUp",
      "kind": "theorem",
-     "line": 480,
+     "line": 481,
      "private": false,
      "doc": "**Stacks Project, Tag 0806. The universal property of blowing up.** The blowup of a scheme\n`X` in a quasi-coherent ideal sheaf `ℐ` is a final object of the category `C` of schemes over\n`X` on which the inverse image of the centre is an effective Cartier divisor.\n\nUnconditional. The five geometric inputs of\n`Stacks.Blowup.exists_nonempty_isTerminal`, which is the uniqueness half of the tag reduced to\nthem, are now all theorems:\n\n* separatedness of the blowup morphism is tag 01O2,\n  `Stacks.RelativeProj.Situation.isSeparated_relativeProjToBase`;\n* membership of the blowup in `C` is tag 02OS part (2),\n  `Stacks.Blowup.isEffectiveCartierDivisor_exceptionalIdeal`;\n* the blowup is an isomorphism over the complement of the centre by tag 02OS part (1),\n  `AlgebraicGeometry.isIso_blowUpToBase_restrict_compl_support`;\n* scheme-theoretic density of the complement of an effective Cartier divisor is tag 07ZU,\n  `Stacks.Divisors.isSchemeTheoreticallyDense_compl_of_isEffectiveCartierDivisor`, transported\n  along the open immersions of the gluing cover by\n  `AlgebraicGeometry.Scheme.Opens.isSchemeTheoreticallyDense_preimage_of_isOpenImmersion`;\n* the existence of the classifying morphism, which the source deduces from the universal\n  property of relative `Proj` (Constructions, Section 01NS), is\n  `Stacks.Blowup.exists_hom_blowUp_of_isEffectiveCartierDivisor`.\n\nThis supersedes `Stacks.Blowup.exists_nonempty_isTerminal_blowUp`, which is the same statement\nwith the last two of those as hypotheses.",
      "statement": "theorem isTerminal_blowUp {X : Scheme.{u}} (I : X.IdealSheafData) :\n    ∃ h : IsCartierOver I (Over.mk (AlgebraicGeometry.blowUpToBase I)),\n      Nonempty (IsTerminal\n        (⟨Over.mk (AlgebraicGeometry.blowUpToBase I), h⟩ : CartierOver I))",
@@ -1039,7 +1039,7 @@
     {
      "name": "AffineBlowup.fImage_mem_nonZeroDivisors",
      "kind": "theorem",
-     "line": 950,
+     "line": 961,
      "private": false,
      "doc": "If `a ∈ I` and `V(f) = V(I)`, then the image of `f` in `R' = R[I/a]` is a nonzerodivisor.",
      "statement": "theorem fImage_mem_nonZeroDivisors (ha : a ∈ I) (f : R)\n    (hf : PrimeSpectrum.zeroLocus ({f} : Set R) = PrimeSpectrum.zeroLocus (I : Set R)) :\n    fImage I a f ∈ nonZeroDivisors (Rprime I a)",
@@ -1053,7 +1053,7 @@
     {
      "name": "AffineBlowup.blowup_localization_f_iso_a",
      "kind": "theorem",
-     "line": 996,
+     "line": 1007,
      "private": false,
      "doc": "Assume `a ∈ I` and `V(f) = V(I)`. Let `R'f` be a localization of `R' = R[I/a]` away from\nthe image of `f`, and `R'a` a localization of `R'` away from the image of `a`. Then `R'f` is also\na localization of `R'` away from the image of `a`, and `R'f ≃ₐ[R] R'a`.",
      "statement": "theorem blowup_localization_f_iso_a (ha : a ∈ I) (f : R)\n    (hf : PrimeSpectrum.zeroLocus ({f} : Set R) = PrimeSpectrum.zeroLocus (I : Set R))\n    (R'f R'a : Type*) [CommRing R'f] [CommRing R'a]\n    [Algebra (Rprime I a) R'f] [Algebra (Rprime I a) R'a]\n    [Algebra R R'f] [Algebra R R'a]\n    [IsScalarTower R (Rprime I a) R'f] [IsScalarTower R (Rprime I a) R'a]\n    [IsLocalization.Away (fImage I a f) R'f]\n    [IsLocalization.Away (algebraMap R (Rprime I a) a) R'a] :\n    IsLocalization.Away (algebraMap R (Rprime I a) a) R'f ∧\n      Nonempty (R'f ≃ₐ[R] R'a)",
@@ -1067,7 +1067,7 @@
     {
      "name": "AffineBlowup.ringLocalization_a_iso_blowup_localization_a",
      "kind": "theorem",
-     "line": 1029,
+     "line": 1040,
      "private": false,
      "doc": "Let `R'a` be a localization of `R' = R[I/a]` away from the image of `a`, and `Ra'` a\nlocalization of `R` away from `a`. Then the canonical map `R_a → R'_a` induced by `R → R'` is\nbijective.",
      "statement": "theorem ringLocalization_a_iso_blowup_localization_a\n    (R'a Ra' : Type*) [CommRing R'a] [CommRing Ra']\n    [Algebra (Rprime I a) R'a] [Algebra R Ra'] [Algebra R R'a]\n    [IsScalarTower R (Rprime I a) R'a]\n    [IsLocalization.Away (algebraMap R (Rprime I a) a) R'a]\n    [IsLocalization.Away a Ra'] :\n    Function.Bijective\n      (IsLocalization.Away.map Ra' R'a (algebraMap R (Rprime I a)) a)",
@@ -1319,7 +1319,7 @@
     {
      "name": "map_fittingIdealZero_quotient_eq_mul_of_etale_away",
      "kind": "theorem",
-     "line": 263,
+     "line": 257,
      "private": false,
      "doc": "**Stacks Project, Tag 0812.** Let `C` be a finite locally free `A`-algebra and let `J` be\nan ideal of `C`. If `C` becomes étale over `A` after inverting `h`, then the extension of\nthe zeroth Fitting ideal of `C ⧸ J` is the product of the extension of `J` with another\nideal. This other ideal can be chosen finitely generated whenever `J` is finitely\ngenerated.",
      "statement": "theorem map_fittingIdealZero_quotient_eq_mul_of_etale_away\n    (A : Type u) (C : Type v) [CommRing A] [CommRing C] [Algebra A C]\n    [Module.Finite A C] [Module.Projective A C] (h : C)\n    (het : Algebra.Etale A (Localization.Away h)) (J : Ideal C) :\n    ∃ J' : Ideal (Localization.Away h),\n      (fittingIdeal (R := A) (M := C ⧸ J) 0).map (algebraMap A (Localization.Away h)) =\n          J.map (algebraMap C (Localization.Away h)) * J' ∧\n        (J.FG → J'.FG)",
@@ -1339,7 +1339,7 @@
     {
      "name": "exists_ideal_map_eq_mul_after_localization",
      "kind": "theorem",
-     "line": 403,
+     "line": 391,
      "private": false,
      "doc": "**Stacks Project, Tag 0813.** Let `A → B` be étale, let `a ∈ A`, and let `J` be a\nfinitely generated ideal of `B` with `V(J) ⊆ V(aB)`. At every prime `q` of `B`,\nafter localizing at some `g ∉ q`, the extension of a finitely generated ideal\n`I` of `A`, with `V(I) ⊆ V(a)`, is the product of the extension of `J` and a\nfinitely generated ideal.",
      "statement": "theorem exists_ideal_map_eq_mul_after_localization\n    (A : Type u) (B : Type v) [CommRing A] [CommRing B] [Algebra A B]\n    [Algebra.Etale A B] (a : A) (J : Ideal B) (hJ : J.FG)\n    (hV : algebraMap A B a ∈ J.radical) (q : Ideal B) [q.IsPrime] :\n    ∃ I : Ideal A, I.FG ∧ a ∈ I.radical ∧\n      ∃ g : B, g ∉ q ∧\n        ∃ J' : Ideal (Localization.Away g), J'.FG ∧\n          Ideal.map ((algebraMap B (Localization.Away g)).comp (algebraMap A B)) I =\n            Ideal.map (algebraMap B (Localization.Away g)) J * J'",
@@ -1889,7 +1889,7 @@
     {
      "name": "Stacks.IntegralClosure.SmoothPullback.bijective_toIntegralClosure_sections",
      "kind": "theorem",
-     "line": 183,
+     "line": 181,
      "private": false,
      "doc": "**Stacks Project, Tag 081K**, over a pair of affine opens. Let `g : Y ⟶ S` be a smooth\nmorphism, let `𝒜 = f_*𝒪_X` be a quasi-coherent sheaf of `𝒪_S`-algebras and let `𝒜'` be the\nintegral closure of `𝒪_S` in `𝒜`. Over an affine open `V ⊆ Y` lying over an affine open\n`U ⊆ S`, the canonical map from `𝒜'(U) ⊗_{Γ(S, U)} Γ(Y, V)` to the integral closure of `Γ(Y, V)`\nin `(g^*𝒜)(V) = Γ(X ×_S Y, q⁻¹V)` is bijective.",
      "statement": "public theorem bijective_toIntegralClosure_sections [QuasiCompact f] [QuasiSeparated f] [Smooth g]\n    {U : S.Opens} {V : Y.Opens} (hU : IsAffineOpen U) (hV : IsAffineOpen V)\n    (hVU : V ≤ g ⁻¹ᵁ U) :\n    letI := (f.app U).hom.toAlgebra\n    letI := (g.appLE U V hVU).hom.toAlgebra\n    letI := ((pullback.snd f g).app V).hom.toAlgebra\n    Function.Bijective\n      ((sectionsBaseChangeEquiv f g hU hV hVU).mapIntegralClosure.toAlgHom.comp\n        (TensorProduct.toIntegralClosure Γ(S, U) Γ(Y, V) Γ(X, f ⁻¹ᵁ U)))",
@@ -1912,7 +1912,7 @@
     {
      "name": "Stacks.IntegralClosure.SmoothPullback.range_integralClosureAlgebraι_app_pullback",
      "kind": "theorem",
-     "line": 211,
+     "line": 209,
      "private": false,
      "doc": "**Stacks Project, Tag 081K**, over a pair of affine opens and in terms of the integral-closure\nsubalgebra itself. For `g` smooth and `𝒜 = f_*𝒪_X` with `f` affine, the sections over `V` of the\nintegral closure of `𝒪_Y` in `g^*𝒜` are the image of `Γ(Y, V) ⊗_{Γ(S, U)} 𝒜'(U)`.",
      "statement": "public theorem range_integralClosureAlgebraι_app_pullback [IsAffineHom f] [Smooth g]\n    {U : S.Opens} {V : Y.Opens} (hU : IsAffineOpen U) (hV : IsAffineOpen V)\n    (hVU : V ≤ g ⁻¹ᵁ U) :\n    haveI := IsSeparated.of_isAffineHom f\n    haveI : IsAffineHom (pullback.snd f g) := MorphismProperty.IsStableUnderBaseChange.of_isPullback\n      (IsPullback.of_hasPullback f g) ‹IsAffineHom f›\n    letI := (f.app U).hom.toAlgebra\n    letI := (g.appLE U V hVU).hom.toAlgebra\n    letI := ((pullback.snd f g).app V).hom.toAlgebra\n    Set.range ((integralClosureAlgebraι\n        (pushforwardAlgebra (pullback.snd f g))).right.hom.app (op V)) =\n      Set.range ((sectionsBaseChangeEquiv f g hU hV hVU).toAlgHom.comp\n        (Algebra.TensorProduct.map (AlgHom.id Γ(Y, V) Γ(Y, V))\n          (integralClosure Γ(S, U) Γ(X, f ⁻¹ᵁ U)).val))",
@@ -9658,7 +9658,7 @@
     {
      "name": "StacksDraft.PseudoCoherence.baseChange_ext_bijective_of_pseudoCoherent",
      "kind": "theorem",
-     "line": 637,
+     "line": 635,
      "private": false,
      "doc": "**Stacks 087R.** The canonical Ext base-change map is bijective in degree zero for finitely\npresented modules, below the pseudo-coherence cutoff, and in every degree for finite modules\nover a Noetherian ring.\n\nThe maps `η` and `t` are characterized on original elements by `m ↦ 1 ⊗ m` and\n`n ⊗ s ↦ s ⊗ n`. The equation `c.comp β = a` and its uniqueness clause specify the canonical\ncomparison in every degree. The commuting square using `uliftExtLinearEquiv₀` transports `β`\nin degree zero to `homBaseChangeComparison` on the original modules.",
      "statement": "theorem baseChange_ext_bijective_of_pseudoCoherent\n    (R : Type uR) (S : Type uS) (M : Type uM) (N : Type uN)\n    [CommRing R] [CommRing S] [Algebra R S] [Module.Flat R S]\n    [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N]\n    [HasDerivedCategory (ModuleCat.{uM} R)] :\n    let RM := ModuleCat.of R (ULift.{max uR uS uM uN} M)\n    let RN := ModuleCat.of R (ULift.{max uR uS uM uN} N)\n    let L := ModuleCat.of R (ULift.{max uR uS uM uN} S)\n    let SM := ModuleCat.of S (ULift.{max uR uS uM uN} (S ⊗[R] M))\n    let SN := ModuleCat.of S (ULift.{max uR uS uM uN} (S ⊗[R] N))\n    let E := (ModuleCat.restrictScalars (algebraMap R S)).obj SN\n    ∃ (η : RM ⟶ (ModuleCat.restrictScalars (algebraMap R S)).obj SM)\n        (t : ModuleCat.of R (RN ⊗[R] L) ⟶ E),\n      (∀ m : M, η (ULift.up m) = ULift.up ((1 : S) ⊗ₜ[R] m)) ∧\n      (∀ (n : N) (s : S), t (ULift.up n ⊗ₜ[R] ULift.up s) =\n        ULift.up (s ⊗ₜ[R] n)) ∧\n      (∀ t' : ModuleCat.of R (RN ⊗[R] L) ⟶ E,\n        (∀ (n : N) (s : S), t' (ULift.up n ⊗ₜ[R] ULift.up s) =\n          ULift.up (s ⊗ₜ[R] n)) → t' = t) ∧\n      ∀ i : ℕ,\n        let c : Ext SM SN i →+ Ext RM E i :=\n          ((Ext.mk₀ η).precomp E (zero_add i)).comp\n            ((ModuleCat.restrictScalars (algebraMap R S)).mapExtAddHom SM SN i)\n        let a : (Ext RM RN i) ⊗[R] S →+ Ext RM E i :=\n          (((Ext.mk₀ t).postcomp RM (add_zero i)).comp\n            (canonicalExtTensorComparison R RM RN L i).toAddMonoidHom).comp\n              (TensorProduct.map (LinearMap.id : Ext RM RN i →ₗ[R] Ext RM RN i)\n                (ULift.moduleEquiv.symm.toLinearMap : S →ₗ[R] L)).toAddMonoidHom\n        ∃ β : (Ext RM RN i) ⊗[R] S →+ Ext SM SN i,\n          c.comp β = a ∧\n          (∀ γ : (Ext RM RN i) ⊗[R] S →+ Ext SM SN i,\n            c.comp γ = a → γ = β) ∧\n          (∀ (e : Ext RM RN i) (s r : S),\n            β (e ⊗ₜ[R] (r * s)) = r • β (e ⊗ₜ[R] s)) ∧\n          (∀ h : i = 0, ∀ x : (Ext RM RN 0) ⊗[R] S,\n            uliftExtLinearEquiv₀.{uS, max uS uM, max uS uN, uR} S (S ⊗[R] M) (S ⊗[R] N)\n                ((h ▸ β) x) =\n              homBaseChangeComparison R S M N\n                (TensorProduct.congr (uliftExtLinearEquiv₀.{uR, uM, uN, uS} R M N)\n                  (LinearEquiv.refl R S) x)) ∧\n          (i = 0 → Module.FinitePresentation R M → Function.Bijective β) ∧\n          (∀ d : ℕ, IsModulePseudoCoherentFrom (R := R) M (-(d : ℤ)) →\n            i < d → Function.Bijective β) ∧\n          (IsNoetherianRing R → Module.Finite R M → Function.Bijective β)",
@@ -10720,7 +10720,7 @@
     {
      "name": "AlgebraicGeometry.Space.exists_isImmersion_affineSpaceOver",
      "kind": "theorem",
-     "line": 1020,
+     "line": 1017,
      "private": false,
      "doc": "**Stacks 088L.**  Let `f : U ⟶ X` be a morphism of algebraic spaces over `S` with `U` an\naffine scheme, `f` locally of finite type and `X` locally separated.  Then `U` admits an\nimmersion into affine `n`-space over `X`, over `X`.\n\nThe hypothesis `hcard` bounds the ring of sections of `U` by the cofinality of the site's\ncutoff; it is not part of Stacks 088L, but is the condition under which the directed limit\nused in the proof is an algebraic space in this development, inherited from Stacks 07SF and\nStacks 0828.  See `exists_isImmersion_affineSpaceOver_of_isRegular` for the form in which it\ndisappears, and the implementation notes of this file for why it cannot be removed outright.\n\nQuasi-separatedness of `X`, which Stacks 088L also assumes, is not needed: this development's\nStacks 0828, part (2) does not assume it of the stages.",
      "statement": "theorem exists_isImmersion_affineSpaceOver (B : BigFppfSite.{u}) (S : Scheme.{u})\n    (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u})) (U : BigFppfOver B S hS)\n    (X : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (f : yoneda.obj U ⟶ X)\n    (hU : IsAffine ((BigFppfOver.toScheme B S hS).obj U))\n    (hX : IsAlgebraicSpace B S hS X)\n    (hft : IsLocallyOfFiniteType B S hS f)\n    (hls : IsAbsolutelyLocallySeparated B S hS hZ X)\n    (hcard : #Γ((BigFppfOver.toScheme B S hS).obj U, ⊤) < B.cutoff.ord.cof) :\n    ∃ (n : ℕ) (j : yoneda.obj U ⟶ affineSpaceOver B S hS X n),\n      j ≫ prod.fst = f ∧ IsImmersion B S hS j",
@@ -10734,7 +10734,7 @@
     {
      "name": "AlgebraicGeometry.Space.exists_isImmersion_affineSpaceOver_of_isRegular",
      "kind": "theorem",
-     "line": 1069,
+     "line": 1066,
      "private": false,
      "doc": "**Stacks 088L** over a big fppf site whose size cutoff is a regular cardinal: an affine\nscheme locally of finite type over a locally separated algebraic space admits an immersion\ninto affine `n`-space over that space.\n\nRegularity of the cutoff discharges the cardinality side condition of\n`exists_isImmersion_affineSpaceOver` for every `U`: the sections of an affine object of the\nsite are bounded by its size, which is below the cutoff, which is its own cofinality.",
      "statement": "theorem exists_isImmersion_affineSpaceOver_of_isRegular (B : BigFppfSite.{u}) (S : Scheme.{u})\n    (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u})) (hreg : B.cutoff.IsRegular)\n    (U : BigFppfOver B S hS) (X : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (f : yoneda.obj U ⟶ X)\n    (hU : IsAffine ((BigFppfOver.toScheme B S hS).obj U))\n    (hX : IsAlgebraicSpace B S hS X)\n    (hft : IsLocallyOfFiniteType B S hS f)\n    (hls : IsAbsolutelyLocallySeparated B S hS hZ X) :\n    ∃ (n : ℕ) (j : yoneda.obj U ⟶ affineSpaceOver B S hS X n),\n      j ≫ prod.fst = f ∧ IsImmersion B S hS j",
@@ -10748,7 +10748,7 @@
     {
      "name": "AlgebraicGeometry.Space.exists_isImmersion_affineSpaceOver_of_isAbsolutelyQuasiSeparated",
      "kind": "theorem",
-     "line": 1125,
+     "line": 1122,
      "private": false,
      "doc": "**Stacks 088L.**  Let `f : U ⟶ X` be a morphism of algebraic spaces over `S` with `U` an\naffine scheme, `f` locally of finite type, and `X` quasi-separated and locally separated.\nThen there is an immersion `U ⟶ 𝔸ⁿ_X` over `X`.\n\nWriting `U = Spec A` with `A` the filtered union of its finite type `ℤ`-subalgebras `Aᵢ`, the\ngraph `U ⟶ X ⨯ U` is an immersion because `X` is locally separated (Stacks 03KO), and\n`X ⨯ U` is the directed limit of the stages `X ⨯ Spec Aᵢ`, which have affine transition\nmorphisms and are quasi-separated because `X` is.  Stacks 0828, part (2), which places no bound\non the index set, then makes `U ⟶ X ⨯ Spec Aᵢ` an immersion for some `i`, and `Spec Aᵢ` is a\nclosed subscheme of affine space over `ℤ`.",
      "statement": "theorem exists_isImmersion_affineSpaceOver_of_isAbsolutelyQuasiSeparated (B : BigFppfSite.{u})\n    (S : Scheme.{u}) (hS : B.Contains S) (U : BigFppfOver B S hS)\n    (X : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (f : yoneda.obj U ⟶ X)\n    (hU : IsAffine ((BigFppfOver.toScheme B S hS).obj U))\n    (hX : IsAlgebraicSpace B S hS X)\n    (hft : IsLocallyOfFiniteType B S hS f)\n    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X)\n    (hls : IsAbsolutelyLocallySeparated B S hS B.contains_terminal X) :\n    ∃ (n : ℕ) (j : yoneda.obj U ⟶ affineSpaceOver B S hS X n),\n      j ≫ prod.fst = f ∧ IsImmersion B S hS j",
@@ -14353,7 +14353,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Topology/Sheaves/Cohomology/StrictlyPerfect/FiniteFreeSummands.lean",
-      "line": 298
+      "line": 297
      }
     }
    ]
@@ -14364,7 +14364,7 @@
     {
      "name": "StrictlyPerfect.isStrictlyPerfect_mappingCone",
      "kind": "theorem",
-     "line": 311,
+     "line": 310,
      "private": false,
      "doc": "The cone on a morphism of strictly perfect complexes is strictly perfect.\n\nThe cone `C(f)` is `CochainComplex.mappingCone f`, whose `n`-th term is `L^n ⊕ K^{n+1}`. The\nhypothesis `HasHomotopyCofiber f` is the (automatically satisfied, since the category has\nbinary biproducts) condition ensuring the mapping cone exists.",
      "statement": "theorem isStrictlyPerfect_mappingCone {K L : CochainComplex (OXMod.{u, w} X) ℤ}\n    (f : K ⟶ L) [HomologicalComplex.HasHomotopyCofiber f]\n    (hK : IsStrictlyPerfect K) (hL : IsStrictlyPerfect L) :\n    IsStrictlyPerfect (CochainComplex.mappingCone f)",
@@ -15565,7 +15565,7 @@
     {
      "name": "Koszul.alternatingCechComplexIso",
      "kind": "def",
-     "line": 897,
+     "line": 898,
      "private": false,
      "doc": "**Stacks Project, Tag 08D0.** The canonical identification between the colimit of the\ncontragredient Koszul complexes and the alternating Čech complex of `M^~`.",
      "statement": "noncomputable def alternatingCechComplexIso {r : ℕ} (f : Fin r → A) (M : ModuleCat.{v} A) :\n    colimit (koszulHomDiagram f M) ≅ moduleAlternatingCechComplex f M",
@@ -15584,7 +15584,7 @@
     {
      "name": "Koszul.alternatingCechComplexIso_naturality",
      "kind": "theorem",
-     "line": 911,
+     "line": 912,
      "private": false,
      "doc": "**Stacks Project, Tag 08D0.** The identification is natural in the module.",
      "statement": "theorem alternatingCechComplexIso_naturality {r : ℕ} (f : Fin r → A)\n    (M N : ModuleCat.{v} A) (g : M ⟶ N) :\n    (alternatingCechComplexIso f M).hom ≫ moduleAlternatingCechMap f g =\n      koszulHomColimitMap f g ≫ (alternatingCechComplexIso f N).hom",
@@ -15598,7 +15598,7 @@
     {
      "name": "Koszul.alternatingCechComplexIso_ι_apply",
      "kind": "theorem",
-     "line": 927,
+     "line": 928,
      "private": false,
      "doc": "**Stacks Project, Tag 08D0.** On the stage-`e` linear form `t` the identification takes the\nvalue `(-1)^p t([i₀, …, iₚ]) / ∏ⱼ f(iⱼ)^(e+1)` at the tuple `i`.",
      "statement": "theorem alternatingCechComplexIso_ι_apply {r : ℕ} (f : Fin r → A) (M : ModuleCat.{v} A)\n    (e p : ℕ) (t : (koszulIdealComplexPower f e).X p →ₗ[A] M) (i : Fin (p + 1) → Fin r) :\n    (((colimit.ι (koszulHomDiagram f M) e ≫\n        (alternatingCechComplexIso f M).hom).f p) t).val i =\n      koszulCechFraction f M e p t i",
@@ -16255,7 +16255,7 @@
     {
      "name": "Stacks.Cohomology.PushforwardRestriction.isIso_derivedOpenPushforward_restrictionUnit_app_of_supported",
      "kind": "theorem",
-     "line": 1067,
+     "line": 1061,
      "private": false,
      "doc": "**Stacks Project, Tag 08DF, part (1).** Let `j : U → X` be the inclusion of an open\nsubspace of a ringed space and `T ⊆ U` a closed subset of `X`. If every cohomology sheaf of\n`E ∈ D(O_X)` is supported on `T`, then the canonical map `E ⟶ Rj_*(E|_U)` is an\nisomorphism.",
      "statement": "theorem isIso_derivedOpenPushforward_restrictionUnit_app_of_supported\n    {X : TopCat.{u}} (O : Sheaf (Opens.grothendieckTopology X) RingCat.{u})\n    (U : Opens X) (T : Set X) (hT : IsClosed T) (hTU : T ⊆ U)\n    [HasDerivedCategory (SheafOfModules.{u} O)]\n    [HasDerivedCategory (SheafOfModules.{u} (resRing U O))]\n    (E : DerivedCategory (SheafOfModules.{u} O))\n    (hE : CohomologySupportedOn O T E) :\n    IsIso ((derivedPushforwardRestrictionUnit O U (derivedOpenPushforward O U)\n      (derivedOpenPushforwardUnit O U)).app E)",
@@ -16269,7 +16269,7 @@
     {
      "name": "Stacks.Cohomology.PushforwardRestriction.isIso_extensionByZeroToDerivedOpenPushforward_app_of_supported",
      "kind": "theorem",
-     "line": 1084,
+     "line": 1078,
      "private": false,
      "doc": "**Stacks Project, Tag 08DF, part (2).** Let `j : U → X` be the inclusion of an open\nsubspace of a ringed space and `T ⊆ U` a closed subset of `X`. If every cohomology sheaf of\n`F ∈ D(O_U)` is supported on `T`, then the canonical map `j_! F ⟶ Rj_* F` is an\nisomorphism.",
      "statement": "theorem isIso_extensionByZeroToDerivedOpenPushforward_app_of_supported\n    {X : TopCat.{u}} (O : Sheaf (Opens.grothendieckTopology X) RingCat.{u})\n    (U : Opens X) (T : Set X) (hT : IsClosed T) (hTU : T ⊆ U)\n    [HasDerivedCategory (SheafOfModules.{u} O)]\n    [HasDerivedCategory (SheafOfModules.{u} (resRing U O))]\n    (F : DerivedCategory (SheafOfModules.{u} (resRing U O)))\n    (hF : CohomologySupportedOn (resRing U O)\n      ((fun x : Usp U ↦ x.val) ⁻¹' T) F) :\n    IsIso ((extensionByZeroToDerivedPushforward O U (derivedOpenPushforward O U)\n      (derivedOpenPushforwardUnit O U)).app F)",
@@ -16546,7 +16546,7 @@
     {
      "name": "Stacks.Cohomology.ClosedSupportPerfect.isPerfect_derivedPushforward_of_closedSupport",
      "kind": "theorem",
-     "line": 633,
+     "line": 640,
      "private": false,
      "doc": "**Stacks 08DP.** The derived pushforward of a perfect object on an open subspace is perfect\nif its cohomology is supported on a subset closed in the ambient space.",
      "statement": "theorem isPerfect_derivedPushforward_of_closedSupport\n    (X : RingedSpace.{u, u}) (U : Opens X) (T : Set (X.restrict U.isOpenEmbedding).carrier)\n    (hT : IsClosed ((X.ofRestrict U.isOpenEmbedding).hom.base '' T))\n    (Rj : DerivedCategory (SheafOfModules.{u} (structureSheafRing\n      (X.restrict U.isOpenEmbedding))) ⥤\n      DerivedCategory (SheafOfModules.{u} (structureSheafRing X)))\n    (αj : (modulePushforward (X.ofRestrict U.isOpenEmbedding)).mapHomotopyCategory\n        (ComplexShape.up ℤ) ⋙ DerivedCategory.Qh ⟶ DerivedCategory.Qh ⋙ Rj)\n    [hRj : Rj.IsRightDerivedFunctor αj\n      (HomotopyCategory.quasiIso _ (ComplexShape.up ℤ))]\n    (E : DerivedCategory (SheafOfModules.{u} (structureSheafRing\n      (X.restrict U.isOpenEmbedding))))\n    (hE : RingedSpace.IsPerfect (X := X.restrict U.isOpenEmbedding) E)\n    (hET : CohomologySupportedOn\n      (structureSheafRing (X.restrict U.isOpenEmbedding)) T E) :\n    RingedSpace.IsPerfect (X := X) (Rj.obj E)",
@@ -17324,7 +17324,7 @@
     {
      "name": "AdicKoszul.exists_koszulPower_lift",
      "kind": "theorem",
-     "line": 577,
+     "line": 578,
      "private": false,
      "doc": "A degree-zero class of a quasi-coherent complex on `Spec A`, supported on the\nclosed complement of a union of `r` basic opens in the indicated range, comes\nfrom a Koszul complex on powers of the defining equations.",
      "statement": "public theorem exists_koszulPower_lift {A : Type u} [CommRing A] {r : ℕ}\n    (f : Fin r → A) (E : DerivedCategory (ModuleCat.{u} A))\n    (hE : ∀ i : Fin r, ∀ n : ℤ, -(r : ℤ) + 1 ≤ n → n ≤ 0 →\n      ∀ x : (DerivedCategory.homologyFunctor (ModuleCat.{u} A) n).obj E,\n        ∃ k : ℕ, f i ^ k • x = 0)\n    (s : DerivedCategory.Q.obj\n      (((CochainComplex.singleFunctors (ModuleCat.{u} A)).functor 0).obj\n        (ModuleCat.of A A)) ⟶ E) :\n    ∃ e : ℕ, ∃ t : (AdicKoszul.canonicalKoszulPowerSystem f).obj ⟨e⟩ ⟶ E,\n      s = DerivedCategory.Q.map (AdicKoszul.koszulPowerUnit f e) ≫ t",
@@ -18561,7 +18561,7 @@
     {
      "name": "AlgebraicGeometry.Space.exists_isZero_homology_derivedModulePushforward_baseChange",
      "kind": "theorem",
-     "line": 491,
+     "line": 492,
      "private": false,
      "doc": "**Stacks 08FA, part (3).**  Let `f : X ⟶ Y` be a quasi-compact and quasi-separated morphism\nof algebraic spaces over `S`, with `Y` quasi-compact.  There is an integer `N` such that for every\nmorphism of algebraic spaces `Y' ⟶ Y`, with base change `f' : X' ⟶ Y'` of `f`, and every `E` in\n`D_QCoh(𝒪_{X'})` with `H^m(E) = 0` for `m > 0`, we have `H^m(Rf'_*E) = 0` for `m ≥ N`.",
      "statement": "theorem exists_isZero_homology_derivedModulePushforward_baseChange {X Y : AlgebraicSpaces B S hS}\n    (f : X ⟶ Y) (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)\n    (hY : IsQuasiCompactSpace B S hS Y.obj) :\n    ∃ N : ℤ, ∀ (Y' X' : AlgebraicSpaces B S hS) (g : Y' ⟶ Y) (g' : X' ⟶ X) (f' : X' ⟶ Y'),\n      IsPullback g' f' f g →\n      ∀ E : DerivedCategory (Modules.{u, u} B S hS X'.obj X'.property), QcohDerived B S hS X' E →\n        (∀ m : ℤ, 0 < m → IsZero ((DerivedCategory.homologyFunctor _ m).obj E)) →\n        ∀ m : ℤ, N ≤ m → IsZero ((DerivedCategory.homologyFunctor _ m).obj\n          ((derivedModulePushforward B S hS f').obj E))",
@@ -18575,7 +18575,7 @@
     {
      "name": "AlgebraicGeometry.Space.exists_isZero_homology_derivedModulePushforward",
      "kind": "theorem",
-     "line": 520,
+     "line": 521,
      "private": false,
      "doc": "**Stacks 08FA, part (2).**  Let `f : X ⟶ Y` be a quasi-compact and quasi-separated morphism\nof algebraic spaces over `S`, with `Y` quasi-compact.  There is an integer `N` such that for every\n`E` in `D_QCoh(𝒪_X)` with `H^m(E) = 0` for `m > 0`, we have `H^m(Rf_*E) = 0` for `m ≥ N`.",
      "statement": "theorem exists_isZero_homology_derivedModulePushforward {X Y : AlgebraicSpaces B S hS}\n    (f : X ⟶ Y) (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)\n    (hY : IsQuasiCompactSpace B S hS Y.obj) :\n    ∃ N : ℤ, ∀ E : DerivedCategory (Modules.{u, u} B S hS X.obj\n        X.property), QcohDerived B S hS X E →\n      (∀ m : ℤ, 0 < m → IsZero ((DerivedCategory.homologyFunctor _ m).obj E)) →\n      ∀ m : ℤ, N ≤ m → IsZero ((DerivedCategory.homologyFunctor _ m).obj\n        ((derivedModulePushforward B S hS f).obj E))",
@@ -19161,7 +19161,7 @@
     {
      "name": "AlgebraicGeometry.RingedSite.isPseudoCoherentFrom_of_locally",
      "kind": "theorem",
-     "line": 442,
+     "line": 443,
      "private": false,
      "doc": "**Stacks 08FU, part (3).** Let `(C, O)` be a ringed site and let `E` be an object of\n`D(O)`. If every object `U` of `C` admits a covering `{V → U}` over each member of which the\nrestriction of `E` is `m`-pseudo-coherent, then `E` is `m`-pseudo-coherent.",
      "statement": "theorem isPseudoCoherentFrom_of_locally\n    (E : DerivedCategory (SheafOfModules.{0} (Stacks.SheafOfModules.Tensor.ringSheaf X.O))) (m : ℤ)\n    (h : ∀ U : X.C, ∃ S : Presieve U, Sieve.generate S ∈ X.J U ∧\n      ∀ ⦃V : X.C⦄ (f : V ⟶ U), S f →\n        (X.over V).IsPseudoCoherentFrom\n          ((SheafOfModules.overFunctor.{0}\n            (Stacks.SheafOfModules.Tensor.ringSheaf X.O) V).mapDerivedCategory.obj E) m) :\n    X.IsPseudoCoherentFrom E m",
@@ -22232,7 +22232,7 @@
     {
      "name": "CommAlgCat.ind_etale_of_comp",
      "kind": "theorem",
-     "line": 1345,
+     "line": 1344,
      "private": false,
      "doc": "**A filtered colimit of étale algebras over a filtered colimit of étale algebras.** Let\n`A → B → C` be ring maps. If `B` and `C` are filtered colimits of étale `A`-algebras, then `C` is\na filtered colimit of étale `B`-algebras.",
      "statement": "theorem ind_etale_of_comp {A B C : Type u} [CommRing A] [CommRing B] [CommRing C]\n    [Algebra A B] [Algebra B C] [Algebra A C] [IsScalarTower A B C]\n    (hB : (CommAlgCat.etale.{u} A).ind.{u} (CommAlgCat.of A B))\n    (hC : (CommAlgCat.etale.{u} A).ind.{u} (CommAlgCat.of A C)) :\n    (CommAlgCat.etale.{u} B).ind.{u} (CommAlgCat.of B C)",
@@ -25285,7 +25285,7 @@
     {
      "name": "Algebra.Generators.naiveCotangentComplex_localizationAway",
      "kind": "theorem",
-     "line": 1012,
+     "line": 1014,
      "private": false,
      "doc": "**Stacks 08JZ, the formation of the naive cotangent complex commutes with localization at an\nelement.** Let `A → B` be a ring map, let `g ∈ B`, let `B_g` be a localization of `B` away from\n`g`, let `α : P = A[x_i, i ∈ ι] → B` be a presentation with kernel `I` and let `f ∈ P` be an\nelement mapped to `g` by `α`. Then `β = (localizationAway T g).comp P : P[x] → B_g` is a\npresentation of `B_g` over `A` extending `α` and sending `x` to `1/g`, and\n\n* its kernel `J` is generated by `I` and `f x - 1`;\n* (1) `J/J² = (I/I²)_g ⊕ B_g (f x - 1)`: there is an isomorphism `J/J² ≅ (I/I²) ⊗_B B_g ⊕ B_g`\n  restricting to the canonical map on the first summand and sending `(0, 1)` to the class of\n  `f x - 1`;\n* (2) `Ω_{P[x]/A} ⊗ B_g = Ω_{P/A} ⊗ B_g ⊕ B_g dx`: there is an isomorphism\n  `Ω_{P[x]/A} ⊗ B_g ≅ (Ω_{P/A} ⊗_P B) ⊗_B B_g ⊕ B_g` restricting to the canonical map on the first\n  summand and sending `(0, 1)` to `dx`;\n* (3) `NL(β) ≅ NL(α) ⊗_B B_g ⊕ (B_g --g--> B_g)`: isomorphisms in both degrees which intertwine\n  the differential of `NL(β)` with the direct sum of the base changed differential of `NL(α)` and\n  multiplication by `g` on `B_g`, and restrict to the canonical maps on the first summands;\n* hence, for any presentations `P'` of `B` and `Q` of `B_g` over `A` (for example the canonical\n  ones, whose complexes are `NL_{B/A}` and `NL_{B_g/A}`) and any morphism `φ` of presentations,\n  the induced map `NL(P') ⊗_B B_g → NL(Q)` is a homotopy equivalence: a chain map with a chain\n  homotopy inverse `(ψ₁, ψ₀)` and homotopies `s`, `t`.",
      "statement": "public theorem naiveCotangentComplex_localizationAway\n    (g : S) [IsLocalization.Away g T] {ι : Type*} (P : Generators R S ι) (f : P.Ring)\n    (hf : algebraMap P.Ring S f = g) :\n    (∀ i, ((localizationAway T g).comp P).val (Sum.inr i) = algebraMap S T (P.val i)) ∧\n      ((localizationAway T g).comp P).val (Sum.inl ()) = IsLocalization.Away.invSelf g ∧\n      ((localizationAway T g).comp P).ker =\n        Ideal.map ((localizationAway T g).toComp P).toAlgHom P.ker ⊔\n          Ideal.span {rename Sum.inr f * X (Sum.inl ()) - 1} ∧\n      (∃ e : ((localizationAway T g).comp P).toExtension.Cotangent ≃ₗ[T]\n          T ⊗[S] P.toExtension.Cotangent × T,\n        e.symm.toLinearMap ∘ₗ LinearMap.inl T _ _ =\n            (Extension.Cotangent.map\n              ((localizationAway T g).toComp P).toExtensionHom).liftBaseChange T ∧\n          ∃ h : rename Sum.inr f * X (Sum.inl ()) - 1 ∈ ((localizationAway T g).comp P).ker,\n            e.symm (0, 1) = Extension.Cotangent.mk ⟨_, h⟩) ∧\n      (∃ e : ((localizationAway T g).comp P).toExtension.CotangentSpace ≃ₗ[T]\n          T ⊗[S] P.toExtension.CotangentSpace × T,\n        e.symm.toLinearMap ∘ₗ LinearMap.inl T _ _ =\n            (Extension.CotangentSpace.map\n              ((localizationAway T g).toComp P).toExtensionHom).liftBaseChange T ∧\n          e.symm (0, 1) = ((1 : T) ⊗ₜ[((localizationAway T g).comp P).Ring]\n            KaehlerDifferential.D R ((localizationAway T g).comp P).Ring (X (Sum.inl ())) :)) ∧\n      (∃ (e₁ : ((localizationAway T g).comp P).toExtension.Cotangent ≃ₗ[T]\n          T ⊗[S] P.toExtension.Cotangent × T)\n        (e₀ : ((localizationAway T g).comp P).toExtension.CotangentSpace ≃ₗ[T]\n          T ⊗[S] P.toExtension.CotangentSpace × T),\n        e₀.toLinearMap ∘ₗ ((localizationAway T g).comp P).toExtension.cotangentComplex =\n            (P.toExtension.cotangentComplex.baseChange T).prodMap\n              (algebraMap S T g • LinearMap.id) ∘ₗ e₁.toLinearMap ∧\n          e₁.symm.toLinearMap ∘ₗ LinearMap.inl T _ _ =\n            (Extension.Cotangent.map\n              ((localizationAway T g).toComp P).toExtensionHom).liftBaseChange T ∧\n          e₀.symm.toLinearMap ∘ₗ LinearMap.inl T _ _ =\n            (Extension.CotangentSpace.map\n              ((localizationAway T g).toComp P).toExtensionHom).liftBaseChange T) ∧\n      ∀ {ι' κ : Type*} (P' : Generators R S ι') (Q : Generators R T κ)\n        (φ : P'.toExtension.Hom Q.toExtension),\n        Q.toExtension.cotangentComplex ∘ₗ (Extension.Cotangent.map φ).liftBaseChange T =\n            (Extension.CotangentSpace.map φ).liftBaseChange T ∘ₗ\n              P'.toExtension.cotangentComplex.baseChange T ∧\n          ∃ (ψ₁ : Q.toExtension.Cotangent →ₗ[T] T ⊗[S] P'.toExtension.Cotangent)\n            (ψ₀ : Q.toExtension.CotangentSpace →ₗ[T] T ⊗[S] P'.toExtension.CotangentSpace)\n            (s : T ⊗[S] P'.toExtension.CotangentSpace →ₗ[T] T ⊗[S] P'.toExtension.Cotangent)\n            (t : Q.toExtension.CotangentSpace →ₗ[T] Q.toExtension.Cotangent),\n            P'.toExtension.cotangentComplex.baseChange T ∘ₗ ψ₁ =\n                ψ₀ ∘ₗ Q.toExtension.cotangentComplex ∧\n              LinearMap.id - ψ₁ ∘ₗ (Extension.Cotangent.map φ).liftBaseChange T =\n                s ∘ₗ P'.toExtension.cotangentComplex.baseChange T ∧\n              LinearMap.id - ψ₀ ∘ₗ (Extension.CotangentSpace.map φ).liftBaseChange T =\n                P'.toExtension.cotangentComplex.baseChange T ∘ₗ s ∧\n              LinearMap.id - (Extension.Cotangent.map φ).liftBaseChange T ∘ₗ ψ₁ =\n                t ∘ₗ Q.toExtension.cotangentComplex ∧\n              LinearMap.id - (Extension.CotangentSpace.map φ).liftBaseChange T ∘ₗ ψ₀ =\n                Q.toExtension.cotangentComplex ∘ₗ t",
@@ -25928,7 +25928,7 @@
     {
      "name": "MilnorPatching.ringHom_properties_pullback_iff_and_flatAlgebra_equivalence",
      "kind": "theorem",
-     "line": 1450,
+     "line": 1448,
      "private": false,
      "doc": "**Stacks Project, Tag 08KQ.** Properties of an algebra obtained by gluing algebras over a\nfibre product are detected on its two base changes. Every flat algebra over the fibre product\nis canonically reconstructed from those base changes, and base change induces an equivalence\nwith the category of compatible systems of flat algebras.",
      "statement": "public theorem ringHom_properties_pullback_iff_and_flatAlgebra_equivalence\n    {A A' B : Type u} {D : Type v} {C' : Type w} {C : Type x}\n    [CommRing A] [CommRing A'] [CommRing B] [CommRing D] [CommRing C'] [CommRing C]\n    (toBase : B →+* A) (surjection : A' →+* A) (I : Ideal A')\n    (base : RingFibreProduct.Situation toBase surjection I)\n    (BtoD : B →+* D) (A'toC' : A' →+* C') (AtoC : A →+* C)\n    (DtoC : D →+* C) (C'toC : C' →+* C)\n    (hD : ringPushout BtoD toBase DtoC AtoC)\n    (hC' : ringPushout A'toC' surjection C'toC AtoC) :\n    let toB : base.fibreProduct →+* B := base.pullbackCone.fst.hom\n    let toA' : base.fibreProduct →+* A' := base.pullbackCone.snd.hom\n    let toD' : base.fibreProduct →+* RingHom.pullback DtoC C'toC :=\n      RingHom.codRestrict ((BtoD.comp toB).prod (A'toC'.comp toA'))\n        (RingHom.pullback DtoC C'toC) (fun x ↦ by\n          change DtoC (BtoD (toB x)) = C'toC (A'toC' (toA' x))\n          have hd : DtoC.comp BtoD = AtoC.comp toBase := ringPushout_comm hD\n          have hc : C'toC.comp A'toC' = AtoC.comp surjection := ringPushout_comm hC'\n          calc\n            _ = AtoC (toBase (toB x)) := DFunLike.congr_fun hd (toB x)\n            _ = AtoC (surjection (toA' x)) := congrArg AtoC\n              (DFunLike.congr_fun\n                (congrArg CommRingCat.Hom.hom base.pullbackCone.condition) x)\n            _ = _ := (DFunLike.congr_fun hc (toA' x)).symm)\n    let flat := CommRingCat.flat\n    let BtoA := MorphismProperty.Under.pushout flat ⊤ (CommRingCat.ofHom toBase)\n    let A'toA := MorphismProperty.Under.pushout flat ⊤ (CommRingCat.ofHom surjection)\n    let B'toB := MorphismProperty.Under.pushout flat ⊤ (CommRingCat.ofHom toB)\n    let B'toA' := MorphismProperty.Under.pushout flat ⊤ (CommRingCat.ofHom toA')\n    (toD'.FiniteType ↔ BtoD.FiniteType ∧ A'toC'.FiniteType) ∧\n      (toD'.Flat ↔ BtoD.Flat ∧ A'toC'.Flat) ∧\n      (toD'.Flat ∧ toD'.FinitePresentation ↔\n        (BtoD.Flat ∧ BtoD.FinitePresentation) ∧\n          (A'toC'.Flat ∧ A'toC'.FinitePresentation)) ∧\n      (toD'.Smooth ↔ BtoD.Smooth ∧ A'toC'.Smooth) ∧\n      (toD'.Etale ↔ BtoD.Etale ∧ A'toC'.Etale) ∧\n      (∀ (E : Type u) [CommRing E] (f : base.fibreProduct →+* E), f.Flat →\n        let s : RelativeModuleFibreProductSituation (D' := E) base := ⟨f⟩\n        Function.Bijective s.toRelativePullback) ∧\n      ∃ q : (flat.Under ⊤ (CommRingCat.of base.fibreProduct)) ≌\n          CategoricalPullback BtoA A'toA,\n        Nonempty (q.functor ⋙ CategoricalPullback.π₁ BtoA A'toA ≅ B'toB) ∧\n          Nonempty (q.functor ⋙ CategoricalPullback.π₂ BtoA A'toA ≅ B'toA')",
@@ -25948,7 +25948,7 @@
     {
      "name": "MilnorPatching.relativeFlatFinitelyPresentedQuotientsEquivalence",
      "kind": "theorem",
-     "line": 332,
+     "line": 330,
      "private": false,
      "doc": "**Stacks Project, Tag 08KR.** If `B' → D'` is of finite presentation, the\nfinitely presented quotients of a `D'`-module which are flat over `B'` correspond to\npairs of finitely presented quotients after base change to `D` and `C'`, flat over `B`\nand `A'`, and agreeing as quotients after base change to `C`.\n\nThe forward correspondence is extension of scalars.  The inverse target module is the\nfibre product of the two quotient modules over their common quotient over `C`; the final\nformula records the prescribed quotient map from `L`.\n\nScalar extension and the compatible-pairs construction give the canonical equivalence of\nfinitely presented relatively flat quotient categories.",
      "statement": "public theorem relativeFlatFinitelyPresentedQuotientsEquivalence\n    (s : RelativeModuleFibreProductSituation (D' := D') base)\n    (hfp : s.toD'.FinitePresentation) (L : ModuleCat.{u} D') :\n    let E := (letI : Algebra base.fibreProduct D' := s.toD'.toAlgebra\n       letI : Algebra base.fibreProduct B := (toBase.pullbackFst surjection).toAlgebra\n       letI : Algebra base.fibreProduct A' := (toBase.pullbackSnd surjection).toAlgebra\n       letI : Algebra base.fibreProduct A := (toBase.comp (toBase.pullbackFst surjection)).toAlgebra\n       extensionOfScalarsToTensorProductPullback (D' := D')\n         ({ toBase with commutes' := fun _ => rfl } : B →ₐ[base.fibreProduct] A)\n         ({ surjection with commutes' := fun r => r.property.symm } : A' →ₐ[base.fibreProduct] A))\n    let source := (RelativeFlatFinitelyPresentedQuotient s L).FullSubcategory\n    let target := (CompatibleRelativeFlatFinitelyPresentedQuotient s L).FullSubcategory\n    ∃ e : source ≌ target,\n      Nonempty\n          ((RelativeFlatFinitelyPresentedQuotient s L).ι ⋙ Under.post E ≅\n            e.functor ⋙ (CompatibleRelativeFlatFinitelyPresentedQuotient s L).ι) ∧\n        ∀ q : target,\n          ∃ glueEquiv : (e.inverse.obj q).obj.right ≃\n              RelativeCompatiblePairs s q.obj.right,\n            ∀ l : L,\n              (glueEquiv ((e.inverse.obj q).obj.hom l)).val.1 =\n                  q.obj.hom.fst\n                    ((ModuleCat.extendRestrictScalarsAdj s.toD).unit.app L l) ∧\n                (glueEquiv ((e.inverse.obj q).obj.hom l)).val.2 =\n                  q.obj.hom.snd\n                    ((ModuleCat.extendRestrictScalarsAdj s.toC').unit.app L l)",
@@ -27793,7 +27793,7 @@
     {
      "name": "Stacks.Sheaves.PushforwardEssentialImage.essImage_pushforwardModules_iff_of_isClosedImmersion",
      "kind": "theorem",
-     "line": 408,
+     "line": 478,
      "private": false,
      "doc": "**Stacks 08M3, the essential-image statement.** Let `i : (Sh(C), O) → (Sh(D), O')` be a\nmorphism of ringed topoi whose underlying morphism of topoi is a closed immersion and whose\nstructure map `i^# : O' ⟶ i_*O` is locally surjective, and let `I ⊆ O'` be the sectionwise kernel\nof `i^#`. Then a sheaf of `O'`-modules is in the essential image of the direct image\n`i_* : Mod(O) ⥤ Mod(O')` exactly when `I` annihilates it.\n\nThe forward implication needs neither hypothesis on `i`\n(`smul_eq_zero_of_essImage_pushforwardModules`); the reverse one spends local surjectivity in\n`Stacks.SheafOfModules.ChangeOfRings.essImage_restrictScalars_of_smul_eq_zero` and the\nclosed-immersion hypothesis in `essSurj_pushforwardModuleFunctor`.",
      "statement": "theorem essImage_pushforwardModules_iff_of_isClosedImmersion\n    (hfc : MorphismOfTopoi.IsClosedImmersion f) {O' : Sheaf K RingCat.{w}}\n    (fSharp : O' ⟶ pushforwardRingSheaf f O) [Sheaf.IsLocallySurjective fSharp]\n    (G : SheafOfModules.{w} O') :\n    (pushforwardModules f O fSharp).essImage G ↔\n      ∀ (X : Dᵒᵖ) (a : O'.obj.obj X), a ∈ RingHom.ker (fSharp.hom.app X).hom →\n        ∀ m : G.val.obj X, a • m = 0",
@@ -29364,7 +29364,7 @@
     {
      "name": "SSet.trivialKanFibrations_comp",
      "kind": "theorem",
-     "line": 481,
+     "line": 479,
      "private": false,
      "doc": "**Stacks 08NP**.\nThe composition of two trivial Kan fibrations is a trivial Kan fibration.",
      "statement": "public theorem trivialKanFibrations_comp {X Y Z : SSet.{u}} (f : X ⟶ Y) (g : Y ⟶ Z)\n    (hf : trivialKanFibrations f) (hg : trivialKanFibrations g) :\n    trivialKanFibrations (f ≫ g)",
@@ -29384,7 +29384,7 @@
     {
      "name": "SSet.trivialKanFibrations_limit_π_zero",
      "kind": "theorem",
-     "line": 491,
+     "line": 489,
      "private": false,
      "doc": "**Stacks 08NQ**.\nLet `⋯ → U² → U¹ → U⁰` be a tower of simplicial sets, encoded as a functor `F : ℕᵒᵖ ⥤ SSet`, and\nlet `U = limₜ Uᵗ` be its levelwise inverse limit. If every transition map `Uᵗ⁺¹ ⟶ Uᵗ` is a trivial\nKan fibration, then the projection `π⁰ : U ⟶ U⁰` is a trivial Kan fibration.",
      "statement": "public theorem trivialKanFibrations_limit_π_zero (F : ℕᵒᵖ ⥤ SSet.{u})\n    (h : ∀ t : ℕ, trivialKanFibrations (F.map (homOfLE (Nat.le_succ t)).op)) :\n    trivialKanFibrations (limit.π F (Opposite.op 0))",
@@ -29424,7 +29424,7 @@
     {
      "name": "SSet.trivialKanFibrations_isHomotopyEquiv",
      "kind": "theorem",
-     "line": 691,
+     "line": 689,
      "private": false,
      "doc": "**Stacks 08NS**.\nA trivial Kan fibration `f : X ⟶ Y` of simplicial sets — one with the right lifting property\nagainst every boundary inclusion `∂Δ[n] ↪ Δ[n]` — is a homotopy equivalence: there is a\n`g : Y ⟶ X` with `f ≫ g` homotopic to `𝟙 X` and `g ≫ f` homotopic to `𝟙 Y`.",
      "statement": "theorem trivialKanFibrations_isHomotopyEquiv\n    {X Y : SSet.{u}} (f : X ⟶ Y) (hf : trivialKanFibrations f) :\n    ∃ g : Y ⟶ X,\n      Nonempty (Homotopy (f ≫ g) (𝟙 X)) ∧\n      Nonempty (Homotopy (g ≫ f) (𝟙 Y))",
@@ -29795,7 +29795,7 @@
     {
      "name": "Stacks.Sites.FibredCategory.localizedProjectionSection",
      "kind": "def",
-     "line": 529,
+     "line": 527,
      "private": false,
      "doc": "The canonical localized projection has a section whose inverse image is its direct image.",
      "statement": "public noncomputable def localizedProjectionSection : LocalizedProjectionSection s U",
@@ -30618,7 +30618,7 @@
     {
      "name": "Stacks.CategoryHomology.replacementChainMap_homologyMap",
      "kind": "theorem",
-     "line": 431,
+     "line": 430,
      "private": false,
      "doc": "**Stacks 08PH, the identification of the homology map.** Under the comparison of Stacks 08PG\nbetween the homology of a category and the homology of its simplicial replacement, the explicit\nchain map `K_•(F') ⟶ K_•(F)` induced by a functor `f : C' ⥤ C` and a morphism `t : F' ⟶ f⁻¹F`\ninduces the canonical map `Stacks.CategoryHomology.categoryHomologyMap`.\n\nThe coefficient half is the naturality of the 08PG comparison; the index half is\n`homologyMapAux_homologyMap`, which rests on the canonical map being a morphism of homological\nδ-functors.",
      "statement": "theorem replacementChainMap_homologyMap (f : C' ⥤ C)\n    {F : Cᵒᵖ ⥤ AddCommGrpCat.{max u u' v}} {F' : C'ᵒᵖ ⥤ AddCommGrpCat.{max u u' v}}\n    (t : F' ⟶ f.op ⋙ F) (n : ℕ) :\n    (categoryHomologyReplacementIso.{u', max u v} F' n).hom ≫\n        HomologicalComplex.homologyMap (replacementChainMap f t) n =\n      categoryHomologyMap f t n ≫ (categoryHomologyReplacementIso.{u, max u' v} F n).hom",
@@ -31871,7 +31871,7 @@
     {
      "name": "SSet.isStableUnderFilteredColimits_trivialKanFibrations",
      "kind": "instance",
-     "line": 382,
+     "line": 380,
      "private": false,
      "doc": "**A filtered colimit of trivial Kan fibrations is a trivial Kan fibration.** If `J` is a\nfiltered category and `f : X₁ ⟶ X₂` is a morphism of diagrams `J ⥤ SSet` whose components\n`f.app j` are all trivial Kan fibrations, that is, all have the right lifting property with\nrespect to every boundary inclusion `∂Δ[n].ι`, then so is the induced morphism\n`colim X₁ ⟶ colim X₂` between any colimits of `X₁` and of `X₂`.",
      "statement": "public instance isStableUnderFilteredColimits_trivialKanFibrations\n    [HasColimitsOfSize.{w, w'} (Type u)] :\n    MorphismProperty.IsStableUnderFilteredColimits.{w, w'} trivialKanFibrations.{u}",
@@ -38949,7 +38949,7 @@
     {
      "name": "Rlim.lim_hasRightDerivedFunctor",
      "kind": "theorem",
-     "line": 1968,
+     "line": 1967,
      "private": false,
      "doc": "**Stacks 08U4.** The inverse-limit functor on inverse systems of abelian groups has a\nright derived functor from `D(Ab(N))` to `D(Ab)`.",
      "statement": "public theorem lim_hasRightDerivedFunctor :\n    let F : Rlim.InvSystemAb ⥤ Ab.{0} := lim\n    ∃ (RF : DerivedCategory Rlim.InvSystemAb ⥤ DerivedCategory Ab.{0})\n      (α : F.mapHomotopyCategory (ComplexShape.up ℤ) ⋙ DerivedCategory.Qh ⟶\n        DerivedCategory.Qh ⋙ RF),\n      RF.IsRightDerivedFunctor α\n        (HomotopyCategory.quasiIso Rlim.InvSystemAb (ComplexShape.up ℤ))",
@@ -38969,7 +38969,7 @@
     {
      "name": "Rlim.derivedLimit_iso_rightDerivedLimit_and_homology_shortExact",
      "kind": "theorem",
-     "line": 493,
+     "line": 491,
      "private": false,
      "doc": "**Stacks 08U5.** Let `E` be an inverse system in `D(Ab)` and let `K` be a derived\nlimit of `E`.  The system has a lift to `D(Ab(N))`, and the value on every lift of a\nright-derived inverse-limit functor is isomorphic to `K`.  In particular this value is\nindependent, up to isomorphism, of the chosen lift.\n\nFor every `p`, the defining product triangle of `K` induces the canonical short exact sequence\n`0 ⟶ R¹ lim H^(p-1)(Eₙ) ⟶ H^p(K) ⟶ lim H^p(Eₙ) ⟶ 0`.  The two maps are\nspecified by the connecting morphism and the map from `K` to the product, respectively.",
      "statement": "public theorem derivedLimit_iso_rightDerivedLimit_and_homology_shortExact\n(E : Functor ℕᵒᵖ (DerivedCategory Ab.{0})) :\n    let F : Functor Rlim.InvSystemAb Ab.{0} := lim\n    ∃ (RF : Functor (DerivedCategory Rlim.InvSystemAb) (DerivedCategory Ab.{0}))\n      (α : F.mapHomotopyCategory (ComplexShape.up ℤ) ⋙ DerivedCategory.Qh ⟶\n        DerivedCategory.Qh ⋙ RF),\n      RF.IsRightDerivedFunctor α\n          (HomotopyCategory.quasiIso Rlim.InvSystemAb (ComplexShape.up ℤ)) ∧\n        (∃ K : DerivedCategory Ab.{0}, Pretriangulated.IsDerivedLimit E K) ∧\n        (∃ (M : DerivedCategory Stacks.InverseSystem.AbelianGroupDerivedLift.AbN)\n          (ψ : ∀ n, (Stacks.InverseSystem.AbelianGroupDerivedLift.evD n).obj M ≅ E.obj n),\n          ∀ ⦃a b : ℕᵒᵖ⦄ (f : a ⟶ b),\n            (Stacks.InverseSystem.AbelianGroupDerivedLift.evTrans f).app M ≫ (ψ b).hom = (ψ a).hom ≫\n              E.map f) ∧\n        ∀ (K : DerivedCategory Ab.{0}), Pretriangulated.IsDerivedLimit E K →\n        (∀ (M : DerivedCategory Stacks.InverseSystem.AbelianGroupDerivedLift.AbN)\n            (ψ : ∀ n, (Stacks.InverseSystem.AbelianGroupDerivedLift.evD n).obj M ≅ E.obj n),\n            (∀ ⦃a b : ℕᵒᵖ⦄ (f : a ⟶ b),\n              (Stacks.InverseSystem.AbelianGroupDerivedLift.evTrans f).app M ≫ (ψ b).hom = (ψ a).hom\n                ≫ E.map f) →\n            Nonempty (K ≅ RF.obj M)) ∧\n        let P := ∏ᶜ fun n : ℕ => E.obj (Opposite.op n)\n        let d : P ⟶ P := Pi.lift fun n : ℕ =>\n          Pi.π (fun n : ℕ => E.obj (Opposite.op n)) n -\n            Pi.π (fun n : ℕ => E.obj (Opposite.op n)) (n + 1) ≫\n              E.map (homOfLE (Nat.le_succ n)).op\n        ∃ (a : K ⟶ P) (b : P ⟶ K⟦(1 : ℤ)⟧),\n          Pretriangulated.Triangle.mk a d b ∈ distTriang (DerivedCategory Ab.{0}) ∧\n          ∀ p : ℤ,\n            let H : ℤ → Rlim.InvSystemAb := fun q =>\n              E ⋙ DerivedCategory.homologyFunctor Ab.{0} q\n            let HP : ℤ → Ab.{0} := fun q =>\n              (DerivedCategory.homologyFunctor Ab.{0} q).obj P\n            let PH : ℤ → Ab.{0} := fun q =>\n              ∏ᶜ fun n : ℕ => (H q).obj (Opposite.op n)\n            let δH : (q : ℤ) → (PH q ⟶ PH q) := fun q => Rlim.delta (H q)\n            let R1lim := Rlim.firstDerivedLimit (H (p - 1))\n            let HpK := (DerivedCategory.homologyFunctor Ab.{0} p).obj K\n            let limHp := lim.obj (H p)\n            let T := Pretriangulated.Triangle.mk a d b\n            let connecting : HP (p - 1) ⟶ HpK :=\n              (DerivedCategory.homologyFunctor Ab.{0} 0).homologySequenceδ\n                T (p - 1) p (by omega)\n            ∃ (ePrev : HP (p - 1) ≅ PH (p - 1)) (eCurr : HP p ≅ PH p),\n              (∀ n : ℕ, ePrev.hom ≫ Pi.π\n                  (fun n : ℕ => (H (p - 1)).obj (Opposite.op n)) n =\n                (DerivedCategory.homologyFunctor Ab.{0} (p - 1)).map\n                  (Pi.π (fun n : ℕ => E.obj (Opposite.op n)) n)) ∧\n              (∀ n : ℕ, eCurr.hom ≫ Pi.π\n                  (fun n : ℕ => (H p).obj (Opposite.op n)) n =\n                (DerivedCategory.homologyFunctor Ab.{0} p).map\n                  (Pi.π (fun n : ℕ => E.obj (Opposite.op n)) n)) ∧\n              (DerivedCategory.homologyFunctor Ab.{0} (p - 1)).map d ≫ ePrev.hom =\n                ePrev.hom ≫ δH (p - 1) ∧\n              (DerivedCategory.homologyFunctor Ab.{0} p).map d ≫ eCurr.hom =\n                eCurr.hom ≫ δH p ∧\n              ∃ (eLim : limHp ≅ kernel (δH p))\n                (hConnecting : δH (p - 1) ≫ ePrev.inv ≫ connecting = 0)\n                (hKernel : (DerivedCategory.homologyFunctor Ab.{0} p).map a ≫\n                  eCurr.hom ≫ δH p = 0),\n                (∀ n : ℕ, eLim.hom ≫ kernel.ι (δH p) ≫\n                    Pi.π (fun n : ℕ => (H p).obj (Opposite.op n)) n =\n                  limit.π (H p) (Opposite.op n)) ∧\n                let i : R1lim ⟶ HpK :=\n                  cokernel.desc (δH (p - 1)) (ePrev.inv ≫ connecting) hConnecting\n                let q : HpK ⟶ limHp :=\n                  kernel.lift (δH p)\n                    ((DerivedCategory.homologyFunctor Ab.{0} p).map a ≫ eCurr.hom)\n                    hKernel ≫ eLim.inv\n                ∃ w : i ≫ q = 0, (ShortComplex.mk i q w).ShortExact",
@@ -41377,7 +41377,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/RingTheory/Flat/UniversallyInjective.lean",
-      "line": 499
+      "line": 501
      }
     }
    ]
@@ -43037,10 +43037,10 @@
     {
      "name": "ext_finite_of_noetherian",
      "kind": "theorem",
-     "line": 315,
+     "line": 313,
      "private": false,
      "doc": "For a Noetherian ring `R` and finite `R`-modules `M`, `N`, each `Ext^i_R(M, N)` is a\nfinite `R`-module.",
-     "statement": "theorem ext_finite_of_noetherian (R : Type) [CommRing R] [IsNoetherianRing R]\n    (M N : ModuleCat.{0} R) [Module.Finite R M] [Module.Finite R N] (i : ℕ) :\n    Module.Finite R (((Ext R (ModuleCat R) i).obj (Opposite.op M)).obj N)",
+     "statement": "theorem ext_finite_of_noetherian (R : Type) [CommRing R] [IsNoetherianRing R]\n    (M N : ModuleCat.{0} R) [Module.Finite R M] [Module.Finite R N] (i : ℕ) :\n    Module.Finite R\n      (((Abelian.linearExtFunctor R (ModuleCat R) i).obj (Opposite.op M)).obj N)",
      "sorry": false,
      "ega": [
       {

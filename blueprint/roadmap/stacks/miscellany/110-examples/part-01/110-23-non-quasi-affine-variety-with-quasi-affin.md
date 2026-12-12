@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.23 Non-quasi-affine variety with quasi-affine normalization
 
-Section 110.23 of the Stacks Project, [Tag 0271](https://stacks.math.columbia.edu/tag/0271). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 110.23 of the Stacks Project, [Tag 0271](https://stacks.math.columbia.edu/tag/0271). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0272, a lemma
 
 [Tag 0272](https://stacks.math.columbia.edu/tag/0272) in the Stacks Project.
 
-**`Stacks.Examples.exists_isVariety_normalization_isQuasiAffine_not_isQuasiAffine`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Scheme/PinchedPlane/Variety.lean, line 430](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Examples/Scheme/PinchedPlane/Variety.lean#L430).
+**`Stacks.Examples.exists_isVariety_normalization_isQuasiAffine_not_isQuasiAffine`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Scheme/PinchedPlane/Variety.lean, line 430](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Scheme/PinchedPlane/Variety.lean#L430).
 
 > **Stacks Project, Tag 0272.** Over any field there is a variety whose normalization is
 > quasi-affine but which is itself not quasi-affine: the punctured plane with its two punctured
@@ -37,4 +37,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.23, Tag 0271](https://stacks.math.columbia.edu/tag/0271)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

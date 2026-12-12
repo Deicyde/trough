@@ -8,13 +8,13 @@ proof: formalized
 
 # 69.21 Ample invertible sheaves and cohomology
 
-Section 69.21 of the Stacks Project, [Tag 0GF9](https://stacks.math.columbia.edu/tag/0GF9). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 69.21 of the Stacks Project, [Tag 0GF9](https://stacks.math.columbia.edu/tag/0GF9). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0GFA, a lemma
 
 [Tag 0GFA](https://stacks.math.columbia.edu/tag/0GFA) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.tfae_isAmple_of_isProper_toAffine`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleTwistVanishing.lean, line 312](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AmpleTwistVanishing.lean#L312).
+**`AlgebraicGeometry.Space.tfae_isAmple_of_isProper_toAffine`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleTwistVanishing.lean, line 312](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/AmpleTwistVanishing.lean#L312).
 
 > **Stacks 0GFA.**  Let `X` be an algebraic space proper over a Noetherian ring `R` — here an
 > affine object `V` of the site with `Γ(V, 𝒪_V) = R` Noetherian and a proper `f : X ⟶ h_V` — and let
@@ -64,7 +64,7 @@ theorem tfae_isAmple_of_isProper_toAffine
 
 [Tag 0GFB](https://stacks.math.columbia.edu/tag/0GFB) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isAmple_iff_exists_isAmple_modulePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleFiniteSurjective.lean, line 257](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AmpleFiniteSurjective.lean#L257).
+**`AlgebraicGeometry.Space.exists_isAmple_iff_exists_isAmple_modulePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleFiniteSurjective.lean, line 257](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/AmpleFiniteSurjective.lean#L257).
 
 > **Stacks 0GFB.**  Let `R` be a Noetherian ring, `X` an algebraic space proper over `R` — a
 > proper `pX : X ⟶ h_V` with `V` affine and `Γ(V, 𝒪_V) = R` — and `f : Y ⟶ X` a finite surjective
@@ -104,4 +104,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.21, Tag 0GF9](https://stacks.math.columbia.edu/tag/0GF9)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

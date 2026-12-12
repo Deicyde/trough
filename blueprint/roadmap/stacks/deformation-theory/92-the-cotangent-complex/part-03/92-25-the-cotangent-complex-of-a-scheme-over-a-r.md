@@ -8,13 +8,13 @@ proof: formalized
 
 # 92.25 The cotangent complex of a scheme over a ring
 
-Section 92.25 of the Stacks Project, [Tag 08V7](https://stacks.math.columbia.edu/tag/08V7). 5 tags here are carried by 8 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 92.25 of the Stacks Project, [Tag 08V7](https://stacks.math.columbia.edu/tag/08V7). 5 tags here are carried by 8 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 08V8, an equation
 
 [Tag 08V8](https://stacks.math.columbia.edu/tag/08V8) in the Stacks Project.
 
-**`AlgebraicGeometry.PolynomialChart`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/PolynomialChart.lean, line 50](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/PolynomialChart.lean#L50).
+**`AlgebraicGeometry.PolynomialChart`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/PolynomialChart.lean, line 50](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Cotangent/PolynomialChart.lean#L50).
 
 > A commutative diagram `U ⟶ A ⟶ Spec Λ`, `U ⟶ X ⟶ Spec Λ`, where `U` is an open subscheme of
 > `X` and `A` is an affine space over `Spec Λ`.
@@ -28,7 +28,7 @@ structure PolynomialChart (Λ : Type u) [CommRing Λ] (X : Scheme.{u})
 
 [Tag 08V9](https://stacks.math.columbia.edu/tag/08V9) in the Stacks Project.
 
-**`AlgebraicGeometry.PolynomialChart.openFunctor_isFibered`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/SheavesOfRings/PolynomialChartFibred.lean, line 101](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/SheavesOfRings/PolynomialChartFibred.lean#L101).
+**`AlgebraicGeometry.PolynomialChart.openFunctor_isFibered`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/SheavesOfRings/PolynomialChartFibred.lean, line 101](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Cotangent/SheavesOfRings/PolynomialChartFibred.lean#L101).
 
 > **Stacks 08V9.** Polynomial charts over `X` form a category fibred over the Zariski
 > category of `X`.
@@ -43,7 +43,7 @@ instance openFunctor_isFibered (Λ : Type u) [CommRing Λ] (X : Scheme.{u})
 
 [Tag 08VA](https://stacks.math.columbia.edu/tag/08VA) in the Stacks Project.
 
-**`AlgebraicGeometry.PolynomialChart.piSchemesDiagram`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/SheavesOfRings/PolynomialChartRingedTopoi.lean, line 694](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/SheavesOfRings/PolynomialChartRingedTopoi.lean#L694).
+**`AlgebraicGeometry.PolynomialChart.piSchemesDiagram`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/SheavesOfRings/PolynomialChartRingedTopoi.lean, line 694](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Cotangent/SheavesOfRings/PolynomialChartRingedTopoi.lean#L694).
 
 > **Stacks 08VA.** The diagram of ringed topoi of the polynomial charts of a scheme over a
 > ring, with all of its arrows pinned to the canonical ones.
@@ -56,7 +56,7 @@ def piSchemesDiagram : PiSchemesDiagram.{u, w} Λ X structureMap
 
 [Tag 08VB](https://stacks.math.columbia.edu/tag/08VB) in the Stacks Project.
 
-**`AlgebraicGeometry.PolynomialChart.standardResolutionChart_computes_derivedLowerShriek`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/StandardResolutionChartsLowerShriek.lean, line 94](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/StandardResolutionChartsLowerShriek.lean#L94).
+**`AlgebraicGeometry.PolynomialChart.standardResolutionChart_computes_derivedLowerShriek`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/StandardResolutionChartsLowerShriek.lean, line 94](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Cotangent/StandardResolutionChartsLowerShriek.lean#L94).
 
 > **Stacks 08VB.** Let `X` be a scheme over a ring `Λ`, and for an open `U ⊆ X` let `P_{•,U}` be
 > the standard resolution of `𝒪_X(U)` over `Λ` and `A_{•,U} = Spec(P_{•,U})`, the functorial
@@ -114,7 +114,7 @@ theorem standardResolutionChart_computes_derivedLowerShriek :
 
 [Tag 08T9](https://stacks.math.columbia.edu/tag/08T9) in the Stacks Project.
 
-**`AlgebraicGeometry.PolynomialChart.hasLeftDerivedFunctor_horizontalModuleInverseImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/ChartSiteHorizontalDerivedPullback.lean, line 270](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/ChartSiteHorizontalDerivedPullback.lean#L270). The attribute's comment: “the first link of the chain L\_\{X/Λ} = Lπ\_!(Li^*Ω\_\{𝒪/Λ̲}) = Lπ\_!(i^*Ω\_\{𝒪/Λ̲}) = Lπ\_!(Ω\_\{𝒪/Λ̲} ⊗\_𝒪 π⁻¹𝒪\_X): the existence of the total left derived functor Li^* of the module pullback along the horizontal arrow of the diagram of Tag 08VA, on the chart site itself”.
+**`AlgebraicGeometry.PolynomialChart.hasLeftDerivedFunctor_horizontalModuleInverseImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/ChartSiteHorizontalDerivedPullback.lean, line 270](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Cotangent/ChartSiteHorizontalDerivedPullback.lean#L270). The attribute's comment: “the first link of the chain L\_\{X/Λ} = Lπ\_!(Li^*Ω\_\{𝒪/Λ̲}) = Lπ\_!(i^*Ω\_\{𝒪/Λ̲}) = Lπ\_!(Ω\_\{𝒪/Λ̲} ⊗\_𝒪 π⁻¹𝒪\_X): the existence of the total left derived functor Li^* of the module pullback along the horizontal arrow of the diagram of Tag 08VA, on the chart site itself”.
 
 > **`Li^*` exists on the site of polynomial charts.** Degreewise `i^*` followed by
 > localization to the derived category has a total left derived functor with respect to the
@@ -134,7 +134,7 @@ theorem hasLeftDerivedFunctor_horizontalModuleInverseImage :
           (affineSheaf.{u, u + 1} Λ X structureMap))) (ComplexShape.up ℤ))
 ```
 
-**`AlgebraicGeometry.PolynomialChart.derivedLowerShriekInverseImageDifferentialsIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/SchemeCotangentChartSite.lean, line 265](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/SchemeCotangentChartSite.lean#L265). The attribute's comment: “second isomorphism Lπ\_!(Li^*Ω\_\{𝒪/Λ̲}) = Lπ\_!(i^*Ω\_\{𝒪/Λ̲}), induced by the canonical map Li^*Ω ⟶ i^*Ω, an isomorphism since Ω\_\{𝒪/Λ̲} is flat”.
+**`AlgebraicGeometry.PolynomialChart.derivedLowerShriekInverseImageDifferentialsIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/SchemeCotangentChartSite.lean, line 265](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Cotangent/SchemeCotangentChartSite.lean#L265). The attribute's comment: “second isomorphism Lπ\_!(Li^*Ω\_\{𝒪/Λ̲}) = Lπ\_!(i^*Ω\_\{𝒪/Λ̲}), induced by the canonical map Li^*Ω ⟶ i^*Ω, an isomorphism since Ω\_\{𝒪/Λ̲} is flat”.
 
 > **Stacks Project, Tag 08T9, the second isomorphism** `Lπ_!(Li^*Ω_{𝒪/Λ̲}) ≅ Lπ_!(i^*Ω_{𝒪/Λ̲})`:
 > `Lπ_!` applied to the canonical map `Li^*Ω_{𝒪/Λ̲} ⟶ i^*Ω_{𝒪/Λ̲}`, an isomorphism because
@@ -151,7 +151,7 @@ def derivedLowerShriekInverseImageDifferentialsIso :
           (pulledBackDifferentials.{u, u + 1} Λ X structureMap))
 ```
 
-**`AlgebraicGeometry.PolynomialChart.derivedLowerShriekPulledBackDifferentialsIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/SchemeCotangentChartSite.lean, line 282](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/SchemeCotangentChartSite.lean#L282). The attribute's comment: “third isomorphism Lπ\_!(i^*Ω\_\{𝒪/Λ̲}) = Lπ\_!(Ω\_\{𝒪/Λ̲} ⊗\_𝒪 𝒪̲\_X), induced by the canonical identification of i^* with extension of scalars along i♯”.
+**`AlgebraicGeometry.PolynomialChart.derivedLowerShriekPulledBackDifferentialsIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/SchemeCotangentChartSite.lean, line 282](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Cotangent/SchemeCotangentChartSite.lean#L282). The attribute's comment: “third isomorphism Lπ\_!(i^*Ω\_\{𝒪/Λ̲}) = Lπ\_!(Ω\_\{𝒪/Λ̲} ⊗\_𝒪 𝒪̲\_X), induced by the canonical identification of i^* with extension of scalars along i♯”.
 
 > **Stacks Project, Tag 08T9, the third isomorphism**
 > `Lπ_!(i^*Ω_{𝒪/Λ̲}) ≅ Lπ_!(Ω_{𝒪/Λ̲} ⊗_𝒪 𝒪̲_X)`: `Lπ_!` applied to the canonical identification of
@@ -168,7 +168,7 @@ def derivedLowerShriekPulledBackDifferentialsIso :
           (chartDifferentialsBaseChange Λ X structureMap))
 ```
 
-**`AlgebraicGeometry.PolynomialChart.cotangentComplexIsoDerivedLowerShriekInverseImage`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/SchemeCotangentChartSite.lean, line 310](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/SchemeCotangentChartSite.lean#L310). The attribute's comment: “first isomorphism L\_\{X/Λ} = Lπ\_!(Li^*Ω\_\{𝒪/Λ̲}) in D(𝒪\_X), for the site of polynomial charts of a scheme X over a ring Λ, with L\_\{X/Λ} the cotangent complex of X ⟶ Spec Λ and D(𝒪\_X) taken in the coefficient universe of the chart topos; built from the canonical maps of the proof: flatness of Ω, Tag 08VB, Tag 08SX and the Tag 08V6 comparison”.
+**`AlgebraicGeometry.PolynomialChart.cotangentComplexIsoDerivedLowerShriekInverseImage`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/SchemeCotangentChartSite.lean, line 310](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Cotangent/SchemeCotangentChartSite.lean#L310). The attribute's comment: “first isomorphism L\_\{X/Λ} = Lπ\_!(Li^*Ω\_\{𝒪/Λ̲}) in D(𝒪\_X), for the site of polynomial charts of a scheme X over a ring Λ, with L\_\{X/Λ} the cotangent complex of X ⟶ Spec Λ and D(𝒪\_X) taken in the coefficient universe of the chart topos; built from the canonical maps of the proof: flatness of Ω, Tag 08VB, Tag 08SX and the Tag 08V6 comparison”.
 
 > **Stacks Project, Tag 08T9, the first isomorphism** `L_{X/Λ} ≅ Lπ_!(Li^*Ω_{𝒪/Λ̲})` in `D(𝒪_X)`,
 > for the site of polynomial charts of Tag 08VA of a scheme `X` over a ring `Λ`. Here
@@ -201,4 +201,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 92.25, Tag 08V7](https://stacks.math.columbia.edu/tag/08V7)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

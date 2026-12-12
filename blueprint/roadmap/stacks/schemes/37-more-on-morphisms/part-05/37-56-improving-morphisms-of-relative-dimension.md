@@ -8,13 +8,13 @@ proof: formalized
 
 # 37.56 Improving morphisms of relative dimension one
 
-Section 37.56 of the Stacks Project, [Tag 0GK6](https://stacks.math.columbia.edu/tag/0GK6). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 37.56 of the Stacks Project, [Tag 0GK6](https://stacks.math.columbia.edu/tag/0GK6). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0GK7, a lemma
 
 [Tag 0GK7](https://stacks.math.columbia.edu/tag/0GK7) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_curveDiagram_near_genericPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeDimensionOne/CurveDiagram.lean, line 483](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeDimensionOne/CurveDiagram.lean#L483).
+**`AlgebraicGeometry.exists_curveDiagram_near_genericPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeDimensionOne/CurveDiagram.lean, line 483](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeDimensionOne/CurveDiagram.lean#L483).
 
 > **Stacks Project, Tag 0GK7.** Let `f : X ⟶ S` be separated and of finite presentation, and
 > let `η` be a generic point of an irreducible component of `S` such that `dim(X_η) ≤ 1`. Then
@@ -63,4 +63,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 37.56, Tag 0GK6](https://stacks.math.columbia.edu/tag/0GK6)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

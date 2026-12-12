@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.43 Ascending properties along regular ring maps
 
-Section 15.43 of the Stacks Project, [Tag 07QJ](https://stacks.math.columbia.edu/tag/07QJ). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 15.43 of the Stacks Project, [Tag 07QJ](https://stacks.math.columbia.edu/tag/07QJ). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 07QK, a lemma
 
 [Tag 07QK](https://stacks.math.columbia.edu/tag/07QK) in the Stacks Project.
 
-**`isReduced_of_isRegularRingHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean, line 77](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean#L77).
+**`isReduced_of_isRegularRingHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean, line 77](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean#L77).
 
 > If `f : R →+* S` is regular, `R` and `S` are Noetherian, and `R` is
 > reduced, then `S` is reduced.
@@ -29,7 +29,7 @@ public theorem isReduced_of_isRegularRingHom {R : Type u} {S : Type v} [CommRing
 
 [Tag 0BFK](https://stacks.math.columbia.edu/tag/0BFK) in the Stacks Project.
 
-**`isNormalRing_of_flat_of_isGeometricallyRegular_fiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean, line 112](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean#L112). References: EGA IV (6.5.4), “(ii), regular fibres”.
+**`isNormalRing_of_flat_of_isGeometricallyRegular_fiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean, line 112](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean#L112). References: EGA IV (6.5.4), “(ii), regular fibres”.
 
 > Let `R → S` be a regular map of Noetherian rings. If `R` is normal, then `S` is normal.
 
@@ -47,7 +47,7 @@ public theorem isNormalRing_of_flat_of_isGeometricallyRegular_fiber
 
 [Tag 0H7S](https://stacks.math.columbia.edu/tag/0H7S) in the Stacks Project.
 
-**`isRegularRing_of_isRegularRingHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean, line 141](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean#L141).
+**`isRegularRing_of_isRegularRingHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean, line 141](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean#L141).
 
 > The Noetherian target of a regular ring homomorphism from a regular ring is regular.
 
@@ -62,7 +62,7 @@ public theorem isRegularRing_of_isRegularRingHom
 
 [Tag 0H7T](https://stacks.math.columbia.edu/tag/0H7T) in the Stacks Project.
 
-**`isCohenMacaulayRing_of_isRegularRingHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean, line 209](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean#L209).
+**`isCohenMacaulayRing_of_isRegularRingHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean, line 209](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Regular/AscentAlongRegularRingHom.lean#L209).
 
 > If `f : R →+* S` is regular, `S` is Noetherian, and `R` is Noetherian and
 > Cohen–Macaulay, then `S` is Cohen–Macaulay.
@@ -82,4 +82,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.43, Tag 07QJ](https://stacks.math.columbia.edu/tag/07QJ)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

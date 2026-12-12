@@ -8,13 +8,13 @@ proof: formalized
 
 # 82.9 Preparation for flat pullback
 
-Section 82.9 of the Stacks Project, [Tag 0EP4](https://stacks.math.columbia.edu/tag/0EP4). 2 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 82.9 of the Stacks Project, [Tag 0EP4](https://stacks.math.columbia.edu/tag/0EP4). 2 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0EP5, a lemma
 
 [Tag 0EP5](https://stacks.math.columbia.edu/tag/0EP5) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IntegralClosedSubspace.closure_image_subspacePointSet_preimageComponent_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean, line 282](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean#L282). The attribute's comment: “a component of the inverse image of an integral closed subspace dominates it”.
+**`AlgebraicGeometry.Space.IntegralClosedSubspace.closure_image_subspacePointSet_preimageComponent_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean, line 282](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean#L282). The attribute's comment: “a component of the inverse image of an integral closed subspace dominates it”.
 
 > Let `f : X ⟶ Y` be a flat morphism of good algebraic spaces over the base and let `Z ⊆ Y` be
 > an integral closed subspace. An irreducible component `Z'` of `f^{-1}(Z)` dominates `Z`: the
@@ -33,7 +33,7 @@ theorem IntegralClosedSubspace.closure_image_subspacePointSet_preimageComponent_
       subspacePointSet D.site D.base D.base_mem Y Z.subspace
 ```
 
-**`AlgebraicGeometry.Space.IntegralClosedSubspace.deltaDimension_preimageComponent_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean, line 386](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean#L386). The attribute's comment: “the δ-dimension of a component of the inverse image of an integral closed subspace”.
+**`AlgebraicGeometry.Space.IntegralClosedSubspace.deltaDimension_preimageComponent_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean, line 386](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean#L386). The attribute's comment: “the δ-dimension of a component of the inverse image of an integral closed subspace”.
 
 > Let `f : X ⟶ Y` be a morphism of good algebraic spaces over the base which is flat of
 > relative dimension `r`, and let `Z ⊆ Y` be an integral closed subspace. An irreducible component
@@ -50,7 +50,7 @@ theorem IntegralClosedSubspace.deltaDimension_preimageComponent_of_isFlat
         (D.isDecentSpace_of_isGood sX hX) hY.1 C) = deltaDimension D sY Z + r
 ```
 
-**`AlgebraicGeometry.Space.deltaDimensionClosed_preimage_eq_iSup_add`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean, line 528](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean#L528). The attribute's comment: “the δ-dimension of the inverse image of a closed set of points”.
+**`AlgebraicGeometry.Space.deltaDimensionClosed_preimage_eq_iSup_add`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean, line 528](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatInverseImageDeltaDimension.lean#L528). The attribute's comment: “the δ-dimension of the inverse image of a closed set of points”.
 
 > Let `f : X ⟶ Y` be a morphism of good algebraic spaces over the base which is flat of
 > relative dimension `r`, and let `T ⊆ |Y|` be a closed set of points whose inverse image is
@@ -80,7 +80,7 @@ theorem deltaDimensionClosed_preimage_eq_iSup_add (sX : X ⟶ D.space) (hX : D.I
 
 [Tag 0EP6](https://stacks.math.columbia.edu/tag/0EP6) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isClosed_preimage_pointsMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatPullback.lean, line 55](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatPullback.lean#L55). The attribute's comment: “closedness”.
+**`AlgebraicGeometry.Space.isClosed_preimage_pointsMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatPullback.lean, line 55](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatPullback.lean#L55). The attribute's comment: “closedness”.
 
 > **Stacks 0EP6, closedness.** The inverse image of a closed subset of the points of `Y`
 > under a morphism `f : X ⟶ Y` of algebraic spaces over `S` is closed in the points of `X`.
@@ -97,7 +97,7 @@ theorem isClosed_preimage_pointsMap
       IsClosed ((pointsMap B S hS X f) ⁻¹' T)
 ```
 
-**`AlgebraicGeometry.Space.locallyFinite_preimage_pointsMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatPullback.lean, line 72](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatPullback.lean#L72). The attribute's comment: “local finiteness”.
+**`AlgebraicGeometry.Space.locallyFinite_preimage_pointsMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatPullback.lean, line 72](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Chow/FlatPullback.lean#L72). The attribute's comment: “local finiteness”.
 
 > **Stacks 0EP6, local finiteness.** The inverse images of a locally finite collection of
 > subsets of the points of `Y` under a morphism `f : X ⟶ Y` of algebraic spaces over `S` form a
@@ -123,4 +123,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 82.9, Tag 0EP4](https://stacks.math.columbia.edu/tag/0EP4)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

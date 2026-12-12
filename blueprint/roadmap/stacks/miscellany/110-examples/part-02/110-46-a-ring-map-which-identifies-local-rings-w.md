@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.46 A ring map which identifies local rings which is not ind-étale
 
-Section 110.46 of the Stacks Project, [Tag 09AN](https://stacks.math.columbia.edu/tag/09AN). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 110.46 of the Stacks Project, [Tag 09AN](https://stacks.math.columbia.edu/tag/09AN). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 09AP, a lemma
 
 [Tag 09AP](https://stacks.math.columbia.edu/tag/09AP) in the Stacks Project.
 
-**`Stacks.Examples.exists_identifiesLocalRings_not_indEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Schemes/LocalRingPreservingNotIndEtale.lean, line 436](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Examples/Schemes/LocalRingPreservingNotIndEtale.lean#L436).
+**`Stacks.Examples.exists_identifiesLocalRings_not_indEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Schemes/LocalRingPreservingNotIndEtale.lean, line 437](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Schemes/LocalRingPreservingNotIndEtale.lean#L437).
 
 > **Stacks 09AP.** A ring map can identify local rings without being ind-étale or
 > ind-Zariski.
@@ -34,4 +34,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.46, Tag 09AN](https://stacks.math.columbia.edu/tag/09AN)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

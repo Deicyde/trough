@@ -8,13 +8,13 @@ proof: formalized
 
 # 21.32 Spectral sequences for Ext
 
-Section 21.32 of the Stacks Project, [Tag 07A9](https://stacks.math.columbia.edu/tag/07A9). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 21.32 of the Stacks Project, [Tag 07A9](https://stacks.math.columbia.edu/tag/07A9). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 07AA, an example
 
 [Tag 07AA](https://stacks.math.columbia.edu/tag/07AA) in the Stacks Project.
 
-**`CochainComplex.exists_cohomologyExtSpectralSequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomBicomplexSpectralSequences.lean, line 104](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomBicomplexSpectralSequences.lean#L104). The attribute's comment: “cohomology\_ext”.
+**`CochainComplex.exists_cohomologyExtSpectralSequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomBicomplexSpectralSequences.lean, line 104](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomBicomplexSpectralSequences.lean#L104). The attribute's comment: “cohomology\_ext”.
 
 > **Stacks Project, Tag 07AA, the hyper-`Ext` spectral sequence.** Let `C` be an abelian
 > category with enough injectives, let `K^•` be a bounded above complex of `C` and let `F` be an
@@ -37,7 +37,7 @@ public theorem exists_cohomologyExtSpectralSequence (K : CochainComplex C ℤ)
             ((DerivedCategory.singleFunctor C 0).obj F) n))
 ```
 
-**`CochainComplex.exists_termwiseExtSpectralSequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomBicomplexSpectralSequences.lean, line 143](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomBicomplexSpectralSequences.lean#L143). The attribute's comment: “termwise\_ext”.
+**`CochainComplex.exists_termwiseExtSpectralSequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomBicomplexSpectralSequences.lean, line 143](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomBicomplexSpectralSequences.lean#L143). The attribute's comment: “termwise\_ext”.
 
 > **Stacks Project, Tag 07AA, the termwise `Ext` spectral sequence.** Let `C` be an abelian
 > category with enough injectives, let `K^•` be a bounded above complex of `C` and let `F` be an
@@ -66,4 +66,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 21.32, Tag 07A9](https://stacks.math.columbia.edu/tag/07A9)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

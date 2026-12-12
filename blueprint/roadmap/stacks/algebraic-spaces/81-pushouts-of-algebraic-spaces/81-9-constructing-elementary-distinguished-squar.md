@@ -8,13 +8,13 @@ proof: formalized
 
 # 81.9 Constructing elementary distinguished squares
 
-Section 81.9 of the Stacks Project, [Tag 0DVH](https://stacks.math.columbia.edu/tag/0DVH). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 81.9 of the Stacks Project, [Tag 0DVH](https://stacks.math.columbia.edu/tag/0DVH). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0DVI, a lemma
 
 [Tag 0DVI](https://stacks.math.columbia.edu/tag/0DVI) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isPushout_elementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ElementaryDistinguishedSquarePushout.lean, line 339](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ElementaryDistinguishedSquarePushout.lean#L339).
+**`AlgebraicGeometry.Space.isPushout_elementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ElementaryDistinguishedSquarePushout.lean, line 339](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/ElementaryDistinguishedSquarePushout.lean#L339).
 
 > **Stacks 0DVI.** An elementary distinguished square is a pushout square in the category
 > of algebraic spaces over the base scheme: the target is glued from the open subspace and the
@@ -46,7 +46,7 @@ theorem isPushout_elementaryDistinguishedSquare
 
 [Tag 0DVJ](https://stacks.math.columbia.edu/tag/0DVJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_pushout_isElementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ElementaryDistinguishedSquareGluing.lean, line 1150](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ElementaryDistinguishedSquareGluing.lean#L1150).
+**`AlgebraicGeometry.Space.exists_pushout_isElementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ElementaryDistinguishedSquareGluing.lean, line 1150](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/ElementaryDistinguishedSquareGluing.lean#L1150).
 
 > **Stacks 0DVJ.** Let `V` and `U` be algebraic spaces over `S`, let `V'` be an open
 > subspace of `V` and let `f' : V' ⟶ U` be a separated étale morphism. Then there is an algebraic
@@ -77,4 +77,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 81.9, Tag 0DVH](https://stacks.math.columbia.edu/tag/0DVH)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

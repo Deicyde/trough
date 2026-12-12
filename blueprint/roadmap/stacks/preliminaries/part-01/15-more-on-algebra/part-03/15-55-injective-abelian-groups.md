@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.55 Injective abelian groups
 
-Section 15.55 of the Stacks Project, [Tag 01D6](https://stacks.math.columbia.edu/tag/01D6). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 15.55 of the Stacks Project, [Tag 01D6](https://stacks.math.columbia.edu/tag/01D6). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 01D7, a lemma
 
 [Tag 01D7](https://stacks.math.columbia.edu/tag/01D7) in the Stacks Project.
 
-**`AddCommGrpCat.injective_iff_divisible`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Injective/Criteria.lean, line 114](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Module/Injective/Criteria.lean#L114).
+**`AddCommGrpCat.injective_iff_divisible`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Injective/Criteria.lean, line 114](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Injective/Criteria.lean#L114).
 
 > **Stacks 01D7.** An abelian group is an injective object in the category of abelian groups
 > if and only if it is divisible.
@@ -35,4 +35,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.55, Tag 01D6](https://stacks.math.columbia.edu/tag/01D6)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

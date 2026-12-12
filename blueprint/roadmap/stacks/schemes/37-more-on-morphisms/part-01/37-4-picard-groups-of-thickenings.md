@@ -8,13 +8,13 @@ proof: formalized
 
 # 37.4 Picard groups of thickenings
 
-Section 37.4 of the Stacks Project, [Tag 0C6Q](https://stacks.math.columbia.edu/tag/0C6Q). 2 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 37.4 of the Stacks Project, [Tag 0C6Q](https://stacks.math.columbia.edu/tag/0C6Q). 2 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0C6R, a lemma
 
 [Tag 0C6R](https://stacks.math.columbia.edu/tag/0C6R) in the Stacks Project.
 
-**`Stacks.Thickenings.thickeningShortComplex_shortExact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 832](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L832). The attribute's comment: “the short exact sequence of sheaves”.
+**`Stacks.Thickenings.thickeningShortComplex_shortExact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 824](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L824). The attribute's comment: “the short exact sequence of sheaves”.
 
 > The sequence of sheaves `0 ⟶ ℐ ⟶ 𝒪_{X'}^* ⟶ i_* 𝒪_X^* ⟶ 0` of a first-order thickening is
 > short exact.
@@ -24,7 +24,7 @@ theorem thickeningShortComplex_shortExact (i : X ⟶ X') (hi : IsFirstOrderThick
     (thickeningShortComplex i hi).ShortExact
 ```
 
-**`Stacks.Thickenings.injective_idealToUnitsCohomology_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 925](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L925). The attribute's comment: “injectivity at the global sections of the ideal”.
+**`Stacks.Thickenings.injective_idealToUnitsCohomology_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 917](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L917). The attribute's comment: “injectivity at the global sections of the ideal”.
 
 > The sequence starts with an injection: a global section of the ideal sheaf giving the unit
 > `1` is zero.
@@ -35,7 +35,7 @@ theorem injective_idealToUnitsCohomology_zero (i : X ⟶ X')
     Function.Injective (idealToUnitsCohomology i hi 0)
 ```
 
-**`Stacks.Thickenings.exact_idealToUnitsCohomology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 932](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L932). The attribute's comment: “exactness at the cohomology of the units of the thickening”.
+**`Stacks.Thickenings.exact_idealToUnitsCohomology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 924](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L924). The attribute's comment: “exactness at the cohomology of the units of the thickening”.
 
 > Exactness at `H^n(X', 𝒪_{X'}^*)`.
 
@@ -45,7 +45,7 @@ theorem exact_idealToUnitsCohomology (i : X ⟶ X') (hi : IsFirstOrderThickening
     Function.Exact (idealToUnitsCohomology i hi n) (unitsToSubCohomology i n)
 ```
 
-**`Stacks.Thickenings.exact_unitsToSubCohomology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 939](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L939). The attribute's comment: “exactness at the cohomology of the units of the closed subscheme”.
+**`Stacks.Thickenings.exact_unitsToSubCohomology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 931](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L931). The attribute's comment: “exactness at the cohomology of the units of the closed subscheme”.
 
 > Exactness at `H^n(X, 𝒪_X^*)`.
 
@@ -55,7 +55,7 @@ theorem exact_unitsToSubCohomology (i : X ⟶ X') (hi : IsFirstOrderThickening i
     Function.Exact (unitsToSubCohomology i n) (thickeningBoundary i hi n)
 ```
 
-**`Stacks.Thickenings.exact_thickeningBoundary`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 946](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L946). The attribute's comment: “exactness at the cohomology of the ideal”.
+**`Stacks.Thickenings.exact_thickeningBoundary`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 938](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L938). The attribute's comment: “exactness at the cohomology of the ideal”.
 
 > Exactness at `H^{n+1}(X, ℐ)`.
 
@@ -64,7 +64,7 @@ theorem exact_thickeningBoundary (i : X ⟶ X') (hi : IsFirstOrderThickening i) 
     Function.Exact (thickeningBoundary i hi n) (idealToUnitsCohomology i hi (n + 1))
 ```
 
-**`Stacks.Thickenings.exact_picardOfIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 952](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L952). The attribute's comment: “exactness at the Picard group of the thickening”.
+**`Stacks.Thickenings.exact_picardOfIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 944](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L944). The attribute's comment: “exactness at the Picard group of the thickening”.
 
 > Exactness at `Pic(X')`.
 
@@ -73,7 +73,7 @@ theorem exact_picardOfIdeal (i : X ⟶ X') (hi : IsFirstOrderThickening i) :
     Function.Exact (picardOfIdeal i hi) (picardRestriction i hi)
 ```
 
-**`Stacks.Thickenings.exact_picardRestriction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 961](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L961). The attribute's comment: “exactness at the Picard group of the closed subscheme”.
+**`Stacks.Thickenings.exact_picardRestriction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean, line 953](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Thickenings/PicardSequence.lean#L953). The attribute's comment: “exactness at the Picard group of the closed subscheme”.
 
 > Exactness at `Pic(X)`.
 
@@ -82,7 +82,7 @@ theorem exact_picardRestriction (i : X ⟶ X') (hi : IsFirstOrderThickening i) :
     Function.Exact (picardRestriction i hi) (picardBoundary i hi)
 ```
 
-**`Stacks.Thickenings.unitsKernelShortComplex_shortExact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardTorsionGeneral.lean, line 440](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Thickenings/PicardTorsionGeneral.lean#L440). The attribute's comment: “the short exact sequence of sheaves, for an arbitrary thickening, with the sheaf of units congruent to one presented as a kernel”.
+**`Stacks.Thickenings.unitsKernelShortComplex_shortExact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardTorsionGeneral.lean, line 432](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Thickenings/PicardTorsionGeneral.lean#L432). The attribute's comment: “the short exact sequence of sheaves, for an arbitrary thickening, with the sheaf of units congruent to one presented as a kernel”.
 
 > **Stacks Project, Tag 0C6R** for an arbitrary thickening: the sequence of sheaves
 > `0 ⟶ 𝒦 ⟶ 𝒪_{X'}^* ⟶ i_* 𝒪_X^* ⟶ 0` is short exact, where `𝒦` is the kernel of restriction of
@@ -97,7 +97,7 @@ theorem unitsKernelShortComplex_shortExact (i : X ⟶ X') (hi : IsThickening i) 
 
 [Tag 0C6S](https://stacks.math.columbia.edu/tag/0C6S) in the Stacks Project.
 
-**`Stacks.Thickenings.bijOn_schemePullbackClass_zsmulTorsion_of_globalUnitsPowerLift`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardTorsionGeneral.lean, line 855](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Thickenings/PicardTorsionGeneral.lean#L855).
+**`Stacks.Thickenings.bijOn_schemePullbackClass_zsmulTorsion_of_globalUnitsPowerLift`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Thickenings/PicardTorsionGeneral.lean, line 847](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Thickenings/PicardTorsionGeneral.lean#L847).
 
 > **Stacks Project, Tag 0C6S** in its corrected form (an erratum to the printed statement).
 > For a thickening `i : X ⟶ X'` and an integer `n` invertible in `𝒪_X`, assuming every invertible
@@ -124,4 +124,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 37.4, Tag 0C6Q](https://stacks.math.columbia.edu/tag/0C6Q)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

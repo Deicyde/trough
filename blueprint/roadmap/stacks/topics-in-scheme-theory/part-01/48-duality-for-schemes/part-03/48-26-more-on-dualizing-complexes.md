@@ -8,13 +8,13 @@ proof: formalized
 
 # 48.26 More on dualizing complexes
 
-Section 48.26 of the Stacks Project, [Tag 0E4M](https://stacks.math.columbia.edu/tag/0E4M). 1 tag here is carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 48.26 of the Stacks Project, [Tag 0E4M](https://stacks.math.columbia.edu/tag/0E4M). 1 tag here is carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0E4N, a lemma
 
 [Tag 0E4N](https://stacks.math.columbia.edu/tag/0E4N) in the Stacks Project.
 
-**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_syntomic_of_surjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean, line 103](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean#L103). The attribute's comment: “case (1): f syntomic and surjective”.
+**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_syntomic_of_surjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean, line 103](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean#L103). The attribute's comment: “case (1): f syntomic and surjective”.
 
 > **Stacks Project, Tag 0E4N, case (1).** Let `f : X ⟶ Y` be a syntomic surjective morphism
 > of locally Noetherian schemes and let `K` be an object of `D_QCoh(𝒪_Y)`. Then `K` is a dualizing
@@ -31,7 +31,7 @@ theorem isDualizingComplex_iff_derivedPullback_of_syntomic_of_surjective [IsLoca
           f.toLRSHom.toShHom).obj K)
 ```
 
-**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_flat_lci_of_surjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean, line 123](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean#L123). The attribute's comment: “case (2): f a surjective flat local complete intersection morphism”.
+**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_flat_lci_of_surjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean, line 123](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean#L123). The attribute's comment: “case (2): f a surjective flat local complete intersection morphism”.
 
 > **Stacks Project, Tag 0E4N, case (2).** Let `f : X ⟶ Y` be a surjective flat local complete
 > intersection morphism of locally Noetherian schemes and let `K` be an object of `D_QCoh(𝒪_Y)`.
@@ -51,7 +51,7 @@ theorem isDualizingComplex_iff_derivedPullback_of_flat_lci_of_surjective [IsLoca
           f.toLRSHom.toShHom).obj K)
 ```
 
-**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_isGorenstein_of_surjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean, line 142](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean#L142). The attribute's comment: “case (3): f a surjective Gorenstein morphism of finite type”.
+**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_isGorenstein_of_surjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean, line 142](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexPullbackCriterion.lean#L142). The attribute's comment: “case (3): f a surjective Gorenstein morphism of finite type”.
 
 > **Stacks Project, Tag 0E4N, case (3).** Let `f : X ⟶ Y` be a surjective Gorenstein morphism
 > of finite type of locally Noetherian schemes and let `K` be an object of `D_QCoh(𝒪_Y)`. Then `K`
@@ -74,7 +74,7 @@ theorem isDualizingComplex_iff_derivedPullback_of_isGorenstein_of_surjective
           f.toLRSHom.toShHom).obj K)
 ```
 
-**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_syntomic`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean, line 502](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean#L502). The attribute's comment: “variant: case (1) with a polynomial presentation p, the invertibility hInv and the tensor formula hTensor at each affine pair as explicit parameters; the tag is Stacks.Duality.isDualizingComplex\_iff\_derivedPullback\_of\_syntomic\_of\_surjective”.
+**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_syntomic`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean, line 502](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean#L502). The attribute's comment: “variant: case (1) with a polynomial presentation p, the invertibility hInv and the tensor formula hTensor at each affine pair as explicit parameters; the tag is Stacks.Duality.isDualizingComplex\_iff\_derivedPullback\_of\_syntomic\_of\_surjective”.
 
 > **Stacks Project, Tag 0E4N, case (1).** Let `f : X ⟶ Y` be a syntomic surjection of locally
 > Noetherian schemes and let `K` be an object of `D_QCoh(𝒪_Y)`. Then `K` is a dualizing complex on
@@ -112,7 +112,7 @@ theorem isDualizingComplex_iff_derivedPullback_of_syntomic [IsLocallyNoetherian 
       IsDualizingComplex ((derivedPullback f.toLRSHom.toShHom).obj K)
 ```
 
-**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_flat_lci`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean, line 550](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean#L550). The attribute's comment: “variant: case (2) with a polynomial presentation p, the invertibility hInv and the tensor formula hTensor at each affine pair as explicit parameters; the tag is Stacks.Duality.isDualizingComplex\_iff\_derivedPullback\_of\_flat\_lci\_of\_surjective”.
+**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_flat_lci`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean, line 550](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean#L550). The attribute's comment: “variant: case (2) with a polynomial presentation p, the invertibility hInv and the tensor formula hTensor at each affine pair as explicit parameters; the tag is Stacks.Duality.isDualizingComplex\_iff\_derivedPullback\_of\_flat\_lci\_of\_surjective”.
 
 > **Stacks Project, Tag 0E4N, case (2).** Let `f : X ⟶ Y` be a surjective flat local complete
 > intersection morphism of locally Noetherian schemes and let `K` be an object of `D_QCoh(𝒪_Y)`.
@@ -149,7 +149,7 @@ theorem isDualizingComplex_iff_derivedPullback_of_flat_lci [IsLocallyNoetherian 
       IsDualizingComplex ((derivedPullback f.toLRSHom.toShHom).obj K)
 ```
 
-**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_gorenstein`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean, line 590](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean#L590). The attribute's comment: “variant: case (3) with a polynomial presentation p, the fibre-ring Gorenstein property hGorRing and the tensor formula hTensor at each affine pair as explicit parameters; the tag is Stacks.Duality.isDualizingComplex\_iff\_derivedPullback\_of\_isGorenstein\_of\_surjective”.
+**`Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_gorenstein`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean, line 590](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Duality/RelativeDualizing/DualizingComplexSyntomicDescent.lean#L590). The attribute's comment: “variant: case (3) with a polynomial presentation p, the fibre-ring Gorenstein property hGorRing and the tensor formula hTensor at each affine pair as explicit parameters; the tag is Stacks.Duality.isDualizingComplex\_iff\_derivedPullback\_of\_isGorenstein\_of\_surjective”.
 
 > **Stacks Project, Tag 0E4N, case (3).** Let `f : X ⟶ Y` be a surjective Gorenstein morphism
 > of finite type of locally Noetherian schemes and let `K` be an object of `D_QCoh(𝒪_Y)`. Then `K`
@@ -195,4 +195,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 48.26, Tag 0E4M](https://stacks.math.columbia.edu/tag/0E4M)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

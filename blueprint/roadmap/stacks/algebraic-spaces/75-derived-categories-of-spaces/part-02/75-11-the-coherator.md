@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.11 The coherator
 
-Section 75.11 of the Stacks Project, [Tag 08GX](https://stacks.math.columbia.edu/tag/08GX). 6 tags here are carried by 12 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 75.11 of the Stacks Project, [Tag 08GX](https://stacks.math.columbia.edu/tag/08GX). 6 tags here are carried by 12 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 08GY, a lemma
 
 [Tag 08GY](https://stacks.math.columbia.edu/tag/08GY) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isRightDerivedFunctor_quasicoherentPushforwardMapDerivedCategory`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineDerivedQuasicoherentPushforward.lean, line 137](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineDerivedQuasicoherentPushforward.lean#L137). The attribute's comment: “the derived functor”.
+**`AlgebraicGeometry.Space.isRightDerivedFunctor_quasicoherentPushforwardMapDerivedCategory`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineDerivedQuasicoherentPushforward.lean, line 137](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/AffineDerivedQuasicoherentPushforward.lean#L137). The attribute's comment: “the derived functor”.
 
 > **[Stacks, Tag 08GY], the derived functor.**  Let `f : X ⟶ Y` be an affine morphism of
 > algebraic spaces over a scheme `S`.  Then direct image defines a derived functor
@@ -42,7 +42,7 @@ theorem isRightDerivedFunctor_quasicoherentPushforwardMapDerivedCategory (f : X 
         (ComplexShape.up ℤ))
 ```
 
-**`AlgebraicGeometry.Space.derivedQuasicoherentComparisonSquareOfIsAffineHom`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineDerivedQuasicoherentPushforward.lean, line 202](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineDerivedQuasicoherentPushforward.lean#L202). The attribute's comment: “the commuting square”.
+**`AlgebraicGeometry.Space.derivedQuasicoherentComparisonSquareOfIsAffineHom`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineDerivedQuasicoherentPushforward.lean, line 202](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/AffineDerivedQuasicoherentPushforward.lean#L202). The attribute's comment: “the commuting square”.
 
 > **[Stacks, Tag 08GY], the commuting square.**  Let `f : X ⟶ Y` be an affine morphism of
 > algebraic spaces over a scheme `S`, and let `Rf_*` be a total right derived functor of the direct
@@ -83,7 +83,7 @@ noncomputable def derivedQuasicoherentComparisonSquareOfIsAffineHom :
 
 [Tag 08GZ](https://stacks.math.columbia.edu/tag/08GZ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.derivedModulePushforwardCompDerivedCoheratorIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoheratorFlatPushforwardQcqs.lean, line 359](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoheratorFlatPushforwardQcqs.lean#L359). The attribute's comment: “RQ\_Y ∘ Rf\_* = Φ ∘ RQ\_X, the source's equality as a natural isomorphism, for a flat, quasi-compact, quasi-separated morphism of algebraic spaces; Stacks 03M9, 03GA and 077V (1) are proved in the library”.
+**`AlgebraicGeometry.Space.derivedModulePushforwardCompDerivedCoheratorIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoheratorFlatPushforwardQcqs.lean, line 359](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/CoheratorFlatPushforwardQcqs.lean#L359). The attribute's comment: “RQ\_Y ∘ Rf\_* = Φ ∘ RQ\_X, the source's equality as a natural isomorphism, for a flat, quasi-compact, quasi-separated morphism of algebraic spaces; Stacks 03M9, 03GA and 077V (1) are proved in the library”.
 
 > **The derived coherator commutes with the direct image along a flat morphism.**  Let
 > `f : X ⟶ Y` be a quasi-compact, quasi-separated and flat morphism of algebraic spaces over `S`,
@@ -109,7 +109,7 @@ def derivedModulePushforwardCompDerivedCoheratorIso (f : X ⟶ Y)
 
 [Tag 08H0](https://stacks.math.columbia.edu/tag/08H0) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.inclusionAdjunctionGlobalSectionsAssociated_of_isAffineSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorAssociatedModule.lean, line 205](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorAssociatedModule.lean#L205). The attribute's comment: “part (1): for affine X, F ↦ Γ(X, F)^~ is right adjoint to QCoh(O\_X) ⊆ Mod(O\_X)”.
+**`AlgebraicGeometry.Space.inclusionAdjunctionGlobalSectionsAssociated_of_isAffineSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorAssociatedModule.lean, line 205](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorAssociatedModule.lean#L205). The attribute's comment: “part (1): for affine X, F ↦ Γ(X, F)^~ is right adjoint to QCoh(O\_X) ⊆ Mod(O\_X)”.
 
 > **Stacks 08H0 (1).**  Let `X` be an affine algebraic space over a scheme `S` and set
 > `A = Γ(X, 𝒪_X)`.  The functor sending an `𝒪_X`-module `𝓕` to the quasi-coherent `𝒪_X`-module
@@ -129,7 +129,7 @@ def inclusionAdjunctionGlobalSectionsAssociated_of_isAffineSpace :
         (affineSpaceAssociatedModuleEquivalence B S hS F hF hAffine).functor
 ```
 
-**`AlgebraicGeometry.Space.coheratorIsoGlobalSectionsAssociated_of_isAffineSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorAssociatedModule.lean, line 235](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorAssociatedModule.lean#L235). The attribute's comment: “part (1): for affine X, the coherator Q\_X is naturally isomorphic to F ↦ Γ(X, F)^~”.
+**`AlgebraicGeometry.Space.coheratorIsoGlobalSectionsAssociated_of_isAffineSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorAssociatedModule.lean, line 235](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorAssociatedModule.lean#L235). The attribute's comment: “part (1): for affine X, the coherator Q\_X is naturally isomorphic to F ↦ Γ(X, F)^~”.
 
 > **Stacks 08H0 (1).**  Let `X` be an affine algebraic space over a scheme `S` and set
 > `A = Γ(X, 𝒪_X)`.  The coherator `Q_X : Mod(𝒪_X) ⥤ QCoh(𝒪_X)` of Stacks 077V (2) is naturally
@@ -148,7 +148,7 @@ def coheratorIsoGlobalSectionsAssociated_of_isAffineSpace :
         (affineSpaceAssociatedModuleEquivalence B S hS F hF hAffine).functor
 ```
 
-**`AlgebraicGeometry.Space.derivedCoheratorIsoComparisonInv_of_isAffineSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorComparisonInverse.lean, line 53](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorComparisonInverse.lean#L53). The attribute's comment: “part (3): for affine X, RQ\_X restricted to D\_QCoh(O\_X) is naturally isomorphic to the inverse of the comparison equivalence D(QCoh(O\_X)) → D\_QCoh(O\_X) of 08F1”.
+**`AlgebraicGeometry.Space.derivedCoheratorIsoComparisonInv_of_isAffineSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorComparisonInverse.lean, line 53](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceCoheratorComparisonInverse.lean#L53). The attribute's comment: “part (3): for affine X, RQ\_X restricted to D\_QCoh(O\_X) is naturally isomorphic to the inverse of the comparison equivalence D(QCoh(O\_X)) → D\_QCoh(O\_X) of 08F1”.
 
 > **Stacks 08H0 (3).**  On an affine algebraic space the derived coherator `RQ_X`, restricted
 > to the complexes of `𝒪_X`-modules with quasi-coherent cohomology, is naturally isomorphic to the
@@ -164,7 +164,7 @@ def derivedCoheratorIsoComparisonInv_of_isAffineSpace (hAffine : IsAffineSpace B
       (quasicoherentDerivedComparison B S hS F hF).inv
 ```
 
-**`AlgebraicGeometry.Space.derivedCoheratorIsoDerivedGlobalSectionsAssociated_of_isAffineSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceDerivedCoheratorAssociatedModule.lean, line 109](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceDerivedCoheratorAssociatedModule.lean#L109). The attribute's comment: “part (2): for affine X, RQ\_X is naturally isomorphic to E ↦ RΓ(X, E)^~ on the unbounded derived category”.
+**`AlgebraicGeometry.Space.derivedCoheratorIsoDerivedGlobalSectionsAssociated_of_isAffineSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceDerivedCoheratorAssociatedModule.lean, line 109](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/AffineSpaceDerivedCoheratorAssociatedModule.lean#L109). The attribute's comment: “part (2): for affine X, RQ\_X is naturally isomorphic to E ↦ RΓ(X, E)^~ on the unbounded derived category”.
 
 > **Stacks 08H0 (2).**  Let `X` be an affine algebraic space over a scheme `S` and set
 > `A = Γ(X, 𝒪_X)`.  The derived coherator `RQ_X : D(𝒪_X) ⥤ D(QCoh(𝒪_X))` sends an object `E` of
@@ -182,7 +182,7 @@ def derivedCoheratorIsoDerivedGlobalSectionsAssociated_of_isAffineSpace :
 
 [Tag 09TG](https://stacks.math.columbia.edu/tag/09TG) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.quasicoherentDerivedComparison_isEquivalence_of_affineEtaleDerivedPushforwardSquareCommutes`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean, line 96](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean#L96). The attribute's comment: “equivalence clause”.
+**`AlgebraicGeometry.Space.quasicoherentDerivedComparison_isEquivalence_of_affineEtaleDerivedPushforwardSquareCommutes`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean, line 96](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean#L96). The attribute's comment: “equivalence clause”.
 
 > Let `X` be a quasi-compact and quasi-separated algebraic space over `S`.  Suppose that for
 > every étale morphism `j : V ⟶ W` with `W ⊆ X` a quasi-compact open and `V` affine, the right
@@ -198,7 +198,7 @@ theorem quasicoherentDerivedComparison_isEquivalence_of_affineEtaleDerivedPushfo
     (quasicoherentDerivedComparison B S hS X.obj X.property).IsEquivalence
 ```
 
-**`AlgebraicGeometry.Space.derivedCoherator_isoInv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorQuasiInverse.lean, line 379](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorQuasiInverse.lean#L379). The attribute's comment: “quasi-inverse clause, given the equivalence”.
+**`AlgebraicGeometry.Space.derivedCoherator_isoInv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorQuasiInverse.lean, line 379](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorQuasiInverse.lean#L379). The attribute's comment: “quasi-inverse clause, given the equivalence”.
 
 > **[Stacks, Tag 09TG], quasi-inverse clause.**  Let `X` be an algebraic space whose comparison
 > functor `i_X : D(QCoh(𝒪_X)) ⥤ D_QCoh(𝒪_X)` of Stacks 08F1 is an equivalence, and let `RQ_X` be
@@ -229,7 +229,7 @@ def derivedCoherator_isoInv
 
 [Tag 08H1](https://stacks.math.columbia.edu/tag/08H1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.quasicoherentDerivedComparison_isEquivalence_of_isAffineHom_diag`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean, line 135](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean#L135). The attribute's comment: “equivalence”.
+**`AlgebraicGeometry.Space.quasicoherentDerivedComparison_isEquivalence_of_isAffineHom_diag`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean, line 135](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean#L135). The attribute's comment: “equivalence”.
 
 > On a quasi-compact algebraic space with affine diagonal over `ℤ` the comparison functor
 > `i_X : D(QCoh(𝒪_X)) ⥤ D_QCoh(𝒪_X)` of Stacks 08F1 is an equivalence.
@@ -241,7 +241,7 @@ theorem quasicoherentDerivedComparison_isEquivalence_of_isAffineHom_diag
     (quasicoherentDerivedComparison B S hS X.obj X.property).IsEquivalence
 ```
 
-**`AlgebraicGeometry.Space.exists_equivalence_functor_eq_and_inverse_eq_derivedCoherator`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean, line 224](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean#L224). The attribute's comment: “equivalence with quasi-inverse RQ\_X”.
+**`AlgebraicGeometry.Space.exists_equivalence_functor_eq_and_inverse_eq_derivedCoherator`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean, line 224](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedCoheratorEquivalence.lean#L224). The attribute's comment: “equivalence with quasi-inverse RQ\_X”.
 
 > Let `X` be a quasi-compact algebraic space with affine diagonal over `ℤ`, `C_X` a coherator
 > of `X` and `RQ_X` a total right derived functor of it.  Then the comparison functor
@@ -280,7 +280,7 @@ theorem exists_equivalence_functor_eq_and_inverse_eq_derivedCoherator
 
 [Tag 0CSR](https://stacks.math.columbia.edu/tag/0CSR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.derivedQuasicoherentPushforwardSquare`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardQuasicoherentSquareTag.lean, line 123](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardQuasicoherentSquareTag.lean#L123).
+**`AlgebraicGeometry.Space.derivedQuasicoherentPushforwardSquare`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardQuasicoherentSquareTag.lean, line 123](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardQuasicoherentSquareTag.lean#L123).
 
 > **[Stacks, Tag 0CSR].**  Let `f : X ⟶ Y` be a morphism of algebraic spaces over a scheme `S`,
 > with `X` and `Y` quasi-compact with affine diagonal over `ℤ`.  Let `Φ` be a right derived functor
@@ -338,4 +338,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.11, Tag 08GX](https://stacks.math.columbia.edu/tag/08GX)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

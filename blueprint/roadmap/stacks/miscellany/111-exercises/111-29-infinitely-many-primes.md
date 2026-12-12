@@ -8,13 +8,13 @@ proof: formalized
 
 # 111.29 Infinitely many primes
 
-Section 111.29 of the Stacks Project, [Tag 0286](https://stacks.math.columbia.edu/tag/0286). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 111.29 of the Stacks Project, [Tag 0286](https://stacks.math.columbia.edu/tag/0286). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 02ER, a remark
 
 [Tag 02ER](https://stacks.math.columbia.edu/tag/02ER) in the Stacks Project.
 
-**`Polynomial.monic_aeval_isFiniteLocallyFreeOfRank_int`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Exercises/PolynomialSubstitution.lean, line 142](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Exercises/PolynomialSubstitution.lean#L142). The attribute's comment: “part (1)”.
+**`Polynomial.monic_aeval_isFiniteLocallyFreeOfRank_int`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Exercises/PolynomialSubstitution.lean, line 141](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Exercises/PolynomialSubstitution.lean#L141). The attribute's comment: “part (1)”.
 
 > Substitution by a monic integral polynomial of positive degree is finite locally free
 > of rank equal to its degree.
@@ -27,7 +27,7 @@ theorem monic_aeval_isFiniteLocallyFreeOfRank_int (h : Polynomial ℤ)
     Module.IsFiniteLocallyFreeOfRank (Polynomial ℤ) (Polynomial ℤ) h.natDegree
 ```
 
-**`Polynomial.monic_aeval_isFiniteLocallyFreeOfRank_zmod`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Exercises/PolynomialSubstitution.lean, line 152](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Exercises/PolynomialSubstitution.lean#L152). The attribute's comment: “part (2)”.
+**`Polynomial.monic_aeval_isFiniteLocallyFreeOfRank_zmod`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Exercises/PolynomialSubstitution.lean, line 151](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Exercises/PolynomialSubstitution.lean#L151). The attribute's comment: “part (2)”.
 
 > After reduction modulo a prime, substitution by the reduced monic polynomial is
 > finite locally free of the original degree.
@@ -50,4 +50,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 111.29, Tag 0286](https://stacks.math.columbia.edu/tag/0286)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

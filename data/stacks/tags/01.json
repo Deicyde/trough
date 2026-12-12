@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "ea58435651f8d008abd1b5ec5e534e75a56957bb",
+ "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
  "tags": [
   {
    "tag": "0100",
@@ -5029,7 +5029,7 @@
     {
      "name": "CochainComplex",
      "file": "StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean",
-     "line": 1576,
+     "line": 1575,
      "tier": "StacksFrontier",
      "comment": "(1) Comp(A), the category of cochain complexes",
      "ega": [
@@ -5072,7 +5072,7 @@
     {
      "name": "CochainComplex.plus",
      "file": "StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean",
-     "line": 1578,
+     "line": 1577,
      "tier": "StacksFrontier",
      "comment": "(2) bounded below complexes",
      "ega": [
@@ -5095,7 +5095,7 @@
     {
      "name": "CochainComplex.Plus",
      "file": "StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean",
-     "line": 1580,
+     "line": 1579,
      "tier": "StacksFrontier",
      "comment": "(5) Comp⁺(A), the full subcategory of bounded below complexes",
      "ega": [],
@@ -5113,7 +5113,7 @@
     {
      "name": "HomotopyCategory",
      "file": "StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean",
-     "line": 1583,
+     "line": 1582,
      "tier": "StacksFrontier",
      "comment": "(6) K(A), with homotopy classes of maps as morphisms (at `ComplexShape.up ℤ`)",
      "ega": [
@@ -5148,7 +5148,7 @@
     {
      "name": "HomotopyCategory.plus",
      "file": "StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean",
-     "line": 1586,
+     "line": 1585,
      "tier": "StacksFrontier",
      "comment": "(7) K⁺(A), as a property of objects of K(A)",
      "ega": [],
@@ -5174,7 +5174,7 @@
     {
      "name": "HomotopyCategory.Plus",
      "file": "StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean",
-     "line": 1588,
+     "line": 1587,
      "tier": "StacksFrontier",
      "comment": "(7) K⁺(A)",
      "ega": [],
@@ -6175,7 +6175,7 @@
     {
      "name": "exists_octahedron_of_termwiseSplitInj",
      "kind": "theorem",
-     "line": 1527,
+     "line": 1526,
      "private": false,
      "doc": "**Theorem (Stacks Tag 014R, Lemma 13.10.2).**\nLet `A` be an additive category and let `α : Acx → Bcx` and `β : Bcx → Ccx` be termwise split\ninjections of complexes. Then there exist complexes `Q₁ Q₂ Q₃` of `A`, morphisms\n`p₁ : Q(Bcx) → Q(Q₁)`, `p₂ : Q(Ccx) → Q(Q₂)`, `p₃ : Q(Ccx) → Q(Q₃)` and connecting morphisms\n`d₁ : Q(Q₁) → Q(Acx)⟦1⟧`, `d₂ : Q(Q₂) → Q(Acx)⟦1⟧`, `d₃ : Q(Q₃) → Q(Bcx)⟦1⟧` in `K(A)` such that:\n\n* the three triangles\n  `(Q(Acx), Q(Bcx), Q(Q₁), Q(α), p₁, d₁)`,\n  `(Q(Acx), Q(Ccx), Q(Q₂), Q(β ∘ α), p₂, d₂)`,\n  `(Q(Bcx), Q(Ccx), Q(Q₃), Q(β), p₃, d₃)`\n  are distinguished triangles of `K(A)`; and\n\n* axiom TR4 (Definition 6) holds for these three distinguished triangles with respect to the\n  composable morphisms `Q(α)` and `Q(β)`.",
      "statement": "theorem exists_octahedron_of_termwiseSplitInj\n    {Acx Bcx Ccx : Cpx A}\n    (α : TermwiseSplitInj Acx Bcx) (β : TermwiseSplitInj Bcx Ccx) :\n    ∃ (Q₁ Q₂ Q₃ : Cpx A)\n      (p₁ : (Qfun A).obj Bcx ⟶ (Qfun A).obj Q₁)\n      (p₂ : (Qfun A).obj Ccx ⟶ (Qfun A).obj Q₂)\n      (p₃ : (Qfun A).obj Ccx ⟶ (Qfun A).obj Q₃)\n      (d₁ : (Qfun A).obj Q₁ ⟶ ((Qfun A).obj Acx)⟦(1 : ℤ)⟧)\n      (d₂ : (Qfun A).obj Q₂ ⟶ ((Qfun A).obj Acx)⟦(1 : ℤ)⟧)\n      (d₃ : (Qfun A).obj Q₃ ⟶ ((Qfun A).obj Bcx)⟦(1 : ℤ)⟧),\n      -- The three distinguished triangles `(X, Y, Q(Q_i), f, p_i, d_i)`.\n      letI T₁ : Triangle (HoCat A) := Triangle.mk ((Qfun A).map α.hom) p₁ d₁\n      letI T₂ : Triangle (HoCat A) := Triangle.mk ((Qfun A).map (α.hom ≫ β.hom)) p₂ d₂\n      letI T₃ : Triangle (HoCat A) := Triangle.mk ((Qfun A).map β.hom) p₃ d₃\n      IsDistinguished T₁ ∧ IsDistinguished T₂ ∧ IsDistinguished T₃ ∧\n      -- Axiom TR4 (Definition 6) for these three distinguished triangles, with respect to the\n      -- composable morphisms `f = Q(α) : Q(Acx) → Q(Bcx)` and `g = Q(β) : Q(Bcx) → Q(Ccx)`.\n      TR4Holds ((Qfun A).map α.hom) ((Qfun A).map β.hom) T₁ T₂ T₃\n        rfl rfl rfl rfl rfl rfl",
@@ -6881,7 +6881,7 @@
     {
      "name": "Stacks.DerivedFunctor.HigherDerivedOfExact.everywhere_defined_plus",
      "kind": "theorem",
-     "line": 323,
+     "line": 321,
      "private": false,
      "doc": "**Statement (2): `RF : D⁺(A) ⥤ D⁺(B)` is everywhere defined.**\n`RF` relative to `Qis⁺(A)` is defined at every object of `K⁺(A)` (Stacks Definition 2,\ntag 05SV), and the constructed functor `RFPlus F : D⁺(A) ⥤ D⁺(B)`, together with its\ncanonical comparison `canonicalPlus F`, *is* the right derived functor of\n`functorPlus F : K⁺(A) ⥤ D⁺(B)` along `Qis⁺(A)` (it satisfies the universal property\n`Functor.IsRightDerivedFunctor`).",
      "statement": "theorem everywhere_defined_plus :\n    (functorPlus F).HasPointwiseRightDerivedFunctor (qisPlus (A := A)) ∧\n      (RFPlus F).IsRightDerivedFunctor (canonicalPlus F) (qisPlus (A := A))",
@@ -6895,7 +6895,7 @@
     {
      "name": "Stacks.DerivedFunctor.HigherDerivedOfExact.everywhere_defined",
      "kind": "theorem",
-     "line": 363,
+     "line": 362,
      "private": false,
      "doc": "**Statement (3): `RF : D(A) ⥤ D(B)` is everywhere defined.**\n`RF` relative to `Qis(A)` is defined at every object of `K(A)` (Stacks Definition 2,\ntag 05SV), and the chosen functor `RF F = F.mapDerivedCategory`, together with its\ncanonical comparison `canonical F`, *is* the right derived functor of\n`functorKtoD F : K(A) ⥤ D(B)` along `Qis(A)`.",
      "statement": "theorem everywhere_defined :\n    (functorKtoD F).HasPointwiseRightDerivedFunctor (qis (A := A)) ∧\n      (RF F).IsRightDerivedFunctor (canonical F) (qis (A := A))",
@@ -6909,7 +6909,7 @@
     {
      "name": "Stacks.DerivedFunctor.HigherDerivedOfExact.complexes_compute",
      "kind": "theorem",
-     "line": 436,
+     "line": 435,
      "private": false,
      "doc": "**Statement (4), unbounded: every complex computes `RF`.**\nFor every complex `K` of `A` (an object of `K(A)`), `RF` is defined at `K` and the\ncanonical map `F(K) ⟶ RF(K)`, i.e. the component `(canonical F).app K` of the comparison\ntransformation that exhibits `RF F` as the right derived functor, is an isomorphism in\n`D(B)`.",
      "statement": "theorem complexes_compute (K : HomotopyCategory A shape) :\n    (functorKtoD F).HasPointwiseRightDerivedFunctorAt (qis (A := A)) K ∧\n      IsIso ((canonical F).app K)",
@@ -6923,7 +6923,7 @@
     {
      "name": "Stacks.DerivedFunctor.HigherDerivedOfExact.objects_right_acyclic",
      "kind": "theorem",
-     "line": 467,
+     "line": 466,
      "private": false,
      "doc": "**Statement (1): Every object of `A` is right acyclic for `F` (bounded-below).**\nFor every object `X` of `A`, the complex `X[0]`, viewed in `K⁺(A)`, computes\n`RF : D⁺(A) ⥤ D⁺(B)` (Stacks Definition 4, tag 0157): `RF` is defined at `X[0]` relative\nto `Qis⁺(A)` and the canonical map `F(X[0]) ⟶ RF(X[0])`, i.e. the component of the\ncomparison `canonicalPlus F` exhibiting `RFPlus F` as the right derived functor, is an\nisomorphism in `D⁺(B)`.  Here `X[0]` is `(HomotopyCategory.Plus.singleFunctor A 0).obj X`,\nthe single complex concentrated in degree `0` regarded in `K⁺(A)`.",
      "statement": "theorem objects_right_acyclic (X : A) :\n    (functorPlus F).HasPointwiseRightDerivedFunctorAt (qisPlus (A := A))\n        ((HomotopyCategory.Plus.singleFunctor A 0).obj X) ∧\n      IsIso ((canonicalPlus F).app\n        ((HomotopyCategory.Plus.singleFunctor A 0).obj X))",
@@ -6937,7 +6937,7 @@
     {
      "name": "Stacks.DerivedFunctor.HigherDerivedOfExact.higherDerived_eq_zero",
      "kind": "theorem",
-     "line": 488,
+     "line": 487,
      "private": false,
      "doc": "**Statement (5a): `RⁱF = 0` for `i ≠ 0`.**\nFor every integer `i ≠ 0`, the functor `RⁱF = Hⁱ ∘ RF : A ⥤ B` is the zero functor;\nequivalently `Hⁱ(RF(A[0])) = 0` for all objects `A` and all `i ≠ 0`.",
      "statement": "theorem higherDerived_eq_zero (i : ℤ) (hi : i ≠ 0) :\n    IsZero (higherDerived F i)",
@@ -8564,7 +8564,7 @@
     {
      "name": "SSet.skeleton_obj_eq_top_and_hasDimensionLE",
      "kind": "theorem",
-     "line": 968,
+     "line": 970,
      "private": false,
      "doc": "**Stacks 017T**.\nThe sub-simplicial set generated by the simplices of `X` in degrees at most `n` is\n`X.skeleton (n + 1)`. It agrees with `X` through degree `n`, and every simplex in a higher degree\nis degenerate.",
      "statement": "public theorem skeleton_obj_eq_top_and_hasDimensionLE (X : SSet.{u}) (n : ℕ) :\n    (∀ i : ℕ, i ≤ n → (X.skeleton (n + 1)).obj (op (SimplexCategory.mk i)) = ⊤) ∧\n      HasDimensionLE (X.skeleton (n + 1) : SSet) n",
@@ -9151,7 +9151,7 @@
     {
      "name": "CategoryTheory.SimplicialObject.Truncated.hasPointwiseLeftKanExtension",
      "kind": "instance",
-     "line": 146,
+     "line": 148,
      "private": false,
      "doc": "**Stacks 018L**.\nAn `m`-truncated simplicial object `U` of a category `C` with finite colimits has a pointwise\nleft Kan extension along `(SimplexCategory.Truncated.inclusion m).op`: for every `⦋n⦌`, the\ncolimit of `U` over `(⦋n⦌/Δ)^{opp}_{≤ m}` exists. Hence the left adjoint `i_{m!}` of the\nskeleton functor `sk_m` exists (`CategoryTheory.SimplicialObject.Truncated.sk m`, with\nadjunction `CategoryTheory.SimplicialObject.skAdj m`) and `(i_{m!}U)_n` is that colimit.",
      "statement": "public instance hasPointwiseLeftKanExtension (m : ℕ) (U : SimplicialObject.Truncated C m) :\n    (SimplexCategory.Truncated.inclusion m).op.HasPointwiseLeftKanExtension U",
@@ -9176,7 +9176,7 @@
     {
      "name": "CategoryTheory.SimplicialObject.Truncated.underCocone_isColimit",
      "kind": "theorem",
-     "line": 874,
+     "line": 876,
      "private": false,
      "doc": "**Stacks 018M**.\nLet `C` be a category and let `U` be an `m`-truncated simplicial object of `C`. For an object\n`[n]` of `Δ_{≤ m}` the cocone `underCocone`, with apex `U_n` and leg `U(α) : U_k → U_n` at an\nobject `α : [n] → [k]`, exhibits `U_n` as the colimit of the diagram `U(n)`.",
      "statement": "theorem underCocone_isColimit : Nonempty (IsColimit (underCocone U n))",
@@ -9216,7 +9216,7 @@
     {
      "name": "SSet.Truncated.mem_degenerate_sk_obj",
      "kind": "theorem",
-     "line": 934,
+     "line": 936,
      "private": false,
      "doc": "**Stacks 018O**.\nFor an `m`-truncated simplicial set `U` and `n > m`, every `n`-simplex of\n`i_{m!} U = (SSet.Truncated.sk m).obj U` is degenerate.",
      "statement": "theorem mem_degenerate_sk_obj (m : ℕ) (U : SSet.Truncated m) (n : ℕ) (hn : m < n)\n    (x : ((Truncated.sk m).obj U).obj (op (SimplexCategory.mk n))) :\n    x ∈ ((Truncated.sk m).obj U).degenerate n",
@@ -9236,7 +9236,7 @@
     {
      "name": "SSet.exists_iso_skeleton_hom_ι_eq_skAdj_counit",
      "kind": "theorem",
-     "line": 286,
+     "line": 288,
      "private": false,
      "doc": "**Stacks 018P**.\nFor a simplicial set `X` and `n : ℕ`, the canonical morphism `i_{n!} sk_n X ⟶ X`, i.e. the counit\nof the adjunction `SSet.skAdj n`, factors as an isomorphism from `(sk n).obj X` onto the\nsubcomplex `X.skeleton (n + 1)` generated by the simplices of dimension `≤ n`, followed by the\ninclusion of that subcomplex.",
      "statement": "public theorem exists_iso_skeleton_hom_ι_eq_skAdj_counit (X : SSet.{u}) (n : ℕ) :\n    ∃ e : (sk n).obj X ≅ (X.skeleton (n + 1) : SSet),\n      e.hom ≫ Subcomplex.ι _ = (skAdj n).counit.app X",
@@ -9256,7 +9256,7 @@
     {
      "name": "SSet.Subcomplex.isPushout_boundary_ι",
      "kind": "theorem",
-     "line": 417,
+     "line": 419,
      "private": false,
      "doc": "**Stacks 018R**.\nLet `U` be a simplicial subset of a simplicial set\n`V` and let `x` be an `n`-simplex of `V` not in `U` such that `U` contains all simplices of `V`\nof dimension `< n` (`hlt`), `x` is the only `n`-simplex of `V` outside `U` (`hn`), and every\nsimplex of `V` outside `U` in a degree `> n` is degenerate (`hgt`). Then the square formed by\nthe boundary inclusion `∂Δ[n] ⟶ Δ[n]`, the inclusion `U ⟶ V`, and the morphism\n`Δ[n] ⟶ V` classifying `x` is a pushout square: `V = U ∐_{∂Δ[n]} Δ[n]`.",
      "statement": "public theorem isPushout_boundary_ι {V : SSet.{u}} {U : V.Subcomplex} {n : ℕ} (x : V _⦋n⦌)\n    (hx : x ∉ U.obj (op ⦋n⦌)) (hlt : V.skeleton n ≤ U)\n    (hn : ∀ y : V _⦋n⦌, y ∈ U.obj (op ⦋n⦌) ∨ y = x)\n    (hgt : ∀ j : ℕ, n < j → ∀ z : V _⦋j⦌, z ∉ U.obj (op ⦋j⦌) → z ∈ V.degenerate j)\n    (hbd : range (∂Δ[n].ι ≫ yonedaEquiv.symm x) ≤ U) :\n    IsPushout (lift (∂Δ[n].ι ≫ yonedaEquiv.symm x) hbd) ∂Δ[n].ι U.ι (yonedaEquiv.symm x)",
@@ -9276,7 +9276,7 @@
     {
      "name": "SSet.Subcomplex.exists_monotone_sup_ofSimplex_eq_top",
      "kind": "theorem",
-     "line": 537,
+     "line": 539,
      "private": false,
      "doc": "**Stacks 018S**.\nLet `U` be a simplicial subset of a simplicial set `V` such that only finitely\nmany nondegenerate simplices of `V` lie outside `U`. Then there are `r : ℕ` and an increasing\nsequence `W` of simplicial subsets of `V` with `W 0 = U` and `W r = V` such that, for each\n`i < r`, the subcomplex `W (i + 1)` is obtained from `W i` by adjoining a single simplex `x`\nof `V` which does not lie in `W i` and whose boundary does; equivalently, by\n`SSet.Subcomplex.isPushout_boundary_ι`, each `W i ⊆ W (i + 1)` is the attachment of a cell along\n`∂Δ[n] ⟶ Δ[n]`.",
      "statement": "public theorem exists_monotone_sup_ofSimplex_eq_top {V : SSet.{u}} (U : V.Subcomplex)\n    [Finite U.N] :\n    ∃ (r : ℕ) (W : ℕ → V.Subcomplex), Monotone W ∧ W 0 = U ∧ W r = ⊤ ∧\n      ∀ i < r, ∃ (n : ℕ) (x : V _⦋n⦌), x ∉ (W i).obj (op ⦋n⦌) ∧\n        range (∂Δ[n].ι ≫ yonedaEquiv.symm x) ≤ W i ∧\n        W (i + 1) = W i ⊔ ofSimplex x",
@@ -9296,7 +9296,7 @@
     {
      "name": "AlgebraicTopology.NormalizedMooreComplex.objX_sk_obj_eq_bot",
      "kind": "theorem",
-     "line": 586,
+     "line": 588,
      "private": false,
      "doc": "**Stacks 018T**.\nLet `A` be an abelian category and let `U` be an `m`-truncated simplicial object of `A`. For\n`n > m` the degree `n` normalized Moore subobject of the simplicial object `i_{m!}U` obtained\nfrom `U` by the left adjoint `CategoryTheory.SimplicialObject.Truncated.sk m` of truncation is\nthe zero subobject: `N(i_{m!}U)ₙ = 0`.",
      "statement": "public theorem objX_sk_obj_eq_bot {m : ℕ}\n    [∀ F : (SimplexCategory.Truncated m)ᵒᵖ ⥤ A,\n      (SimplexCategory.Truncated.inclusion m).op.HasPointwiseLeftKanExtension F]\n    (U : SimplicialObject.Truncated A m) {n : ℕ} (hmn : m < n) :\n    objX ((SimplicialObject.Truncated.sk m).obj U) n = ⊥",
@@ -9316,7 +9316,7 @@
     {
      "name": "CategoryTheory.SimplicialObject.isLeast_subobject_mk_skAdj_counit_app",
      "kind": "theorem",
-     "line": 665,
+     "line": 667,
      "private": false,
      "doc": "**Stacks 018U**.\nLet `U` be a simplicial object of an abelian category `A` and let `n : ℕ`.\nThe canonical morphism `i_{n!} sk_n U ⟶ U` — the counit of `i_{n!} ⊣ sk_n` — is in each degree\n`m` a monomorphism, and the subobject of `U_m` it defines is the least subobject through which\nevery operator `U(φ) : U_i ⟶ U_m` with `φ : ⦋m⦌ → ⦋i⦌` and `i ≤ n` factors, that is, the sum\n`U'_m = Σ_{φ : ⦋m⦌ → ⦋i⦌, i ≤ n} Im(U(φ))`.",
      "statement": "public theorem isLeast_subobject_mk_skAdj_counit_app (U : SimplicialObject A) (n m : ℕ) :\n    ∃ _ : Mono (((skAdj n).counit.app U).app (op ⦋m⦌)),\n      IsLeast {P | ∀ i ≤ n, ∀ φ : (⦋m⦌ : SimplexCategory) ⟶ ⦋i⦌, P.Factors (U.map φ.op)}\n        (Subobject.mk (((skAdj n).counit.app U).app (op ⦋m⦌)))",
@@ -9336,7 +9336,7 @@
     {
      "name": "CategoryTheory.SimplicialObject.nonempty_representableBy_hom_sk_stdSimplex",
      "kind": "theorem",
-     "line": 796,
+     "line": 798,
      "private": false,
      "doc": "**Stacks 018V**.\nLet `V` be a simplicial object of a category `C` and let `n m : ℕ`, and assume the `n`-th\ncoskeleton of `C` exists pointwise, as it does when `C` has finite limits. Then the object of\n`m`-simplices of `cosk_n sk_n V` represents the presheaf\n`X ↦ Mor_{Simp(C)}(X × i_{n!} sk_n Δ[m], V)` on `C`, equally\n`X ↦ Mor_{SSet}(i_{n!} sk_n Δ[m], V ⋙ coyoneda.obj (op X))`; that is,\n`(cosk_n sk_n V)_m = Hom(i_{n!} sk_n Δ[m], V)₀`. For `m = n + 1` the simplicial\nset `i_{n!} sk_n Δ[n + 1]` is the boundary `∂Δ[n + 1]`, and a morphism\n`X ⟶ (cosk_n sk_n V)_{n + 1}` is a matching family of `(n + 1)`-simplices of `V` with values in\n`X`.",
      "statement": "public theorem nonempty_representableBy_hom_sk_stdSimplex {C : Type u} [Category.{v} C] (n : ℕ)\n    [∀ F : (SimplexCategory.Truncated n)ᵒᵖ ⥤ C,\n      (SimplexCategory.Truncated.inclusion n).op.HasPointwiseRightKanExtension F]\n    (V : SimplicialObject C) (m : ℕ) :\n    Nonempty ((coyoneda ⋙ (Functor.whiskeringLeft SimplexCategoryᵒᵖ C (Type v)).obj V ⋙\n      coyoneda.obj (op ((sk n).obj Δ[m]))).RepresentableBy (((cosk n).obj V) _⦋m⦌))",
@@ -10882,7 +10882,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Topology/Sheaves/Modules/SupportSection.lean",
-      "line": 101
+      "line": 100
      }
     },
     {
@@ -10895,7 +10895,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Topology/Sheaves/Modules/SupportSection.lean",
-      "line": 95
+      "line": 94
      }
     }
    ]
@@ -10906,7 +10906,7 @@
     {
      "name": "AlgebraicGeometry.RingedSpace.ModuleSheaf.isClosed_suppSection",
      "kind": "theorem",
-     "line": 130,
+     "line": 129,
      "private": false,
      "doc": "The support of a section `s : F(U)` is closed in `U`, for the subspace topology on `U`.",
      "statement": "theorem isClosed_suppSection (F : ModuleSheaf X) (U : Opens X.carrier)\n    (s : F.toPresheaf.obj (Opposite.op U)) :\n    IsClosed {x : U | (x : X.carrier) ∈ F.suppSection U s}",
@@ -10920,7 +10920,7 @@
     {
      "name": "AlgebraicGeometry.RingedSpace.ModuleSheaf.suppSection_smul_subset",
      "kind": "theorem",
-     "line": 155,
+     "line": 154,
      "private": false,
      "doc": "For `f : O_X(U)` and `s : F(U)`, `Supp(f • s) ⊆ Supp(f) ∩ Supp(s)`.",
      "statement": "theorem suppSection_smul_subset (F : ModuleSheaf X) (U : Opens X.carrier)\n    (f : (X.presheafRing).obj (Opposite.op U)) (s : F.toPresheaf.obj (Opposite.op U)) :\n    F.suppSection U (f • s) ⊆ X.suppRingSection U f ∩ F.suppSection U s",
@@ -10934,7 +10934,7 @@
     {
      "name": "AlgebraicGeometry.RingedSpace.ModuleSheaf.suppSection_add_subset",
      "kind": "theorem",
-     "line": 172,
+     "line": 171,
      "private": false,
      "doc": "For `s s' : F(U)`, `Supp(s + s') ⊆ Supp(s) ∪ Supp(s')`.",
      "statement": "theorem suppSection_add_subset (F : ModuleSheaf X) (U : Opens X.carrier)\n    (s s' : F.toPresheaf.obj (Opposite.op U)) :\n    F.suppSection U (s + s') ⊆ F.suppSection U s ∪ F.suppSection U s'",
@@ -10948,7 +10948,7 @@
     {
      "name": "AlgebraicGeometry.RingedSpace.ModuleSheaf.mem_supp_iff",
      "kind": "theorem",
-     "line": 187,
+     "line": 186,
      "private": false,
      "doc": "A point `x` lies in `Supp(F)` if and only if there exist an open set `U` with `x ∈ U` and a\nsection `s : F(U)` with `x ∈ Supp(s)`. Equivalently, `Supp(F)` is the union over all `(U, s)` of\n`Supp(s)`.",
      "statement": "theorem mem_supp_iff (F : ModuleSheaf X) (x : X.carrier) :\n    x ∈ F.supp ↔ ∃ (U : Opens X.carrier) (s : F.toPresheaf.obj (Opposite.op U)),\n      x ∈ F.suppSection U s",
@@ -10962,7 +10962,7 @@
     {
      "name": "AlgebraicGeometry.RingedSpace.ModuleSheaf.suppSection_map_subset",
      "kind": "theorem",
-     "line": 200,
+     "line": 199,
      "private": false,
      "doc": "For a morphism `φ : F ⟶ G` of `O_X`-modules and `s : F(U)`, `Supp(φ(s)) ⊆ Supp(s)`.",
      "statement": "theorem suppSection_map_subset (F G : ModuleSheaf X)\n    (φ : PresheafOfModules.Hom F.toPresheaf G.toPresheaf) (U : Opens X.carrier)\n    (s : F.toPresheaf.obj (Opposite.op U)) :\n    G.suppSection U ((φ.app (Opposite.op U)) s) ⊆ F.suppSection U s",
@@ -11020,7 +11020,7 @@
     {
      "name": "Stacks.ClosedImmersion.exactFunctor_closedInclusionPushforward",
      "kind": "theorem",
-     "line": 148,
+     "line": 149,
      "private": false,
      "doc": "**Stacks 01AX, exactness.** Pushforward of sheaves of abelian groups along a closed\nembedding `i : Z ⟶ X` is an exact functor `Ab(Z) ⥤ Ab(X)`.\n\nExactness is detected on stalks. Over a point of the image of `i` the stalk of `i_* 𝒜` is the\nstalk of `𝒜`, naturally in `𝒜`, because a closed embedding is inducing; over a point off the\nimage the stalk of `i_* 𝒜` vanishes.",
      "statement": "theorem exactFunctor_closedInclusionPushforward (hi : IsClosedEmbedding i.hom) :\n    exactFunctor (TopCat.Sheaf AddCommGrpCat.{u} Z) (TopCat.Sheaf AddCommGrpCat.{u} X)\n      (closedInclusionPushforward Z X i)",
@@ -11034,7 +11034,7 @@
     {
      "name": "Stacks.ClosedImmersion.preservesFiniteLimits_closedInclusionPushforward",
      "kind": "theorem",
-     "line": 166,
+     "line": 167,
      "private": false,
      "doc": "**Stacks 01AX, exactness.** Pushforward along a closed embedding preserves finite\nlimits.",
      "statement": "theorem preservesFiniteLimits_closedInclusionPushforward (hi : IsClosedEmbedding i.hom) :\n    PreservesFiniteLimits (closedInclusionPushforward Z X i)",
@@ -11048,7 +11048,7 @@
     {
      "name": "Stacks.ClosedImmersion.preservesFiniteColimits_closedInclusionPushforward",
      "kind": "theorem",
-     "line": 173,
+     "line": 174,
      "private": false,
      "doc": "**Stacks 01AX, exactness.** Pushforward along a closed embedding preserves finite\ncolimits.",
      "statement": "theorem preservesFiniteColimits_closedInclusionPushforward (hi : IsClosedEmbedding i.hom) :\n    PreservesFiniteColimits (closedInclusionPushforward Z X i)",
@@ -11062,7 +11062,7 @@
     {
      "name": "Stacks.ClosedImmersion.essImage_closedInclusionPushforward_iff_forall_stalk_isZero",
      "kind": "theorem",
-     "line": 213,
+     "line": 214,
      "private": false,
      "doc": "**Stacks 01AX, essential image.** A sheaf `G` of abelian groups on `X` is in the essential\nimage of pushforward along the closed embedding `i : Z ⟶ X` if and only if the stalk of `G`\nvanishes at every point outside the image of `i`.\n\nThe forward direction is Stacks 00AG\n(`closedInclusion_pushforward_essImage_stalk_isZero`). For the converse the preimage is the\nsheafification `ℱ` of `i^{-1} G`; the canonical morphism `η : G ⟶ i_* ℱ` is an isomorphism\nbecause it is one on every stalk: off the image of `i` both stalks vanish, and at `i z` the\ncomposite of the stalk of `η` with the isomorphism `(i_* ℱ)_{i z} ⟶ ℱ_z` is an isomorphism by\n`stalkFunctor_map_unit_comp_stalkPushforward` together with\n`TopCat.Presheaf.stalkFunctor_map_unit_toSheafify_isIso`.",
      "statement": "theorem essImage_closedInclusionPushforward_iff_forall_stalk_isZero\n    (hi : IsClosedEmbedding i.hom) (G : TopCat.Sheaf AddCommGrpCat.{u} X) :\n    (closedInclusionPushforward Z X i).essImage G ↔\n      ∀ x : X, x ∉ Set.range i.hom → IsZero (G.presheaf.stalk x)",
@@ -11081,7 +11081,7 @@
     {
      "name": "Stacks.ClosedImmersion.essImage_closedInclusionPushforward_iff_support_subset",
      "kind": "theorem",
-     "line": 251,
+     "line": 252,
      "private": false,
      "doc": "**Stacks 01AX, essential image.** The essential image of pushforward along a closed\nembedding `i : Z ⟶ X` consists exactly of the sheaves of abelian groups whose support is\ncontained in the image of `i`.\n\nThis is the source's phrasing of\n`essImage_closedInclusionPushforward_iff_forall_stalk_isZero`, since the support of an abelian\nsheaf is by definition the set of points with nonzero stalk.",
      "statement": "theorem essImage_closedInclusionPushforward_iff_support_subset\n    (hi : IsClosedEmbedding i.hom) (G : TopCat.Sheaf AddCommGrpCat.{u} X) :\n    (closedInclusionPushforward Z X i).essImage G ↔\n      Stacks.AbelianSheaf.support G ⊆ Set.range i.hom",
@@ -11102,7 +11102,7 @@
     {
      "name": "closedInclusion_pushforward_faithful",
      "file": "StacksFrontier/Topology/Sheaves/ClosedImmersion/AbelianExact.lean",
-     "line": 283,
+     "line": 284,
      "tier": "StacksFrontier",
      "comment": "fully faithful: faithfulness",
      "ega": [],
@@ -11115,7 +11115,7 @@
     {
      "name": "closedInclusion_pushforward_full",
      "file": "StacksFrontier/Topology/Sheaves/ClosedImmersion/AbelianExact.lean",
-     "line": 284,
+     "line": 285,
      "tier": "StacksFrontier",
      "comment": "fully faithful: fullness",
      "ega": [],
@@ -11128,7 +11128,7 @@
     {
      "name": "ClosedImmersionSheaves.sheaf_pullback_pushforward_counit_isIso",
      "file": "StacksFrontier/Topology/Sheaves/ClosedImmersion/AbelianExact.lean",
-     "line": 285,
+     "line": 286,
      "tier": "StacksFrontier",
      "comment": "`i^{-1}` is a left inverse to `i_*`: the counit of `i^{-1} ⊣ i_*` is an\n  isomorphism",
      "ega": [],
@@ -11408,7 +11408,7 @@
     {
      "name": "Stacks.SheafOfModules.LocallySurjective.main_theorem",
      "kind": "theorem",
-     "line": 660,
+     "line": 654,
      "private": false,
      "doc": "Let `(X, O_X)` be a ringed space and `φ : G ⟶ F` a homomorphism of `O_X`-modules. Suppose `F`\nis of finite type and the induced map on stalks at `x` is surjective. Then there is an open\nneighbourhood `U` of `x` over which `φ` is surjective, i.e. for every `y ∈ U` the induced map on\nthe stalk at `y` is surjective.",
      "statement": "theorem main_theorem\n    {F G : SheafOfModules.{u} R} (φ : G ⟶ F)\n    (hF : SheafOfModules.IsFiniteType.{u, u, u} F) (x : X)\n    (hx : SurjOnStalk φ x) :\n    ∃ U : TopologicalSpace.Opens X, x ∈ U ∧ ∀ y ∈ U, SurjOnStalk φ y",
@@ -12125,7 +12125,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Algebra/Category/ModuleCat/Sheaf/CoherentFinitePresentation.lean",
-      "line": 399
+      "line": 398
      }
     }
    ]
@@ -12136,7 +12136,7 @@
     {
      "name": "isFinitePresentation_of_isCoherent",
      "kind": "theorem",
-     "line": 418,
+     "line": 417,
      "private": false,
      "doc": "**Stacks Tag 01BW, implication (1): coherent ⟹ finite presentation.**\nA coherent sheaf of modules over a ringed space is of finite presentation.\n\nThe decomposition into `bind_isFinitePresentation` (Lemma A) and\n`over_quasicoherentData_isFP_of_finiteGenerators_finiteKernel` (Lemma B) makes\nthis body fully proved (no open goals): take a finite-type local-generators datum,\napply coherence condition (2) to the finite generators over each cover open to\nlearn the kernel is finite type, feed that to Lemma B, and glue with Lemma A.",
      "statement": "theorem isFinitePresentation_of_isCoherent (M : SheafOfModules.{u} R)\n    [M.IsCoherent] : M.IsFinitePresentation",
@@ -12160,7 +12160,7 @@
     {
      "name": "isQuasicoherent_of_isFinitePresentation",
      "kind": "theorem",
-     "line": 445,
+     "line": 444,
      "private": false,
      "doc": "**Stacks Tag 01BW, implication (2): finite presentation ⟹ quasi-coherent.**\nA sheaf of modules of finite presentation is quasi-coherent. (This is immediate\nfrom the definitions, since finite free modules are free modules; in Mathlib it\nis recorded as an instance.)",
      "statement": "theorem isQuasicoherent_of_isFinitePresentation (M : SheafOfModules.{u} R)\n    [M.IsFinitePresentation] : M.IsQuasicoherent",
@@ -12563,7 +12563,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Algebra/Category/ModuleCat/Sheaf/LocallyFreePullback.lean",
-      "line": 258
+      "line": 257
      }
     },
     {
@@ -12576,7 +12576,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Algebra/Category/ModuleCat/Sheaf/LocallyFreeRank.lean",
-      "line": 1233
+      "line": 1231
      }
     },
     {
@@ -12613,7 +12613,7 @@
     {
      "name": "RS.Modules.IsLocallyFree",
      "kind": "def",
-     "line": 163,
+     "line": 162,
      "private": false,
      "doc": "Definition 1 (locally free, Tag 01C6): a sheaf of `O_X`-modules `M` is locally free if\nevery point `x ∈ X` has an open neighbourhood `U` such that the restriction `M|_U` is\nisomorphic, as a sheaf of `O_X|_U`-modules, to a free module `⨁_{i ∈ I} (O_X|_U)` for some\nindex type `I` (allowed to be arbitrary and to depend on `x`).\n\nNo finiteness is imposed on `I`, nor any bound on its cardinality: it ranges over all of\n`Type u`, the universe in which the structure sheaf of `X` takes its values and hence the only\none in which `SheafOfModules.free` forms a direct sum of copies of `O_X|_U`. The finite and\nfixed-rank refinements, parts (2) and (3) of the same definition, are\n`AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFree` and `.IsFiniteLocallyFreeOfRank`.",
      "statement": "def RS.Modules.IsLocallyFree {X : AlgebraicGeometry.RingedSpace.{u, u}}\n    (M : RS.Modules X) : Prop",
@@ -12731,7 +12731,7 @@
     {
      "name": "pullback_isLocallyFree",
      "kind": "theorem",
-     "line": 258,
+     "line": 257,
      "private": false,
      "doc": "Statement 1 (Stacks Tag 01C8, Lemma 17.14.3): the pullback `f^*G` of a locally free\nsheaf of modules `G` along a morphism of ringed spaces `f` is locally free.",
      "statement": "theorem pullback_isLocallyFree {X Y : AlgebraicGeometry.RingedSpace.{u, u}} (f : X ⟶ Y)\n    (G : RS.Modules Y) (hG : RS.Modules.IsLocallyFree G) :\n    RS.Modules.IsLocallyFree ((RS.Modules.pullback f).obj G)",
@@ -12764,7 +12764,7 @@
     {
      "name": "LocallyFreeRank.exists_locallyConstant_rank",
      "kind": "theorem",
-     "line": 1233,
+     "line": 1231,
      "private": false,
      "doc": "**Stacks Tag 01C9.**  Let `X` be a ringed space whose structure sheaf `O_X` is a sheaf\nof commutative rings all of whose stalks `O_{X,x}` are nonzero, and let `F` be a locally\nfree sheaf of `O_X`-modules.  Then there is a locally constant function\n`rank_F : X → Cardinal` such that for every point `x` and every trivialisation `t` of `F` on\nan open neighbourhood `U` of `x`, the cardinality of the index set of `t` equals `rank_F x`.\n\nThis single statement encodes both that the rank at a point is well defined (independent of\nthe trivialisation chosen) and that the resulting function is locally constant.",
      "statement": "theorem exists_locallyConstant_rank\n    (X : TopCat.{u})\n    (O : Sheaf (Opens.grothendieckTopology X) CommRingCat.{u})\n    (hO : StalksNontrivial X O)\n    (F : SheafOfModules.{u} (toRingSheaf X O))\n    (hF : IsLocallyFree X (toRingSheaf X O) F) :\n    ∃ rankF : X → Cardinal.{u},\n      IsLocallyConstant rankF ∧\n      ∀ (x : X) (U : Opens X), x ∈ U →\n        ∀ t : Trivialization X (toRingSheaf X O) F U, t.rank = rankF x",
@@ -13188,7 +13188,7 @@
     {
      "name": "AlgebraicGeometry.tensorSheaf_isQuasicoherent",
      "kind": "instance",
-     "line": 559,
+     "line": 560,
      "private": false,
      "doc": "**Stacks Project, Tag 01CE.** The tensor product of two quasi-coherent\nmodules on a ringed space is quasi-coherent.",
      "statement": "instance tensorSheaf_isQuasicoherent\n    (X : AlgebraicGeometry.RingedSpace.{u, u})\n    (F G : SheafOfModules.{u} ((Stacks.SheafOfModules.Tensor.ringSheaf X.sheaf)))\n    [F.IsQuasicoherent] [G.IsQuasicoherent] :\n    ((((Stacks.SheafOfModules.Tensor.sheafTensor ⟨((X)).presheaf, ((X)).IsSheaf⟩).obj (F)).obj\n        (G))).IsQuasicoherent",
@@ -13684,7 +13684,7 @@
     {
      "name": "Stacks.SheafOfModules.isQuasicoherent_symmetricPower",
      "kind": "theorem",
-     "line": 760,
+     "line": 761,
      "private": false,
      "doc": "**Each symmetric power of a quasi-coherent sheaf of modules on a ringed space is\nquasi-coherent.** A presentation of the module over an open presents every symmetric power of it\nover that same open, by `Stacks.SheafOfModules.nonempty_presentation_symmetricPower_over`, so the\ncovering family which presents the module presents the symmetric power too.",
      "statement": "theorem isQuasicoherent_symmetricPower (n : ℕ) : (A.symmetricPower n).IsQuasicoherent",
@@ -13896,7 +13896,7 @@
     {
      "name": "Stacks.SheafOfModules.isQuasicoherent_symmetricAlgebraSheaf_of_isQuasicoherent",
      "kind": "theorem",
-     "line": 776,
+     "line": 777,
      "private": false,
      "doc": "**The symmetric algebra of a quasi-coherent sheaf of modules on a ringed space is\nquasi-coherent.** The covering family is the one that presents `F`; no degree needs a smaller\nopen, because\n`Stacks.SheafOfModules.nonempty_presentation_symmetricPower_over` presents every degree over\nthat same open.",
      "statement": "theorem isQuasicoherent_symmetricAlgebraSheaf_of_isQuasicoherent :\n    A.symmetricAlgebraSheaf.IsQuasicoherent",
@@ -13910,7 +13910,7 @@
     {
      "name": "Stacks.SheafOfModules.isQuasicoherent_exteriorAlgebraSheaf_of_isQuasicoherent",
      "kind": "theorem",
-     "line": 785,
+     "line": 786,
      "private": false,
      "doc": "**The exterior algebra of a quasi-coherent sheaf of modules on a ringed space is\nquasi-coherent.**",
      "statement": "theorem isQuasicoherent_exteriorAlgebraSheaf_of_isQuasicoherent :\n    A.exteriorAlgebraSheaf.IsQuasicoherent",
@@ -13944,7 +13944,7 @@
     {
      "name": "Stacks.SheafOfModules.internalHomTensorIso",
      "kind": "def",
-     "line": 270,
+     "line": 271,
      "private": false,
      "doc": "The sheaf-hom out of a tensor product is canonically the corresponding iterated sheaf-hom:\n`ℋom(F ⊗ G, H) ≅ ℋom(F, ℋom(G, H))`.",
      "statement": "noncomputable def internalHomTensorIso\n    (F G H : _root_.SheafOfModules.{u} (structureSheafRing X)) :\n    sheafHomSpace X (((Tensor.sheafTensor ⟨X.presheaf, X.IsSheaf⟩).obj F).obj G) H ≅\n      sheafHomSpace X F (sheafHomSpace X G H)",
@@ -13958,7 +13958,7 @@
     {
      "name": "Stacks.SheafOfModules.internalHomTensorIso_hom_app_tmul",
      "kind": "theorem",
-     "line": 285,
+     "line": 286,
      "private": false,
      "doc": "The canonical sheaf-hom isomorphism is currying: on every open, its evaluation on two\nlocal sections agrees with evaluation on their pure tensor.",
      "statement": "theorem internalHomTensorIso_hom_app_tmul\n    (U : Opens X.carrier)\n    (s : (sheafHomSpace X\n      (((Tensor.sheafTensor ⟨X.presheaf, X.IsSheaf⟩).obj F).obj G) H).val.obj (op U))\n    (f : F.val.obj (op U)) (g : G.val.obj (op U)) :\n    evalNestedInternalHomSection X U\n        ((internalHomTensorIso X F G H).hom.val.app (op U) s) f g =\n      evalTensorHomSection X U s f g",
@@ -13972,7 +13972,7 @@
     {
      "name": "Stacks.SheafOfModules.tensorHomEquiv",
      "kind": "def",
-     "line": 308,
+     "line": 309,
      "private": false,
      "doc": "Giving a morphism `F ⊗ G ⟶ H` is canonically equivalent to giving a morphism\n`F ⟶ ℋom(G, H)`.",
      "statement": "noncomputable def tensorHomEquiv\n    (F G H : _root_.SheafOfModules.{u} (structureSheafRing X)) :\n    (((Tensor.sheafTensor ⟨X.presheaf, X.IsSheaf⟩).obj F).obj G ⟶ H) ≃ (F ⟶ sheafHomSpace X G H)",
@@ -13986,7 +13986,7 @@
     {
      "name": "Stacks.SheafOfModules.tensorHomEquiv_isTensorCurry",
      "kind": "theorem",
-     "line": 320,
+     "line": 321,
      "private": false,
      "doc": "The forward direction of `tensorHomEquiv` is the canonical currying map.",
      "statement": "theorem tensorHomEquiv_isTensorCurry\n    (t : ((Tensor.sheafTensor ⟨X.presheaf, X.IsSheaf⟩).obj F).obj G ⟶ H) :\n    IsTensorCurry X t (tensorHomEquiv X F G H t)",
@@ -14000,7 +14000,7 @@
     {
      "name": "Stacks.SheafOfModules.internalHomTensorIso_natural_left",
      "kind": "theorem",
-     "line": 390,
+     "line": 391,
      "private": false,
      "doc": "The canonical isomorphism commutes with precomposition in its first argument.",
      "statement": "theorem internalHomTensorIso_natural_left\n    {F' : _root_.SheafOfModules.{u} (structureSheafRing X)} (f : F' ⟶ F) :\n    (internalHomTensorIso X F G H).hom ≫ sheafHomMapLeft X f =\n      sheafHomMapLeft X ((Functor.uncurry.obj (Tensor.sheafTensor ⟨X.presheaf, X.IsSheaf⟩)).map\n        ((f, 𝟙 G) : (_, _) ⟶ (_, _))) ≫\n        (internalHomTensorIso X F' G H).hom",
@@ -14014,7 +14014,7 @@
     {
      "name": "Stacks.SheafOfModules.internalHomTensorIso_natural_middle",
      "kind": "theorem",
-     "line": 402,
+     "line": 403,
      "private": false,
      "doc": "The canonical isomorphism commutes with precomposition in its second argument.",
      "statement": "theorem internalHomTensorIso_natural_middle\n    {G' : _root_.SheafOfModules.{u} (structureSheafRing X)} (g : G' ⟶ G) :\n    (internalHomTensorIso X F G H).hom ≫ sheafHomMapRight X (sheafHomMapLeft X g) =\n      sheafHomMapLeft X ((Functor.uncurry.obj (Tensor.sheafTensor ⟨X.presheaf, X.IsSheaf⟩)).map\n        ((𝟙 F, g) : (_, _) ⟶ (_, _))) ≫\n        (internalHomTensorIso X F G' H).hom",
@@ -14028,7 +14028,7 @@
     {
      "name": "Stacks.SheafOfModules.internalHomTensorIso_natural_right",
      "kind": "theorem",
-     "line": 414,
+     "line": 415,
      "private": false,
      "doc": "The canonical isomorphism commutes with postcomposition in its target.",
      "statement": "theorem internalHomTensorIso_natural_right\n    {H' : _root_.SheafOfModules.{u} (structureSheafRing X)} (h : H ⟶ H') :\n    sheafHomMapRight X h ≫ (internalHomTensorIso X F G H').hom =\n      (internalHomTensorIso X F G H).hom ≫ sheafHomMapRight X (sheafHomMapRight X h)",
@@ -14048,7 +14048,7 @@
     {
      "name": "sheafHom_leftExact_fst",
      "kind": "theorem",
-     "line": 354,
+     "line": 351,
      "private": false,
      "doc": "Left exactness of `SheafHom` in the first argument. Given an exact sequence\n`F₂ --α--> F₁ --β--> F → 0` of `O_X`-modules (encoded as the exact `ComposableArrows`\n`F₂ → F₁ → F → 0`, whose final node forces `β` epi), and internal homs `SheafHom(F,G)`,\n`SheafHom(F₁,G)`, `SheafHom(F₂,G)` with induced precomposition maps `β* = mβ`, `α* = mα`\n(morphisms of `O_X`-modules), the induced sequence of `O_X`-modules\n  `0 → SheafHom(F, G) --β*--> SheafHom(F₁, G) --α*--> SheafHom(F₂, G)`\nis exact in `SheafOfModules R` (`β*` is mono and `im β* = ker α*`).",
      "statement": "theorem sheafHom_leftExact_fst\n    (F₂ F₁ F G : SheafOfModules.{v} (structureSheaf Rc)) (α : F₂ ⟶ F₁) (β : F₁ ⟶ F)\n    (hin : (ComposableArrows.mk₃ α β (0 : F ⟶ 0)).Exact)\n    (HF : SheafHom Rc F G) (HF₁ : SheafHom Rc F₁ G) (HF₂ : SheafHom Rc F₂ G)\n    (mβ : HF.obj ⟶ HF₁.obj) (mα : HF₁.obj ⟶ HF₂.obj)\n    (hmβ : SheafHom.IsPrecomp Rc β HF HF₁ mβ) (hmα : SheafHom.IsPrecomp Rc α HF₁ HF₂ mα) :\n    (ComposableArrows.mk₃\n      (0 : (0 : SheafOfModules.{v} (structureSheaf Rc)) ⟶ HF.obj) mβ mα).Exact",
@@ -14076,7 +14076,7 @@
     {
      "name": "sheafHom_leftExact_snd",
      "kind": "theorem",
-     "line": 417,
+     "line": 412,
      "private": false,
      "doc": "Left exactness of `SheafHom` in the second argument. Given an exact sequence\n`0 → G --u--> G₁ --v--> G₂` of `O_X`-modules (encoded as the exact `ComposableArrows`\n`0 → G → G₁ → G₂`, whose first node forces `u` mono), and internal homs `SheafHom(F,G)`,\n`SheafHom(F,G₁)`, `SheafHom(F,G₂)` with induced postcomposition maps `u_* = mu`, `v_* = mv`\n(morphisms of `O_X`-modules), the induced sequence of `O_X`-modules\n  `0 → SheafHom(F, G) --u_*--> SheafHom(F, G₁) --v_*--> SheafHom(F, G₂)`\nis exact in `SheafOfModules R` (`u_*` is mono and `im u_* = ker v_*`).",
      "statement": "theorem sheafHom_leftExact_snd\n    (F G G₁ G₂ : SheafOfModules.{v} (structureSheaf Rc)) (u : G ⟶ G₁) (v : G₁ ⟶ G₂)\n    (hin : (ComposableArrows.mk₃\n      (0 : (0 : SheafOfModules.{v} (structureSheaf Rc)) ⟶ G) u v).Exact)\n    (HG : SheafHom Rc F G) (HG₁ : SheafHom Rc F G₁) (HG₂ : SheafHom Rc F G₂)\n    (mu : HG.obj ⟶ HG₁.obj) (mv : HG₁.obj ⟶ HG₂.obj)\n    (hmu : SheafHom.IsPostcomp Rc u HG HG₁ mu) (hmv : SheafHom.IsPostcomp Rc v HG₁ HG₂ mv) :\n    (ComposableArrows.mk₃\n      (0 : (0 : SheafOfModules.{v} (structureSheaf Rc)) ⟶ HG.obj) mu mv).Exact",
@@ -15662,7 +15662,7 @@
     {
      "name": "Stacks.Injectives.abelianSheaf_enoughInjectives",
      "kind": "instance",
-     "line": 62,
+     "line": 63,
      "private": false,
      "doc": "**Stacks 01DG.** The category of abelian sheaves on a topological space has enough\ninjectives.",
      "statement": "instance abelianSheaf_enoughInjectives (X : TopCat.{u}) :\n    EnoughInjectives (TopCat.Sheaf AddCommGrpCat.{max u v} X)",
@@ -15773,7 +15773,7 @@
     {
      "name": "Stacks.Injectives.SheafificationTowerFactorization.exists_extension_towerIota_succ",
      "kind": "theorem",
-     "line": 430,
+     "line": 431,
      "private": false,
      "doc": "Let `F` be an abelian sheaf and `α ≤ β` a non-maximal stage of the tower, so that\n`α + 1 ≤ β` as well. Let `ι : G₁ ⟶ G₂` be an injective (i.e. monomorphic) map of abelian sheaves\nand let `f : G₁ ⟶ J_α(F)` be a morphism. Then there is a morphism `g : G₂ ⟶ J_{α+1}(F)` making\nthe square with the transition map `ι_{α,α+1} : J_α(F) ⟶ J_{α+1}(F)` commute, i.e.\n`ι ≫ g = f ≫ ι_{α,α+1}`.",
      "statement": "theorem exists_extension_towerIota_succ (β : Ordinal.{u}) (α : Set.Iic β) (hα : ¬ IsMax α)\n    (F : AbSheaf J) {G₁ G₂ : AbSheaf J} (ι : G₁ ⟶ G₂) [Mono ι]\n    (f : G₁ ⟶ towerObj J β α F) :\n    ∃ g : G₂ ⟶ towerObj J β (Order.succ α) F,\n      ι ≫ g = f ≫ towerIota J β (Order.le_succ α) F",
@@ -15793,7 +15793,7 @@
     {
      "name": "Stacks.Injectives.SheafificationTowerFactorization.exists_ordinal_towerFactorsThrough",
      "kind": "theorem",
-     "line": 837,
+     "line": 836,
      "private": false,
      "doc": "Let `{G i}_{i : I}` be a set of abelian sheaves on `C`. There is an ordinal `β`, depending\nonly on `J` and the family `{G i}`, such that for every abelian sheaf `F`, every index `i`, and\nevery morphism `φ : G i → J_β(F)`, there is an ordinal `α < β` such that `φ` factors through\n`J_α(F)`.",
      "statement": "theorem exists_ordinal_towerFactorsThrough {I : Type u} (G : I → AbSheaf J) :\n    ∃ β : Ordinal.{u},\n      ∀ (F : AbSheaf J) (i : I) (φ : G i ⟶ towerTop J β F),\n        ∃ (α : Set.Iic β) (h : (α : Ordinal) < β),\n          TowerFactorsThrough J β\n            (le_of_lt (show α < (⟨β, le_refl β⟩ : Set.Iic β) from h)) F (G i) φ",
@@ -15915,7 +15915,7 @@
     {
      "name": "internalHom_exact_of_injective",
      "kind": "theorem",
-     "line": 898,
+     "line": 897,
      "private": false,
      "doc": "**Statement 1 (Stacks Tag 01DR, abelian-sheaf level).**\nLet `J` be an injective abelian sheaf on a site `(C, K)`. Then the contravariant\ninternal-Hom functor `ℋom(-, J)` is exact: for every short exact sequence\n`0 → F' → F → F'' → 0` of abelian sheaves, encoded as a short complex `S` with\n`S.ShortExact`, the contravariantly induced short complex\n`(ℋom(-, J)) ∘ Sᵒᵖ`, i.e. `0 → ℋom(F'', J) → ℋom(F, J) → ℋom(F', J) → 0`,\nis again short exact.",
      "statement": "theorem internalHom_exact_of_injective (K : GrothendieckTopology C) [HasSheafify K Ab.{max u v}]\n    (J : Sheaf K Ab.{max u v}) [Injective J]\n    (S : ShortComplex (Sheaf K Ab.{max u v})) (hS : S.ShortExact) :\n    (S.op.map (internalHomFunctor K J)).ShortExact",
@@ -15934,7 +15934,7 @@
     {
      "name": "Stacks.Injectives.AbelianDual.dualFunctor_shortExact_of_injective",
      "kind": "theorem",
-     "line": 1249,
+     "line": 1248,
      "private": false,
      "doc": "**Stacks 01DR (Lemma 19.8.1), the statement itself.** The functor `F ↦ F^∨`, with its\nnatural `O`-module structure, is exact when `J` is an injective abelian sheaf: it carries a\nshort exact sequence of sheaves of `O`-modules to a short exact sequence of sheaves of\n`O`-modules.\n\nThe source's proof is \"this because `J` is an injective abelian sheaf\", and that is exactly how\nthis runs: exactness of the forgetful functor to abelian sheaves (Stacks 03DA) reduces the\nclaim to `internalHom_exact_of_injective` above, which is where the injectivity of `J` is\nspent.",
      "statement": "theorem dualFunctor_shortExact_of_injective\n    [HasSheafify K Ab.{max u v}] [K.WEqualsLocallyBijective Ab.{max u v}]\n    (O : Sheaf K CommRingCat.{max u v}) (J : Sheaf K Ab.{max u v}) [Injective J]\n    (S : ShortComplex (SheafOfModules.{max u v} (underlyingRingSheaf O)))\n    (hS : S.ShortExact) :\n    letI := (dualFunctorData O J).preservesZero\n    (S.op.map (dualFunctor O J)).ShortExact",
@@ -16854,7 +16854,7 @@
     {
      "name": "StacksCechPresheaf.ModPresheaf.main_iso",
      "kind": "def",
-     "line": 1231,
+     "line": 1230,
      "private": false,
      "doc": "**Stacks 20.10.3, tag 01EL.** The natural isomorphism of functors\n`Hom_{O_X}(K(U)_•, -) ≅ Č^•(U, -)` itself (the data, not merely its existence), exhibiting the\nisomorphism `Hom_{O_X}(K(U)_•, F) ≅ Č^•(U, F)` as natural in `F`.",
      "statement": "noncomputable def main_iso (U : Cover X I) :\n    homComplexFunctor U ≅ cechComplexFunctor U",
@@ -17273,7 +17273,7 @@
     {
      "name": "Stacks.Cohomology.CechDegreeOneVanishing.cech_h1_vanishing_implies_surjective_on_sections",
      "kind": "theorem",
-     "line": 427,
+     "line": 425,
      "private": false,
      "doc": "**Theorem (Stacks project, Tag 01EU; Lemma 20.11.7).** Let `X` be a (ringed) space and\n`0 → F → G → H → 0` a short exact sequence of abelian sheaves on `X` (the underlying short exact\nsequence of the given short exact sequence of `O_X`-modules), encoded as a short exact\n`ShortComplex` `S` with `S.X₁ = F`, `S.X₂ = G`, `S.X₃ = H`, `S.f = a`, `S.g = b`. Let `U ⊆ X` be\nopen and suppose there is a cofinal system `𝒮` of open coverings of `U` with `Ȟ¹(𝒰, F) = 0` for\nevery `𝒰 ∈ 𝒮`. Then the map on sections over `U` induced by `b`, `b_U : G(U) → H(U)`, is\nsurjective.",
      "statement": "theorem cech_h1_vanishing_implies_surjective_on_sections\n    (S : ShortComplex (TopCat.Sheaf AddCommGrpCat.{0} X)) (hS : S.ShortExact)\n    (U : Opens X)\n    (𝒮 : Set (OpenCovering U)) (hcof : CofinalCoveringSystem 𝒮)\n    (hH1 : ∀ 𝒰 ∈ 𝒮, CechH1IsZero S.X₁.obj 𝒰) :\n    Function.Surjective\n      (((TopCat.Sheaf.forget AddCommGrpCat X).map S.g).app (op U))",
@@ -17454,7 +17454,7 @@
     {
      "name": "Stacks.Cohomology.ModuleComparison.rightDerivedSectionsForgetIso_cocycles",
      "kind": "theorem",
-     "line": 1365,
+     "line": 1366,
      "private": false,
      "doc": "**Stacks 01F1, part (1), canonical comparison in every degree.**  In every degree the\ncomparison sends a cocycle to the same cocycle in an abelian injective resolution, for any\ncomparison `φ` of resolutions extending the identity and any induced map `c` on cocycles.\n\nDegree zero is `rightDerivedSectionsForgetIso_cocycles_zero`; in positive degree this is\n`rightDerivedSectionsForgetIso_cocycles_of_hom_app_eq` with its hypothesis discharged by\n`sectionsComparisonIso_hom_app_succ_eq`.",
      "statement": "theorem rightDerivedSectionsForgetIso_cocycles (n : ℕ) (M : SheafOfModules.{u} R)\n    (I : InjectiveResolution M)\n    (J : InjectiveResolution ((SheafOfModules.toSheaf R).obj M))\n    (φ : ((SheafOfModules.toSheaf R).mapHomologicalComplex\n      (ComplexShape.up ℕ)).obj I.cocomplex ⟶ J.cocomplex)\n    (hφ : (SheafOfModules.toSheaf R).map (I.ι.f 0) ≫ φ.f 0 = J.ι.f 0) :\n    let E := SheafOfModules.evaluation R (op U)\n    let G := forget₂ (ModuleCat.{u} (R.obj.obj (op U))) AddCommGrpCat.{u}\n    let A := (sheafSections (Opens.grothendieckTopology X) AddCommGrpCat.{u}).obj (op U)\n    let K := (E.mapHomologicalComplex (ComplexShape.up ℕ)).obj I.cocomplex\n    let L := (A.mapHomologicalComplex (ComplexShape.up ℕ)).obj J.cocomplex\n    ∀ (c : G.obj (K.cycles n) ⟶ L.cycles n)\n      (_ : c ≫ L.iCycles n = G.map (K.iCycles n) ≫ A.map (φ.f n)),\n      G.map (K.homologyπ n ≫ (I.isoRightDerivedObj E n).inv) ≫\n          (rightDerivedSectionsForgetIso R U n).hom.app M ≫\n          (J.isoRightDerivedObj A n).hom =\n        c ≫ L.homologyπ n",
@@ -18299,7 +18299,7 @@
     {
      "name": "cechProj_comp_cechDiff",
      "kind": "theorem",
-     "line": 665,
+     "line": 664,
      "private": false,
      "doc": "**Statement 1.** The projection `π : C^• → C^•_ord` is a morphism of complexes: each\n`π` in degree `p` is a homomorphism of abelian groups (built into `cechProj`) and it\ncommutes with the differentials, `π ∘ d = d ∘ π`.",
      "statement": "theorem cechProj_comp_cechDiff (F : AbelianPresheaf X) (U : I → Opens X) (p : ℕ) :\n    (cechProj F U (p+1)).comp (cechDiff F U p)\n      = (cechDiffOrd F U p).comp (cechProj F U p)",
@@ -18313,7 +18313,7 @@
     {
      "name": "cechProj_comp_cechComp",
      "kind": "theorem",
-     "line": 675,
+     "line": 674,
      "private": false,
      "doc": "**Statement 3 (left inverse).** `π` is a left inverse to the comparison map `c`:\n`π ∘ c = id` on the ordered complex.  (For a strictly increasing tuple the sorting\npermutation is the identity, so `c(s)` agrees with `s` there.)",
      "statement": "theorem cechProj_comp_cechComp (F : AbelianPresheaf X) (U : I → Opens X) (p : ℕ) :\n    (cechProj F U p).comp (cechComp F U p) = AddMonoidHom.id (CechCochainOrd F U p)",
@@ -18327,7 +18327,7 @@
     {
      "name": "cechProjAltEquiv",
      "kind": "def",
-     "line": 716,
+     "line": 715,
      "private": false,
      "doc": "**Statement 2.** The restriction of the projection to the alternating subcomplex,\n`π : C^•_alt → C^•_ord`, is an *isomorphism* of abelian groups in each degree, with inverse\nthe comparison map `c`.  (Together with Statement 2 below — that this isomorphism commutes\nwith the differentials — this is the asserted isomorphism of complexes.)",
      "statement": "noncomputable def cechProjAltEquiv (F : AbelianPresheaf X) (U : I → Opens X) (p : ℕ) :\n    CechCochainAlt F U p ≃+ CechCochainOrd F U p",
@@ -18341,7 +18341,7 @@
     {
      "name": "cechProjAlt_comp_cechDiffAlt",
      "kind": "theorem",
-     "line": 729,
+     "line": 728,
      "private": false,
      "doc": "**Statement 2 (isomorphism of complexes).** The isomorphism `π : C^•_alt → C^•_ord`\ncommutes with the differentials, hence is an isomorphism of complexes.  Equivalently, the\ncomparison map `c : C^•_ord → C^•_alt` is a morphism of complexes (`c ∘ d_ord = d_alt ∘ c`),\nexhibiting `c` as the inverse morphism of complexes.",
      "statement": "theorem cechProjAlt_comp_cechDiffAlt (F : AbelianPresheaf X) (U : I → Opens X) (p : ℕ) :\n    (cechProjAlt F U (p+1)).comp (cechDiffAlt F U p)\n      = (cechDiffOrd F U p).comp (cechProjAlt F U p)",
@@ -18560,7 +18560,7 @@
     {
      "name": "Stacks.Cohomology.Locality.locality_of_cohomology",
      "kind": "theorem",
-     "line": 1353,
+     "line": 1351,
      "private": false,
      "doc": "**Stacks Project, Tag 01FW (Lemma 21.7.3).** Locality of cohomology.\n\nLet `(C, O)` be a ringed site (with `O = R : Sheaf J RingCat`), let `F` be a sheaf\nof `O`-modules, let `U` be an object of `C`, let `n > 0` and let\n`ξ ∈ H^n(U, F)`. Then there exists a covering `{U_i -> U}` of `U` such that the\nrestriction `ξ|_{U_i}` vanishes in `H^n(U_i, F)` for every member `i` of the\ncovering.",
      "statement": "theorem locality_of_cohomology (R : Sheaf J RingCat) (F : SheafOfModules R)\n    (n : ℕ) (hn : 0 < n) (U : C) (ξ : cohomology R F n U) :\n    ∃ S : J.Cover U, ∀ g : S.Arrow,\n      (restriction R F n g.f) ξ = 0",
@@ -18731,7 +18731,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.hasFiniteLimits_formalCoproductOver",
      "kind": "instance",
-     "line": 924,
+     "line": 925,
      "private": false,
      "doc": "**Stacks Project, Tag 01G2**, finite limits clause for `SR(C, X)`, first half. If `C` has\nfibre products then `SR(C, X)` has finite limits: it has a terminal object, namely `{X → X}`, and\nit has fibre products, computed componentwise.\n\nThe second half of the clause, that `F : SR(C, X) ⥤ PSh(C)/h_X` commutes with those finite\nlimits, is the instance `CategoryTheory.Limits.FormalCoproduct.preservesLimitsOfSize_yonedaOver`\nin `StacksFrontier.CategoryTheory.Sites.Localization.SemiRepresentableOver`, for limits of every\nshape.",
      "statement": "instance hasFiniteLimits_formalCoproductOver {X : C} :\n    HasFiniteLimits (FormalCoproduct.{w} (Over X))",
@@ -19407,7 +19407,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.isCoveringOver_homFromSSetMap_app_zero_of_oneMoreSimplex",
      "kind": "theorem",
-     "line": 849,
+     "line": 850,
      "private": false,
      "doc": "**Stacks Project, Tag 01GM.** Let `K` be a hypercovering of `X`. If the finite simplicial\nset `V` is obtained from a subcomplex `U` by adjoining a single `n`-simplex `x`, with every\nsimplex of `V` outside `U` in degree above `n` degenerate, then the restriction morphism\n`Hom(V, K)₀ ⟶ Hom(U, K)₀` is a covering in `SR(C, X)`.",
      "statement": "theorem isCoveringOver_homFromSSetMap_app_zero_of_oneMoreSimplex (J : Pretopology C)\n    [Precoverage.IsStableUnderComposition J.toPrecoverage] {X : C}\n    (K : SimplicialObject (FormalCoproduct.{w} (Over X)))\n    (hK : IsHypercovering J K)\n    (V : SSet.{max w v}) (U : V.Subcomplex)\n    [SSet.Finite (U : SSet.{max w v})]\n    (_hUnonempty : ∀ m : ℕ, Nonempty (U.obj (op ⦋m⦌)))\n    (_hVfinite : ∀ m : ℕ, Finite (V.obj (op ⦋m⦌)))\n    (_hVnonempty : ∀ m : ℕ, Nonempty (V.obj (op ⦋m⦌)))\n    (n : ℕ) (x : V.obj (op ⦋n⦌))\n    (hx : x ∉ Set.range (U.ι.app (op ⦋n⦌)))\n    (hbelow : ∀ m < n, Function.Bijective (U.ι.app (op ⦋m⦌)))\n    (hat : ∀ y : V.obj (op ⦋n⦌), y ∈ Set.range (U.ι.app (op ⦋n⦌)) ∨ y = x)\n    (habove : ∀ m, n < m → ∀ y : V.obj (op ⦋m⦌),\n      y ∉ Set.range (U.ι.app (op ⦋m⦌)) → y ∈ V.degenerate m)\n    (HV HU : SimplicialObject (FormalCoproduct.{w} (Over X)))\n    (hV : SimplicialObject.IsHomFromSSet V K HV)\n    (hU : SimplicialObject.IsHomFromSSet U K HU) :\n    IsCoveringOver J ((homFromSSetMap hV hU U.ι).app (op ⦋0⦌))",
@@ -19427,7 +19427,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.isCoveringOver_homFromSSetRestriction_app_zero",
      "kind": "theorem",
-     "line": 1286,
+     "line": 1287,
      "private": false,
      "doc": "**Stacks Project, Tag 01GN.** Let `K` be a hypercovering of `X` and let `U ⊆ V` be finite\nnonempty simplicial sets. Then restriction `Hom(V, K)₀ ⟶ Hom(U, K)₀` is a covering morphism in\n`SR(C, X)`.",
      "statement": "theorem isCoveringOver_homFromSSetRestriction_app_zero (J : Pretopology C)\n    [Precoverage.IsStableUnderComposition J.toPrecoverage] (X : C)\n    (K : SimplicialObject (FormalCoproduct.{w} (Over X))) (hK : IsHypercovering J K)\n    (V : SSet.{max w v}) [V.Finite] [V.Nonempty]\n    (U : V.Subcomplex) [SSet.Finite (U : SSet)] [SSet.Nonempty (U : SSet)] :\n    IsCoveringOver J ((homFromSSetRestriction U.ι K).app (op ⦋0⦌))",
@@ -24054,7 +24054,7 @@
     {
      "name": "AlgebraicGeometry.mem_range_projectiveLinePuncturedChart_iff",
      "kind": "theorem",
-     "line": 66,
+     "line": 67,
      "private": false,
      "doc": "The overlap `U₁₂` of the two charts of the projective line, seen in the first chart, is\n`D(x)`, the locus where the coordinate is invertible.",
      "statement": "theorem mem_range_projectiveLinePuncturedChart_iff (y : Spec (.of (Polynomial k))) :\n    y ∈ Set.range (projectiveLinePuncturedChart k).base ↔\n      (Polynomial.X : Polynomial k) ∉ y.asIdeal",
@@ -24068,7 +24068,7 @@
     {
      "name": "AlgebraicGeometry.mem_range_projectiveLineOverlapYInclusion_iff",
      "kind": "theorem",
-     "line": 80,
+     "line": 81,
      "private": false,
      "doc": "The overlap `U₂₁` of the two charts of the projective line, seen in the second chart, is\n`D(y)`, the locus where the coordinate of that chart is invertible.",
      "statement": "theorem mem_range_projectiveLineOverlapYInclusion_iff (y : Spec (.of (Polynomial k))) :\n    y ∈ Set.range (projectiveLineOverlapYInclusion k).base ↔\n      (Polynomial.X : Polynomial k) ∉ y.asIdeal",
@@ -24082,7 +24082,7 @@
     {
      "name": "AlgebraicGeometry.eq_affineLineOrigin_of_X_mem",
      "kind": "theorem",
-     "line": 106,
+     "line": 107,
      "private": false,
      "doc": "The complement of the overlap in a chart is the single point `0` of that chart: the only\npoint of the affine line over a field at which the coordinate vanishes is the origin.",
      "statement": "theorem eq_affineLineOrigin_of_X_mem (y : Spec (.of (Polynomial k)))\n    (hy : (Polynomial.X : Polynomial k) ∈ y.asIdeal) : y = affineLineOrigin k",
@@ -24096,7 +24096,7 @@
     {
      "name": "AlgebraicGeometry.projectiveLineZero_ne_projectiveLineInfinity",
      "kind": "theorem",
-     "line": 213,
+     "line": 214,
      "private": false,
      "doc": "The points `0` and `∞` of the projective line are distinct.",
      "statement": "theorem projectiveLineZero_ne_projectiveLineInfinity (k : Type u) [Field k] :\n    projectiveLineZero k ≠ projectiveLineInfinity k",
@@ -24110,7 +24110,7 @@
     {
      "name": "AlgebraicGeometry.infinite_projectiveLine",
      "kind": "instance",
-     "line": 262,
+     "line": 263,
      "private": false,
      "doc": "The projective line over a field is infinite.",
      "statement": "instance infinite_projectiveLine (k : Type u) [Field k] : Infinite (projectiveLine k)",
@@ -27565,7 +27565,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Algebra/Category/ModuleCat/Sheaf/QuasicoherentAlgebras.lean",
-      "line": 776
+      "line": 777
      }
     },
     {
@@ -27578,7 +27578,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Algebra/Category/ModuleCat/Sheaf/QuasicoherentAlgebras.lean",
-      "line": 785
+      "line": 786
      }
     },
     {
@@ -32403,7 +32403,7 @@
     {
      "name": "CommRing.PropertyIsLocal",
      "kind": "structure",
-     "line": 81,
+     "line": 83,
      "private": false,
      "doc": "A property of commutative rings is local if it is preserved by localization away from\nan element and descends from every finite family of such localizations whose elements\ngenerate the unit ideal.",
      "statement": "structure PropertyIsLocal (P : ∀ (R : Type u) [CommRing R], Prop) : Prop",
@@ -32423,7 +32423,7 @@
     {
      "name": "AlgebraicGeometry.IsLocally",
      "kind": "abbrev",
-     "line": 206,
+     "line": 208,
      "private": false,
      "doc": "A scheme is locally `P` if every point belongs to an affine open whose ring of sections\nsatisfies `P`.",
      "statement": "abbrev IsLocally (P : (R : Type u) → [CommRing R] → Prop) (X : Scheme.{u}) :\n    Prop",
@@ -32505,7 +32505,7 @@
     {
      "name": "AlgebraicGeometry.isReduced_iff_isLocally_isReduced",
      "kind": "theorem",
-     "line": 215,
+     "line": 217,
      "private": false,
      "doc": "A scheme is reduced exactly when it is locally reduced: every point has an affine open\nneighbourhood whose ring of sections is a reduced ring.",
      "statement": "theorem isReduced_iff_isLocally_isReduced (X : Scheme.{u}) :\n    IsReduced X ↔ IsLocally (fun (R : Type u) [CommRing R] => _root_.IsReduced R) X",
@@ -32525,7 +32525,7 @@
     {
      "name": "CommRing.finiteType_int_isLocal",
      "kind": "theorem",
-     "line": 97,
+     "line": 99,
      "private": false,
      "doc": "Being a finite-type algebra over the integers is a local property of\ncommutative rings.",
      "statement": "theorem finiteType_int_isLocal :\n    PropertyIsLocal\n      (fun (R : Type u) [CommRing R] => Algebra.FiniteType ℤ R)",
@@ -32539,7 +32539,7 @@
     {
      "name": "CommRing.isNoetherianCohenMacaulayRing_propertyIsLocal",
      "kind": "theorem",
-     "line": 158,
+     "line": 160,
      "private": false,
      "doc": "The property of a commutative ring of being Noetherian and Cohen–Macaulay is local.",
      "statement": "public theorem isNoetherianCohenMacaulayRing_propertyIsLocal :\n    PropertyIsLocal\n      (fun (R : Type u) [hR : CommRing R] =>\n        ∃ hN : IsNoetherianRing R, @IsCohenMacaulayRing R hR hN)",
@@ -32553,7 +32553,7 @@
     {
      "name": "CommRing.isRegularRing_propertyIsLocal",
      "kind": "theorem",
-     "line": 184,
+     "line": 186,
      "private": false,
      "doc": "Being a Noetherian regular ring is local on the spectrum.",
      "statement": "theorem isRegularRing_propertyIsLocal :\n    PropertyIsLocal (fun (R : Type u) [CommRing R] => IsRegularRing R)",
@@ -33908,7 +33908,7 @@
     {
      "name": "Stacks.LocalCohomology.canonicalMapToSections_injective",
      "kind": "theorem",
-     "line": 605,
+     "line": 606,
      "private": false,
      "doc": "**Stacks Project, Tag 01PQ (injectivity).** The canonical map from the colimit of\nhomomorphisms out of the powers of a finite-type ideal sheaf on a quasi-compact scheme to the\nsections of a quasi-coherent module on the complement of the support is injective.",
      "statement": "public theorem canonicalMapToSections_injective {X : Scheme.{u}} [CompactSpace X]\n    (I : X.IdealSheafData) (F : X.Modules) [F.IsQuasicoherent]\n    [((idealPowerMultiple I 1 (unitModule X)).toModules).IsFiniteType] :\n    Function.Injective (canonicalMapToSections I F).val",
@@ -38606,7 +38606,7 @@
     {
      "name": "RingHom.isOpenImmersion_isStableUnderBaseChange",
      "kind": "theorem",
-     "line": 229,
+     "line": 221,
      "private": false,
      "doc": "The principal-localization criterion for an affine open immersion is\nstable under arbitrary base change of commutative rings.",
      "statement": "theorem isOpenImmersion_isStableUnderBaseChange :\n    RingHom.IsStableUnderBaseChange\n      (fun {R A : Type u} [CommRing R] [CommRing A] (φ : R →+* A) =>\n        φ.IsOpenImmersion)",
@@ -38654,7 +38654,7 @@
     {
      "name": "RingHom.isOpenImmersion_stableUnderComposition",
      "kind": "theorem",
-     "line": 268,
+     "line": 260,
      "private": false,
      "doc": "Being an isomorphism on some principal neighborhood of each target prime\nis stable under composition of commutative-ring homomorphisms.",
      "statement": "theorem isOpenImmersion_stableUnderComposition :\n    RingHom.StableUnderComposition\n      (fun {R S : Type u} [CommRing R] [CommRing S] (φ : R →+* S) ↦\n        φ.IsOpenImmersion)",
@@ -39905,7 +39905,7 @@
     {
      "name": "AlgebraicGeometry.locallyOfFinitePresentation_resLE",
      "kind": "theorem",
-     "line": 74,
+     "line": 75,
      "private": false,
      "doc": "If `f` is locally of finite presentation then so is its restriction `U → V` to any opens\n`U ⊆ X`, `V ⊆ S` with `f(U) ⊆ V`.",
      "statement": "theorem locallyOfFinitePresentation_resLE {f : X ⟶ S} (hf : LocallyOfFinitePresentation f)\n    (V : S.Opens) (U : X.Opens) (e : U ≤ f ⁻¹ᵁ V) :\n    LocallyOfFinitePresentation (f.resLE V U e)",
@@ -39919,7 +39919,7 @@
     {
      "name": "AlgebraicGeometry.locallyOfFinitePresentation_tfae",
      "kind": "theorem",
-     "line": 84,
+     "line": 85,
      "private": false,
      "doc": "Being locally of finite presentation can be checked on all pairs of affine opens, on open\ncoverings of target and preimages, or on affine such coverings.",
      "statement": "theorem locallyOfFinitePresentation_tfae (f : X ⟶ S) :\n    List.TFAE [\n      LocallyOfFinitePresentation f,\n      ∀ (V : S.affineOpens) (U : X.affineOpens) (e : U.val ≤ f ⁻¹ᵁ V.val),\n        (f.appLE V U e).hom.FinitePresentation,\n      ∃ 𝒱 : Set S.Opens, sSup 𝒱 = ⊤ ∧ ∀ V ∈ 𝒱, ∃ 𝒰 : Set X.Opens, sSup 𝒰 = f ⁻¹ᵁ V ∧\n        ∀ U ∈ 𝒰, ∃ e : U ≤ f ⁻¹ᵁ V, LocallyOfFinitePresentation (f.resLE V U e),\n      ∃ 𝒱 : Set S.affineOpens, (⨆ V ∈ 𝒱, V.val) = ⊤ ∧ ∀ V ∈ 𝒱, ∃ 𝒰 : Set X.affineOpens,\n        (⨆ U ∈ 𝒰, U.val) = f ⁻¹ᵁ V.val ∧ ∀ U ∈ 𝒰, ∃ e : U.val ≤ f ⁻¹ᵁ V.val,\n          (f.appLE V U e).hom.FinitePresentation]",
@@ -39933,7 +39933,7 @@
     {
      "name": "AlgebraicGeometry.locallyOfFinitePresentation_tfae_and_resLE",
      "kind": "theorem",
-     "line": 100,
+     "line": 101,
      "private": false,
      "doc": "The whole statement: the four characterizations of being locally of finite presentation\nagree, and being locally of finite presentation passes to restrictions to open subschemes.",
      "statement": "theorem locallyOfFinitePresentation_tfae_and_resLE (f : X ⟶ S) :\n    List.TFAE [\n      LocallyOfFinitePresentation f,\n      ∀ (V : S.affineOpens) (U : X.affineOpens) (e : U.val ≤ f ⁻¹ᵁ V.val),\n        (f.appLE V U e).hom.FinitePresentation,\n      ∃ 𝒱 : Set S.Opens, sSup 𝒱 = ⊤ ∧ ∀ V ∈ 𝒱, ∃ 𝒰 : Set X.Opens, sSup 𝒰 = f ⁻¹ᵁ V ∧\n        ∀ U ∈ 𝒰, ∃ e : U ≤ f ⁻¹ᵁ V, LocallyOfFinitePresentation (f.resLE V U e),\n      ∃ 𝒱 : Set S.affineOpens, (⨆ V ∈ 𝒱, V.val) = ⊤ ∧ ∀ V ∈ 𝒱, ∃ 𝒰 : Set X.affineOpens,\n        (⨆ U ∈ 𝒰, U.val) = f ⁻¹ᵁ V.val ∧ ∀ U ∈ 𝒰, ∃ e : U.val ≤ f ⁻¹ᵁ V.val,\n          (f.appLE V U e).hom.FinitePresentation] ∧\n    (LocallyOfFinitePresentation f → ∀ (U : X.Opens) (V : S.Opens) (e : U ≤ f ⁻¹ᵁ V),\n      LocallyOfFinitePresentation (f.resLE V U e))",
@@ -40786,7 +40786,7 @@
     {
      "name": "AlgebraicGeometry.syntomicAt_tfae",
      "kind": "theorem",
-     "line": 485,
+     "line": 479,
      "private": false,
      "doc": "Let `x : X` map to `s : S`, and let `V` be an affine open neighbourhood of `s`. Then the\nfollowing are equivalent:\n\n1. `f` is syntomic at `x`;\n2. some affine open neighbourhood `U` of `x`, mapping into `V`, makes the\n   restricted morphism `U ⟶ V` standard syntomic;\n3. `f` is of finite presentation at `x`, its map on local rings is flat, and\n   its local fibre ring at `x` is a complete intersection over `κ(s)`.",
      "statement": "theorem syntomicAt_tfae {X S : Scheme.{u}} (f : X ⟶ S) (x : X)\n    (V : S.affineOpens) (_hxV : f x ∈ V.val) :\n    List.TFAE [\n      SyntomicAt f x,\n      ∃ (U : X.affineOpens) (_ : x ∈ U.val) (hUV : U.val ≤ f ⁻¹ᵁ V.val),\n        IsStandardSyntomic (f.resLE V.val U.val hUV),\n      AlgebraicGeometry.FinitePresentationAt f x ∧\n        (f.stalkMap x).hom.Flat ∧\n        (let A := S.presheaf.stalk (f x)\n         let B := X.presheaf.stalk x\n         letI : Algebra A B := (f.stalkMap x).hom.toAlgebra\n         IsCompleteIntersection (IsLocalRing.ResidueField A)\n           (IsLocalRing.ResidueField A ⊗[A] B))]",
@@ -40826,7 +40826,7 @@
     {
      "name": "AlgebraicGeometry.localCompleteIntersection_tfae",
      "kind": "theorem",
-     "line": 194,
+     "line": 195,
      "private": false,
      "doc": "**Stacks Project, Tag 01UG.** For a scheme locally of finite type over a field, being a\nlocal complete intersection is equivalent to the existence of affine neighbourhoods with\nglobal-complete-intersection coordinate rings, and to all local rings being complete\nintersections over the field.",
      "statement": "theorem localCompleteIntersection_tfae (k : Type u) [Field k]\n    (X : Scheme.{u}) (f : X ⟶ Spec (.of k)) [LocallyOfFiniteType f] :\n    let globalCI := fun U : X.Opens ↦\n      letI : Algebra k Γ(X, U) :=\n        ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appLE ⊤ U (by simp)).hom.toAlgebra\n      IsGlobalCompleteIntersection k Γ(X, U)\n    let localCI := fun x : X ↦\n      letI : Algebra k (X.presheaf.stalk x) :=\n        ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop ≫\n          X.presheaf.germ ⊤ x (by simp)).hom.toAlgebra\n      IsCompleteIntersection k (X.presheaf.stalk x)\n    List.TFAE [\n      IsLocalCompleteIntersectionOverField f,\n      ∀ x : X, ∃ U : X.affineOpens, x ∈ U.val ∧ globalCI U.val,\n      ∀ x : X, localCI x]",
@@ -41605,7 +41605,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Smooth/InfinitesimalLifting.lean",
-      "line": 148
+      "line": 141
      }
     },
     {
@@ -44729,7 +44729,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.MeromorphicConstant.totalQuotientSheafIsoConstant",
      "kind": "def",
-     "line": 418,
+     "line": 419,
      "private": false,
      "doc": "On an integral scheme the sheaf of meromorphic functions is the constant sheaf with value the\nfunction field, by an isomorphism carrying the image of a regular function to the constant\nsection given by its germ at the generic point.",
      "statement": "noncomputable def totalQuotientSheafIsoConstant :\n    { e : totalQuotientSheaf X.sheaf ≅ constantSheafOnSpace X CommRingCat.{u} X.functionField //\n      ∀ (U : X.Opens) (s : X.presheaf.obj (op U)) (h : genericPoint X ∈ U),\n        (e.hom.hom.app (op U)).hom\n          ((toTotalQuotientSheaf X.sheaf).hom.app (op U) s) =\n        (toSheafify (Opens.grothendieckTopology X)\n          ((Functor.const (Opens X)ᵒᵖ).obj X.functionField)).app (op U)\n            (X.presheaf.germ U (genericPoint X) h s) }",
@@ -46963,7 +46963,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.HigherRankIrreducibleDevissage.property_irreducible_higher_rank",
      "kind": "theorem",
-     "line": 1080,
+     "line": 1085,
      "private": false,
      "doc": "**[Stacks, Tag 01YL], in the corrected form.** Let `X` be a Noetherian scheme, `Z₀` an\nirreducible closed subset with generic point `ξ`, and `P` a property of coherent modules which\nholds for the zero module, is stable under extensions of coherent modules, descends from a\nnonempty finite direct sum, holds for the direct image of every quasi-coherent sheaf of ideals on\nevery integral closed subscheme strictly inside `Z₀`, and admits one coherent `G` of support\nexactly `Z₀` whose stalk at `ξ` is annihilated by the maximal ideal there and which has, inside\nevery ideal multiple `J·G` with `J_ξ` the whole local ring, a quasi-coherent subsheaf agreeing\nwith `G` at `ξ` for which `P` holds. Then `P` holds for every coherent module whose support is\ncontained in `Z₀`.\n\nThe correction is the hypothesis `hzero`: the source's four conditions do not list `P` for the\nzero module and do not imply it, and without it the statement is false. See this file's\nimplementation notes for the counterexample.",
      "statement": "public theorem property_irreducible_higher_rank\n    (X : Scheme.{u}) [IsNoetherian X]\n    (Z₀ : Set X) (hZ₀ : IsClosed Z₀)\n    (ξ : X) (hξ : IsGenericPoint ξ Z₀)\n    (P : X.Modules → Prop)\n    (hzero : P (⊤_ X.Modules))\n    (hext : ∀ (S : ShortComplex X.Modules), S.ShortExact →\n      S.X₁.IsCoherent → S.X₂.IsCoherent → S.X₃.IsCoherent →\n      P S.X₁ → P S.X₃ → P S.X₂)\n    (hsum : ∀ (F : X.Modules), F.IsCoherent →\n      (∃ n : ℕ, P (∏ᶜ (fun _ : Fin (n + 1) => F))) → P F)\n    (hproper : ∀ (I : X.IdealSheafData) [IsIntegral I.subscheme],\n      (I.support : Set X) ⊆ Z₀ → (I.support : Set X) ≠ Z₀ →\n      ∀ (H : (SheafOfModules.unit I.subscheme.ringCatSheaf).Submodule)\n        [H.toSheafOfModules.IsQuasicoherent],\n        P ((Scheme.Modules.pushforward I.subschemeι).obj H.toSheafOfModules))\n    (hgeneric : ∃ (G : X.Modules), G.IsCoherent ∧\n      (∀ x : X, x ∈ Z₀ ↔ Nontrivial (G.presheaf.stalk x)) ∧\n      Tag01YEStalkBridge.IsMaximalIdealAnnihilated G ξ ∧\n      (∀ (J : X.IdealSheafData), ξ ∉ J.support →\n        ∃ (G' : G.Submodule),\n          G'.toSheafOfModules.IsQuasicoherent ∧\n          (∀ (U : X.affineOpens) (s : Γ(G'.toSheafOfModules, U.val)),\n            (Scheme.Modules.Hom.app G'.ι U.val s : Γ(G, U.val)) ∈\n              J.ideal U • (⊤ : Submodule Γ(X, U.val) Γ(G, U.val))) ∧\n          Function.Surjective\n            (((TopCat.Presheaf.stalkFunctor Ab ξ).map\n              (Scheme.Modules.Hom.mapPresheaf G'.ι)).hom) ∧\n          P G'.toSheafOfModules)) :\n    ∀ (F : X.Modules), F.IsCoherent →\n      (∀ x : X, Nontrivial (F.presheaf.stalk x) → x ∈ Z₀) → P F",
@@ -47585,7 +47585,7 @@
     {
      "name": "Stacks.FiniteTypeOpenModel.exists_openModel",
      "kind": "theorem",
-     "line": 522,
+     "line": 524,
      "private": false,
      "doc": "An open immersion of a finite-type scheme into an affine scheme\ndescends to a finite-type subalgebra.",
      "statement": "public theorem exists_openModel {R : Type u} [CommRing R] {W : Scheme.{u}}\n    (f : W ⟶ Spec (.of R))\n    [LocallyOfFiniteType (terminal.from W)]\n    [QuasiCompact (terminal.from W)] [IsOpenImmersion f] :\n    ∃ A : Subalgebra ℤ R, IsOpenModel f A",
@@ -47604,7 +47604,7 @@
     {
      "name": "Stacks.FiniteTypeOpenModel.openModel_directed",
      "kind": "theorem",
-     "line": 531,
+     "line": 533,
      "private": false,
      "doc": "Finite-type subalgebras admitting the open model are directed by inclusion.",
      "statement": "public theorem openModel_directed {R : Type u} [CommRing R] {W : Scheme.{u}}\n    (f : W ⟶ Spec (.of R))\n    [LocallyOfFiniteType (terminal.from W)]\n    [QuasiCompact (terminal.from W)] [IsOpenImmersion f] :\n    ∀ A B : Subalgebra ℤ R, IsOpenModel f A → IsOpenModel f B →\n      ∃ C : Subalgebra ℤ R, IsOpenModel f C ∧ A ≤ C ∧ B ≤ C",
@@ -47618,7 +47618,7 @@
     {
      "name": "Stacks.FiniteTypeOpenModel.openModelCocone_isColimit",
      "kind": "theorem",
-     "line": 549,
+     "line": 551,
      "private": false,
      "doc": "The canonical cocone of finite-type open models is a colimit cocone.",
      "statement": "public theorem openModelCocone_isColimit {R : Type u} [CommRing R] {W : Scheme.{u}}\n    (f : W ⟶ Spec (.of R))\n    [LocallyOfFiniteType (terminal.from W)]\n    [QuasiCompact (terminal.from W)] [IsOpenImmersion f] :\n    Nonempty (IsColimit (openModelCocone f))",

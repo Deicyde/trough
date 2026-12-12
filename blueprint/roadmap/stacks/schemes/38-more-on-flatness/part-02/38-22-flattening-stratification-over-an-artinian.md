@@ -8,13 +8,13 @@ proof: formalized
 
 # 38.22 Flattening stratification over an Artinian ring
 
-Section 38.22 of the Stacks Project, [Tag 05PA](https://stacks.math.columbia.edu/tag/05PA). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 38.22 of the Stacks Project, [Tag 05PA](https://stacks.math.columbia.edu/tag/05PA). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 05PB, a lemma
 
 [Tag 05PB](https://stacks.math.columbia.edu/tag/05PB) in the Stacks Project.
 
-**`AlgebraicGeometry.FlatnessSituation.exists_closedUniversalFlattening_of_isArtinianRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Flatness/FlatteningStratification/Artinian.lean, line 236](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Flatness/FlatteningStratification/Artinian.lean#L236). The attribute's comment: “the closed universal flattening”. References: SGA 6 XII (4.5), “special case”.
+**`AlgebraicGeometry.FlatnessSituation.exists_closedUniversalFlattening_of_isArtinianRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Flatness/FlatteningStratification/Artinian.lean, line 236](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Flatness/FlatteningStratification/Artinian.lean#L236). The attribute's comment: “the closed universal flattening”. References: SGA 6 XII (4.5), “special case”.
 
 > **Stacks Project, Tag 05PB.** A quasi-coherent module on a scheme over the spectrum of an
 > Artinian ring admits a universal flattening, and the representing morphism is a closed
@@ -26,7 +26,7 @@ public theorem exists_closedUniversalFlattening_of_isArtinianRing {R : Type u} [
     ∃ W : Over D.S, IsClosedImmersion W.hom ∧ Nonempty (D.flatFunctor.RepresentableBy W)
 ```
 
-**`AlgebraicGeometry.FlatnessSituation.hasFlatteningStratification_of_isArtinianRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Flatness/FlatteningStratification/Artinian.lean, line 270](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Flatness/FlatteningStratification/Artinian.lean#L270). The attribute's comment: “the flattening stratification”. References: SGA 6 XII (4.5), “special case”.
+**`AlgebraicGeometry.FlatnessSituation.hasFlatteningStratification_of_isArtinianRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Flatness/FlatteningStratification/Artinian.lean, line 270](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Flatness/FlatteningStratification/Artinian.lean#L270). The attribute's comment: “the flattening stratification”. References: SGA 6 XII (4.5), “special case”.
 
 > **Stacks Project, Tag 05PB.** A quasi-coherent module on a scheme over the spectrum of an
 > Artinian ring has a flattening stratification.
@@ -44,4 +44,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 38.22, Tag 05PA](https://stacks.math.columbia.edu/tag/05PA)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

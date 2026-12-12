@@ -8,13 +8,13 @@ proof: formalized
 
 # 63.16 More on derived upper shriek
 
-Section 63.16 of the Stacks Project, [Tag 0GLJ](https://stacks.math.columbia.edu/tag/0GLJ). 1 tag here is carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 63.16 of the Stacks Project, [Tag 0GLJ](https://stacks.math.columbia.edu/tag/0GLJ). 1 tag here is carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0GLK, a lemma
 
 [Tag 0GLK](https://stacks.math.columbia.edu/tag/0GLK) in the Stacks Project.
 
-**`Stacks.EtaleCohomology.derivedUpperShriek_homology_affineEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriek/AffineEtaleHomology.lean, line 94](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriek/AffineEtaleHomology.lean#L94). References: SGA 4½ Arcata (4.5.1), “more general”; SGA 7 XIII (2.1.6), “more general”.
+**`Stacks.EtaleCohomology.derivedUpperShriek_homology_affineEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriek/AffineEtaleHomology.lean, line 94](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriek/AffineEtaleHomology.lean#L94). References: SGA 4½ Arcata (4.5.1), “more general”; SGA 7 XIII (2.1.6), “more general”.
 
 > **Stacks Project, Tag 0GLK.** Let `f : X ⟶ Y` be a separated finite type morphism of
 > quasi-compact and quasi-separated schemes, let `Λ` be a torsion ring (`n = 0` in `Λ` for some
@@ -45,7 +45,7 @@ theorem derivedUpperShriek_homology_affineEtale {X Y : Scheme.{u}} (f : X ⟶ Y)
               ((derivedLowerShriekUnbounded.{u, 0} f j Λ).rightAdjoint.obj K)))
 ```
 
-**`Stacks.EtaleCohomology.affineEtaleSheafifiedHomIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean, line 289](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean#L289). The attribute's comment: “D⁺ variant: the comparison of the two sheafifications given by the adjunction Rf\_! ⊣ Uf, for an explicit right adjoint Uf of Rf\_! on D⁺”.
+**`Stacks.EtaleCohomology.affineEtaleSheafifiedHomIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean, line 289](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean#L289). The attribute's comment: “D⁺ variant: the comparison of the two sheafifications given by the adjunction Rf\_! ⊣ Uf, for an explicit right adjoint Uf of Rf\_! on D⁺”.
 
 > **D⁺ variant of Stacks Tag 0GLK, the adjunction step.** For an explicit right adjoint
 > `Uf` of `Rf_!` on `D⁺`, the sheafification of the source's presheaf
@@ -66,7 +66,7 @@ def affineEtaleSheafifiedHomIso {X Y : Scheme.{u}} {f : X ⟶ Y}
         (affineEtaleUpperShriekHomPresheaf.{u, r} Λ X (Uf.obj K) n)
 ```
 
-**`Stacks.EtaleCohomology.affineEtaleSheafifiedHomIsoOfToBase`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean, line 313](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean#L313). The attribute's comment: “D⁺ variant: the comparison of the two sheafifications, for an explicit right adjoint of the proper pushforward R(fbar)\_* on D⁺; the right adjoint of Rj\_! along the open immersion is constructed”.
+**`Stacks.EtaleCohomology.affineEtaleSheafifiedHomIsoOfToBase`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean, line 313](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean#L313). The attribute's comment: “D⁺ variant: the comparison of the two sheafifications, for an explicit right adjoint of the proper pushforward R(fbar)\_* on D⁺; the right adjoint of Rj\_! along the open immersion is constructed”.
 
 > **D⁺ variant of Stacks Tag 0GLK, the adjunction step, built from a right adjoint of the proper
 > pushforward.**
@@ -91,7 +91,7 @@ def affineEtaleSheafifiedHomIsoOfToBase {X Y : Scheme.{u}} {f : X ⟶ Y}
           ((Ubar ⋙ etaleModuleDerivedRestriction.{u, r} Λ j.immersion).obj K) n)
 ```
 
-**`Stacks.EtaleCohomology.derivedUpperShriekHomologyAffineEtale`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean, line 348](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean#L348). The attribute's comment: “D⁺ variant, for an explicit right adjoint Uf of Rf\_! on D⁺ and with the identification of the sheafified Hom presheaf of Uf K with its cohomology sheaf passed as an argument; the unbounded statement is derivedUpperShriek\_homology\_affineEtale”.
+**`Stacks.EtaleCohomology.derivedUpperShriekHomologyAffineEtale`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean, line 348](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedUpperShriekAffineEtale.lean#L348). The attribute's comment: “D⁺ variant, for an explicit right adjoint Uf of Rf\_! on D⁺ and with the identification of the sheafified Hom presheaf of Uf K with its cohomology sheaf passed as an argument; the unbounded statement is derivedUpperShriek\_homology\_affineEtale”.
 
 > **D⁺ variant of Stacks Tag 0GLK, with an explicit right adjoint and the sheafified
 > cohomology identification as an argument.** The full statement of the tag, on unbounded derived
@@ -137,4 +137,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 63.16, Tag 0GLJ](https://stacks.math.columbia.edu/tag/0GLJ)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

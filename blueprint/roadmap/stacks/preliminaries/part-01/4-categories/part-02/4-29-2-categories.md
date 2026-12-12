@@ -8,7 +8,7 @@ proof: formalized
 
 # 4.29 2-categories
 
-Section 4.29 of the Stacks Project, [Tag 003G](https://stacks.math.columbia.edu/tag/003G). 3 tags here are carried by 7 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 4.29 of the Stacks Project, [Tag 003G](https://stacks.math.columbia.edu/tag/003G). 3 tags here are carried by 7 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 003H, a definition
 
@@ -16,7 +16,7 @@ Section 4.29 of the Stacks Project, [Tag 003G](https://stacks.math.columbia.edu/
 
 Declarations registered for the tag:
 
-- [`Bicategory.Strict`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Bicategory.Strict#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 15](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/Bicategory.lean#L15) (StacksCore).
+- [`Bicategory.Strict`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Bicategory.Strict#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 15](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/Bicategory.lean#L15) (StacksCore).
 
 ## Tag 003L, a definition
 
@@ -24,8 +24,8 @@ Declarations registered for the tag:
 
 Declarations registered for the tag:
 
-- [`Bicategory.Equivalence`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Bicategory.Equivalence#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 17](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/Bicategory.lean#L17) (StacksCore): “An adjoint equivalence in a bicategory, denoted `X ≌ Y`.”.
-- [`Bicategory.Equivalence.mkOfAdjointifyCounit`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Bicategory.Equivalence.mkOfAdjointifyCounit#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 18](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/Bicategory.lean#L18) (StacksCore): “A constructor for adjoint equivalences from the data of plain equivalences.”.
+- [`Bicategory.Equivalence`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Bicategory.Equivalence#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 17](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/Bicategory.lean#L17) (StacksCore): “An adjoint equivalence in a bicategory, denoted `X ≌ Y`.”.
+- [`Bicategory.Equivalence.mkOfAdjointifyCounit`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Bicategory.Equivalence.mkOfAdjointifyCounit#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 18](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/Bicategory.lean#L18) (StacksCore): “A constructor for adjoint equivalences from the data of plain equivalences.”.
 
 ## Tag 003N, a definition
 
@@ -33,10 +33,10 @@ Declarations registered for the tag:
 
 Declarations registered for the tag:
 
-- [`Pseudofunctor`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Pseudofunctor#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 21](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/Bicategory.lean#L21) (StacksCore): “Pseudofunctors between bicategories.”.
-- [`StrictBicategory.category`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=StrictBicategory.category#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 22](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/Bicategory.lean#L22) (StacksCore): “The instance giving every strict bicategory the structure of a category. A functor from a category to a bicategory in the sense of this stacks tag is simply a functor with respect to this instance.”.
-- [`LocallyDiscrete`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=LocallyDiscrete#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 25](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/Bicategory.lean#L25) (StacksCore): “Type synonym for the locally discrete 2-category corresponding to a category. A pseudofunctor from a category to a bicategory in the sense of this stacks tag is simply a pseudofunctor out of this type synonym.”.
-- [`LocallyDiscrete.mkPseudofunctor`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=LocallyDiscrete.mkPseudofunctor#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 28](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/Bicategory.lean#L28) (StacksCore): “A constructor for pseudofunctors out of a 1-category.”.
+- [`Pseudofunctor`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Pseudofunctor#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 21](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/Bicategory.lean#L21) (StacksCore): “Pseudofunctors between bicategories.”.
+- [`StrictBicategory.category`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=StrictBicategory.category#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 22](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/Bicategory.lean#L22) (StacksCore): “The instance giving every strict bicategory the structure of a category. A functor from a category to a bicategory in the sense of this stacks tag is simply a functor with respect to this instance.”.
+- [`LocallyDiscrete`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=LocallyDiscrete#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 25](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/Bicategory.lean#L25) (StacksCore): “Type synonym for the locally discrete 2-category corresponding to a category. A pseudofunctor from a category to a bicategory in the sense of this stacks tag is simply a pseudofunctor out of this type synonym.”.
+- [`LocallyDiscrete.mkPseudofunctor`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=LocallyDiscrete.mkPseudofunctor#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Bicategory.lean, line 28](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/Bicategory.lean#L28) (StacksCore): “A constructor for pseudofunctors out of a 1-category.”.
 
 ## Depends on
 
@@ -45,4 +45,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 4.29, Tag 003G](https://stacks.math.columbia.edu/tag/003G)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

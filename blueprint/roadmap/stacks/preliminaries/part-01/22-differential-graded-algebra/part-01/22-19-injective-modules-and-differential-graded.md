@@ -8,13 +8,13 @@ proof: formalized
 
 # 22.19 Injective modules and differential graded algebras
 
-Section 22.19 of the Stacks Project, [Tag 0FQD](https://stacks.math.columbia.edu/tag/0FQD). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 22.19 of the Stacks Project, [Tag 0FQD](https://stacks.math.columbia.edu/tag/0FQD). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 09K2, a lemma
 
 [Tag 09K2](https://stacks.math.columbia.edu/tag/09K2) in the Stacks Project.
 
-**`Stacks.DifferentialGradedModule.AdmissibleMono.admissibleMono_of_gradedInjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DGA/AdmissibleSequenceGradedInjective.lean, line 237](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/DGA/AdmissibleSequenceGradedInjective.lean#L237).
+**`Stacks.DifferentialGradedModule.AdmissibleMono.admissibleMono_of_gradedInjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DGA/AdmissibleSequenceGradedInjective.lean, line 237](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/DGA/AdmissibleSequenceGradedInjective.lean#L237).
 
 > **Stacks, Tag 09K2 / Lemma 22.19.1.** Let `f : I -> M` be an injective
 > homomorphism of differential graded `A`-modules. If `I` is graded injective
@@ -35,7 +35,7 @@ theorem admissibleMono_of_gradedInjective {A : DGAlgebra R}
 
 [Tag 09K3](https://stacks.math.columbia.edu/tag/09K3) in the Stacks Project.
 
-**`DifferentialGraded.tensorCharacterBilinearEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DifferentialGraded/Module/CharacterDualPairing.lean, line 761](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/DifferentialGraded/Module/CharacterDualPairing.lean#L761). The attribute's comment: “differential graded bilinear maps”.
+**`DifferentialGraded.tensorCharacterBilinearEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DifferentialGraded/Module/CharacterDualPairing.lean, line 761](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/DifferentialGraded/Module/CharacterDualPairing.lean#L761). The attribute's comment: “differential graded bilinear maps”.
 
 > **Stacks 09K3, second equality.** For a right differential graded `A`-module `N` and a left
 > differential graded `A`-module `M`, maps of complexes of abelian groups `N ⊗_A M → ℚ/ℤ` are
@@ -47,7 +47,7 @@ def tensorCharacterBilinearEquiv :
       CharacterBilinear N M
 ```
 
-**`DifferentialGraded.homTensorCharacterEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DifferentialGraded/Module/CharacterDualPairing.lean, line 785](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/DifferentialGraded/Module/CharacterDualPairing.lean#L785). The attribute's comment: “maps into the dual”.
+**`DifferentialGraded.homTensorCharacterEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DifferentialGraded/Module/CharacterDualPairing.lean, line 785](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/DifferentialGraded/Module/CharacterDualPairing.lean#L785). The attribute's comment: “maps into the dual”.
 
 > **Stacks 09K3, first equality.** For a right differential graded `A`-module `N` and a left
 > differential graded `A`-module `M`, homomorphisms of right differential graded `A`-modules
@@ -65,7 +65,7 @@ def homTensorCharacterEquiv :
 
 [Tag 09K4](https://stacks.math.columbia.edu/tag/09K4) in the Stacks Project.
 
-**`Stacks.DifferentialGradedDual.DGAlgebra.statement_one`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DGA/Dual/HomIntoDual.lean, line 452](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/DGA/Dual/HomIntoDual.lean#L452).
+**`Stacks.DifferentialGradedDual.DGAlgebra.statement_one`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DGA/Dual/HomIntoDual.lean, line 451](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/DGA/Dual/HomIntoDual.lean#L451).
 
 > There is an isomorphism of abelian groups
 > `Hom_{Mod_(A,d)}(M, A^vee[k]) ~= Z^k(M^vee)`, natural in `M`: it is compatible with
@@ -82,7 +82,7 @@ theorem statement_one (k : ℤ) :
           = cocyclesMap φ k (Φ M f)
 ```
 
-**`Stacks.DifferentialGradedDual.DGAlgebra.statement_two`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DGA/Dual/HomIntoDual.lean, line 722](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/DGA/Dual/HomIntoDual.lean#L722).
+**`Stacks.DifferentialGradedDual.DGAlgebra.statement_two`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DGA/Dual/HomIntoDual.lean, line 722](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/DGA/Dual/HomIntoDual.lean#L722).
 
 > There is an isomorphism of abelian groups `Hom_{K(Mod_(A,d))}(M, A^vee[k]) ~= H^k(M^vee)`,
 > natural in `M` over the homotopy category: there is a family of group isomorphisms `Ψ M` such
@@ -109,4 +109,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 22.19, Tag 0FQD](https://stacks.math.columbia.edu/tag/0FQD)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

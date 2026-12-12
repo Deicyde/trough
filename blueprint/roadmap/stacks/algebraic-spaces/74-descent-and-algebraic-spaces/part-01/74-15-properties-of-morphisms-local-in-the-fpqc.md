@@ -8,13 +8,13 @@ proof: formalized
 
 # 74.15 Properties of morphisms local in the fpqc topology on the source
 
-Section 74.15 of the Stacks Project, [Tag 06ES](https://stacks.math.columbia.edu/tag/06ES). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 74.15 of the Stacks Project, [Tag 06ES](https://stacks.math.columbia.edu/tag/06ES). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 06ET, a lemma
 
 [Tag 06ET](https://stacks.math.columbia.edu/tag/06ET) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isFlat_isLocalAtSource_fpqc`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatFpqcLocality.lean, line 62](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatFpqcLocality.lean#L62).
+**`AlgebraicGeometry.Space.isFlat_isLocalAtSource_fpqc`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatFpqcLocality.lean, line 62](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FlatFpqcLocality.lean#L62).
 
 > **Stacks 06ET.** Flatness of morphisms of algebraic spaces over `S` is local on the source
 > for the fpqc topology.
@@ -34,4 +34,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 74.15, Tag 06ES](https://stacks.math.columbia.edu/tag/06ES)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

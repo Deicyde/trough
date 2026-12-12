@@ -8,7 +8,7 @@ proof: formalized
 
 # 4.4 Products of pairs
 
-Section 4.4 of the Stacks Project, [Tag 001R](https://stacks.math.columbia.edu/tag/001R). 1 tag here is carried by 4 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 4.4 of the Stacks Project, [Tag 001R](https://stacks.math.columbia.edu/tag/001R). 1 tag here is carried by 4 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 001S, a definition
 
@@ -16,10 +16,10 @@ Section 4.4 of the Stacks Project, [Tag 001R](https://stacks.math.columbia.edu/t
 
 Declarations registered for the tag:
 
-- [`BinaryFan`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=BinaryFan#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/SpecificLimits.lean, line 15](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/SpecificLimits.lean#L15) (StacksCore): “A product is a limiting binary fan, so this in combination with `IsLimit` covers binary products. API specific to binary products is provided in the namespace `BinaryFan.IsLimit`, while API that holds more generally (like uniqueness up to isomorphism) is provided in the namespace `IsLimit`.”.
-- [`BinaryFan.IsLimit.mk`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=BinaryFan.IsLimit.mk#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/SpecificLimits.lean, line 19](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/SpecificLimits.lean#L19) (StacksCore): “A constructor for `IsLimit` using the usual data of a binary product”.
-- [`HasBinaryProduct`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=HasBinaryProduct#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/SpecificLimits.lean, line 21](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/SpecificLimits.lean#L21) (StacksCore): “Prop-valued typeclass stating that two objects have a product”.
-- [`Limits.prod`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Limits.prod#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/SpecificLimits.lean, line 22](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/CategoryTheory/SpecificLimits.lean#L22) (StacksCore): “A choice of product, when one exists”.
+- [`BinaryFan`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=BinaryFan#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/SpecificLimits.lean, line 15](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/SpecificLimits.lean#L15) (StacksCore): “A product is a limiting binary fan, so this in combination with `IsLimit` covers binary products. API specific to binary products is provided in the namespace `BinaryFan.IsLimit`, while API that holds more generally (like uniqueness up to isomorphism) is provided in the namespace `IsLimit`.”.
+- [`BinaryFan.IsLimit.mk`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=BinaryFan.IsLimit.mk#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/SpecificLimits.lean, line 19](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/SpecificLimits.lean#L19) (StacksCore): “A constructor for `IsLimit` using the usual data of a binary product”.
+- [`HasBinaryProduct`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=HasBinaryProduct#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/SpecificLimits.lean, line 21](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/SpecificLimits.lean#L21) (StacksCore): “Prop-valued typeclass stating that two objects have a product”.
+- [`Limits.prod`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Limits.prod#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/SpecificLimits.lean, line 22](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/SpecificLimits.lean#L22) (StacksCore): “A choice of product, when one exists”.
 
 ## Depends on
 
@@ -28,4 +28,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 4.4, Tag 001R](https://stacks.math.columbia.edu/tag/001R)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

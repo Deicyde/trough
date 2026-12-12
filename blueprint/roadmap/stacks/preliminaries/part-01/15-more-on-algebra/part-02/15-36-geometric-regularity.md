@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.36 Geometric regularity
 
-Section 15.36 of the Stacks Project, [Tag 07E4](https://stacks.math.columbia.edu/tag/07E4). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 15.36 of the Stacks Project, [Tag 07E4](https://stacks.math.columbia.edu/tag/07E4). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 07E5, a proposition
 
 [Tag 07E5](https://stacks.math.columbia.edu/tag/07E5) in the Stacks Project.
 
-**`geometricallyRegular_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean, line 880](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean#L880). References: EGA 0 (22.5.8), “b) ⇔ b'), char p”.
+**`geometricallyRegular_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean, line 881](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean#L881). References: EGA 0 (22.5.8), “b) ⇔ b'), char p”.
 
 > Let `A` be a Noetherian local algebra over a field `k` of positive characteristic `p`.
 > The following are equivalent:
@@ -58,7 +58,7 @@ public theorem geometricallyRegular_tfae
 
 [Tag 07E6](https://stacks.math.columbia.edu/tag/07E6) in the Stacks Project.
 
-**`flat_localization_and_regular_quotient_of_basis_kaehlerDifferential`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean, line 1200](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean#L1200).
+**`flat_localization_and_regular_quotient_of_basis_kaehlerDifferential`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean, line 1201](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean#L1201).
 
 > Let `A` be a Noetherian local algebra over a field `k` of positive characteristic, and assume
 > that `A` is geometrically regular over `k`. Let `F` be a finitely generated intermediate field of
@@ -91,4 +91,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.36, Tag 07E4](https://stacks.math.columbia.edu/tag/07E4)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

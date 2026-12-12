@@ -8,13 +8,13 @@ proof: formalized
 
 # 80.6 Bootstrap
 
-Section 80.6 of the Stacks Project, [Tag 03XV](https://stacks.math.columbia.edu/tag/03XV). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 80.6 of the Stacks Project, [Tag 03XV](https://stacks.math.columbia.edu/tag/03XV). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 03Y3, a theorem
 
 [Tag 03Y3](https://stacks.math.columbia.edu/tag/03Y3) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isAlgebraicSpace_of_isRepresentableByAlgebraicSpaces_surjective_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/BootstrapEtaleSurjective.lean, line 250](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/BootstrapEtaleSurjective.lean#L250). The attribute's comment: “conditions (a) and (b)”.
+**`AlgebraicGeometry.Space.isAlgebraicSpace_of_isRepresentableByAlgebraicSpaces_surjective_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/BootstrapEtaleSurjective.lean, line 250](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/BootstrapEtaleSurjective.lean#L250). The attribute's comment: “conditions (a) and (b)”.
 
 > **Stacks 03Y3, conditions (a) and (b).** Let `F` be an fppf sheaf on the big fppf site of
 > a scheme `S` admitting a morphism `f : X ⟶ F` from an algebraic space over `S` which is
@@ -36,7 +36,7 @@ theorem isAlgebraicSpace_of_isRepresentableByAlgebraicSpaces_surjective_etale
     IsAlgebraicSpace B S hS F
 ```
 
-**`AlgebraicGeometry.Space.isAlgebraicSpace_of_isRepresentableByAlgebraicSpaces_diag`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/BootstrapEtaleSurjective.lean, line 354](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/BootstrapEtaleSurjective.lean#L354). The attribute's comment: “conditions (1), (2) and (3)”.
+**`AlgebraicGeometry.Space.isAlgebraicSpace_of_isRepresentableByAlgebraicSpaces_diag`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/BootstrapEtaleSurjective.lean, line 354](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/BootstrapEtaleSurjective.lean#L354). The attribute's comment: “conditions (1), (2) and (3)”.
 
 > **Stacks 03Y3, conditions (1), (2) and (3).** Let `F` be an fppf sheaf on the big fppf
 > site of a scheme `S` whose diagonal is representable by algebraic spaces and which admits a
@@ -66,4 +66,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 80.6, Tag 03XV](https://stacks.math.columbia.edu/tag/03XV)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

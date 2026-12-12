@@ -8,13 +8,13 @@ proof: formalized
 
 # 96.16 Cohomology
 
-Section 96.16 of the Stacks Project, [Tag 075E](https://stacks.math.columbia.edu/tag/075E). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 96.16 of the Stacks Project, [Tag 075E](https://stacks.math.columbia.edu/tag/075E). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 075F, a lemma
 
 [Tag 075F](https://stacks.math.columbia.edu/tag/075F) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.cohomologyOverObjectComparison`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ObjectCohomologyLocalizationEtale.lean, line 598](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/ObjectCohomologyLocalizationEtale.lean#L598). References: SGA 4 VII (4.1), “more general”.
+**`AlgebraicGeometry.Stack.cohomologyOverObjectComparison`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ObjectCohomologyLocalizationEtale.lean, line 598](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/ObjectCohomologyLocalizationEtale.lean#L598). References: SGA 4 VII (4.1), “more general”.
 
 > **Stacks 075F.** Let `S` be a scheme, `p : 𝒳 ⥤ (Sch/S)_{fppf}` a category fibred in groupoids,
 > `τ ∈ {Zariski, étale, smooth, syntomic, fppf}`, and `x` an object of `𝒳` lying over the scheme
@@ -116,4 +116,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 96.16, Tag 075E](https://stacks.math.columbia.edu/tag/075E)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

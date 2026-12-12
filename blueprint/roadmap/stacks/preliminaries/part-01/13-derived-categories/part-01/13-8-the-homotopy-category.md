@@ -8,13 +8,13 @@ proof: formalized
 
 # 13.8 The homotopy category
 
-Section 13.8 of the Stacks Project, [Tag 05RN](https://stacks.math.columbia.edu/tag/05RN). 1 tag here is carried by 6 declarations of the repository (all in StacksFrontier) and 8 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 13.8 of the Stacks Project, [Tag 05RN](https://stacks.math.columbia.edu/tag/05RN). 1 tag here is carried by 6 declarations of the repository (all in StacksFrontier) and 8 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 013H, a definition
 
 [Tag 013H](https://stacks.math.columbia.edu/tag/013H) in the Stacks Project.
 
-**`CochainComplex.bounded`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 130](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L130). The attribute's comment: “(4) bounded complexes”.
+**`CochainComplex.bounded`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 130](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L130). The attribute's comment: “(4) bounded complexes”.
 
 > The property of bounded cochain complexes.
 
@@ -22,7 +22,7 @@ Section 13.8 of the Stacks Project, [Tag 05RN](https://stacks.math.columbia.edu/
 def bounded (C : Type*) [Category* C] [Preadditive C] : ObjectProperty (CochainComplex C ℤ)
 ```
 
-**`CochainComplex.Bounded`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 143](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L143). The attribute's comment: “(5) Compᵇ(A), the full subcategory of bounded complexes”.
+**`CochainComplex.Bounded`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 143](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L143). The attribute's comment: “(5) Compᵇ(A), the full subcategory of bounded complexes”.
 
 > `Compᵇ(C)`: the full subcategory of `CochainComplex C ℤ` consisting of the bounded
 > complexes.
@@ -31,7 +31,7 @@ def bounded (C : Type*) [Category* C] [Preadditive C] : ObjectProperty (CochainC
 abbrev Bounded (C : Type*) [Category* C] [Preadditive C]
 ```
 
-**`HomotopyCategory.minus`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 189](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L189). The attribute's comment: “(7) K⁻(A), as a property of objects of K(A)”. References: SGA 4 XVII (2.2.10), “partial”.
+**`HomotopyCategory.minus`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 189](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L189). The attribute's comment: “(7) K⁻(A), as a property of objects of K(A)”. References: SGA 4 XVII (2.2.10), “partial”.
 
 > The property of objects in the homotopy category represented by bounded-above
 > cochain complexes.
@@ -40,7 +40,7 @@ abbrev Bounded (C : Type*) [Category* C] [Preadditive C]
 def minus : ObjectProperty (HomotopyCategory C (.up ℤ))
 ```
 
-**`HomotopyCategory.Minus`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 235](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L235). The attribute's comment: “(7) K⁻(A)”. References: SGA 4 XVII (2.2.10), “special case”.
+**`HomotopyCategory.Minus`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 235](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L235). The attribute's comment: “(7) K⁻(A)”. References: SGA 4 XVII (2.2.10), “special case”.
 
 > The homotopy category of bounded-above cochain complexes.
 
@@ -48,7 +48,7 @@ def minus : ObjectProperty (HomotopyCategory C (.up ℤ))
 abbrev Minus
 ```
 
-**`HomotopyCategory.bounded`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 247](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L247). The attribute's comment: “(7) Kᵇ(A), as a property of objects of K(A)”. References: SGA 4 XVII (2.2.10), “partial”.
+**`HomotopyCategory.bounded`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 247](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L247). The attribute's comment: “(7) Kᵇ(A), as a property of objects of K(A)”. References: SGA 4 XVII (2.2.10), “partial”.
 
 > The property of objects in the homotopy category represented by bounded
 > cochain complexes.
@@ -57,7 +57,7 @@ abbrev Minus
 def bounded : ObjectProperty (HomotopyCategory C (.up ℤ))
 ```
 
-**`HomotopyCategory.Bounded`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 295](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L295). The attribute's comment: “(7) Kᵇ(A)”. References: SGA 4 XVII (2.2.10), “special case”.
+**`HomotopyCategory.Bounded`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 295](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L295). The attribute's comment: “(7) Kᵇ(A)”. References: SGA 4 XVII (2.2.10), “special case”.
 
 > The homotopy category of bounded cochain complexes.
 
@@ -67,14 +67,14 @@ abbrev Bounded
 
 Declarations registered for the tag:
 
-- [`CochainComplex.minus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CochainComplex.minus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Minus.lean, line 39](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Minus.lean#L39) (StacksFrontier): “(3) bounded above complexes”. References: EGA 0 (11.2.1), “bounded above”; SGA 4½ Etat 0 (1.2.3), “bounded-above complexes”.
-- [`CochainComplex.Minus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CochainComplex.Minus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Minus.lean, line 42](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Minus.lean#L42) (StacksFrontier): “(5) Comp⁻(A), the full subcategory of bounded above complexes”. References: EGA 0 (11.2.1), “bounded above”.
-- [`CochainComplex`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CochainComplex#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1576](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1576) (StacksFrontier): “(1) Comp(A), the category of cochain complexes”. References: EGA 0 (11.2.1); EGA 0 (13.2.3); EGA III (6.2.1); SGA 2 VIII (1.2); SGA 4 XVII (2.2.7), “special case”; SGA 4 XVII (5.5.3); SGA 4½ Etat 0 (1.2.1); SGA 6 I (1.1.5).
-- [`CochainComplex.plus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CochainComplex.plus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1578](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1578) (StacksFrontier): “(2) bounded below complexes”. References: EGA 0 (11.2.1), “special case”; SGA 2 VIII (1.4); SGA 4½ Etat 0 (1.2.3).
-- [`CochainComplex.Plus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CochainComplex.Plus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1580](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1580) (StacksFrontier): “(5) Comp⁺(A), the full subcategory of bounded below complexes”. References: SGA 2 VIII (1.4); SGA 4 Vbis (2.5.1), “partial”.
-- [`HomotopyCategory`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=HomotopyCategory#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1583](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1583) (StacksFrontier): “(6) K(A), with homotopy classes of maps as morphisms (at `ComplexShape.up ℤ`)”. References: EGA 0 (20.6.26); SGA 4 Vbis (2.5.1); SGA 4 XVII (2.2.8), “absolute case of K(A/B)”; SGA 4½ Etat 0 (1.2.2); SGA 4½ Rapport (4.3), “arrows of K\_parf(Λ)”; SGA 6 I (1.1.5), “partial”.
-- [`HomotopyCategory.plus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=HomotopyCategory.plus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1586](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1586) (StacksFrontier): “(7) K⁺(A), as a property of objects of K(A)”. References: SGA 4 Vbis (2.3.3), “(A)”; SGA 4 Vbis (2.5.1), “partial”; SGA 4 XVII (2.2.10), “partial”; SGA 4½ Etat 0 (1.2.3).
-- [`HomotopyCategory.Plus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=HomotopyCategory.Plus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1588](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1588) (StacksFrontier): “(7) K⁺(A)”. References: SGA 4 Vbis (2.3.3), “(A)”; SGA 4 Vbis (2.5.1), “K⁺(F(A))”; SGA 4 XVII (2.2.10), “special case”; SGA 4½ Etat 0 (1.2.3); SGA 6 I (1.1.5), “the fiber K⁺(C\_X)”.
+- [`CochainComplex.minus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CochainComplex.minus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Minus.lean, line 39](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Minus.lean#L39) (StacksFrontier): “(3) bounded above complexes”. References: EGA 0 (11.2.1), “bounded above”; SGA 4½ Etat 0 (1.2.3), “bounded-above complexes”.
+- [`CochainComplex.Minus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CochainComplex.Minus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Minus.lean, line 42](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Minus.lean#L42) (StacksFrontier): “(5) Comp⁻(A), the full subcategory of bounded above complexes”. References: EGA 0 (11.2.1), “bounded above”.
+- [`CochainComplex`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CochainComplex#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1575](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1575) (StacksFrontier): “(1) Comp(A), the category of cochain complexes”. References: EGA 0 (11.2.1); EGA 0 (13.2.3); EGA III (6.2.1); SGA 2 VIII (1.2); SGA 4 XVII (2.2.7), “special case”; SGA 4 XVII (5.5.3); SGA 4½ Etat 0 (1.2.1); SGA 6 I (1.1.5).
+- [`CochainComplex.plus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CochainComplex.plus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1577](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1577) (StacksFrontier): “(2) bounded below complexes”. References: EGA 0 (11.2.1), “special case”; SGA 2 VIII (1.4); SGA 4½ Etat 0 (1.2.3).
+- [`CochainComplex.Plus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CochainComplex.Plus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1579](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1579) (StacksFrontier): “(5) Comp⁺(A), the full subcategory of bounded below complexes”. References: SGA 2 VIII (1.4); SGA 4 Vbis (2.5.1), “partial”.
+- [`HomotopyCategory`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=HomotopyCategory#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1582](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1582) (StacksFrontier): “(6) K(A), with homotopy classes of maps as morphisms (at `ComplexShape.up ℤ`)”. References: EGA 0 (20.6.26); SGA 4 Vbis (2.5.1); SGA 4 XVII (2.2.8), “absolute case of K(A/B)”; SGA 4½ Etat 0 (1.2.2); SGA 4½ Rapport (4.3), “arrows of K\_parf(Λ)”; SGA 6 I (1.1.5), “partial”.
+- [`HomotopyCategory.plus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=HomotopyCategory.plus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1585](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1585) (StacksFrontier): “(7) K⁺(A), as a property of objects of K(A)”. References: SGA 4 Vbis (2.3.3), “(A)”; SGA 4 Vbis (2.5.1), “partial”; SGA 4 XVII (2.2.10), “partial”; SGA 4½ Etat 0 (1.2.3).
+- [`HomotopyCategory.Plus`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=HomotopyCategory.Plus#doc) registered with `add_to_stacks` in [StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean, line 1587](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/HomotopyCategory/Triangulated.lean#L1587) (StacksFrontier): “(7) K⁺(A)”. References: SGA 4 Vbis (2.3.3), “(A)”; SGA 4 Vbis (2.5.1), “K⁺(F(A))”; SGA 4 XVII (2.2.10), “special case”; SGA 4½ Etat 0 (1.2.3); SGA 6 I (1.1.5), “the fiber K⁺(C\_X)”.
 
 ## Depends on
 
@@ -83,4 +83,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 13.8, Tag 05RN](https://stacks.math.columbia.edu/tag/05RN)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

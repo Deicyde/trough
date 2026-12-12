@@ -8,13 +8,13 @@ proof: formalized
 
 # 29.59 Miscellany
 
-Section 29.59 of the Stacks Project, [Tag 0H1L](https://stacks.math.columbia.edu/tag/0H1L). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 29.59 of the Stacks Project, [Tag 0H1L](https://stacks.math.columbia.edu/tag/0H1L). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0H1M, a lemma
 
 [Tag 0H1M](https://stacks.math.columbia.edu/tag/0H1M) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_comp_fromSpecResidueField_eq`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/Misc/PointFactorization.lean, line 43](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Morphisms/Misc/PointFactorization.lean#L43).
+**`AlgebraicGeometry.exists_comp_fromSpecResidueField_eq`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/Misc/PointFactorization.lean, line 43](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Morphisms/Misc/PointFactorization.lean#L43).
 
 > **Stacks Project, Tag 0H1M.** A morphism from a reduced scheme whose image is contained in a
 > single point factors through the spectrum of the residue field of that point.
@@ -29,7 +29,7 @@ lemma exists_comp_fromSpecResidueField_eq {X Y : Scheme.{u}} (f : Y ⟶ X) (x : 
 
 [Tag 0H1N](https://stacks.math.columbia.edu/tag/0H1N) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_factorization_through_residueFields`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/Misc/ResidueFieldFactorization.lean, line 226](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Morphisms/Misc/ResidueFieldFactorization.lean#L226).
+**`AlgebraicGeometry.exists_factorization_through_residueFields`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/Misc/ResidueFieldFactorization.lean, line 226](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Morphisms/Misc/ResidueFieldFactorization.lean#L226).
 
 > **Stacks Project, Tag 0H1N.** A morphism from a reduced scheme into a locally Noetherian
 > scheme, whose image lies in a set having no nontrivial specializations among its points, factors
@@ -52,4 +52,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 29.59, Tag 0H1L](https://stacks.math.columbia.edu/tag/0H1L)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

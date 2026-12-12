@@ -8,13 +8,13 @@ proof: formalized
 
 # 9.25 Artin-Schreier extensions
 
-Section 9.25 of the Stacks Project, [Tag 09I7](https://stacks.math.columbia.edu/tag/09I7). 1 tag here is carried by 1 declaration of the repository (in StacksCore), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 9.25 of the Stacks Project, [Tag 09I7](https://stacks.math.columbia.edu/tag/09I7). 1 tag here is carried by 1 declaration of the repository (in StacksCore), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 09DY, a lemma
 
 [Tag 09DY](https://stacks.math.columbia.edu/tag/09DY) in the Stacks Project.
 
-**`IsGalois.exists_artinSchreier_of_finrank_eq_char`**, a theorem in StacksCore (human-reviewed), declared in [StacksCore/FieldTheory/ArtinSchreier.lean, line 269](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/FieldTheory/ArtinSchreier.lean#L269).
+**`IsGalois.exists_artinSchreier_of_finrank_eq_char`**, a theorem in StacksCore (human-reviewed), declared in [StacksCore/FieldTheory/ArtinSchreier.lean, line 269](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/FieldTheory/ArtinSchreier.lean#L269).
 
 > **Stacks 09DY**.
 > Let `F` be a field of characteristic `p > 0` and let `K/F` be a Galois extension of degree `p`.
@@ -34,4 +34,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 9.25, Tag 09I7](https://stacks.math.columbia.edu/tag/09I7)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

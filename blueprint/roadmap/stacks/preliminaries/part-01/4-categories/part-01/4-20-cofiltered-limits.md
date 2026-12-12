@@ -8,13 +8,13 @@ proof: formalized
 
 # 4.20 Cofiltered limits
 
-Section 4.20 of the Stacks Project, [Tag 04AY](https://stacks.math.columbia.edu/tag/04AY). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 4.20 of the Stacks Project, [Tag 04AY](https://stacks.math.columbia.edu/tag/04AY). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 04AZ, a definition
 
 [Tag 04AZ](https://stacks.math.columbia.edu/tag/04AZ) in the Stacks Project.
 
-**`CategoryTheory.Functor.IsCofiltered`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Filtered/Cofiltered.lean, line 41](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Filtered/Cofiltered.lean#L41). References: SGA 4 I (2.7), “cofiltered”.
+**`CategoryTheory.Functor.IsCofiltered`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Filtered/Cofiltered.lean, line 41](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Filtered/Cofiltered.lean#L41). References: SGA 4 I (2.7), “cofiltered”.
 
 > **Stacks 04AZ.** A diagram `M : I ⥤ C` is *cofiltered* (or *codirected*) if
 > `I` is nonempty, every pair of objects of `I` admits morphisms from a common
@@ -26,7 +26,7 @@ structure Functor.IsCofiltered {I : Type u₁} [Category.{v₁} I] {C : Type u�
     (M : I ⥤ C) : Prop
 ```
 
-**`CategoryTheory.Functor.isCofiltered_id_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Filtered/Cofiltered.lean, line 59](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Filtered/Cofiltered.lean#L59).
+**`CategoryTheory.Functor.isCofiltered_id_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Filtered/Cofiltered.lean, line 59](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Filtered/Cofiltered.lean#L59).
 
 > **Stacks 04AZ.** An index category `I` is cofiltered in the sense of Stacks —
 > the identity diagram `𝟭 I` is a cofiltered diagram — exactly when it is
@@ -46,4 +46,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 4.20, Tag 04AY](https://stacks.math.columbia.edu/tag/04AY)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

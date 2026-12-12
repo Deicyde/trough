@@ -8,13 +8,13 @@ proof: formalized
 
 # 72.17 Euler characteristics
 
-Section 72.17 of the Stacks Project, [Tag 0DN0](https://stacks.math.columbia.edu/tag/0DN0). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 72.17 of the Stacks Project, [Tag 0DN0](https://stacks.math.columbia.edu/tag/0DN0). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0DN1, a definition
 
 [Tag 0DN1](https://stacks.math.columbia.edu/tag/0DN1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.eulerCharacteristic`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean, line 296](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean#L296).
+**`AlgebraicGeometry.Space.eulerCharacteristic`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean, line 296](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean#L296).
 
 > **Stacks 0DN1.** The Euler characteristic of a coherent module `F` on a proper algebraic
 > space `X` over a field `k`: the alternating sum `∑ᵢ (-1)ⁱ dim_k Hⁱ(X, F)` of the dimensions over
@@ -31,7 +31,7 @@ def eulerCharacteristic (f : X ⟶ yoneda.obj (baseObject k B hk))
 
 [Tag 0DN2](https://stacks.math.columbia.edu/tag/0DN2) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.eulerCharacteristic_add_of_shortExact_of_outer`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean, line 430](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean#L430).
+**`AlgebraicGeometry.Space.eulerCharacteristic_add_of_shortExact_of_outer`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean, line 430](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean#L430).
 
 > **Stacks 0DN2.** Let `k` be a field, `X` a proper algebraic space over `k` and
 > `0 ⟶ F₁ ⟶ F₂ ⟶ F₃ ⟶ 0` a short exact sequence of coherent `𝒪_X`-modules. Then
@@ -54,7 +54,7 @@ theorem eulerCharacteristic_add_of_shortExact_of_outer
         eulerCharacteristic.{u, w} k B hk X hX f hf S.X₃
 ```
 
-**`AlgebraicGeometry.Space.eulerCharacteristic_add_of_shortExact_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicAdditivity.lean, line 68](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicAdditivity.lean#L68).
+**`AlgebraicGeometry.Space.eulerCharacteristic_add_of_shortExact_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicAdditivity.lean, line 68](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicAdditivity.lean#L68).
 
 > **Stacks 0DN2.**  Let `k` be a field, `X` a proper algebraic space over `k` and
 > `0 ⟶ F₁ ⟶ F₂ ⟶ F₃ ⟶ 0` a short exact sequence of coherent `𝒪_X`-modules.  Then
@@ -81,7 +81,7 @@ theorem eulerCharacteristic_add_of_shortExact_of_isProper
 
 [Tag 0EDD](https://stacks.math.columbia.edu/tag/0EDD) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean, line 146](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean#L146).
+**`AlgebraicGeometry.Space.eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean, line 146](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean#L146).
 
 > Let `k` be a field, `f : Y ⟶ X` a morphism of algebraic spaces proper over
 > `k` and `𝓖` a coherent `𝒪_Y`-module. Then only finitely many of the higher direct images
@@ -107,7 +107,7 @@ theorem eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage (f :
             (((modulePushforward B (Spec (.of k)) hk f).rightDerived i).obj G))
 ```
 
-**`AlgebraicGeometry.Space.exists_eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean, line 261](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean#L261). The attribute's comment: “for a coherent module in the universe of the Euler characteristic, the higher direct images being taken of its descent to the universe of the structure sheaf”.
+**`AlgebraicGeometry.Space.exists_eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean, line 261](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean#L261). The attribute's comment: “for a coherent module in the universe of the Euler characteristic, the higher direct images being taken of its descent to the universe of the structure sheaf”.
 
 > For a coherent module `𝓖'` with sections in the universe of the Euler characteristic: `𝓖'` is
 > the universe lift of a coherent module `𝓖` with sections in the universe of the structure sheaf,
@@ -138,4 +138,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 72.17, Tag 0DN0](https://stacks.math.columbia.edu/tag/0DN0)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

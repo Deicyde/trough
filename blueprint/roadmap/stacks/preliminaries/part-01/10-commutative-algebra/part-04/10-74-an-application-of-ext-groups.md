@@ -8,13 +8,13 @@ proof: formalized
 
 # 10.74 An application of Ext groups
 
-Section 10.74 of the Stacks Project, [Tag 02HN](https://stacks.math.columbia.edu/tag/02HN). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 10.74 of the Stacks Project, [Tag 02HN](https://stacks.math.columbia.edu/tag/02HN). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 02HO, a lemma
 
 [Tag 02HO](https://stacks.math.columbia.edu/tag/02HO) in the Stacks Project.
 
-**`split_injection_of_arbitrarily_large_split_mod_pow`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Module/SplitInjection.lean, line 441](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Module/SplitInjection.lean#L441). References: EGA 0 (19.1.8), “partial”.
+**`split_injection_of_arbitrarily_large_split_mod_pow`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Module/SplitInjection.lean, line 441](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Module/SplitInjection.lean#L441). References: EGA 0 (19.1.8), “partial”.
 
 > **Theorem (Stacks Tag 02HO, Lemma 10.74.1).**
 > Let `R` be a Noetherian commutative ring, `I ⊆ R` an ideal contained in the Jacobson
@@ -39,4 +39,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 10.74, Tag 02HN](https://stacks.math.columbia.edu/tag/02HN)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

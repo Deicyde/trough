@@ -8,13 +8,13 @@ proof: formalized
 
 # 61.9 Weakly étale versus pro-étale
 
-Section 61.9 of the Stacks Project, [Tag 097Y](https://stacks.math.columbia.edu/tag/097Y). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 61.9 of the Stacks Project, [Tag 097Y](https://stacks.math.columbia.edu/tag/097Y). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 097Z, a proposition
 
 [Tag 097Z](https://stacks.math.columbia.edu/tag/097Z) in the Stacks Project.
 
-**`AlgebraicGeometry.ProEtale.exists_faithfullyFlat_indEtale_extension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/IndEtaleConstruction/WeaklyEtaleIndEtaleExtension.lean, line 191](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/IndEtaleConstruction/WeaklyEtaleIndEtaleExtension.lean#L191).
+**`AlgebraicGeometry.ProEtale.exists_faithfullyFlat_indEtale_extension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/IndEtaleConstruction/WeaklyEtaleIndEtaleExtension.lean, line 191](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ProEtale/IndEtaleConstruction/WeaklyEtaleIndEtaleExtension.lean#L191).
 
 > A weakly étale ring map admits a faithfully flat ind-étale extension of its target after which
 > the composite is ind-étale.
@@ -40,4 +40,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 61.9, Tag 097Y](https://stacks.math.columbia.edu/tag/097Y)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

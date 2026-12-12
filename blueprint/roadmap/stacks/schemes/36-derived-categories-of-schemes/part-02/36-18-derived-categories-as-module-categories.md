@@ -8,13 +8,13 @@ proof: formalized
 
 # 36.18 Derived categories as module categories
 
-Section 36.18 of the Stacks Project, [Tag 09M2](https://stacks.math.columbia.edu/tag/09M2). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 36.18 of the Stacks Project, [Tag 09M2](https://stacks.math.columbia.edu/tag/09M2). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 09M3, a lemma
 
 [Tag 09M3](https://stacks.math.columbia.edu/tag/09M3) in the Stacks Project.
 
-**`AlgebraicGeometry.RingedSite.derivedCategoryB_tensorWithComplexDerived_obj_scheme`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/TensorWithComplexQuasicoherentAdjoint.lean, line 265](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/TensorWithComplexQuasicoherentAdjoint.lean#L265). The attribute's comment: “for the site of opens of the scheme”.
+**`AlgebraicGeometry.RingedSite.derivedCategoryB_tensorWithComplexDerived_obj_scheme`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/TensorWithComplexQuasicoherentAdjoint.lean, line 265](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Modules/TensorWithComplexQuasicoherentAdjoint.lean#L265). The attribute's comment: “for the site of opens of the scheme”.
 
 > **Stacks 09M3.** *"Let `X` be a scheme, `K` a complex of `O_X`-modules with quasi-coherent
 > cohomology sheaves, `(E, d) = Hom(K, K)`. Then `- ⊗_E^𝐋 K : D(E, d) ⟶ D(O_X)` of Tag 09LX has
@@ -37,7 +37,7 @@ theorem derivedCategoryB_tensorWithComplexDerived_obj_scheme (Y : Scheme.{u})
         (Stacks.AlgebraicGeometry.ReflexiveModules.schemeRingedSite Y) ℤ K).obj M)
 ```
 
-**`AlgebraicGeometry.RingedSite.derivedCategoryB_isQuasicoherent_tensorWithComplexDerived_obj_scheme`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/TensorWithComplexQuasicoherentAdjoint.lean, line 287](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/TensorWithComplexQuasicoherentAdjoint.lean#L287).
+**`AlgebraicGeometry.RingedSite.derivedCategoryB_isQuasicoherent_tensorWithComplexDerived_obj_scheme`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/TensorWithComplexQuasicoherentAdjoint.lean, line 287](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Modules/TensorWithComplexQuasicoherentAdjoint.lean#L287).
 
 > **Stacks 09M3.** Every cohomology sheaf of `M ⊗_E^𝐋 K` is a quasi-coherent `O_Y`-module, for
 > `Y` a scheme and `K` a complex of `O_Y`-modules with quasi-coherent cohomology sheaves.
@@ -65,7 +65,7 @@ theorem derivedCategoryB_isQuasicoherent_tensorWithComplexDerived_obj_scheme (Y 
 
 [Tag 09M5](https://stacks.math.columbia.edu/tag/09M5) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_differentialGradedAlgebra_quasiCoherentDerivedCategory_equivalence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Perfect/QuasiCoherentDerived/DGAModel.lean, line 259](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Perfect/QuasiCoherentDerived/DGAModel.lean#L259).
+**`AlgebraicGeometry.exists_differentialGradedAlgebra_quasiCoherentDerivedCategory_equivalence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Perfect/QuasiCoherentDerived/DGAModel.lean, line 259](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Perfect/QuasiCoherentDerived/DGAModel.lean#L259).
 
 > **Stacks 09M5** (Bondal–van den Bergh). *Let `X` be a quasi-compact and quasi-separated
 > scheme. Then there exist a differential graded algebra `(E, d)` with only a finite number of
@@ -93,7 +93,7 @@ theorem exists_differentialGradedAlgebra_quasiCoherentDerivedCategory_equivalenc
 
 [Tag 0DJL](https://stacks.math.columbia.edu/tag/0DJL) in the Stacks Project.
 
-**`Stacks.Duality.SupportedGeneration.exists_dga_equivalence_quasiCoherentSupported`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/CompactGeneration/SupportedDGAModel.lean, line 238](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Duality/CompactGeneration/SupportedDGAModel.lean#L238).
+**`Stacks.Duality.SupportedGeneration.exists_dga_equivalence_quasiCoherentSupported`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/CompactGeneration/SupportedDGAModel.lean, line 238](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Duality/CompactGeneration/SupportedDGAModel.lean#L238).
 
 > **[Stacks, Tag 0DJL].** *"Let `X` be a quasi-compact and quasi-separated scheme. Let
 > `T ⊂ X` be a closed subset such that `X ∖ T` is quasi-compact. The analogue of Theorem 09M5 holds
@@ -114,7 +114,7 @@ theorem exists_dga_equivalence_quasiCoherentSupported (hT : IsClosed T)
 
 [Tag 09SU](https://stacks.math.columbia.edu/tag/09SU) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_dga_quasiCoherentDerived_linearEquivalence_and_derivedTensor_iso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Perfect/QuasiCoherentDerived/DGAUniqueness/Remark.lean, line 147](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Perfect/QuasiCoherentDerived/DGAUniqueness/Remark.lean#L147).
+**`AlgebraicGeometry.exists_dga_quasiCoherentDerived_linearEquivalence_and_derivedTensor_iso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Perfect/QuasiCoherentDerived/DGAUniqueness/Remark.lean, line 147](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Perfect/QuasiCoherentDerived/DGAUniqueness/Remark.lean#L147).
 
 > **Stacks 09SU** (uniqueness of the differential graded algebra). *Let `X` be a quasi-compact
 > and quasi-separated scheme over a ring `R`. By the construction of the proof of Tag 09M5 there
@@ -204,4 +204,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 36.18, Tag 09M2](https://stacks.math.columbia.edu/tag/09M2)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

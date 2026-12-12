@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "ea58435651f8d008abd1b5ec5e534e75a56957bb",
+ "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
  "tags": [
   {
    "tag": "0402",
@@ -986,7 +986,7 @@
     {
      "name": "AlgebraicGeometry.kummerSequence_shortExact_fppf",
      "kind": "theorem",
-     "line": 504,
+     "line": 500,
      "private": false,
      "doc": "**Stacks Project, Tag 040N (fppf).** The canonical Kummer complex of\nabelian sheaves on the big fppf site is short exact.",
      "statement": "public theorem kummerSequence_shortExact_fppf\n    (B : BigFppfSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)\n    (n : ℕ) (hn : 0 < n) :\n    (kummerSequence (BigFppfOver.topology B S hS)\n      (BigFppfOver.toScheme B S hS)\n      (unitsPresheaf_isSheaf_fppf B S hS) n).ShortExact",
@@ -1009,7 +1009,7 @@
     {
      "name": "AlgebraicGeometry.kummerSequence_shortExact_syntomic",
      "kind": "theorem",
-     "line": 527,
+     "line": 523,
      "private": false,
      "doc": "**Stacks Project, Tag 040N (syntomic).** The canonical Kummer complex of\nabelian sheaves on the big syntomic site is short exact.",
      "statement": "public theorem kummerSequence_shortExact_syntomic\n    (B : BigSyntomicSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)\n    (n : ℕ) (hn : 0 < n) :\n    (kummerSequence (BigSyntomicOver.topology B S hS)\n      (BigSyntomicOver.toScheme B S hS)\n      (unitsPresheaf_isSheaf_syntomic B S hS) n).ShortExact",
@@ -3143,7 +3143,7 @@
     {
      "name": "CategoryTheory.BasedCategory.isFibered_iff_of_equivalence",
      "kind": "theorem",
-     "line": 170,
+     "line": 169,
      "private": false,
      "doc": "**Stacks 042G (Lemma 4.33.8).** Let `𝒮` be a category and let `𝒳` and `𝒴` be categories\nover `𝒮`.  If `𝒳` and `𝒴` are equivalent as categories over `𝒮`, then `𝒳` is a fibred\ncategory over `𝒮` if and only if `𝒴` is.",
      "statement": "theorem BasedCategory.isFibered_iff_of_equivalence\n    {𝒳 : BasedCategory.{v₂, u₂} 𝒮} {𝒴 : BasedCategory.{v₃, u₃} 𝒮}\n    (e : BasedCategory.Equivalence 𝒳 𝒴) :\n    𝒳.p.IsFibered ↔ 𝒴.p.IsFibered",
@@ -3498,7 +3498,7 @@
     {
      "name": "CategoryTheory.Functor.IsFibredOneMorphism.morPresheafMap",
      "kind": "def",
-     "line": 381,
+     "line": 377,
      "private": false,
      "doc": "The map of presheaves `Mor(x, y) ⟶ Mor(F x, F y)` induced by a 1-morphism of fibred categories\nover `𝒞`: over `g` it applies `F` to a section and conjugates by the comparison isomorphisms\n`IsFibredOneMorphism.mapPullbackFiberIso`.",
      "statement": "noncomputable def morPresheafMap (hF : IsFibredOneMorphism p r₀ F₀) {U : 𝒞} (a b : p.Fiber U) :\n    morPresheaf p a b ⟶ morPresheaf r₀ ((fiberFunctorOfCompEq hF.comp_eq U).obj a)\n      ((fiberFunctorOfCompEq hF.comp_eq U).obj b)",
@@ -3592,7 +3592,7 @@
     {
      "name": "CategoryTheory.Functor.isStackInSets_iff_isSheaf_objPresheaf",
      "kind": "theorem",
-     "line": 275,
+     "line": 277,
      "private": false,
      "doc": "Let `(𝒞, J)` be a site. Under the equivalence of Categories, Stacks 02Y2 between presheaves of\nsets on `𝒞` and categories fibred in sets over `𝒞`, the stacks in sets correspond precisely to the\nsheaves: a category fibred in sets `p : 𝒮 ⥤ 𝒞` is a stack in sets over `(𝒞, J)` if and only if its\npresheaf of objects `U ↦ Ob(𝒮_U)` is a sheaf.",
      "statement": "theorem isStackInSets_iff_isSheaf_objPresheaf (J : GrothendieckTopology 𝒞) :\n    p.IsStackInSets J ↔ Presheaf.IsSheaf J (objPresheaf p)",
@@ -3720,7 +3720,7 @@
     {
      "name": "CategoryTheory.Functor.Stackification.extend",
      "kind": "def",
-     "line": 995,
+     "line": 992,
      "private": false,
      "doc": "**The functor underlying the extension of `F` along `G`**, Stacks 0435. Its value on an object\n`X` of `𝒮'` is the object of `𝒳` to which the images under `F` of a chosen local presentation of\n`X` descend, and its value on a morphism is the morphism glued from the transfers along `G` of the\ntransition morphisms of the chosen presentations.",
      "statement": "noncomputable def extend : 𝒮' ⥤ 𝒳",
@@ -3734,7 +3734,7 @@
     {
      "name": "CategoryTheory.Functor.Stackification.extend_isFibredOneMorphism",
      "kind": "theorem",
-     "line": 1012,
+     "line": 1009,
      "private": false,
      "doc": "**The extension is a 1-morphism of fibred categories over `𝒞`**: it is strictly over `𝒞` and\npreserves strongly cartesian morphisms.",
      "statement": "theorem extend_isFibredOneMorphism :\n    p'.IsFibredOneMorphism q (extend hG hF hmor hqmor hobj hdesc)",
@@ -3748,7 +3748,7 @@
     {
      "name": "CategoryTheory.Functor.Stackification.unit",
      "kind": "def",
-     "line": 1233,
+     "line": 1230,
      "private": false,
      "doc": "**The 2-isomorphism `G ⋙ H ≅ F` of Stacks 0435.** Its component at `A` compares the object of\n`𝒳` that the chosen presentation of `G A` descends to with `F A`, and it is an isomorphism because\nboth are descents of presentations of one and the same object of `𝒮'`.",
      "statement": "noncomputable def unit : G ⋙ extend hG hF hmor hqmor hobj hdesc ≅ F",
@@ -3762,7 +3762,7 @@
     {
      "name": "CategoryTheory.Functor.Stackification.isHomLift_unit_app",
      "kind": "lemma",
-     "line": 1247,
+     "line": 1244,
      "private": false,
      "doc": "Every component of the 2-isomorphism lies over an identity, so it is a 2-morphism of fibred\ncategories over `𝒞`.",
      "statement": "lemma isHomLift_unit_app (A : 𝒮) :\n    q.IsHomLift (𝟙 (p.obj A)) ((unit hG hF hmor hqmor hobj hdesc).hom.app A)",
@@ -7290,7 +7290,7 @@
     {
      "name": "Algebra.TensorProduct.isNoetherianRing_and_isCohenMacaulay_of_essFiniteType",
      "kind": "theorem",
-     "line": 403,
+     "line": 413,
      "private": false,
      "doc": "**Stacks 045M.** Let `k` be a field and let `K/k` and `L/k` be field extensions one of which\nis of finite type as a field extension. Then `K ⊗[k] L` is a Noetherian Cohen–Macaulay ring.",
      "statement": "public theorem Algebra.TensorProduct.isNoetherianRing_and_isCohenMacaulay_of_essFiniteType\n    (k K L : Type*) [Field k] [Field K] [Field L] [Algebra k K] [Algebra k L]\n    (h : Algebra.EssFiniteType k K ∨ Algebra.EssFiniteType k L) :\n    IsNoetherianRing (K ⊗[k] L) ∧ Module.IsCohenMacaulay (K ⊗[k] L) (K ⊗[k] L)",
@@ -7315,7 +7315,7 @@
     {
      "name": "Algebra.TensorProduct.isMaximalCohenMacaulay_self_iff_of_essFiniteType",
      "kind": "theorem",
-     "line": 773,
+     "line": 783,
      "private": false,
      "doc": "**Stacks 045N.** Let `k` be a field, `S` a Noetherian `k`-algebra and `K/k` a finitely\ngenerated field extension. Let `𝔮 ⊆ S` be a prime and let `𝔮_K ⊆ K ⊗[k] S` be a prime lying over\nit along `s ↦ 1 ⊗ s`. Then the local ring `S_𝔮` is Cohen–Macaulay, that is\n`depth_{𝔪}(S_𝔮) = dim S_𝔮`, if and only if the local ring `(K ⊗[k] S)_{𝔮_K}` is.",
      "statement": "public theorem Algebra.TensorProduct.isMaximalCohenMacaulay_self_iff_of_essFiniteType\n    {k S : Type*} [Field k] [CommRing S] [Algebra k S] [IsNoetherianRing S]\n    {K : Type*} [Field K] [Algebra k K] [Algebra.EssFiniteType k K]\n    (q : Ideal S) [q.IsPrime] (qK : Ideal (K ⊗[k] S)) [qK.IsPrime]\n    (hqK : q = qK.comap Algebra.TensorProduct.includeRight.toRingHom)\n    (Sq : Type*) [CommRing Sq] [Algebra S Sq] [IsLocalization.AtPrime Sq q] [IsLocalRing Sq]\n    (SKqK : Type*) [CommRing SKqK] [Algebra (K ⊗[k] S) SKqK]\n    [IsLocalization.AtPrime SKqK qK] [IsLocalRing SKqK] :\n    Module.IsMaximalCohenMacaulay Sq Sq ↔ Module.IsMaximalCohenMacaulay SKqK SKqK",
@@ -8540,7 +8540,7 @@
     {
      "name": "AlgebraicGeometry.Stack.fullyFaithful_quotientStackMap_iff_isPullback",
      "kind": "theorem",
-     "line": 370,
+     "line": 369,
      "private": false,
      "doc": "**Stacks 046S.** The induced morphism of quotient stacks `[f] : [U/R] ⟶ [U'/R']` is fully\nfaithful if and only if `R` is the restriction of `R'` along `f : U ⟶ U'`, i.e. if and only if\nthe square formed by the arrow map of `f` and the two source–target maps is cartesian.",
      "statement": "public theorem fullyFaithful_quotientStackMap_iff_isPullback\n    {G H : GroupoidInAlgebraicSpaces C S hS B}\n    (f : GroupoidInAlgebraicSpaces.Hom G H) :\n    Nonempty (quotientStackMap f).toFunctor.FullyFaithful ↔\n      IsPullback f.toGroupoidHom.mapArrows\n        (prod.lift G.toGroupoidInFunctors.source G.toGroupoidInFunctors.target)\n        (prod.lift H.toGroupoidInFunctors.source H.toGroupoidInFunctors.target)\n        (prod.map f.toGroupoidHom.mapObjects f.toGroupoidHom.mapObjects)",
@@ -12638,7 +12638,7 @@
     {
      "name": "AlgebraicGeometry.relativelyLimitPreserving_sheafifyMap",
      "kind": "theorem",
-     "line": 538,
+     "line": 539,
      "private": false,
      "doc": "Sheafification preserves relative limit preservation of a transformation\nof presheaves on the big fppf site.",
      "statement": "public theorem relativelyLimitPreserving_sheafifyMap [UnivLE.{max w w', u}]\n    (B : BigFppfSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)\n    {F G : (BigFppfOver B S hS)ᵒᵖ ⥤ Type (max (u + 1) v)}\n    (a : F ⟶ G)\n    (ha : RelativelyLimitPreserving.{u, max (u + 1) v, w, w'}\n      B S hS a) :\n    RelativelyLimitPreserving.{u, max (u + 1) v, w, w'} B S hS\n      (sheafifyMap (BigFppfOver.topology B S hS) a)",
@@ -14323,7 +14323,7 @@
     {
      "name": "Stacks.Sites.LowerShriek.gShriek_preservesFiniteLimits",
      "kind": "theorem",
-     "line": 116,
+     "line": 117,
      "private": false,
      "doc": "If a continuous functor between sites has a source with fibre products and equalizers which\nit preserves, then lower shriek on abelian sheaves preserves finite limits.",
      "statement": "public theorem gShriek_preservesFiniteLimits\n    {C : Type uC} [Category.{vC} C] {D : Type uD} [Category.{vD} D]\n    (u : C ⥤ D) (J : GrothendieckTopology C) (K : GrothendieckTopology D)\n    [u.IsContinuous J K]\n    [HasPullbacks C] [HasEqualizers C]\n    [PreservesLimitsOfShape WalkingCospan u]\n    [PreservesLimitsOfShape WalkingParallelPair u]\n    [∀ F : Cᵒᵖ ⥤ Ab.{w}, u.op.HasPointwiseLeftKanExtension F]\n    [HasSheafify K Ab.{w}] :\n    PreservesFiniteLimits\n      (Functor.sheafPullbackConstruction.sheafPullback u Ab.{w} J K)",
@@ -14342,7 +14342,7 @@
     {
      "name": "Stacks.Sites.LowerShriek.gShriek_preservesFiniteColimits",
      "kind": "theorem",
-     "line": 136,
+     "line": 137,
      "private": false,
      "doc": "Lower shriek along a continuous functor `u` preserves finite colimits, for sheaves valued in\nany category `A` for which the left Kan extensions along `u.op` and weak sheafification on the\ntarget site exist.",
      "statement": "public theorem gShriek_preservesFiniteColimits\n    {C : Type uC} [Category.{vC} C] {D : Type uD} [Category.{vD} D]\n    (A : Type uA) [Category.{vA} A]\n    (u : C ⥤ D) (J : GrothendieckTopology C) (K : GrothendieckTopology D)\n    [u.IsContinuous J K]\n    [∀ F : Cᵒᵖ ⥤ A, u.op.HasLeftKanExtension F]\n    [HasWeakSheafify K A] :\n    PreservesFiniteColimits\n      (Functor.sheafPullbackConstruction.sheafPullback u A J K)",
@@ -18373,7 +18373,7 @@
     {
      "name": "Stacks.EtaleCohomology.hasPropertyB_of_isFinite",
      "kind": "theorem",
-     "line": 454,
+     "line": 448,
      "private": false,
      "doc": "**Property (B) for a finite morphism of schemes.** Every étale covering of the base change of\na finite morphism admits, after a further étale covering of the base, a componentwise subordinate\ndisjoint-union decomposition.\n\nThis is [Stacks, Tag 04DQ]. It is\n`Stacks.EtaleCohomology.hasPropertyB_of_isFinite_of_idempotents` with its one remaining input,\n`Stacks.EtaleCohomology.HasFiniteCaseDecompositionOfIdempotents`, discharged by\n`Stacks.EtaleCohomology.hasFiniteCaseDecompositionOfIdempotents`.",
      "statement": "theorem hasPropertyB_of_isFinite {X Y : Scheme.{u}} (f : X ⟶ Y) [IsFinite f] : HasPropertyB f",
@@ -18393,7 +18393,7 @@
     {
      "name": "Stacks.EtaleCohomology.hasPropertyB_of_isIntegralHom",
      "kind": "theorem",
-     "line": 467,
+     "line": 461,
      "private": false,
      "doc": "**Property (B) for an integral morphism of schemes.** Every étale covering of the base change\nof an integral morphism admits, after a further étale covering of the base, a componentwise\nsubordinate disjoint-union decomposition.\n\nThis is [Stacks, Tag 04DR]. The integral case is deduced from the finite case\n`Stacks.EtaleCohomology.hasPropertyB_of_isFinite` by the limit argument\n`Stacks.EtaleCohomology.hasPropertyB_of_isIntegralHom_of_finite`: an integral morphism over an\naffine base is a directed limit of finite ones, a finite affine étale cover of the limit descends\nto a finite stage, and the decomposition supplied there is transported back.",
      "statement": "theorem hasPropertyB_of_isIntegralHom {X Y : Scheme.{u}} (f : X ⟶ Y) [IsIntegralHom f] :\n    HasPropertyB f",
@@ -22799,7 +22799,7 @@
     {
      "name": "IsLocalRing.IsHenselization.isFiltered_etaleNeighborhood_and_isColimit",
      "kind": "theorem",
-     "line": 333,
+     "line": 331,
      "private": false,
      "doc": "**The henselization as a colimit of étale neighborhoods** (Stacks 04GV). Let `p` be a prime of\n`R` and let `Rh` be a henselization of `R_p`. The category of étale neighborhoods `(S, q)` of `p`\nwith `κ(q) = κ(p)` is filtered, and `Rh` is canonically the colimit of the algebras `S` and also of\nthe local rings `S_q`. The canonical maps `S → Rh` are the unique `R`-algebra maps inducing\n`κ(q) = κ(p) ≅ κ(Rh)` on residue fields, and the maps `S_q → Rh` extend them.",
      "statement": "theorem isFiltered_etaleNeighborhood_and_isColimit :\n    IsFiltered (EtaleNeighborhood p) ∧\n      ∃ ι : EtaleNeighborhood.forget p ⟶ (Functor.const _).obj (CommAlgCat.of R Rh),\n        (∀ A x, residue Rh ((ι.app A).hom x) =\n          ResidueField.map (algebraMap (Localization.AtPrime p) Rh) (A.hom.hom x)) ∧\n        (∀ ι' : EtaleNeighborhood.forget p ⟶ (Functor.const _).obj (CommAlgCat.of R Rh),\n          (∀ A x, residue Rh ((ι'.app A).hom x) =\n            ResidueField.map (algebraMap (Localization.AtPrime p) Rh) (A.hom.hom x)) → ι' = ι) ∧\n        Nonempty (IsColimit (Cocone.mk _ ι)) ∧\n        ∃ ιLoc : EtaleNeighborhood.localization p ⟶ (Functor.const _).obj (CommAlgCat.of R Rh),\n          (∀ A, (EtaleNeighborhood.toLocalization p).app A ≫ ιLoc.app A = ι.app A) ∧\n          Nonempty (IsColimit (Cocone.mk _ ιLoc))",
@@ -22824,7 +22824,7 @@
     {
      "name": "IsLocalRing.IsHenselization.isFiltered_augmentedEtale_and_isColimit",
      "kind": "theorem",
-     "line": 324,
+     "line": 322,
      "private": false,
      "doc": "**The strict henselization as a colimit of étale algebras** (Stacks 04GW). Let `p` be a prime\nof `R`, let `L` be an extension of `κ(p)` (a separable algebraic closure `κ^sep`, in the source),\nlet `Rsh` be a henselization of `R_p` with residue field `L` (the strict henselization\n`(R_p)^{sh}`), and fix an isomorphism `e : L ≅ κ(Rsh)` compatible with the maps from `R`. The\ncategory of étale `R`-algebras `S` with an `R`-algebra map `S → L` — the triples `(S, q, φ)` — is\nfiltered, and `Rsh` is canonically the colimit of the algebras `S` and also of the local rings\n`S_q`, where `q` is the kernel of `S → L`. The canonical maps `S → Rsh` are the unique `R`-algebra\nmaps whose reduction is `S → L ≅ κ(Rsh)`, and the maps `S_q → Rsh` extend them.",
      "statement": "theorem isFiltered_augmentedEtale_and_isColimit [IsScalarTower R (Localization.AtPrime p) Rsh] :\n    IsFiltered (AugmentedEtale R L) ∧\n      ∃ ι : forget R L ⟶ (Functor.const _).obj (CommAlgCat.of R Rsh),\n        (∀ A x, residue Rsh ((ι.app A).hom x) = e (A.hom.hom x)) ∧\n        (∀ ι' : forget R L ⟶ (Functor.const _).obj (CommAlgCat.of R Rsh),\n          (∀ A x, residue Rsh ((ι'.app A).hom x) = e (A.hom.hom x)) → ι' = ι) ∧\n        Nonempty (IsColimit (Cocone.mk _ ι)) ∧\n        ∃ ιLoc : localization R L ⟶ (Functor.const _).obj (CommAlgCat.of R Rsh),\n          (∀ A, (toLocalization R L).app A ≫ ιLoc.app A = ι.app A) ∧\n          Nonempty (IsColimit (Cocone.mk _ ιLoc))",
@@ -23250,7 +23250,7 @@
     {
      "name": "Stacks.Sheaves.LocallyRingedTopos.condition1_imp_condition2",
      "kind": "theorem",
-     "line": 572,
+     "line": 570,
      "private": false,
      "doc": "**Theorem, part 1: (1) ⇒ (2) always holds** (no hypotheses beyond Definition 1).\n\nEach stalk functor `(.)_p = p^{-1}` is exact, hence preserves the cartesian square of\ncondition (1); together with the identifications `(f^{-1} O_D)_p = O_{D,q}` and\n`(f^{-1} O_D^*)_p = O_{D,q}^*`, this yields condition (2).",
      "statement": "theorem condition1_imp_condition2 (f : RingedToposHom X Y)\n    (h : Condition1 f) : Condition2 f",
@@ -23269,7 +23269,7 @@
     {
      "name": "Stacks.Sheaves.LocallyRingedTopos.condition1_of_condition2OnFamily",
      "kind": "theorem",
-     "line": 589,
+     "line": 587,
      "private": false,
      "doc": "**Theorem, part 4 (general case): (2) on a conservative family implies (1).**\n\nIf condition (2) holds for every point of a conservative family of points of `C`, then\ncondition (1) holds (the family detects cartesianness of the sheaf square).",
      "statement": "theorem condition1_of_condition2OnFamily (f : RingedToposHom X Y)\n    (P : ConservativeFamily X) (h : Condition2OnFamily f P) :\n    Condition1 f",
@@ -23288,7 +23288,7 @@
     {
      "name": "Stacks.Sheaves.LocallyRingedTopos.condition1_iff_condition2_of_enoughPoints",
      "kind": "theorem",
-     "line": 657,
+     "line": 655,
      "private": false,
      "doc": "**Theorem, part 2: if `C` has enough points, then (1) ⇔ (2).**\n\nForward is part 1. Conversely a conservative family of points detects whether a square\nof sheaves is cartesian (cartesianness is preserved and reflected by the exact,\njointly-conservative stalk functors), so condition (2) forces condition (1).",
      "statement": "theorem condition1_iff_condition2_of_enoughPoints (f : RingedToposHom X Y)\n    (hC : HasEnoughPoints X) :\n    Condition1 f ↔ Condition2 f",
@@ -23307,7 +23307,7 @@
     {
      "name": "Stacks.Sheaves.LocallyRingedTopos.condition2_iff_condition3_of_locallyRinged",
      "kind": "theorem",
-     "line": 911,
+     "line": 910,
      "private": false,
      "doc": "**Theorem, part 3: in the locally ringed case, (2) ⇔ (3).**\n\nWhen both topoi are locally ringed, every stalk `O_{C,p}` and `O_{D,q}` is a local ring\n(via `IsLocallyRinged.isLocalRing_stalk`, with no enough-points assumption on either\n`C` or `D`), so condition (2) at `p` — the cartesianness of the stalk-of-units-sheaves\nsquare — is, via the identifications `(O^*)_p = (O_p)^*` (`stalkUnitsIso`), exactly the\nstatement that the unit-inclusion square of `phi_p` is cartesian, which by the\nalgebraic core lemma is equivalent to `phi_p` being a local ring map.",
      "statement": "theorem condition2_iff_condition3_of_locallyRinged (f : RingedToposHom X Y)\n    (hlrC : IsLocallyRinged X) (hlrD : IsLocallyRinged Y) :\n    Condition2 f ↔ Condition3 f",
@@ -23321,7 +23321,7 @@
     {
      "name": "Stacks.Sheaves.LocallyRingedTopos.condition1_of_condition3OnFamily_of_locallyRinged",
      "kind": "theorem",
-     "line": 926,
+     "line": 925,
      "private": false,
      "doc": "**Theorem, part 4 (locally ringed case): (3) on a conservative family implies (1).**\n\nIf both topoi are locally ringed and `phi_p` is a local ring map for every point `p` of\na conservative family of points of `C`, then condition (1) holds. No enough-points\nassumption on `D` is needed.",
      "statement": "theorem condition1_of_condition3OnFamily_of_locallyRinged (f : RingedToposHom X Y)\n    (hlrC : IsLocallyRinged X) (hlrD : IsLocallyRinged Y)\n    (P : ConservativeFamily X) (h : Condition3OnFamily f P) :\n    Condition1 f",
@@ -24495,7 +24495,7 @@
     {
      "name": "AlgebraicGeometry.instIsFilteredOppositeElementaryEtaleNeighborhood",
      "kind": "instance",
-     "line": 1253,
+     "line": 1251,
      "private": false,
      "doc": "**Stacks Project, Tag 05KS.** The opposite of the category of elementary\nétale neighborhoods of a point is filtered.",
      "statement": "instance instIsFilteredOppositeElementaryEtaleNeighborhood\n    (S : Scheme.{u}) (s : S) :\n    IsFiltered (ElementaryEtaleNeighborhood S s)ᵒᵖ",
@@ -24514,7 +24514,7 @@
     {
      "name": "AlgebraicGeometry.isColimit_globalSections",
      "kind": "lemma",
-     "line": 1354,
+     "line": 1352,
      "private": false,
      "doc": "**Stacks Project, Tag 05KS.** A henselization of the local ring of a\nscheme at a point is a colimit of the rings of global sections of its\nelementary étale neighborhoods.",
      "statement": "lemma isColimit_globalSections (S : Scheme.{u}) (s : S)\n    (Rh : Type u) [CommRing Rh] [IsLocalRing Rh]\n    [Algebra (S.presheaf.stalk s) Rh]\n    [IsLocalRing.IsHenselization (S.presheaf.stalk s)\n      (IsLocalRing.ResidueField (S.presheaf.stalk s)) Rh] :\n    ∃ ι : globalSections S s ⟶\n        (Functor.const _).obj (CommRingCat.of Rh),\n      (∀ U x, IsLocalRing.residue Rh ((ι.app U).hom x) =\n        henselizationResidueFieldMap S s Rh\n          (elementaryEtaleAugmentation S s U.unop x)) ∧\n      (∀ U : (ElementaryEtaleNeighborhood S s)ᵒᵖ,\n        IsOverStalk S s Rh U.unop (ι.app U).hom) ∧\n      (∀ ι' : globalSections S s ⟶ (Functor.const _).obj (CommRingCat.of Rh),\n        (∀ U x, IsLocalRing.residue Rh ((ι'.app U).hom x) =\n          henselizationResidueFieldMap S s Rh\n            (elementaryEtaleAugmentation S s U.unop x)) →\n        (∀ U : (ElementaryEtaleNeighborhood S s)ᵒᵖ,\n          IsOverStalk S s Rh U.unop (ι'.app U).hom) → ι' = ι) ∧\n      Nonempty (IsColimit (Cocone.mk _ ι))",
@@ -27376,7 +27376,7 @@
     {
      "name": "AlgebraicGeometry.ContinuousGSet.ofMulAction",
      "kind": "def",
-     "line": 1414,
+     "line": 1416,
      "private": false,
      "doc": "A `G`-set, or discrete `G`-set: a set with a left action of `G` which is continuous when the\nset is given the discrete topology and `G × X` the product topology.",
      "statement": "public def ofMulAction (X : Type v) [MulAction G X]\n    (h : (Action.ofMulAction G X).IsContinuous) : ContinuousGSet.{u, v} G",
@@ -27390,7 +27390,7 @@
     {
      "name": "AlgebraicGeometry.ContinuousGSet.homEquiv",
      "kind": "def",
-     "line": 1423,
+     "line": 1425,
      "private": false,
      "doc": "A morphism of `G`-sets is precisely a `G`-equivariant map of the underlying sets: no\ncontinuity condition is imposed on it.",
      "statement": "public def homEquiv (X Y : ContinuousGSet.{u, v} G) :\n    (X ⟶ Y) ≃ {f : X.obj.obj.V → Y.obj.obj.V // ∀ (g : G) (x : X.obj.obj.V),\n      f (ConcreteCategory.hom (X.obj.obj.ρ g).asHom x) =\n        ConcreteCategory.hom (Y.obj.obj.ρ g).asHom (f x)}",
@@ -27406,14 +27406,14 @@
     {
      "name": "AlgebraicGeometry.ContinuousGSet",
      "file": "StacksFrontier/AlgebraicGeometry/FundamentalGroup/SchemesEtalePoint/Basic.lean",
-     "line": 1442,
+     "line": 1444,
      "tier": "StacksFrontier",
      "comment": "the category G-Sets",
      "ega": [],
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/FundamentalGroup/SchemesEtalePoint/Basic.lean",
-      "line": 424
+      "line": 426
      }
     }
    ]
@@ -29268,7 +29268,7 @@
     {
      "name": "AlgebraicGeometry.exists_open_subgroup_fixing_isCompact_open",
      "kind": "theorem",
-     "line": 478,
+     "line": 477,
      "private": false,
      "doc": "A quasi-compact open in the base change of a scheme to a Galois extension is fixed by an open\nsubgroup of the Galois group.",
      "statement": "public theorem exists_open_subgroup_fixing_isCompact_open\n    {k K : Type u} [Field k] [Field K] [Algebra k K] [IsGalois k K]\n    (X : Scheme.{u}) (f : X ⟶ Spec (CommRingCat.of k))\n    (V : (pullback f (spectrumMap k K)).Opens) (hV : IsCompact V.carrier) :\n    ∃ H : Subgroup Gal(K/k), IsOpen (H : Set Gal(K/k)) ∧\n      ∀ σ : Gal(K/k), σ ∈ H →\n        ∃ a : pullback f (spectrumMap k K) ≅ pullback f (spectrumMap k K),\n          a.hom ≫ pullback.fst f (spectrumMap k K) = pullback.fst f (spectrumMap k K) ∧\n          a.hom ≫ pullback.snd f (spectrumMap k K) =\n            pullback.snd f (spectrumMap k K) ≫\n              Spec.map (CommRingCat.ofHom σ.toRingEquiv.toRingHom) ∧\n      V = a.hom ⁻¹ᵁ V",
@@ -30281,7 +30281,7 @@
     {
      "name": "AlgebraicGeometry.trdeg_residueField_eq_of_target_isSpec_field",
      "kind": "theorem",
-     "line": 159,
+     "line": 160,
      "private": false,
      "doc": "**Stacks Project, Tag 04LU.** The transcendence degree of the residue field at a point of a\nscheme over the residue field of its image does not depend on which morphism locally of finite\ntype to the spectrum of a field is used.",
      "statement": "theorem trdeg_residueField_eq_of_target_isSpec_field {X Y : Scheme.{u}} {k : Type u} [Field k]\n    (e : Y ≅ Spec (.of k)) (f g : X ⟶ Y) [LocallyOfFiniteType f] [LocallyOfFiniteType g]\n    (x : X) :\n    letI : Algebra (Y.residueField (f x)) (X.residueField x) :=\n      (f.residueFieldMap x).hom.toAlgebra\n    letI : Algebra (Y.residueField (g x)) (X.residueField x) :=\n      (g.residueFieldMap x).hom.toAlgebra\n    Algebra.trdeg (Y.residueField (f x)) (X.residueField x) =\n      Algebra.trdeg (Y.residueField (g x)) (X.residueField x)",
@@ -30295,7 +30295,7 @@
     {
      "name": "AlgebraicGeometry.GroupoidScheme.topologicalKrullDim_arrows_eq_topologicalKrullDimAt",
      "kind": "theorem",
-     "line": 230,
+     "line": 231,
      "private": false,
      "doc": "**Stacks Project, Tag 04LU.** The dimension of the arrow scheme of a groupoid scheme whose\nobject scheme is the spectrum of a field is its local dimension at every point, provided both\nstructure morphisms are locally of finite type.",
      "statement": "theorem topologicalKrullDim_arrows_eq_topologicalKrullDimAt {S : Scheme.{u}}\n    (G : GroupoidScheme S) {k : Type u} [Field k] (e : G.objects.left ≅ Spec (.of k))\n    [LocallyOfFiniteType G.source.left] [LocallyOfFiniteType G.target.left]\n    (r : G.arrows.left) :\n    topologicalKrullDim G.arrows.left = topologicalKrullDimAt G.arrows.left r",
@@ -30309,7 +30309,7 @@
     {
      "name": "AlgebraicGeometry.GroupoidScheme.topologicalKrullDim_arrows_eq_ringKrullDim_stalk",
      "kind": "theorem",
-     "line": 244,
+     "line": 245,
      "private": false,
      "doc": "**Stacks Project, Tag 04LU.** At a closed point of the arrow scheme of a groupoid scheme\nwhose object scheme is the spectrum of a field, the dimension of the arrow scheme is the Krull\ndimension of the local ring.",
      "statement": "theorem topologicalKrullDim_arrows_eq_ringKrullDim_stalk {S : Scheme.{u}}\n    (G : GroupoidScheme S) {k : Type u} [Field k] (e : G.objects.left ≅ Spec (.of k))\n    [LocallyOfFiniteType G.source.left] [LocallyOfFiniteType G.target.left]\n    (r : G.arrows.left) (hr : IsClosed ({r} : Set G.arrows.left)) :\n    topologicalKrullDim G.arrows.left = ringKrullDim (G.arrows.left.presheaf.stalk r)",
@@ -30323,7 +30323,7 @@
     {
      "name": "AlgebraicGeometry.GroupoidScheme.equidimensional_arrows",
      "kind": "theorem",
-     "line": 257,
+     "line": 258,
      "private": false,
      "doc": "**Stacks Project, Tag 04LU.** The arrow scheme of a groupoid scheme whose object scheme is\nthe spectrum of a field is equidimensional, provided both structure morphisms are locally of\nfinite type.",
      "statement": "theorem equidimensional_arrows {S : Scheme.{u}} (G : GroupoidScheme S) {k : Type u} [Field k]\n    (e : G.objects.left ≅ Spec (.of k)) [LocallyOfFiniteType G.source.left]\n    [LocallyOfFiniteType G.target.left] :\n    Equidimensional G.arrows.left",
@@ -30918,7 +30918,7 @@
     {
      "name": "AlgebraicGeometry.integralClosure_baseField_toSubring_eq",
      "kind": "theorem",
-     "line": 479,
+     "line": 478,
      "private": false,
      "doc": "**Stacks Project, Tag 04MK (Uniqueness of base field).**  Let `X` be a reduced connected\nscheme which is locally of finite type over a field `k₁` and also over a field `k₂`.  Then the\nintegral closure of `k₁` in `Γ(X, 𝒪_X)` and the integral closure of `k₂` in `Γ(X, 𝒪_X)` are the\nsame subring of `Γ(X, 𝒪_X)`.\n\nEach inclusion is `isIntegralElem_of_isIntegralElem`: locally of finite type over a field makes\n`X` locally Noetherian, hence covered by quasi-compact connected opens, and on such an open the\ntwo closures agree because Tag 04L7 makes the invertible global functions modulo either closure\nfinitely generated, which by the Hilbert Nullstellensatz forces each closure to be finite over\ntheir intersection.  A monic polynomial over `k₂` killing a section on one such open then kills it\nglobally, since its value is everywhere locally zero or a unit — the closures are fields by Tag\n04MI — so its nonvanishing locus is clopen and `X` is connected.",
      "statement": "theorem integralClosure_baseField_toSubring_eq (k₁ k₂ : Type u) [Field k₁] [Field k₂]\n    (X : Scheme.{u}) (a : X ⟶ Spec (.of k₁)) (b : X ⟶ Spec (.of k₂))\n    [LocallyOfFiniteType a] [LocallyOfFiniteType b] [IsReduced X] [ConnectedSpace X] :\n    letI : Algebra k₁ Γ(X, ⊤) := ((Scheme.ΓSpecIso (.of k₁)).inv ≫ a.appTop).hom.toAlgebra\n    letI : Algebra k₂ Γ(X, ⊤) := ((Scheme.ΓSpecIso (.of k₂)).inv ≫ b.appTop).hom.toAlgebra\n    (integralClosure k₁ Γ(X, ⊤)).toSubring = (integralClosure k₂ Γ(X, ⊤)).toSubring",
@@ -31892,7 +31892,7 @@
     {
      "name": "AlgebraicGeometry.MorphismOfGerms.residueFieldTranscendenceDegree_isEtaleLocalOnSourceAndTarget",
      "kind": "theorem",
-     "line": 563,
+     "line": 562,
      "private": false,
      "doc": "**Stacks Project, Tag 04NK.** Residue-field transcendence degree at a\npoint is étale local on the source and target of a morphism of germs.",
      "statement": "public theorem residueFieldTranscendenceDegree_isEtaleLocalOnSourceAndTarget\n    (r : ℕ∞) :\n    IsEtaleLocalOnSourceAndTarget\n      (@HasResidueFieldTranscendenceDegree.{u} r)",
@@ -37021,7 +37021,7 @@
     {
      "name": "CategoryTheory.Functor.isFiberedInSetoids_and_isoClassPresheaf_iso_isomPresheaf",
      "kind": "def",
-     "line": 583,
+     "line": 584,
      "private": false,
      "doc": "**Stacks 04SI.** Let `𝒞` be a category, let `p : 𝒮 ⥤ 𝒞` be a fibred category, let `U` be an\nobject of `𝒞` and let `x`, `y` be objects of the fibre category `𝒮_U`. Denote `x`, `y : 𝒞/U ⥤ 𝒮`\nalso the corresponding 1-morphisms `(a : V ⟶ U) ↦ a^* x` (Stacks 004B). Then\n\n1. the 2-fibre product `𝒮 ×_{𝒮 × 𝒮, (x, y)} 𝒞/U`, whose objects over `a : V ⟶ U` are the triples\n   `(z, α : z ≅ a^* x, β : z ≅ a^* y)` with `z` an object and `α`, `β` isomorphisms of `𝒮_V`, is\n   fibred in setoids over `𝒞/U`, and\n2. `Isom(x, y)` is the presheaf of sets corresponding to that category fibred in setoids\n   (Stacks 04SC), namely its presheaf of isomorphism classes of objects of the fibres, the\n   identification sending the class of `(z, α, β)` to `β ∘ α⁻¹`.\n\nThe second part is an isomorphism of presheaves, hence data: it is\n`CategoryTheory.Functor.IsomPresheafTwoFibreProduct.presheafIso`, pinned by the requirement that\nit send the class of `(z, α, β)` to `β ∘ α⁻¹`, which determines it, every class being the class\nof such a triple.",
      "statement": "noncomputable def isFiberedInSetoids_and_isoClassPresheaf_iso_isomPresheaf\n    (p : 𝒮 ⥤ 𝒞) [p.IsFibered] {U : 𝒞} (x y : p.Fiber U) :\n    PProd (IsomPresheafTwoFibreProduct.proj p x y).IsFiberedInSetoids\n      { e : (IsomPresheafTwoFibreProduct.proj p x y).isoClassPresheaf ≅\n          p.isomPresheaf x y ⋙ uliftFunctor.{max u₁ v₁ u₂, v₂} //\n        ∀ P : IsomPresheafTwoFibreProduct.Tot p x y,\n          (e.hom.app (op P.y) (isoClassMk _ ⟨P, rfl⟩)).down.val.val = P.iso.inv.1 ≫ P.iso.hom.2 }",
@@ -37183,7 +37183,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/CategoryTheory/FiberedCategory/Strictification.lean",
-      "line": 964
+      "line": 963
      }
     },
     {
@@ -37852,7 +37852,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.size_le_of_locallyOfFiniteType",
      "kind": "theorem",
-     "line": 238,
+     "line": 239,
      "private": false,
      "doc": "If `f : X ⟶ S` is locally of finite type and `X` is quasi-compact, then\n`Scheme.size X ≤ Scheme.size S`.",
      "statement": "theorem Scheme.size_le_of_locallyOfFiniteType {X S : Scheme.{u}} (f : X ⟶ S)\n    [LocallyOfFiniteType f] [CompactSpace X] :\n    Scheme.size X ≤ Scheme.size S",
@@ -38253,7 +38253,7 @@
     {
      "name": "CategoryTheory.Functor.IsStack.fullSubcategory",
      "kind": "theorem",
-     "line": 113,
+     "line": 110,
      "private": false,
      "doc": "Let `p : 𝒳 ⥤ 𝒮` be a stack over the site `(𝒮, J)` and let `P` cut out a full subcategory of\n`𝒳`. If `P` is closed under strongly cartesian pullbacks and locally closed, both read fibrewise\nthrough `IsoOverId`, then the restriction of `p` to that full subcategory is a stack.",
      "statement": "theorem IsStack.fullSubcategory (p : 𝒳 ⥤ 𝒮) (J : GrothendieckTopology 𝒮) (hp : IsStack p J)\n    (P : ObjectProperty 𝒳) (h1 : ClosedUnderStronglyCartesian p P)\n    (h3 : haveI : p.IsPreFibered := hp.isFibered.toIsPreFibered; LocallyClosed p P J) :\n    IsStack (Functor.restrict p P) J",
@@ -38792,7 +38792,7 @@
     {
      "name": "AlgebraicGeometry.spacesProjection_isFibered",
      "kind": "theorem",
-     "line": 1089,
+     "line": 1079,
      "private": false,
      "doc": "The projection from algebraic spaces over schemes is a fibred category.",
      "statement": "theorem spacesProjection_isFibered :\n    (spacesProjection B S hS).IsFibered",
@@ -38806,7 +38806,7 @@
     {
      "name": "AlgebraicGeometry.spacesProjection_isMorSheaf",
      "kind": "theorem",
-     "line": 1097,
+     "line": 1087,
      "private": false,
      "doc": "Morphisms of algebraic spaces over a fixed scheme satisfy fppf descent.",
      "statement": "theorem spacesProjection_isMorSheaf :\n    haveI : (spacesProjection B S hS).IsFibered :=\n      spacesProjection_isFibered B S hS\n    ∀ (U : BigFppfOver B S hS)\n      (X Y : (spacesProjection B S hS).Fiber U),\n      (spacesProjection B S hS).IsMorSheaf\n        (BigFppfOver.topology B S hS) U X Y",
@@ -40335,7 +40335,7 @@
     {
      "name": "AlgebraicGeometry.changeBigSiteSheafPullback_fullyFaithful",
      "kind": "theorem",
-     "line": 118,
+     "line": 119,
      "private": false,
      "doc": "**Stacks 04W1, full faithfulness**, with no descent hypothesis. Inverse image along the\ninclusion of localized big fppf sites is fully faithful on the algebraic spaces over `S` defined\nusing the smaller site, as a functor into the sheaves on the larger site.",
      "statement": "theorem changeBigSiteSheafPullback_fullyFaithful :\n    Nonempty (changeBigSiteSheafPullback B B' h S hS).FullyFaithful",
@@ -40609,7 +40609,7 @@
     {
      "name": "CategoryTheory.Functor.Stackification.restrict_isEquivalence",
      "kind": "theorem",
-     "line": 851,
+     "line": 848,
      "private": false,
      "doc": "**Stacks 04W9.** Restriction along a stackification `G : 𝒮 ⥤ 𝒮'` is an equivalence from the\ncategory of 1-morphisms `𝒮' ⥤ 𝒳` of fibred categories over `𝒞` into a stack, and their\n2-morphisms, onto the category of 1-morphisms `𝒮 ⥤ 𝒳` and their 2-morphisms.",
      "statement": "theorem restrict_isEquivalence : (restrictMor (q := q) hG).IsEquivalence",
@@ -40623,7 +40623,7 @@
     {
      "name": "CategoryTheory.Functor.Stackification.restrictEquivalence",
      "kind": "def",
-     "line": 861,
+     "line": 858,
      "private": false,
      "doc": "**The canonical equivalence of morphism categories of Stacks 04W9**,\n`Mor_{Stacks/𝒞}(𝒮', 𝒳) ≌ Mor_{Fib/𝒞}(𝒮, 𝒳)`. Its functor is restriction along the stackification\n`G`, and a quasi-inverse is the extension of Stacks 0435.",
      "statement": "noncomputable def restrictEquivalence : FibredMor p' q ≌ FibredMor p q",
@@ -40743,7 +40743,7 @@
     {
      "name": "CategoryTheory.Comma.pullbackLocalization",
      "kind": "abbrev",
-     "line": 125,
+     "line": 126,
      "private": false,
      "doc": "**`u_p 𝒮 = R⁻¹ u_pp 𝒮`**, the localization of `u_pp 𝒮 = Comma (𝟭 𝒟) (p ⋙ u)` at the set `R`\nof Stacks 04WF.",
      "statement": "abbrev pullbackLocalization",
@@ -40757,7 +40757,7 @@
     {
      "name": "CategoryTheory.Comma.pullbackProj",
      "kind": "def",
-     "line": 140,
+     "line": 141,
      "private": false,
      "doc": "**The structure functor `p_p : u_p 𝒮 ⥤ 𝒟`**, the extension of `p_pp` to the localization\n`u_p 𝒮` obtained from the universal property because `p_pp` inverts `R`. This is how `u_p 𝒮` is\nregarded as a category over `𝒟`.",
      "statement": "noncomputable def pullbackProj : pullbackLocalization p u ⥤ 𝒟",
@@ -40771,7 +40771,7 @@
     {
      "name": "CategoryTheory.Comma.isFibered_pullbackProj",
      "kind": "theorem",
-     "line": 328,
+     "line": 346,
      "private": false,
      "doc": "**`u_p 𝒮` is a fibred category over `𝒟`** (Stacks 04WG). Let `u : 𝒞 ⥤ 𝒟` be a functor, let\n`p : 𝒮 ⥤ 𝒞` be a fibred category, assume `𝒞` has nonempty finite limits and that `u` commutes\nwith nonempty finite limits, so that the set `R` of Stacks 04WF is a right multiplicative system.\nThen the structure functor `p_p : u_p 𝒮 ⥤ 𝒟` of the localization `u_p 𝒮 = R⁻¹ u_pp 𝒮` is a fibred\ncategory: every morphism `β : V' ⟶ V` of `𝒟` and every object of `u_p 𝒮` over `V` admit a\nstrongly cartesian lift, namely the image of the reindexing morphism `(id_U, β, id_x)`.",
      "statement": "theorem isFibered_pullbackProj\n    (hu : ∀ (J : Type) [SmallCategory J] [FinCategory J] [Nonempty J],\n      Limits.PreservesLimitsOfShape J u) :\n    (pullbackProj p u).IsFibered",
@@ -40791,7 +40791,7 @@
     {
      "name": "CategoryTheory.Comma.isFiberedInGroupoids_pullbackProj",
      "kind": "theorem",
-     "line": 186,
+     "line": 183,
      "private": false,
      "doc": "**`u_p 𝒮` is fibred in groupoids over `𝒟`** (Stacks 04WH). With notation and assumptions as in\nStacks 04WG — `u : 𝒞 ⥤ 𝒟` a functor commuting with nonempty finite limits, `𝒞` with nonempty finite\nlimits, and `u_p 𝒮 = R⁻¹ u_pp 𝒮` the localization of `u_pp 𝒮 = Comma (𝟭 𝒟) (p ⋙ u)` at the set `R`\nof Stacks 04WF, regarded as a category over `𝒟` through `p_p = Comma.pullbackProj p u` — if\n`p : 𝒮 ⥤ 𝒞` is fibred in groupoids then so is `p_p`.\n\nBy Stacks 04WG the functor `p_p` is fibred, and its fibres are groupoids\n(`Comma.isGroupoid_fiber_pullbackProj`), so this is Stacks 003V.",
      "statement": "theorem isFiberedInGroupoids_pullbackProj (hp : p.IsFiberedInGroupoids)\n    (hu : ∀ (J : Type) [SmallCategory J] [FinCategory J] [Nonempty J],\n      Limits.PreservesLimitsOfShape J u) :\n    (pullbackProj p u).IsFiberedInGroupoids",
@@ -40811,7 +40811,7 @@
     {
      "name": "CategoryTheory.equivalenceIsFibredOneMorphismStrictPullbackPullbackLocalization",
      "kind": "def",
-     "line": 1440,
+     "line": 1431,
      "private": false,
      "doc": "**The pullback of a fibred category along `u` is adjoint to the pushforward along `u`**\n(Stacks 04WI). Let `u : 𝒞 ⥤ 𝒟` be a functor, let `p : 𝒮 ⥤ 𝒞` and `q : 𝒯 ⥤ 𝒟` be fibred\ncategories, assume `𝒞` has nonempty finite limits and that `u` commutes with nonempty finite\nlimits. Then the morphism category `Mor_{Fib/𝒞}(𝒮, u^p 𝒯)` of 1-morphisms `𝒮 ⟶ u^p 𝒯` of fibred\ncategories over `𝒞` is canonically equivalent to the morphism category `Mor_{Fib/𝒟}(u_p 𝒮, 𝒯)` of\n1-morphisms `u_p 𝒮 ⟶ 𝒯` of fibred categories over `𝒟`, where `u^p 𝒯` is the pushforward of `𝒯`\nalong `u` (Stacks 04WB) and `u_p 𝒮` is the pullback of `𝒮` along `u` (Stacks 04WG). Each morphism\ncategory is realized as the full subcategory of the category of based functors on those which\npreserve strongly cartesian morphisms, its morphisms being the morphisms of functors whose\ncomponents lie over identities of the base.",
      "statement": "noncomputable def equivalenceIsFibredOneMorphismStrictPullbackPullbackLocalization {𝒞 : Type u₁}\n    [Category.{v₁} 𝒞] {𝒟 : Type u₂} [Category.{v₂} 𝒟] {𝒮 : Type u₃} [Category.{v₃} 𝒮] {𝒯 : Type u₄}\n    [Category.{v₄} 𝒯] (u : 𝒞 ⥤ 𝒟) (p : 𝒮 ⥤ 𝒞) (q : 𝒯 ⥤ 𝒟) [p.IsFibered] [q.IsFibered]\n    [HasNonemptyFiniteLimits 𝒞]\n    (hu :\n      ∀ (J : Type) [SmallCategory J] [FinCategory J] [Nonempty J],\n        Limits.PreservesLimitsOfShape J u) :\n    ObjectProperty.FullSubcategory\n        (fun G :\n            BasedCategory.ofFunctor p ⥤ᵇ\n              BasedCategory.ofFunctor (StrictPullback.structureFunctor u q) =>\n          Functor.IsFibredOneMorphism p (StrictPullback.structureFunctor u q) G.toFunctor) ≌\n      ObjectProperty.FullSubcategory\n        (fun G : BasedCategory.ofFunctor (Comma.pullbackProj p u) ⥤ᵇ BasedCategory.ofFunctor q =>\n          Functor.IsFibredOneMorphism (Comma.pullbackProj p u) q G.toFunctor)",
@@ -41013,7 +41013,7 @@
     {
      "name": "CategoryTheory.pullback_stackification",
      "kind": "theorem",
-     "line": 259,
+     "line": 250,
      "private": false,
      "doc": "Let `f : 𝒟 ⟶ 𝒞` be the morphism of sites given by a continuous\n`u : 𝒞 ⥤ 𝒟` satisfying the hypotheses of Sites 00X6, let `p : 𝒮 ⥤ 𝒞` be a fibred category and let\n`G : 𝒮 ⥤ 𝒮'` be its stackification (clauses (1) and (2) of Stacks 02ZN, spelled out as `hmor` and\n`hobj`). Let `G' : u_p 𝒮' ⥤ 𝒯` exhibit the stack `q : 𝒯 ⥤ 𝒟` as the stackification of `u_p 𝒮'` —\nthat is, let `𝒯` be `f⁻¹𝒮'` in the sense of Stacks 04WJ — and let `H : u_p 𝒮 ⥤ 𝒯` be the canonical\nfunctor, pinned down by its restriction `Q ⋙ H = Φ ⋙ Q' ⋙ G'` along the localization functor.\nThen `H` exhibits `𝒯` as the stackification of `u_p 𝒮`: `f⁻¹𝒮'` is the stackification of\n`u_p 𝒮`.",
      "statement": "theorem pullback_stackification\n    [p.IsFibered] [p'.IsFibered] [HasNonemptyFiniteLimits 𝒞]\n    (J : GrothendieckTopology 𝒞) (K : GrothendieckTopology 𝒟) [u.IsContinuous J K]\n    (hu : ∀ (J' : Type) [SmallCategory J'] [FinCategory J'] [Nonempty J'],\n      Limits.PreservesLimitsOfShape J' u)\n    (hGG : p.IsFibredOneMorphism p' G)\n    (hmor : ∀ (U : 𝒞) (x y : p.Fiber U),\n      Presheaf.IsLocallyInjective (J.over U) (hGG.morPresheafMap x y) ∧\n        Presheaf.IsLocallySurjective (J.over U) (hGG.morPresheafMap x y))\n    (hobj : ∀ (U : 𝒞) (x' : p'.Fiber U), ∃ R ∈ J U, ∀ ⦃U₁ : 𝒞⦄ ⦃d : U₁ ⟶ U⦄, R.arrows d →\n      (Functor.fiberFunctorOfCompEq hGG.comp_eq U₁).essImage (Functor.pullbackFiber p' x' d))\n    {q : 𝒯 ⥤ 𝒟} (hq : q.IsStack K)\n    {G' : Comma.pullbackLocalization p' u ⥤ 𝒯}\n    (hG' : haveI : (Comma.pullbackProj p' u).IsFibered := Comma.isFibered_pullbackProj p' u hu\n      (Comma.pullbackProj p' u).IsFibredOneMorphism q G')\n    (hmor' : haveI : (Comma.pullbackProj p' u).IsFibered := Comma.isFibered_pullbackProj p' u hu\n      haveI : q.IsFibered := hq.isFibered\n      ∀ (V : 𝒟) (x y : (Comma.pullbackProj p' u).Fiber V),\n        Presheaf.IsLocallyInjective (K.over V) (hG'.morPresheafMap x y) ∧\n          Presheaf.IsLocallySurjective (K.over V) (hG'.morPresheafMap x y))\n    (hobj' : haveI : q.IsFibered := hq.isFibered\n      ∀ (V : 𝒟) (z : q.Fiber V), ∃ T ∈ K V, ∀ ⦃V₁ : 𝒟⦄ ⦃β : V₁ ⟶ V⦄, T.arrows β →\n        (Functor.fiberFunctorOfCompEq hG'.comp_eq V₁).essImage (Functor.pullbackFiber q z β))\n    (H : Comma.pullbackLocalization p u ⥤ 𝒯)\n    (hH : (Comma.idBaseStronglyCartesian p u).Q ⋙ H =\n      commaMapOver u hGG.comp_eq ⋙ (Comma.idBaseStronglyCartesian p' u).Q ⋙ G') :\n    haveI : (Comma.pullbackProj p u).IsFibered := Comma.isFibered_pullbackProj p u hu\n    haveI : q.IsFibered := hq.isFibered\n    ∃ hH' : (Comma.pullbackProj p u).IsFibredOneMorphism q H,\n      (∀ (V : 𝒟) (x y : (Comma.pullbackProj p u).Fiber V),\n          Presheaf.IsLocallyInjective (K.over V) (hH'.morPresheafMap x y) ∧\n            Presheaf.IsLocallySurjective (K.over V) (hH'.morPresheafMap x y)) ∧\n        ∀ (V : 𝒟) (z : q.Fiber V), ∃ T ∈ K V, ∀ ⦃V₁ : 𝒟⦄ ⦃β : V₁ ⟶ V⦄, T.arrows β →\n          (Functor.fiberFunctorOfCompEq hH'.comp_eq V₁).essImage\n            (Functor.pullbackFiber q z β)",
@@ -41067,7 +41067,7 @@
     {
      "name": "CategoryTheory.Over.isStack_forget_iff_isSheaf",
      "kind": "theorem",
-     "line": 313,
+     "line": 315,
      "private": false,
      "doc": "Let `(𝒞, J)` be a site and let `U` be an object of `𝒞`. The localization `j_U : 𝒞/U ⥤ 𝒞` is a\nstack over `𝒞` if and only if the representable presheaf `h_U` is a sheaf.",
      "statement": "theorem isStack_forget_iff_isSheaf (J : GrothendieckTopology 𝒞) :\n    (Over.forget U).IsStack J ↔ Presheaf.IsSheaf J (yoneda.obj U)",
@@ -42656,7 +42656,7 @@
     {
      "name": "CategoryTheory.TwoFibreProductOver.isStackification_stackifyMap",
      "kind": "theorem",
-     "line": 1334,
+     "line": 1330,
      "private": false,
      "doc": "**Stacks 04Y1.** Let `(𝒞, J)` be a site, let `f : 𝒳 ⥤ 𝒴` and `g : 𝒵 ⥤ 𝒴` be 1-morphisms of\nfibred categories over `𝒞`, and let `i : 𝒳 ⥤ 𝒳'`, `j : 𝒴 ⥤ 𝒴'`, `k : 𝒵 ⥤ 𝒵'` be stackifications\n(Stacks 02ZP: the targets are stacks over `(𝒞, J)`, the induced maps `Mor(x, y) ⟶ Mor(i x, i y)` of\npresheaves on `𝒞/U` are locally bijective, and every object of the target is locally in the\nessential image), and let `f' : 𝒳' ⥤ 𝒴'`, `g' : 𝒵' ⥤ 𝒴'` be 1-morphisms of fibred categories over\n`𝒞` 2-commuting with `f` and `g` along `i`, `j`, `k` via vertical 2-isomorphisms `α`, `β`. Then the\nstackification of the 2-fibre product is the 2-fibre product of the stackifications: the 2-fibre\nproduct `𝒳' ×_{𝒴'} 𝒵'` is a stack over `(𝒞, J)` — it is a fibred category by Stacks 02XQ — and the\ncanonical 1-morphism `𝒳 ×_𝒴 𝒵 ⥤ 𝒳' ×_{𝒴'} 𝒵'`,\n`CategoryTheory.TwoFibreProductOver.stackifyMap`, is a 1-morphism of fibred categories over `𝒞`\nwhich is a stackification of `𝒳 ×_𝒴 𝒵`, in the same two clauses.",
      "statement": "theorem isStackification_stackifyMap {J : GrothendieckTopology 𝒞}\n    (h𝒳 : p𝒳.IsFibered) (h𝒴 : p𝒴.IsFibered) (h𝒵 : p𝒵.IsFibered)\n    (hs𝒳' : p𝒳'.IsStack J) (hs𝒴' : p𝒴'.IsStack J) (hs𝒵' : p𝒵'.IsStack J)\n    (hf : p𝒳.IsFibredOneMorphism p𝒴 f) (hg : p𝒵.IsFibredOneMorphism p𝒴 g)\n    (hf' : p𝒳'.IsFibredOneMorphism p𝒴' f') (hg' : p𝒵'.IsFibredOneMorphism p𝒴' g')\n    (hi : p𝒳.IsFibredOneMorphism p𝒳' i) (hj : p𝒴.IsFibredOneMorphism p𝒴' j)\n    (hk : p𝒵.IsFibredOneMorphism p𝒵' k)\n    (hmor𝒳 : haveI : p𝒳.IsFibered := h𝒳\n      haveI : p𝒳'.IsFibered := hs𝒳'.isFibered\n      ∀ (V : 𝒞) (x₁ x₂ : p𝒳.Fiber V),\n        Presheaf.IsLocallyInjective (J.over V) (hi.morPresheafMap x₁ x₂) ∧\n          Presheaf.IsLocallySurjective (J.over V) (hi.morPresheafMap x₁ x₂))\n    (hobj𝒳 : ∀ x' : 𝒳', ∃ R ∈ J (p𝒳'.obj x'), ∀ ⦃V : 𝒞⦄ (u : V ⟶ p𝒳'.obj x'), R.arrows u →\n      ∃ (x : 𝒳) (φ : i.obj x ⟶ x'), p𝒳'.IsStronglyCartesian u φ)\n    (hmor𝒴 : haveI : p𝒴.IsFibered := h𝒴\n      haveI : p𝒴'.IsFibered := hs𝒴'.isFibered\n      ∀ (V : 𝒞) (y₁ y₂ : p𝒴.Fiber V),\n        Presheaf.IsLocallyInjective (J.over V) (hj.morPresheafMap y₁ y₂) ∧\n          Presheaf.IsLocallySurjective (J.over V) (hj.morPresheafMap y₁ y₂))\n    (_hobj𝒴 : ∀ y' : 𝒴', ∃ R ∈ J (p𝒴'.obj y'), ∀ ⦃V : 𝒞⦄ (u : V ⟶ p𝒴'.obj y'), R.arrows u →\n      ∃ (y : 𝒴) (φ : j.obj y ⟶ y'), p𝒴'.IsStronglyCartesian u φ)\n    (hmor𝒵 : haveI : p𝒵.IsFibered := h𝒵\n      haveI : p𝒵'.IsFibered := hs𝒵'.isFibered\n      ∀ (V : 𝒞) (z₁ z₂ : p𝒵.Fiber V),\n        Presheaf.IsLocallyInjective (J.over V) (hk.morPresheafMap z₁ z₂) ∧\n          Presheaf.IsLocallySurjective (J.over V) (hk.morPresheafMap z₁ z₂))\n    (hobj𝒵 : ∀ z' : 𝒵', ∃ R ∈ J (p𝒵'.obj z'), ∀ ⦃V : 𝒞⦄ (u : V ⟶ p𝒵'.obj z'), R.arrows u →\n      ∃ (z : 𝒵) (φ : k.obj z ⟶ z'), p𝒵'.IsStronglyCartesian u φ)\n    (α : i ⋙ f' ≅ f ⋙ j) (hα : ∀ x : 𝒳, p𝒴'.IsHomLift (𝟙 (p𝒳.obj x)) (α.hom.app x))\n    (β : k ⋙ g' ≅ g ⋙ j) (hβ : ∀ z : 𝒵, p𝒴'.IsHomLift (𝟙 (p𝒵.obj z)) (β.hom.app z)) :\n    haveI : p𝒳.IsFibered := h𝒳\n    haveI : p𝒴.IsFibered := h𝒴\n    haveI : p𝒵.IsFibered := h𝒵\n    haveI : p𝒳'.IsFibered := hs𝒳'.isFibered\n    haveI : p𝒴'.IsFibered := hs𝒴'.isFibered\n    haveI : p𝒵'.IsFibered := hs𝒵'.isFibered\n    haveI : (structureFunctor p𝒳 p𝒵 p𝒴 f g).IsFibered :=\n      isFibered_structureFunctor p𝒳 p𝒵 p𝒴 f g hf hg\n    haveI : (structureFunctor p𝒳' p𝒵' p𝒴' f' g').IsFibered :=\n      isFibered_structureFunctor p𝒳' p𝒵' p𝒴' f' g' hf' hg'\n    (structureFunctor p𝒳' p𝒵' p𝒴' f' g').IsStack J ∧\n      ∃ hH : Functor.IsFibredOneMorphism (structureFunctor p𝒳 p𝒵 p𝒴 f g)\n          (structureFunctor p𝒳' p𝒵' p𝒴' f' g') (stackifyMap hi hj hk α hα β hβ),\n        (∀ (U : 𝒞) (P Q : (structureFunctor p𝒳 p𝒵 p𝒴 f g).Fiber U),\n            Presheaf.IsLocallyInjective (J.over U) (hH.morPresheafMap P Q) ∧\n              Presheaf.IsLocallySurjective (J.over U) (hH.morPresheafMap P Q)) ∧\n          ∀ P' : TwoFibreProductOver p𝒳' p𝒵' p𝒴' f' g', ∃ R ∈ J P'.base,\n            ∀ ⦃V : 𝒞⦄ (u : V ⟶ P'.base), R.arrows u →\n              ∃ (P : TwoFibreProductOver p𝒳 p𝒵 p𝒴 f g)\n                (Φ : (stackifyMap hi hj hk α hα β hβ).obj P ⟶ P'),\n                (structureFunctor p𝒳' p𝒵' p𝒴' f' g').IsStronglyCartesian u Φ",
@@ -42767,7 +42767,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/CategoryTheory/FiberedInGroupoids/Fibrewise.lean",
-      "line": 208
+      "line": 207
      }
     }
    ]
@@ -43554,7 +43554,7 @@
     {
      "name": "CategoryTheory.Limits.CategoricalPullback.baseChangeDiagonalSquareIso",
      "kind": "def",
-     "line": 104,
+     "line": 103,
      "private": false,
      "doc": "**Stacks 04YR.** The structural 2-cell `r ⋙ Δ_{X/Y} ≅ Δ_{U/V} ⋙ (r × r)` of the base-change\nsquare for the diagonal. Both composites have both projections equal to `r = π₁ h s`, so the\n2-cell is the canonical one with identity projections.",
      "statement": "def baseChangeDiagonalSquareIso :\n    (π₁ h s ⋙ relativeDiagonal h) ≅ (relativeDiagonal (π₂ h s) ⋙ mapDiag h s)",
@@ -43568,7 +43568,7 @@
     {
      "name": "CategoryTheory.Limits.CategoricalPullback.baseChangeDiagonalSquare",
      "kind": "def",
-     "line": 126,
+     "line": 125,
      "private": false,
      "doc": "**Stacks 04YR.** The base-change square for the diagonal, over `U = h ⊡ s`: its legs are\n`r = π₁ h s : U ⥤ X` and `Δ_{U/V} = relativeDiagonal (π₂ h s) : U ⥤ U ×_V U`, its cospan is\n`Δ_{X/Y} = relativeDiagonal h : X ⥤ X ×_Y X` and `r × r = mapDiag h s`, and its structural\n2-cell is `baseChangeDiagonalSquareIso`.",
      "statement": "def baseChangeDiagonalSquare :\n    CatCommSqOver (relativeDiagonal h) (mapDiag h s) (h ⊡ s)",
@@ -43582,7 +43582,7 @@
     {
      "name": "CategoryTheory.Limits.CategoricalPullback.isEquivalence_baseChangeDiagonalComparison",
      "kind": "theorem",
-     "line": 402,
+     "line": 401,
      "private": false,
      "doc": "**Stacks 04YR.** The diagonal is stable under base change: for `h : X ⥤ Y` and `s : V ⥤ Y`,\nwith `U = X ×_Y V`, `r = π₁ h s` and `g = π₂ h s`, the square\n`Δ_{U/V} : U ⥤ U ×_V U`, `r : U ⥤ X` over `Δ_{X/Y} : X ⥤ X ×_Y X`, `r × r : U ×_V U ⥤ X ×_Y X`\nis 2-cartesian, i.e. its comparison functor `U ⥤ Δ_{X/Y} ⊡ (r × r)` is an equivalence of\ncategories. The quasi-inverse is `baseChangeDiagonalInverse`, the unit is an identity by\n`baseChangeDiagonalComparison_comp_inverse`, and the counit is\n`baseChangeDiagonalCounitIso`.",
      "statement": "theorem isEquivalence_baseChangeDiagonalComparison :\n    Functor.IsEquivalence (comparison (relativeDiagonal h) (mapDiag h s)\n      (baseChangeDiagonalSquare h s))",
@@ -43952,7 +43952,7 @@
     {
      "name": "CategoryTheory.Limits.CategoricalPullback.relativeDiagonalSquareIso",
      "kind": "def",
-     "line": 89,
+     "line": 88,
      "private": false,
      "doc": "**Stacks 04Z1.** The natural isomorphism `σ : Θ ⋙ ρ ≅ π ⋙ Δ_{C/D}` witnessing that the\nsquare 2-commutes; its component at `(a, b, f)` is `(𝟙_{F a}, f⁻¹)`.",
      "statement": "def relativeDiagonalSquareIso :\n    (mapBase F G H ⋙ toRelativeDiagonalTarget F G H) ≅ (toBase F G ⋙ relativeDiagonal H)",
@@ -43966,7 +43966,7 @@
     {
      "name": "CategoryTheory.Limits.CategoricalPullback.toRelativeDiagonalPullback",
      "kind": "def",
-     "line": 108,
+     "line": 107,
      "private": false,
      "doc": "**Stacks 04Z1.** The functor `A ×_C B ⥤ (A ×_D B) ×_{C ×_D C} C` induced by\n`(Θ, π, σ)` into the explicit 2-fibre product of the cospan\n`A ×_D B --ρ--> C ×_D C <--Δ_{C/D}-- C`. On objects it sends `(a, b, f)` to\n`((a, b, H f), F a, (𝟙_{F a}, f⁻¹))`, and a morphism `(x, y)` to `((x, y), F x)`.",
      "statement": "def toRelativeDiagonalPullback :\n    CategoricalPullback F G ⥤\n      CategoricalPullback (toRelativeDiagonalTarget F G H) (relativeDiagonal H)",
@@ -43980,7 +43980,7 @@
     {
      "name": "CategoryTheory.Limits.CategoricalPullback.isEquivalence_toRelativeDiagonalPullback",
      "kind": "theorem",
-     "line": 179,
+     "line": 178,
      "private": false,
      "doc": "**Stacks 04Z1.** The square above is a 2-fibre product diagram: the induced functor\n`A ×_C B ⥤ (A ×_D B) ×_{C ×_D C} C` is an equivalence of categories.",
      "statement": "theorem isEquivalence_toRelativeDiagonalPullback :\n    (toRelativeDiagonalPullback F G H).IsEquivalence",
@@ -44000,7 +44000,7 @@
     {
      "name": "CategoryTheory.RelativeInertia.isEquivalenceOver_toFibreProduct",
      "kind": "theorem",
-     "line": 442,
+     "line": 441,
      "private": false,
      "doc": "**Stacks 04Z6.** The 2-commutative square\n```\n  I_{S/S'} --c--> I_S\n     |             |\n  F∘π |            | I_F\n     v             v\n     S' ---e---> I_{S'}\n```\nis a 2-fibre product in the (2,1)-category of fibred categories over `C`: the canonical\ncomparison 1-morphism `Θ` to the explicit 2-fibre product `S' ×_{e, I_{S'}, I_F} I_S` is an\nequivalence of categories **over `C`**.\n\nThe witness produced has `Θ` itself as its underlying functor, so the statement is about\nthe given comparison functor with its prescribed action on objects and morphisms, and not\nmerely about the existence of some equivalence.",
      "statement": "theorem isEquivalenceOver_toFibreProduct :\n    Nonempty (IsEquivalenceOver (RelativeInertia.π F ⋙ p)\n      (FibreProduct.structureFunctor p p' F hF) (toFibreProduct p p' F hF))",
@@ -44014,7 +44014,7 @@
     {
      "name": "CategoryTheory.RelativeInertia.toFibreProduct_isEquivalence",
      "kind": "theorem",
-     "line": 457,
+     "line": 456,
      "private": false,
      "doc": "Consequence of Stacks 04Z6: the comparison functor `Θ` is an equivalence of the\nunderlying categories.",
      "statement": "theorem toFibreProduct_isEquivalence :\n    (toFibreProduct p p' F hF).IsEquivalence",
@@ -44028,7 +44028,7 @@
     {
      "name": "CategoryTheory.RelativeInertia.squareTwoCommutes",
      "kind": "def",
-     "line": 467,
+     "line": 466,
      "private": false,
      "doc": "**Stacks 04Z6, the square.** The 2-commutativity of the square is witnessed by a\nnatural isomorphism over `C`, `I_F ∘ c ≅ e ∘ (F ∘ π)`. On an object `(x, α)` both\ncomposites are `(F x, id)`, since `F α = id`, so the canonical 2-isomorphism is the\nidentity.",
      "statement": "def squareTwoCommutes :\n    (comparison p p' F hF) ⋙ (functoriality p p' F hF)\n      ≅ (RelativeInertia.π F ⋙ F) ⋙ (neutralSection p')",

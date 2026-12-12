@@ -8,13 +8,13 @@ proof: formalized
 
 # 36.25 Künneth formula for Ext
 
-Section 36.25 of the Stacks Project, [Tag 0FXX](https://stacks.math.columbia.edu/tag/0FXX). 2 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 36.25 of the Stacks Project, [Tag 0FXX](https://stacks.math.columbia.edu/tag/0FXX). 2 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0FXY, an equation
 
 [Tag 0FXY](https://stacks.math.columbia.edu/tag/0FXY) in the Stacks Project.
 
-**`Stacks.Cohomology.DerivedKunnethExt.kunnethExtMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethMapForExt.lean, line 254](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethMapForExt.lean#L254).
+**`Stacks.Cohomology.DerivedKunnethExt.kunnethExtMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethMapForExt.lean, line 254](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethMapForExt.lean#L254).
 
 > **The Künneth morphism for Ext**
 > `Ra_*R SheafHom(K, K') ⊗^L_{𝒪_S} Rb_*R SheafHom(M, M') ⟶ Rf_*(R SheafHom(K ⊠ M, K' ⊠ M'))`,
@@ -36,7 +36,7 @@ def kunnethExtMap (K K' : DerivedCategory (Mod X.sheaf))
 
 [Tag 0FXZ](https://stacks.math.columbia.edu/tag/0FXZ) in the Stacks Project.
 
-**`Stacks.Cohomology.DerivedKunnethExt.isIso_kunnethExtMap_fibreProduct`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethExtFibreProduct.lean, line 61](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethExtFibreProduct.lean#L61).
+**`Stacks.Cohomology.DerivedKunnethExt.isIso_kunnethExtMap_fibreProduct`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethExtFibreProduct.lean, line 61](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethExtFibreProduct.lean#L61).
 
 > Let `a : X ⟶ S` and `b : Y ⟶ S` be quasi-compact and quasi-separated morphisms of schemes,
 > and let `X` and `Y` be Tor independent over `S`. Let `W = X ×_S Y` with its two projections `p`
@@ -62,7 +62,7 @@ theorem isIso_kunnethExtMap_fibreProduct
       (Stacks.Cohomology.GlobalKunneth.toShHom_pullback_condition a b) K K' M M')
 ```
 
-**`Stacks.Cohomology.DerivedKunnethExt.isIso_kunnethExtMap_cartesian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethExtIsomorphism.lean, line 239](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethExtIsomorphism.lean#L239). The attribute's comment: “at an arbitrary cartesian square of schemes”.
+**`Stacks.Cohomology.DerivedKunnethExt.isIso_kunnethExtMap_cartesian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethExtIsomorphism.lean, line 239](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Topology/Sheaves/Cohomology/DerivedPushforward/KunnethExtIsomorphism.lean#L239). The attribute's comment: “at an arbitrary cartesian square of schemes”.
 
 > Let `a : X ⟶ S` and `b : Y ⟶ S` be quasi-compact and quasi-separated morphisms of schemes,
 > and let `X` and `Y` be Tor independent over `S`.  Let `p : W ⟶ X` and `q : W ⟶ Y` make `W` a
@@ -95,4 +95,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 36.25, Tag 0FXX](https://stacks.math.columbia.edu/tag/0FXX)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 13.30 Deriving adjoints
 
-Section 13.30 of the Stacks Project, [Tag 0FNC](https://stacks.math.columbia.edu/tag/0FNC). 3 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 13.30 of the Stacks Project, [Tag 0FNC](https://stacks.math.columbia.edu/tag/0FNC). 3 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0FND, a lemma
 
 [Tag 0FND](https://stacks.math.columbia.edu/tag/0FND) in the Stacks Project.
 
-**`CategoryTheory.Adjunction.existsUnique_homEquiv_of_isRightDerivedValueAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean, line 611](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean#L611). The attribute's comment: “the canonical bijection and its characterisation by fractions; its functoriality in both variables is `derivedHomEquiv_naturality`, `derivedHomEquiv_comp_eq_comp` and `derivedHomEquiv_comp_eq_comp_left`”. References: SGA 4 XVII (2.3.7), “outer Hom bijection”.
+**`CategoryTheory.Adjunction.existsUnique_homEquiv_of_isRightDerivedValueAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean, line 611](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean#L611). The attribute's comment: “the canonical bijection and its characterisation by fractions; its functoriality in both variables is `derivedHomEquiv_naturality`, `derivedHomEquiv_comp_eq_comp` and `derivedHomEquiv_comp_eq_comp_left`”. References: SGA 4 XVII (2.3.7), “outer Hom bijection”.
 
 > **Stacks 0FND**: deriving adjoints. Let `F : 𝒟 ⥤ 𝒟'` be right adjoint to `G : 𝒟' ⥤ 𝒟`, let
 > `S`, `S'` be classes of morphisms of `𝒟`, `𝒟'` admitting left, resp. right fractions, and let
@@ -58,7 +58,7 @@ theorem existsUnique_homEquiv_of_isRightDerivedValueAt
           φ ψ ≫ Q.map s.hom = (d.ι.app t).unop ≫ Q.map ((adj.homEquiv _ _).symm f)
 ```
 
-**`CategoryTheory.Adjunction.derivedHomEquiv_naturality`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 244](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L244). The attribute's comment: “functoriality of the bijection in both variables, for morphisms of `𝒟` and `𝒟'`”.
+**`CategoryTheory.Adjunction.derivedHomEquiv_naturality`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 244](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L244). The attribute's comment: “functoriality of the bijection in both variables, for morphisms of `𝒟` and `𝒟'`”.
 
 > **Stacks 0FND**, functoriality of the canonical bijection in both variables, with respect to
 > morphisms of `𝒟` and `𝒟'`. Let `κ : K ⟶ K'` be a morphism of `𝒟` with `RF` defined at `K` and
@@ -79,7 +79,7 @@ theorem derivedHomEquiv_naturality
         adj.derivedHomEquiv hc hd ψ ≫ Q.map κ
 ```
 
-**`CategoryTheory.Adjunction.derivedHomEquiv_comp_eq_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 275](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L275). The attribute's comment: “functoriality of the bijection in `K`, for morphisms of `S⁻¹𝒟`”.
+**`CategoryTheory.Adjunction.derivedHomEquiv_comp_eq_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 275](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L275). The attribute's comment: “functoriality of the bijection in `K`, for morphisms of `S⁻¹𝒟`”.
 
 > **Stacks 0FND**, functoriality of the canonical bijection in `K` with respect to a morphism
 > `g : Q(K) ⟶ Q(K')` of `S⁻¹𝒟`. Such a morphism is a left fraction `g = Q(κ) ≫ Q(σ)⁻¹` with
@@ -99,7 +99,7 @@ theorem derivedHomEquiv_comp_eq_comp
     adj.derivedHomEquiv hc' hd (ψ ≫ ρ) = adj.derivedHomEquiv hc hd ψ ≫ g
 ```
 
-**`CategoryTheory.Adjunction.derivedHomEquiv_comp_eq_comp_left`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 296](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L296). The attribute's comment: “functoriality of the bijection in `M`, for morphisms of `(S')⁻¹𝒟'`”.
+**`CategoryTheory.Adjunction.derivedHomEquiv_comp_eq_comp_left`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 296](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L296). The attribute's comment: “functoriality of the bijection in `M`, for morphisms of `(S')⁻¹𝒟'`”.
 
 > **Stacks 0FND**, functoriality of the canonical bijection in `M` with respect to a morphism
 > `γ : Q'(M') ⟶ Q'(M)` of `(S')⁻¹𝒟'`. Such a morphism is a right fraction
@@ -126,7 +126,7 @@ theorem derivedHomEquiv_comp_eq_comp_left
 
 [Tag 0DVC](https://stacks.math.columbia.edu/tag/0DVC) in the Stacks Project.
 
-**`CategoryTheory.Adjunction.existsUnique_homEquiv_derivedCategory_of_isRightDerivedValueAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean, line 855](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean#L855). The attribute's comment: “the canonical isomorphism and its characterisation by fractions; functoriality is `derivedCategoryHomEquiv_comp_rightDerivedMap` and `derivedCategoryHomEquiv_map_comp`”.
+**`CategoryTheory.Adjunction.existsUnique_homEquiv_derivedCategory_of_isRightDerivedValueAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean, line 855](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean#L855). The attribute's comment: “the canonical isomorphism and its characterisation by fractions; functoriality is `derivedCategoryHomEquiv_comp_rightDerivedMap` and `derivedCategoryHomEquiv_map_comp`”.
 
 > **Stacks 0DVC**: deriving adjoints between derived categories. Let `F : 𝒜 ⥤ ℬ` be right
 > adjoint to `G : ℬ ⥤ 𝒜`, functors of abelian categories, let `K` be a complex of `𝒜` and `M` a
@@ -178,7 +178,7 @@ theorem existsUnique_homEquiv_derivedCategory_of_isRightDerivedValueAt
                 ((HomotopyCategory.quotient A (ComplexShape.up ℤ)).map g)
 ```
 
-**`CategoryTheory.Adjunction.derivedCategoryHomEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 340](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L340). The attribute's comment: “the canonical isomorphism; its functoriality in both variables is `derivedCategoryHomEquiv_comp_rightDerivedMap` and `derivedCategoryHomEquiv_map_comp`”.
+**`CategoryTheory.Adjunction.derivedCategoryHomEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 340](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L340). The attribute's comment: “the canonical isomorphism; its functoriality in both variables is `derivedCategoryHomEquiv_comp_rightDerivedMap` and `derivedCategoryHomEquiv_map_comp`”.
 
 > **Stacks 0DVC**: the canonical bijection `Hom_{D(ℬ)}(M, RF(K)) ≃ Hom_{D(𝒜)}(LG(M), K)` for
 > `F : 𝒜 ⥤ ℬ` right adjoint to `G : ℬ ⥤ 𝒜`, a complex `K` of `𝒜` at which `RF` is defined, with
@@ -197,7 +197,7 @@ noncomputable def derivedCategoryHomEquiv
     (DerivedCategory.Qh.obj M ⟶ c.pt) ≃ (d.pt ⟶ DerivedCategory.Qh.obj K)
 ```
 
-**`CategoryTheory.Adjunction.derivedCategoryHomEquiv_comp_rightDerivedMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 434](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L434). The attribute's comment: “functoriality in `K`, with respect to morphisms of `K(𝒜)`”.
+**`CategoryTheory.Adjunction.derivedCategoryHomEquiv_comp_rightDerivedMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 434](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L434). The attribute's comment: “functoriality in `K`, with respect to morphisms of `K(𝒜)`”.
 
 > **Stacks 0DVC**, functoriality in `K`. Let `κ : K ⟶ K'` be a morphism of complexes of `𝒜`
 > (in the homotopy category) such that `RF` is defined at `K` and at `K'`, and let
@@ -219,7 +219,7 @@ theorem derivedCategoryHomEquiv_comp_rightDerivedMap
       adj.derivedCategoryHomEquiv hc hd ψ ≫ DerivedCategory.Qh.map κ
 ```
 
-**`CategoryTheory.Adjunction.derivedCategoryHomEquiv_map_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 506](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L506). The attribute's comment: “functoriality in `M`, with respect to morphisms of `K(ℬ)`”.
+**`CategoryTheory.Adjunction.derivedCategoryHomEquiv_map_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean, line 506](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Localization/DerivingAdjointsNaturality.lean#L506). The attribute's comment: “functoriality in `M`, with respect to morphisms of `K(ℬ)`”.
 
 > **Stacks 0DVC**, functoriality in `M`. Let `γ : M' ⟶ M` be a morphism of complexes of `ℬ`
 > (in the homotopy category) such that `LG` is defined at `M'` and at `M`, and let
@@ -245,7 +245,7 @@ theorem derivedCategoryHomEquiv_map_comp
 
 [Tag 09T5](https://stacks.math.columbia.edu/tag/09T5) in the Stacks Project.
 
-**`CategoryTheory.Adjunction.exists_derived_of_isRightDerivedValueAt_of_isLeftDerivedValueAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean, line 1271](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean#L1271).
+**`CategoryTheory.Adjunction.exists_derived_of_isRightDerivedValueAt_of_isLeftDerivedValueAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean, line 1271](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Localization/DerivingAdjoints.lean#L1271).
 
 > **Stacks 09T5**: the derived functors of an adjoint pair are adjoint. Let `F : 𝒟 ⥤ 𝒟'` be
 > right adjoint to `G : 𝒟' ⥤ 𝒟`, let `S`, `S'` be classes of morphisms of `𝒟`, `𝒟'` admitting
@@ -290,4 +290,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 13.30, Tag 0FNC](https://stacks.math.columbia.edu/tag/0FNC)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

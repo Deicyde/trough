@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.37 Finite type, not finitely presented, flat at prime
 
-Section 110.37 of the Stacks Project, [Tag 05G1](https://stacks.math.columbia.edu/tag/05G1). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 110.37 of the Stacks Project, [Tag 05G1](https://stacks.math.columbia.edu/tag/05G1). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 05G2, a lemma
 
 [Tag 05G2](https://stacks.math.columbia.edu/tag/05G2) in the Stacks Project.
 
-**`Stacks.Examples.RaynaudGruson.exists_flat_at_prime_not_flat_on_neighborhood`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Flatness/RaynaudGruson/NoFlatNeighborhood.lean, line 272](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Examples/Flatness/RaynaudGruson/NoFlatNeighborhood.lean#L272).
+**`Stacks.Examples.RaynaudGruson.exists_flat_at_prime_not_flat_on_neighborhood`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Flatness/RaynaudGruson/NoFlatNeighborhood.lean, line 270](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Flatness/RaynaudGruson/NoFlatNeighborhood.lean#L270).
 
 > **The Raynaud--Gruson example.** There is a local ring `A`, a finite type ring map `A → B`
 > and a prime `q` of `B` over the maximal ideal of `A` such that `B_q` is flat over `A` while for
@@ -38,4 +38,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.37, Tag 05G1](https://stacks.math.columbia.edu/tag/05G1)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

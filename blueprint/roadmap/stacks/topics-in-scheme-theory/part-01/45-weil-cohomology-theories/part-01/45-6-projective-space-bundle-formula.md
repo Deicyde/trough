@@ -8,13 +8,13 @@ proof: formalized
 
 # 45.6 Projective space bundle formula
 
-Section 45.6 of the Stacks Project, [Tag 0FGP](https://stacks.math.columbia.edu/tag/0FGP). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 45.6 of the Stacks Project, [Tag 0FGP](https://stacks.math.columbia.edu/tag/0FGP). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0FGQ, a lemma
 
 [Tag 0FGQ](https://stacks.math.columbia.edu/tag/0FGQ) in the Stacks Project.
 
-**`Stacks.WeilCohomology.isIso_projectiveBundleFormula`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/WeilCohomology/Concrete/ProjectiveBundleMotive.lean, line 730](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/WeilCohomology/Concrete/ProjectiveBundleMotive.lean#L730). The attribute's comment: “the projective space bundle formula: the sum of the c\_i = c\_1(pr\_2^*O\_P(1))^i ∩ [Gamma\_p], from the direct sum of the h(X)(-i), i < r, to h(P), is an isomorphism in M\_k”.
+**`Stacks.WeilCohomology.isIso_projectiveBundleFormula`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/WeilCohomology/Concrete/ProjectiveBundleMotive.lean, line 730](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/WeilCohomology/Concrete/ProjectiveBundleMotive.lean#L730). The attribute's comment: “the projective space bundle formula: the sum of the c\_i = c\_1(pr\_2^*O\_P(1))^i ∩ [Gamma\_p], from the direct sum of the h(X)(-i), i < r, to h(P), is an isomorphism in M\_k”.
 
 > **Stacks Project, Tag 0FGQ (the projective space bundle formula).** Let `k` be a field, `X` a
 > smooth projective scheme over `k`, `ℰ` a finite locally free `𝒪_X`-module of rank `r` and
@@ -38,7 +38,7 @@ theorem isIso_projectiveBundleFormula :
 
 [Tag 0FGR](https://stacks.math.columbia.edu/tag/0FGR) in the Stacks Project.
 
-**`Stacks.WeilCohomology.diagonal_projectiveBundle_eq_sum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/WeilCohomology/Concrete/ProjectiveBundleDiagonal.lean, line 394](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/WeilCohomology/Concrete/ProjectiveBundleDiagonal.lean#L394).
+**`Stacks.WeilCohomology.diagonal_projectiveBundle_eq_sum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/WeilCohomology/Concrete/ProjectiveBundleDiagonal.lean, line 394](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/WeilCohomology/Concrete/ProjectiveBundleDiagonal.lean#L394).
 
 > **Stacks 0FGR.** Let `X` be smooth and separated over a field `k` (for instance smooth
 > projective, as in Lemma 0FGQ), `ℰ` a finite locally free `𝒪_X`-module of rank `r = n + 1`,
@@ -99,4 +99,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 45.6, Tag 0FGP](https://stacks.math.columbia.edu/tag/0FGP)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

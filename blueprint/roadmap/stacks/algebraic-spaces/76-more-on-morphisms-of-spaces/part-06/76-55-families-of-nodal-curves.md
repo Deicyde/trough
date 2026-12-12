@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.55 Families of nodal curves
 
-Section 76.55 of the Stacks Project, [Tag 0DSD](https://stacks.math.columbia.edu/tag/0DSD). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 76.55 of the Stacks Project, [Tag 0DSD](https://stacks.math.columbia.edu/tag/0DSD). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0DSE, a definition
 
 [Tag 0DSE](https://stacks.math.columbia.edu/tag/0DSE) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsAtWorstNodalOfRelativeDimensionOne`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean, line 71](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean#L71).
+**`AlgebraicGeometry.Space.IsAtWorstNodalOfRelativeDimensionOne`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean, line 71](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean#L71).
 
 > **Stacks 0DSE.** A morphism of algebraic spaces over `S` is *at-worst-nodal of
 > relative dimension one* when every commuting square of étale scheme charts induces a
@@ -29,7 +29,7 @@ abbrev IsAtWorstNodalOfRelativeDimensionOne (B : BigFppfSite.{u}) (S : Scheme.{u
 
 [Tag 0DSF](https://stacks.math.columbia.edu/tag/0DSF) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isAtWorstNodalOfRelativeDimensionOne_isStableUnderBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean, line 80](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean#L80).
+**`AlgebraicGeometry.Space.isAtWorstNodalOfRelativeDimensionOne_isStableUnderBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean, line 80](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean#L80).
 
 > **Stacks 0DSF.** Being at-worst-nodal of relative dimension one is preserved by base
 > change of morphisms of algebraic spaces over `S`.
@@ -46,7 +46,7 @@ theorem isAtWorstNodalOfRelativeDimensionOne_isStableUnderBaseChange (B : BigFpp
 
 [Tag 0DSG](https://stacks.math.columbia.edu/tag/0DSG) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isAtWorstNodalOfRelativeDimensionOne_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean, line 96](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean#L96).
+**`AlgebraicGeometry.Space.isAtWorstNodalOfRelativeDimensionOne_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean, line 96](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/Nodal.lean#L96).
 
 > **Stacks 0DSG.** Eight criteria for a morphism of algebraic spaces over `S` to be
 > at-worst-nodal of relative dimension one: the condition may be tested after base change to
@@ -92,7 +92,7 @@ theorem isAtWorstNodalOfRelativeDimensionOne_tfae (B : BigFppfSite.{u}) (S : Sch
 
 [Tag 0DSH](https://stacks.math.columbia.edu/tag/0DSH) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isGreatest_isNodalOpen_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/NodalOpenSubspace.lean, line 559](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/NodalOpenSubspace.lean#L559).
+**`AlgebraicGeometry.Space.exists_isGreatest_isNodalOpen_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/NodalOpenSubspace.lean, line 559](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/NodalOpenSubspace.lean#L559).
 
 > **Stacks 0DSH.** Let `S` be a scheme and let `f : X ⟶ Y` be a morphism of algebraic spaces
 > over `S` which is flat and locally of finite presentation. Then there is a maximal open
@@ -123,4 +123,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.55, Tag 0DSD](https://stacks.math.columbia.edu/tag/0DSD)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

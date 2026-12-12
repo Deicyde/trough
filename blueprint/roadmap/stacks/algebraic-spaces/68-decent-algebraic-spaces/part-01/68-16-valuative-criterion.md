@@ -8,13 +8,13 @@ proof: formalized
 
 # 68.16 Valuative criterion
 
-Section 68.16 of the Stacks Project, [Tag 06NP](https://stacks.math.columbia.edu/tag/06NP). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 68.16 of the Stacks Project, [Tag 06NP](https://stacks.math.columbia.edu/tag/06NP). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 03KJ, a proposition
 
 [Tag 03KJ](https://stacks.math.columbia.edu/tag/03KJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.universallyClosed_iff_valuativeCriterion_existence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Decent/UniversallyClosedValuative.lean, line 374](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Decent/UniversallyClosedValuative.lean#L374).
+**`AlgebraicGeometry.Space.universallyClosed_iff_valuativeCriterion_existence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Decent/UniversallyClosedValuative.lean, line 374](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Decent/UniversallyClosedValuative.lean#L374).
 
 > **Stacks 03KJ.** A quasi-compact morphism of algebraic spaces over `S` whose source is a
 > decent algebraic space is universally closed exactly when it satisfies the existence part of
@@ -35,4 +35,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 68.16, Tag 06NP](https://stacks.math.columbia.edu/tag/06NP)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

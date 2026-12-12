@@ -8,13 +8,13 @@ proof: formalized
 
 # 97.5 Limit preserving on objects
 
-Section 97.5 of the Stacks Project, [Tag 06CT](https://stacks.math.columbia.edu/tag/06CT). 7 tags here are carried by 8 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 97.5 of the Stacks Project, [Tag 06CT](https://stacks.math.columbia.edu/tag/06CT). 7 tags here are carried by 8 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 06CU, an equation
 
 [Tag 06CU](https://stacks.math.columbia.edu/tag/06CU) in the Stacks Project.
 
-**`AlgebraicGeometry.BigFppfOver.IsLimitPreservingOnObjects`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean, line 67](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean#L67).
+**`AlgebraicGeometry.BigFppfOver.IsLimitPreservingOnObjects`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean, line 67](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean#L67).
 
 > **Stacks 06CU.** A morphism of categories fibred in groupoids is limit preserving on
 > objects: every comparison over an affine inverse limit descends, with the comparison square
@@ -26,7 +26,7 @@ def IsLimitPreservingOnObjects
     (𝒳 𝒴 : CatFiberedInGroupoids (BigFppfOver B S hS)) (p : 𝒳 ⟶ 𝒴) : Prop
 ```
 
-**`AlgebraicGeometry.Stack.isLimitPreservingOnObjects_fibredCategory`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/LimitPreservingPresheafStack.lean, line 71](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/LimitPreservingPresheafStack.lean#L71). The attribute's comment: “the criterion for the category fibred in sets attached to a set-valued presheaf: limit preservation on objects of its structure morphism follows from descent of the presheaf's sections along inverse limits of affine objects”.
+**`AlgebraicGeometry.Stack.isLimitPreservingOnObjects_fibredCategory`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/LimitPreservingPresheafStack.lean, line 71](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Deformation/Artin/LimitPreservingPresheafStack.lean#L71). The attribute's comment: “the criterion for the category fibred in sets attached to a set-valued presheaf: limit preservation on objects of its structure morphism follows from descent of the presheaf's sections along inverse limits of affine objects”.
 
 > If every section of `F` over an inverse limit of affine objects of the site descends to a
 > stage below a prescribed index, then the structure morphism of the category `𝒮_F` fibred in sets
@@ -46,7 +46,7 @@ public theorem isLimitPreservingOnObjects_fibredCategory (F : (BigFppfOver B S h
 
 [Tag 06CV](https://stacks.math.columbia.edu/tag/06CV) in the Stacks Project.
 
-**`AlgebraicGeometry.BigFppfOver.isLimitPreservingOnObjects_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean, line 127](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean#L127).
+**`AlgebraicGeometry.BigFppfOver.isLimitPreservingOnObjects_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean, line 127](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean#L127).
 
 > **Stacks 06CV.** Limit preservation on objects is stable under base change.
 
@@ -62,7 +62,7 @@ theorem isLimitPreservingOnObjects_baseChange
 
 [Tag 06CW](https://stacks.math.columbia.edu/tag/06CW) in the Stacks Project.
 
-**`AlgebraicGeometry.BigFppfOver.isLimitPreservingOnObjects_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean, line 286](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean#L286).
+**`AlgebraicGeometry.BigFppfOver.isLimitPreservingOnObjects_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean, line 286](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/Sheaves/LimitPreservingOnObjects.lean#L286).
 
 > **Stacks 06CW.** The composite of two morphisms of categories fibred in groupoids that are
 > limit preserving on objects is limit preserving on objects.
@@ -81,7 +81,7 @@ theorem isLimitPreservingOnObjects_comp
 
 [Tag 06CX](https://stacks.math.columbia.edu/tag/06CX) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isLimitPreservingOnObjects_iff_isLocallyOfFinitePresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingFinitePresentation.lean, line 883](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingFinitePresentation.lean#L883). The attribute's comment: “index categories in the universe of the schemes”.
+**`AlgebraicGeometry.Stack.isLimitPreservingOnObjects_iff_isLocallyOfFinitePresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingFinitePresentation.lean, line 883](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingFinitePresentation.lean#L883). The attribute's comment: “index categories in the universe of the schemes”.
 
 > **Stacks 06CX.** A 1-morphism of categories fibred in groupoids over the big fppf site of `S`
 > which is representable by algebraic spaces is limit preserving on objects exactly when it is
@@ -115,7 +115,7 @@ theorem isLimitPreservingOnObjects_iff_isLocallyOfFinitePresentation
 
 [Tag 06CY](https://stacks.math.columbia.edu/tag/06CY) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isLimitPreservingOnObjects_of_isOpenImmersion_of_univLE`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingOpenImmersion.lean, line 168](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingOpenImmersion.lean#L168). The attribute's comment: “index categories range over all cofiltered categories whose objects and morphisms lie in universes bounded by that of the schemes, which covers the directed sets of the source”.
+**`AlgebraicGeometry.Stack.isLimitPreservingOnObjects_of_isOpenImmersion_of_univLE`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingOpenImmersion.lean, line 168](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingOpenImmersion.lean#L168). The attribute's comment: “index categories range over all cofiltered categories whose objects and morphisms lie in universes bounded by that of the schemes, which covers the directed sets of the source”.
 
 > **Stacks 06CY.** A 1-morphism of categories fibred in groupoids over the big fppf site of
 > `S` which is representable by algebraic spaces and an open immersion in the sense of Stacks 04XB
@@ -139,7 +139,7 @@ theorem isLimitPreservingOnObjects_of_isOpenImmersion_of_univLE
 
 [Tag 07WH](https://stacks.math.columbia.edu/tag/07WH) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_of_limitPreservingOnObjects`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingOnObjectsCriteria/Representability.lean, line 574](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingOnObjectsCriteria/Representability.lean#L574).
+**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_of_limitPreservingOnObjects`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingOnObjectsCriteria/Representability.lean, line 574](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/LimitPreservingOnObjectsCriteria/Representability.lean#L574).
 
 > **Stacks 07WH.** Let `S` be a scheme of a big fppf site, let `T` be an object of the big fppf
 > site of `S` and put `κ = size T`. A 1-morphism `f : 𝒳 ⟶ 𝒴` of categories fibred in groupoids over
@@ -197,7 +197,7 @@ public theorem isRepresentableByAlgebraicSpaces_of_limitPreservingOnObjects
 
 [Tag 07WI](https://stacks.math.columbia.edu/tag/07WI) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.hasRelativeProperty_of_affine_locallyOfFinitePresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/LimitPreservingRepresentable.lean, line 2176](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/LimitPreservingRepresentable.lean#L2176).
+**`AlgebraicGeometry.Stack.hasRelativeProperty_of_affine_locallyOfFinitePresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/LimitPreservingRepresentable.lean, line 2176](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/LimitPreservingRepresentable.lean#L2176).
 
 > A base-change-stable, fppf-local property of a representable morphism can
 > be checked on affine bases locally of finite presentation when the target is
@@ -241,4 +241,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 97.5, Tag 06CT](https://stacks.math.columbia.edu/tag/06CT)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 67.52 Zariski's Main Theorem (representable case)
 
-Section 67.52 of the Stacks Project, [Tag 0ABQ](https://stacks.math.columbia.edu/tag/0ABQ). 2 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 67.52 of the Stacks Project, [Tag 0ABQ](https://stacks.math.columbia.edu/tag/0ABQ). 2 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0ABR, a lemma
 
 [Tag 0ABR](https://stacks.math.columbia.edu/tag/0ABR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.NormalizationInData.isOpenSubspace_quasiFiniteImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean, line 480](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean#L480). The attribute's comment: “the open subspace”.
+**`AlgebraicGeometry.Space.NormalizationInData.isOpenSubspace_quasiFiniteImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean, line 480](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean#L480). The attribute's comment: “the open subspace”.
 
 > **Stacks 0ABR, the open subspace.** For a representable morphism of algebraic spaces over `S`
 > which is of finite type and separated, the image in the normalization of `Y` in `X` of the
@@ -39,7 +39,7 @@ theorem isOpenSubspace_quasiFiniteImage (N : NormalizationInData B S hS f)
     IsOpenSubspace B S hS N.quasiFiniteImage
 ```
 
-**`AlgebraicGeometry.Space.NormalizationInData.isIso_fromPreimage_quasiFiniteImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean, line 491](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean#L491). The attribute's comment: “part (1): the inverse image of the open subspace maps isomorphically onto it”.
+**`AlgebraicGeometry.Space.NormalizationInData.isIso_fromPreimage_quasiFiniteImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean, line 491](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean#L491). The attribute's comment: “part (1): the inverse image of the open subspace maps isomorphically onto it”.
 
 > **Stacks 0ABR, part (1).** The inverse image of the open subspace under `f'` maps
 > isomorphically onto it.
@@ -53,7 +53,7 @@ theorem isIso_fromPreimage_quasiFiniteImage (N : NormalizationInData B S hS f)
     IsIso (N.quasiFiniteImage.fromPreimage N.toNorm)
 ```
 
-**`AlgebraicGeometry.Space.NormalizationInData.preimage_quasiFiniteImage_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean, line 502](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean#L502). The attribute's comment: “part (2): the inverse image is the quasi-finite locus, as a subspace”.
+**`AlgebraicGeometry.Space.NormalizationInData.preimage_quasiFiniteImage_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean, line 502](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean#L502). The attribute's comment: “part (2): the inverse image is the quasi-finite locus, as a subspace”.
 
 > **Stacks 0ABR, part (2).** The inverse image of the open subspace under `f'` is the
 > quasi-finite locus of `f`, as a subspace of `X`.
@@ -67,7 +67,7 @@ theorem preimage_quasiFiniteImage_eq (N : NormalizationInData B S hS f)
     N.quasiFiniteImage.preimage N.toNorm = quasiFiniteLocusSubspace B S hS f
 ```
 
-**`AlgebraicGeometry.Space.NormalizationInData.range_pointsMap_preimage_quasiFiniteImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean, line 514](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean#L514). The attribute's comment: “part (2): the inverse image is the set of points of quasi-finiteness”.
+**`AlgebraicGeometry.Space.NormalizationInData.range_pointsMap_preimage_quasiFiniteImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean, line 514](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean#L514). The attribute's comment: “part (2): the inverse image is the set of points of quasi-finiteness”.
 
 > **Stacks 0ABR, part (2), on points.** The point set of the inverse image of the open subspace
 > under `f'` is the set of points of `X` at which `f` is quasi-finite. This is the form in which
@@ -84,7 +84,7 @@ theorem range_pointsMap_preimage_quasiFiniteImage (N : NormalizationInData B S h
       {x : points B S hS X | IsQuasiFiniteAt B S hS f x}
 ```
 
-**`AlgebraicGeometry.Space.exists_isOpenSubspace_isIso_fromPreimage_and_range_pointsMap_preimage_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean, line 535](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean#L535). The attribute's comment: “the existence statement”.
+**`AlgebraicGeometry.Space.exists_isOpenSubspace_isIso_fromPreimage_and_range_pointsMap_preimage_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean, line 535](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationQuasiFiniteLocus.lean#L535). The attribute's comment: “the existence statement”.
 
 > **Stacks 0ABR.** Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S` which is
 > representable, of finite type and separated, and let `X ⟶ Y' ⟶ Y` be the normalization of `Y`
@@ -112,7 +112,7 @@ theorem exists_isOpenSubspace_isIso_fromPreimage_and_range_pointsMap_preimage_eq
 
 [Tag 0ABS](https://stacks.math.columbia.edu/tag/0ABS) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.zariskiMainTheorem`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ZariskiMainTheoremGeneral.lean, line 211](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ZariskiMainTheoremGeneral.lean#L211). References: EGA III (4.4.12), “more general”.
+**`AlgebraicGeometry.Space.zariskiMainTheorem`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ZariskiMainTheoremGeneral.lean, line 211](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/ZariskiMainTheoremGeneral.lean#L211). References: EGA III (4.4.12), “more general”.
 
 > **Zariski's main theorem for algebraic spaces.** Let `f : X ⟶ Y` be a quasi-finite
 > separated morphism of algebraic spaces over a scheme `S`. Then `f` is quasi-affine, and the
@@ -146,4 +146,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 67.52, Tag 0ABQ](https://stacks.math.columbia.edu/tag/0ABQ)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 10.141 Smooth ring maps in the Noetherian case
 
-Section 10.141 of the Stacks Project, [Tag 02HR](https://stacks.math.columbia.edu/tag/02HR). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 10.141 of the Stacks Project, [Tag 02HR](https://stacks.math.columbia.edu/tag/02HR). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 02HS, a definition
 
 [Tag 02HS](https://stacks.math.columbia.edu/tag/02HS) in the Stacks Project.
 
-**`InfinitesimalLifting.IsSmallExtension`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Smooth/InfinitesimalLifting.lean, line 129](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Smooth/InfinitesimalLifting.lean#L129). References: SGA 7 VI (1.4), “more general”.
+**`InfinitesimalLifting.IsSmallExtension`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Smooth/InfinitesimalLifting.lean, line 122](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Smooth/InfinitesimalLifting.lean#L122). References: SGA 7 VI (1.4), “more general”.
 
 > A ring map `φ : B' → B` is a *small extension* (Stacks tag 02HS) if `B'` and
 > `B` are local Artinian rings, `φ` is surjective, and the kernel `ker φ` has
@@ -28,7 +28,7 @@ def IsSmallExtension {B' B : CommRingCat.{u}} (φ : B' ⟶ B) : Prop
 
 [Tag 02HT](https://stacks.math.columbia.edu/tag/02HT) in the Stacks Project.
 
-**`Algebra.isSmoothAt_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Kaehler/SmoothRingMapsInTheNoetherianCase.lean, line 480](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Kaehler/SmoothRingMapsInTheNoetherianCase.lean#L480). The attribute's comment: “Smoothness at `q` is `Algebra.IsSmoothAt`, the source's Definition 02HN by the finite presentation of `S`. A small extension (Definition 02HS) is a surjection `f : B' →ₐ[R] B` of Artinian local rings with `IsSimpleModule B' (ker f)`, and `κ(q) ≅ κ(𝔪)` is surjectivity of `Ideal.ResidueField.mapₐ q (maximalIdeal B) g`, the canonical map out of the residue field of `S_q` — not of `S → κ(𝔪)`, which would force `q` maximal. The source's prime `𝔭` under `q` is not used. See the module docstring.”.
+**`Algebra.isSmoothAt_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Kaehler/SmoothRingMapsInTheNoetherianCase.lean, line 480](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Kaehler/SmoothRingMapsInTheNoetherianCase.lean#L480). The attribute's comment: “Smoothness at `q` is `Algebra.IsSmoothAt`, the source's Definition 02HN by the finite presentation of `S`. A small extension (Definition 02HS) is a surjection `f : B' →ₐ[R] B` of Artinian local rings with `IsSimpleModule B' (ker f)`, and `κ(q) ≅ κ(𝔪)` is surjectivity of `Ideal.ResidueField.mapₐ q (maximalIdeal B) g`, the canonical map out of the residue field of `S_q` — not of `S → κ(𝔪)`, which would force `q` maximal. The source's prime `𝔭` under `q` is not used. See the module docstring.”.
 
 > Let `R` be a Noetherian ring, let `S` be an `R`-algebra of finite type and let `q` be a prime
 > of `S`. The following are equivalent:
@@ -75,4 +75,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 10.141, Tag 02HR](https://stacks.math.columbia.edu/tag/02HR)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

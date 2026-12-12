@@ -8,13 +8,13 @@ proof: formalized
 
 # 98.4 Pushouts and stacks
 
-Section 98.4 of the Stacks Project, [Tag 07WM](https://stacks.math.columbia.edu/tag/07WM). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 98.4 of the Stacks Project, [Tag 07WM](https://stacks.math.columbia.edu/tag/07WM). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 07WN, a lemma
 
 [Tag 07WN](https://stacks.math.columbia.edu/tag/07WN) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.ThickeningPushout.fiberSquareComparison_isEquivalence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ThickeningPushoutEquivalence.lean, line 66](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/ThickeningPushoutEquivalence.lean#L66).
+**`AlgebraicGeometry.Stack.ThickeningPushout.fiberSquareComparison_isEquivalence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ThickeningPushoutEquivalence.lean, line 66](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/ThickeningPushoutEquivalence.lean#L66).
 
 > Let `Y' = Y ⨿_X X'` be the pushout of a thickening `i : X ⟶ X'` and an affine morphism
 > `f : X ⟶ Y` of schemes over `S`, and let `𝒵` be an algebraic stack over `S`. The functor of fibre
@@ -43,4 +43,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 98.4, Tag 07WM](https://stacks.math.columbia.edu/tag/07WM)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

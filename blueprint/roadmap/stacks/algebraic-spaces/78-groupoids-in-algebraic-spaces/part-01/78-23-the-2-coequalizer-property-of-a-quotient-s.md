@@ -8,13 +8,13 @@ proof: formalized
 
 # 78.23 The 2-coequalizer property of a quotient stack
 
-Section 78.23 of the Stacks Project, [Tag 04MA](https://stacks.math.columbia.edu/tag/04MA). 2 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 78.23 of the Stacks Project, [Tag 04MA](https://stacks.math.columbia.edu/tag/04MA). 2 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 044T, a lemma
 
 [Tag 044T](https://stacks.math.columbia.edu/tag/044T) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.quotientStackTwoArrow_source_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 427](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L427). The attribute's comment: “source endpoint equality”.
+**`AlgebraicGeometry.Stack.quotientStackTwoArrow_source_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 427](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L427). The attribute's comment: “source endpoint equality”.
 
 > **Stacks 044T.** The composite arrow and the second arrow of a composable pair have the same
 > source in the quotient stack.
@@ -31,7 +31,7 @@ theorem quotientStackTwoArrow_source_comp_eq
   BasedFunctor.comp ac Fs = BasedFunctor.comp a₁ Fs
 ```
 
-**`AlgebraicGeometry.Stack.quotientStackTwoArrow_middle_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 441](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L441). The attribute's comment: “middle endpoint equality”.
+**`AlgebraicGeometry.Stack.quotientStackTwoArrow_middle_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 441](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L441). The attribute's comment: “middle endpoint equality”.
 
 > **Stacks 044T.** The target of the second arrow is the source of the first arrow of a
 > composable pair, as 1-morphisms to the quotient stack.
@@ -52,7 +52,7 @@ theorem quotientStackTwoArrow_middle_comp_eq
   BasedFunctor.comp a₁ Ft = BasedFunctor.comp a₀ Fs
 ```
 
-**`AlgebraicGeometry.Stack.quotientStackTwoArrow_target_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 459](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L459). The attribute's comment: “target endpoint equality”.
+**`AlgebraicGeometry.Stack.quotientStackTwoArrow_target_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 459](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L459). The attribute's comment: “target endpoint equality”.
 
 > **Stacks 044T.** The first arrow of a composable pair and the composite arrow have the same
 > target in the quotient stack.
@@ -69,7 +69,7 @@ theorem quotientStackTwoArrow_target_comp_eq
   BasedFunctor.comp a₀ Ft = BasedFunctor.comp ac Ft
 ```
 
-**`AlgebraicGeometry.Stack.quotientStackTwoArrow_cocycle`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 705](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L705). The attribute's comment: “vertical-composition identity”.
+**`AlgebraicGeometry.Stack.quotientStackTwoArrow_cocycle`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 705](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L705). The attribute's comment: “vertical-composition identity”.
 
 > **Stacks 044T.** The canonical 2-morphism of a quotient stack sends composition of groupoid
 > arrows to vertical composition of 2-morphisms.
@@ -95,7 +95,7 @@ theorem quotientStackTwoArrow_cocycle
 
 [Tag 044U](https://stacks.math.columbia.edu/tag/044U) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.quotientStack_desc`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/Descent.lean, line 918](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/Descent.lean#L918).
+**`AlgebraicGeometry.Stack.quotientStack_desc`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/Descent.lean, line 918](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/Descent.lean#L918).
 
 > **Stacks 044U.** The quotient stack is a 2-coequalizer of the 2-commutative square of
 > Stacks 044S in the 2-category of stacks in groupoids over the big fppf site: given a stack in
@@ -134,4 +134,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 78.23, Tag 04MA](https://stacks.math.columbia.edu/tag/04MA)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

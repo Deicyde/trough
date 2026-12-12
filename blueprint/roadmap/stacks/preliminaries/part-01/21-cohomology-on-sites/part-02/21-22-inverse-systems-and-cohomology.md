@@ -8,13 +8,13 @@ proof: formalized
 
 # 21.22 Inverse systems and cohomology
 
-Section 21.22 of the Stacks Project, [Tag 0GYP](https://stacks.math.columbia.edu/tag/0GYP). 4 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 21.22 of the Stacks Project, [Tag 0GYP](https://stacks.math.columbia.edu/tag/0GYP). 4 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0GYQ, a lemma
 
 [Tag 0GYQ](https://stacks.math.columbia.edu/tag/0GYQ) in the Stacks Project.
 
-**`Stacks.Cohomology.AdicInverseSystems.exists_uniform_stable_image`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/MittagLeffler.lean, line 275](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/MittagLeffler.lean#L275). The attribute's comment: “the uniform shift of the footnote”. References: SGA 2 IX (2.1), “(iii)”.
+**`Stacks.Cohomology.AdicInverseSystems.exists_uniform_stable_image`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/MittagLeffler.lean, line 275](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/MittagLeffler.lean#L275). The attribute's comment: “the uniform shift of the footnote”. References: SGA 2 IX (2.1), “(iii)”.
 
 > **Stacks Project, Tag 0GYQ**, the footnote: the images of `Hᵖ(C, F_k) → Hᵖ(C, Fᵢ)` are the
 > stable image already at `k = i + c`, for one `c` independent of `i`.
@@ -26,7 +26,7 @@ theorem exists_uniform_stable_image (hacc : WellFoundedGT (GradedSubmodule hF p)
         transitionImage (F ⋙ globalModuleCohomology.{u, v, r, w} O p) i (i + c) (by omega)
 ```
 
-**`Stacks.Cohomology.AdicInverseSystems.isMittagLefflerCategorical_cohomology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/MittagLeffler.lean, line 309](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/MittagLeffler.lean#L309).
+**`Stacks.Cohomology.AdicInverseSystems.isMittagLefflerCategorical_cohomology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/MittagLeffler.lean, line 309](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/MittagLeffler.lean#L309).
 
 > **Stacks Project, Tag 0GYQ.** For an inverse system of sheaves of modules on a site with
 > `Fₙ = Fₙ₊₁/IⁿFₙ₊₁`, the ascending chain condition on the graded submodules of
@@ -42,7 +42,7 @@ theorem isMittagLefflerCategorical_cohomology (hacc : WellFoundedGT (GradedSubmo
 
 [Tag 0GYR](https://stacks.math.columbia.edu/tag/0GYR) in the Stacks Project.
 
-**`Stacks.Cohomology.AdicInverseSystems.exists_uniform_stable_image_of_stableImages`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean, line 134](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean#L134). The attribute's comment: “the footnote: a uniform shift `c` with `Im(Mₙ → M_{n-c})` the stable image”.
+**`Stacks.Cohomology.AdicInverseSystems.exists_uniform_stable_image_of_stableImages`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean, line 134](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean#L134). The attribute's comment: “the footnote: a uniform shift `c` with `Im(Mₙ → M_{n-c})` the stable image”.
 
 > **Stacks Project, Tag 0GYR**, the footnote: the images of `Hᵖ(C, F_k) → Hᵖ(C, Fᵢ)` are the
 > stable image already at `k = i + c`, for one `c` independent of `i`. In Stacks' indexing
@@ -58,7 +58,7 @@ theorem exists_uniform_stable_image_of_stableImages
         transitionImage (F ⋙ globalModuleCohomology.{u, v, r, w} O p) i (i + c) (by omega)
 ```
 
-**`Stacks.Cohomology.AdicInverseSystems.isMittagLefflerCategorical_cohomology_of_stableImages`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean, line 171](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean#L171). The attribute's comment: “the Mittag-Leffler condition; the footnote's uniform shift is `exists_uniform_stable_image_of_stableImages`”.
+**`Stacks.Cohomology.AdicInverseSystems.isMittagLefflerCategorical_cohomology_of_stableImages`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean, line 171](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean#L171). The attribute's comment: “the Mittag-Leffler condition; the footnote's uniform shift is `exists_uniform_stable_image_of_stableImages`”.
 
 > **Stacks Project, Tag 0GYR.** For an inverse system of sheaves of modules on a site with
 > `Fₙ = Fₙ₊₁/IⁿFₙ₊₁`, the ascending chain condition on the graded submodules of `⨁ₙ Nₙ`, where
@@ -76,7 +76,7 @@ theorem isMittagLefflerCategorical_cohomology_of_stableImages
 
 [Tag 0GYS](https://stacks.math.columbia.edu/tag/0GYS) in the Stacks Project.
 
-**`Stacks.Cohomology.AdicInverseSystems.limitTopology_eq_adicModuleTopology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/LimitTopology.lean, line 543](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/LimitTopology.lean#L543).
+**`Stacks.Cohomology.AdicInverseSystems.limitTopology_eq_adicModuleTopology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/LimitTopology.lean, line 543](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/LimitTopology.lean#L543).
 
 > **Stacks Project, Tag 0GYS.** For an inverse system of sheaves of modules on a site with
 > `Fₙ = Fₙ₊₁/IⁿFₙ₊₁`, the ascending chain condition on `⨁ₙ Hᵖ(C, IⁿFₙ₊₁)` as a graded
@@ -96,7 +96,7 @@ theorem limitTopology_eq_adicModuleTopology (hF : IsAdicQuotientSystem O I F) (p
 
 [Tag 0GYT](https://stacks.math.columbia.edu/tag/0GYT) in the Stacks Project.
 
-**`Stacks.Cohomology.AdicInverseSystems.limitTopology_eq_adicModuleTopology_of_stableImages`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean, line 373](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean#L373).
+**`Stacks.Cohomology.AdicInverseSystems.limitTopology_eq_adicModuleTopology_of_stableImages`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean, line 373](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Cohomology/InverseSystems/AdicQuotientSystems/StableImages.lean#L373).
 
 > **Stacks Project, Tag 0GYT.** For an inverse system of sheaves of modules on a site with
 > `Fₙ = Fₙ₊₁/IⁿFₙ₊₁`, the ascending chain condition on `⨁ₙ Nₙ` as a graded `⨁ₙ Iⁿ/Iⁿ⁺¹`-module,
@@ -119,4 +119,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 21.22, Tag 0GYP](https://stacks.math.columbia.edu/tag/0GYP)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

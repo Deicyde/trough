@@ -8,13 +8,13 @@ proof: formalized
 
 # 69.14 Devissage of coherent sheaves
 
-Section 69.14 of the Stacks Project, [Tag 07UN](https://stacks.math.columbia.edu/tag/07UN). 6 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 69.14 of the Stacks Project, [Tag 07UN](https://stacks.math.columbia.edu/tag/07UN). 6 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 07UP, a lemma
 
 [Tag 07UP](https://stacks.math.columbia.edu/tag/07UP) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_shortExact_coherent_supportOfSheaf_subset`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSupportSeparation.lean, line 185](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSupportSeparation.lean#L185).
+**`AlgebraicGeometry.Space.exists_shortExact_coherent_supportOfSheaf_subset`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSupportSeparation.lean, line 185](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSupportSeparation.lean#L185).
 
 > **Stacks 07UP.** Let `X` be a Noetherian algebraic space over a scheme `S` and let `F` be a
 > coherent `𝒪_X`-module whose support is the union `Z ∪ Z'` of two closed subsets of `|X|`.  Then
@@ -44,7 +44,7 @@ theorem exists_shortExact_coherent_supportOfSheaf_subset
 
 [Tag 07UQ](https://stacks.math.columbia.edu/tag/07UQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_mono_modulePushforward_idealSum_of_schemeTheoreticSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentIrreducibleIdealInjection.lean, line 687](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentIrreducibleIdealInjection.lean#L687).
+**`AlgebraicGeometry.Space.exists_mono_modulePushforward_idealSum_of_schemeTheoreticSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentIrreducibleIdealInjection.lean, line 687](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/CoherentIrreducibleIdealInjection.lean#L687).
 
 > **[Stacks, Tag 07UQ].**  Let `X` be a Noetherian algebraic space over `S` and let `ℱ` be a
 > coherent `𝒪_X`-module whose scheme-theoretic support `i : Z → X` is reduced with `|Z|`
@@ -91,7 +91,7 @@ theorem exists_mono_modulePushforward_idealSum_of_schemeTheoreticSupport
 
 [Tag 07UR](https://stacks.math.columbia.edu/tag/07UR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.hasIdealDevissage_of_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageFiltration.lean, line 881](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageFiltration.lean#L881).
+**`AlgebraicGeometry.Space.hasIdealDevissage_of_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageFiltration.lean, line 881](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageFiltration.lean#L881).
 
 > **Stacks Project, Tag 07UR.**  Let `X` be a Noetherian algebraic space over a scheme `S`
 > and let `F` be a coherent `𝒪_X`-module.  Then `F` carries a filtration
@@ -117,7 +117,7 @@ theorem hasIdealDevissage_of_isCoherent (terminal : B.Contains (⊤_ Scheme.{u})
 
 [Tag 07US](https://stacks.math.columbia.edu/tag/07US) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.property_of_ideal_pushforward_and_extensions`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageInduction.lean, line 132](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageInduction.lean#L132).
+**`AlgebraicGeometry.Space.property_of_ideal_pushforward_and_extensions`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageInduction.lean, line 132](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageInduction.lean#L132).
 
 > Let `X` be a Noetherian algebraic space over `S` and let `P` be a property of `𝒪_X`-modules
 > such that
@@ -153,7 +153,7 @@ theorem property_of_ideal_pushforward_and_extensions (X : AlgebraicSpaces B S hS
 
 [Tag 07UT](https://stacks.math.columbia.edu/tag/07UT) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.property_of_isCoherent_of_hasGenericSubsheaves`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageCriterion.lean, line 638](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageCriterion.lean#L638).
+**`AlgebraicGeometry.Space.property_of_isCoherent_of_hasGenericSubsheaves`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageCriterion.lean, line 638](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageCriterion.lean#L638).
 
 > **Stacks Project, Tag 07UT.**  Let `X` be a Noetherian algebraic space over a scheme `S` and
 > let `P` be a property of coherent `𝒪_X`-modules such that
@@ -194,7 +194,7 @@ theorem property_of_isCoherent_of_hasGenericSubsheaves
 
 [Tag 08AN](https://stacks.math.columbia.edu/tag/08AN) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.property_of_isCoherent_of_integralWitness`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageHigherRankNoetherian.lean, line 299](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageHigherRankNoetherian.lean#L299). The attribute's comment: “corrected: |X| is also required to be nonempty, or P to hold on zero modules; without this the statement fails on an algebraic space with no points, for the property False”.
+**`AlgebraicGeometry.Space.property_of_isCoherent_of_integralWitness`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageHigherRankNoetherian.lean, line 299](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDevissageHigherRankNoetherian.lean#L299). The attribute's comment: “corrected: |X| is also required to be nonempty, or P to hold on zero modules; without this the statement fails on an algebraic space with no points, for the property False”.
 
 > **Stacks Project, Tag 08AN**, corrected as recorded in the errata.  Let `X` be a Noetherian
 > algebraic space over a scheme `S` and let `P` be a property of coherent `𝒪_X`-modules such that
@@ -238,4 +238,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.14, Tag 07UN](https://stacks.math.columbia.edu/tag/07UN)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

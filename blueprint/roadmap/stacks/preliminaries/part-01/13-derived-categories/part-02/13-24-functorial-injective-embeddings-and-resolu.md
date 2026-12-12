@@ -8,13 +8,13 @@ proof: formalized
 
 # 13.24 Functorial injective embeddings and resolution functors
 
-Section 13.24 of the Stacks Project, [Tag 0140](https://stacks.math.columbia.edu/tag/0140). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 13.24 of the Stacks Project, [Tag 0140](https://stacks.math.columbia.edu/tag/0140). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0141, a lemma
 
 [Tag 0141](https://stacks.math.columbia.edu/tag/0141) in the Stacks Project.
 
-**`CochainComplex.Plus.exists_functorial_injective_resolution_and_exists_resolutionFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/DerivedCategory/FunctorialInjectiveResolution.lean, line 1040](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/DerivedCategory/FunctorialInjectiveResolution.lean#L1040).
+**`CochainComplex.Plus.exists_functorial_injective_resolution_and_exists_resolutionFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/DerivedCategory/FunctorialInjectiveResolution.lean, line 1040](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Homology/DerivedCategory/FunctorialInjectiveResolution.lean#L1040).
 
 > Let `C` be an abelian category.
 >
@@ -55,4 +55,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 13.24, Tag 0140](https://stacks.math.columbia.edu/tag/0140)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

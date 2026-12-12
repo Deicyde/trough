@@ -8,13 +8,13 @@ proof: formalized
 
 # 102.5 Descending relative objects
 
-Section 102.5 of the Stacks Project, [Tag 0CN3](https://stacks.math.columbia.edu/tag/0CN3). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 102.5 of the Stacks Project, [Tag 0CN3](https://stacks.math.columbia.edu/tag/0CN3). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0CN4, a lemma
 
 [Tag 0CN4](https://stacks.math.columbia.edu/tag/0CN4) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.StackDescentSystem.exists_stage_model_of_isFinitePresentation_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/DescendingStacksAlongLimitTheorem.lean, line 76](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/DescendingStacksAlongLimitTheorem.lean#L76). The attribute's comment: “The directed set `I` indexes the system as a covariant diagram on the cofiltered category `Iᵒᵖ`, and `StackDescentSystem` bounds the cardinality of `Iᵒᵖ` and of its hom types by the cofinality of the cutoff of the big fppf site, which is what keeps the limit `X` inside the site. The isomorphism `𝒳 ≅ 𝒳_i ×_{X_i} X` over `X` is an equivalence in the 2-category of algebraic stacks whose forward 1-morphism followed by the projection to `X` is 2-isomorphic to the structure 1-morphism of `𝒳`. Every step of the source's proof is proved in the library.”.
+**`AlgebraicGeometry.Stack.StackDescentSystem.exists_stage_model_of_isFinitePresentation_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/DescendingStacksAlongLimitTheorem.lean, line 76](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/DescendingStacksAlongLimitTheorem.lean#L76). The attribute's comment: “The directed set `I` indexes the system as a covariant diagram on the cofiltered category `Iᵒᵖ`, and `StackDescentSystem` bounds the cardinality of `Iᵒᵖ` and of its hom types by the cofinality of the cutoff of the big fppf site, which is what keeps the limit `X` inside the site. The isomorphism `𝒳 ≅ 𝒳_i ×_{X_i} X` over `X` is an equivalence in the 2-category of algebraic stacks whose forward 1-morphism followed by the projection to `X` is 2-isomorphic to the structure 1-morphism of `𝒳`. Every step of the source's proof is proved in the library.”.
 
 > **Stacks 0CN4.** Let `(X_i)` be a directed inverse system of quasi-compact, quasi-separated
 > algebraic spaces over `S` with affine transition morphisms, and let `X = lim X_i`. If `𝒳` is an
@@ -48,4 +48,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 102.5, Tag 0CN3](https://stacks.math.columbia.edu/tag/0CN3)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

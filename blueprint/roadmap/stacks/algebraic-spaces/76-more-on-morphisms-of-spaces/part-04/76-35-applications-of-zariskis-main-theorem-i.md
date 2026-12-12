@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.35 Applications of Zariski's Main Theorem, I
 
-Section 76.35 of the Stacks Project, [Tag 0F43](https://stacks.math.columbia.edu/tag/0F43). 3 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 76.35 of the Stacks Project, [Tag 0F43](https://stacks.math.columbia.edu/tag/0F43). 3 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0A4X, a lemma
 
 [Tag 0A4X](https://stacks.math.columbia.edu/tag/0A4X) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isProper_and_isLocallyQuasiFinite_iff_isProper_and_discreteFibres`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 252](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L252). The attribute's comment: “conditions (2) and (3)”.
+**`AlgebraicGeometry.Space.isProper_and_isLocallyQuasiFinite_iff_isProper_and_discreteFibres`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 252](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L252). The attribute's comment: “conditions (2) and (3)”.
 
 > **Stacks 0A4X, conditions (2) and (3).** A proper morphism of algebraic spaces over `S` is
 > locally quasi-finite exactly when the point space of its fibre over every field-valued point of
@@ -31,7 +31,7 @@ theorem isProper_and_isLocallyQuasiFinite_iff_isProper_and_discreteFibres
         DiscreteTopology (points B S hS (pullback (yonedaEquiv.symm p.value) f)))
 ```
 
-**`AlgebraicGeometry.Space.isProper_iff_universallyClosed_isSeparated_isLocallyOfFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 271](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L271). The attribute's comment: “conditions (3) and (4)”.
+**`AlgebraicGeometry.Space.isProper_iff_universallyClosed_isSeparated_isLocallyOfFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 271](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L271). The attribute's comment: “conditions (3) and (4)”.
 
 > **Stacks 0A4X, conditions (3) and (4).** A morphism of algebraic spaces over `S` is proper
 > exactly when it is universally closed, separated and locally of finite type.
@@ -49,7 +49,7 @@ theorem isProper_iff_universallyClosed_isSeparated_isLocallyOfFiniteType
       UniversallyClosed B S hS f ∧ IsSeparated B S hS f ∧ IsLocallyOfFiniteType B S hS f
 ```
 
-**`AlgebraicGeometry.Space.isFinite_of_isProper_of_isLocallyQuasiFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 424](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L424). The attribute's comment: “condition (2) implies condition (1)”. References: EGA III (4.4.11), “proper q-finite ⇒ finite”; EGA IV (18.12.4), “proper q-finite⇒finite”; EGA III (4.4.2), “c) => a)”.
+**`AlgebraicGeometry.Space.isFinite_of_isProper_of_isLocallyQuasiFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 424](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L424). The attribute's comment: “condition (2) implies condition (1)”. References: EGA III (4.4.11), “proper q-finite ⇒ finite”; EGA IV (18.12.4), “proper q-finite⇒finite”; EGA III (4.4.2), “c) => a)”.
 
 > **Stacks 0A4X, condition (2) implies condition (1).** A proper, locally quasi-finite
 > morphism of algebraic spaces over `S` is finite.
@@ -69,7 +69,7 @@ theorem isFinite_of_isProper_of_isLocallyQuasiFinite
     IsFinite B S hS f
 ```
 
-**`AlgebraicGeometry.Space.isProper_and_isLocallyQuasiFinite_of_isFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 476](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L476). The attribute's comment: “condition (1) implies condition (2)”.
+**`AlgebraicGeometry.Space.isProper_and_isLocallyQuasiFinite_of_isFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 476](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L476). The attribute's comment: “condition (1) implies condition (2)”.
 
 > **Stacks 0A4X, condition (1) implies condition (2).** A finite morphism of algebraic spaces
 > over `S` is proper and locally quasi-finite.
@@ -85,7 +85,7 @@ theorem isProper_and_isLocallyQuasiFinite_of_isFinite
     IsProper B S hS f ∧ IsLocallyQuasiFinite B S hS f
 ```
 
-**`AlgebraicGeometry.Space.isProper_and_discreteFibres_of_isFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 489](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L489). The attribute's comment: “condition (1) implies condition (3)”. References: EGA IV (18.12.4), “finite⇒proper+discrete”; EGA II (6.1.7), “discrete fibres”; EGA III (4.4.2), “a) => c)”.
+**`AlgebraicGeometry.Space.isProper_and_discreteFibres_of_isFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 489](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L489). The attribute's comment: “condition (1) implies condition (3)”. References: EGA IV (18.12.4), “finite⇒proper+discrete”; EGA II (6.1.7), “discrete fibres”; EGA III (4.4.2), “a) => c)”.
 
 > **Stacks 0A4X, condition (1) implies condition (3).** A finite morphism of algebraic spaces
 > over `S` is proper and the point space of its fibre over every field-valued point of its target
@@ -99,7 +99,7 @@ theorem isProper_and_discreteFibres_of_isFinite
       DiscreteTopology (points B S hS (pullback (yonedaEquiv.symm p.value) f))
 ```
 
-**`AlgebraicGeometry.Space.universallyClosed_isSeparated_isLocallyOfFiniteType_and_discreteFibres_of_isFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 501](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L501). The attribute's comment: “condition (1) implies condition (4)”.
+**`AlgebraicGeometry.Space.universallyClosed_isSeparated_isLocallyOfFiniteType_and_discreteFibres_of_isFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 501](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L501). The attribute's comment: “condition (1) implies condition (4)”.
 
 > **Stacks 0A4X, condition (1) implies condition (4).** A finite morphism of algebraic spaces
 > over `S` is universally closed, separated and locally of finite type, and the point space of its
@@ -114,7 +114,7 @@ theorem universallyClosed_isSeparated_isLocallyOfFiniteType_and_discreteFibres_o
         DiscreteTopology (points B S hS (pullback (yonedaEquiv.symm p.value) f))
 ```
 
-**`AlgebraicGeometry.Space.isFinite_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFiniteTfae.lean, line 89](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFiniteTfae.lean#L89). The attribute's comment: “the four conditions collected as a TFAE”. References: EGA IV (18.12.4); EGA III (4.4.11), “proper q-finite ⇒ finite”; EGA III (4.4.2), “a) <=> c)”.
+**`AlgebraicGeometry.Space.isFinite_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFiniteTfae.lean, line 89](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFiniteTfae.lean#L89). The attribute's comment: “the four conditions collected as a TFAE”. References: EGA IV (18.12.4); EGA III (4.4.11), “proper q-finite ⇒ finite”; EGA III (4.4.2), “a) <=> c)”.
 
 > **Stacks 0A4X**, the four conditions collected as a `List.TFAE`. For a morphism
 > `f : X ⟶ Y` of algebraic spaces over `S` the following are equivalent: `f` is finite; `f` is
@@ -145,7 +145,7 @@ theorem isFinite_tfae (hX : IsAlgebraicSpace B S hS X) (hY : IsAlgebraicSpace B 
 
 [Tag 0A4Y](https://stacks.math.columbia.edu/tag/0A4Y) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isOpenSubspace_isFinite_pullback_snd_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 529](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L529).
+**`AlgebraicGeometry.Space.exists_isOpenSubspace_isFinite_pullback_snd_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean, line 529](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FiniteProperQuasiFinite.lean#L529).
 
 > **Stacks 0A4Y.** Let `f : X ⟶ Y` be a proper morphism of algebraic spaces over `S` and let
 > `y` be a point of `|Y|` such that `f` is quasi-finite at every point of `|X|` lying over `y`.
@@ -176,7 +176,7 @@ theorem exists_isOpenSubspace_isFinite_pullback_snd_of_isProper
 
 [Tag 0AEJ](https://stacks.math.columbia.edu/tag/0AEJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isOpenSubspace_isClosedSubspace_isFinite_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFiniteImageNearFibre.lean, line 317](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperFiniteImageNearFibre.lean#L317).
+**`AlgebraicGeometry.Space.exists_isOpenSubspace_isClosedSubspace_isFinite_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFiniteImageNearFibre.lean, line 317](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/ProperFiniteImageNearFibre.lean#L317).
 
 > **Stacks 0AEJ.** Let `h : X ⟶ Y`, `f : X ⟶ T` and `g : Y ⟶ T` be morphisms of algebraic
 > spaces over `S` with `h ≫ g = f`, with `f` proper and `g` separated and locally of finite type,
@@ -216,4 +216,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.35, Tag 0F43](https://stacks.math.columbia.edu/tag/0F43)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

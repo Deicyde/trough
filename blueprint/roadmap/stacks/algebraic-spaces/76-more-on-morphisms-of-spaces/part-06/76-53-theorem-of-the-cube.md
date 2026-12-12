@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.53 Theorem of the cube
 
-Section 76.53 of the Stacks Project, [Tag 0D22](https://stacks.math.columbia.edu/tag/0D22). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 76.53 of the Stacks Project, [Tag 0D22](https://stacks.math.columbia.edu/tag/0D22). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0D23, a lemma
 
 [Tag 0D23](https://stacks.math.columbia.edu/tag/0D23) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isImmersion_isFinitePresentation_factorsThrough_iff_hasDescentAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DescentLocus/Theorem.lean, line 296](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DescentLocus/Theorem.lean#L296).
+**`AlgebraicGeometry.Space.exists_isImmersion_isFinitePresentation_factorsThrough_iff_hasDescentAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DescentLocus/Theorem.lean, line 296](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/DescentLocus/Theorem.lean#L296).
 
 > Let `f : X ⟶ Y` be a flat, proper morphism of finite presentation of algebraic spaces over
 > `S`, and `E` a finite locally free `𝒪_X`-module. Assume that for every `g : Y' ⟶ Y`, with base
@@ -44,4 +44,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.53, Tag 0D22](https://stacks.math.columbia.edu/tag/0D22)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.27 Other applications
 
-Section 75.27 of the Stacks Project, [Tag 0CRT](https://stacks.math.columbia.edu/tag/0CRT). 3 tags here are carried by 6 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 75.27 of the Stacks Project, [Tag 0CRT](https://stacks.math.columbia.edu/tag/0CRT). 3 tags here are carried by 6 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0CRU, a lemma
 
 [Tag 0CRU](https://stacks.math.columbia.edu/tag/0CRU) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.countable_cohomology_derivedTensor_and_ext_of_qcqs_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableCohomologyAndExtQcqsEtale.lean, line 81](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableCohomologyAndExtQcqsEtale.lean#L81).
+**`AlgebraicGeometry.Space.countable_cohomology_derivedTensor_and_ext_of_qcqs_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableCohomologyAndExtQcqsEtale.lean, line 81](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableCohomologyAndExtQcqsEtale.lean#L81).
 
 > **Stacks 0CRU.** Let `X` be a quasi-compact quasi-separated algebraic space over `S`, let `K`
 > be an object of `D_QCoh(𝒪_X)` such that the cohomology sheaves `H^q(K)` have countable sets of
@@ -58,7 +58,7 @@ theorem countable_cohomology_derivedTensor_and_ext_of_qcqs_etale
               K.obj) i)
 ```
 
-**`AlgebraicGeometry.Space.hasCountableCohomology_derivedTensor_restrict_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsDerivedTensorPerfect.lean, line 426](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsDerivedTensorPerfect.lean#L426). The attribute's comment: “the sets H^i(U, K ⊗^𝐋 E)”.
+**`AlgebraicGeometry.Space.hasCountableCohomology_derivedTensor_restrict_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsDerivedTensorPerfect.lean, line 426](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsDerivedTensorPerfect.lean#L426). The attribute's comment: “the sets H^i(U, K ⊗^𝐋 E)”.
 
 > Let `X` be a quasi-compact quasi-separated algebraic space over `S`, let `K` be an object of
 > `D_QCoh(𝒪_X)` whose cohomology sheaves have countable sets of sections over the affine schemes
@@ -85,7 +85,7 @@ theorem hasCountableCohomology_derivedTensor_restrict_of_isPerfect
         ((T.tensor.obj K).obj E)))
 ```
 
-**`AlgebraicGeometry.Space.countable_ext_of_qcqs_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsEtale.lean, line 164](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsEtale.lean#L164). The attribute's comment: “the sets Ext^i(E|\_U, K|\_U)”.
+**`AlgebraicGeometry.Space.countable_ext_of_qcqs_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsEtale.lean, line 164](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsEtale.lean#L164). The attribute's comment: “the sets Ext^i(E|\_U, K|\_U)”.
 
 > **Stacks 0CRU, the clause on `Ext^i(E|_U, K|_U)`.** Let `X` be a quasi-compact
 > quasi-separated algebraic space over `S`, let `K` be an object of `D_QCoh(𝒪_X)` and let `E` be a
@@ -151,7 +151,7 @@ theorem countable_ext_of_qcqs_etale (hZ : B.Contains (⊤_ Scheme.{u}))
       i)
 ```
 
-**`AlgebraicGeometry.Space.countable_ext_etaleRestrict_of_countable_sections_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRestrictCountableSectionsPerfect.lean, line 161](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRestrictCountableSectionsPerfect.lean#L161). The attribute's comment: “the sets Ext^i(E|\_U, K|\_U), at the tag's own hypotheses; the H^i(U, K ⊗^𝐋 E) clause is `AlgebraicGeometry.Space.hasCountableCohomology_derivedTensor_restrict_of_isPerfect`”.
+**`AlgebraicGeometry.Space.countable_ext_etaleRestrict_of_countable_sections_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRestrictCountableSectionsPerfect.lean, line 162](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRestrictCountableSectionsPerfect.lean#L162). The attribute's comment: “the sets Ext^i(E|\_U, K|\_U), at the tag's own hypotheses; the H^i(U, K ⊗^𝐋 E) clause is `AlgebraicGeometry.Space.hasCountableCohomology_derivedTensor_restrict_of_isPerfect`”.
 
 > **The `Ext` clause of [Stacks, Tag 0CRU].**  Let `X` be a quasi-compact absolutely
 > quasi-separated algebraic space over `S`, let `K` be an object of `D_QCoh(𝒪_X)` whose cohomology
@@ -193,13 +193,13 @@ theorem countable_ext_etaleRestrict_of_countable_sections_of_isPerfect
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.exists_isHomotopyColimit_isPerfect_iff_countable`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableHomotopyColimit.lean#L389), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountablePseudoCoherentDualityTags.lean, line 34](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountablePseudoCoherentDualityTags.lean#L34) (StacksFrontier).
+- [`AlgebraicGeometry.Space.exists_isHomotopyColimit_isPerfect_iff_countable`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableHomotopyColimit.lean#L389), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountablePseudoCoherentDualityTags.lean, line 34](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountablePseudoCoherentDualityTags.lean#L34) (StacksFrontier).
 
 ## Tag 0CRW, a lemma
 
 [Tag 0CRW](https://stacks.math.columbia.edu/tag/0CRW) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isHomotopyColimitCocone_derivedSections_tensor_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean, line 84](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean#L84). The attribute's comment: “part (2)”.
+**`AlgebraicGeometry.Space.exists_isHomotopyColimitCocone_derivedSections_tensor_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean, line 84](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean#L84). The attribute's comment: “part (2)”.
 
 > **Stacks 0CRW (2).** Let `A` be a ring and `f : U ⟶ X` a flat morphism of algebraic spaces
 > of finite presentation over `A`. There is a system `(Eₙ)` of perfect objects of `D(𝒪_X)` with
@@ -231,7 +231,7 @@ theorem exists_isHomotopyColimitCocone_derivedSections_tensor_of_isFlat
             fun n ↦ (ι n).app K
 ```
 
-**`AlgebraicGeometry.Space.exists_isHomotopyColimitCocone_derivedHom_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean, line 121](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean#L121). The attribute's comment: “part (1)”.
+**`AlgebraicGeometry.Space.exists_isHomotopyColimitCocone_derivedHom_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean, line 121](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean#L121). The attribute's comment: “part (1)”.
 
 > **Stacks 0CRW (1).** Let `A` be a ring and `f : U ⟶ X` a flat morphism of algebraic spaces
 > of finite presentation over `A`. There is an inverse system `(Lₙ)` of perfect objects of
@@ -271,4 +271,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.27, Tag 0CRT](https://stacks.math.columbia.edu/tag/0CRT)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

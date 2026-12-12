@@ -8,13 +8,13 @@ proof: formalized
 
 # 101.43 Valuative criterion for properness
 
-Section 101.43 of the Stacks Project, [Tag 0CLY](https://stacks.math.columbia.edu/tag/0CLY). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 101.43 of the Stacks Project, [Tag 0CLY](https://stacks.math.columbia.edu/tag/0CLY). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0CLZ, a lemma
 
 [Tag 0CLZ](https://stacks.math.columbia.edu/tag/0CLZ) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.AlgebraicStacks.isProper_iff_valuativeCriterion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ValuativeCriterionProperness.lean, line 159](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/ValuativeCriterionProperness.lean#L159).
+**`AlgebraicGeometry.Stack.AlgebraicStacks.isProper_iff_valuativeCriterion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ValuativeCriterionProperness.lean, line 159](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/ValuativeCriterionProperness.lean#L159).
 
 > **Stacks 0CLZ.** Let `f : 𝒳 ⟶ 𝒴` be a 1-morphism of algebraic stacks over `S` which is of
 > finite type (**Stacks 06FS**, part (2)) and quasi-separated (**Stacks 04YW**). Then `f` is proper
@@ -41,4 +41,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 101.43, Tag 0CLY](https://stacks.math.columbia.edu/tag/0CLY)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

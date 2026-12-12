@@ -8,13 +8,13 @@ proof: formalized
 
 # 27.6 Vector bundles
 
-Section 27.6 of the Stacks Project, [Tag 01M1](https://stacks.math.columbia.edu/tag/01M1). 3 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 27.6 of the Stacks Project, [Tag 01M1](https://stacks.math.columbia.edu/tag/01M1). 3 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 01M2, a definition
 
 [Tag 01M2](https://stacks.math.columbia.edu/tag/01M2) in the Stacks Project.
 
-**`AlgebraicGeometry.Scheme.Modules.vectorBundle`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/VectorBundleOfModule.lean, line 72](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Constructions/VectorBundleOfModule.lean#L72). The attribute's comment: “the vector bundle V(E) = Spec\_S(Sym(E)) associated to a quasi-coherent module”. References: EGA II (1.7.8); EGA IV (16.4.7); EGA IV (16.5.12), “more general”; EGA IV (18.5.2); SGA 3 I (4.6.3.1), “partial”; SGA 3 VIB (11.5); SGA 4½ Sommes trig (4.6), “partial”; SGA 6 VIII (5.2).
+**`AlgebraicGeometry.Scheme.Modules.vectorBundle`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/VectorBundleOfModule.lean, line 72](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Constructions/VectorBundleOfModule.lean#L72). The attribute's comment: “the vector bundle V(E) = Spec\_S(Sym(E)) associated to a quasi-coherent module”. References: EGA II (1.7.8); EGA IV (16.4.7); EGA IV (16.5.12), “more general”; EGA IV (18.5.2); SGA 3 I (4.6.3.1), “partial”; SGA 3 VIB (11.5); SGA 4½ Sommes trig (4.6), “partial”; SGA 6 VIII (5.2).
 
 > **The vector bundle `𝐕(ℰ) = Spec_S(Sym(ℰ))` associated to a quasi-coherent `𝒪_S`-module
 > `ℰ`**: the relative spectrum of the symmetric algebra of `ℰ`.
@@ -29,7 +29,7 @@ def vectorBundle [E.IsQuasicoherent] : Scheme.{u}
 
 [Tag 062M](https://stacks.math.columbia.edu/tag/062M) in the Stacks Project.
 
-**`AlgebraicGeometry.VectorBundle`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/VectorBundle.lean, line 223](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Constructions/VectorBundle.lean#L223). The attribute's comment: “vector bundles”.
+**`AlgebraicGeometry.VectorBundle`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/VectorBundle.lean, line 223](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Constructions/VectorBundle.lean#L223). The attribute's comment: “vector bundles”.
 
 > A vector bundle over `S`: a cone whose direct-image algebra is generated in degree one in the
 > strongest sense, namely that every canonical map `Sym^n(ℰ_1) ⟶ ℰ_n` is an isomorphism.
@@ -38,7 +38,7 @@ def vectorBundle [E.IsQuasicoherent] : Scheme.{u}
 structure VectorBundle (S : Scheme.{u}) extends AbstractCone S
 ```
 
-**`AlgebraicGeometry.VectorBundle.category`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/VectorBundle.lean, line 236](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Constructions/VectorBundle.lean#L236). The attribute's comment: “morphisms of vector bundles”.
+**`AlgebraicGeometry.VectorBundle.category`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/VectorBundle.lean, line 236](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Constructions/VectorBundle.lean#L236). The attribute's comment: “morphisms of vector bundles”.
 
 > Vector bundles over a fixed base form a category, with the morphisms of the underlying
 > cones as its morphisms.
@@ -51,7 +51,7 @@ instance category : Category (VectorBundle S)
 
 [Tag 062N](https://stacks.math.columbia.edu/tag/062N) in the Stacks Project.
 
-**`AlgebraicGeometry.VectorBundle.degreeOneEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/VectorBundleEssSurj.lean, line 422](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Constructions/VectorBundleEssSurj.lean#L422). The attribute's comment: “the anti-equivalence between vector bundles over S and quasi-coherent O\_S-modules”.
+**`AlgebraicGeometry.VectorBundle.degreeOneEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/VectorBundleEssSurj.lean, line 422](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Constructions/VectorBundleEssSurj.lean#L422). The attribute's comment: “the anti-equivalence between vector bundles over S and quasi-coherent O\_S-modules”.
 
 > The category of vector bundles over a scheme `S` is anti-equivalent to the category of
 > quasi-coherent `𝒪_S`-modules.
@@ -74,4 +74,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 27.6, Tag 01M1](https://stacks.math.columbia.edu/tag/01M1)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

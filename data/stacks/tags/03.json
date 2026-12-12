@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "ea58435651f8d008abd1b5ec5e534e75a56957bb",
+ "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
  "tags": [
   {
    "tag": "0300",
@@ -258,7 +258,7 @@
     {
      "name": "PurelyTranscendental",
      "kind": "class",
-     "line": 23,
+     "line": 24,
      "private": false,
      "doc": "**Stacks 030E** (part 3).\nA field extension `K/k` is *purely transcendental* if there exists a set `s ⊆ K`\nthat is algebraically independent over `k` and generates `K` as a field over `k`.\nEquivalently, `K` is isomorphic to the field of fractions of a polynomial ring\nover `k` on the variables indexed by `s`.",
      "statement": "class PurelyTranscendental (k K : Type*) [Field k] [Field K] [Algebra k K] : Prop",
@@ -281,7 +281,7 @@
     {
      "name": "PurelyTranscendental.exists_algEquiv_mvRatFunc",
      "kind": "theorem",
-     "line": 39,
+     "line": 40,
      "private": false,
      "doc": "**Stacks 030E** (part 3, a part of the correctness).\nAny purely transcendental extension `K/k` is `k`-isomorphic to a multivariate\nfield of rational functions `MvRatFunc s k` for some indexing set `s ⊆ K`.",
      "statement": "theorem exists_algEquiv_mvRatFunc (k K : Type*) [Field k] [Field K] [Algebra k K]\n    [PurelyTranscendental k K] : ∃ s : Set K, Nonempty (MvRatFunc s k ≃ₐ[k] K)",
@@ -295,7 +295,7 @@
     {
      "name": "PurelyTranscendental.mvRatFunc",
      "kind": "instance",
-     "line": 50,
+     "line": 51,
      "private": false,
      "doc": "**Stacks 030E** (part 3, a part of the correctness).\nThe multivariate field of rational functions `MvRatFunc σ k` is purely transcendental\nover `k`, with the variables `X i` (`i : σ`) forming a transcendence basis.",
      "statement": "instance mvRatFunc (k σ : Type*) [Field k] : PurelyTranscendental k (MvRatFunc σ k)",
@@ -309,7 +309,7 @@
     {
      "name": "AlgEquiv.purelyTranscendental",
      "kind": "theorem",
-     "line": 68,
+     "line": 69,
      "private": false,
      "doc": "**Stacks 030E** (part 3, a part of the correctness).\nPure transcendence transports across `k`-algebra isomorphisms: if `F ≃ₐ[k] E` and\n`F/k` is purely transcendental, then so is `E/k`.",
      "statement": "theorem AlgEquiv.purelyTranscendental {k F E : Type*}\n    [Field k] [Field F] [Field E] [Algebra k F] [Algebra k E]\n    (e : F ≃ₐ[k] E) [PurelyTranscendental k F] : PurelyTranscendental k E",
@@ -323,7 +323,7 @@
     {
      "name": "AlgEquiv.purelyTranscendental'",
      "kind": "theorem",
-     "line": 79,
+     "line": 80,
      "private": false,
      "doc": "**Stacks 030E** (part 3, a part of the correctness).\nThe reverse-direction transport: if `F ≃ₐ[k] E` and `E/k` is purely transcendental,\nthen so is `F/k`.",
      "statement": "theorem AlgEquiv.purelyTranscendental' {k F E : Type*}\n    [Field k] [Field F] [Field E] [Algebra k F] [Algebra k E]\n    (e : F ≃ₐ[k] E) [PurelyTranscendental k E] : PurelyTranscendental k F",
@@ -779,7 +779,7 @@
     {
      "name": "Algebra.isReduced_tensorProduct_of_isTranscendentalSeparable_or_isSeparablyGenerated",
      "kind": "theorem",
-     "line": 237,
+     "line": 238,
      "private": false,
      "doc": "Let `k` be a field, let `S` be a reduced `k`-algebra and let `K/k` be a field extension which\nis either separable or separably generated. Then `K ⊗[k] S` is reduced.",
      "statement": "public theorem Algebra.isReduced_tensorProduct_of_isTranscendentalSeparable_or_isSeparablyGenerated\n    {k K S : Type*} [Field k] [Field K] [Algebra k K] [CommRing S] [Algebra k S] [IsReduced S]\n    (hK : Algebra.IsTranscendentalSeparable k K ∨ Algebra.IsSeparablyGenerated k K) :\n    IsReduced (K ⊗[k] S)",
@@ -812,7 +812,7 @@
     {
      "name": "Algebra.isGeometricallyReduced_tfae",
      "kind": "theorem",
-     "line": 198,
+     "line": 199,
      "private": false,
      "doc": "Let `k` be a field of exponential characteristic `p` and let `S` be a\ncommutative `k`-algebra. The following are equivalent:\n(1) `k' ⊗[k] S` is reduced for every finite purely inseparable extension `k'/k`;\n(2) `k^{1/p} ⊗[k] S` is reduced, where `k^{1/p} = AdjoinPthRoots k`;\n(3) `k^{perf} ⊗[k] S` is reduced for a perfect closure `k^{perf}` of `k`;\n(4) `K ⊗[k] S` is reduced for an algebraic closure `K` of `k`;\n(5) `L ⊗[k] S` is reduced for every field extension `L/k`;\n(6) `Algebra.IsGeometricallyReduced k S`.",
      "statement": "public theorem isGeometricallyReduced_tfae\n    (k : Type u) [Field k] (p : ℕ) [ExpChar k p] (S : Type v) [CommRing S] [Algebra k S]\n    (kperf : Type w) [Field kperf] [Algebra k kperf] [ExpChar kperf p] [PerfectRing kperf p]\n    [IsPerfectClosure (algebraMap k kperf) p]\n    (K : Type w') [Field K] [Algebra k K] [IsAlgClosure k K] :\n    [∀ (k' : Type u) [Field k'] [Algebra k k'] [FiniteDimensional k k']\n        [IsPurelyInseparable k k'], IsReduced (k' ⊗[k] S),\n      IsReduced (AdjoinPthRoots k ⊗[k] S),\n      IsReduced (kperf ⊗[k] S),\n      IsReduced (K ⊗[k] S),\n      ∀ (L : Type u) [Field L] [Algebra k L], IsReduced (L ⊗[k] S),\n      IsGeometricallyReduced k S].TFAE",
@@ -977,7 +977,7 @@
     {
      "name": "AdicCompletion.map_shortExact_of_flat",
      "kind": "theorem",
-     "line": 472,
+     "line": 473,
      "private": false,
      "doc": "**Stacks 0315 (3).** If `0 → K → P → M → 0` is a short exact sequence of\n`R`-modules and `M` is flat over `R`, then its `I`-adic completion is again short exact.",
      "statement": "public theorem map_shortExact_of_flat {R : Type u} [CommRing R]\n    (I : Ideal R) {K : Type v} {P : Type w} {M : Type t} [AddCommGroup K] [Module R K]\n    [AddCommGroup P] [Module R P] [AddCommGroup M] [Module R M] [Module.Flat R M]\n    {f : K →ₗ[R] P} {g : P →ₗ[R] M} (hf : Function.Injective f)\n    (hfg : Function.Exact f g) (hg : Function.Surjective g) :\n    Function.Injective (map I f) ∧ Function.Exact (map I f) (map I g) ∧\n      Function.Surjective (map I g)",
@@ -993,7 +993,7 @@
     {
      "name": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
      "file": "StacksFrontier/RingTheory/AdicCompletion/ShortExact.lean",
-     "line": 462,
+     "line": 463,
      "tier": "StacksFrontier",
      "comment": "(1)",
      "ega": [
@@ -1007,7 +1007,7 @@
     {
      "name": "AdicCompletion.map_surjective",
      "file": "StacksFrontier/RingTheory/AdicCompletion/ShortExact.lean",
-     "line": 464,
+     "line": 465,
      "tier": "StacksFrontier",
      "comment": "(2)",
      "ega": [
@@ -1021,7 +1021,7 @@
     {
      "name": "AdicCompletion.ofTensorProduct_surjective_of_finite",
      "file": "StacksFrontier/RingTheory/AdicCompletion/ShortExact.lean",
-     "line": 465,
+     "line": 466,
      "tier": "StacksFrontier",
      "comment": "(4)",
      "ega": [
@@ -1207,7 +1207,7 @@
     {
      "name": "Module.Finite.of_iInf_pow_smul_top_eq_bot_of_finite_quotient_smul_top",
      "kind": "theorem",
-     "line": 206,
+     "line": 207,
      "private": false,
      "doc": "Let `R` be a ring, let `I ⊆ R` be an ideal and let `M` be an `R`-module. Assume that `R` is\n`I`-adically precomplete, that `⋂_{n ≥ 1} IⁿM = 0`, and that `M/IM` is a finite `R/I`-module.\nThen `M` is a finite `R`-module. Here `IⁿM` is `I ^ n • (⊤ : Submodule R M)`, so the second\nhypothesis is `⨅ n, I ^ n • ⊤ = ⊥`, and `M/IM` is `M ⧸ I • ⊤` with its canonical `R ⧸ I`-module\nstructure.",
      "statement": "public theorem Module.Finite.of_iInf_pow_smul_top_eq_bot_of_finite_quotient_smul_top\n    {R : Type*} [CommRing R] (I : Ideal R) {M : Type*} [AddCommGroup M] [Module R M]\n    [IsPrecomplete I R] (hsep : ⨅ n : ℕ, I ^ n • (⊤ : Submodule R M) = ⊥)\n    (hfin : Module.Finite (R ⧸ I) (M ⧸ I • (⊤ : Submodule R M))) :\n    Module.Finite R M",
@@ -1281,7 +1281,7 @@
     {
      "name": "Stacks.KaehlerDifferential.Colimit.main_theorem_031g",
      "kind": "theorem",
-     "line": 949,
+     "line": 944,
      "private": false,
      "doc": "**Stacks Tag 031G.** For a system of ring maps over a directed set `I`, the\ncanonical comparison map `Θ : colim_i Ω[S_i⁄R_i] → Ω[S⁄R]` is bijective (an\nisomorphism of abelian groups, equivalently of `S`-modules).",
      "statement": "theorem main_theorem_031g (hsq : IsCompatible fR fS)\n    (hdirS : DirectedSystem S (fun _ _ h => (fS h : S _ → S _))) :\n    Function.Bijective (Theta fR fS hsq)",
@@ -1720,7 +1720,7 @@
     {
      "name": "Algebra.FormallySmooth.isTranscendentalSeparable",
      "kind": "theorem",
-     "line": 268,
+     "line": 270,
      "private": false,
      "doc": "Let `K/k` be an extension of fields. If `K` is formally smooth over `k`, then `K` is a\nseparable extension of `k`: every subextension of `K/k` finitely generated over `k` has a\nseparating transcendence basis.",
      "statement": "public theorem Algebra.FormallySmooth.isTranscendentalSeparable (k K : Type*) [Field k] [Field K]\n    [Algebra k K] [Algebra.FormallySmooth k K] : Algebra.IsTranscendentalSeparable k K",
@@ -1769,7 +1769,7 @@
     {
      "name": "Algebra.FormallySmooth.of_algebraicIndependent_and_of_isSeparable_and_of_isTranscendentalSeparable",
      "kind": "theorem",
-     "line": 229,
+     "line": 231,
      "private": false,
      "doc": "Let `K/k` be an extension of fields. Then `K` is formally smooth over `k` in each of the\nfollowing three cases: (1) `K` is purely transcendental over `k`, that is, `K` is generated as an\nintermediate field by an algebraically independent set; (2) `K` is separable algebraic over `k`;\n(3) `K` is separable over `k` in the sense of `Algebra.IsTranscendentalSeparable`.",
      "statement": "public theorem of_algebraicIndependent_and_of_isSeparable_and_of_isTranscendentalSeparable\n    (k K : Type*) [Field k] [Field K] [Algebra k K] :\n    (∀ s : Set K, AlgebraicIndependent k ((↑) : s → K) → IntermediateField.adjoin k s = ⊤ →\n        Algebra.FormallySmooth k K) ∧\n      (Algebra.IsSeparable k K → Algebra.FormallySmooth k K) ∧\n      (Algebra.IsTranscendentalSeparable k K → Algebra.FormallySmooth k K)",
@@ -1806,7 +1806,7 @@
     {
      "name": "Algebra.FormallySmooth.of_charZero_and_iff_isTranscendentalSeparable_of_charP",
      "kind": "theorem",
-     "line": 566,
+     "line": 568,
      "private": false,
      "doc": "Let `k` be a field and `K/k` a field extension. If the characteristic of `k` is zero, then `K`\nis formally smooth over `k`. If the characteristic of `k` is `p > 0`, then `K` is formally smooth\nover `k` if and only if `K` is separable over `k`.",
      "statement": "public theorem Algebra.FormallySmooth.of_charZero_and_iff_isTranscendentalSeparable_of_charP\n    (k K : Type*) [Field k] [Field K] [Algebra k K] :\n    (CharZero k → Algebra.FormallySmooth k K) ∧\n      ∀ p : ℕ, 0 < p → CharP k p →\n        (Algebra.FormallySmooth k K ↔ Algebra.IsTranscendentalSeparable k K)",
@@ -1826,7 +1826,7 @@
     {
      "name": "Algebra.isTranscendentalSeparable_of_charZero_and_tfae",
      "kind": "theorem",
-     "line": 509,
+     "line": 511,
      "private": false,
      "doc": "Let `K/k` be a field extension. If the characteristic of `k` is zero then `K` is separable over\n`k`; and, in any characteristic, the following are equivalent: `K` is separable over `k`, the ring\n`K ⊗_k k^{1/p}` is reduced for the exponential characteristic `p` of `k`, `K` is geometrically\nreduced over `k`, the map `K ⊗_k Ω_{k/𝐙} → Ω_{K/𝐙}` is injective, `H_1(L_{K/k}) = 0`, and `K` is\nformally smooth over `k`.",
      "statement": "public theorem Algebra.isTranscendentalSeparable_of_charZero_and_tfae (k K : Type*) [Field k]\n    [Field K] [Algebra k K] :\n    (CharZero k → Algebra.IsTranscendentalSeparable k K) ∧\n      List.TFAE\n        [Algebra.IsTranscendentalSeparable k K,\n          IsReduced (K ⊗[k] AdjoinPthRoots k),\n          Algebra.IsGeometricallyReduced k K,\n          Function.Injective (KaehlerDifferential.mapBaseChange ℤ k K),\n          Subsingleton (Algebra.H1Cotangent k K),\n          Algebra.FormallySmooth k K]",
@@ -2999,7 +2999,7 @@
     {
      "name": "min_le_depth_atPrime_of_flat",
      "kind": "theorem",
-     "line": 868,
+     "line": 869,
      "private": false,
      "doc": "**Stacks Tag 0339.** Let `R → S` be a flat ring map of Noetherian rings. If every fibre ring\n`κ(𝔭) ⊗_R S` has Serre's property `(S_k)` and `R` has `(S_k)`, then `S` has `(S_k)`, property\n`(S_k)` of a ring meaning that the depth of its localization at any prime is at least the minimum\nof `k` and the dimension of that localization. The inequalities are read in `WithBot ℕ∞`.",
      "statement": "public theorem min_le_depth_atPrime_of_flat {R : Type u} {S : Type v} [CommRing R] [CommRing S]\n    [Algebra R S] [IsNoetherianRing R] [IsNoetherianRing S] [Module.Flat R S] {k : ℕ}\n    (hfibre : ∀ (p : Ideal R) [p.IsPrime] (Q : Ideal (p.Fiber S)) [Q.IsPrime],\n      min (k : WithBot ℕ∞) (ringKrullDim (Localization.AtPrime Q)) ≤\n        (Module.depth (Localization.AtPrime Q)\n          (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q) :\n            WithBot ℕ∞))\n    (hR : ∀ (p : Ideal R) [p.IsPrime],\n      min (k : WithBot ℕ∞) (ringKrullDim (Localization.AtPrime p)) ≤\n        (Module.depth (Localization.AtPrime p)\n          (IsLocalRing.maximalIdeal (Localization.AtPrime p)) (Localization.AtPrime p) :\n            WithBot ℕ∞)) :\n    ∀ (q : Ideal S) [q.IsPrime],\n      min (k : WithBot ℕ∞) (ringKrullDim (Localization.AtPrime q)) ≤\n        (Module.depth (Localization.AtPrime q)\n          (IsLocalRing.maximalIdeal (Localization.AtPrime q)) (Localization.AtPrime q) :\n            WithBot ℕ∞)",
@@ -3028,7 +3028,7 @@
     {
      "name": "property_Rk_of_flat_of_fibre_of_base",
      "kind": "theorem",
-     "line": 367,
+     "line": 368,
      "private": false,
      "doc": "Let `φ : R → S` be a flat ring map between Noetherian rings and fix `k ≥ 0`. If every\nfibre ring `S ⊗[R] κ(p)` has property `(R_k)` and `R` has property `(R_k)`, then `S` has\nproperty `(R_k)`.",
      "statement": "theorem property_Rk_of_flat_of_fibre_of_base\n    (R S : Type*) [CommRing R] [CommRing S] [Algebra R S]\n    [IsNoetherianRing R] [IsNoetherianRing S] [Module.Flat R S]\n    (k : ℕ)\n    (hfib : ∀ (p : Ideal R) [p.IsPrime], HasPropertyRk (fibreRing R S p) k)\n    (hR : HasPropertyRk R k) :\n    HasPropertyRk S k",
@@ -4064,7 +4064,7 @@
     {
      "name": "CategoryTheory.RelativeInertia.isFibered",
      "file": "StacksFrontier/CategoryTheory/FiberedCategory/InertiaDiagonal.lean",
-     "line": 412,
+     "line": 411,
      "tier": "StacksFrontier",
      "comment": "(2)",
      "ega": [],
@@ -4242,7 +4242,7 @@
     {
      "name": "Algebra.IsGeometricallyReduced.isReduced_tensorProduct",
      "kind": "instance",
-     "line": 121,
+     "line": 122,
      "private": false,
      "doc": "The tensor product of a reduced `k`-algebra `R` with a geometrically reduced `k`-algebra `S`\nis reduced.",
      "statement": "public instance Algebra.IsGeometricallyReduced.isReduced_tensorProduct\n    (k R S : Type*) [Field k] [CommRing R] [Algebra k R] [IsReduced R]\n    [CommRing S] [Algebra k S] [Algebra.IsGeometricallyReduced k S] :\n    IsReduced (R ⊗[k] S)",
@@ -4622,7 +4622,7 @@
     {
      "name": "IsNagataRing.of_smooth_of_comap_surjective",
      "kind": "theorem",
-     "line": 266,
+     "line": 257,
      "private": false,
      "doc": "**Stacks Tag 0354.** Let `R → S` be a ring map. If it is smooth and the induced map\n`Spec S → Spec R` is surjective, and `S` is a Nagata ring — Noetherian, with every quotient\n`S ⧸ q` by a prime N-2 — then `R` is a Nagata ring.\n\nSmoothness is `Algebra.Smooth` (Definition 00T2), and together with surjectivity on spectra it is\nequivalent to `R → S` being smooth and faithfully flat, by `Algebra.Smooth.flat` and\n`Module.FaithfullyFlat.of_comap_surjective`.",
      "statement": "public theorem IsNagataRing.of_smooth_of_comap_surjective {R S : Type u} [CommRing R]\n    [CommRing S] [Algebra R S] [Algebra.Smooth R S]\n    (hsurj : Function.Surjective (PrimeSpectrum.comap (algebraMap R S)))\n    (hS : IsNagataRing S) : IsNagataRing R",
@@ -5651,7 +5651,7 @@
     {
      "name": "AlgebraicGeometry.normalization_isFinite",
      "kind": "theorem",
-     "line": 95,
+     "line": 96,
      "private": false,
      "doc": "**Stacks Project, Tag 035R.** The normalization morphism of an integral Japanese scheme is\nfinite.",
      "statement": "theorem normalization_isFinite (X : Scheme.{u}) [IsIntegral X]\n    (hX : IsJapaneseScheme X) :\n    let hfinite : ∀ U : X.Opens,\n        IsCompact (U : Set X) → (irreducibleComponents U).Finite := by\n      intro U _\n      cases isEmpty_or_nonempty U with\n      | inl hU =>\n          rw [Set.finite_def]\n          let : IsEmpty U := hU\n          exact ⟨⟨∅, fun C ↦ isEmptyElim (C.property.1.nonempty.some)⟩⟩\n      | inr hU =>\n          let : Nonempty U := hU\n          rw [irreducibleComponents_eq_singleton]\n          exact Set.finite_singleton _\n    IsFinite (Scheme.normalization X hfinite)",
@@ -7306,7 +7306,7 @@
     {
      "name": "IsAlgClosedIn",
      "kind": "def",
-     "line": 23,
+     "line": 24,
      "private": false,
      "doc": "**Stacks 037I** (part 2).\nA field extension `E/F` is *algebraically closed in `E`* if every element of `E` that is\nalgebraic over `F` already lies in `F`, i.e. the relative algebraic closure of `F` in `E`\nis trivial.",
      "statement": "def IsAlgClosedIn (F E : Type*) [Field F] [Field E] [Algebra F E] : Prop",
@@ -7322,7 +7322,7 @@
     {
      "name": "algebraicClosure",
      "file": "StacksCore/FieldTheory/AlgebraicClosure.lean",
-     "line": 11,
+     "line": 12,
      "tier": "StacksCore",
      "comment": "(1)",
      "ega": [],
@@ -7336,7 +7336,7 @@
     {
      "name": "mem_algebraicClosure_iff",
      "file": "StacksCore/FieldTheory/AlgebraicClosure.lean",
-     "line": 12,
+     "line": 13,
      "tier": "StacksCore",
      "comment": "(1), correctness",
      "ega": [],
@@ -7350,7 +7350,7 @@
     {
      "name": "finiteDimensional_algebraicClosure_of_essFiniteType",
      "kind": "instance",
-     "line": 32,
+     "line": 33,
      "private": false,
      "doc": "**Stacks 037J**.\nIf `K/k` is an essentially finite type field extension, then the relative algebraic\nclosure of `k` in `K` is finite over `k`.",
      "statement": "instance finiteDimensional_algebraicClosure_of_essFiniteType\n    (k K : Type*) [Field k] [Field K] [Algebra k K] [Algebra.EssFiniteType k K] :\n    FiniteDimensional k (algebraicClosure k K)",
@@ -7527,7 +7527,7 @@
     {
      "name": "part2",
      "kind": "theorem",
-     "line": 287,
+     "line": 288,
      "private": false,
      "doc": "Statement 2 (Finiteness of `[k' : k]`). If `K/k` is a finitely generated field extension\n(Definition 4 — finite generation as a field, encoded by `(⊤ : IntermediateField k K).FG`),\nthen `k'` is finite over `k`, i.e. `Module.Finite k k'` (equivalently `[k' : k] < ∞`).",
      "statement": "theorem part2 (k K : Type*) [Field k] [Field K] [Algebra k K]\n    (hfg : (⊤ : IntermediateField k K).FG) :\n    Module.Finite k (separableClosure k K)",
@@ -7748,7 +7748,7 @@
     {
      "name": "Algebra.isNormalRing_tensorProduct_tfae",
      "kind": "theorem",
-     "line": 611,
+     "line": 612,
      "private": false,
      "doc": "**Stacks 037Z.** Let `k` be a field of exponential characteristic `p` and let `A` be a\ncommutative `k`-algebra. The following are equivalent:\n(1) `k' ⊗[k] A` is a normal ring for every field extension `k'/k`;\n(2) `k' ⊗[k] A` is a normal ring for every finitely generated field extension `k'/k`;\n(3) `k' ⊗[k] A` is a normal ring for every finite purely inseparable extension `k'/k`;\n(4) `k^{perf} ⊗[k] A` is a normal ring, for a perfect closure `k^{perf}` of `k`.",
      "statement": "public theorem isNormalRing_tensorProduct_tfae\n    (k : Type u) [Field k] (p : ℕ) [ExpChar k p] (A : Type v) [CommRing A] [Algebra k A]\n    (kperf : Type w) [Field kperf] [Algebra k kperf] [ExpChar kperf p] [PerfectRing kperf p]\n    [IsPerfectClosure (algebraMap k kperf) p] :\n    [∀ (k' : Type u) [Field k'] [Algebra k k'], IsNormalRing (k' ⊗[k] A),\n      ∀ (k' : Type u) [Field k'] [Algebra k k'] [EssFiniteType k k'],\n        IsNormalRing (k' ⊗[k] A),\n      ∀ (k' : Type u) [Field k'] [Algebra k k'] [FiniteDimensional k k']\n        [IsPurelyInseparable k k'], IsNormalRing (k' ⊗[k] A),\n      IsNormalRing (kperf ⊗[k] A)].TFAE",
@@ -9953,7 +9953,7 @@
     {
      "name": "ModuleCat.descentDataEquivCartesianCechModule",
      "kind": "def",
-     "line": 1254,
+     "line": 1255,
      "private": false,
      "doc": "Let `A` be an `R`-algebra.  Descent data for `A / R` correspond to cartesian\n`(A / R)_•`-modules: the functor `(N, φ) ↦ N_•`, sending a descent datum to its cosimplicial\nmodule over the Čech algebra `(A / R)_•` (`N_n = N_{n, n}`, `N_•(β) = φᵐ_{β(n), m} ∘ N_{β, n}`),\nis an equivalence of categories between descent data and cartesian `(A / R)_•`-modules.  Its\ninverse sends a cartesian module `M` to `M_0` with the transition `M_0 ⊗_R A ≅ M_1 ≅ A ⊗_R M_0`\nread off from the cartesian isomorphisms along the two cofaces `⦋0⦌ ⟶ ⦋1⦌`\n(`ModuleCat.cartesianDescentDataFunctor`).  No flatness is assumed.",
      "statement": "noncomputable def descentDataEquivCartesianCechModule :\n    DescentData.{u, u, max u w} R A ≌ CartesianCechModule.{u, u, max u w} R A",
@@ -12388,7 +12388,7 @@
     {
      "name": "Module.FinitePresentation.of_isBaseChange_of_faithfullyFlat",
      "kind": "theorem",
-     "line": 182,
+     "line": 183,
      "private": false,
      "doc": "**Stacks 03C4** (part 2). Let `R → S` be a faithfully flat ring map, let `M` be an `R`-module\nand let `f : M →ₗ[R] N` exhibit the `S`-module `N` as the base change of `M` along `R → S`. If `N`\nis a finitely presented `S`-module, then `M` is a finitely presented `R`-module.",
      "statement": "theorem FinitePresentation.of_isBaseChange_of_faithfullyFlat {R : Type*} [CommRing R]\n    {S : Type*} [CommRing S] [Algebra R S] [Module.FaithfullyFlat R S]\n    {M : Type*} [AddCommGroup M] [Module R M]\n    {N : Type*} [AddCommGroup N] [Module R N] [Module S N] [IsScalarTower R S N]\n    (f : M →ₗ[R] N) (h : IsBaseChange S f) [Module.FinitePresentation S N] :\n    Module.FinitePresentation R M",
@@ -13371,7 +13371,7 @@
     {
      "name": "Stacks.PresheafOfModules.ChangeOfRings.homEquivCore",
      "kind": "def",
-     "line": 535,
+     "line": 534,
      "private": false,
      "doc": "**The canonical bijection of Tag 03CU.**\n\nFor `θ : O₁ ⟶ O₂` a morphism of presheaves of commutative rings, `G` a presheaf of\n`O₁`-modules and `F` a presheaf of `O₂`-modules, the bijection\n`Hom_{O₂}(O₂ ⊗_{p,O₁} G, F) ≃ Hom_{O₁}(G, F_{O₁})`.\n\nIt sends `ψ` to `x ↦ ψ_X(1 ⊗ x)` and its inverse sends `φ` to `a ⊗ x ↦ a • φ_X(x)`;\nobjectwise these are the two directions of the ring-theoretic extension/restriction of\nscalars bijection `ModuleCat.extendRestrictScalarsAdj`.",
      "statement": "noncomputable def homEquivCore (θ : O₁ ⟶ O₂) (G : PMod O₁) (F : PMod O₂) :\n    ((changeOfRings θ).obj G ⟶ F) ≃ (G ⟶ (restrictScalars θ).obj F)",
@@ -13385,7 +13385,7 @@
     {
      "name": "Stacks.PresheafOfModules.ChangeOfRings.changeOfRingsAdjunction",
      "kind": "def",
-     "line": 577,
+     "line": 576,
      "private": false,
      "doc": "**Main statement of Tag 03CU.**\n\nThe change-of-rings functor is left adjoint to restriction of scalars,\n`changeOfRings θ ⊣ restrictScalars θ`.  It is obtained from the bijection\n`homEquivCore`, which it exhibits as natural in both variables.\n\nThe unit is `unitHom θ (𝟙 _)`, so it is `x ↦ 1 ⊗ x` on sections; see\n`changeOfRingsAdjunction_unit_app_apply`.",
      "statement": "noncomputable def changeOfRingsAdjunction (θ : O₁ ⟶ O₂) :\n    changeOfRings θ ⊣ restrictScalars θ",
@@ -17914,7 +17914,7 @@
     {
      "name": "internalHom_isSheaf",
      "kind": "theorem",
-     "line": 625,
+     "line": 624,
      "private": false,
      "doc": "Let `O` be a presheaf of commutative rings on a site `C`, let `F` be a presheaf of\n`O`-modules and let `G` be a sheaf of `O`-modules. Then the internal hom presheaf\n`𝓗om_O(F, G) = internalHom O F G` is a sheaf of `O`-modules, i.e. its underlying abelian\npresheaf is a sheaf.",
      "statement": "theorem internalHom_isSheaf\n    (hG : Presheaf.IsSheaf J G.presheaf) :\n    Presheaf.IsSheaf J (internalHom O F G).presheaf",
@@ -20553,7 +20553,7 @@
     {
      "name": "AlgebraicGeometry.TwistedDoubledOrigin.twistedRelationQuotient_zeroFibre",
      "kind": "theorem",
-     "line": 386,
+     "line": 384,
      "private": false,
      "doc": "**Stacks 03FN.** Over the origin the punctured twisted diagonal disappears, so the fibre\nof the quotient over the origin of the base is the origin of the chart, `Spec K`.",
      "statement": "theorem twistedRelationQuotient_zeroFibre (σ : K ≃ₐ[k] K) (B : BigFppfSite.{u})\n    (hS : B.Contains (base k))\n    [HasSheafify (BigFppfOver.topology B (base k) hS) (Type u)] :\n    let C := BigFppfOver B (base k) hS\n    let F : C ⥤ Over (base k) := Over.post B.inclusion\n    let Q : Cᵒᵖ ⥤ Type u :=\n      (quotientSheaf (BigFppfOver.topology B (base k) hS) F (twistedRelation k K σ)).obj\n    Nonempty ((Q ⨯ points F (zeroBaseOverBase k)) ≅ points F (zeroCoverOverBase k K))",
@@ -24171,7 +24171,7 @@
     {
      "name": "AlgebraicGeometry.exists_dense_open_isFinite_of_quasiFinite",
      "kind": "theorem",
-     "line": 209,
+     "line": 204,
      "private": false,
      "doc": "**Stacks Project, Tag 03I1.** A quasi-finite morphism of schemes is finite over a dense open\nsubscheme of its target. This is also the statement of [Stacks Project, Tag 03HZ], the remark\noffering it as an alternative to [Stacks Project, Tag 02NW] and deferring its proof to here.",
      "statement": "theorem exists_dense_open_isFinite_of_quasiFinite {Y X : Scheme.{u}} (f : Y ⟶ X)\n    [LocallyOfFiniteType f] [LocallyQuasiFinite f] [QuasiCompact f] :\n    ∃ U : X.Opens, Dense (U : Set X) ∧ IsFinite (f ∣_ U)",
@@ -24224,7 +24224,7 @@
     {
      "name": "AlgebraicGeometry.exists_dense_open_isFinite_of_quasiFinite",
      "kind": "theorem",
-     "line": 209,
+     "line": 204,
      "private": false,
      "doc": "**Stacks Project, Tag 03I1.** A quasi-finite morphism of schemes is finite over a dense open\nsubscheme of its target. This is also the statement of [Stacks Project, Tag 03HZ], the remark\noffering it as an alternative to [Stacks Project, Tag 02NW] and deferring its proof to here.",
      "statement": "theorem exists_dense_open_isFinite_of_quasiFinite {Y X : Scheme.{u}} (f : Y ⟶ X)\n    [LocallyOfFiniteType f] [LocallyQuasiFinite f] [QuasiCompact f] :\n    ∃ U : X.Opens, Dense (U : Set X) ∧ IsFinite (f ∣_ U)",
@@ -24516,7 +24516,7 @@
     {
      "name": "AlgebraicGeometry.AffineLineTranslation.not_isDecentSpace_translationQuotient",
      "kind": "theorem",
-     "line": 759,
+     "line": 760,
      "private": false,
      "doc": "**Stacks 03ID.** The quotient of the affine line over a field of characteristic zero by\nthe integer translations is not a decent algebraic space: the point of the quotient\nrepresented by the generic point of the line has no monomorphic field-valued\nrepresentative.",
      "statement": "theorem not_isDecentSpace_translationQuotient (k : Type u) [Field k] [CharZero k]\n    (B : BigFppfSite.{u}) (hS : B.Contains (Spec (.of k)))\n    (hG : B.Contains (Spec (.of (RatFunc k))))\n    [HasSheafify (BigFppfOver.topology B (Spec (.of k)) hS) (Type u)] :\n    ¬ Space.IsDecentSpace B (Spec (.of k)) hS\n      (translationQuotient k B hS (contains_affineLine k B hS))",
@@ -27093,7 +27093,7 @@
     {
      "name": "AlgebraicGeometry.Space.valuativeCriterion_existence_iff_finiteSeparable",
      "kind": "theorem",
-     "line": 615,
+     "line": 617,
      "private": false,
      "doc": "Allowing arbitrary field extensions in the existence valuative criterion\nis equivalent to allowing only finite separable ones.",
      "statement": "public theorem valuativeCriterion_existence_iff_finiteSeparable\n    (B : BigFppfSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)\n    {X Y : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u}\n    (hX : IsAlgebraicSpace B S hS X)\n    (hY : IsAlgebraicSpace B S hS Y) (f : X ⟶ Y) :\n    ValuativeCriterion.Existence f ↔ ExistenceFiniteSeparable f",
@@ -28272,7 +28272,7 @@
     {
      "name": "sheafPushforwardCocontinuousCompIso",
      "kind": "def",
-     "line": 50,
+     "line": 62,
      "private": false,
      "doc": "**Stacks 03L5**, second half. The canonical natural isomorphism between the direct image\nfunctor of the morphism of topoi attached to `u ⋙ v` and the composition of the direct image\nfunctors attached to `u` and to `v`.",
      "statement": "noncomputable def sheafPushforwardCocontinuousCompIso (u : C ⥤ D) (v : D ⥤ E)\n    [u.IsCocontinuous J K] [v.IsCocontinuous K L] :\n    haveI : (u ⋙ v).IsCocontinuous J L := CategoryTheory.isCocontinuous_comp u v J K\n    (u ⋙ v).sheafPushforwardCocontinuous (Type u) J L ≅\n      u.sheafPushforwardCocontinuous (Type u) J K ⋙\n        v.sheafPushforwardCocontinuous (Type u) K L",
@@ -33261,7 +33261,7 @@
     {
      "name": "AlgebraicTopology.amitsurExtendedCochainComplex_acyclic_of_faithfullyFlat",
      "kind": "theorem",
-     "line": 1257,
+     "line": 1252,
      "private": false,
      "doc": "**Stacks Lemma 023M**, and **Stacks Lemma 03OA**.  The extended Amitsur cochain complex of a\nfaithfully flat algebra is exact for every module of coefficients.  Exactness of the extended\ncomplex `M → A ⊗[R] M → A ⊗[R] A ⊗[R] M → ⋯` says both that the unaugmented complex is exact in\npositive degrees and that its degree-zero cohomology is `M`, which is the form 03OA states.",
      "statement": "theorem amitsurExtendedCochainComplex_acyclic_of_faithfullyFlat\n    (R : Type u) (A : Type v) (M : Type w) [CommRing R] [CommRing A] [Algebra R A]\n    [AddCommGroup M] [Module R M] [Module.FaithfullyFlat R A] :\n    (amitsurExtendedCochainComplex R A M).Acyclic",
@@ -37476,7 +37476,7 @@
     {
      "name": "Stacks.EtaleCohomology.exists_algEquiv_pi_puncturedKummerAlgebra",
      "kind": "theorem",
-     "line": 391,
+     "line": 388,
      "private": false,
      "doc": "Every étale algebra over `ℂ⟦t⟧` is a finite product of trivial factors and\npunctured Kummer extensions of positive degree.",
      "statement": "theorem exists_algEquiv_pi_puncturedKummerAlgebra\n    (A : Type*) [CommRing A] [Algebra (PowerSeries ℂ) A]\n    [Algebra.Etale (PowerSeries ℂ) A] :\n    ∃ (ι κ : Type*) (_ : Finite ι) (_ : Finite κ) (n : κ → ℕ),\n      (∀ j, 0 < n j) ∧\n      Nonempty (A ≃ₐ[PowerSeries ℂ]\n        (ι → PowerSeries ℂ) × (∀ j, puncturedKummerAlgebra (n j)))",
@@ -37490,7 +37490,7 @@
     {
      "name": "Stacks.EtaleCohomology.etale_puncturedKummerAlgebra",
      "kind": "theorem",
-     "line": 437,
+     "line": 434,
      "private": false,
      "doc": "A punctured Kummer extension of positive degree is étale over `ℂ⟦t⟧`.",
      "statement": "theorem etale_puncturedKummerAlgebra (n : ℕ) (hn : 0 < n) :\n    Algebra.Etale (PowerSeries ℂ) (puncturedKummerAlgebra n)",
@@ -37504,7 +37504,7 @@
     {
      "name": "Stacks.EtaleCohomology.isUnit_parameter_puncturedKummerAlgebra",
      "kind": "theorem",
-     "line": 469,
+     "line": 466,
      "private": false,
      "doc": "The parameter is invertible on a punctured Kummer extension, so its spectrum\nmaps into `D(t)`.",
      "statement": "theorem isUnit_parameter_puncturedKummerAlgebra (n : ℕ) :\n    IsUnit (algebraMap (PowerSeries ℂ) (puncturedKummerAlgebra n) PowerSeries.X)",
@@ -37518,7 +37518,7 @@
     {
      "name": "Stacks.EtaleCohomology.etaleCover_has_section",
      "kind": "theorem",
-     "line": 488,
+     "line": 485,
      "private": false,
      "doc": "An étale covering of `Spec ℂ⟦t⟧` has a member whose structure morphism\nadmits a section, so the identity cover refines it.",
      "statement": "theorem etaleCover_has_section\n    (𝒰 : (Spec (.of (PowerSeries ℂ))).Cover Scheme.etalePrecoverage) :\n    ∃ i : 𝒰.I₀, ∃ s : Spec (.of (PowerSeries ℂ)) ⟶ 𝒰.X i,\n      s ≫ 𝒰.f i = 𝟙 (Spec (.of (PowerSeries ℂ)))",
@@ -37653,7 +37653,7 @@
     {
      "name": "IsLocalRing.IsHenselization.map_maximalIdeal",
      "file": "StacksFrontier/AlgebraicGeometry/EtaleCohomology/HenselianRings/HenselizationTower.lean",
-     "line": 282,
+     "line": 278,
      "tier": "StacksFrontier",
      "comment": "part (3): maximal ideals",
      "ega": [],
@@ -37953,7 +37953,7 @@
     {
      "name": "AlgebraicGeometry.etaleEquivalenceContinuousGSet",
      "kind": "theorem",
-     "line": 1378,
+     "line": 1380,
      "private": false,
      "doc": "If `L` is a separable closure of `K`, schemes étale over `K` are\nequivalent to discrete continuous `Gal(L/K)`-sets. The underlying set of the\nimage of `X` is naturally the set of morphisms `Spec L ⟶ X` over `Spec K`,\nand the action of `σ` is precomposition by `Spec.map σ`.",
      "statement": "public theorem etaleEquivalenceContinuousGSet\n    (K L : Type u) [Field K] [Field L] [Algebra K L] [IsSepClosure K L] :\n    ∃ E : (Spec (.of K)).Etale ≌ ContinuousGSet.{u, u} Gal(L/K),\n      ∃ e : ∀ X,\n        (E.functor.obj X).obj.obj.V ≃\n          (separableClosureGeometricPoint K L ⟶\n            (Scheme.Etale.forget (Spec (.of K))).obj X),\n        (∀ {X Y} (f : X ⟶ Y) (x),\n          e Y ((E.functor.map f).hom x) =\n            e X x ≫ (Scheme.Etale.forget (Spec (.of K))).map f) ∧\n        (∀ X (σ : Gal(L/K)) (x),\n          (e X (ConcreteCategory.hom ((E.functor.obj X).obj.obj.ρ σ).asHom x)).left =\n            Spec.map (CommRingCat.ofHom σ.toAlgHom.toRingHom) ≫ (e X x).left)",
@@ -44469,7 +44469,7 @@
     {
      "name": "Stacks.InverseSystem.perfectTower_padicTrace_eq_alternating_trace_limitCohomology",
      "kind": "theorem",
-     "line": 474,
+     "line": 475,
      "private": false,
      "doc": "**Stacks 03V4.** Let `ℓ` be a prime.  Suppose we have `Kₙ ∈ D_perf(ℤ/ℓⁿ⁺¹ℤ)`,\n`πₙ : Kₙ → Kₙ` and isomorphisms `φₙ : Kₙ₊₁ ⊗ᴸ_{ℤ/ℓⁿ⁺²ℤ} ℤ/ℓⁿ⁺¹ℤ → Kₙ` compatible with `πₙ₊₁`\nand `πₙ` — that is, a `PerfectTower ℓ`.  Then\n\n1. the elements `tₙ = Tr(πₙ | Kₙ) ∈ ℤ/ℓⁿ⁺¹ℤ` form an element `t_∞ = {tₙ}` of `ℤ_[ℓ]`, namely\n   there is exactly one `t_∞ ∈ ℤ_[ℓ]` reducing to `tₙ` modulo `ℓⁿ⁺¹` for every `n`;\n2. the `ℤ_[ℓ]`-module `Hⁱ_∞ = limₙ Hⁱ(Kₙ)` is finite and is nonzero for finitely many `i`\n   only; and\n3. the operators `Hⁱ(πₙ) : Hⁱ(Kₙ) → Hⁱ(Kₙ)` are compatible with the transitions of the\n   inverse system, hence define a unique `πⁱ_∞ : Hⁱ_∞ → Hⁱ_∞` lying over them, and every such\n   family satisfies `∑ᵢ (-1)ⁱ Tr(πⁱ_∞ | Hⁱ_∞ ⊗_{ℤ_[ℓ]} ℚ_[ℓ]) = t_∞`.\n\nLevels are indexed so that level `n` carries coefficients in `ℤ/ℓⁿ⁺¹ℤ`, avoiding the zero\nring; `(-1)ⁱ` for `i : ℤ` is written as `if Even i then 1 else -1`.",
      "statement": "public theorem perfectTower_padicTrace_eq_alternating_trace_limitCohomology\n    {ℓ : ℕ} [Fact ℓ.Prime] (T : PerfectTower.{v} ℓ) :\n    -- (1) the traces `tₙ` form an element `t_∞` of `ℤ_[ℓ]`\n    (∃! t : ℤ_[ℓ], ∀ n : ℕ, PadicInt.toZModPow (n + 1) t = traceAtLevel T n) ∧\n    -- (2) each `Hⁱ_∞` is a finite `ℤ_[ℓ]`-module, and only finitely many are nonzero\n    (∀ i : ℤ, Module.Finite ℤ_[ℓ] (limitCohomology T i)) ∧\n    {i : ℤ | Nontrivial (limitCohomology T i)}.Finite ∧\n    -- (3) the `Hⁱ(πₙ)` are compatible with the transitions of the inverse system\n    (∀ (i : ℤ) (n : ℕ), levelCohomologyEndoHom T i (n + 1) ≫ levelCohomologyTransition T i n =\n        levelCohomologyTransition T i n ≫\n          (ModuleCat.restrictScalars.{v} (levelCast ℓ n)).map (levelCohomologyEndoHom T i n)) ∧\n    -- (3) and so define a unique family `πⁱ_∞` of endomorphisms of the `Hⁱ_∞`\n    (∃! π : ∀ i : ℤ, limitCohomology T i →ₗ[ℤ_[ℓ]] limitCohomology T i,\n        ∀ (i : ℤ) (n : ℕ) (a : limitCohomology T i),\n          limitCohomologyProjection T i n (π i a) =\n            levelCohomologyEndoₗ T i n (limitCohomologyProjection T i n a)) ∧\n    -- (3) which satisfies `∑ᵢ (-1)ⁱ Tr(πⁱ_∞ | Hⁱ_∞ ⊗ ℚ_[ℓ]) = t_∞`\n    (∀ t : ℤ_[ℓ], (∀ n : ℕ, PadicInt.toZModPow (n + 1) t = traceAtLevel T n) →\n      ∀ π : ∀ i : ℤ, limitCohomology T i →ₗ[ℤ_[ℓ]] limitCohomology T i,\n        (∀ (i : ℤ) (n : ℕ) (a : limitCohomology T i),\n            limitCohomologyProjection T i n (π i a) =\n              levelCohomologyEndoₗ T i n (limitCohomologyProjection T i n a)) →\n          ∑ᶠ i : ℤ, (if Even i then (1 : ℚ_[ℓ]) else -1) *\n              LinearMap.trace ℚ_[ℓ] (ℚ_[ℓ] ⊗[ℤ_[ℓ]] limitCohomology T i)\n                (LinearMap.baseChange ℚ_[ℓ] (π i)) =\n            (t : ℚ_[ℓ]))",
@@ -46161,7 +46161,7 @@
     {
      "name": "CategoryTheory.Functor.isFiberedInGroupoids_stronglyCartesianOver",
      "kind": "theorem",
-     "line": 422,
+     "line": 423,
      "private": false,
      "doc": "**The category fibred in groupoids associated to a fibred category** (Stacks 03WQ). Let\n`p : 𝒮 ⥤ 𝒞` be a fibred category, and let `𝒮'` be the subcategory of `𝒮` with the same objects\nwhose morphisms are the strongly cartesian morphisms of `𝒮`, a subcategory because identities are\nstrongly cartesian and strongly cartesian morphisms compose\n(`stronglyCartesianOver_isMultiplicative`). Then the restriction `p' : 𝒮' ⥤ 𝒞` of `p` to `𝒮'` is\nfibred in groupoids.",
      "statement": "theorem isFiberedInGroupoids_stronglyCartesianOver (p : 𝒮 ⥤ 𝒞) [p.IsFibered] :\n    haveI : (stronglyCartesianOver p).IsMultiplicative :=\n      stronglyCartesianOver_isMultiplicative p\n    (wideSubcategoryInclusion (stronglyCartesianOver p) ⋙ p).IsFiberedInGroupoids",
@@ -48068,7 +48068,7 @@
     {
      "name": "CategoryTheory.Functor.IsStack.isStackInGroupoids_stronglyCartesianOver",
      "kind": "theorem",
-     "line": 438,
+     "line": 439,
      "private": false,
      "doc": "**The category fibred in groupoids associated to a stack is a stack in groupoids.** Let\n`(𝒞, J)` be a site and let `p : 𝒮 ⥤ 𝒞` be a stack (Stacks 026F). Let `p' : 𝒮' ⥤ 𝒞` be the category\nfibred in groupoids associated to `𝒮` constructed in Stacks 03WQ: the objects of `𝒮'` are those\nof `𝒮`, its morphisms are the strongly cartesian morphisms of `𝒮`, and `p'` is the restriction\nof `p`. Then\n`p'` is a stack in groupoids (Stacks 02ZI): it is fibred in groupoids, its presheaves `Isom(x, y)`\nare sheaves, and every descent datum relative to a covering family of `J` is effective.",
      "statement": "public theorem IsStack.isStackInGroupoids_stronglyCartesianOver\n    {p : 𝒮 ⥤ 𝒞} {J : GrothendieckTopology 𝒞} (hp : p.IsStack J) :\n    haveI : p.IsFibered := hp.isFibered\n    haveI : (stronglyCartesianOver p).IsMultiplicative :=\n      stronglyCartesianOver_isMultiplicative p\n    IsStackInGroupoids.{w} (wideSubcategoryInclusion (stronglyCartesianOver p) ⋙ p) J",
@@ -48500,7 +48500,7 @@
     {
      "name": "Stacks.Cohomology.CompositeRightDerived.statement2_derived",
      "kind": "theorem",
-     "line": 513,
+     "line": 512,
      "private": false,
      "doc": "**Statement 2 (cohomology over an object), derived-category level.**\nFor every object `U` of `C` there is a canonical isomorphism in `D^+(\\mathbf Z)`\n`R\\Gamma(U, g^{-1}\\mathcal F) \\cong R\\Gamma(u(U), \\mathcal F)`, functorially (i.e.\nas a natural isomorphism of functors `Sheaf K Ab ⥤ D^+(\\mathbf Z)`).  Witnessed\ncanonically by `derivedObjectIso`.",
      "statement": "theorem statement2_derived (U : C) :\n    Nonempty (gInvAb J K F ⋙ RGamma J U ≅ RGamma K (F.obj U))",
@@ -48514,7 +48514,7 @@
     {
      "name": "Stacks.Cohomology.CompositeRightDerived.statement2_cohomology",
      "kind": "theorem",
-     "line": 523,
+     "line": 522,
      "private": false,
      "doc": "**Statement 2 (cohomology over an object), cohomology-group level.**\nFor every object `U` of `C` and every `p`, a natural isomorphism of functors\n`Sheaf K Ab ⥤ Ab`, `H^p(U, g^{-1} -) \\cong H^p(u(U), -)`.  Witnessed canonically by\n`cohomologyObjectIso`.",
      "statement": "theorem statement2_cohomology (U : C) (p : ℕ) :\n    Nonempty (gInvAb J K F ⋙ cohomology J U p ≅ cohomology K (F.obj U) p)",
@@ -48528,7 +48528,7 @@
     {
      "name": "Stacks.Cohomology.CompositeRightDerived.statement1_derived",
      "kind": "theorem",
-     "line": 534,
+     "line": 533,
      "private": false,
      "doc": "**Statement 1 (cohomology over the whole site), derived-category level.**\nFor terminal objects `e_C` of `C` and `e_D` of `D` with `u(e_C) = e_D`\n(hypothesis (e)), a canonical isomorphism in `D^+(\\mathbf Z)`\n`R\\Gamma(C, g^{-1}\\mathcal F) \\cong R\\Gamma(D, \\mathcal F)`, functorially.\nWitnessed canonically by `derivedSiteIso`.",
      "statement": "theorem statement1_derived (eC : C) (eD : D) (heC : IsTerminal eC)\n    (heD : IsTerminal eD) (hu : F.obj eC = eD) :\n    Nonempty (gInvAb J K F ⋙ RGammaSite J ≅ RGammaSite K)",
@@ -48542,7 +48542,7 @@
     {
      "name": "Stacks.Cohomology.CompositeRightDerived.statement1_cohomology",
      "kind": "theorem",
-     "line": 546,
+     "line": 545,
      "private": false,
      "doc": "**Statement 1 (cohomology over the whole site), cohomology-group level.**\nFor terminal objects `e_C` of `C` and `e_D` of `D` with `u(e_C) = e_D`\n(hypothesis (e)) and every `p`, a natural isomorphism of functors\n`Sheaf K Ab ⥤ Ab`, `H^p(C, g^{-1} -) \\cong H^p(D, -)`.  Witnessed canonically by\n`cohomologySiteIso`.",
      "statement": "theorem statement1_cohomology (eC : C) (eD : D) (heC : IsTerminal eC)\n    (heD : IsTerminal eD) (hu : F.obj eC = eD) (p : ℕ) :\n    Nonempty (gInvAb J K F ⋙ siteCohomology J p ≅ siteCohomology K p)",

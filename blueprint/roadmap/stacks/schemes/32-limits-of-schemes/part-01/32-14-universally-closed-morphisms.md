@@ -8,13 +8,13 @@ proof: formalized
 
 # 32.14 Universally closed morphisms
 
-Section 32.14 of the Stacks Project, [Tag 05JW](https://stacks.math.columbia.edu/tag/05JW). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 32.14 of the Stacks Project, [Tag 05JW](https://stacks.math.columbia.edu/tag/05JW). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 05BD, a lemma
 
 [Tag 05BD](https://stacks.math.columbia.edu/tag/05BD) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_affine_locallyFinitePresentation_separation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FibreSeparation/Basic.lean, line 64](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FibreSeparation/Basic.lean#L64).
+**`AlgebraicGeometry.exists_affine_locallyFinitePresentation_separation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FibreSeparation/Basic.lean, line 64](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/FibreSeparation/Basic.lean#L64).
 
 > **Stacks Project, Tag 05BD.** A closed subscheme of a base change `X ×_S T` avoiding the
 > fibre of `X ×_S T ⟶ T` over a point `t`, for `f : X ⟶ S` quasi-compact, can be separated from
@@ -47,7 +47,7 @@ theorem exists_affine_locallyFinitePresentation_separation
 
 [Tag 05JX](https://stacks.math.columbia.edu/tag/05JX) in the Stacks Project.
 
-**`AlgebraicGeometry.universallyClosed_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/UniversallyClosedTest.lean, line 62](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Limits/UniversallyClosedTest.lean#L62).
+**`AlgebraicGeometry.universallyClosed_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/UniversallyClosedTest.lean, line 62](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Limits/UniversallyClosedTest.lean#L62).
 
 > **Stacks 05JX.** A quasi-compact morphism is universally closed precisely when all of its
 > locally finitely presented base changes are closed, or equivalently when its
@@ -67,7 +67,7 @@ theorem universallyClosed_tfae {X S : Scheme.{u}} (f : X ⟶ S)
 
 [Tag 0205](https://stacks.math.columbia.edu/tag/0205) in the Stacks Project.
 
-**`AlgebraicGeometry.isProper_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/ProperTest.lean, line 42](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Limits/ProperTest.lean#L42).
+**`AlgebraicGeometry.isProper_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/ProperTest.lean, line 42](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Limits/ProperTest.lean#L42).
 
 > A separated morphism of finite type is proper precisely when all of its base changes along
 > morphisms locally of finite type are closed, or equivalently when its base changes to all
@@ -91,7 +91,7 @@ theorem isProper_tfae {X S : Scheme.{u}} (f : X ⟶ S)
 
 [Tag 05LZ](https://stacks.math.columbia.edu/tag/05LZ) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_surjective_isClosedImmersion_projectiveSpace_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/ProperCheckSquare.lean, line 139](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Limits/ProperCheckSquare.lean#L139).
+**`AlgebraicGeometry.exists_surjective_isClosedImmersion_projectiveSpace_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/ProperCheckSquare.lean, line 139](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Limits/ProperCheckSquare.lean#L139).
 
 > **The square of [Stacks, Tag 05LZ].** Let `f : X ⟶ S` be proper and admit a Chow
 > modification. Then there are an `n`, a scheme `X'`, a proper **surjective** morphism
@@ -120,7 +120,7 @@ theorem exists_surjective_isClosedImmersion_projectiveSpace_of_isProper (f : X �
         π ≫ f = i ≫ (ProjectiveSpace n S ↘ S)
 ```
 
-**`AlgebraicGeometry.exists_projectiveSpace_square_isProper_iff_isClosedImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/ProperCheckSquareChow.lean, line 50](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Limits/ProperCheckSquareChow.lean#L50).
+**`AlgebraicGeometry.exists_projectiveSpace_square_isProper_iff_isClosedImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/ProperCheckSquareChow.lean, line 50](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Limits/ProperCheckSquareChow.lean#L50).
 
 > Let `S` be quasi-compact and quasi-separated and let `f : X ⟶ S` be separated and of finite
 > type. Then there are an `n`, a scheme `X'`, a proper surjective morphism `π : X' ⟶ X` and an
@@ -138,7 +138,7 @@ theorem exists_projectiveSpace_square_isProper_iff_isClosedImmersion {X S : Sche
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.HasChowModification`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Limits/ChowLemma.lean#L96), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/ChowFiniteType/Basic.lean, line 92](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ChowFiniteType/Basic.lean#L92) (StacksFrontier): “the displayed diagram, as the predicate HasChowModification”.
+- [`AlgebraicGeometry.HasChowModification`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Limits/ChowLemma.lean#L96), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/ChowFiniteType/Basic.lean, line 92](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ChowFiniteType/Basic.lean#L92) (StacksFrontier): “the displayed diagram, as the predicate HasChowModification”.
 
 ## Depends on
 
@@ -147,4 +147,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 32.14, Tag 05JW](https://stacks.math.columbia.edu/tag/05JW)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

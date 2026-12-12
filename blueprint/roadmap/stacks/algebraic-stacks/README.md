@@ -2,7 +2,7 @@
 
 The 14 chapters of the Stacks Project's part *Algebraic Stacks* with a tag that a declaration carries, a page each, numbered as the Stacks Project numbers them.
 
-The docstrings and Lean statements are quoted from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb), under its Apache-2.0 license.
+The docstrings and Lean statements are quoted from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e), under its Apache-2.0 license.
 
 - [94 Algebraic Stacks](94-algebraic-stacks/README.md)
 - [95 Examples of Stacks](95-examples-of-stacks/README.md)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 63.15 Applications
 
-Section 63.15 of the Stacks Project, [Tag 0GLG](https://stacks.math.columbia.edu/tag/0GLG). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 63.15 of the Stacks Project, [Tag 0GLG](https://stacks.math.columbia.edu/tag/0GLG). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0GLH, a lemma
 
 [Tag 0GLH](https://stacks.math.columbia.edu/tag/0GLH) in the Stacks Project.
 
-**`Stacks.EtaleCohomology.module_finite_compactlySupportedCohomologyGroup_of_isConstructible`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedLowerShriek/CompactSupportFinitenessAlgClosed.lean, line 54](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedLowerShriek/CompactSupportFinitenessAlgClosed.lean#L54). The attribute's comment: “both cases: K in D+\_\{tors,c}(X, Λ), and K in D\_c(X, Λ) when Λ is torsion (m = 0 in Λ for some m > 0; H^i\_c on D(X, Λ) is compactlySupportedCohomologyGroupUnbounded); H^i\_c through any compactification j of X over k”. References: SGA 4 XVII (5.3.8), “special case”.
+**`Stacks.EtaleCohomology.module_finite_compactlySupportedCohomologyGroup_of_isConstructible`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedLowerShriek/CompactSupportFinitenessAlgClosed.lean, line 54](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/DerivedLowerShriek/CompactSupportFinitenessAlgClosed.lean#L54). The attribute's comment: “both cases: K in D+\_\{tors,c}(X, Λ), and K in D\_c(X, Λ) when Λ is torsion (m = 0 in Λ for some m > 0; H^i\_c on D(X, Λ) is compactlySupportedCohomologyGroupUnbounded); H^i\_c through any compactification j of X over k”. References: SGA 4 XVII (5.3.8), “special case”.
 
 > Let `k` be an algebraically closed field, `X` a separated scheme of finite type over `k` (a
 > scheme of a big étale site `B`, with structure morphism `f`), `j` a compactification of `X` over
@@ -46,7 +46,7 @@ theorem module_finite_compactlySupportedCohomologyGroup_of_isConstructible
 
 [Tag 0GLI](https://stacks.math.columbia.edu/tag/0GLI) in the Stacks Project.
 
-**`Stacks.EtaleCohomology.isFiniteTypeLocallyConstantModuleSheaf_rightDerived_of_smooth_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/SmoothProperHigherDirectImageLocallyConstant.lean, line 332](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/SmoothProperHigherDirectImageLocallyConstant.lean#L332). References: SGA 1 XIII (2.9), “special case”; SGA 4 XVI (2.1), “special case”; SGA 4 XVI (2.2), “Abelian torsion case”; SGA 7 I (0.1.5), “special case”.
+**`Stacks.EtaleCohomology.isFiniteTypeLocallyConstantModuleSheaf_rightDerived_of_smooth_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/SmoothProperHigherDirectImageLocallyConstant.lean, line 332](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/SmoothProperHigherDirectImageLocallyConstant.lean#L332). References: SGA 1 XIII (2.9), “special case”; SGA 4 XVI (2.1), “special case”; SGA 4 XVI (2.2), “Abelian torsion case”; SGA 7 I (0.1.5), “special case”.
 
 > Let `f : X ⟶ S` be a smooth proper morphism of schemes, let `Λ` be a Noetherian ring and let
 > `F` be a finite type, locally constant sheaf of `Λ`-modules on
@@ -79,4 +79,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 63.15, Tag 0GLG](https://stacks.math.columbia.edu/tag/0GLG)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

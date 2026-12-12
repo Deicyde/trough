@@ -8,13 +8,13 @@ proof: formalized
 
 # 109.19 The relative dualizing sheaf
 
-Section 109.19 of the Stacks Project, [Tag 0E6N](https://stacks.math.columbia.edu/tag/0E6N). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 109.19 of the Stacks Project, [Tag 0E6N](https://stacks.math.columbia.edu/tag/0E6N). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0E6P, a lemma
 
 [Tag 0E6P](https://stacks.math.columbia.edu/tag/0E6P) in the Stacks Project.
 
-**`AlgebraicGeometry.CurveFamily.exists_iso_shift_relativeDualizingComplex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean, line 160](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean#L160).
+**`AlgebraicGeometry.CurveFamily.exists_iso_shift_relativeDualizingComplex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean, line 160](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean#L160).
 
 > Let `f : X ⟶ S` be a family of curves with Cohen–Macaulay fibres equidimensional of
 > dimension one (Stacks 0E1F: `f` is Cohen–Macaulay in the sense of Stacks 0E0V and has relative
@@ -55,7 +55,7 @@ theorem CurveFamily.exists_iso_shift_relativeDualizingComplex (X : CurveFamily B
 
 [Tag 0E6Q](https://stacks.math.columbia.edu/tag/0E6Q) in the Stacks Project.
 
-**`AlgebraicGeometry.CurveFamily.relativeDualizingSheaf`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean, line 136](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean#L136).
+**`AlgebraicGeometry.CurveFamily.relativeDualizingSheaf`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean, line 136](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean#L136).
 
 > Let `f : X ⟶ S` be a family of curves and `(ω^•_{X/S}, τ)` its relative dualizing complex
 > (Stacks 0E5X). The *relative dualizing sheaf* of `f` is the `𝒪_X`-module
@@ -74,7 +74,7 @@ def CurveFamily.relativeDualizingSheaf (X : CurveFamily B hZ)
 
 [Tag 0E6R](https://stacks.math.columbia.edu/tag/0E6R) in the Stacks Project.
 
-**`AlgebraicGeometry.CurveFamily.isInvertibleModule_relativeDualizingSheaf_and_baseChangeIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheafBaseChange.lean, line 238](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheafBaseChange.lean#L238).
+**`AlgebraicGeometry.CurveFamily.isInvertibleModule_relativeDualizingSheaf_and_baseChangeIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheafBaseChange.lean, line 238](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheafBaseChange.lean#L238).
 
 > Let `f : X ⟶ S` be a family of curves with Gorenstein fibres equidimensional of dimension
 > one (`Curves^{Gorenstein, 1}` of Stacks 0E6M), and `(ω^•_{X/S}, τ)` a relative dualizing complex
@@ -122,4 +122,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 109.19, Tag 0E6N](https://stacks.math.columbia.edu/tag/0E6N)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

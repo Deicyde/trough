@@ -8,13 +8,13 @@ proof: formalized
 
 # 59.74 Constructible sheaves on Noetherian schemes
 
-Section 59.74 of the Stacks Project, [Tag 03RY](https://stacks.math.columbia.edu/tag/03RY). 5 tags here are carried by 26 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 59.74 of the Stacks Project, [Tag 03RY](https://stacks.math.columbia.edu/tag/03RY). 5 tags here are carried by 26 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 09BH, a proposition
 
 [Tag 09BH](https://stacks.math.columbia.edu/tag/09BH) in the Stacks Project.
 
-**`AlgebraicGeometry.isConstructibleSetSheaf_of_mono_of_epi_and_isSerreClass_abelian_and_module`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SerreSubcategory.lean, line 84](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SerreSubcategory.lean#L84).
+**`AlgebraicGeometry.isConstructibleSetSheaf_of_mono_of_epi_and_isSerreClass_abelian_and_module`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SerreSubcategory.lean, line 84](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SerreSubcategory.lean#L84).
 
 > **Stacks 09BH.** Let `X` be a Noetherian scheme and let `Λ` be a Noetherian ring.
 >
@@ -47,7 +47,7 @@ public theorem isConstructibleSetSheaf_of_mono_of_epi_and_isSerreClass_abelian_a
           IsConstructibleModuleSheaf B X Λ F)
 ```
 
-**`AlgebraicGeometry.isConstructibleModuleSheaf_of_mono'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean, line 237](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean#L237). The attribute's comment: “part (3), subsheaf, for a Noetherian coefficient ring in any universe”.
+**`AlgebraicGeometry.isConstructibleModuleSheaf_of_mono'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean, line 237](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean#L237). The attribute's comment: “part (3), subsheaf, for a Noetherian coefficient ring in any universe”.
 
 > **Stacks 09BH, part (3), subsheaves, for a coefficient ring in any universe.** A subsheaf of
 > a constructible sheaf of `R`-modules on the small étale site of a Noetherian scheme is
@@ -65,7 +65,7 @@ public theorem isConstructibleModuleSheaf_of_mono' [IsNoetherian X.obj] [IsNoeth
     IsConstructibleModuleSheaf B X R G
 ```
 
-**`AlgebraicGeometry.isConstructibleModuleSheaf_of_epi'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean, line 251](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean#L251). The attribute's comment: “part (3), quotient sheaf, for a Noetherian coefficient ring in any universe”.
+**`AlgebraicGeometry.isConstructibleModuleSheaf_of_epi'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean, line 251](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean#L251). The attribute's comment: “part (3), quotient sheaf, for a Noetherian coefficient ring in any universe”.
 
 > **Stacks 09BH, part (3), quotient sheaves, for a coefficient ring in any universe.** A
 > quotient of a constructible sheaf of `R`-modules on the small étale site of a Noetherian scheme
@@ -79,7 +79,7 @@ public theorem isConstructibleModuleSheaf_of_epi' [IsNoetherian X.obj] [IsNoethe
     IsConstructibleModuleSheaf B X R Q
 ```
 
-**`AlgebraicGeometry.isConstructibleAbelianSheaf_of_mono`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean, line 168](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean#L168). The attribute's comment: “part (2), subsheaf, with Stacks 00YT as hunderlying, Stacks 03S8 as hrep and the surjection half of Stacks 09Y9 as hcover”.
+**`AlgebraicGeometry.isConstructibleAbelianSheaf_of_mono`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean, line 168](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean#L168). The attribute's comment: “part (2), subsheaf, with Stacks 00YT as hunderlying, Stacks 03S8 as hrep and the surjection half of Stacks 09Y9 as hcover”.
 
 > A subsheaf of a constructible sheaf of abelian groups on the small étale site of a Noetherian
 > scheme is constructible. It assumes `hunderlying : SmallEtaleUnderlyingSetCommutes B X`,
@@ -95,7 +95,7 @@ public theorem isConstructibleAbelianSheaf_of_mono [IsNoetherian X.obj]
     IsConstructibleAbelianSheaf B X G
 ```
 
-**`AlgebraicGeometry.isConstructibleAbelianSheaf_of_epi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean, line 217](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean#L217). The attribute's comment: “part (2), quotient sheaf, with Stacks 00YT as hunderlying, Stacks 03S8 as hrep and the surjection half of Stacks 09Y9 as hcover”.
+**`AlgebraicGeometry.isConstructibleAbelianSheaf_of_epi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean, line 217](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean#L217). The attribute's comment: “part (2), quotient sheaf, with Stacks 00YT as hunderlying, Stacks 03S8 as hrep and the surjection half of Stacks 09Y9 as hcover”.
 
 > A quotient of a constructible sheaf of abelian groups on the small étale site of a Noetherian
 > scheme is constructible. It assumes `hunderlying : SmallEtaleUnderlyingSetCommutes B X`,
@@ -111,7 +111,7 @@ public theorem isConstructibleAbelianSheaf_of_epi [IsNoetherian X.obj]
     IsConstructibleAbelianSheaf B X Q
 ```
 
-**`AlgebraicGeometry.isSerreClass_isConstructibleAbelianSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean, line 235](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean#L235). The attribute's comment: “part (2), the strong Serre property, with Stacks 00YT as hunderlying, Stacks 03S8 as hrep and the surjection half of Stacks 09Y9 as hcover”.
+**`AlgebraicGeometry.isSerreClass_isConstructibleAbelianSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean, line 235](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreAbelian.lean#L235). The attribute's comment: “part (2), the strong Serre property, with Stacks 00YT as hunderlying, Stacks 03S8 as hrep and the surjection half of Stacks 09Y9 as hcover”.
 
 > The constructible sheaves of abelian groups on the small étale site of a Noetherian scheme form
 > a *strong* Serre subcategory of all abelian sheaves on that site: they contain zero and are closed
@@ -129,7 +129,7 @@ public theorem isSerreClass_isConstructibleAbelianSheaf [IsNoetherian X.obj]
         AddCommGrpCat.{u + 1})).IsSerreClass
 ```
 
-**`AlgebraicGeometry.isConstructibleModuleSheaf_of_mono`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean, line 167](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean#L167). The attribute's comment: “part (3), subsheaf; Stacks 095E, Stacks 09YR, Stacks 03RZ (3) and the geometric step of the source's proof are all discharged from the library”.
+**`AlgebraicGeometry.isConstructibleModuleSheaf_of_mono`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean, line 167](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean#L167). The attribute's comment: “part (3), subsheaf; Stacks 095E, Stacks 09YR, Stacks 03RZ (3) and the geometric step of the source's proof are all discharged from the library”.
 
 > **Stacks 09BH, part (3), subsheaves.** A subsheaf of a constructible sheaf of `Λ`-modules on
 > the small étale site of a Noetherian scheme is constructible.
@@ -148,7 +148,7 @@ public theorem isConstructibleModuleSheaf_of_mono [IsNoetherian X.obj]
     IsConstructibleModuleSheaf B X Λ G
 ```
 
-**`AlgebraicGeometry.isConstructibleModuleSheaf_of_epi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean, line 209](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean#L209). The attribute's comment: “part (3), quotient sheaf; Stacks 095E, Stacks 09YR, Stacks 03RZ (3) and the geometric step of the source's proof are all discharged from the library”.
+**`AlgebraicGeometry.isConstructibleModuleSheaf_of_epi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean, line 209](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean#L209). The attribute's comment: “part (3), quotient sheaf; Stacks 095E, Stacks 09YR, Stacks 03RZ (3) and the geometric step of the source's proof are all discharged from the library”.
 
 > **Stacks 09BH, part (3), quotient sheaves.** A quotient of a constructible sheaf of
 > `Λ`-modules on the small étale site of a Noetherian scheme is constructible.
@@ -164,7 +164,7 @@ public theorem isConstructibleModuleSheaf_of_epi [IsNoetherian X.obj]
     IsConstructibleModuleSheaf B X Λ Q
 ```
 
-**`AlgebraicGeometry.isSerreClass_isConstructibleModuleSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean, line 246](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean#L246). The attribute's comment: “part (3), the strong Serre property; Stacks 095E, Stacks 09YR, Stacks 03RZ (3) and the geometric step of the source's proof are all discharged from the library”.
+**`AlgebraicGeometry.isSerreClass_isConstructibleModuleSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean, line 246](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreModules.lean#L246). The attribute's comment: “part (3), the strong Serre property; Stacks 095E, Stacks 09YR, Stacks 03RZ (3) and the geometric step of the source's proof are all discharged from the library”.
 
 > **Stacks 09BH, part (3).** The constructible sheaves of `Λ`-modules on the small étale site
 > of a Noetherian scheme form a *strong* Serre subcategory of all sheaves of `Λ`-modules on that
@@ -184,7 +184,7 @@ public theorem isSerreClass_isConstructibleModuleSheaf [IsNoetherian X.obj] :
         IsConstructibleModuleSheaf B X Λ F)
 ```
 
-**`AlgebraicGeometry.isConstructibleSetSheaf_of_mono`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreSets.lean, line 608](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreSets.lean#L608). The attribute's comment: “part (1), subsheaf, with Stacks 03S8 as hrep and the surjection half of Stacks 09Y9 as hcover”.
+**`AlgebraicGeometry.isConstructibleSetSheaf_of_mono`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreSets.lean, line 608](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreSets.lean#L608). The attribute's comment: “part (1), subsheaf, with Stacks 03S8 as hrep and the surjection half of Stacks 09Y9 as hcover”.
 
 > **Stacks 09BH, part (1), subsheaves.** A subsheaf of a constructible sheaf of sets on the
 > small étale site of a Noetherian scheme is constructible.
@@ -204,7 +204,7 @@ public theorem isConstructibleSetSheaf_of_mono (B : BigEtaleSite.{u})
     IsConstructibleSetSheaf B X G
 ```
 
-**`AlgebraicGeometry.isConstructibleSetSheaf_of_epi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreSets.lean, line 641](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreSets.lean#L641). The attribute's comment: “part (1), quotient sheaf, with Stacks 03S8 as hrep and the surjection half of Stacks 09Y9 as hcover”.
+**`AlgebraicGeometry.isConstructibleSetSheaf_of_epi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreSets.lean, line 641](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/StrongSerreSets.lean#L641). The attribute's comment: “part (1), quotient sheaf, with Stacks 03S8 as hrep and the surjection half of Stacks 09Y9 as hcover”.
 
 > **Stacks 09BH, part (1), quotient sheaves.** A quotient sheaf of a constructible sheaf of sets
 > on the small étale site of a Noetherian scheme is constructible.
@@ -223,7 +223,7 @@ public theorem isConstructibleSetSheaf_of_epi (B : BigEtaleSite.{u})
     IsConstructibleSetSheaf B X Q
 ```
 
-**`Stacks.EtaleCohomology.FiniteLevelSheaf.isConstructible_of_mono`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean, line 63](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean#L63). The attribute's comment: “part (3), subsheaf, at the coefficients Z/l^\{n+1}Z of a finite level of an l-adic sheaf”.
+**`Stacks.EtaleCohomology.FiniteLevelSheaf.isConstructible_of_mono`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean, line 63](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean#L63). The attribute's comment: “part (3), subsheaf, at the coefficients Z/l^\{n+1}Z of a finite level of an l-adic sheaf”.
 
 > A subsheaf of a constructible finite-level sheaf is constructible.
 
@@ -234,7 +234,7 @@ public theorem isConstructible_of_mono (n : ℕ)
     IsConstructibleModuleSheaf B X (ZMod (ℓ ^ (n + 1))) G
 ```
 
-**`Stacks.EtaleCohomology.FiniteLevelSheaf.isConstructible_of_epi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean, line 74](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean#L74). The attribute's comment: “part (3), quotient sheaf, at the coefficients Z/l^\{n+1}Z of a finite level of an l-adic sheaf”.
+**`Stacks.EtaleCohomology.FiniteLevelSheaf.isConstructible_of_epi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean, line 74](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean#L74). The attribute's comment: “part (3), quotient sheaf, at the coefficients Z/l^\{n+1}Z of a finite level of an l-adic sheaf”.
 
 > A quotient of a constructible finite-level sheaf is constructible.
 
@@ -245,7 +245,7 @@ public theorem isConstructible_of_epi (n : ℕ)
     IsConstructibleModuleSheaf B X (ZMod (ℓ ^ (n + 1))) Q
 ```
 
-**`Stacks.EtaleCohomology.LAdicSheaf.isConstructible_stableKernelLevel`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/StableKernel.lean, line 225](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/StableKernel.lean#L225). The attribute's comment: “part (3), subsheaf, applied to the intersection of the images of the levelwise kernels inside a levelwise kernel”.
+**`Stacks.EtaleCohomology.LAdicSheaf.isConstructible_stableKernelLevel`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/StableKernel.lean, line 225](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/StableKernel.lean#L225). The attribute's comment: “part (3), subsheaf, applied to the intersection of the images of the levelwise kernels inside a levelwise kernel”.
 
 > Each level of the kernel of a morphism of ℓ-adic sheaves is a constructible sheaf.
 
@@ -259,7 +259,7 @@ public theorem isConstructible_stableKernelLevel {F G : LAdicSheaf.{u, u + 1} B 
 
 [Tag 09YV](https://stacks.math.columbia.edu/tag/09YV) in the Stacks Project.
 
-**`AlgebraicGeometry.isNoetherianObject_of_isConstructibleSetSheaf'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ConstructibleAscendingChainSetsAbelian.lean, line 83](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ConstructibleAscendingChainSetsAbelian.lean#L83). The attribute's comment: “sheaves of sets: on a Noetherian scheme a constructible sheaf of sets on the small etale site is a Noetherian object, so every ascending chain of subsheaves stabilizes”. References: SGA 4 IX (2.9), “(ii)”.
+**`AlgebraicGeometry.isNoetherianObject_of_isConstructibleSetSheaf'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ConstructibleAscendingChainSetsAbelian.lean, line 83](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ConstructibleAscendingChainSetsAbelian.lean#L83). The attribute's comment: “sheaves of sets: on a Noetherian scheme a constructible sheaf of sets on the small etale site is a Noetherian object, so every ascending chain of subsheaves stabilizes”. References: SGA 4 IX (2.9), “(ii)”.
 
 > **Stacks 09YV for sheaves of sets.** On a Noetherian scheme every ascending chain of
 > subsheaves of a constructible sheaf of sets on the small étale site stabilizes: the sheaf is a
@@ -278,7 +278,7 @@ public theorem isNoetherianObject_of_isConstructibleSetSheaf'
     IsNoetherianObject F
 ```
 
-**`AlgebraicGeometry.isNoetherianObject_of_isConstructibleAbelianSheaf'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ConstructibleAscendingChainSetsAbelian.lean, line 107](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ConstructibleAscendingChainSetsAbelian.lean#L107). The attribute's comment: “sheaves of abelian groups: on a Noetherian scheme a constructible abelian sheaf on the small etale site is a Noetherian object, so every ascending chain of subsheaves stabilizes”. References: SGA 4 IX (2.9), “(ii), special case”.
+**`AlgebraicGeometry.isNoetherianObject_of_isConstructibleAbelianSheaf'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ConstructibleAscendingChainSetsAbelian.lean, line 107](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ConstructibleAscendingChainSetsAbelian.lean#L107). The attribute's comment: “sheaves of abelian groups: on a Noetherian scheme a constructible abelian sheaf on the small etale site is a Noetherian object, so every ascending chain of subsheaves stabilizes”. References: SGA 4 IX (2.9), “(ii), special case”.
 
 > **Stacks 09YV for sheaves of abelian groups.** On a Noetherian scheme every ascending chain
 > of subsheaves of a constructible sheaf of abelian groups on the small étale site stabilizes: the
@@ -298,7 +298,7 @@ public theorem isNoetherianObject_of_isConstructibleAbelianSheaf'
     IsNoetherianObject F
 ```
 
-**`AlgebraicGeometry.isNoetherianObject_of_isConstructibleModuleSheaf'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean, line 327](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean#L327). The attribute's comment: “sheaves of modules over a Noetherian ring in any universe, with Stacks 09BH and Stacks 095P discharged”. References: SGA 4 IX (2.10).
+**`AlgebraicGeometry.isNoetherianObject_of_isConstructibleModuleSheaf'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean, line 327](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/ShrinkCoefficients.lean#L327). The attribute's comment: “sheaves of modules over a Noetherian ring in any universe, with Stacks 09BH and Stacks 095P discharged”. References: SGA 4 IX (2.10).
 
 > **Stacks 09YV for sheaves of modules, with the coefficient ring in any universe.** On a
 > Noetherian scheme, over a Noetherian ring, every ascending chain of subsheaves of a constructible
@@ -318,7 +318,7 @@ public theorem isNoetherianObject_of_isConstructibleModuleSheaf' [IsNoetherian X
     IsNoetherianObject F
 ```
 
-**`Stacks.EtaleCohomology.FiniteLevelSheaf.isNoetherianObject`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean, line 95](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean#L95). The attribute's comment: “sheaves of modules, at the coefficients Z/l^\{n+1}Z of a finite level of an l-adic sheaf”.
+**`Stacks.EtaleCohomology.FiniteLevelSheaf.isNoetherianObject`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean, line 95](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/LAdicSheaves/LevelConstructibility.lean#L95). The attribute's comment: “sheaves of modules, at the coefficients Z/l^\{n+1}Z of a finite level of an l-adic sheaf”.
 
 > A constructible finite-level sheaf is a Noetherian object: every ascending chain of subsheaves
 > of it stabilises.
@@ -333,7 +333,7 @@ public theorem isNoetherianObject (n : ℕ) (F : FiniteLevelSheaf.{u, u + 1} B X
 
 [Tag 09Z6](https://stacks.math.columbia.edu/tag/09Z6) in the Stacks Project.
 
-**`Stacks.EtaleCohomology.exists_mono_biproduct_etaleModuleDirectImage_constantSheaf_and_nsmul`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Main.lean, line 74](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Main.lean#L74). The attribute's comment: “(3)”.
+**`Stacks.EtaleCohomology.exists_mono_biproduct_etaleModuleDirectImage_constantSheaf_and_nsmul`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Main.lean, line 74](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Main.lean#L74). The attribute's comment: “(3)”.
 
 > **Stacks 09Z6 (3), with the refinement of its last sentence.** Let `X` be a Noetherian scheme,
 > `Λ` a Noetherian ring and `ℱ` a constructible sheaf of `Λ`-modules on `X_étale`. There is an
@@ -359,7 +359,7 @@ theorem exists_mono_biproduct_etaleModuleDirectImage_constantSheaf_and_nsmul
         ∀ k, IsGenericallyFiniteEtaleOntoImage (f k)
 ```
 
-**`Stacks.EtaleCohomology.exists_mono_biproduct_etaleAbelianDirectImage_constantSheaf_isGenericallyFiniteEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Main.lean, line 122](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Main.lean#L122). The attribute's comment: “(2)”. References: SGA 4 XIV (1.11), “special case”; SGA 4½ Arcata (4.3.2), “(i) ⇒ (ii)”.
+**`Stacks.EtaleCohomology.exists_mono_biproduct_etaleAbelianDirectImage_constantSheaf_isGenericallyFiniteEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Main.lean, line 122](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Main.lean#L122). The attribute's comment: “(2)”. References: SGA 4 XIV (1.11), “special case”; SGA 4½ Arcata (4.3.2), “(i) ⇒ (ii)”.
 
 > **Stacks 09Z6 (2), with the refinement of its last sentence.** Let `X` be a Noetherian
 > scheme and `ℱ` a constructible abelian sheaf on `X_étale`. There is an injective map of abelian
@@ -385,7 +385,7 @@ theorem exists_mono_biproduct_etaleAbelianDirectImage_constantSheaf_isGenericall
       Mono m ∧ ∀ j, IsGenericallyFiniteEtaleOntoImage (f j)
 ```
 
-**`Stacks.EtaleCohomology.exists_mono_pi_smallEtalePushforward_constantSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Sets.lean, line 176](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Sets.lean#L176). The attribute's comment: “(1)”. References: SGA 4 IX (2.14), “(ii), special case”.
+**`Stacks.EtaleCohomology.exists_mono_pi_smallEtalePushforward_constantSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Sets.lean, line 176](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ConstructibleEmbedding/Sets.lean#L176). The attribute's comment: “(1)”. References: SGA 4 IX (2.14), “(ii), special case”.
 
 > **Stacks 09Z6 (1), with the refinement of its last sentence.** Let `X` be a Noetherian scheme
 > and `ℱ` a constructible sheaf of sets on `X_étale`. There is an injective map of sheaves
@@ -411,7 +411,7 @@ theorem exists_mono_pi_smallEtalePushforward_constantSheaf {X : Scheme.{u}} [IsN
 
 [Tag 09Z7](https://stacks.math.columbia.edu/tag/09Z7) in the Stacks Project.
 
-**`Stacks.EtaleCohomology.exists_mono_biproduct_etaleAbelianDirectImage_constantSheaf_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean, line 117](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean#L117). The attribute's comment: “(2)”. References: SGA 4 IX (2.14), “(ii), special case”; SGA 4 XIV (1.11), “special case”; SGA 4½ Arcata (4.3.2), “(i) ⇒ (ii)”.
+**`Stacks.EtaleCohomology.exists_mono_biproduct_etaleAbelianDirectImage_constantSheaf_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean, line 117](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean#L117). The attribute's comment: “(2)”. References: SGA 4 IX (2.14), “(ii), special case”; SGA 4 XIV (1.11), “special case”; SGA 4½ Arcata (4.3.2), “(i) ⇒ (ii)”.
 
 > **Stacks Project, Tag 09Z7, part (2).** Let `X` be a quasi-compact and quasi-separated scheme
 > and `F` a constructible abelian sheaf on `X_étale`. There is an injective map of abelian sheaves
@@ -436,7 +436,7 @@ theorem exists_mono_biproduct_etaleAbelianDirectImage_constantSheaf_of_qcqs (X :
       Mono m
 ```
 
-**`Stacks.EtaleCohomology.exists_mono_biproduct_etaleModuleDirectImage_constantSheaf_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean, line 170](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean#L170). The attribute's comment: “(3)”. References: SGA 4 IX (2.14), “(ii), A-modules”.
+**`Stacks.EtaleCohomology.exists_mono_biproduct_etaleModuleDirectImage_constantSheaf_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean, line 170](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean#L170). The attribute's comment: “(3)”. References: SGA 4 IX (2.14), “(ii), A-modules”.
 
 > **Stacks Project, Tag 09Z7, part (3).** Let `X` be a quasi-compact and quasi-separated scheme,
 > `Λ` a Noetherian ring and `F` a constructible sheaf of `Λ`-modules on `X_étale`. There is an
@@ -462,7 +462,7 @@ theorem exists_mono_biproduct_etaleModuleDirectImage_constantSheaf_of_qcqs
       Mono φ
 ```
 
-**`Stacks.EtaleCohomology.exists_mono_pi_smallEtalePushforward_constantSheaf_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean, line 230](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean#L230). The attribute's comment: “(1)”. References: SGA 4 IX (2.14), “(ii), sheaves of sets”.
+**`Stacks.EtaleCohomology.exists_mono_pi_smallEtalePushforward_constantSheaf_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean, line 230](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/FinitePushforwardEmbedding.lean#L230). The attribute's comment: “(1)”. References: SGA 4 IX (2.14), “(ii), sheaves of sets”.
 
 > **Stacks Project, Tag 09Z7, part (1).** Let `X` be a quasi-compact and quasi-separated scheme
 > and `F` a constructible sheaf of sets on `X_étale`. There is an injective map of sheaves
@@ -492,7 +492,7 @@ theorem exists_mono_pi_smallEtalePushforward_constantSheaf_of_qcqs (X : Scheme.{
 
 [Tag 0F0N](https://stacks.math.columbia.edu/tag/0F0N) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_isFilteredColimit_isConstructibleModuleSheaf_isClosed_support`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SpecializationClosedSupportColimit.lean, line 461](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SpecializationClosedSupportColimit.lean#L461). The attribute's comment: “part (2); Stacks 03SA (3), Stacks 093C, Stacks 03S8 for sheaves of modules, Stacks 09BH (3), Stacks 09YS (3), Stacks 0903, Stacks 095E, Stacks 09YR and Stacks 03RZ (3) are all discharged from the library”.
+**`AlgebraicGeometry.exists_isFilteredColimit_isConstructibleModuleSheaf_isClosed_support`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SpecializationClosedSupportColimit.lean, line 461](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SpecializationClosedSupportColimit.lean#L461). The attribute's comment: “part (2); Stacks 03SA (3), Stacks 093C, Stacks 03S8 for sheaves of modules, Stacks 09BH (3), Stacks 09YS (3), Stacks 0903, Stacks 095E, Stacks 09YR and Stacks 03RZ (3) are all discharged from the library”.
 
 > **Stacks 0F0N, part (2).** Let `X` be a Noetherian scheme, let `Λ` be a Noetherian ring and
 > let `E ⊆ X` be stable under specialization. A sheaf of `Λ`-modules `F` on the small étale site of
@@ -526,7 +526,7 @@ public theorem exists_isFilteredColimit_isConstructibleModuleSheaf_isClosed_supp
           ∃ Z : Set X.obj, IsClosed Z ∧ Z ⊆ E ∧ supportModuleSheaf B X Λ (D.obj i) ⊆ Z
 ```
 
-**`AlgebraicGeometry.exists_isFilteredColimit_isConstructibleAbelianSheaf_isClosed_support_of_torsion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SpecializationClosedSupportTorsionColimit.lean, line 52](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SpecializationClosedSupportTorsionColimit.lean#L52). The attribute's comment: “part (1), torsion abelian sheaves, torsion in the local sense of Stacks 0DD7”. References: SGA 4½ Arcata (4.3.3), “more general”.
+**`AlgebraicGeometry.exists_isFilteredColimit_isConstructibleAbelianSheaf_isClosed_support_of_torsion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SpecializationClosedSupportTorsionColimit.lean, line 52](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/Constructible/SpecializationClosedSupportTorsionColimit.lean#L52). The attribute's comment: “part (1), torsion abelian sheaves, torsion in the local sense of Stacks 0DD7”. References: SGA 4½ Arcata (4.3.3), “more general”.
 
 > Let `X` be a Noetherian scheme and let `E ⊆ X` be stable under specialization. A torsion
 > abelian sheaf `F` on the small étale site of `X` whose support is contained in `E` is a filtered
@@ -555,4 +555,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 59.74, Tag 03RY](https://stacks.math.columbia.edu/tag/03RY)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

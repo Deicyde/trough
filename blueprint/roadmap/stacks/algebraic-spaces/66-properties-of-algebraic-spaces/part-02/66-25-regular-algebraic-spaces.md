@@ -8,13 +8,13 @@ proof: formalized
 
 # 66.25 Regular algebraic spaces
 
-Section 66.25 of the Stacks Project, [Tag 06LP](https://stacks.math.columbia.edu/tag/06LP). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 66.25 of the Stacks Project, [Tag 06LP](https://stacks.math.columbia.edu/tag/06LP). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 06LQ, a lemma
 
 [Tag 06LQ](https://stacks.math.columbia.edu/tag/06LQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isRegular_iff_etaleLocalRings_regular`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleLocalRingRegular.lean, line 88](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleLocalRingRegular.lean#L88).
+**`AlgebraicGeometry.Space.isRegular_iff_etaleLocalRings_regular`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleLocalRingRegular.lean, line 88](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/EtaleLocalRingRegular.lean#L88).
 
 > A locally Noetherian algebraic space is regular exactly when its étale local rings at all
 > geometric points are regular local rings.
@@ -32,7 +32,7 @@ theorem isRegular_iff_etaleLocalRings_regular (B : BigFppfSite.{u}) (S : Scheme.
 
 [Tag 0AH9](https://stacks.math.columbia.edu/tag/0AH9) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsRegularAt`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RegularLocalRings.lean, line 72](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RegularLocalRings.lean#L72).
+**`AlgebraicGeometry.Space.IsRegularAt`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RegularLocalRings.lean, line 72](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RegularLocalRings.lean#L72).
 
 > An algebraic space is *regular at a point* when every étale scheme chart has a regular local
 > ring at every point of it above that point.
@@ -41,7 +41,7 @@ theorem isRegular_iff_etaleLocalRings_regular (B : BigFppfSite.{u}) (S : Scheme.
 abbrev IsRegularAt (F : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (x : points B S hS F) : Prop
 ```
 
-**`AlgebraicGeometry.Space.isRegularAt_iff_exists_etale_chart`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RegularLocalRings.lean, line 85](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RegularLocalRings.lean#L85). The attribute's comment: “some étale chart characterization”.
+**`AlgebraicGeometry.Space.isRegularAt_iff_exists_etale_chart`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RegularLocalRings.lean, line 85](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RegularLocalRings.lean#L85). The attribute's comment: “some étale chart characterization”.
 
 > An algebraic space is regular at a point if and only if some étale scheme chart has a regular
 > local ring at some point of it above that point.
@@ -64,7 +64,7 @@ theorem isRegularAt_iff_exists_etale_chart (F : (BigFppfOver B S hS)ᵒᵖ ⥤ T
 
 [Tag 0AHA](https://stacks.math.columbia.edu/tag/0AHA) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isRegularAt_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RegularAtGeometricPoints.lean, line 112](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RegularAtGeometricPoints.lean#L112).
+**`AlgebraicGeometry.Space.isRegularAt_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RegularAtGeometricPoints.lean, line 112](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RegularAtGeometricPoints.lean#L112).
 
 > **Stacks 0AHA.** For a point `x` of an algebraic space `F` the three conditions are
 > equivalent: `F` is regular at `x`; the étale local ring of `F` is a regular local ring at every
@@ -86,7 +86,7 @@ theorem isRegularAt_tfae (B : BigFppfSite.{u}) (S : Scheme.{u}) (hS : B.Contains
 
 [Tag 0BGT](https://stacks.math.columbia.edu/tag/0BGT) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isNormal_of_isRegular`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Normal.lean, line 160](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Normal.lean#L160).
+**`AlgebraicGeometry.Space.isNormal_of_isRegular`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Normal.lean, line 160](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Normal.lean#L160).
 
 > **Stacks 0BGT.** A regular algebraic space is normal: a surjective étale atlas by a
 > regular scheme is one by a normal scheme.
@@ -106,4 +106,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 66.25, Tag 06LP](https://stacks.math.columbia.edu/tag/06LP)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

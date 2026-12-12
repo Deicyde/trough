@@ -8,13 +8,13 @@ proof: formalized
 
 # 41.17 Étale local structure of unramified morphisms
 
-Section 41.17 of the Stacks Project, [Tag 04HG](https://stacks.math.columbia.edu/tag/04HG). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 41.17 of the Stacks Project, [Tag 04HG](https://stacks.math.columbia.edu/tag/04HG). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 04HH, a lemma
 
 [Tag 04HH](https://stacks.math.columbia.edu/tag/04HH) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_etaleNeighborhood_isClosedImmersion_opens_of_unramifiedAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/ClosedImmersionOpens.lean, line 126](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/ClosedImmersionOpens.lean#L126).
+**`AlgebraicGeometry.exists_etaleNeighborhood_isClosedImmersion_opens_of_unramifiedAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/ClosedImmersionOpens.lean, line 126](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/ClosedImmersionOpens.lean#L126).
 
 > **Stacks Project, Tag 04HH.** After a single étale base change, finitely many distinct points
 > of one fibre at which a morphism of schemes is unramified are covered, in that fibre, by open
@@ -43,7 +43,7 @@ public theorem exists_etaleNeighborhood_isClosedImmersion_opens_of_unramifiedAt
 
 [Tag 04HI](https://stacks.math.columbia.edu/tag/04HI) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_etaleNeighborhood_disjoint_closed_decomposition_of_unramifiedAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/DisjointDecomposition.lean, line 66](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/DisjointDecomposition.lean#L66).
+**`AlgebraicGeometry.exists_etaleNeighborhood_disjoint_closed_decomposition_of_unramifiedAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/DisjointDecomposition.lean, line 66](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/DisjointDecomposition.lean#L66).
 
 > **Stacks Project, Tag 04HI.** A separated morphism of schemes which is unramified at finitely
 > many points of one fibre becomes, after a single étale base change around the image point, the
@@ -75,7 +75,7 @@ public theorem exists_etaleNeighborhood_disjoint_closed_decomposition_of_unramif
 
 [Tag 04HJ](https://stacks.math.columbia.edu/tag/04HJ) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_etaleNeighborhood_disjoint_closed_decomposition_of_finite_unramified`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/DisjointDecomposition.lean, line 273](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/DisjointDecomposition.lean#L273).
+**`AlgebraicGeometry.exists_etaleNeighborhood_disjoint_closed_decomposition_of_finite_unramified`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/DisjointDecomposition.lean, line 273](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Morphisms/Unramified/EtaleLocalStructure/DisjointDecomposition.lean#L273).
 
 > **Stacks Project, Tag 04HJ.** A finite unramified morphism of schemes becomes a finite
 > disjoint union of closed immersions after an étale base change around any chosen point of the
@@ -97,4 +97,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 41.17, Tag 04HG](https://stacks.math.columbia.edu/tag/04HG)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 91.14 Deformations of algebraic spaces
 
-Section 91.14 of the Stacks Project, [Tag 0D15](https://stacks.math.columbia.edu/tag/0D15). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 91.14 of the Stacks Project, [Tag 0D15](https://stacks.math.columbia.edu/tag/0D15). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0D16, a lemma
 
 [Tag 0D16](https://stacks.math.columbia.edu/tag/0D16) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isThickeningHom_iff_isThickening_smallEtaleRingedToposHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Thickenings/SmallEtaleRingedToposThickeningIff.lean, line 143](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Thickenings/SmallEtaleRingedToposThickeningIff.lean#L143).
+**`AlgebraicGeometry.Space.isThickeningHom_iff_isThickening_smallEtaleRingedToposHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Thickenings/SmallEtaleRingedToposThickeningIff.lean, line 143](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Thickenings/SmallEtaleRingedToposThickeningIff.lean#L143).
 
 > **Stacks 0D16.**  Let `S` be a scheme and `i : Z ⟶ Z'` a morphism of algebraic spaces over
 > `S`.  Then `i` is a thickening of algebraic spaces (Stacks 05ZJ, Definition 05ZK: a closed
@@ -36,7 +36,7 @@ theorem isThickeningHom_iff_isThickening_smallEtaleRingedToposHom
 
 [Tag 0D17](https://stacks.math.columbia.edu/tag/0D17) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.FlatThickeningDeformation.classes_naturalAddTorsor_and_autMulEquiv`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatThickeningDeformation/NaturalClassification.lean, line 131](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatThickeningDeformation/NaturalClassification.lean#L131). The attribute's comment: “both parts, with the action on isomorphism classes characterised by the obstruction class of 08UG as in 08UK, and the isomorphism Aut = Ext^0 given explicitly through the automorphism (phi^#)^(-1) of the solution and 08UG”.
+**`AlgebraicGeometry.Space.FlatThickeningDeformation.classes_naturalAddTorsor_and_autMulEquiv`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatThickeningDeformation/NaturalClassification.lean, line 131](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FlatThickeningDeformation/NaturalClassification.lean#L131). The attribute's comment: “both parts, with the action on isomorphism classes characterised by the obstruction class of 08UG as in 08UK, and the isomorphism Aut = Ext^0 given explicitly through the automorphism (phi^#)^(-1) of the solution and 08UG”.
 
 > **[Stacks Project, Tag 0D17]**, with its natural structures. Let `S` be a scheme, `Y ⊂ Y'` a
 > first order thickening of algebraic spaces over `S` (`hZ`) and `f : X ⟶ Y` a flat morphism of
@@ -80,7 +80,7 @@ theorem classes_naturalAddTorsor_and_autMulEquiv (hf : IsFlat B S hS f.hom)
 
 [Tag 0D3P](https://stacks.math.columbia.edu/tag/0D3P) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEquivalence_of_isPushoutFunctor_of_isIso_coherator_map_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AlgebraExtensionPushoutQcqs.lean, line 322](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AlgebraExtensionPushoutQcqs.lean#L322).
+**`AlgebraicGeometry.Space.isEquivalence_of_isPushoutFunctor_of_isIso_coherator_map_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AlgebraExtensionPushoutQcqs.lean, line 322](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/AlgebraExtensionPushoutQcqs.lean#L322).
 
 > **[Stacks Project, Tag 0D3P].** Let `f : X ⟶ Y` be a morphism of algebraic spaces with `X`
 > quasi-compact and quasi-separated, let `φ : ℱ ⟶ 𝒢` be a morphism of `𝒪_X`-modules such that
@@ -115,7 +115,7 @@ theorem isEquivalence_of_isPushoutFunctor_of_isIso_coherator_map_of_qcqs
 
 [Tag 0D3Q](https://stacks.math.columbia.edu/tag/0D3Q) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEquivalence_of_isKernelPushoutFunctor_of_isIso_coherator_map_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ThickenedBasePushoutEquivalence.lean, line 67](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ThickenedBasePushoutEquivalence.lean#L67).
+**`AlgebraicGeometry.Space.isEquivalence_of_isKernelPushoutFunctor_of_isIso_coherator_map_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ThickenedBasePushoutEquivalence.lean, line 67](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/ThickenedBasePushoutEquivalence.lean#L67).
 
 > **[Stacks Project, Tag 0D3Q].** Let `f : X ⟶ D` be a morphism of algebraic spaces with `X`
 > quasi-compact and quasi-separated, and `i : D ⟶ D'` a closed immersion (for instance a first order
@@ -163,4 +163,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 91.14, Tag 0D15](https://stacks.math.columbia.edu/tag/0D15)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

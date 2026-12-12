@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "ea58435651f8d008abd1b5ec5e534e75a56957bb",
+ "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
  "tags": [
   {
    "tag": "0H00",
@@ -748,7 +748,7 @@
     {
      "name": "CplxCplx.total_H0_eq_zero",
      "kind": "theorem",
-     "line": 386,
+     "line": 382,
      "private": false,
      "doc": "**Stacks Tag 0H0Q (Lemma 15.105.1).**\nLet `A_0^• → A_1^• → ⋯` be a complex of complexes of abelian groups such that\n`H^{-p}(A_p^•) = 0` for all `p ≥ 0`.  Then `H^0(Tot_π(A^{•,•})) = 0`, i.e. every\ndegree-`0` cocycle of the product total complex is a coboundary: every\n`x ∈ Tot_π^0` with `D^0 x = 0` is `D^{-1} y` for some `y ∈ Tot_π^{-1}`.\n(Together with `D ∘ D = 0`, recorded in `totalD_totalD_eq_zero` below, this says\nexactly that `ker(D^0) = im(D^{-1})`, i.e. `H^0(Tot_π) = 0`.)\n\nRigorous proof (recursion on `p`; see the block comment above for the math).\nBuild, by `Nat.rec`, a dependent stream\n`Y : (p : ℕ) → Σ' (yp : c.A p (-1 - (p:ℤ))), c.StageInvariant x p yp` such that the\ncomponent equation of `D^{-1} (fun p => (Y p).fst) = x` holds at every `p`; set\n`y p := (Y p).fst`.\n* **Base (`Y 0`).**  `d_eq_zero_of_totalD_eq_zero` says `x 0` is a `0`-cocycle, so `hH 0`\n  (after reconciling `0 - ↑0 = -↑0`) yields `w` with\n  `d_2(w) = x_0`; take `(Y 0).fst := w`.  `StageInvariant x 0 w` reduces (`(-1)^0 = 1`) to\n  `f_0(d_2 w) = f_0(x_0)`, immediate from `d_2 w = x_0`.\n* **Step (`Y (p+1)` from `Y p`).**  Let `yp := (Y p).fst`, `hinv := (Y p).snd`.\n  `d_sub_eq_zero_of_stageInvariant c hx hinv` shows `r_{p+1} = x_{p+1} - f_p(yp)` is a\n  `(-(p+1))`-cocycle, so `hH (p+1)` yields `w'` with\n  `d_2(w') = (-1)^{p+1} r_{p+1}` (scale the witness by `(-1)^{p+1}`, valid since\n  `(-1)^{p+1}` is a unit; or equivalently apply `hH` to `(-1)^{p+1} r_{p+1}`,\n  which is also a cocycle).  Take `(Y (p+1)).fst := w'`.  Then `StageInvariant x (p+1) w'`\n  follows because `f_{p+1}(d_2 w') = (-1)^{p+1} f_{p+1}(r_{p+1}) =\n  (-1)^{p+1}(f_{p+1}(x_{p+1}) - f_{p+1}(f_p yp)) = (-1)^{p+1} f_{p+1}(x_{p+1})`\n  using `c.f_f p` (`f_{p+1}∘f_p = 0`).\nFinally `c.totalD (-1) y = x` by `funext p`, `cases p`, reading off the recorded\nconstruction equations (the `p=0` and `p+1` cases of `totalD_apply_zero` /\n`totalD_apply_succ`, `dPartHom_apply`, `fPartHom_apply`).",
      "statement": "theorem total_H0_eq_zero (c : CplxCplx)\n    (hH : ∀ p : ℕ, c.InternalCohomologyVanishes p)\n    (x : c.Tot 0) (hx : c.totalD 0 x = 0) :\n    ∃ y : c.Tot (-1), c.totalD (-1) y = x",
@@ -1646,7 +1646,7 @@
     {
      "name": "FormallyEtaleH1D.quotMap_bijective",
      "kind": "theorem",
-     "line": 336,
+     "line": 338,
      "private": false,
      "doc": "If `φ : R → S` is formally étale and `R → S/J` is surjective, with `I = ker(R → S/J)`, then\nfor every `n ≥ 1` the canonical map `φ̄ₙ : R/I^n → S/J^n` is bijective.",
      "statement": "theorem quotMap_bijective\n    (hφ : RingHom.FormallyEtale φ)\n    (hsurj : Function.Surjective ((Ideal.Quotient.mk J).comp φ))\n    (n : ℕ) (hn : 1 ≤ n) :\n    Function.Bijective (quotMap φ J n)",
@@ -1660,7 +1660,7 @@
     {
      "name": "FormallyEtaleH1D.grMap_bijective",
      "kind": "theorem",
-     "line": 349,
+     "line": 351,
      "private": false,
      "doc": "If `φ : R → S` is formally étale and `R → S/J` is surjective, with `I = ker(R → S/J)`, then\nthe induced map of associated graded rings `gr(φ) : ⊕_n I^n/I^{n+1} → ⊕_n J^n/J^{n+1}` is an\nisomorphism: for every `n` its degree-`n` component `I^n/I^{n+1} → J^n/J^{n+1}` is bijective.",
      "statement": "theorem grMap_bijective\n    (hφ : RingHom.FormallyEtale φ)\n    (hsurj : Function.Surjective ((Ideal.Quotient.mk J).comp φ))\n    (n : ℕ) :\n    Function.Bijective (grMap φ J n)",
@@ -2708,7 +2708,7 @@
     {
      "name": "AlgebraicGeometry.Stack.AlgebraicStacks.isClosed_of_discreteExistence",
      "kind": "theorem",
-     "line": 180,
+     "line": 184,
      "private": false,
      "doc": "**Closedness on points from the hypothesis of Stacks 0H2C.** Let `f : 𝒳 ⟶ 𝒴` be a\nfinite-type 1-morphism of algebraic stacks over `S` with `𝒴` locally Noetherian which satisfies\nthe discrete existence part of the valuative criterion. Then `f` is closed on points.\n\nA closed subset of `|𝒳|` is the set of points of a closed substack `i : 𝒵 ⟶ 𝒳` by the existence\nhalf of **Stacks 0509**, so its image is\nthe image of `|𝒵| → |𝒴|`. A point in the closure of that image is reached by a discrete\nvaluative square for `i ≫ f` (**Stacks 0H2B**); read as a square for `f` it yields a lift to `𝒳`\nover a dominating valuation ring, and the full existence criterion, available for the closed\nimmersion `i` by **Stacks 0CLP**, lifts that further to `𝒵`.",
      "statement": "theorem isClosed_of_discreteExistence (f : 𝒳 ⟶ 𝒴)\n    (hf : IsFiniteType B S hS f)\n    (h𝒴 : HasPropertyOnSomeSchemeAtlas B S hS\n      (fun T : Scheme.{u} => IsLocallyNoetherian T) 𝒴)\n    (hlift : ValuativeCriterion.DiscreteExistence B S hS f) :\n    IsClosed B S hS f",
@@ -2722,7 +2722,7 @@
     {
      "name": "AlgebraicGeometry.Stack.AlgebraicStacks.isClosed_baseChange_affine_isLocallyOfFinitePresentation_of_discreteExistence",
      "kind": "theorem",
-     "line": 257,
+     "line": 261,
      "private": false,
      "doc": "**Stacks 0H2A, item (2), from the hypothesis of Stacks 0H2C.** Let `f : 𝒳 ⟶ 𝒴` be a\nfinite-type 1-morphism of algebraic stacks over `S` with `𝒴` locally Noetherian which satisfies\nthe discrete existence part of the valuative criterion. Then for every object `Z` of the site\nwhose scheme is affine and every 1-morphism `Stack.schemeStack Z ⟶ 𝒴` locally of finite\npresentation, the map `|𝒳 ×_𝒴 Z| → |Z|` is closed.\n\nThe base change is again of finite type (**Stacks 06Q7**), its target is again locally\nNoetherian (**Stacks 06R6**), and it again satisfies the hypothesis by\n`AlgebraicGeometry.Stack.discreteExistence_baseChange`. Affineness of `Z` is not used.",
      "statement": "theorem isClosed_baseChange_affine_isLocallyOfFinitePresentation_of_discreteExistence\n    (f : 𝒳 ⟶ 𝒴) (hf : IsFiniteType B S hS f)\n    (h𝒴 : HasPropertyOnSomeSchemeAtlas B S hS\n      (fun T : Scheme.{u} => IsLocallyNoetherian T) 𝒴)\n    (hlift : ValuativeCriterion.DiscreteExistence B S hS f) :\n    ∀ (Z : BigFppfOver B S hS), IsAffine ((BigFppfOver.toScheme B S hS).obj Z) →\n      ∀ (g : Stack.schemeStack.{u, w} B S hS Z ⟶ 𝒴),\n        IsLocallyOfFinitePresentation B S hS g →\n          IsClosed B S hS (Stack.twoFibreProductSquareAlgebraicStacks B S hS g f).fst",
@@ -2736,7 +2736,7 @@
     {
      "name": "AlgebraicGeometry.Stack.AlgebraicStacks.universallyClosed_of_discreteExistence",
      "kind": "theorem",
-     "line": 285,
+     "line": 289,
      "private": false,
      "doc": "**Stacks 0H2C.** Let `f : 𝒳 ⟶ 𝒴` be a 1-morphism of algebraic stacks over `S` with `𝒴`\nlocally Noetherian and `f` of finite type. If every valuative square for `f` whose valuation ring\nis a discrete valuation ring admits a dotted arrow after an extension of the fraction field and\npassage to a dominating valuation ring, then `f` is universally closed.\n\nClause (2) of **Stacks 0H2A** holds for `f` by\n`AlgebraicGeometry.Stack.AlgebraicStacks`\n`.isClosed_baseChange_affine_isLocallyOfFinitePresentation_of_discreteExistence`, and `f` is of\nfinite type, hence quasi-compact, so (2) implies (1) of **Stacks 0H2A**.",
      "statement": "theorem universallyClosed_of_discreteExistence\n    (f : 𝒳 ⟶ 𝒴) (hf : IsFiniteType B S hS f)\n    (h𝒴 : HasPropertyOnSomeSchemeAtlas B S hS\n      (fun T : Scheme.{u} => IsLocallyNoetherian T) 𝒴)\n    (hlift : ValuativeCriterion.DiscreteExistence B S hS f) :\n    UniversallyClosed B S hS f",
@@ -3356,7 +3356,7 @@
     {
      "name": "Rlim.exists_sixTerm_exact_sequence_lim_rightDerived_one",
      "kind": "theorem",
-     "line": 2007,
+     "line": 2006,
      "private": false,
      "doc": "**Stacks 0H31.** A short exact sequence of inverse systems of abelian groups induces\nthe exact sequence\n`0 ⟶ lim A ⟶ lim B ⟶ lim C ⟶ R¹lim A ⟶ R¹lim B ⟶ R¹lim C ⟶ 0`.\nThe maps other than the connecting morphism are the functorial maps of `lim` and `R¹lim`.\nThe connecting morphism is canonically obtained from the distinguished triangle of the short\nexact sequence and is natural in morphisms of short exact sequences.",
      "statement": "public theorem exists_sixTerm_exact_sequence_lim_rightDerived_one\n    {S : ShortComplex Rlim.InvSystemAb.{u}} (hS : S.ShortExact) :\n    let F : Rlim.InvSystemAb.{u} ⥤ Ab.{u} := lim\n    ∃ (RF : DerivedCategory Rlim.InvSystemAb.{u} ⥤ DerivedCategory Ab.{u})\n      (α : F.mapHomotopyCategory (ComplexShape.up ℤ) ⋙ DerivedCategory.Qh ⟶\n        DerivedCategory.Qh ⋙ RF) (commShift : RF.CommShift ℤ),\n      letI : RF.CommShift ℤ := commShift\n      RF.IsRightDerivedFunctor α\n          (HomotopyCategory.quasiIso Rlim.InvSystemAb.{u} (ComplexShape.up ℤ)) ∧\n        RF.IsTriangulated ∧\n        let R (n : ℤ) : Rlim.InvSystemAb.{u} ⥤ Ab.{u} :=\n          DerivedCategory.singleFunctor Rlim.InvSystemAb.{u} 0 ⋙ RF ⋙\n            DerivedCategory.homologyFunctor Ab.{u} n\n        ∃ e : F ≅ R 0,\n          let δ : ∀ {T : ShortComplex Rlim.InvSystemAb.{u}}, T.ShortExact →\n              (F.obj T.X₃ ⟶ (R 1).obj T.X₁) := fun {T} (hT : T.ShortExact) ↦ by\n            change F.obj T.X₃ ⟶\n              (DerivedCategory.homologyFunctor Ab.{u} 1).obj\n                (RF.obj ((DerivedCategory.singleFunctor Rlim.InvSystemAb.{u} 0).obj T.X₁))\n            exact e.hom.app T.X₃ ≫\n              DerivedCategory.HomologySequence.δ\n                (RF.mapTriangle.obj hT.singleTriangle) 0 1 rfl\n          (ComposableArrows.mk₅ (F.map S.f) (F.map S.g) (δ hS)\n              ((R 1).map S.f) ((R 1).map S.g)).Exact ∧\n            Mono (F.map S.f) ∧ Epi ((R 1).map S.g) ∧\n            ∀ {T₁ T₂ : ShortComplex Rlim.InvSystemAb.{u}}\n              (h₁ : T₁.ShortExact) (h₂ : T₂.ShortExact) (f : T₁ ⟶ T₂),\n              δ h₁ ≫ (R 1).map f.τ₁ = F.map f.τ₃ ≫ δ h₂",
@@ -3376,7 +3376,7 @@
     {
      "name": "PrincipalCompletionDiagram.derivedCompletion_principal_homology_comparison",
      "kind": "theorem",
-     "line": 750,
+     "line": 747,
      "private": false,
      "doc": "**Stacks 0H32.** For `K ∈ D(A)`, the ordinary completion of `Hᵖ(K)`, the cohomology\nof the derived completion of `Hᵖ(K)`, the cohomology of the derived completion of `K`, and the\ninverse limits of the cohomology of `K ⊗ᴸ_A (A →[f^n] A)` form the canonical commutative\ndiagram of four short exact sequences from the source.  Its bottom comparison is an isomorphism\nbetween the indicated first derived inverse limits.",
      "statement": "public theorem derivedCompletion_principal_homology_comparison\n    (A : Type u) [CommRing A]\n    [HasProductsOfShape ℕ (DerivedCategory (ModuleCat.{v} A))]\n    (f : A) (K : DerivedCategory (ModuleCat.{v} A)) (p : ℤ) :\n    let I : Ideal A := Ideal.span {f}\n    let P : ObjectProperty (DerivedCategory (ModuleCat.{v} A)) :=\n      fun L ↦ IsDerivedComplete I L\n    ∀ (completion : DerivedCategory (ModuleCat.{v} A) ⥤ P.FullSubcategory)\n      (adj : completion ⊣ P.ι),\n      let completed := completion ⋙ P.ι\n      ∃ S : CompletionSequences.PrincipalCompletionSequences A f completed adj.unit,\n      let H (q : ℤ) := (homologyFunctor (ModuleCat.{v} A) q).obj K\n      let C := DerivedCategory.Q.objPreimage K\n      let eK := DerivedCategory.Q.objObjPreimageIso K\n      let E := PrincipalTorsionTower.principalComplexSystem A f C\n      let tensorSystem := principalDerivedTensorSystem A f K\n      let homologySystem (q : ℤ) := tensorSystem ⋙ homologyFunctor (ModuleCat.{v} A) q\n      let T := CompletionSequences.milnorTriangle A E\n      let completionIso := completed.mapIso eK.symm ≪≫ S.comparison.iso C\n      let coneTriangle (n : ℕ) := DerivedCategory.Q.mapTriangle.obj\n        (CochainComplex.mappingCone.triangle (f ^ (n + 1) • 𝟙 C))\n      let ordinaryCompletion := limit (CompletionSequences.powerQuotientSystem A (H p) f)\n      let limitHpTensor := limit (homologySystem p)\n      let tate := CompletionSequences.adicTateModule A (H (p + 1)) f\n      let H0CompletedHp := (homologyFunctor (ModuleCat.{v} A) 0).obj\n        (completed.obj ((DerivedCategory.singleFunctor (ModuleCat.{v} A) 0).obj (H p)))\n      let HpCompletedK := (homologyFunctor (ModuleCat.{v} A) p).obj (completed.obj K)\n      let R1Torsion := CompletionSequences.firstDerivedLimit A\n        (PrincipalTorsionTower.powerTorsionSystem A (H p) f)\n      let R1PreviousTensor := CompletionSequences.firstDerivedLimit A (homologySystem (p - 1))\n      let middleIn : H0CompletedHp ⟶ HpCompletedK := (S.truncation K p).inclusion S.shift\n      let middleOut : HpCompletedK ⟶ tate :=\n        (S.truncation K p).projection f S.shift (S.moduleSequence (H (p + 1))).tateIso\n      let leftIn : R1Torsion ⟶ H0CompletedHp := (S.moduleSequence (H p)).inclusion\n      let leftOut : H0CompletedHp ⟶ ordinaryCompletion := (S.moduleSequence (H p)).projection\n      ∃ (termIn : CompletionSequences.powerQuotientSystem A (H p) f ⟶ homologySystem p)\n        (termOut : homologySystem p ⟶ PrincipalTorsionTower.powerTorsionSystem A (H (p + 1)) f)\n        (previousOut : homologySystem (p - 1) ⟶ PrincipalTorsionTower.powerTorsionSystem A (H p) f)\n        (productIso : (homologyFunctor (ModuleCat.{v} A) (p - 1)).obj T.obj₃ ≅\n            CompletionSequences.moduleProduct A (homologySystem (p - 1)))\n        (topIn : ordinaryCompletion ⟶ limitHpTensor)\n        (topOut : limitHpTensor ⟶ tate)\n        (htop : topIn ≫ topOut = 0)\n        (columnIn : R1PreviousTensor ⟶ HpCompletedK)\n        (columnOut : HpCompletedK ⟶ limitHpTensor)\n        (hcolumn : columnIn ≫ columnOut = 0)\n        (bottom : R1Torsion ≅ R1PreviousTensor),\n        (∀ n : ℕ,\n          cokernel.π (PrincipalTorsionTower.powerMultiplication A (H p) (f ^ (n + 1))) ≫\n              termIn.app ⟨n⟩ =\n            (homologyFunctor (ModuleCat.{v} A) p).map (eK.inv ≫ (coneTriangle n).mor₂)) ∧\n        (∀ n : ℕ,\n          termOut.app ⟨n⟩ ≫\n              kernel.ι (PrincipalTorsionTower.powerMultiplication A (H (p + 1)) (f ^ (n + 1))) =\n            (homologyFunctor (ModuleCat.{v} A) 0).homologySequenceδ\n              (coneTriangle n) p (p + 1) (by omega) ≫\n                (homologyFunctor (ModuleCat.{v} A) (p + 1)).map eK.hom) ∧\n        (∀ n : ℕ,\n          previousOut.app ⟨n⟩ ≫\n              kernel.ι (PrincipalTorsionTower.powerMultiplication A (H p) (f ^ (n + 1))) =\n            (homologyFunctor (ModuleCat.{v} A) 0).homologySequenceδ\n              (coneTriangle n) (p - 1) p (by omega) ≫\n                (homologyFunctor (ModuleCat.{v} A) p).map eK.hom) ∧\n        (∀ n : ℕ, topIn ≫ limit.π (homologySystem p) ⟨n⟩ =\n          limit.π (CompletionSequences.powerQuotientSystem A (H p) f) ⟨n⟩ ≫ termIn.app ⟨n⟩) ∧\n        (∀ n : ℕ, topOut ≫ limit.π (PrincipalTorsionTower.powerTorsionSystem A (H (p + 1)) f) ⟨n⟩ =\n          limit.π (homologySystem p) ⟨n⟩ ≫ termOut.app ⟨n⟩) ∧\n        (∀ n : ℕ, productIso.hom ≫\n            Pi.π (fun n : ℕ ↦ (homologySystem (p - 1)).obj ⟨n⟩) n =\n          (homologyFunctor (ModuleCat.{v} A) (p - 1)).map\n            (DerivedCategory.Q.map (Pi.π (fun n : ℕ ↦ E.obj ⟨n⟩) n))) ∧\n        (productIso.hom ≫ cokernel.π (CompletionSequences.moduleDifference A (homologySystem (p -\n          1))) ≫\n            columnIn = (homologyFunctor (ModuleCat.{v} A) 0).homologySequenceδ T (p - 1) p\n              (by omega) ≫ (homologyFunctor (ModuleCat.{v} A) p).map completionIso.inv) ∧\n        (cokernel.π (CompletionSequences.moduleDifference A (homologySystem (p - 1))) ≫ bottom.inv =\n          (Pi.lift fun n : ℕ ↦\n            Pi.π (fun n : ℕ ↦ (homologySystem (p - 1)).obj ⟨n⟩) n ≫\n              previousOut.app ⟨n⟩) ≫\n            cokernel.π (CompletionSequences.moduleDifference A\n              (PrincipalTorsionTower.powerTorsionSystem A (H p) f))) ∧\n        (∀ n : ℕ, columnOut ≫ limit.π (homologySystem p) ⟨n⟩ =\n          (homologyFunctor (ModuleCat.{v} A) p).map (completionIso.hom ≫ T.mor₁ ≫\n            DerivedCategory.Q.map (Pi.π (fun n : ℕ ↦ E.obj ⟨n⟩) n))) ∧\n        (ShortComplex.mk topIn topOut htop).ShortExact ∧\n        (ShortComplex.mk middleIn middleOut (S.truncation_zero K p)).ShortExact ∧\n        (ShortComplex.mk leftIn leftOut (S.moduleSequence (H p)).zero).ShortExact ∧\n        (ShortComplex.mk columnIn columnOut hcolumn).ShortExact ∧\n        middleIn ≫ columnOut = leftOut ≫ topIn ∧\n        middleOut = columnOut ≫ topOut ∧\n        bottom.hom ≫ columnIn = leftIn ≫ middleIn",
@@ -3416,7 +3416,7 @@
     {
      "name": "Stacks.Invariant.QuotientComparison.charpolyFixed_map_mk_of_mem",
      "kind": "theorem",
-     "line": 864,
+     "line": 863,
      "private": false,
      "doc": "**Stacks 0H34 (tag 0H34 = Lemma 15.112.3).** For `x ∈ JR`, the characteristic\npolynomial `∏_{σ ∈ G} (T - σ x) = T^n + a₁T^{n-1} + … + aₙ` has all its non-leading\ncoefficients `aᵢ` in `J`; equivalently, reducing the coefficients of `charpolyFixed G x`\nmodulo `J` gives `X ^ n`.\n\nImplementation note: the coefficients `aᵢ` lie in `R^G`, and what has to be shown is that\nthey lie in `J` — the ideal of `R^G` — and not merely in the a priori larger `JR ∩ R^G`.\nWriting `x = Σⱼ fⱼ bⱼ` with `fⱼ ∈ J ⊆ R^G` and `bⱼ ∈ R`, invariance of `fⱼ` gives\n`σ x = Σⱼ fⱼ (σ bⱼ)`, so each elementary symmetric coefficient is a sum of products each\ncarrying a factor `∏ fⱼ ∈ J`, and symmetrizing over the orbit keeps the remaining cofactor\nin `R^G`; hence `aᵢ ∈ J · R^G = J`.",
      "statement": "theorem charpolyFixed_map_mk_of_mem [Fintype G] (J : Ideal (FixedPoints.subring R G))\n    (x : R) (hx : x ∈ JRideal J) :\n    Polynomial.map (Ideal.Quotient.mk J) (charpolyFixed G x)\n      = (Polynomial.X : Polynomial ((FixedPoints.subring R G) ⧸ J)) ^ (Fintype.card G)",
@@ -3436,7 +3436,7 @@
     {
      "name": "Stacks.Invariant.QuotientComparison.exists_monic_map_eq_X_sub_C_pow",
      "kind": "theorem",
-     "line": 901,
+     "line": 900,
      "private": false,
      "doc": "**(Lifting characteristic-polynomial form.)** For every `b ∈ (R / JR)^G`\nthere is a monic polynomial `P ∈ (R^G / J)[T]` whose image under\n`Polynomial.map (invariantComparison J)` equals `(X - C b) ^ n`, where\n`n = Fintype.card G`.",
      "statement": "theorem exists_monic_map_eq_X_sub_C_pow [Fintype G] (J : Ideal (FixedPoints.subring R G))\n    (b : FixedPoints.subring (R ⧸ JRideal J) G) :\n    ∃ P : Polynomial ((FixedPoints.subring R G) ⧸ J),\n      P.Monic ∧\n        P.map (invariantComparison J)\n          = (Polynomial.X - Polynomial.C b) ^ (Fintype.card G)",
@@ -3450,7 +3450,7 @@
     {
      "name": "Stacks.Invariant.QuotientComparison.X_sub_C_pow_eq_X_pow_of_mem_ker",
      "kind": "theorem",
-     "line": 931,
+     "line": 930,
      "private": false,
      "doc": "**(Kernel elements are nilpotent-like.)** For every\n`a ∈ ker(invariantComparison J)` we have `(X - C a) ^ n = X ^ n` in\n`(R^G / J)[T]`, where `n = Fintype.card G`.",
      "statement": "theorem X_sub_C_pow_eq_X_pow_of_mem_ker [Fintype G] (J : Ideal (FixedPoints.subring R G))\n    (a : (FixedPoints.subring R G) ⧸ J) (ha : a ∈ RingHom.ker (invariantComparison J)) :\n    (Polynomial.X - Polynomial.C a) ^ (Fintype.card G)\n      = (Polynomial.X : Polynomial ((FixedPoints.subring R G) ⧸ J)) ^ (Fintype.card G)",
@@ -3464,7 +3464,7 @@
     {
      "name": "Stacks.Invariant.QuotientComparison.invariantComparison_isIntegral",
      "kind": "theorem",
-     "line": 976,
+     "line": 975,
      "private": false,
      "doc": "**(In particular: integrality.)** The comparison map\n`Φ : R^G / J → (R / JR)^G` is an integral ring map: every `b ∈ (R / JR)^G` is a root\nof the monic polynomial over `R^G / J` supplied by `exists_monic_map_eq_X_sub_C_pow`, because\nthat polynomial maps to `(X - C b) ^ n`, which vanishes at `b`.",
      "statement": "theorem invariantComparison_isIntegral [Finite G] (J : Ideal (FixedPoints.subring R G)) :\n    (invariantComparison J).IsIntegral",
@@ -3478,7 +3478,7 @@
     {
      "name": "Stacks.Invariant.QuotientComparison.invariantComparison_comap_isHomeomorph",
      "kind": "theorem",
-     "line": 988,
+     "line": 987,
      "private": false,
      "doc": "**(In particular: homeomorphism on spectra.)** `Spec(Φ) : Spec((R / JR)^G) →\nSpec(R^G / J)` is a homeomorphism.  This is `PrimeSpectrum.isHomeomorph_comap`\n(Stacks 0BR8) applied to the two facts extracted from parts (1) and (2): every\n`b ∈ (R / JR)^G` has `b ^ n` in the range of `Φ` (`exists_apply_eq_pow`), and\n`ker Φ` is nil (`ker_invariantComparison_le_nilradical`).",
      "statement": "theorem invariantComparison_comap_isHomeomorph [Finite G] (J : Ideal (FixedPoints.subring R G)) :\n    IsHomeomorph (PrimeSpectrum.comap (invariantComparison J))",
@@ -3492,7 +3492,7 @@
     {
      "name": "Stacks.Invariant.QuotientComparison.invariantComparison_residueField_isPurelyInseparable",
      "kind": "theorem",
-     "line": 1002,
+     "line": 1001,
      "private": false,
      "doc": "**(In particular: purely inseparable residue extensions.)** For every prime\n`𝔮 ⊆ (R / JR)^G` with contraction `𝔭 = Φ⁻¹(𝔮) ⊆ R^G / J`, the induced extension of\nresidue fields `κ(𝔭) → κ(𝔮)` is purely inseparable.  This is the abstract form of\nStacks 09EF (`isPurelyInseparable_residueField_of_sub_C_pow_witness`, proved with\nStacks 09EG) applied to the monic witness of part (1).",
      "statement": "theorem invariantComparison_residueField_isPurelyInseparable [Finite G]\n    (J : Ideal (FixedPoints.subring R G))\n    (q : Ideal (FixedPoints.subring (R ⧸ JRideal J) G)) [q.IsPrime] :\n    letI := (Ideal.ResidueField.map (q.comap (invariantComparison J)) q\n      (invariantComparison J) rfl).toAlgebra\n    IsPurelyInseparable (Ideal.ResidueField (q.comap (invariantComparison J)))\n      (Ideal.ResidueField q)",
@@ -3512,7 +3512,7 @@
     {
      "name": "Stacks.Invariant.QuotientComparison.invariantComparison_bijective_of_isUnit_card",
      "kind": "theorem",
-     "line": 1110,
+     "line": 1109,
      "private": false,
      "doc": "**Stacks 0H36.** If the order of the finite group `G` acting on `R` is invertible in `R`,\nthe canonical comparison map `Φ : R^G / J → (R / JR)^G` is an isomorphism.\n\nInjectivity: for `a ∈ ker Φ` the identity `(X - C a) ^ n = X ^ n` of\n`X_sub_C_pow_eq_X_pow_of_mem_ker` has vanishing coefficient in degree `n - 1`, i.e. `n • a = 0`,\nand `n` is invertible.  Surjectivity: `n⁻¹ ∑_{g ∈ G} g • r` is an invariant lift of any\ninvariant class `r̄`.",
      "statement": "theorem invariantComparison_bijective_of_isUnit_card\n    {R : Type*} [CommRing R] {G : Type*} [Group G] [Fintype G] [MulSemiringAction G R]\n    (J : Ideal (FixedPoints.subring R G)) (hG : IsUnit (Fintype.card G : R)) :\n    Function.Bijective (invariantComparison J)",
@@ -3552,7 +3552,7 @@
     {
      "name": "Stacks.Cohomology.InverseSystems.TorsionFreeDivisible.stacks0H39_one_iff_two",
      "kind": "theorem",
-     "line": 1426,
+     "line": 1425,
      "private": false,
      "doc": "Conditions (1) and (2) on an inverse system are equivalent.",
      "statement": "theorem stacks0H39_one_iff_two\n    (f : End (𝟭 (SheafOfModules.{max u v} R)))\n    (obj : ℕ → SheafOfModules.{max u v} R) (map : ∀ n, obj (n + 1) ⟶ obj n) :\n    Condition1 f obj map ↔ Condition2 f obj map",
@@ -3566,7 +3566,7 @@
     {
      "name": "Stacks.Cohomology.InverseSystems.TorsionFreeDivisible.stacks0H39_two_iff_three",
      "kind": "theorem",
-     "line": 1434,
+     "line": 1433,
      "private": false,
      "doc": "Conditions (2) and (3) on an inverse system are equivalent.",
      "statement": "theorem stacks0H39_two_iff_three\n    (f : End (𝟭 (SheafOfModules.{max u v} R)))\n    (obj : ℕ → SheafOfModules.{max u v} R) (map : ∀ n, obj (n + 1) ⟶ obj n) :\n    Condition2 f obj map ↔ Condition3 f obj map",
@@ -3580,7 +3580,7 @@
     {
      "name": "Stacks.Cohomology.InverseSystems.TorsionFreeDivisible.stacks0H39_four_imp_three",
      "kind": "theorem",
-     "line": 1442,
+     "line": 1441,
      "private": false,
      "doc": "Condition (4) on an inverse system implies condition (3).",
      "statement": "theorem stacks0H39_four_imp_three\n    (f : End (𝟭 (SheafOfModules.{max u v} R)))\n    (obj : ℕ → SheafOfModules.{max u v} R) (map : ∀ n, obj (n + 1) ⟶ obj n) :\n    Condition4 f obj map → Condition3 f obj map",
@@ -3620,7 +3620,7 @@
     {
      "name": "proIso_Ksys_Csys",
      "kind": "theorem",
-     "line": 640,
+     "line": 639,
      "private": false,
      "doc": "If `M[f^n]` stabilizes, then the inverse systems `(K_n)` and `(C_n)` are pro-isomorphic in\n`D(A)`.",
      "statement": "theorem proIso_Ksys_Csys {M : C} (f : M ⟶ M) [HasDerivedCategory C] (hf : Stabilizes f) :\n    Nonempty (InverseSequence.ProIso (Ksys f) (Csys f))",
@@ -3926,7 +3926,7 @@
     {
      "name": "AlgebraicGeometry.exists_initial_universalHomeomorphismFactorization",
      "kind": "theorem",
-     "line": 1152,
+     "line": 1151,
      "private": false,
      "doc": "**Relative weak normalization** ([Stacks, Tag 0H3N]). A quasi-compact, quasi-separated,\ndominant morphism `f : Y ⟶ X` has an initial factorization `Y ⟶ X' ⟶ X` with `X' ⟶ X` a universal\nhomeomorphism, and this factorization is glued from the affine relative weak normalizations.",
      "statement": "public theorem exists_initial_universalHomeomorphismFactorization\n    {Y X : Scheme.{u}} (f : Y ⟶ X) [QuasiCompact f] [QuasiSeparated f]\n    [IsDominant f] :\n    ∃ F : UniversalHomeomorphismFactorization f,\n      Nonempty (Limits.IsInitial F) ∧ Nonempty F.AffineGluingData",
@@ -4009,7 +4009,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Morphisms/WeakNormalization/RelativeInitial.lean",
-      "line": 1161
+      "line": 1160
      }
     }
    ]
@@ -5306,7 +5306,7 @@
     {
      "name": "AlgebraicGeometry.exists_preimage_preserving_residueField_trdeg",
      "kind": "theorem",
-     "line": 98,
+     "line": 99,
      "private": false,
      "doc": "Let `f : X ⟶ S` be locally of finite type, let\n`g : S' ⟶ S` be surjective and let `f' : X' ⟶ S'` be the base change of `f`. A point `x : X`\nwhose residue field has transcendence degree `r` over the residue field of `f x` has a preimage\nin `X'` whose residue field has transcendence degree `r` over the residue field of its image in\n`S'`.",
      "statement": "public theorem exists_preimage_preserving_residueField_trdeg {p : X' ⟶ X} {f' : X' ⟶ S'}\n    {f : X ⟶ S} {g : S' ⟶ S} (hpb : IsPullback p f' f g) [LocallyOfFiniteType f] [Surjective g]\n    (r : ℕ) (x : X)\n    (hr : letI := (f.residueFieldMap x).hom.toAlgebra\n      Algebra.trdeg ↥(S.residueField (f x)) ↥(X.residueField x) = r) :\n    ∃ (x' : X') (_hx : p x' = x),\n      letI := (f'.residueFieldMap x').hom.toAlgebra\n      Algebra.trdeg ↥(S'.residueField (f' x')) ↥(X'.residueField x') = r",
@@ -5325,7 +5325,7 @@
     {
      "name": "AlgebraicGeometry.exists_common_preimage_preserving_residueField_trdeg",
      "kind": "theorem",
-     "line": 260,
+     "line": 261,
      "private": false,
      "doc": "In the situation of `AlgebraicGeometry.exists_preimage_preserving_residueField_trdeg`, let\n`S''` be the self-intersection `S' ×_S S'` of the base change, with projections `q₁` and `q₂`,\nand let `f'' : X'' ⟶ S''` be the base change of `f` to `S''`, with projections `p₁` and `p₂` to\n`X'` exhibiting `X''` as `X' ×_X X'`. Two preimages `x₁'` and `x₂'` of `x` of the same relative\ntranscendence degree `r` are the two images of a point of `X''` whose residue field again has\ntranscendence degree `r` over the residue field of its image in `S''`.",
      "statement": "public theorem exists_common_preimage_preserving_residueField_trdeg {p : X' ⟶ X} {f' : X' ⟶ S'}\n    {f : X ⟶ S} {g : S' ⟶ S} {q₁ q₂ : S'' ⟶ S'} {p₁ p₂ : X'' ⟶ X'} {f'' : X'' ⟶ S''}\n    (hX' : IsPullback p f' f g) (hS'' : IsPullback q₁ q₂ g g)\n    (hX''₁ : IsPullback p₁ f'' f' q₁) (hX''₂ : IsPullback p₂ f'' f' q₂)\n    (hXX : IsPullback p₁ p₂ p p) [LocallyOfFiniteType f] (r : ℕ) (x : X) (x₁' x₂' : X')\n    (hr : letI := (f.residueFieldMap x).hom.toAlgebra\n      Algebra.trdeg ↥(S.residueField (f x)) ↥(X.residueField x) = r)\n    (hx₁ : p x₁' = x) (hx₂ : p x₂' = x)\n    (hr₁ : letI := (f'.residueFieldMap x₁').hom.toAlgebra\n      Algebra.trdeg ↥(S'.residueField (f' x₁')) ↥(X'.residueField x₁') = r)\n    (hr₂ : letI := (f'.residueFieldMap x₂').hom.toAlgebra\n      Algebra.trdeg ↥(S'.residueField (f' x₂')) ↥(X'.residueField x₂') = r) :\n    ∃ x'' : X'', p₁ x'' = x₁' ∧ p₂ x'' = x₂' ∧\n      (letI := (f''.residueFieldMap x'').hom.toAlgebra\n       Algebra.trdeg ↥(S''.residueField (f'' x'')) ↥(X''.residueField x'') = r)",
@@ -5345,7 +5345,7 @@
     {
      "name": "Stacks.Chow.baseChangeFamily_injective",
      "kind": "theorem",
-     "line": 729,
+     "line": 730,
      "private": false,
      "doc": "Base change of families of `r`-cycles on the fibres of `X / S` along a surjective morphism\n`g : S' ⟶ S` is injective: if `g^*α₁ = g^*α₂` then `α₁ = α₂`.",
      "statement": "theorem baseChangeFamily_injective (f : X ⟶ S) [LocallyOfFiniteType f] (g : S' ⟶ S)\n    [Surjective g] (r : ℕ) (α₁ α₂ : FamilyOfCycles f r)\n    (h : baseChangeFamily f g r α₁ = baseChangeFamily f g r α₂) :\n    α₁ = α₂",
@@ -5379,7 +5379,7 @@
     {
      "name": "Stacks.Chow.baseChangeFamilyOfCyclesAddEquiv",
      "kind": "def",
-     "line": 291,
+     "line": 292,
      "private": false,
      "doc": "Base change along a morphism that is bijective on points and\ninduces isomorphisms of residue fields identifies the groups of families of cycles on the\nfibres.",
      "statement": "def baseChangeFamilyOfCyclesAddEquiv\n    {X S S' : Scheme.{u}} (f : X ⟶ S) [LocallyOfFiniteType f]\n    (g : S' ⟶ S) (hg : Function.Bijective g)\n    (hres : ∀ t : S', IsIso (g.residueFieldMap t)) (r : ℕ) :\n    FamilyOfCycles f r ≃+ FamilyOfCycles (pullback.snd f g) r",
@@ -5393,7 +5393,7 @@
     {
      "name": "Stacks.Chow.baseChangeFamilyOfCyclesAddEquiv_apply",
      "kind": "theorem",
-     "line": 302,
+     "line": 303,
      "private": false,
      "doc": "The base-changed family has, on each fibre, the coefficients\nof the original family transported along the canonical map of fibres.",
      "statement": "theorem baseChangeFamilyOfCyclesAddEquiv_apply\n    {X S S' : Scheme.{u}} (f : X ⟶ S) [LocallyOfFiniteType f]\n    (g : S' ⟶ S) (hg : Function.Bijective g)\n    (hres : ∀ t : S', IsIso (g.residueFieldMap t)) (r : ℕ)\n    (α : FamilyOfCycles f r) (t : S') (x : (pullback.snd f g).fiber t) :\n    ((baseChangeFamilyOfCyclesAddEquiv f g hg hres r α) t :\n      AlgebraicCycle ((pullback.snd f g).fiber t) ℤ) x =\n        (α (g t) : AlgebraicCycle (f.fiber (g t)) ℤ)\n          (restrictedFiberMap f (pullback.snd f g) (pullback.fst f g) g\n            pullback.condition t x)",
@@ -6418,7 +6418,7 @@
     {
      "name": "Stacks.Chow.isClosed_supportOfFamily_of_isEffectiveFamily",
      "kind": "theorem",
-     "line": 332,
+     "line": 336,
      "private": false,
      "doc": "**Stacks Project, Tag 0H5W.** Let `f : X ⟶ S` be a morphism of schemes with `S` locally\nNoetherian and `f` locally of finite type, let `r ≥ 0` be an integer and let `α` be a relative\n`r`-cycle on `X/S`. If `α` is effective then its support is closed in `X`.",
      "statement": "theorem isClosed_supportOfFamily_of_isEffectiveFamily (f : X ⟶ S) [LocallyOfFiniteType f]\n    [IsLocallyNoetherian S] (r : ℕ) (α : FamilyOfCycles f r) (hα : IsRelativeCycle f r α)\n    (heff : IsEffectiveFamily f r α) : IsClosed (supportOfFamily f α)",
@@ -6514,7 +6514,7 @@
     {
      "name": "Stacks.Chow.SymPlane.baseChange_quot_ne_alpha",
      "kind": "theorem",
-     "line": 476,
+     "line": 477,
      "private": false,
      "doc": "**Stacks Project, Remark 0H5Y, the characteristic `2` example: there is no cycle `β`.** Let\n`k` be a field of characteristic `2`, `X = A²_k`, `W = X ×_k X` and `Sym²(X) = Spec B` with\n`B = k[u₁ + u₂, u₁u₂, v₁ + v₂, v₁v₂, u₁v₁ + u₂v₂]`. No family `β` of `0`-cycles on the fibres of\n`X ×_k Sym²(X) ⟶ Sym²(X)`, in particular no relative `0`-cycle, pulls back along the quotient\nmorphism `W ⟶ Sym²(X)` to the cycle `α` with `α_{(x₁, x₂)} = [x₁] + [x₂]`: at the generic point\n`η` of the image `V = Spec k[u₁², v₁²]` of the diagonal the cycle `β_η` would be a `0`-cycle on\n`A²_{k(u₁², v₁²)}` whose pullback to `A²_{k(u₁, v₁)}` is twice the rational point `(u₁, v₁)`, which\nis impossible.",
      "statement": "theorem baseChange_quot_ne_alpha\n    (β : FamilyOfCycles (pullback.snd (planeHom k) (symObj k).obj.hom) 0) :\n    baseChangeFamilyOfIsPullback (pullback.snd (planeHom k) (symObj k).obj.hom)\n      (isPullback_overBaseChange (planeHom k) (quot k).hom) 0 β ≠ (alpha k).val.val",
@@ -6528,7 +6528,7 @@
     {
      "name": "Stacks.Chow.SymPlane.not_isRepresentable_of_le",
      "kind": "theorem",
-     "line": 626,
+     "line": 627,
      "private": false,
      "doc": "**Stacks Project, Remark 0H5Y, the characteristic `2` example.** Let `k` be a field of\ncharacteristic `2` and `X = A²_k`. On any full subcategory of the schemes of finite type over\n`k` containing `W = X ×_k X` and the principal open subschemes of `W` and of\n`Sym²(X) = W/⟨σ⟩`, the functor `S' ↦ z^eff(S' ×_k X / S', 0)` is not representable. Such is the\ncategory of weakly normal schemes of finite type over `k`\n(`Stacks.Chow.SymPlane.not_isRepresentable_weaklyNormal`), so replacing seminormality by weak\nnormality does not make the functor representable when the base has points of positive\ncharacteristic.\n\nIf `M` represented the functor, the cycle `α` would be a morphism `W ⟶ M` invariant under the\ninvolution `σ` exchanging the factors, because `α` is; near the generic point of the image of the\ndiagonal it would factor through `W ⟶ Sym²(X)`, and the cycle `β` on `Sym²(X)` corresponding to\nthe factorization would pull back to `α`. There is no such cycle\n(`Stacks.Chow.SymPlane.map_quotAway_ne`).",
      "statement": "theorem not_isRepresentable_of_le (P : ObjectProperty (LocallyOfFiniteTypeOver (Spec (.of k))))\n    (hW : P (squareObj k))\n    (hP : ∀ h : sym k, h ≠ 0 → P (squareAwayObj k h) ∧ P (symAwayObj k h)) :\n    ¬ (P.ι.op ⋙ effectiveRelativeCyclesFunctor (planeHom k) 0).IsRepresentable",
@@ -6542,7 +6542,7 @@
     {
      "name": "Stacks.Chow.SymPlane.map_sym_diagonalRestriction",
      "kind": "theorem",
-     "line": 702,
+     "line": 703,
      "private": false,
      "doc": "**The image of the diagonal in `Sym²(X)` is `V = Spec k[u², v²]`**, in characteristic `2`:\nthe coordinate ring of `Sym²(X)` restricts on the diagonal to `k[u², v²]`.",
      "statement": "theorem map_sym_diagonalRestriction :\n    (sym k).map (diagonalRestriction k) =\n      Algebra.adjoin k {(X 0 : MvPolynomial (Fin 2) k) ^ 2, X 1 ^ 2}",
@@ -6556,7 +6556,7 @@
     {
      "name": "Stacks.Chow.SymPlane.not_isRepresentable_weaklyNormal",
      "kind": "theorem",
-     "line": 828,
+     "line": 829,
      "private": false,
      "doc": "**Stacks Project, Remark 0H5Y, the characteristic `2` example, on weakly normal schemes.**\nLet `k` be a field of characteristic `2` and `X = A²_k`. Call a scheme weakly normal if every\nbirational universal homeomorphism onto it has a section. On the category of weakly normal\nschemes of finite type over `k` the functor `S' ↦ z^eff(S' ×_k X / S', 0)` is not representable:\n`W = X ×_k X` is normal, hence weakly normal, `Sym²(X)` is normal, and so are their principal\nopens (`Stacks.Chow.SymPlane.not_isRepresentable_of_le`).",
      "statement": "theorem not_isRepresentable_weaklyNormal :\n    ¬ ((weaklyNormalOfFiniteType k).ι.op ⋙\n      effectiveRelativeCyclesFunctor (planeHom k) 0).IsRepresentable",
@@ -6664,7 +6664,7 @@
     {
      "name": "Stacks.Chow.cap_add_left",
      "kind": "theorem",
-     "line": 450,
+     "line": 451,
      "private": false,
      "doc": "The action is additive in the family of fibre cycles.",
      "statement": "theorem cap_add_left (C : ChowSituation.{u})\n    {X Y : Scheme.{u}} (s : Y ⟶ C.S) [LocallyOfFiniteType s]\n    (f : X ⟶ Y) [LocallyOfFiniteType f] {r : ℕ}\n    (α₁ α₂ : FamilyOfCycles f r)\n    {e : ℤ} (β : CycleGroup C s e) :\n    letI : LocallyOfFiniteType (f ≫ s) := inferInstance\n    cap C s f (α₁ + α₂) β = cap C s f α₁ β + cap C s f α₂ β",
@@ -6678,7 +6678,7 @@
     {
      "name": "Stacks.Chow.cap_add_right",
      "kind": "theorem",
-     "line": 462,
+     "line": 463,
      "private": false,
      "doc": "The action is additive in the cycle on the base.",
      "statement": "theorem cap_add_right (C : ChowSituation.{u})\n    {X Y : Scheme.{u}} (s : Y ⟶ C.S) [LocallyOfFiniteType s]\n    (f : X ⟶ Y) [LocallyOfFiniteType f] {r : ℕ}\n    (α : FamilyOfCycles f r)\n    {e : ℤ} (β₁ β₂ : CycleGroup C s e) :\n    letI : LocallyOfFiniteType (f ≫ s) := inferInstance\n    cap C s f α (β₁ + β₂) = cap C s f α β₁ + cap C s f α β₂",
@@ -7397,7 +7397,7 @@
     {
      "name": "FormalGlueing.canonicalSectionsAdjunction",
      "kind": "def",
-     "line": 570,
+     "line": 569,
      "private": false,
      "doc": "The compatible-sections functor `H⁰` on module glueing data is right adjoint to the canonical\nglueing-data functor.",
      "statement": "public noncomputable def canonicalSectionsAdjunction\n    {R : Type u} [CommRing R] (S : Type v) [CommRing S] [Algebra R S]\n    {r : ℕ} (f : Fin r → R)\n    (C : FormalGlueing.ModuleGlueingConstruction.{u, v, w} S f) :\n    letI := C.category\n    C.canonical ⊣ C.sections",
@@ -7997,7 +7997,7 @@
     {
      "name": "isRegularRingHom_flat_geometricallyRegular_specialFiber_formallySmooth_tfae_0h7u",
      "kind": "theorem",
-     "line": 1269,
+     "line": 1268,
      "private": false,
      "doc": "Let `f : A → B` be a local homomorphism of Noetherian local rings and assume that the\ncanonical map from `A` to its maximal-ideal-adic completion is regular. Let `k` be the residue\nfield of `A` and let `B̄ = k ⊗[A] B` be the special fibre. The following are equivalent:\n\n1. `f` is regular;\n2. `f` is flat and `B̄` is geometrically regular over `k`;\n3. `f` is flat and `k → B̄` is formally smooth for the maximal-ideal-adic topology;\n4. `f` is formally smooth for the maximal-ideal-adic topology on `B`.",
      "statement": "public theorem isRegularRingHom_flat_geometricallyRegular_specialFiber_formallySmooth_tfae_0h7u\n    {A : Type u} {B : Type v}\n    [CommRing A] [IsNoetherianRing A] [IsLocalRing A]\n    [CommRing B] [IsNoetherianRing B] [IsLocalRing B]\n    (f : A →+* B) [IsLocalHom f]\n    (hA : letI : WithIdeal A := ⟨maximalIdeal A⟩\n      IsRegularRingHom\n        (Completion.coeRingHom : A →+* Completion A)) :\n    letI : Algebra A B := f.toAlgebra\n    let k := ResidueField A\n    let Bbar := k ⊗[A] B\n    List.TFAE [\n      IsRegularRingHom f,\n      Module.Flat A B ∧ Algebra.IsGeometricallyRegular k Bbar,\n      Module.Flat A B ∧\n        RingHom.FormallySmoothNAdic.{max u v}\n          (algebraMap k Bbar) (maximalIdeal Bbar),\n      RingHom.FormallySmoothNAdic.{max u v} f (maximalIdeal B)]",
@@ -8059,7 +8059,7 @@
     {
      "name": "CochainComplex.KFlat.exists_free_kFlat_filtered_resolution",
      "kind": "theorem",
-     "line": 1383,
+     "line": 1380,
      "private": false,
      "doc": "A filtered complex of modules admits a filtered morphism from a complex whose underlying\nterms, filtration steps, and associated graded pieces are free and K-flat, and this morphism is\na quasi-isomorphism on the underlying complex, on every filtration step, and on every associated\ngraded piece.",
      "statement": "public theorem exists_free_kFlat_filtered_resolution\n    (R : Type u) [CommRing R]\n    (K : FilteredObject (CochainComplex (ModuleCat.{u} R) ℤ) ℤᵒᵖ) :\n    ∃ (P : FilteredObject (CochainComplex (ModuleCat.{u} R) ℤ) ℤᵒᵖ) (f : P ⟶ K),\n      (∀ n : ℤ, Module.Free R (P.X.X n)) ∧\n      (∀ i n : ℤ, Module.Free R ((P.filtration.obj (op i)).X n)) ∧\n      (∀ i n : ℤ,\n        Module.Free R (((FilteredObject.gr i).obj P).X n)) ∧\n      P.X.KFlat ∧\n      (∀ i : ℤ, (P.filtration.obj (op i)).KFlat) ∧\n      (∀ i : ℤ, ((FilteredObject.gr i).obj P).KFlat) ∧\n      QuasiIso f.hom ∧\n      (∀ i : ℤ, QuasiIso (f.natTrans.app (op i))) ∧\n      (∀ i : ℤ, QuasiIso ((FilteredObject.gr i).map f))",
@@ -8242,7 +8242,7 @@
     {
      "name": "Stacks.Flatness.LocalizationReduction.isomorphic_to_flat_module_of_localization_and_quotient",
      "kind": "theorem",
-     "line": 502,
+     "line": 501,
      "private": false,
      "doc": "Let `M ∈ D(R)` have no positive cohomology. If its derived base changes to the\nlocalization `R_f` and the quotient `R / fR` are each isomorphic to a flat module placed in\ndegree zero, then `M` is isomorphic to a flat `R`-module placed in degree zero.",
      "statement": "public theorem isomorphic_to_flat_module_of_localization_and_quotient\n    {R : Type u} [CommRing R] (f : R)\n    (M : DerivedCategory (ModuleCat.{max v u} R))\n    (hM : ∀ i : ℤ, 0 < i →\n      IsZero ((DerivedCategory.homologyFunctor (ModuleCat.{max v u} R) i).obj M))\n    (hAway : ∃ F : ModuleCat.{max v u} (Localization.Away f),\n      Module.Flat (Localization.Away f) F ∧\n        Nonempty ((CochainComplex.DerivedExtensionScalars.totalDerivedExtensionScalars\n          (algebraMap R (Localization.Away f))).functor.obj M ≅\n            (DerivedCategory.singleFunctor\n              (ModuleCat.{max v u} (Localization.Away f)) 0).obj F))\n    (hQuot : ∃ F : ModuleCat.{max v u} (R ⧸ Ideal.span {f}),\n      Module.Flat (R ⧸ Ideal.span {f}) F ∧\n        Nonempty ((CochainComplex.DerivedExtensionScalars.totalDerivedExtensionScalars\n          (Ideal.Quotient.mk (Ideal.span {f}))).functor.obj M ≅\n            (DerivedCategory.singleFunctor\n              (ModuleCat.{max v u} (R ⧸ Ideal.span {f})) 0).obj F)) :\n    ∃ F : ModuleCat.{max v u} R, Module.Flat R F ∧\n      Nonempty (M ≅\n        (DerivedCategory.singleFunctor (ModuleCat.{max v u} R) 0).obj F)",
@@ -9091,7 +9091,7 @@
     {
      "name": "Stacks.SheafOfModules.LocalCokernel.isFinitePresentation_cokernel",
      "kind": "theorem",
-     "line": 716,
+     "line": 717,
      "private": false,
      "doc": "**Stacks Project, Tag 0H98.** The cokernel of a morphism from a finite-type sheaf of\nmodules to a finitely presented sheaf of modules on a ringed site is finitely presented.",
      "statement": "theorem isFinitePresentation_cokernel\n    (X : AlgebraicGeometry.RingedSite.{u, v, w})\n    [HasWeakSheafify X.J AddCommGrpCat.{w}]\n    [X.J.WEqualsLocallyBijective AddCommGrpCat.{w}]\n    [∀ U : X.C, HasWeakSheafify (X.J.over U) AddCommGrpCat.{w}]\n    [∀ U : X.C, (X.J.over U).WEqualsLocallyBijective AddCommGrpCat.{w}]\n    {F G : SheafOfModules.{w} (Stacks.SheafOfModules.Tensor.ringSheaf X.O)} (φ : G ⟶ F)\n    [F.IsFinitePresentation] [G.IsFiniteType] :\n    (cokernel φ).IsFinitePresentation",
@@ -9111,7 +9111,7 @@
     {
      "name": "Stacks.Cohomology.DerivedRelativeCupProduct.relativeCupProduct_derivedBaseChangeMap",
      "kind": "theorem",
-     "line": 473,
+     "line": 474,
      "private": false,
      "doc": "**Stacks 0H99: the relative cup product is compatible with a commutative square of ringed\nspaces.**\n\nFor a commutative square `g' ≫ f = f' ≫ g` of ringed spaces and arbitrary `K, L ∈ D(𝒪_X)`, the\nhexagon `RelativeCupProductBaseChangeSquare` commutes at the relative cup product of Stacks 0B68\nfor `f` and for `f'` and the derived base change map of Stacks 08HY: the derived pullback along\n`g` of the cup product for `f`, followed by the base change map and by `Rf'_*` of the comparison\nof Stacks 079U for `g'`, equals the comparison of Stacks 079U for `g`, followed by the base\nchange map in each tensor factor and by the cup product for `f'`.\n\nThere is no boundedness, flatness or quasi-coherence hypothesis on `K` and `L`, and no associator\nor symmetry of `⊗^L` is used: the hexagon has binary tensor products only.",
      "statement": "theorem relativeCupProduct_derivedBaseChangeMap\n    (K L : DerivedCategory (SheafOfModules.{u} (structureSheafRing X))) :\n    RelativeCupProductBaseChangeSquare\n      (Stacks.Cohomology.DerivedAdjunctionOnRingedSpaces.derivedPushforward f)\n      (Stacks.Cohomology.DerivedAdjunctionOnRingedSpaces.derivedPushforward f')\n      (Stacks.Cohomology.DerivedAdjunctionOnRingedSpaces.derivedPullback g)\n      (Stacks.Cohomology.DerivedAdjunctionOnRingedSpaces.derivedPullback g')\n      (Functor.uncurry.obj (Stacks.DerivedTensor.RingedSite.derivedTensorProductFunctor Y.sheaf))\n      (Functor.uncurry.obj (Stacks.DerivedTensor.RingedSite.derivedTensorProductFunctor X.sheaf))\n      (Functor.uncurry.obj (Stacks.DerivedTensor.RingedSite.derivedTensorProductFunctor Y'.sheaf))\n      (Functor.uncurry.obj (Stacks.DerivedTensor.RingedSite.derivedTensorProductFunctor X'.sheaf))\n      (Stacks.Cohomology.DerivedProjectionFormula.pullbackTensorComparison g)\n      (Stacks.Cohomology.DerivedProjectionFormula.pullbackTensorComparison g') K L\n      (relativeCupProduct f K L)\n      (Stacks.Cohomology.DerivedBaseChange.derivedBaseChangeMap g' f' f g sq\n        (((Stacks.DerivedTensor.RingedSite.derivedTensorProductFunctor X.sheaf).obj K).obj L))\n      (Stacks.Cohomology.DerivedBaseChange.derivedBaseChangeMap g' f' f g sq K)\n      (Stacks.Cohomology.DerivedBaseChange.derivedBaseChangeMap g' f' f g sq L)\n      (relativeCupProduct f'\n        ((Stacks.Cohomology.DerivedAdjunctionOnRingedSpaces.derivedPullback g').obj K)\n        ((Stacks.Cohomology.DerivedAdjunctionOnRingedSpaces.derivedPullback g').obj L))",
@@ -9231,7 +9231,7 @@
     {
      "name": "reflects_injections",
      "kind": "theorem",
-     "line": 987,
+     "line": 989,
      "private": false,
      "doc": "**Base change along a universally injective ring map reflects injections.**\nIf `R → S` is universally injective as a map of `R`-modules and\n`f ⊗_R id_S : M ⊗[R] S → N ⊗[R] S` is injective, then `f` is injective.",
      "statement": "theorem reflects_injections\n    {R : Type u} [CommRing R] {S : Type u} [CommRing S] [Algebra R S]\n    (hRS : UniversallyInjective (Algebra.linearMap R S))\n    {M : Type u} [AddCommGroup M] [Module R M]\n    {N : Type u} [AddCommGroup N] [Module R N]\n    (f : M →ₗ[R] N)\n    (hf : Function.Injective (LinearMap.rTensor S f)) :\n    Function.Injective f",
@@ -9245,7 +9245,7 @@
     {
      "name": "reflects_surjections",
      "kind": "theorem",
-     "line": 1002,
+     "line": 1004,
      "private": false,
      "doc": "**Base change along a universally injective ring map reflects surjections.**\nIf `R → S` is universally injective as a map of `R`-modules and\n`f ⊗_R id_S : M ⊗[R] S → N ⊗[R] S` is surjective, then `f` is surjective.",
      "statement": "theorem reflects_surjections\n    {R : Type u} [CommRing R] {S : Type u} [CommRing S] [Algebra R S]\n    (hRS : UniversallyInjective (Algebra.linearMap R S))\n    {M : Type u} [AddCommGroup M] [Module R M]\n    {N : Type u} [AddCommGroup N] [Module R N]\n    (f : M →ₗ[R] N)\n    (hf : Function.Surjective (LinearMap.rTensor S f)) :\n    Function.Surjective f",
@@ -9268,7 +9268,7 @@
     {
      "name": "reflects_isomorphisms",
      "kind": "theorem",
-     "line": 1033,
+     "line": 1035,
      "private": false,
      "doc": "**Base change along a universally injective ring map reflects isomorphisms.**\nIf `R → S` is universally injective as a map of `R`-modules and\n`f ⊗_R id_S : M ⊗[R] S → N ⊗[R] S` is bijective, then `f` is bijective.",
      "statement": "theorem reflects_isomorphisms\n    {R : Type u} [CommRing R] {S : Type u} [CommRing S] [Algebra R S]\n    (hRS : UniversallyInjective (Algebra.linearMap R S))\n    {M : Type u} [AddCommGroup M] [Module R M]\n    {N : Type u} [AddCommGroup N] [Module R N]\n    (f : M →ₗ[R] N)\n    (hf : Function.Bijective (LinearMap.rTensor S f)) :\n    Function.Bijective f",

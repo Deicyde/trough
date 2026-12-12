@@ -8,13 +8,13 @@ proof: formalized
 
 # 61.15 Compact generation
 
-Section 61.15 of the Stacks Project, [Tag 0994](https://stacks.math.columbia.edu/tag/0994). 1 tag here is carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 61.15 of the Stacks Project, [Tag 0994](https://stacks.math.columbia.edu/tag/0994). 1 tag here is carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0F4Q, a lemma
 
 [Tag 0F4Q](https://stacks.math.columbia.edu/tag/0F4Q) in the Stacks Project.
 
-**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_bigProetaleOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 346](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L346). The attribute's comment: “clause (6): the derived category of sheaves of modules over a sheaf of rings on the big pro-étale site (Sch/S)\_proétale of a scheme S in a chosen big pro-étale site”.
+**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_bigProetaleOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 346](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L346). The attribute's comment: “clause (6): the derived category of sheaves of modules over a sheaf of rings on the big pro-étale site (Sch/S)\_proétale of a scheme S in a chosen big pro-étale site”.
 
 > For a sheaf of rings `𝒜` on the big pro-étale site of a scheme `S`, the unbounded derived
 > category of sheaves of `𝒜`-modules is compactly generated.
@@ -26,7 +26,7 @@ theorem isCompactlyGenerated_derivedCategory_bigProetaleOver
       (DerivedCategory (SheafOfModules.{u + 1} 𝒜))
 ```
 
-**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_bigProetaleOver_abelian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 386](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L386). The attribute's comment: “clause (4): the derived category of abelian sheaves on the big pro-étale site (Sch/S)\_proétale of a scheme S in a chosen big pro-étale site”.
+**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_bigProetaleOver_abelian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 386](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L386). The attribute's comment: “clause (4): the derived category of abelian sheaves on the big pro-étale site (Sch/S)\_proétale of a scheme S in a chosen big pro-étale site”.
 
 > The unbounded derived category of abelian sheaves on the big pro-étale site of a scheme `S`
 > is compactly generated.
@@ -37,7 +37,7 @@ theorem isCompactlyGenerated_derivedCategory_bigProetaleOver_abelian :
       (DerivedCategory (Sheaf (BigProetaleOver.topology B S hS) AddCommGrpCat.{u + 1}))
 ```
 
-**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_bigProetaleOver_constant`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 403](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L403). The attribute's comment: “clause (5): the derived category of sheaves of Λ-modules, for a ring Λ, on the big pro-étale site (Sch/S)\_proétale of a scheme S in a chosen big pro-étale site”.
+**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_bigProetaleOver_constant`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 403](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L403). The attribute's comment: “clause (5): the derived category of sheaves of Λ-modules, for a ring Λ, on the big pro-étale site (Sch/S)\_proétale of a scheme S in a chosen big pro-étale site”.
 
 > For a ring `Λ`, the unbounded derived category of sheaves of `Λ`-modules on the big
 > pro-étale site of a scheme `S`, the sheaves of modules over the constant sheaf of rings with
@@ -51,7 +51,7 @@ theorem isCompactlyGenerated_derivedCategory_bigProetaleOver_constant (Λ : Type
           (RingCat.of (ULift.{u + 1} Λ)))))
 ```
 
-**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_smallProetale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 414](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L414). The attribute's comment: “clause (3): the derived category of sheaves of modules over a sheaf of rings on the small pro-étale site S\_proétale of a scheme S in a chosen big pro-étale site”.
+**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_smallProetale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 414](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L414). The attribute's comment: “clause (3): the derived category of sheaves of modules over a sheaf of rings on the small pro-étale site S\_proétale of a scheme S in a chosen big pro-étale site”.
 
 > For a sheaf of rings `𝒜` on the small pro-étale site of a scheme `S`, the unbounded derived
 > category of sheaves of `𝒜`-modules is compactly generated.
@@ -63,7 +63,7 @@ theorem isCompactlyGenerated_derivedCategory_smallProetale
       (DerivedCategory (SheafOfModules.{u + 1} 𝒜))
 ```
 
-**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_smallProetale_constant`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 432](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L432). The attribute's comment: “clause (2): the derived category of sheaves of Λ-modules, for a ring Λ, on the small pro-étale site S\_proétale of a scheme S in a chosen big pro-étale site”.
+**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_smallProetale_constant`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 432](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L432). The attribute's comment: “clause (2): the derived category of sheaves of Λ-modules, for a ring Λ, on the small pro-étale site S\_proétale of a scheme S in a chosen big pro-étale site”.
 
 > For a ring `Λ`, the unbounded derived category of sheaves of `Λ`-modules on the small
 > pro-étale site of a scheme `S`, the sheaves of modules over the constant sheaf of rings with
@@ -77,7 +77,7 @@ theorem isCompactlyGenerated_derivedCategory_smallProetale_constant (Λ : Type u
           (RingCat.of (ULift.{u + 1} Λ)))))
 ```
 
-**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_smallProetale_abelian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 443](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L443). The attribute's comment: “clause (1): the derived category of abelian sheaves on the small pro-étale site S\_proétale of a scheme S in a chosen big pro-étale site”.
+**`AlgebraicGeometry.ProEtale.isCompactlyGenerated_derivedCategory_smallProetale_abelian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean, line 443](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ProEtale/CompactGeneration.lean#L443). The attribute's comment: “clause (1): the derived category of abelian sheaves on the small pro-étale site S\_proétale of a scheme S in a chosen big pro-étale site”.
 
 > The unbounded derived category of abelian sheaves on the small pro-étale site of a scheme
 > `S` is compactly generated.
@@ -95,4 +95,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 61.15, Tag 0994](https://stacks.math.columbia.edu/tag/0994)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

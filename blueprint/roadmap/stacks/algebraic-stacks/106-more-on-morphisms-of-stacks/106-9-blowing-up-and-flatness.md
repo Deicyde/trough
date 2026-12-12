@@ -8,13 +8,13 @@ proof: formalized
 
 # 106.9 Blowing up and flatness
 
-Section 106.9 of the Stacks Project, [Tag 0CQ3](https://stacks.math.columbia.edu/tag/0CQ3). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 106.9 of the Stacks Project, [Tag 0CQ3](https://stacks.math.columbia.edu/tag/0CQ3). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0CQ4, a lemma
 
 [Tag 0CQ4](https://stacks.math.columbia.edu/tag/0CQ4) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.AlgebraicStacks.exists_admissibleBlowup_flat_finitePresentation_closedSubstack`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/FlatteningByBlowupStack.lean, line 42](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/FlatteningByBlowupStack.lean#L42).
+**`AlgebraicGeometry.Stack.AlgebraicStacks.exists_admissibleBlowup_flat_finitePresentation_closedSubstack`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/FlatteningByBlowupStack.lean, line 42](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/FlatteningByBlowupStack.lean#L42).
 
 > **Flattening by blowing up.** Let `f : 𝒳 ⟶ Y` be a 1-morphism from an algebraic stack to an
 > algebraic space and `V ⊆ Y` an open subspace, with (1) `Y` quasi-compact and quasi-separated, (2)
@@ -62,4 +62,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 106.9, Tag 0CQ3](https://stacks.math.columbia.edu/tag/0CQ3)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

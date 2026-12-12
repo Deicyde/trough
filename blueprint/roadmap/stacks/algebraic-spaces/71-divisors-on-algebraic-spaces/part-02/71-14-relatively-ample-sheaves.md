@@ -8,13 +8,13 @@ proof: formalized
 
 # 71.14 Relatively ample sheaves
 
-Section 71.14 of the Stacks Project, [Tag 0D30](https://stacks.math.columbia.edu/tag/0D30). 7 tags here are carried by 15 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 71.14 of the Stacks Project, [Tag 0D30](https://stacks.math.columbia.edu/tag/0D30). 7 tags here are carried by 15 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0D31, a definition
 
 [Tag 0D31](https://stacks.math.columbia.edu/tag/0D31) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsRelativelyAmple`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 178](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L178).
+**`AlgebraicGeometry.Space.IsRelativelyAmple`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 178](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L178).
 
 > **Stacks 0D31.** A module `L` on an algebraic space `X` is *ample relative to*
 > `f : X ⟶ Y`, or *`f`-ample*, when `f` is representable and, for every scheme `T` over the base
@@ -31,7 +31,7 @@ def IsRelativelyAmple {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y)
 
 [Tag 0D32](https://stacks.math.columbia.edu/tag/0D32) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsRelativelyAmple.isRepresentable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleOverScheme.lean, line 59](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleOverScheme.lean#L59). The attribute's comment: “the source is a scheme”.
+**`AlgebraicGeometry.Space.IsRelativelyAmple.isRepresentable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleOverScheme.lean, line 59](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleOverScheme.lean#L59). The attribute's comment: “the source is a scheme”.
 
 > If a module is ample relative to `f : X ⟶ Y` and the algebraic space `Y` is a scheme, then
 > the algebraic space `X` is a scheme.
@@ -42,7 +42,7 @@ theorem IsRelativelyAmple.isRepresentable {X Y : AlgebraicSpaces B S hS} {f : X 
     [Y.obj.IsRepresentable] : X.obj.IsRepresentable
 ```
 
-**`AlgebraicGeometry.Space.isRelativelyAmple_iff_exists_scheme`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleOverScheme.lean, line 145](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleOverScheme.lean#L145).
+**`AlgebraicGeometry.Space.isRelativelyAmple_iff_exists_scheme`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleOverScheme.lean, line 145](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleOverScheme.lean#L145).
 
 > Let `f : X ⟶ Y` be a morphism of algebraic spaces over the base, let `L` be
 > an invertible `𝒪_X`-module, and assume that the algebraic space `Y` is the scheme `V`. The
@@ -72,7 +72,7 @@ theorem isRelativelyAmple_iff_exists_scheme {X Y : AlgebraicSpaces B S hS} (f : 
 
 [Tag 0D33](https://stacks.math.columbia.edu/tag/0D33) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isRelativelyAmple_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 268](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L268).
+**`AlgebraicGeometry.Space.isRelativelyAmple_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 268](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L268).
 
 > **Stacks 0D33.** Relative ampleness is stable under arbitrary base change of algebraic
 > spaces: if `L` is `f`-ample and `f' : X' ⟶ Y'` is the base change of `f : X ⟶ Y` along
@@ -89,7 +89,7 @@ theorem isRelativelyAmple_baseChange {X Y X' Y' : AlgebraicSpaces B S hS} {f : X
 
 [Tag 0D34](https://stacks.math.columbia.edu/tag/0D34) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsRelativelyAmple.relativelyRepresentable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 193](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L193). The attribute's comment: “representable”.
+**`AlgebraicGeometry.Space.IsRelativelyAmple.relativelyRepresentable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 193](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L193). The attribute's comment: “representable”.
 
 > **Stacks 0D34, representability.** A relatively ample module is ample relative to a
 > representable morphism.
@@ -100,7 +100,7 @@ theorem IsRelativelyAmple.relativelyRepresentable {X Y : AlgebraicSpaces B S hS}
     yoneda.relativelyRepresentable f.hom
 ```
 
-**`AlgebraicGeometry.Space.IsRelativelyAmple.isQuasiCompact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 237](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L237). The attribute's comment: “quasi-compact”.
+**`AlgebraicGeometry.Space.IsRelativelyAmple.isQuasiCompact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 237](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L237). The attribute's comment: “quasi-compact”.
 
 > **Stacks 0D34, quasi-compactness.** A morphism of algebraic spaces admitting a relatively
 > ample module is quasi-compact.
@@ -115,7 +115,7 @@ theorem IsRelativelyAmple.isQuasiCompact {X Y : AlgebraicSpaces B S hS} {f : X �
     IsQuasiCompact B S hS f.hom
 ```
 
-**`AlgebraicGeometry.Space.IsRelativelyAmple.isSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 254](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L254). The attribute's comment: “separated”. References: EGA II (4.6.3), “more general”.
+**`AlgebraicGeometry.Space.IsRelativelyAmple.isSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 254](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L254). The attribute's comment: “separated”. References: EGA II (4.6.3), “more general”.
 
 > **Stacks 0D34, separatedness.** A morphism of algebraic spaces admitting a relatively ample
 > module is separated.
@@ -136,7 +136,7 @@ theorem IsRelativelyAmple.isSeparated {X Y : AlgebraicSpaces B S hS} {f : X ⟶ 
 
 [Tag 0D35](https://stacks.math.columbia.edu/tag/0D35) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isRelativelyAmple_of_isRelativelyAmple_baseChange_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleEtaleSourceScheme.lean, line 292](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleEtaleSourceScheme.lean#L292). The attribute's comment: “(2) implies (1)”.
+**`AlgebraicGeometry.Space.isRelativelyAmple_of_isRelativelyAmple_baseChange_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleEtaleSourceScheme.lean, line 292](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleEtaleSourceScheme.lean#L292). The attribute's comment: “(2) implies (1)”.
 
 > **Stacks 0D35, (2) implies (1).** Let `g : V ⟶ U` be a morphism of algebraic spaces which
 > are the affine schemes `V₀` and `U₀`, induced by a surjective étale `h₀ : V₀ ⟶ U₀`, let
@@ -165,7 +165,7 @@ theorem isRelativelyAmple_of_isRelativelyAmple_baseChange_etale (hsq : IsPullbac
     IsRelativelyAmple B S hS f L
 ```
 
-**`AlgebraicGeometry.Space.isRelativelyAmple_iff_isRelativelyAmple_baseChange_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleEtaleSourceScheme.lean, line 322](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleEtaleSourceScheme.lean#L322).
+**`AlgebraicGeometry.Space.isRelativelyAmple_iff_isRelativelyAmple_baseChange_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleEtaleSourceScheme.lean, line 322](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleEtaleSourceScheme.lean#L322).
 
 > **Stacks 0D35.** Let `g : V ⟶ U` be a morphism of algebraic spaces which are the affine
 > schemes `V₀` and `U₀`, induced by a surjective étale morphism `h₀ : V₀ ⟶ U₀`, let `f : X ⟶ U` be
@@ -199,7 +199,7 @@ theorem isRelativelyAmple_iff_isRelativelyAmple_baseChange_etale (hsq : IsPullba
 
 [Tag 0D36](https://stacks.math.columbia.edu/tag/0D36) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isRelativelyAmple_iff_forall_isAmpleOnBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean, line 110](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean#L110). The attribute's comment: “parts (1) and (2), which the source calls equivalent by definition and which the library's Tag 0D31 predicate makes so here too”.
+**`AlgebraicGeometry.Space.isRelativelyAmple_iff_forall_isAmpleOnBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean, line 110](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean#L110). The attribute's comment: “parts (1) and (2), which the source calls equivalent by definition and which the library's Tag 0D31 predicate makes so here too”.
 
 > **Stacks 0D36, parts (1) and (2).** A module is ample relative to `f : X ⟶ Y` precisely when
 > every base change of `f` along a scheme of the site is represented by a scheme carrying a
@@ -217,7 +217,7 @@ theorem isRelativelyAmple_iff_forall_isAmpleOnBaseChange {X Y : AlgebraicSpaces 
         IsAmpleOnBaseChange B S hS f L T g
 ```
 
-**`AlgebraicGeometry.Space.isAmpleOnBaseChange_of_isRelativelyAmple`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean, line 128](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean#L128). The attribute's comment: “part (1) implies part (2) at a single base change, hence part (1) implies part (3) by restriction to affine Z”.
+**`AlgebraicGeometry.Space.isAmpleOnBaseChange_of_isRelativelyAmple`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean, line 128](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean#L128). The attribute's comment: “part (1) implies part (2) at a single base change, hence part (1) implies part (3) by restriction to affine Z”.
 
 > **Stacks 0D36, part (1) implies part (3).** For a relatively ample module the base change of
 > `f` along any scheme of the site is a scheme carrying a relatively ample pullback; part (3) of
@@ -230,7 +230,7 @@ theorem isAmpleOnBaseChange_of_isRelativelyAmple {X Y : AlgebraicSpaces B S hS} 
     IsAmpleOnBaseChange B S hS f L T g
 ```
 
-**`AlgebraicGeometry.Space.exists_etaleChart_isAmpleOnBaseChange_of_isRelativelyAmple`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean, line 140](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean#L140). The attribute's comment: “part (1) implies part (4): a surjective etale chart of the base over which the pullback is a scheme with ample pullback”.
+**`AlgebraicGeometry.Space.exists_etaleChart_isAmpleOnBaseChange_of_isRelativelyAmple`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean, line 140](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean#L140). The attribute's comment: “part (1) implies part (4): a surjective etale chart of the base over which the pullback is a scheme with ample pullback”.
 
 > **Stacks 0D36, part (1) implies part (4).** A module ample relative to `f : X ⟶ Y` admits a
 > scheme `V` of the site and a surjective étale morphism `yoneda.obj V ⟶ Y` over which the base
@@ -251,7 +251,7 @@ theorem exists_etaleChart_isAmpleOnBaseChange_of_isRelativelyAmple
       IsAmpleOnBaseChange B S hS f L V g
 ```
 
-**`AlgebraicGeometry.Space.relativelyRepresentable_of_forall_affine_isAmpleOnBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean, line 164](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean#L164). The attribute's comment: “part (3) implies the REPRESENTABILITY clause of part (2) — every base change to a scheme is a scheme — unconditionally. The ampleness clause of that implication is not proved here; see `isRelativelyAmple_tfae_of_isInvertible`”.
+**`AlgebraicGeometry.Space.relativelyRepresentable_of_forall_affine_isAmpleOnBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean, line 164](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteria.lean#L164). The attribute's comment: “part (3) implies the REPRESENTABILITY clause of part (2) — every base change to a scheme is a scheme — unconditionally. The ampleness clause of that implication is not proved here; see `isRelativelyAmple_tfae_of_isInvertible`”.
 
 > **Stacks 0D36, the schematic half of part (3) implies part (2).** If the base change of
 > `f : X ⟶ Y` along every affine object of the site is a scheme, then the base change of `f` along
@@ -269,7 +269,7 @@ theorem relativelyRepresentable_of_forall_affine_isAmpleOnBaseChange
     yoneda.relativelyRepresentable f.hom
 ```
 
-**`AlgebraicGeometry.Space.isRelativelyAmple_tfae_of_isInvertible`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteriaComplete.lean, line 475](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteriaComplete.lean#L475).
+**`AlgebraicGeometry.Space.isRelativelyAmple_tfae_of_isInvertible`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteriaComplete.lean, line 475](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleBaseChangeCriteriaComplete.lean#L475).
 
 > **Stacks 0D36.** Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S` and `L` an
 > invertible `𝒪_X`-module. The following are equivalent:
@@ -315,7 +315,7 @@ theorem isRelativelyAmple_tfae_of_isInvertible {X Y : AlgebraicSpaces B S hS} (f
 
 [Tag 0GUQ](https://stacks.math.columbia.edu/tag/0GUQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isQuasiAffineHom_iff_isRelativelyAmple_unit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 313](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L313). References: EGA II (5.1.6), “more general”.
+**`AlgebraicGeometry.Space.isQuasiAffineHom_iff_isRelativelyAmple_unit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean, line 313](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmple.lean#L313). References: EGA II (5.1.6), “more general”.
 
 > **Stacks 0GUQ.** A morphism `f : X ⟶ Y` of algebraic spaces is quasi-affine if and only if
 > the structure sheaf `𝒪_X` is `f`-relatively ample.
@@ -343,4 +343,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 71.14, Tag 0D30](https://stacks.math.columbia.edu/tag/0D30)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

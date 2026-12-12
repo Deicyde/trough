@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "ea58435651f8d008abd1b5ec5e534e75a56957bb",
+ "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
  "tags": [
   {
    "tag": "0C00",
@@ -2772,7 +2772,7 @@
     {
      "name": "AlgebraicGeometry.numberOfBranches_eq_encard_normalizationFiber",
      "kind": "theorem",
-     "line": 77,
+     "line": 76,
      "private": false,
      "doc": "The number of branches at a point equals the number of points of the normalization above it.",
      "statement": "public theorem numberOfBranches_eq_encard_normalizationFiber\n    (X : Scheme.{u})\n    (hX : ∀ U : X.Opens, IsCompact (U : Set X) → (irreducibleComponents U).Finite)\n    (x : X) :\n    AlgebraicGeometry.numberOfBranches X x =\n      Set.encard {y : Scheme.normalizationScheme X hX |\n        Scheme.normalization X hX y = x}",
@@ -2786,7 +2786,7 @@
     {
      "name": "AlgebraicGeometry.numberOfGeometricBranches_eq_card_sigma_sepDegree_normalization",
      "kind": "theorem",
-     "line": 112,
+     "line": 111,
      "private": false,
      "doc": "The number of geometric branches at a point is the sum, over the points of the normalization\nabove it, of the separable degrees of the corresponding residue-field extensions, interpreted\nas the extended cardinality of the sigma type of these multiplicities.",
      "statement": "public theorem numberOfGeometricBranches_eq_card_sigma_sepDegree_normalization\n    (X : Scheme.{u})\n    (hX : ∀ U : X.Opens, IsCompact (U : Set X) → (irreducibleComponents U).Finite)\n    (x : X) :\n    AlgebraicGeometry.numberOfGeometricBranches X x =\n      ENat.card (Σ y : {y : Scheme.normalizationScheme X hX //\n          Scheme.normalization X hX y = x},\n        letI := (((X.residueFieldCongr y.property).inv ≫\n          (Scheme.normalization X hX).residueFieldMap y).hom).toAlgebra\n        (Field.sepDegree (X.residueField x)\n          ((Scheme.normalizationScheme X hX).residueField y)).ord.ToType)",
@@ -2879,7 +2879,7 @@
     {
      "name": "Ring.deltaInvariant_eq_numberOfBranches_sub_one_of_adicCompletion_algEquiv_multicross",
      "kind": "theorem",
-     "line": 333,
+     "line": 332,
      "private": false,
      "doc": "**A coefficient-compatible multicross description of the completion, with one factor for\neach branch, forces equality in the delta-invariant bound.**",
      "statement": "theorem deltaInvariant_eq_numberOfBranches_sub_one_of_adicCompletion_algEquiv_multicross\n    (k : Type u) (A : Type v) [Field k] [IsSepClosed k] [CommRing A] [Algebra k A]\n    [IsLocalRing A] [IsReduced A] (hNagata : IsNagataRing A)\n    (hdim : ringKrullDim A = 1) (_hres : Nonempty (ResidueField A ≃ₐ[k] k))\n    (n : ℕ) (hn : numberOfBranchesOfLocalRing A = n)\n    (e : AdicCompletion (maximalIdeal A) A ≃+* multicross k n)\n    (_he : e.toRingHom.comp (algebraMap k (AdicCompletion (maximalIdeal A) A)) =\n      (RingHom.pi fun _ : Fin n ↦ PowerSeries.C).codRestrict\n        (multicross k n) (by\n          intro a\n          rw [mem_multicross]\n          simp)) :\n    Ring.deltaInvariant A = numberOfBranchesOfLocalRing A - 1",
@@ -2954,7 +2954,7 @@
     {
      "name": "Stacks.Curves.isMulticrossSingularity_tfae",
      "kind": "theorem",
-     "line": 3080,
+     "line": 3076,
      "private": false,
      "doc": "**Stacks 0C1X.** Let `k` be an algebraically closed field, `X` a reduced algebraic\none-dimensional `k`-scheme and `x ∈ X` a closed point whose local ring is not regular. The\nfollowing are equivalent:\n\n1. `x` defines a multicross singularity;\n2. the delta invariant of `X` at `x` is the number of branches of `X` at `x` minus one;\n3. there is a sequence of morphisms `U_n ⟶ U_{n-1} ⟶ … ⟶ U_0 = U ⊆ X` with `U` an open\n   neighbourhood of `x`, with `U_n` nonsingular, and with every step a glueing of two points as\n   in Example 0C1J.\n\nThe equivalence of (1) and (2) is\n`Stacks.Curves.isMulticrossSingularity_iff_deltaInvariant_eq_of_not_isRegularLocalRing`, which\nis Tag 0C1V read at a point of a scheme. For (3) implies (1) the completion at the point glued\nin each step is the pair pullback of the two completions above it, hence a multicross ring or a\nfield, and over every other point the step is an isomorphism on stalks. For (1) implies (3) an\nopen neighbourhood on which `x` is the only singular point is chosen, Tag 0C1L factors its\nnormalization morphism into glueings of two points and squishings of tangent vectors, and no\nstep is a squishing because a multicross completion is seminormal while a squishing produces a\nnon-seminormal completion.",
      "statement": "theorem isMulticrossSingularity_tfae\n    (k : Type u) [Field k] [IsAlgClosed k] (X : Scheme.{u})\n    [X.Over (AlgebraicGeometry.Spec (.of k))]\n    [LocallyOfFiniteType (X ↘ AlgebraicGeometry.Spec (.of k))]\n    [QuasiCompact (X ↘ AlgebraicGeometry.Spec (.of k))] [IsReduced X]\n    (hX : topologicalKrullDim X = 1) (x : X) (hx : IsClosed ({x} : Set X))\n    (hsing : ¬ IsRegularLocalRing (X.presheaf.stalk x)) :\n    List.TFAE\n      [Stacks.Curves.IsMulticrossSingularity k X x,\n        Ring.deltaInvariant (X.presheaf.stalk x) = numberOfBranches X x - 1,\n        HasNonsingularGlueingResolution k X x]",
@@ -4219,7 +4219,7 @@
     {
      "name": "isPRing_henselization_and_strictHenselization",
      "kind": "theorem",
-     "line": 1209,
+     "line": 1208,
      "private": false,
      "doc": "The henselization and strict henselization of a local `P`-ring are `P`-rings when `P` is\nlocal on the target, ascends along regular maps, descends along faithfully flat maps, and is\npreserved by separable algebraic extensions of the ground field.",
      "statement": "public theorem isPRing_henselization_and_strictHenselization\n    (P : RingMapProperty.{max u (max v (max w x)), max u (max v (max w x))})\n    (hB : ∀ (k R : Type (max u (max v (max w x))))\n      [Field k] [CommRing R] [Algebra k R]\n      [IsNoetherianRing R],\n      (∀ q : PrimeSpectrum R, P (algebraMap k (Localization.AtPrime q.asIdeal))) ↔\n        P (algebraMap k R))\n    (hC : ∀ (R S T : Type (max u (max v (max w x))))\n      [CommRing R] [CommRing S] [CommRing T]\n      [Algebra R S] [Algebra S T] [Algebra R T] [IsScalarTower R S T]\n      [IsNoetherianRing R] [IsNoetherianRing S] [IsNoetherianRing T]\n      [Module.Flat R S] [Module.Flat S T],\n      (∀ p : PrimeSpectrum R,\n        P.Holds (algebraMap p.asIdeal.ResidueField (p.asIdeal.Fiber S))) →\n      (∀ q : PrimeSpectrum S,\n        Algebra.IsGeometricallyRegular q.asIdeal.ResidueField (q.asIdeal.Fiber T)) →\n      ∀ p : PrimeSpectrum R,\n        P.Holds (algebraMap p.asIdeal.ResidueField (p.asIdeal.Fiber T)))\n    (hD : ∀ (R S T : Type (max u (max v (max w x))))\n      [CommRing R] [CommRing S] [CommRing T]\n      [Algebra R S] [Algebra S T] [Algebra R T] [IsScalarTower R S T]\n      [IsNoetherianRing R] [IsNoetherianRing S] [IsNoetherianRing T]\n      [Module.Flat R S] [Module.FaithfullyFlat S T],\n      (∀ p : PrimeSpectrum R,\n        P.Holds (algebraMap p.asIdeal.ResidueField (p.asIdeal.Fiber T))) →\n      ∀ p : PrimeSpectrum R,\n        P.Holds (algebraMap p.asIdeal.ResidueField (p.asIdeal.Fiber S)))\n    (hE : ∀ (k K R : Type (max u (max v (max w x))))\n      [Field k] [Field K] [CommRing R]\n      [Algebra k K] [Algebra K R] [Algebra k R] [IsScalarTower k K R]\n      [IsNoetherianRing R],\n      Algebra.IsAlgebraic k K → Algebra.IsSeparable k K →\n        P (algebraMap k R) → P (algebraMap K R))\n    (R : Type u) (Rh : Type w) (Rsh : Type x)\n    [CommRing R] [IsLocalRing R]\n    [CommRing Rh] [IsLocalRing Rh] [Algebra R Rh]\n    [CommRing Rsh] [IsLocalRing Rsh] [Algebra R Rsh]\n    (ksep : Type v) [Field ksep] [Algebra (ResidueField R) ksep]\n    [IsSepClosure (ResidueField R) ksep]\n    [IsHenselization R (ResidueField R) Rh]\n    [IsHenselization R ksep Rsh]\n    (hR : IsPRingAt.{u, max v (max w x), max v (max w x)} P R) :\n    IsPRingAt.{w, max u (max v x), max u (max v x)} P Rh ∧\n      IsPRingAt.{x, max u (max v w), max u (max v w)} P Rsh",
@@ -4394,7 +4394,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.normalizationPushforwardStalkEquivIntegralClosureReductionFractionRing",
      "kind": "def",
-     "line": 619,
+     "line": 514,
      "private": false,
      "doc": "The stalk of the pushforward of the structure sheaf of the normalization is canonically\nisomorphic, as an `𝒪_{X,x}`-algebra, to the integral closure of `𝒪_{X,x}` in the total ring of\nfractions of its reduction.",
      "statement": "public noncomputable def\n    normalizationPushforwardStalkEquivIntegralClosureReductionFractionRing\n    (X : Scheme.{u})\n    (hX : ∀ U : X.Opens, IsCompact (U : Set X) → (irreducibleComponents U).Finite)\n    (x : X) :\n    let A := X.presheaf.stalk x\n    letI : Algebra A (normalizationPushforwardStalk X hX x) :=\n      normalizationPushforwardStalkAlgebra X hX x\n    letI : Algebra A (FractionRing (A ⧸ _root_.nilradical A)) :=\n      (Stacks.NormalizationStalkAmbient.reductionFractionRingHom A).toAlgebra\n    normalizationPushforwardStalk X hX x ≃ₐ[A]\n      integralClosure A (FractionRing (A ⧸ _root_.nilradical A))",
@@ -4408,7 +4408,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.normalizationPushforwardStalkEquivIntegralClosureMinimalPrimeResidueFields",
      "kind": "def",
-     "line": 699,
+     "line": 592,
      "private": false,
      "doc": "The stalk of the pushforward of the structure sheaf of the normalization is canonically\nisomorphic, as an `𝒪_{X,x}`-algebra, to the integral closure of `𝒪_{X,x}` in the product of the\nresidue fields of its minimal primes.",
      "statement": "public noncomputable def\n    normalizationPushforwardStalkEquivIntegralClosureMinimalPrimeResidueFields\n    (X : Scheme.{u})\n    (hX : ∀ U : X.Opens, IsCompact (U : Set X) → (irreducibleComponents U).Finite)\n    (x : X) :\n    let A := X.presheaf.stalk x\n    letI (p : minimalPrimes A) : p.val.IsPrime := p.property.1.1\n    letI : Algebra A (normalizationPushforwardStalk X hX x) :=\n      normalizationPushforwardStalkAlgebra X hX x\n    letI : Algebra A (minimalPrimes.residueFieldProduct A) :=\n      (minimalPrimes.residueFieldProductHom A).toAlgebra\n    normalizationPushforwardStalk X hX x ≃ₐ[A]\n      integralClosure A (minimalPrimes.residueFieldProduct A)",
@@ -5346,7 +5346,7 @@
     {
      "name": "AlgebraicGeometry.deltaInvariant_stalk_baseChange",
      "kind": "lemma",
-     "line": 699,
+     "line": 687,
      "private": false,
      "doc": "The delta invariant of a reduced one-dimensional point whose normalization has separable\nresidue fields is unchanged at any one-dimensional point above it after extending the field.",
      "statement": "public lemma deltaInvariant_stalk_baseChange\n    (k K : Type u) [Field k] [Field K] [Algebra k K]\n    {X : Scheme.{u}} (f : X ⟶ Spec (.of k)) [LocallyOfFiniteType f]\n    (x : X)\n    (y : (pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K))) : Scheme.{u}))\n    (hy : pullback.fst f (Spec.map (CommRingCat.ofHom (algebraMap k K))) y = x)\n    (hred : _root_.IsReduced (X.presheaf.stalk x))\n    (hdimX : ringKrullDim (X.presheaf.stalk x) = 1)\n    (hsep :\n      let Xnorm := normalizationSchemeOverField k f\n      let ν := normalizationOverField k f\n      ∀ x' : Xnorm, ν x' = x →\n        letI : Algebra k (Xnorm.residueField x') :=\n          ((Scheme.ΓSpecIso (.of k)).inv ≫ (ν ≫ f).appTop ≫ Xnorm.Γevaluation x').hom.toAlgebra\n        Algebra.IsTranscendentalSeparable k (Xnorm.residueField x'))\n    (hdimY : ringKrullDim\n      ((pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K))) : Scheme.{u}).presheaf.stalk y)\n        = 1) :\n    Ring.deltaInvariant (X.presheaf.stalk x) =\n      Ring.deltaInvariant\n        ((pullback f\n          (Spec.map (CommRingCat.ofHom (algebraMap k K))) : Scheme.{u}).presheaf.stalk y)",
@@ -5366,7 +5366,7 @@
     {
      "name": "AlgebraicGeometry.numberOfGeometricBranches_baseChange_fieldExtension",
      "kind": "theorem",
-     "line": 1030,
+     "line": 1027,
      "private": false,
      "doc": "The number of geometric branches at a point of a scheme locally of finite type over a field\nis unchanged after extending the ground field and choosing a point above it.",
      "statement": "public theorem numberOfGeometricBranches_baseChange_fieldExtension\n    (k K : Type u) [Field k] [Field K] [Algebra k K]\n    (X : Scheme.{u}) (f : X ⟶ Spec (.of k)) [LocallyOfFiniteType f]\n    (x : X)\n    (y : (pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K))) : Scheme.{u}))\n    (hy : (pullback.fst f (Spec.map (CommRingCat.ofHom (algebraMap k K)))).base y = x) :\n    AlgebraicGeometry.numberOfGeometricBranches X x =\n      AlgebraicGeometry.numberOfGeometricBranches\n        (pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K))) : Scheme.{u}) y",
@@ -5420,7 +5420,7 @@
     {
      "name": "Ring.exists_isWedge_of_deltaInvariant_eq_numberOfGeometricBranches_sub_one",
      "kind": "theorem",
-     "line": 350,
+     "line": 348,
      "private": false,
      "doc": "A strictly henselian, reduced, one-dimensional Nagata local ring attaining the lower bound\nfor its delta invariant is a wedge of a nonempty finite family of strictly henselian discrete\nvaluation rings.",
      "statement": "public theorem exists_isWedge_of_deltaInvariant_eq_numberOfGeometricBranches_sub_one\n    (A : Type u) [CommRing A] [IsReduced A]\n    [StrictlyHenselianLocalRing A]\n    (hA : IsNagataRing A) (hdim : ringKrullDim A = 1)\n    (hdelta : Ring.deltaInvariant A =\n      numberOfGeometricBranchesOfLocalRing A - 1) :\n    ∃ (n : ℕ) (B : Fin (n + 1) → Type u)\n      (_ : ∀ i, CommRing (B i)) (_ : ∀ i, IsDomain (B i))\n      (_ : ∀ i, IsLocalRing (B i)) (_ : ∀ i, IsDiscreteValuationRing (B i))\n      (_ : ∀ i, StrictlyHenselianLocalRing (B i)),\n      IsLocalRing.IsWedge A B",
@@ -6479,7 +6479,7 @@
     {
      "name": "AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion",
      "file": "StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean",
-     "line": 321,
+     "line": 319,
      "tier": "StacksFrontier",
      "comment": "completed_local_ring_presentation",
      "ega": [],
@@ -6551,7 +6551,7 @@
     {
      "name": "AlgebraicGeometry.isGeometricallyUnibranchAt_iff_of_fieldExtension",
      "kind": "theorem",
-     "line": 1125,
+     "line": 1122,
      "private": false,
      "doc": "**Stacks Project, Tag 0C55.** Geometric unibranchness at a point is invariant under\nextension of the ground field for a scheme locally of finite type over that field.",
      "statement": "public theorem isGeometricallyUnibranchAt_iff_of_fieldExtension\n    (k K : Type u) [Field k] [Field K] [Algebra k K]\n    (X : Scheme.{u}) (f : X ⟶ Spec (.of k)) [LocallyOfFiniteType f]\n    (x : X)\n    (y : (pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K))) : Scheme.{u}))\n    (hy : (pullback.fst f (Spec.map (CommRingCat.ofHom (algebraMap k K)))).base y = x) :\n    IsGeometricallyUnibranchAt X x ↔\n      IsGeometricallyUnibranchAt\n        (pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K))) : Scheme.{u}) y",
@@ -8349,7 +8349,7 @@
     {
      "name": "TensorAlgebra.exists_algEquiv_baseChange",
      "kind": "theorem",
-     "line": 32,
+     "line": 33,
      "private": false,
      "doc": "The tensor algebra of a base change is isomorphic to the base change of the tensor\nalgebra, sending `ι (1 ⊗ₜ m)` to `1 ⊗ₜ ι m`.\nTaking `A = S⁻¹R` gives compatibility with localization.",
      "statement": "theorem TensorAlgebra.exists_algEquiv_baseChange :\n    ∃ e : TensorAlgebra A (A ⊗[R] M) ≃ₐ[A] A ⊗[R] TensorAlgebra R M,\n      ∀ m : M, e (ι A (1 ⊗ₜ[R] m)) = 1 ⊗ₜ[R] ι R m",
@@ -8363,7 +8363,7 @@
     {
      "name": "SymmetricAlgebra.exists_algEquiv_baseChange",
      "kind": "theorem",
-     "line": 43,
+     "line": 44,
      "private": false,
      "doc": "The symmetric algebra of a base change is isomorphic to the base change of the symmetric\nalgebra, sending `ι (1 ⊗ₜ m)` to `1 ⊗ₜ ι m`.\nTaking `A = S⁻¹R` gives compatibility with localization.",
      "statement": "theorem SymmetricAlgebra.exists_algEquiv_baseChange :\n    ∃ e : SymmetricAlgebra A (A ⊗[R] M) ≃ₐ[A] A ⊗[R] SymmetricAlgebra R M,\n      ∀ m : M, e (ι A (A ⊗[R] M) (1 ⊗ₜ[R] m)) = 1 ⊗ₜ[R] ι R M m",
@@ -8377,9 +8377,9 @@
     {
      "name": "ExteriorAlgebra.exists_algEquiv_baseChange",
      "kind": "theorem",
-     "line": 88,
+     "line": 90,
      "private": false,
-     "doc": "The exterior algebra of a base change is isomorphic to the base change of the exterior\nalgebra, sending `ι (1 ⊗ₜ m)` to `1 ⊗ₜ ι m`.\nTaking `A = S⁻¹R` gives compatibility with localization.",
+     "doc": "The exterior algebra of a base change is isomorphic to the base change of the exterior\nalgebra, sending `ι (1 ⊗ₜ m)` to `1 ⊗ₜ ι m`: the inverse of Mathlib's\n`ExteriorAlgebra.baseChangeEquiv`.\nTaking `A = S⁻¹R` gives compatibility with localization.",
      "statement": "theorem ExteriorAlgebra.exists_algEquiv_baseChange :\n    ∃ e : ExteriorAlgebra A (A ⊗[R] M) ≃ₐ[A] A ⊗[R] ExteriorAlgebra R M,\n      ∀ m : M, e (ι A (1 ⊗ₜ[R] m)) = 1 ⊗ₜ[R] ι R m",
      "sorry": false,
      "ega": [],
@@ -8716,7 +8716,7 @@
     {
      "name": "Stacks.Thickenings.thickeningShortComplex_shortExact",
      "kind": "theorem",
-     "line": 832,
+     "line": 824,
      "private": false,
      "doc": "The sequence of sheaves `0 ⟶ ℐ ⟶ 𝒪_{X'}^* ⟶ i_* 𝒪_X^* ⟶ 0` of a first-order thickening is\nshort exact.",
      "statement": "theorem thickeningShortComplex_shortExact (i : X ⟶ X') (hi : IsFirstOrderThickening i) :\n    (thickeningShortComplex i hi).ShortExact",
@@ -8730,7 +8730,7 @@
     {
      "name": "Stacks.Thickenings.injective_idealToUnitsCohomology_zero",
      "kind": "theorem",
-     "line": 925,
+     "line": 917,
      "private": false,
      "doc": "The sequence starts with an injection: a global section of the ideal sheaf giving the unit\n`1` is zero.",
      "statement": "theorem injective_idealToUnitsCohomology_zero (i : X ⟶ X')\n    (hi : IsFirstOrderThickening i) :\n    Function.Injective (idealToUnitsCohomology i hi 0)",
@@ -8744,7 +8744,7 @@
     {
      "name": "Stacks.Thickenings.exact_idealToUnitsCohomology",
      "kind": "theorem",
-     "line": 932,
+     "line": 924,
      "private": false,
      "doc": "Exactness at `H^n(X', 𝒪_{X'}^*)`.",
      "statement": "theorem exact_idealToUnitsCohomology (i : X ⟶ X') (hi : IsFirstOrderThickening i)\n    (n : ℕ) :\n    Function.Exact (idealToUnitsCohomology i hi n) (unitsToSubCohomology i n)",
@@ -8758,7 +8758,7 @@
     {
      "name": "Stacks.Thickenings.exact_unitsToSubCohomology",
      "kind": "theorem",
-     "line": 939,
+     "line": 931,
      "private": false,
      "doc": "Exactness at `H^n(X, 𝒪_X^*)`.",
      "statement": "theorem exact_unitsToSubCohomology (i : X ⟶ X') (hi : IsFirstOrderThickening i)\n    (n : ℕ) :\n    Function.Exact (unitsToSubCohomology i n) (thickeningBoundary i hi n)",
@@ -8772,7 +8772,7 @@
     {
      "name": "Stacks.Thickenings.exact_thickeningBoundary",
      "kind": "theorem",
-     "line": 946,
+     "line": 938,
      "private": false,
      "doc": "Exactness at `H^{n+1}(X, ℐ)`.",
      "statement": "theorem exact_thickeningBoundary (i : X ⟶ X') (hi : IsFirstOrderThickening i) (n : ℕ) :\n    Function.Exact (thickeningBoundary i hi n) (idealToUnitsCohomology i hi (n + 1))",
@@ -8786,7 +8786,7 @@
     {
      "name": "Stacks.Thickenings.exact_picardOfIdeal",
      "kind": "theorem",
-     "line": 952,
+     "line": 944,
      "private": false,
      "doc": "Exactness at `Pic(X')`.",
      "statement": "theorem exact_picardOfIdeal (i : X ⟶ X') (hi : IsFirstOrderThickening i) :\n    Function.Exact (picardOfIdeal i hi) (picardRestriction i hi)",
@@ -8800,7 +8800,7 @@
     {
      "name": "Stacks.Thickenings.exact_picardRestriction",
      "kind": "theorem",
-     "line": 961,
+     "line": 953,
      "private": false,
      "doc": "Exactness at `Pic(X)`.",
      "statement": "theorem exact_picardRestriction (i : X ⟶ X') (hi : IsFirstOrderThickening i) :\n    Function.Exact (picardRestriction i hi) (picardBoundary i hi)",
@@ -8814,7 +8814,7 @@
     {
      "name": "Stacks.Thickenings.unitsKernelShortComplex_shortExact",
      "kind": "theorem",
-     "line": 440,
+     "line": 432,
      "private": false,
      "doc": "**Stacks Project, Tag 0C6R** for an arbitrary thickening: the sequence of sheaves\n`0 ⟶ 𝒦 ⟶ 𝒪_{X'}^* ⟶ i_* 𝒪_X^* ⟶ 0` is short exact, where `𝒦` is the kernel of restriction of\nunits, i.e. the sheaf of units congruent to `1` modulo the ideal of `X`.",
      "statement": "theorem unitsKernelShortComplex_shortExact (i : X ⟶ X') (hi : IsThickening i) :\n    (unitsKernelShortComplex i).ShortExact",
@@ -8834,7 +8834,7 @@
     {
      "name": "Stacks.Thickenings.bijOn_schemePullbackClass_zsmulTorsion_of_globalUnitsPowerLift",
      "kind": "theorem",
-     "line": 855,
+     "line": 847,
      "private": false,
      "doc": "**Stacks Project, Tag 0C6S** in its corrected form (an erratum to the printed statement).\nFor a thickening `i : X ⟶ X'` and an integer `n` invertible in `𝒪_X`, assuming every invertible\nglobal function on `X` is an `n`-th power times the restriction of an invertible global function\non `X'`, restriction of invertible modules is a bijection `Pic(X')[n] → Pic(X)[n]`.\n\nThe original statement omitted that assumption and is refuted by\n`Stacks.Examples.TwistedDoubledLine.not_forall_bijOn_schemePullbackClass_zsmulTorsion`; the\nassumption is not merely sufficient but necessary, by\n`Stacks.Thickenings.bijOn_schemePullbackClass_zsmulTorsion_iff`.",
      "statement": "theorem bijOn_schemePullbackClass_zsmulTorsion_of_globalUnitsPowerLift (i : X ⟶ X')\n    (hi : IsThickening i) {n : ℤ} (hn : IsUnit ((n : ℤ) : Γ(X, ⊤)))\n    (hpow : GlobalUnitsPowerLift i n) :\n    Set.BijOn (schemePullbackClass i) (zsmulTorsion (ofScheme X') n)\n      (zsmulTorsion (ofScheme X) n)",
@@ -9600,7 +9600,7 @@
     {
      "name": "AlgebraicGeometry.NumericalType.contractPicardMap",
      "kind": "def",
-     "line": 476,
+     "line": 477,
      "private": false,
      "doc": "The Picard-group homomorphism induced by contracting the final minus-one\ncomponent.",
      "statement": "public noncomputable def contractPicardMap (T : NumericalType)\n    (h : IsMinusOneIndex T (lastIndex T)) :\n    picardGroup T →+ picardGroup (contractLast T h).val",
@@ -9614,7 +9614,7 @@
     {
      "name": "AlgebraicGeometry.NumericalType.contractPicardMap_mk",
      "kind": "theorem",
-     "line": 487,
+     "line": 488,
      "private": false,
      "doc": "On cokernel representatives, the contraction homomorphism is induced by the\ncoordinate map `p`.",
      "statement": "public theorem contractPicardMap_mk (T : NumericalType)\n    (h : IsMinusOneIndex T (lastIndex T))\n    (x : Fin T.componentCount → ℤ) :\n    contractPicardMap T h (Submodule.Quotient.mk x) =\n      Submodule.Quotient.mk (contractPicardRepresentative T h x)",
@@ -9628,7 +9628,7 @@
     {
      "name": "AlgebraicGeometry.NumericalType.contractPicardMap_injective",
      "kind": "theorem",
-     "line": 496,
+     "line": 497,
      "private": false,
      "doc": "Contraction of a minus-one component induces an injection on Picard groups.",
      "statement": "public theorem contractPicardMap_injective (T : NumericalType)\n    (h : IsMinusOneIndex T (lastIndex T)) :\n    Function.Injective (contractPicardMap T h)",
@@ -9642,7 +9642,7 @@
     {
      "name": "AlgebraicGeometry.NumericalType.two_smul_mem_contractPicardMap_range",
      "kind": "theorem",
-     "line": 565,
+     "line": 566,
      "private": false,
      "doc": "The cokernel of the Picard-group map induced by contraction has exponent two.",
      "statement": "public theorem two_smul_mem_contractPicardMap_range (T : NumericalType)\n    (h : IsMinusOneIndex T (lastIndex T))\n    (x : picardGroup (contractLast T h).val) :\n    2 • x ∈ (contractPicardMap T h).range",
@@ -9662,7 +9662,7 @@
     {
      "name": "AlgebraicGeometry.NumericalType.picardGroup_addEquiv_int_of_genus_nonpos",
      "kind": "theorem",
-     "line": 241,
+     "line": 240,
      "private": false,
      "doc": "A numerical type of nonpositive genus has infinite cyclic Picard group.",
      "statement": "public theorem picardGroup_addEquiv_int_of_genus_nonpos (T : NumericalType)\n    (hT : genus T ≤ 0) : Nonempty (picardGroup T ≃+ ℤ)",
@@ -11080,7 +11080,7 @@
     {
      "name": "Stacks.Sheaves.ConstantSheafGenerators.exists_epi_from_coproduct_jExtendConst",
      "kind": "theorem",
-     "line": 511,
+     "line": 510,
      "private": false,
      "doc": "**Stacks 0CAH (Lemma 17.19.1).**  Let `X` be a topological space, `B` a basis for the\ntopology on `X`, and `F` a sheaf of sets on `X`.  Then there is an index set `I`, a family of\nbasis opens `U i ∈ B`, a family of finite sets `S i`, and a *surjection* (epimorphism in\n`Sh(X)`)\n\n  `φ : ∐_i j_{U i !}(constant sheaf S i on U i) ⟶ F`\n\nfrom the categorical coproduct (Def. 5) of the extensions-by-empty-set `jExtendConst X (U i) (S i)`\nof the constant sheaves `constant sheaf (S i)` on `U i`.  Here `Epi φ` expresses that `φ` is a\nsurjection in the sense of Definition 6.\n\nINFORMAL PROOF (Stacks 0CAH).\nTake the index set `I = Σ x : X, F_x = {(x,s) : x ∈ X, s ∈ F_x}`, every `S i = PUnit` (a singleton,\nhence finite).  For each `i = (x,s)`, since `B` is a basis and the stalk is a colimit over open\nneighborhoods, `germ_exist_of_isBasis hB` provides a basis open `U i ∈ B` with `x ∈ U i` and a\nsection `σ i ∈ F(U i)` with germ `(σ i)_x = s`.  By Sub-lemma 1 (`exists_jExtendConst_hom_germ`),\nthe section `σ i` yields a morphism `ψ i : j_{U i !}underline{PUnit} ⟶ F` together with a stalk\nelement `t i` of `j_{U i !}underline{PUnit}` at `x` with `stalkMap (ψ i) (t i) = s`.  Assemble the\n`ψ i` via the coproduct universal property (`Sigma.desc`) into\n`φ : ∐_i j_{U i !}underline{PUnit} ⟶ F`.\n\nFor `Epi φ` we use the criterion (Def. 6): `φ` is epi iff stalkwise surjective\n(`TopCat.Sheaf.isLocallySurjective_iff_epi` ∘ `locally_surjective_iff_surjective_on_stalks`).\nFix `x : X` and `s ∈ F_x`; let `i = ⟨x, s⟩`.  Since `Sigma.ι i ≫ φ = ψ i`\n(`Sigma.ι_desc`), applying the stalk functor and functoriality gives\n`stalkMap φ (stalkMap (Sigma.ι i) (t i)) = stalkMap (ψ i) (t i) = s`.  Hence `s` is in the image of\n`stalkMap φ`, so `φ` is surjective on every stalk, therefore `Epi`. ∎",
      "statement": "theorem exists_epi_from_coproduct_jExtendConst\n    (F : TopCat.Sheaf (Type u) X) (B : Set (Opens X)) (hB : Opens.IsBasis B) :\n    ∃ (I : Type u) (U : I → Opens X) (S : I → Type u),\n      (∀ i, U i ∈ B) ∧\n      (∀ i, Finite (S i)) ∧\n      ∃ φ : (∐ fun i => jExtendConst X (U i) (S i)) ⟶ F, Epi φ",
@@ -13036,7 +13036,7 @@
     {
      "name": "Stacks.Curves.nonempty_quadraticAlgebra_algEquiv_prod_iff_normalizationFiber",
      "kind": "theorem",
-     "line": 137,
+     "line": 146,
      "private": false,
      "doc": "**A node is split exactly when the normalization has two points above it, each with the\nsame residue field.** Let `k` be a field, `X` a locally Noetherian `k`-scheme and `x ∈ X` a point\nwhose local ring `A = 𝒪_{X,x}` is a nodal `k`-algebra. Then the equivalent conditions of\n`Stacks.Curves.isSplitNode_tfae` (and\n`Stacks.Curves.nonempty_algEquiv_adicCompletion_quotient_X_mul_X_iff_numberOfBranches_eq_two`),\nrepresented here by the splitting `κ' ≅ κ × κ` of the quadratic algebra, hold if and only if\nthere are exactly two points `x₁, x₂` of the normalization `X^ν` above `x` and\n`κ(x) = κ(x₁) = κ(x₂)`.",
      "statement": "public theorem nonempty_quadraticAlgebra_algEquiv_prod_iff_normalizationFiber\n    (k : Type u) [Field k] {X : Scheme.{u}} [IsLocallyNoetherian X]\n    (f : X ⟶ AlgebraicGeometry.Spec (.of k)) (x : X)\n    (hnodal :\n      letI : Algebra k (X.presheaf.stalk x) := (fieldToStalk f x).hom.toAlgebra\n      IsNodalAlgebra k (X.presheaf.stalk x)) :\n    Nonempty (quadraticAlgebra (X.presheaf.stalk x) ≃ₐ[ResidueField (X.presheaf.stalk x)]\n        (ResidueField (X.presheaf.stalk x) × ResidueField (X.presheaf.stalk x))) ↔\n      Set.encard {x' : X.normalizationScheme (finite_irreducibleComponents_of_isCompact X) |\n          X.normalization (finite_irreducibleComponents_of_isCompact X) x' = x} = 2 ∧\n        ∀ x' : X.normalizationScheme (finite_irreducibleComponents_of_isCompact X),\n          X.normalization (finite_irreducibleComponents_of_isCompact X) x' = x →\n          Function.Bijective\n            ((X.normalization (finite_irreducibleComponents_of_isCompact X)).residueFieldMap\n              x').hom",
@@ -13096,7 +13096,7 @@
     {
      "name": "Stacks.Curves.exists_algEquiv_adicCompletion_quotient_mvPowerSeries_of_isSplitNode",
      "kind": "theorem",
-     "line": 2063,
+     "line": 2057,
      "private": false,
      "doc": "The completion at a split node of a flat, locally finite-type family over a Noetherian\nlocal base is a nodal smoothing `A⟦x,y⟧/(xy-h)` over the completed base ring `A`.",
      "statement": "theorem exists_algEquiv_adicCompletion_quotient_mvPowerSeries_of_isSplitNode\n    {T S : Scheme.{u}} (f : T ⟶ S) (t : T)\n    (hflat : AlgebraicGeometry.IsFlatAt f.toLRSHom.toShHom t)\n    [IsNoetherianRing (S.presheaf.stalk (f t))]\n    [LocallyOfFiniteType f]\n    (hnode : letI := f.fiberOverSpecResidueField (f t)\n      IsSplitNode (S.residueField (f t)) (f.fiber (f t)) (f.asFiber t)) :\n    let R := S.presheaf.stalk (f t)\n    let Q := T.presheaf.stalk t\n    let A := AdicCompletion (maximalIdeal R) R\n    let B := AdicCompletion (maximalIdeal Q) Q\n    let φ : A →+* B := adicCompletionMap (f.stalkMap t).hom\n      (maximalIdeal R) (maximalIdeal Q)\n      (map_maximalIdeal_le (f.stalkMap t).hom)\n    letI : Algebra A B := φ.toAlgebra\n    ∃ h : A, h ∈ maximalIdeal A ∧\n      Nonempty ((MvPowerSeries (Fin 2) A ⧸\n        Ideal.span {MvPowerSeries.X 0 * MvPowerSeries.X 1 - MvPowerSeries.C h}) ≃ₐ[A] B)",
@@ -13795,7 +13795,7 @@
     {
      "name": "AlgebraicGeometry.nFoldRelativeFrobenius_eq_twistedRelativeFrobeniusComposite",
      "kind": "theorem",
-     "line": 439,
+     "line": 438,
      "private": false,
      "doc": "The `(n+1)`-fold relative Frobenius is the composite of the first `n+1` Frobenius base\nchanges of the relative Frobenius of `X`.",
      "statement": "public theorem nFoldRelativeFrobenius_eq_twistedRelativeFrobeniusComposite\n    (S : Scheme.{u}) (p : ℕ) [Fact p.Prime]\n    (hS : IsInCharacteristic S p) (n : ℕ) (X : Over S) :\n    nFoldRelativeFrobenius S p hS (n + 1) X =\n      twistedRelativeFrobeniusComposite S p hS X n",
@@ -14513,7 +14513,7 @@
     {
      "name": "AlgebraicGeometry.exists_genericallyEtale_pencil_or_linearSeries_frobeniusTwist",
      "kind": "theorem",
-     "line": 569,
+     "line": 568,
      "private": false,
      "doc": "**Stacks Project, Tag 0CD3.** Let `k` be a field of characteristic `p > 0`, let `X` be a\nsmooth proper curve over `k` and let `(ℒ, V)` be a `𝔤^r_d` on `X` with `r ≥ 1`. Then one of the\nfollowing holds: there is a `𝔤¹_d` on `X` whose corresponding morphism `X ⟶ ℙ¹_k` of\n[Stacks, Tag 0CCP] is generically etale, or there is a `𝔤^r_{d'}` on the Frobenius twist\n`X^{(p)}` with `d' ≤ d / p`.\n\nWhich alternative holds is decided by the ratios `s_j / s_0` of a basis `s_0, …, s_r` of `V`,\nread at the generic point of `X` as elements of `k(X)`: if they all lie in the compositum of `k`\nwith the `p`-th powers of `k(X)` — the image of `k(X^{(p)})` — the morphism to `ℙ^r_k` factors\nthrough the relative Frobenius and the second alternative holds; otherwise the pencil spanned by\n`s_0` and an offending `s_j` gives the first.",
      "statement": "theorem exists_genericallyEtale_pencil_or_linearSeries_frobeniusTwist\n    (p : ℕ) [Fact p.Prime] [CharP k p] (hS : IsInCharacteristic (Spec (.of k)) p)\n    {X : Scheme.{u}} (pX : X ⟶ Spec (.of k)) [IsCurve k pX] [Smooth pX] [IsProper pX]\n    (hdim : topologicalKrullDim X ≤ 1) {d r : ℕ} (_hr : 1 ≤ r)\n    (E : LinearSeries k pX hdim d r) :\n    (∃ (E₁ : LinearSeries k pX hdim d 1) (b₁ : Module.Basis (Fin 2) k E₁.V)\n        (q : X ⟶ projectiveSpaceOver 1 (Spec (.of k)))\n        (_ : q ≫ (projectiveSpaceOver 1 (Spec (.of k)) ↘ Spec (.of k)) = pX)\n        (α : (Scheme.Modules.pullback\n            (q ≫ projectiveSpaceOver.toIntegralAtUniverse 1 (Spec (.of k)))).obj\n              (twistingSheafAtUniverse.{u} 1) ⟶ E₁.L),\n        (∀ i, α.app ⊤ (pullbackCoordSection.{u}\n            (q ≫ projectiveSpaceOver.toIntegralAtUniverse 1 (Spec (.of k))) i) =\n          seriesSections E₁ b₁ i) ∧\n          ∃ U : X.Opens, Nonempty U ∧ Etale (U.ι ≫ q)) ∨\n      (letI : IsCurve k ((frobeniusTwist (Spec (.of k)) p hS).obj (Over.mk pX)).hom :=\n          isCurve_frobeniusTwist_curve p hS pX\n       letI : IsProper ((frobeniusTwist (Spec (.of k)) p hS).obj (Over.mk pX)).hom :=\n          isProper_frobeniusTwist_curve p hS pX\n       ∃ d' : ℕ, p * d' ≤ d ∧ d' ≤ d / p ∧\n         Nonempty (LinearSeries k ((frobeniusTwist (Spec (.of k)) p hS).obj (Over.mk pX)).hom\n           (IsCurve.topologicalKrullDim_eq_one (k := k)\n             (f := ((frobeniusTwist (Spec (.of k)) p hS).obj (Over.mk pX)).hom)).le d' r))",
@@ -15343,7 +15343,7 @@
     {
      "name": "Stacks.Picard.continuousSMul_galoisPicardAction",
      "kind": "theorem",
-     "line": 276,
+     "line": 275,
      "private": false,
      "doc": "**The continuity clause of Stacks Tag 0CDT.** Let `k` be a field, let `X` be a quasi-compact,\nquasi-separated scheme over `k`, and let `K/k` be a Galois extension. The action of `Gal(K/k)`\non `Pic(X_K)` by pullback along the twists `id_X × Spec(σ)` is continuous for the Krull topology\non the Galois group and the discrete topology on the Picard group: every class descends to a\nfinite subextension `E` (Tag 0B8W (2)), hence is fixed by the open subgroup `Gal(K/E)`.",
      "statement": "theorem continuousSMul_galoisPicardAction (X : Over (Spec (.of k)))\n    [CompactSpace X.left] [QuasiSeparatedSpace X.left]\n    [TopologicalSpace (ofScheme (SchemeOver.baseChange k K X))]\n    [DiscreteTopology (ofScheme (SchemeOver.baseChange k K X))] :\n    letI := galoisPicardAction k K X\n    ContinuousSMul (K ≃ₐ[k] K) (ofScheme (SchemeOver.baseChange k K X))",
@@ -15961,7 +15961,7 @@
     {
      "name": "Stacks.CyclicCover.no_universal_bound",
      "kind": "theorem",
-     "line": 318,
+     "line": 310,
      "private": false,
      "doc": "**There is no universal bound on the degree of an extension over which a genus one curve\nattains semistable reduction.** For every `B` there is a curve `X_K` over `K = k((π))` with\n`H⁰(X_K, 𝒪) = K` and genus `1`, namely the generic fibre of the cyclic cover of a genus one curve\n`Z` by an invertible module of prime order `ℓ > B`, such that every finite extension `K'/K` over\nwhich `X_K` attains semistable reduction has `[K' : K] > B`.",
      "statement": "theorem no_universal_bound (k : Type u) [Field k] [IsAlgClosed k] (B : ℕ) :\n    ∃ (Z : Scheme.{u}) (f : Z ⟶ Spec (.of k)) (_ : IsCurve k f) (_ : IsProjectiveVariety k f)\n      (_ : Smooth f) (L : Z.Modules)\n      (_ : SheafOfModules.IsInvertible Z.sheaf.obj Z.ringCatSheaf.property L) (n : ℕ)\n      (φ : tensorPow L n ≅ SheafOfModules.unit Z.ringCatSheaf),\n      genus (pullback.snd (coverSnd f (symPowTrivialization f φ) (PowerSeries k) PowerSeries.X)\n        (Spec.map (CommRingCat.ofHom (powerSeriesToLaurent k).toRingHom))) = 1 ∧\n      Function.Bijective (pullback.snd (coverSnd f (symPowTrivialization f φ) (PowerSeries k)\n        PowerSeries.X) (Spec.map (CommRingCat.ofHom (powerSeriesToLaurent k).toRingHom))).appTop ∧\n      ∀ (K' : Type u) [Field K'] [Algebra (LaurentSeries k) K']\n        [FiniteDimensional (LaurentSeries k) K'] [Algebra (PowerSeries k) K']\n        [IsScalarTower (PowerSeries k) (LaurentSeries k) K'],\n        haveI := isDiscreteValuationRing_integralClosure (PowerSeries k) (LaurentSeries k) K'\n        haveI := _root_.isFractionRing_integralClosure (PowerSeries k) (LaurentSeries k) K'\n        (∃ (Y : Scheme.{u}) (q : Y ⟶ Spec (.of (integralClosure (PowerSeries k) K')))\n          (e : pullback (coverSnd f (symPowTrivialization f φ) (PowerSeries k) PowerSeries.X)\n              (Spec.map (CommRingCat.ofHom (algebraMap (PowerSeries k) K'))) ≅\n            pullback q (Spec.map (CommRingCat.ofHom\n              (algebraMap (integralClosure (PowerSeries k) K') K')))),\n          Stacks.Models.IsModel (pullback.snd _ _) q e ∧ IsProper q ∧\n            IsAtWorstNodalOfRelativeDimensionOne q) →\n        B < Module.finrank (LaurentSeries k) K'",
@@ -19860,7 +19860,7 @@
     {
      "name": "CategoryTheory.Gerbe.exists_sheaf_iso_morPresheaf_self_uliftFunctor",
      "kind": "theorem",
-     "line": 1160,
+     "line": 1156,
      "private": false,
      "doc": "**Stacks 0CJY, with no hypothesis on the universes.** Let `p : 𝒮 ⥤ 𝒞` be a gerbe over the site\n`(𝒞, J)`: fibred in groupoids, a stack, locally nonempty and locally connected. Assume that for\nevery `U` and every object `x` of the fibre `𝒮_U` the sheaf of groups\n`Aut(x) = Isom(x, x) = Mor(x, x)` on `𝒞/U` is abelian, that is that the endomorphisms of every\nobject of every fibre commute. Then there are\n\n1. a sheaf `𝒢` of abelian groups on `𝒞`, and\n2. for every `U` and every object `x` of `𝒮_U` an isomorphism `θ x : 𝒢|_U ≅ Aut(x)` of sheaves of\n   groups on `𝒞/U`, that is an isomorphism of presheaves whose components are multiplicative,\n\nsuch that for every `U` and every morphism `φ : x ⟶ y` of `𝒮_U` conjugation by `φ` carries `θ x` to\n`θ y`: on sections over `g : V ⟶ U` one has `θ y a = φ|_V ∘ θ x a ∘ (φ|_V)⁻¹`.\n\n`𝒢` is the band, `CategoryTheory.Gerbe.Band`, which lives in `Type (max u₁ v₁ v₂)` and not in the\nuniverse `v₂` of `Aut(x)`; the isomorphism of (2) is therefore stated against the universe lift of\n`Aut(x)`, which is what makes the statement true in every universe. See\n`CategoryTheory.Gerbe.exists_sheaf_iso_morPresheaf_self` for the unlifted form, which needs\n`UnivLE.{max u₁ v₁, v₂}` and is false without it.",
      "statement": "public theorem exists_sheaf_iso_morPresheaf_self_uliftFunctor (p : 𝒮 ⥤ 𝒞)\n    (J : GrothendieckTopology 𝒞) (hp : p.IsFiberedInGroupoids) (hst : p.IsStack J)\n    (hne : p.LocallyNonempty J) (hlc : p.LocallyConnected J)\n    (habel : ∀ (U : 𝒞) (x : p.Fiber U) (α β : x ⟶ x), α ≫ β = β ≫ α) :\n    haveI : p.IsFibered := hp.isFibered\n    haveI : ∀ U : 𝒞, IsGroupoid (p.Fiber U) := hp.fiber_isGroupoid\n    ∃ (𝒢 : Sheaf J CommGrpCat.{max u₁ v₁ v₂})\n      (θ : ∀ (U : 𝒞) (x : p.Fiber U),\n        (Over.forget U).op ⋙ 𝒢.obj ⋙ forget CommGrpCat.{max u₁ v₁ v₂} ≅\n          p.morPresheaf x x ⋙ uliftFunctor.{max u₁ v₁, v₂}),\n      (∀ (U : 𝒞) (x : p.Fiber U) (g : Over U) (a b : 𝒢.obj.obj (op g.left)),\n          ((θ U x).hom.app (op g) (a * b)).down =\n            ((θ U x).hom.app (op g) a).down ≫ ((θ U x).hom.app (op g) b).down) ∧\n        ∀ (U : 𝒞) (x y : p.Fiber U) (φ : x ⟶ y) (g : Over U) (a : 𝒢.obj.obj (op g.left)),\n          ((θ U y).hom.app (op g) a).down =\n            pullbackFiberHom (CategoryTheory.inv φ) g.hom ≫ ((θ U x).hom.app (op g) a).down ≫\n              pullbackFiberHom φ g.hom",
@@ -19874,7 +19874,7 @@
     {
      "name": "CategoryTheory.Gerbe.exists_sheaf_iso_morPresheaf_self",
      "kind": "theorem",
-     "line": 1198,
+     "line": 1194,
      "private": false,
      "doc": "**Stacks 0CJY.** Let `p : 𝒮 ⥤ 𝒞` be a gerbe over the site `(𝒞, J)` whose automorphism sheaves\nare abelian. Then there are a sheaf `𝒢` of abelian groups on `𝒞` and, for every `U` and every\nobject `x` of the fibre `𝒮_U`, an isomorphism `θ x : 𝒢|_U ≅ Aut(x)` of sheaves of groups on `𝒞/U`,\nand these are compatible with conjugation.\n\nThe hypothesis `UnivLE.{max u₁ v₁, v₂}` is what makes `𝒢` exist in the universe `v₂` of the\nmorphisms of `𝒮`, and it cannot be dropped: `Type 0`-many copies of a nontrivial `ℤ/2`-gerbe give a\nband whose sections at the top object have cardinality `2 ^ |Type 0|`, which is the cardinality of\nno `Type 0`. Without it the statement still holds in the form\n`CategoryTheory.Gerbe.exists_sheaf_iso_morPresheaf_self_uliftFunctor`, with `Aut(x)` lifted into\nthe universe `𝒢` is valued in.",
      "statement": "public theorem exists_sheaf_iso_morPresheaf_self [UnivLE.{max u₁ v₁, v₂}] (p : 𝒮 ⥤ 𝒞)\n    (J : GrothendieckTopology 𝒞) (hp : p.IsFiberedInGroupoids) (hst : p.IsStack J)\n    (hne : p.LocallyNonempty J) (hlc : p.LocallyConnected J)\n    (habel : ∀ (U : 𝒞) (x : p.Fiber U) (α β : x ⟶ x), α ≫ β = β ≫ α) :\n    haveI : p.IsFibered := hp.isFibered\n    haveI : ∀ U : 𝒞, IsGroupoid (p.Fiber U) := hp.fiber_isGroupoid\n    ∃ (𝒢 : Sheaf J CommGrpCat.{v₂})\n      (θ : ∀ (U : 𝒞) (x : p.Fiber U),\n        (Over.forget U).op ⋙ 𝒢.obj ⋙ forget CommGrpCat.{v₂} ≅ p.morPresheaf x x),\n      (∀ (U : 𝒞) (x : p.Fiber U) (g : Over U) (a b : 𝒢.obj.obj (op g.left)),\n          (θ U x).hom.app (op g) (a * b) =\n            (θ U x).hom.app (op g) a ≫ (θ U x).hom.app (op g) b) ∧\n        ∀ (U : 𝒞) (x y : p.Fiber U) (φ : x ⟶ y) (g : Over U) (a : 𝒢.obj.obj (op g.left)),\n          (θ U y).hom.app (op g) a =\n            pullbackFiberHom (CategoryTheory.inv φ) g.hom ≫ (θ U x).hom.app (op g) a ≫\n              pullbackFiberHom φ g.hom",
@@ -19888,7 +19888,7 @@
     {
      "name": "CategoryTheory.Gerbe.exists_sheaf_iso_morPresheaf_self_uliftFunctor_base",
      "kind": "theorem",
-     "line": 1242,
+     "line": 1238,
      "private": false,
      "doc": "**Stacks 0CJY, with the compatibility of the comparisons over varying base object.** Let\n`p : 𝒮 ⥤ 𝒞` be a gerbe over the site `(𝒞, J)` whose automorphism sheaves are abelian. Then there\nare a sheaf `𝒢` of abelian groups on `𝒞` and, for every `U` and every object `x` of the fibre\n`𝒮_U`, an isomorphism `θ x : 𝒢|_U ≅ Aut(x)` of sheaves of groups on `𝒞/U`, such that\n\n1. each `θ x` is multiplicative on sections,\n2. for `φ : x ⟶ y` in `𝒮_U`, conjugation by `φ` carries `θ x` to `θ y`, and\n3. `θ x` read on sections over `g : Over U` is `θ (x|_g)` read on sections over the identity of\n   `g.left`, conjugated by the contraction of the chosen pullback along that identity.\n\nClauses (1) and (2) are the conclusion of Stacks 0CJY as the source states it, so this is\n`CategoryTheory.Gerbe.exists_sheaf_iso_morPresheaf_self_uliftFunctor` with (3) added. Clause (3)\nis the compatibility of the local comparisons over varying `U` whose verification the source's\nproof omits; for the band it is `CategoryTheory.Gerbe.Band.fiberHom_pullbackFiber_base`, the\nnaturality of a band section. It is what makes \"the sheaf of abelian groups constructed in Stacks\n0CJY\" pin `𝒢` down well enough to use it as the coefficient sheaf of Stacks 0CK0, so that no\nhypothesis of\n`CategoryTheory.Gerbe.exists_band_nonempty_fiber_of_cohomology_vanishing` has to be assumed.",
      "statement": "public theorem exists_sheaf_iso_morPresheaf_self_uliftFunctor_base (p : 𝒮 ⥤ 𝒞)\n    (J : GrothendieckTopology 𝒞) (hp : p.IsFiberedInGroupoids) (hst : p.IsStack J)\n    (hne : p.LocallyNonempty J) (hlc : p.LocallyConnected J)\n    (habel : ∀ (U : 𝒞) (x : p.Fiber U) (α β : x ⟶ x), α ≫ β = β ≫ α) :\n    haveI : p.IsFibered := hp.isFibered\n    haveI : ∀ U : 𝒞, IsGroupoid (p.Fiber U) := hp.fiber_isGroupoid\n    ∃ (𝒢 : Sheaf J CommGrpCat.{max u₁ v₁ v₂})\n      (θ : ∀ (U : 𝒞) (x : p.Fiber U),\n        (Over.forget U).op ⋙ 𝒢.obj ⋙ forget CommGrpCat.{max u₁ v₁ v₂} ≅\n          p.morPresheaf x x ⋙ uliftFunctor.{max u₁ v₁, v₂}),\n      (∀ (U : 𝒞) (x : p.Fiber U) (g : Over U) (a b : 𝒢.obj.obj (op g.left)),\n          ((θ U x).hom.app (op g) (a * b)).down =\n            ((θ U x).hom.app (op g) a).down ≫ ((θ U x).hom.app (op g) b).down) ∧\n        (∀ (U : 𝒞) (x y : p.Fiber U) (φ : x ⟶ y) (g : Over U) (a : 𝒢.obj.obj (op g.left)),\n          ((θ U y).hom.app (op g) a).down =\n            pullbackFiberHom (CategoryTheory.inv φ) g.hom ≫ ((θ U x).hom.app (op g) a).down ≫\n              pullbackFiberHom φ g.hom) ∧\n        ∀ (U : 𝒞) (x : p.Fiber U) (g : Over U) (a : 𝒢.obj.obj (op g.left)),\n          ((θ U x).hom.app (op g) a).down =\n            (pullbackFiberIdIso (pullbackFiber p x g.hom)).inv ≫\n              ((θ g.left (pullbackFiber p x g.hom)).hom.app (op (Over.mk (𝟙 g.left))) a).down ≫\n                (pullbackFiberIdIso (pullbackFiber p x g.hom)).hom",
@@ -20630,7 +20630,7 @@
     {
      "name": "CategoryTheory.Functor.isStack_of_faithful_of_isSheaf",
      "kind": "theorem",
-     "line": 321,
+     "line": 322,
      "private": false,
      "doc": "**Descent along a faithful 1-morphism into a stack in groupoids.** Let `(𝒞, J)` be a site and\nlet `F : 𝒮 ⥤ 𝒯` be a 1-morphism of categories fibred in groupoids over `𝒞`, that is a functor\nwith `F ⋙ q = p`. Assume that (1) `𝒯` is a stack in groupoids over `𝒞`, (2) for every object `U`\nof `𝒞` the functor `𝒮_U ⥤ 𝒯_U` of fibre categories is faithful, and (3) for every object `y` of\n`𝒯` over `U` the presheaf on `𝒞/U` sending `h : V ⟶ U` to the isomorphism classes of pairs\n`(x, f)` with `x` an object of `𝒮_V` and `f : F(x) ⟶ h^* y` a morphism of `𝒯_V` is a sheaf. Then\n`𝒮` is a stack in groupoids over `𝒞`.\n\nCondition (3) is the two hypotheses `hsep` and `hglue`, in which a pair over `h` is a morphism\n`f : F.obj x ⟶ y` lying over `h`, and the class of `(x₂, f₂)` is the restriction of the class of\n`(x₁, f₁)` along `g : W ⟶ V` when `F.map c ≫ f₁ = f₂` for some lift `c : x₂ ⟶ x₁` of `g`.",
      "statement": "public theorem isStack_of_faithful_of_isSheaf {p : 𝒮 ⥤ 𝒞} {q : 𝒯 ⥤ 𝒞} {F : 𝒮 ⥤ 𝒯}\n    {J : GrothendieckTopology 𝒞} (hp : p.IsFiberedInGroupoids) (hq : q.IsFiberedInGroupoids)\n    (hF : F ⋙ q = p) (hT : q.IsStack J)\n    (hfaithful : ∀ U : 𝒞, (Fiber.fiberInclusion (p := p) (S := U) ⋙ F).Faithful)\n    (hsep : ∀ (y : 𝒯) ⦃V : 𝒞⦄ (h : V ⟶ q.obj y) (R : Sieve V), R ∈ J V →\n      ∀ ⦃x x' : 𝒮⦄ (f : F.obj x ⟶ y) (f' : F.obj x' ⟶ y),\n        q.IsHomLift h f → q.IsHomLift h f' →\n        (∀ ⦃W : 𝒞⦄ (g : W ⟶ V), R g → ∃ (z : 𝒮) (c : z ⟶ x) (c' : z ⟶ x'),\n          p.IsHomLift g c ∧ p.IsHomLift g c' ∧ F.map c ≫ f = F.map c' ≫ f') →\n        ∃ e : x ⟶ x', p.IsHomLift (𝟙 V) e ∧ F.map e ≫ f' = f)\n    (hglue : ∀ (y : 𝒯) ⦃V : 𝒞⦄ (h : V ⟶ q.obj y) (R : Sieve V), R ∈ J V →\n      ∀ (x : ∀ ⦃W : 𝒞⦄ (g : W ⟶ V), R g → 𝒮)\n        (f : ∀ ⦃W : 𝒞⦄ (g : W ⟶ V) (hg : R g), F.obj (x g hg) ⟶ y),\n        (∀ ⦃W : 𝒞⦄ (g : W ⟶ V) (hg : R g), q.IsHomLift (g ≫ h) (f g hg)) →\n        (∀ ⦃W W' : 𝒞⦄ (g : W ⟶ V) (hg : R g) (k : W' ⟶ W),\n          ∃ c : x (k ≫ g) (R.downward_closed hg k) ⟶ x g hg,\n            p.IsHomLift k c ∧ F.map c ≫ f g hg = f (k ≫ g) (R.downward_closed hg k)) →\n        ∃ (x₀ : 𝒮) (f₀ : F.obj x₀ ⟶ y), q.IsHomLift h f₀ ∧\n          ∀ ⦃W : 𝒞⦄ (g : W ⟶ V) (hg : R g), ∃ c : x g hg ⟶ x₀,\n            p.IsHomLift g c ∧ F.map c ≫ f₀ = f g hg) :\n    p.IsStack J",
@@ -20748,7 +20748,7 @@
     {
      "name": "exists_maximalWeaklyEtaleSubalgebraFunctor",
      "kind": "theorem",
-     "line": 721,
+     "line": 720,
      "private": false,
      "doc": "The maximal weakly étale subalgebra over a field is functorial and commutes with filtered\ncolimits, reduction, and finite products. It pulls back along injective algebra maps, and over an\nalgebra without nontrivial idempotents it is either the zero ring or a separable algebraic field\nextension.",
      "statement": "theorem exists_maximalWeaklyEtaleSubalgebraFunctor\n    (K : Type u) [Field K] :\n    ∃ (Bmax : CommAlgCat.{v} K ⥤ CommAlgCat.{v} K)\n      (ι : Bmax ⟶ 𝟭 (CommAlgCat.{v} K)),\n      (∀ A, Function.Injective (ι.app A)) ∧\n      (∀ A, Algebra.WeaklyEtale K (Bmax.obj A)) ∧\n      (∀ (A : CommAlgCat.{v} K) (S : Subalgebra K A),\n        Algebra.WeaklyEtale K S →\n          ∃ f : CommAlgCat.of K S ⟶ Bmax.obj A,\n            f ≫ ι.app A = CommAlgCat.ofHom S.val) ∧\n      (∀ (A' A : CommAlgCat.{v} K) (f : A' ⟶ A), Function.Injective f →\n        ∀ x : A',\n          (∃ b : Bmax.obj A', ι.app A' b = x) ↔\n            ∃ b : Bmax.obj A, ι.app A b = f x) ∧\n      PreservesFilteredColimits Bmax ∧\n      (∀ A : CommAlgCat.{v} K,\n        IsIso (Bmax.map (CommAlgCat.ofHom (Ideal.Quotient.mkₐ K (nilradical A))))) ∧\n      (∀ (J : Type v) [Finite J], PreservesLimitsOfShape (Discrete J) Bmax) ∧\n      (∀ A : CommAlgCat.{v} K,\n        (∀ e : A, IsIdempotentElem e → e = 0 ∨ e = 1) →\n          Subsingleton A ∨\n            (IsField (Bmax.obj A) ∧ Algebra.IsSeparable K (Bmax.obj A) ∧\n              Algebra.IsAlgebraic K (Bmax.obj A)))",
@@ -20768,7 +20768,7 @@
     {
      "name": "maximalWeaklyEtaleSubalgebra_baseChange",
      "kind": "theorem",
-     "line": 1076,
+     "line": 1075,
      "private": false,
      "doc": "Extending the base field carries the maximal weakly étale subalgebra to the maximal\nweakly étale subalgebra of the scalar extension.",
      "statement": "theorem maximalWeaklyEtaleSubalgebra_baseChange\n    (K : Type u) (L : Type v) (A : Type w)\n    [Field K] [Field L] [CommRing A] [Algebra K L] [Algebra K A]\n    (B : Subalgebra K A) (hB : Algebra.WeaklyEtale K B)\n    (hBmax : ∀ C : Subalgebra K A, Algebra.WeaklyEtale K C → C ≤ B) :\n    let f : L ⊗[K] B →ₐ[K] L ⊗[K] A :=\n      Algebra.TensorProduct.map (AlgHom.id K L) B.val\n    Function.Injective f ∧\n      Algebra.WeaklyEtale L (L ⊗[K] B) ∧\n      ∀ C : Subalgebra L (L ⊗[K] A), Algebra.WeaklyEtale L C →\n        ∀ x : C, ∃ y : L ⊗[K] B, f y = x",
@@ -21922,7 +21922,7 @@
     {
      "name": "AlgebraicGeometry.Space.isLocallyOfFinitePresentation_of_affineLimit_surjective",
      "kind": "theorem",
-     "line": 346,
+     "line": 345,
      "private": false,
      "doc": "**Stacks 0CM6.** A morphism of algebraic spaces over `S` is locally of finite\npresentation as soon as, for every cofiltered inverse limit of affine objects of the site,\nthe comparison map from the colimit of the sections of the source to the fibre product of\nthe sections over the limit with the colimit of the sections of the target is surjective.",
      "statement": "theorem isLocallyOfFinitePresentation_of_affineLimit_surjective\n    (B : BigFppfSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)\n    {X Y : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u}\n    (hX : IsAlgebraicSpace B S hS X) (hY : IsAlgebraicSpace B S hS Y) (f : X ⟶ Y)\n    (hsurj : ∀ (I : Type u) [Category.{u} I] [IsCofiltered I]\n      (D : I ⥤ BigFppfOver B S hS) (c : Cone D),\n      IsLimit ((BigFppfOver.toScheme B S hS).mapCone c) →\n      (∀ i, IsAffine ((BigFppfOver.toScheme B S hS).obj (D.obj i))) →\n      IsAffine ((BigFppfOver.toScheme B S hS).obj c.pt) →\n      ∀ (x : X.obj (Opposite.op c.pt)) (y : colimit (D.op ⋙ Y)),\n        f.app (Opposite.op c.pt) x = colimit.desc (D.op ⋙ Y) (Y.mapCocone c.op) y →\n        ∃ z : colimit (D.op ⋙ X),\n          colimit.desc (D.op ⋙ X) (X.mapCocone c.op) z = x ∧\n          colimMap (Functor.whiskerLeft D.op f) z = y) :\n    IsLocallyOfFinitePresentation B S hS f",
@@ -25242,7 +25242,7 @@
     {
      "name": "Stacks.InverseSystem.AbelianGroupDerivedLift.exists_lift_of_inverseSystem",
      "kind": "theorem",
-     "line": 393,
+     "line": 390,
      "private": false,
      "doc": "**Stacks Tag 0CQ9 / Lemma 15.88.11.**\nEvery inverse system `K : Nᵒᵖ ⥤ D(Ab)` of objects of the derived category `D(Ab)`\nlifts to an object `M` of `D(Ab(N))`: there exist an object `M` of `D(Ab(N))` and,\nfor every index `n`, an isomorphism `ψ n : ev_n(M) ≅ K_n` in `D(Ab)`, such that for\nevery morphism `f : a ⟶ b` of `Nᵒᵖ` the square\n`ev_a(M) → ev_b(M) → K_b` and `ev_a(M) → K_a → K_b` commutes, i.e. the isomorphisms\n`ψ` are compatible with the transition maps (the induced transition maps `evTrans f`\nof `M` on the source, the given transition maps `K.map f` of the system on the\ntarget).",
      "statement": "theorem exists_lift_of_inverseSystem (K : ℕᵒᵖ ⥤ DerivedCategory Ab.{u}) :\n    ∃ (M : DerivedCategory AbN.{u}) (ψ : ∀ n, (evD n).obj M ≅ K.obj n),\n      ∀ ⦃a b : ℕᵒᵖ⦄ (f : a ⟶ b),\n        (evTrans f).app M ≫ (ψ b).hom = (ψ a).hom ≫ K.map f",
@@ -25321,7 +25321,7 @@
     {
      "name": "ModuleRightDerivedLimit.inverseLimit_hasRightDerivedFunctor_and_homology_shortExact",
      "kind": "theorem",
-     "line": 569,
+     "line": 567,
      "private": false,
      "doc": "**Stacks 0CQE.** For a complex of compatible modules over an inverse system of rings, the\nlong exact cohomology sequence of its canonical derived-limit triangle breaks into short exact\nsequences\n`0 ⟶ R¹ lim H^(p-1)(Kₙ) ⟶ H^p(R lim K) ⟶ lim H^p(Kₙ) ⟶ 0`.\n\nThe displayed maps are the cokernel descent of the connecting morphism and the kernel lift of\nthe following morphism in the long exact sequence.",
      "statement": "public theorem inverseLimit_hasRightDerivedFunctor_and_homology_shortExact\n    (A : ℕᵒᵖ ⥤ RingCat.{u}) :\n    let B := limit A\n    let F : PresheafOfModules.{v} A ⥤ ModuleCat.{v} B := ModuleInverseLimit.inverseLimit A\n    ∃ (hF : F.Additive),\n      letI := hF\n      ∃ (RF : DerivedCategory (PresheafOfModules.{v} A) ⥤\n            DerivedCategory (ModuleCat.{v} B))\n          (α : F.mapHomotopyCategory (ComplexShape.up ℤ) ⋙ DerivedCategory.Qh ⟶\n            DerivedCategory.Qh ⋙ RF),\n        RF.IsRightDerivedFunctor α\n            (HomotopyCategory.quasiIso (PresheafOfModules.{v} A) (ComplexShape.up ℤ)) ∧\n        ∀ K : DerivedCategory (PresheafOfModules.{v} A),\n          ∃ _ : HasProduct fun n : ℕ ↦\n              (ModuleRightDerivedLimit.derivedModuleDiagram A K).obj (Opposite.op n),\n            let E := ModuleRightDerivedLimit.derivedModuleDiagram A K\n            let P := ∏ᶜ fun n : ℕ ↦ E.obj (Opposite.op n)\n            let d : P ⟶ P := Pi.lift fun n : ℕ ↦\n              Pi.π (fun n : ℕ ↦ E.obj (Opposite.op n)) n -\n                Pi.π (fun n : ℕ ↦ E.obj (Opposite.op n)) (n + 1) ≫\n                  E.map (homOfLE (Nat.le_succ n)).op\n            ∃ (a : RF.obj K ⟶ P) (b : P ⟶ (RF.obj K)⟦(1 : ℤ)⟧),\n              Pretriangulated.Triangle.mk a d b ∈\n                  distTriang (DerivedCategory (ModuleCat.{v} B)) ∧\n              ∀ p : ℤ,\n                let H : ℤ → PresheafOfModules.{v} A := fun q ↦\n                  (DerivedCategory.homologyFunctor (PresheafOfModules.{v} A) q).obj K\n                let EH : ℤ → (ℕᵒᵖ ⥤ ModuleCat.{v} B) := fun q ↦\n                  E ⋙ DerivedCategory.homologyFunctor (ModuleCat.{v} B) q\n                let MH : ℤ → (ℕᵒᵖ ⥤ ModuleCat.{v} B) := fun q ↦\n                  ModuleInverseLimit.moduleDiagram A (H q)\n                let HP : ℤ → ModuleCat.{v} B := fun q ↦\n                  (DerivedCategory.homologyFunctor (ModuleCat.{v} B) q).obj P\n                let PH : ℤ → ModuleCat.{v} B := fun q ↦\n                  ∏ᶜ fun n : ℕ ↦ (MH q).obj (Opposite.op n)\n                let δH : (q : ℤ) → (PH q ⟶ PH q) := fun q ↦ Pi.lift fun n : ℕ ↦\n                  Pi.π (fun n : ℕ ↦ (MH q).obj (Opposite.op n)) n -\n                    Pi.π (fun n : ℕ ↦ (MH q).obj (Opposite.op n)) (n + 1) ≫\n                      (MH q).map (homOfLE (Nat.le_succ n)).op\n                let R1lim := (DerivedCategory.homologyFunctor (ModuleCat.{v} B) 1).obj\n                  (RF.obj ((DerivedCategory.singleFunctor (PresheafOfModules.{v} A) 0).obj\n                    (H (p - 1))))\n                let HpRlim :=\n                  (DerivedCategory.homologyFunctor (ModuleCat.{v} B) p).obj (RF.obj K)\n                let limHp := F.obj (H p)\n                let T := Pretriangulated.Triangle.mk a d b\n                let connecting : HP (p - 1) ⟶ HpRlim :=\n                  (DerivedCategory.homologyFunctor (ModuleCat.{v} B) 0).homologySequenceδ\n                    T (p - 1) p (by omega)\n                ∃ (eHPrev : EH (p - 1) ≅ MH (p - 1)) (eHCurr : EH p ≅ MH p)\n                    (ePrev : HP (p - 1) ≅ PH (p - 1)) (eCurr : HP p ≅ PH p),\n                  (∀ n : ℕ, ePrev.hom ≫\n                      Pi.π (fun n : ℕ ↦ (MH (p - 1)).obj (Opposite.op n)) n =\n                    (DerivedCategory.homologyFunctor (ModuleCat.{v} B) (p - 1)).map\n                        (Pi.π (fun n : ℕ ↦ E.obj (Opposite.op n)) n) ≫\n                      eHPrev.hom.app (Opposite.op n)) ∧\n                  (∀ n : ℕ, eCurr.hom ≫\n                      Pi.π (fun n : ℕ ↦ (MH p).obj (Opposite.op n)) n =\n                    (DerivedCategory.homologyFunctor (ModuleCat.{v} B) p).map\n                        (Pi.π (fun n : ℕ ↦ E.obj (Opposite.op n)) n) ≫\n                      eHCurr.hom.app (Opposite.op n)) ∧\n                  (DerivedCategory.homologyFunctor (ModuleCat.{v} B) (p - 1)).map d ≫\n                      ePrev.hom = ePrev.hom ≫ δH (p - 1) ∧\n                  (DerivedCategory.homologyFunctor (ModuleCat.{v} B) p).map d ≫\n                      eCurr.hom = eCurr.hom ≫ δH p ∧\n                  ∃ (eR1 : R1lim ≅ cokernel (δH (p - 1)))\n                    (eLim : limHp ≅ kernel (δH p))\n                    (hConnecting : δH (p - 1) ≫ ePrev.inv ≫ connecting = 0)\n                    (hKernel : (DerivedCategory.homologyFunctor (ModuleCat.{v} B) p).map a ≫\n                      eCurr.hom ≫ δH p = 0),\n                    (∀ n : ℕ, eLim.hom ≫ kernel.ι (δH p) ≫\n                        Pi.π (fun n : ℕ ↦ (MH p).obj (Opposite.op n)) n =\n                      limit.π (MH p) (Opposite.op n)) ∧\n                    let i : R1lim ⟶ HpRlim := eR1.hom ≫\n                      cokernel.desc (δH (p - 1)) (ePrev.inv ≫ connecting) hConnecting\n                    let q : HpRlim ⟶ limHp :=\n                      kernel.lift (δH p)\n                        ((DerivedCategory.homologyFunctor (ModuleCat.{v} B) p).map a ≫\n                          eCurr.hom)\n                        hKernel ≫ eLim.inv\n                    ∃ w : i ≫ q = 0, (ShortComplex.mk i q w).ShortExact",
@@ -26462,7 +26462,7 @@
     {
      "name": "AlgebraicGeometry.Space.countable_ext_etaleRestrict_of_countable_sections_of_isPerfect",
      "kind": "theorem",
-     "line": 161,
+     "line": 162,
      "private": false,
      "doc": "**The `Ext` clause of [Stacks, Tag 0CRU].**  Let `X` be a quasi-compact absolutely\nquasi-separated algebraic space over `S`, let `K` be an object of `D_QCoh(𝒪_X)` whose cohomology\nsheaves have countable sets of sections over the affine schemes étale over `X`, and let `E` be a\nperfect object of `D(𝒪_X)`.  Then `Ext^i_{𝒪_U}(E|_U, K|_U)` is countable for every quasi-compact\nabsolutely quasi-separated object `U` of the spaces-étale site of `X`.\n\nEvery hypothesis is the tag's own.  This is\n`countable_ext_etaleRestrict_of_countable_sections_derivedDualTensor_of_qcohDerived`, in this\nnamespace, with its remaining input — countability of the sections of the cohomology sheaves of\n`E^∨ ⊗^𝐋 K` — supplied by\n`AlgebraicGeometry.Space.countable_sections_homology_derivedDualTensor_of_isPerfect`.\n\nThis is one half of the tag's covering set; the other is the `H^i(U, K ⊗^𝐋 E)` clause,\n`AlgebraicGeometry.Space.hasCountableCohomology_derivedTensor_restrict_of_isPerfect`.",
      "statement": "theorem countable_ext_etaleRestrict_of_countable_sections_of_isPerfect\n    (X : AlgebraicSpaces B S hS) (hZ : B.Contains (⊤_ Scheme.{u}))\n    (K : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))\n    (hqcK : ∀ q : ℤ,\n        ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.obj X.property) q).obj\n      K).IsQuasicoherentOnSite)\n    (hcountK : ∀ v : SmallEtale B S hS X.obj, IsAffineChart B S hS X.obj v → ∀ q : ℤ,\n      Countable (((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.obj X.property) q).obj\n        K).val.obj (op v)))\n    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))\n    (hE : RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.obj X.property) E)\n    (U : SpacesEtale B S hS X) (hUqc : IsQuasiCompactSpace B S hS U.obj.left.obj)\n    (hUqs : IsAbsolutelyQuasiSeparated B S hS hZ U.obj.left.obj) (i : ℤ) :\n    Countable (DerivedCategory.Ext\n      ((etaleModulePullback.{u, u} B S hS U.obj.hom U.property).mapDerivedCategory.obj E)\n      ((etaleModulePullback.{u, u} B S hS U.obj.hom U.property).mapDerivedCategory.obj K) i)",
@@ -32831,7 +32831,7 @@
     {
      "name": "AlgebraicGeometry.flat_induced_iff",
      "kind": "theorem",
-     "line": 261,
+     "line": 262,
      "private": false,
      "doc": "In the situation of `AlgebraicGeometry.CompatiblePushoutMorphismSituation`, the induced\nmorphism between the two pushouts is flat if and only if both morphisms on the pieces are flat.",
      "statement": "theorem flat_induced_iff (S : CompatiblePushoutMorphismSituation.{u}) :\n    Flat S.induced ↔ Flat S.f ∧ Flat S.g",
@@ -32845,7 +32845,7 @@
     {
      "name": "AlgebraicGeometry.flat_locallyOfFinitePresentation_induced_iff",
      "kind": "theorem",
-     "line": 280,
+     "line": 281,
      "private": false,
      "doc": "In the situation of `AlgebraicGeometry.CompatiblePushoutMorphismSituation`, the induced\nmorphism between the two pushouts is flat and locally of finite presentation if and only if both\nmorphisms on the pieces are flat and locally of finite presentation.",
      "statement": "theorem flat_locallyOfFinitePresentation_induced_iff\n    (S : CompatiblePushoutMorphismSituation.{u}) :\n    (Flat S.induced ∧ LocallyOfFinitePresentation S.induced) ↔\n      ((Flat S.f ∧ LocallyOfFinitePresentation S.f) ∧\n        (Flat S.g ∧ LocallyOfFinitePresentation S.g))",

@@ -8,13 +8,13 @@ proof: formalized
 
 # 10.33 Curiosity
 
-Section 10.33 of the Stacks Project, [Tag 02JG](https://stacks.math.columbia.edu/tag/02JG). 2 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 10.33 of the Stacks Project, [Tag 02JG](https://stacks.math.columbia.edu/tag/02JG). 2 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 02JH, a lemma
 
 [Tag 02JH](https://stacks.math.columbia.edu/tag/02JH) in the Stacks Project.
 
-**`IsLocalization.algebraMap_surjective_of_isClosed_range_comap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Localization/ClosedImage.lean, line 136](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Localization/ClosedImage.lean#L136). The attribute's comment: “Surjectivity of `R → S⁻¹R`; the isomorphism `R/I ≅ S⁻¹R` with `I` the kernel is `IsLocalization.quotientKerAlgEquivOfIsClosedRangeComap`.”.
+**`IsLocalization.algebraMap_surjective_of_isClosed_range_comap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Localization/ClosedImage.lean, line 136](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Localization/ClosedImage.lean#L136). The attribute's comment: “Surjectivity of `R → S⁻¹R`; the isomorphism `R/I ≅ S⁻¹R` with `I` the kernel is `IsLocalization.quotientKerAlgEquivOfIsClosedRangeComap`.”.
 
 > Let `S` be a multiplicative subset of a ring `R`. If the image of
 > `Spec(S⁻¹R) → Spec(R)` is closed, then `R → S⁻¹R` is surjective.
@@ -26,7 +26,7 @@ theorem algebraMap_surjective_of_isClosed_range_comap
     Function.Surjective (algebraMap R A)
 ```
 
-**`IsLocalization.quotientKerAlgEquivOfIsClosedRangeComap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Localization/ClosedImage.lean, line 172](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Localization/ClosedImage.lean#L172). The attribute's comment: “The isomorphism `R/I ≅ S⁻¹R`, `I` the kernel of `R → S⁻¹R`, for any localization `A` of `R` at `S`.”.
+**`IsLocalization.quotientKerAlgEquivOfIsClosedRangeComap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Localization/ClosedImage.lean, line 172](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Localization/ClosedImage.lean#L172). The attribute's comment: “The isomorphism `R/I ≅ S⁻¹R`, `I` the kernel of `R → S⁻¹R`, for any localization `A` of `R` at `S`.”.
 
 > Let `S` be a multiplicative subset of a ring `R`, and let `I` be the kernel of
 > `R → S⁻¹R`. If the image of `Spec(S⁻¹R) → Spec(R)` is closed, then the canonical map
@@ -43,7 +43,7 @@ noncomputable def quotientKerAlgEquivOfIsClosedRangeComap
 
 [Tag 02JI](https://stacks.math.columbia.edu/tag/02JI) in the Stacks Project.
 
-**`IsLocalization.exists_ringEquiv_prod_fst_eq_algebraMap_of_isClosed_range`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Localization/ClosedImage.lean, line 393](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Localization/ClosedImage.lean#L393). The attribute's comment: “The isomorphism is the one of the proof (via 02JH and 00EM): its first component is the localization map `R → S⁻¹R`.”.
+**`IsLocalization.exists_ringEquiv_prod_fst_eq_algebraMap_of_isClosed_range`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Localization/ClosedImage.lean, line 393](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Localization/ClosedImage.lean#L393). The attribute's comment: “The isomorphism is the one of the proof (via 02JH and 00EM): its first component is the localization map `R → S⁻¹R`.”.
 
 > Let `S ⊆ R` be a multiplicative subset such that the image of `Spec(S⁻¹R) → Spec R` is
 > closed. If `R` is Noetherian, or `Spec R` is a Noetherian topological space, or `S` is finitely
@@ -64,4 +64,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 10.33, Tag 02JG](https://stacks.math.columbia.edu/tag/02JG)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

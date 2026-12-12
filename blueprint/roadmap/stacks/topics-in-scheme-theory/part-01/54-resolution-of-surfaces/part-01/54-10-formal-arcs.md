@@ -8,13 +8,13 @@ proof: formalized
 
 # 54.10 Formal arcs
 
-Section 54.10 of the Stacks Project, [Tag 0BG1](https://stacks.math.columbia.edu/tag/0BG1). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 54.10 of the Stacks Project, [Tag 0BG1](https://stacks.math.columbia.edu/tag/0BG1). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 0BG2, a lemma
 
 [Tag 0BG2](https://stacks.math.columbia.edu/tag/0BG2) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_nonsingularFormalArc_of_pointBlowupSequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ResolutionOfSurfaces/FormalArcs/PointBlowups.lean, line 1103](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ResolutionOfSurfaces/FormalArcs/PointBlowups.lean#L1103).
+**`AlgebraicGeometry.exists_nonsingularFormalArc_of_pointBlowupSequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ResolutionOfSurfaces/FormalArcs/PointBlowups.lean, line 1103](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ResolutionOfSurfaces/FormalArcs/PointBlowups.lean#L1103).
 
 > **Stacks Project, Tag 0BG2.** An infinite point-blowup sequence whose
 > exceptional divisors are locally defined by the transforms of one initial
@@ -47,7 +47,7 @@ theorem exists_nonsingularFormalArc_of_pointBlowupSequence
 
 [Tag 0BG3](https://stacks.math.columbia.edu/tag/0BG3) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_regular_center`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ResolutionOfSurfaces/FormalArcs/Basic/RegularCenter.lean, line 721](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ResolutionOfSurfaces/FormalArcs/Basic/RegularCenter.lean#L721).
+**`AlgebraicGeometry.exists_regular_center`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ResolutionOfSurfaces/FormalArcs/Basic/RegularCenter.lean, line 721](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ResolutionOfSurfaces/FormalArcs/Basic/RegularCenter.lean#L721).
 
 > A sequence of blowups along a formal arc whose generic image is regular eventually
 > reaches a regular center.
@@ -72,4 +72,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 54.10, Tag 0BG1](https://stacks.math.columbia.edu/tag/0BG1)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)

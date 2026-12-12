@@ -8,7 +8,7 @@ proof: formalized
 
 # 28.11 Catenary schemes
 
-Section 28.11 of the Stacks Project, [Tag 02IV](https://stacks.math.columbia.edu/tag/02IV). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
+Section 28.11 of the Stacks Project, [Tag 02IV](https://stacks.math.columbia.edu/tag/02IV). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
 
 ## Tag 02IW, a definition
 
@@ -16,13 +16,13 @@ Section 28.11 of the Stacks Project, [Tag 02IV](https://stacks.math.columbia.edu
 
 Declarations registered for the tag:
 
-- [`IrreducibleClosedsCodim.IsCatenarySpace`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Dimension/Catenary.lean#L104), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Properties/Catenary.lean, line 70](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Properties/Catenary.lean#L70) (StacksFrontier).
+- [`IrreducibleClosedsCodim.IsCatenarySpace`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Topology/Dimension/Catenary.lean#L104), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Properties/Catenary.lean, line 70](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Properties/Catenary.lean#L70) (StacksFrontier).
 
 ## Tag 02IX, a lemma
 
 [Tag 02IX](https://stacks.math.columbia.edu/tag/02IX) in the Stacks Project.
 
-**`AlgebraicGeometry.isCatenarySpace_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean, line 186](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean#L186). The attribute's comment: “local criteria”.
+**`AlgebraicGeometry.isCatenarySpace_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean, line 186](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean#L186). The attribute's comment: “local criteria”.
 
 > A scheme is catenary exactly when this holds on an open covering, or when the rings of
 > sections of every affine open (equivalently, of one affine open covering) are catenary.
@@ -39,7 +39,7 @@ public theorem isCatenarySpace_tfae (S : Scheme.{u}) :
           ∀ i, Ring.IsCatenary Γ(S, U i)]
 ```
 
-**`AlgebraicGeometry.IsCatenarySpace.of_isImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean, line 209](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean#L209). The attribute's comment: “locally closed subschemes”.
+**`AlgebraicGeometry.IsCatenarySpace.of_isImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean, line 209](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean#L209). The attribute's comment: “locally closed subschemes”.
 
 > A locally closed subscheme of a catenary scheme is catenary.
 
@@ -52,7 +52,7 @@ public theorem IsCatenarySpace.of_isImmersion {S Z : Scheme.{u}} (i : Z ⟶ S)
 
 [Tag 02IY](https://stacks.math.columbia.edu/tag/02IY) in the Stacks Project.
 
-**`AlgebraicGeometry.isCatenarySpace_iff_locally_dimensionFunction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Properties/Catenary.lean, line 51](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Properties/Catenary.lean#L51). References: SGA 6 X (1.6), “more general”.
+**`AlgebraicGeometry.isCatenarySpace_iff_locally_dimensionFunction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Properties/Catenary.lean, line 51](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Properties/Catenary.lean#L51). References: SGA 6 X (1.6), “more general”.
 
 > A locally Noetherian scheme is catenary if and only if every point has an open
 > neighbourhood admitting a dimension function.
@@ -68,7 +68,7 @@ public theorem isCatenarySpace_iff_locally_dimensionFunction
 
 [Tag 02J0](https://stacks.math.columbia.edu/tag/02J0) in the Stacks Project.
 
-**`AlgebraicGeometry.isCatenarySpace_iff_stalk_isCatenary`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean, line 308](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean#L308).
+**`AlgebraicGeometry.isCatenarySpace_iff_stalk_isCatenary`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean, line 308](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Properties/SchemeTypesAndCatenary/Catenary.lean#L308).
 
 > A scheme is catenary if and only if each of its local rings is catenary.
 
@@ -85,4 +85,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 28.11, Tag 02IV](https://stacks.math.columbia.edu/tag/02IV)
-- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
+- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
