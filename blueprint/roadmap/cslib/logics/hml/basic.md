@@ -7,7 +7,7 @@ proof: formalized
 
 # Hennessy-Milner Logic (HML)
 
-`Cslib.Logics.HML.Basic`, in [Cslib/Logics/HML/Basic.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean), by Fabrizio Montesi, Marco Peressotti, Alexandre Rademaker.
+`Cslib.Logics.HML.Basic`, in [Cslib/Logics/HML/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean), by Fabrizio Montesi, Marco Peressotti, Alexandre Rademaker.
 
 > Hennessy-Milner Logic (HML) is a logic for reasoning about the behaviour of nondeterministic and
 > concurrent systems.
@@ -42,7 +42,7 @@ proof: formalized
 > * [M. Hennessy, R. Milner, *Algebraic Laws for Nondeterminism and Concurrency*][Hennessy1985]
 > * [L. Aceto, A. Ingólfsdóttir, *Testing Hennessy-Milner Logic with Recursion*][Aceto1999]
 
-`Cslib.Logic.Modal.HML.Proposition` (abbreviation, [line 60](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L60))
+`Cslib.Logic.Modal.HML.Proposition` (abbreviation, [line 59](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L59))
 
 > Propositions.
 
@@ -50,7 +50,7 @@ proof: formalized
 abbrev Proposition (Label Atom : Type*)
 ```
 
-`Cslib.Logic.Modal.HML.Model` (structure, [line 63](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L63))
+`Cslib.Logic.Modal.HML.Model` (structure, [line 62](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L62))
 
 > An HML model consists of an LTS and a valuation for its states.
 
@@ -62,7 +62,7 @@ structure Model State Label Atom where
   v : State → Atom → Prop
 ```
 
-`Cslib.Logic.Modal.HML.Model.toModal` (definition, [line 70](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L70))
+`Cslib.Logic.Modal.HML.Model.toModal` (definition, [line 69](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L69))
 
 > Converts an HML into a unary modal model.
 
@@ -70,48 +70,48 @@ structure Model State Label Atom where
 def Model.toModal (m : Model State Label Atom)
 ```
 
-`Cslib.Logic.Modal.HML.Model.toModal_toFrame` (theorem, [line 73](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L73))
+`Cslib.Logic.Modal.HML.Model.toModal_toFrame` (theorem, [line 72](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L72))
 
 ```lean
 theorem Model.toModal_toFrame (m : Model State Label Atom) :
     m.toModal.toFrame = m.lts.toFrame
 ```
 
-`Cslib.Logic.Modal.Satisfies.hml_atom_iff` (theorem, [line 87](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L87))
+`Cslib.Logic.Modal.Satisfies.hml_atom_iff` (theorem, [line 86](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L86))
 
 ```lean
 theorem Satisfies.hml_atom_iff {p : Atom} : ⇓HML[m,s ⊨ p] ↔ m.v s p
 ```
 
-`Cslib.Logic.Modal.Satisfies.hml_dynDiamond_iff_exists` (theorem, [line 89](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L89))
+`Cslib.Logic.Modal.Satisfies.hml_dynDiamond_iff_exists` (theorem, [line 88](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L88))
 
 ```lean
 theorem Satisfies.hml_dynDiamond_iff_exists :
     ⇓HML[m,s ⊨ d⟨μ⟩φ] ↔ ∃ s', m.lts.Tr s μ s' ∧ ⇓HML[m,s' ⊨ φ]
 ```
 
-`Cslib.Logic.Modal.Satisfies.hml_dynBox_iff_forall` (theorem, [line 94](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L94))
+`Cslib.Logic.Modal.Satisfies.hml_dynBox_iff_forall` (theorem, [line 93](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L93))
 
 ```lean
 theorem Satisfies.hml_dynBox_iff_forall :
     ⇓HML[m,s ⊨ d[μ]φ] ↔ ∀ s', m.lts.Tr s μ s' → ⇓HML[m,s' ⊨ φ]
 ```
 
-`Cslib.Logic.Modal.Satisfies.hml_dynDiamond_intro` (theorem, [line 100](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L100))
+`Cslib.Logic.Modal.Satisfies.hml_dynDiamond_intro` (theorem, [line 99](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L99))
 
 ```lean
 theorem Satisfies.hml_dynDiamond_intro (htr : m.lts.Tr s μ s')
     (h : ⇓HML[m,s' ⊨ φ]) : ⇓HML[m,s ⊨ d⟨μ⟩φ]
 ```
 
-`Cslib.Logic.Modal.Satisfies.hml_dynBox_elim` (theorem, [line 104](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L104))
+`Cslib.Logic.Modal.Satisfies.hml_dynBox_elim` (theorem, [line 103](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L103))
 
 ```lean
 theorem Satisfies.hml_dynBox_elim (hbox : ⇓HML[m,s ⊨ d[μ]φ])
     (htr : m.lts.Tr s μ s') : ⇓HML[m,s' ⊨ φ]
 ```
 
-`Cslib.Logic.Modal.propositions` (definition, [line 114](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L114))
+`Cslib.Logic.Modal.propositions` (definition, [line 113](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L113))
 
 > The list of propositions over finite μ-derivatives.
 
@@ -119,13 +119,13 @@ theorem Satisfies.hml_dynBox_elim (hbox : ⇓HML[m,s ⊨ d[μ]φ])
 noncomputable def propositions : List (HML.Proposition Label Atom)
 ```
 
-`Cslib.Logic.Modal.propositions_complete` (theorem, [line 117](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L117))
+`Cslib.Logic.Modal.propositions_complete` (theorem, [line 116](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L116))
 
 ```lean
 theorem propositions_complete (s' : m.lts.image s μ) : stateMap s' ∈ propositions stateMap
 ```
 
-`Cslib.Logic.Modal.propositions_satisfies_conjunction` (theorem, [line 121](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L121))
+`Cslib.Logic.Modal.propositions_satisfies_conjunction` (theorem, [line 120](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L120))
 
 ```lean
 theorem propositions_satisfies_conjunction (htr : m.lts.Tr s1 μ s1')
@@ -133,7 +133,7 @@ theorem propositions_satisfies_conjunction (htr : m.lts.Tr s1 μ s1')
     ⇓HML[m,s1 ⊨ d⟨μ⟩(⋀(propositions stateMap))]
 ```
 
-`Cslib.Logic.Modal.theoryEq_isBisimulation` (theorem, [line 133](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L133))
+`Cslib.Logic.Modal.theoryEq_isBisimulation` (theorem, [line 132](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L132))
 
 > Theory equivalence is a bisimulation.
 
@@ -149,7 +149,7 @@ theorem theoryEq_isBisimulation
 > the same propositions under all models whose valuations agree on states related by `r` (see
 > `isBisimulation_satisfies_iff`).
 
-`Cslib.Logic.Modal.isBisimulation_satisfies_iff` (theorem, [line 185](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L185))
+`Cslib.Logic.Modal.isBisimulation_satisfies_iff` (theorem, [line 184](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L184))
 
 > If two states are related by a bisimulation `r` between the LTSs of two models, and the
 > valuations of the models agree at all pairs of states related by `r`, then the two states satisfy
@@ -161,7 +161,7 @@ theorem isBisimulation_satisfies_iff (hrb : m₁.lts.IsBisimulation m₂.lts r)
     (φ : HML.Proposition Label Atom) : ⇓HML[m₁,s₁ ⊨ φ] ↔ ⇓HML[m₂,s₂ ⊨ φ]
 ```
 
-`Cslib.Logic.Modal.isBisimulation_theory_eq` (theorem, [line 197](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L197))
+`Cslib.Logic.Modal.isBisimulation_theory_eq` (theorem, [line 196](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L196))
 
 > States related by a bisimulation `r`, whose valuations agree at all pairs related by `r`, have
 > the same theory.
@@ -172,7 +172,7 @@ theorem isBisimulation_theory_eq (hrb : m₁.lts.IsBisimulation m₂.lts r)
     theory m₁.toModal s₁ = theory m₂.toModal s₂
 ```
 
-`Cslib.Logic.Modal.bisimilarity_satisfies_iff` (theorem, [line 205](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L205))
+`Cslib.Logic.Modal.bisimilarity_satisfies_iff` (theorem, [line 204](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L204))
 
 > Bisimilar states satisfy the same propositions, provided that the valuations agree at all pairs
 > of bisimilar states.
@@ -183,7 +183,7 @@ theorem bisimilarity_satisfies_iff (h : s₁ ~[m₁.lts,m₂.lts] s₂) (φ : HM
     ⇓HML[m₁,s₁ ⊨ φ] ↔ ⇓HML[m₂,s₂ ⊨ φ]
 ```
 
-`Cslib.Logic.Modal.bisimilarity_theory_eq` (theorem, [line 212](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L212))
+`Cslib.Logic.Modal.bisimilarity_theory_eq` (theorem, [line 211](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L211))
 
 > Bisimilar states have the same theory, provided that the valuations agree at all pairs of
 > bisimilar states.
@@ -194,7 +194,7 @@ theorem bisimilarity_theory_eq (h : s₁ ~[m₁.lts,m₂.lts] s₂)
     theory m₁.toModal s₁ = theory m₂.toModal s₂
 ```
 
-`Cslib.Logic.Modal.bisimulation_satisfies` (lemma, [line 220](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L220))
+`Cslib.Logic.Modal.bisimulation_satisfies` (lemma, [line 219](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L219))
 
 > The homogeneous special case of `isBisimulation_satisfies_iff`.
 
@@ -204,7 +204,7 @@ lemma bisimulation_satisfies {hrb : m.lts.IsHomBisimulation r}
     (φ : HML.Proposition Label Atom) : ⇓HML[m,s1 ⊨ φ] ↔ ⇓HML[m,s2 ⊨ φ]
 ```
 
-`Cslib.Logic.Modal.bisimulation_theoryEq` (lemma, [line 226](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L226))
+`Cslib.Logic.Modal.bisimulation_theoryEq` (lemma, [line 225](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L225))
 
 > The homogeneous special case of `isBisimulation_theory_eq`.
 
@@ -214,7 +214,7 @@ lemma bisimulation_theoryEq {hrb : m.lts.IsHomBisimulation r}
     TheoryEq m.toModal s1 s2
 ```
 
-`Cslib.Logic.Modal.theoryEq_eq_bisimilarity` (theorem, [line 232](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean#L232))
+`Cslib.Logic.Modal.theoryEq_eq_bisimilarity` (theorem, [line 231](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean#L231))
 
 > Theory equivalence and bisimilarity coincide for image-finite LTSs.
 
@@ -237,5 +237,5 @@ theorem theoryEq_eq_bisimilarity
 
 ## Sources
 
-- [Cslib/Logics/HML/Basic.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/HML/Basic.lean)
+- [Cslib/Logics/HML/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/HML/Basic.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Logics.HML.Basic.json)

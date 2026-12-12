@@ -2,13 +2,13 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Foundations.Relation.Preserves",
  "file": "Cslib/Foundations/Relation/Preserves.lean",
  "public": [
-  {"name": "Relation.preserves_reflGen_iff", "kind": "theorem", "line": 22},
-  {"name": "Relation.preserves_transGen_iff", "kind": "theorem", "line": 26},
-  {"name": "Relation.preserves_reflTransGen_iff", "kind": "theorem", "line": 35}
+  {"name": "Relation.preserves_reflGen_iff", "kind": "theorem", "line": 21},
+  {"name": "Relation.preserves_transGen_iff", "kind": "theorem", "line": 25},
+  {"name": "Relation.preserves_reflTransGen_iff", "kind": "theorem", "line": 34}
  ],
  "private": [],
  "missing": [],

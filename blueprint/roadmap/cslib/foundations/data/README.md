@@ -1,6 +1,6 @@
 # Data
 
-28 modules under `Cslib/Foundations/Data/`, with 441 public declarations.
+29 modules under `Cslib/Foundations/Data/`, with 445 public declarations.
 
 - [BiTape: Bidirectionally infinite TM tape representation using StackTape](bitape.md)
 - [Fixed-length bit strings and Boolean functions](bitstring.md)

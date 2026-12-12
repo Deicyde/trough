@@ -2,16 +2,16 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Foundations.RelationAlgebra.Integral",
  "file": "Cslib/Foundations/RelationAlgebra/Integral.lean",
  "public": [
-  {"name": "Cslib.RelationAlgebra.IsIntegral.relDom_eq_one", "kind": "lemma", "line": 19},
-  {"name": "Cslib.RelationAlgebra.isIntegral_iff_forall_relDom", "kind": "theorem", "line": 25},
-  {"name": "Cslib.RelationAlgebra.IsIntegral.relCod_eq_one", "kind": "lemma", "line": 35},
-  {"name": "Cslib.RelationAlgebra.isIntegral_iff_forall_relCod", "kind": "theorem", "line": 41},
-  {"name": "Cslib.RelationAlgebra.IsIntegral.mul_eq_bot_iff", "kind": "lemma", "line": 47},
-  {"name": "Cslib.RelationAlgebra.isIntegral_tfae", "kind": "theorem", "line": 57}
+  {"name": "Cslib.RelationAlgebra.IsIntegral.relDom_eq_one", "kind": "lemma", "line": 21},
+  {"name": "Cslib.RelationAlgebra.isIntegral_iff_forall_relDom", "kind": "theorem", "line": 27},
+  {"name": "Cslib.RelationAlgebra.IsIntegral.relCod_eq_one", "kind": "lemma", "line": 37},
+  {"name": "Cslib.RelationAlgebra.isIntegral_iff_forall_relCod", "kind": "theorem", "line": 43},
+  {"name": "Cslib.RelationAlgebra.IsIntegral.mul_eq_bot_iff", "kind": "lemma", "line": 49},
+  {"name": "Cslib.RelationAlgebra.isIntegral_tfae", "kind": "theorem", "line": 59}
  ],
  "private": [],
  "missing": [],

@@ -7,7 +7,7 @@ proof: formalized
 
 # LcAt
 
-`Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.LcAt`, in [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean), by Elimia (Sehun Kim).
+`Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.LcAt`, in [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean), by Elimia (Sehun Kim).
 
 > Alternative Definitions for LC:
 >
@@ -19,7 +19,7 @@ proof: formalized
 >
 > * [A. Chargueraud, *The Locally Nameless Representation*][Chargueraud2012]
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.LcAt` (definition, [line 35](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L35))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.LcAt` (definition, [line 35](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L35))
 
 > `LcAt k M` is satisfied when all bound indices of M are smaller than `k`.
 
@@ -27,7 +27,7 @@ proof: formalized
 def LcAt (k : ℕ) : Term Var → Bool
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.depth` (definition, [line 43](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L43))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.depth` (definition, [line 43](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L43))
 
 > `depth` counts the maximum number of the lambdas that are enclosing variables.
 
@@ -35,7 +35,7 @@ def LcAt (k : ℕ) : Term Var → Bool
 def depth : Term Var → ℕ
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.strong_ind_on_depth` (lemma, [line 51](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L51))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.strong_ind_on_depth` (lemma, [line 51](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L51))
 
 ```lean
 protected lemma strong_ind_on_depth
@@ -45,7 +45,7 @@ protected lemma strong_ind_on_depth
     (M : Term Var) : P M
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.depth_openRec_fvar_eq_depth` (lemma, [line 65](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L65))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.depth_openRec_fvar_eq_depth` (lemma, [line 65](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L65))
 
 > The depth of the lambda expression doesn't change by opening at i-th bound variable
 > for some free variable.
@@ -55,7 +55,7 @@ lemma depth_openRec_fvar_eq_depth (M : Term Var) (x : Var) (i : ℕ) :
     (M⟦i ↝ fvar x⟧).depth = M.depth
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.depth_open_fvar_eq_depth` (theorem, [line 70](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L70))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.depth_open_fvar_eq_depth` (theorem, [line 70](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L70))
 
 > The depth of the lambda expression doesn't change by opening for some free variable.
 
@@ -63,20 +63,20 @@ lemma depth_openRec_fvar_eq_depth (M : Term Var) (x : Var) (i : ℕ) :
 theorem depth_open_fvar_eq_depth (M : Term Var) (x : Var) : depth (M ^ fvar x) = depth M
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_le` (lemma, [line 73](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L73))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_le` (lemma, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L73))
 
 ```lean
 lemma lcAt_le (M : Term Var) (i j : ℕ) (h : i ≤ j) (lc : LcAt i M) : LcAt j M
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_openRec_iff_lcAt` (theorem, [line 77](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L77))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_openRec_iff_lcAt` (theorem, [line 77](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L77))
 
 ```lean
 theorem lcAt_openRec_iff_lcAt (M N : Term Var) (i : ℕ) (h : LcAt i N) :
     LcAt i (M⟦i ↝ N⟧) = LcAt (i + 1) M
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_open_fvar_iff_lcAt` (theorem, [line 86](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L86))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_open_fvar_iff_lcAt` (theorem, [line 86](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L86))
 
 > Opening for some free variable is locally closed if and only if `M` is `LcAt 1`.
 
@@ -84,7 +84,7 @@ theorem lcAt_openRec_iff_lcAt (M N : Term Var) (i : ℕ) (h : LcAt i N) :
 theorem lcAt_open_fvar_iff_lcAt (M : Term Var) (x : Var) : LcAt 0 (M ^ fvar x) = LcAt 1 M
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.LC` (inductive type, [line 90](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L90))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.LC` (inductive type, [line 90](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L90))
 
 > Locally closed terms.
 
@@ -92,7 +92,7 @@ theorem lcAt_open_fvar_iff_lcAt (M : Term Var) (x : Var) : LcAt 0 (M ^ fvar x) =
 inductive LC : Term Var → Prop
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.Value` (inductive type, [line 98](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L98))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.Value` (inductive type, [line 98](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L98))
 
 > Values are irreducible terms.
 
@@ -100,7 +100,7 @@ inductive LC : Term Var → Prop
 inductive Value : Term Var → Prop
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.IsAbs` (inductive type, [line 103](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L103))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.IsAbs` (inductive type, [line 103](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L103))
 
 > `IsAbs m` holds when `m` is an abstraction.
 
@@ -108,7 +108,7 @@ inductive Value : Term Var → Prop
 inductive IsAbs : Term Var → Prop
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_iff_LC` (theorem, [line 113](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L113))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_iff_LC` (theorem, [line 113](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L113))
 
 > `M` is `LcAt 0` if and only if `M` is locally closed.
 
@@ -116,20 +116,20 @@ inductive IsAbs : Term Var → Prop
 theorem lcAt_iff_LC (M : Term Var) [HasFresh Var] : LcAt 0 M ↔ M.LC
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_openRec_lcAt` (lemma, [line 136](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L136))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_openRec_lcAt` (lemma, [line 136](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L136))
 
 ```lean
 lemma lcAt_openRec_lcAt (M N : Term Var) (i : ℕ) :
     LcAt i (M⟦i ↝ N⟧) → LcAt (i + 1) M
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.open_abs_lc` (lemma, [line 142](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L142))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.open_abs_lc` (lemma, [line 142](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L142))
 
 ```lean
 lemma open_abs_lc [HasFresh Var] {M N : Term Var} (hlc : LC (M ^ N)) : LC (M.abs)
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_openRec_above_lcAt` (lemma, [line 146](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L146))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.lcAt_openRec_above_lcAt` (lemma, [line 146](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean#L146))
 
 ```lean
 lemma lcAt_openRec_above_lcAt (M N : Term Var) (i j : ℕ) (h : i ≤ j) (lc : LcAt i M) :
@@ -143,5 +143,5 @@ lemma lcAt_openRec_above_lcAt (M N : Term Var) (i j : ℕ) (h : i ≤ j) (lc : L
 
 ## Sources
 
-- [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean)
+- [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/LcAt.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.LcAt.json)

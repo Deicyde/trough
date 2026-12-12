@@ -2,14 +2,14 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Computability.Automata.EpsilonNA.OfRegularExpression",
  "file": "Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean",
  "public": [
-  {"name": "RegularExpression.State", "kind": "def", "line": 42},
-  {"name": "RegularExpression.instFiniteState", "kind": "instance", "line": 51},
-  {"name": "RegularExpression.toEpsilonNA", "kind": "def", "line": 68},
-  {"name": "RegularExpression.language_toEpsilonNA", "kind": "theorem", "line": 78}
+  {"name": "RegularExpression.State", "kind": "def", "line": 43},
+  {"name": "RegularExpression.instFiniteState", "kind": "instance", "line": 52},
+  {"name": "RegularExpression.toEpsilonNA", "kind": "def", "line": 69},
+  {"name": "RegularExpression.language_toEpsilonNA", "kind": "theorem", "line": 79}
  ],
  "private": [],
  "missing": [],

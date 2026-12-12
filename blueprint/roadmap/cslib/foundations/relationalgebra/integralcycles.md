@@ -7,13 +7,13 @@ proof: formalized
 
 # Constructing integral atom structures from cycles
 
-`Cslib.Foundations.RelationAlgebra.IntegralCycles`, in [Cslib/Foundations/RelationAlgebra/IntegralCycles.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean), by Chris Henson.
+`Cslib.Foundations.RelationAlgebra.IntegralCycles`, in [Cslib/Foundations/RelationAlgebra/IntegralCycles.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean), by Chris Henson.
 
 > This module provides the `integral_cycles%` term elaborator, which allows
 > constructing a finite integral relation algebra from its diversity cycles using
 > the ordinary notation found in the literature.
 
-`Cslib.RelationAlgebra.IntegralAtom.memCycles` (definition, [line 30](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean#L30))
+`Cslib.RelationAlgebra.IntegralAtom.memCycles` (definition, [line 32](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean#L32))
 
 > Test identity cycles directly to avoid some generator searches.
 
@@ -21,14 +21,14 @@ proof: formalized
 def memCycles (g : Finset (Cycle α β)) (r u t : IntegralAtom α β) : Bool
 ```
 
-`Cslib.RelationAlgebra.IntegralAtom.memCycles_iff` (theorem, [line 38](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean#L38))
+`Cslib.RelationAlgebra.IntegralAtom.memCycles_iff` (theorem, [line 40](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean#L40))
 
 ```lean
 theorem memCycles_iff {g : Finset (Cycle α β)} :
     memCycles g r u t = true ↔ CycleClosure (g : Set (Cycle α β)) (r, u, t)
 ```
 
-`Cslib.RelationAlgebra.IntegralAtom.checkAssoc` (definition, [line 53](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean#L53))
+`Cslib.RelationAlgebra.IntegralAtom.checkAssoc` (definition, [line 55](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean#L55))
 
 > A slightly optimized check for cycle associativity.
 
@@ -36,14 +36,14 @@ theorem memCycles_iff {g : Finset (Cycle α β)} :
 def checkAssoc (g : Finset (Cycle α β)) : Bool
 ```
 
-`Cslib.RelationAlgebra.IntegralAtom.checkAssoc_iff` (theorem, [line 68](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean#L68))
+`Cslib.RelationAlgebra.IntegralAtom.checkAssoc_iff` (theorem, [line 70](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean#L70))
 
 ```lean
 theorem checkAssoc_iff {g : Finset (Cycle α β)} :
     checkAssoc g = true ↔ LawfulAtomStructure (ofCycles (g : Set (Cycle α β)))
 ```
 
-`Cslib.RelationAlgebra.IntegralAtom.IntegralCyclesConfig` (structure, [line 93](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean#L93))
+`Cslib.RelationAlgebra.IntegralAtom.IntegralCyclesConfig` (structure, [line 95](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean#L95))
 
 > Options for `integral_cycles%`.
 
@@ -61,5 +61,5 @@ structure IntegralCyclesConfig where
 
 ## Sources
 
-- [Cslib/Foundations/RelationAlgebra/IntegralCycles.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean)
+- [Cslib/Foundations/RelationAlgebra/IntegralCycles.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/IntegralCycles.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.RelationAlgebra.IntegralCycles.json)

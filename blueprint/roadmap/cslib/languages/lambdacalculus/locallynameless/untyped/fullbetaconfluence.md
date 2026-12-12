@@ -7,9 +7,9 @@ proof: formalized
 
 # β-confluence for the λ-calculus
 
-`Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.FullBetaConfluence`, in [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean), by Chris Henson.
+`Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.FullBetaConfluence`, in [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean), by Chris Henson.
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.Parallel` (inductive type, [line 30](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L30))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.Parallel` (inductive type, [line 33](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L33))
 
 > A parallel β-reduction step.
 
@@ -17,7 +17,7 @@ proof: formalized
 inductive Parallel : Term Var → Term Var → Prop
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.para_lc_l` (lemma, [line 53](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L53))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.para_lc_l` (lemma, [line 56](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L56))
 
 > The left side of a parallel reduction is locally closed.
 
@@ -25,7 +25,7 @@ inductive Parallel : Term Var → Term Var → Prop
 lemma para_lc_l (step : M ⭢ₚ N) : LC M
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.Parallel.lc_refl` (lemma, [line 61](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L61))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.Parallel.lc_refl` (lemma, [line 64](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L64))
 
 > Parallel reduction is reflexive for locally closed terms.
 
@@ -33,7 +33,7 @@ lemma para_lc_l (step : M ⭢ₚ N) : LC M
 lemma Parallel.lc_refl (M : Term Var) (lc : LC M) : M ⭢ₚ M
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.para_lc_r` (lemma, [line 69](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L69))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.para_lc_r` (lemma, [line 72](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L72))
 
 > The right side of a parallel reduction is locally closed.
 
@@ -41,7 +41,7 @@ lemma Parallel.lc_refl (M : Term Var) (lc : LC M) : M ⭢ₚ M
 lemma para_lc_r (step : M ⭢ₚ N) : LC N
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.FullBeta.le_parallel` (lemma, [line 77](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L77))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.FullBeta.le_parallel` (lemma, [line 80](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L80))
 
 > The inclusion `(· ⭢βᶠ ·) ≤ (· ⭢ₚ ·)`.
 
@@ -50,7 +50,7 @@ lemma FullBeta.le_parallel :
     ((· ⭢βᶠ ·) : Term Var → Term Var → Prop) ≤ (· ⭢ₚ ·)
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.Parallel.le_reflTransGen_fullBeta` (lemma, [line 90](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L90))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.Parallel.le_reflTransGen_fullBeta` (lemma, [line 93](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L93))
 
 > The inclusion `(· ⭢ₚ ·) ≤ (· ↠βᶠ ·)`.
 
@@ -59,7 +59,7 @@ lemma Parallel.le_reflTransGen_fullBeta :
     ((· ⭢ₚ ·) : Term Var → Term Var → Prop) ≤ (· ↠βᶠ ·)
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.reflTransGen_parallel_fullBeta` (theorem, [line 113](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L113))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.reflTransGen_parallel_fullBeta` (theorem, [line 116](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L116))
 
 > Multiple parallel reduction is equal to multiple β-reduction.
 
@@ -68,7 +68,7 @@ theorem reflTransGen_parallel_fullBeta :
     ((· ↠ₚ ·) : Term Var → Term Var → Prop) = (· ↠βᶠ ·)
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.para_subst` (lemma, [line 121](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L121))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.para_subst` (lemma, [line 124](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L124))
 
 > Parallel reduction respects substitution.
 
@@ -76,7 +76,7 @@ theorem reflTransGen_parallel_fullBeta :
 lemma para_subst (x : Var) (pm : M ⭢ₚ M') (pn : N ⭢ₚ N') : M[x := N] ⭢ₚ M'[x := N']
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.para_open_close` (lemma, [line 131](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L131))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.para_open_close` (lemma, [line 134](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L134))
 
 > Parallel substitution respects closing and opening.
 
@@ -84,7 +84,7 @@ lemma para_subst (x : Var) (pm : M ⭢ₚ M') (pn : N ⭢ₚ N') : M[x := N] ⭢
 lemma para_open_close (x y z) (para : M ⭢ₚ M') : M⟦z ↜ x⟧⟦z ↝ fvar y⟧ ⭢ₚ M'⟦z ↜ x⟧⟦z ↝ fvar y⟧
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.para_open_out` (lemma, [line 135](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L135))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.para_open_out` (lemma, [line 138](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L138))
 
 > Parallel substitution respects fresh opening.
 
@@ -93,7 +93,7 @@ lemma para_open_out (L : Finset Var) (mem : ∀ x, x ∉ L → (M ^ fvar x) ⭢�
     (para : M' ⭢ₚ N') : (M ^ M') ⭢ₚ (N ^ N')
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.parallel_diamond` (theorem, [line 144](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L144))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.parallel_diamond` (theorem, [line 147](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L147))
 
 > Parallel reduction has the diamond property.
 
@@ -101,7 +101,7 @@ lemma para_open_out (L : Finset Var) (mem : ∀ x, x ∉ L → (M ^ fvar x) ⭢�
 theorem parallel_diamond : Diamond ((· ⭢ₚ ·) : Term Var → Term Var → Prop)
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.confluent_parallel` (theorem, [line 207](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L207))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.confluent_parallel` (theorem, [line 210](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L210))
 
 > Parallel reduction is confluent.
 
@@ -109,7 +109,7 @@ theorem parallel_diamond : Diamond ((· ⭢ₚ ·) : Term Var → Term Var → P
 theorem confluent_parallel : Confluent ((· ⭢ₚ ·) : Term Var → Term Var → Prop)
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.confluent_fullBeta` (theorem, [line 212](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L212))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.confluent_fullBeta` (theorem, [line 215](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean#L215))
 
 > β-reduction is confluent.
 
@@ -128,5 +128,5 @@ theorem confluent_fullBeta : Confluent ((· ⭢βᶠ ·) : Term Var → Term Var
 
 ## Sources
 
-- [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean)
+- [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaConfluence.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.FullBetaConfluence.json)

@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
+ "module": "Cslib.Computability.Circuit.Full.Aggregation",
+ "file": "Cslib/Computability/Circuit/Full/Aggregation.lean",
+ "public": [
+  {"name": "Cslib.Circuits.Synthesis.full_foldl_one", "kind": "theorem", "line": 70},
+  {"name": "Cslib.Circuits.Synthesis.full_foldl_of_length_le", "kind": "theorem", "line": 94},
+  {"name": "Cslib.Circuits.Synthesis.full_foldl", "kind": "theorem", "line": 139},
+  {"name": "Cslib.Circuits.Synthesis.full_prod", "kind": "theorem", "line": 180}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

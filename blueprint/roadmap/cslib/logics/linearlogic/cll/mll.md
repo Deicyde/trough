@@ -7,7 +7,7 @@ proof: formalized
 
 # Multiplicative Classical Linear Logic (MLL)
 
-`Cslib.Logics.LinearLogic.CLL.MLL`, in [Cslib/Logics/LinearLogic/CLL/MLL.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean), by Fabrizio Montesi.
+`Cslib.Logics.LinearLogic.CLL.MLL`, in [Cslib/Logics/LinearLogic/CLL/MLL.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean), by Fabrizio Montesi.
 
 > Multiplicative classical linear logic, defined as a fragment of classical linear logic by means of
 > a predicate (unbundled style) and `Subtype` (bundled style).
@@ -26,7 +26,7 @@ proof: formalized
 >
 > We also call the first part the 'unbundled part' and the second the 'bundled part'.
 
-`Cslib.Logic.CLL.Proposition.IsMLL` (definition, [line 38](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L38))
+`Cslib.Logic.CLL.Proposition.IsMLL` (definition, [line 37](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L37))
 
 > A proposition is in the multiplicative fragment of CLL.
 
@@ -34,7 +34,7 @@ proof: formalized
 def Proposition.IsMLL : Proposition Atom → Prop
 ```
 
-`Cslib.Logic.CLL.Proposition.IsMLL.rec` (definition, [line 45](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L45))
+`Cslib.Logic.CLL.Proposition.IsMLL.rec` (definition, [line 44](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L44))
 
 > Recursor for MLL propositions.
 
@@ -52,7 +52,7 @@ def Proposition.IsMLL.rec
     {a : Proposition Atom} (h : a.IsMLL) : motive (a := a) h
 ```
 
-`Cslib.Logic.CLL.Proposition.isMLL_dual` (theorem, [line 74](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L74))
+`Cslib.Logic.CLL.Proposition.isMLL_dual` (theorem, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L73))
 
 > Duality in MLL stays in MLL.
 
@@ -60,7 +60,7 @@ def Proposition.IsMLL.rec
 theorem Proposition.isMLL_dual {a : Proposition Atom} (ha : a.IsMLL) : a⫠.IsMLL
 ```
 
-`Cslib.Logic.CLL.Proposition.Context.IsMLL` (definition, [line 79](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L79))
+`Cslib.Logic.CLL.Proposition.Context.IsMLL` (definition, [line 78](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L78))
 
 > A multiplicative propositional context.
 
@@ -68,7 +68,7 @@ theorem Proposition.isMLL_dual {a : Proposition Atom} (ha : a.IsMLL) : a⫠.IsML
 def Proposition.Context.IsMLL : Context Atom → Prop
 ```
 
-`Cslib.Logic.CLL.Proposition.Context.isMLL_fill` (theorem, [line 86](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L86))
+`Cslib.Logic.CLL.Proposition.Context.isMLL_fill` (theorem, [line 85](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L85))
 
 > Filling a multiplicative propositional context with a multiplicative proposition stays in MLL.
 
@@ -77,7 +77,7 @@ theorem Proposition.Context.isMLL_fill {c : CLL.Proposition.Context Atom} {a : C
     (hc : c.IsMLL) : (c.fill a).IsMLL ↔ a.IsMLL
 ```
 
-`Cslib.Logic.CLL.Sequent.IsMLL` (definition, [line 95](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L95))
+`Cslib.Logic.CLL.Sequent.IsMLL` (definition, [line 94](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L94))
 
 > A multiplicative sequent.
 
@@ -85,7 +85,7 @@ theorem Proposition.Context.isMLL_fill {c : CLL.Proposition.Context Atom} {a : C
 def Sequent.IsMLL (Γ : Sequent Atom)
 ```
 
-`Cslib.Logic.CLL.Proof.IsMLL` (definition, [line 101](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L101))
+`Cslib.Logic.CLL.Proof.IsMLL` (definition, [line 100](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L100))
 
 > A proof is in MLL.
 
@@ -93,7 +93,7 @@ def Sequent.IsMLL (Γ : Sequent Atom)
 def Proof.IsMLL {Γ : Sequent Atom} : ⇓Γ → Prop
 ```
 
-`Cslib.Logic.CLL.Proof.IsMLL.rec` (definition, [line 109](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L109))
+`Cslib.Logic.CLL.Proof.IsMLL.rec` (definition, [line 108](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L108))
 
 > Recursor for MLL derivations.
 
@@ -118,7 +118,7 @@ def Proof.IsMLL.rec
     {Γ : Sequent Atom} {p : Proof Γ} (h : p.IsMLL) : @motive Γ p h
 ```
 
-`Cslib.Logic.CLL.Proof.isMLL_sequent` (theorem, [line 145](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L145))
+`Cslib.Logic.CLL.Proof.isMLL_sequent` (theorem, [line 144](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L144))
 
 > A proof in the MLL fragment can only prove MLL sequents.
 
@@ -126,7 +126,7 @@ def Proof.IsMLL.rec
 theorem Proof.isMLL_sequent {Γ : Sequent Atom} {p : ⇓Γ} (h : p.IsMLL) : Γ.IsMLL
 ```
 
-`Cslib.Logic.CLL.Proof.isMLL_cutFree` (theorem, [line 158](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L158))
+`Cslib.Logic.CLL.Proof.isMLL_cutFree` (theorem, [line 157](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L157))
 
 > If a CLL derivation is cut-free and concludes an MLL sequent, then it is an MLL derivation.
 
@@ -135,7 +135,7 @@ theorem Proof.isMLL_cutFree {Γ : Sequent Atom} (p : ⇓Γ) (hΓ : Γ.IsMLL)
     (hp : p.cutFree) : p.IsMLL
 ```
 
-`Cslib.Logic.CLL.MLL.Proof` (abbreviation, [line 179](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L179))
+`Cslib.Logic.CLL.MLL.Proof` (abbreviation, [line 178](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L178))
 
 > MLL derivations.
 
@@ -143,7 +143,7 @@ theorem Proof.isMLL_cutFree {Γ : Sequent Atom} (p : ⇓Γ) (hΓ : Γ.IsMLL)
 abbrev MLL.Proof (Γ : CLL.Sequent Atom)
 ```
 
-`Cslib.Logic.CLL.MLL` (opaque constant, [line 182](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L182))
+`Cslib.Logic.CLL.MLL` (opaque constant, [line 181](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L181))
 
 > Tag for the MLL inference system.
 
@@ -151,7 +151,7 @@ abbrev MLL.Proof (Γ : CLL.Sequent Atom)
 opaque MLL : Type
 ```
 
-`Cslib.Logic.CLL.MLL.Proof.isMLL_sequent` (theorem, [line 192](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L192))
+`Cslib.Logic.CLL.MLL.Proof.isMLL_sequent` (theorem, [line 191](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L191))
 
 > MLL proofs derive only MLL sequents.
 
@@ -159,7 +159,7 @@ opaque MLL : Type
 theorem Proof.isMLL_sequent {Γ : Sequent Atom} (p : MLL⇓Γ) : Γ.IsMLL
 ```
 
-`Cslib.Logic.CLL.Proof.cutFreeToMLL` (definition, [line 198](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean#L198))
+`Cslib.Logic.CLL.Proof.cutFreeToMLL` (definition, [line 197](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean#L197))
 
 > Downcasting of cut-free CLL proofs of multiplicative sequents into MLL proofs.
 
@@ -173,5 +173,5 @@ def Proof.cutFreeToMLL {Γ : Sequent Atom} (p : ⇓Γ) (hΓ : Γ.IsMLL) (hp : p.
 
 ## Sources
 
-- [Cslib/Logics/LinearLogic/CLL/MLL.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/MLL.lean)
+- [Cslib/Logics/LinearLogic/CLL/MLL.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/MLL.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Logics.LinearLogic.CLL.MLL.json)

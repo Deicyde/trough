@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
+ "module": "Cslib.Foundations.Data.List.Miscellaneous",
+ "file": "Cslib/Foundations/Data/List/Miscellaneous.lean",
+ "public": [
+  {"name": "List.take_eq_of_prefix", "kind": "theorem", "line": 20},
+  {"name": "List.find?_inits_eq_none", "kind": "theorem", "line": 25},
+  {"name": "List.find?_isPrefix", "kind": "theorem", "line": 28},
+  {"name": "List.false_of_isPrefix_find?", "kind": "theorem", "line": 31}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

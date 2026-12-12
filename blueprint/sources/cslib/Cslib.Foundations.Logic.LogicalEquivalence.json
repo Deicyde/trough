@@ -2,11 +2,11 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Foundations.Logic.LogicalEquivalence",
  "file": "Cslib/Foundations/Logic/LogicalEquivalence.lean",
  "public": [
-  {"name": "Cslib.Logic.LogicalEquivalence", "kind": "class", "line": 23}
+  {"name": "Cslib.Logic.LogicalEquivalence", "kind": "class", "line": 22}
  ],
  "private": [],
  "missing": [],

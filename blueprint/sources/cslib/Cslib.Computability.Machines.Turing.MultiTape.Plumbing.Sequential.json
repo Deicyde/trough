@@ -2,13 +2,13 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.Sequential",
  "file": "Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean",
  "public": [
-  {"name": "Turing.MultiTapeTM.seq", "kind": "abbrev", "line": 41},
-  {"name": "Turing.MultiTapeTM.exists_runPath_seq", "kind": "theorem", "line": 51},
-  {"name": "Turing.MultiTapeTM.transformsTapes_seq", "kind": "theorem", "line": 77}
+  {"name": "Turing.MultiTapeTM.seq", "kind": "abbrev", "line": 43},
+  {"name": "Turing.MultiTapeTM.exists_runPath_seq", "kind": "theorem", "line": 53},
+  {"name": "Turing.MultiTapeTM.transformsTapes_seq", "kind": "theorem", "line": 79}
  ],
  "private": [],
  "missing": [],

@@ -7,7 +7,7 @@ proof: formalized
 
 # Properties of α-equivalence
 
-`Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquiv`, in [Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean), by Haoxuan Yin, Fabrizio Montesi, Chris Anto Fröschl.
+`Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquiv`, in [Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean), by Haoxuan Yin, Fabrizio Montesi, Chris Anto Fröschl.
 
 > The untyped λ-calculus, with a named representation of variables. This file contains properties of
 > α-equivalence and capture-avoiding substitution.
@@ -26,7 +26,7 @@ proof: formalized
 > - `subst.commutativity`: commutativity of substitution, more commonly known as the
 >   "substitution lemma" (e.g. in [Barendregt1984])
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.eq_sizeOf` (theorem, [line 43](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L43))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.eq_sizeOf` (theorem, [line 42](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L42))
 
 > α-equivalent terms have the same size.
 
@@ -34,7 +34,7 @@ proof: formalized
 theorem AlphaEquiv.eq_sizeOf {m n : Term Var} : m =α n → sizeOf m = sizeOf n
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.same_fv` (theorem, [line 54](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L54))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.same_fv` (theorem, [line 53](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L53))
 
 > α-equivalent terms have the same free variables.
 
@@ -42,7 +42,7 @@ theorem AlphaEquiv.eq_sizeOf {m n : Term Var} : m =α n → sizeOf m = sizeOf n
 theorem AlphaEquiv.same_fv {m n : Term Var} : m =α n → m.fv = n.fv
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.permute_preserve` (lemma, [line 66](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L66))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.permute_preserve` (lemma, [line 65](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L65))
 
 > Permutations preserve α-equivalence.
 
@@ -51,7 +51,7 @@ lemma AlphaEquiv.permute_preserve {m m' : Term Var} (h : m =α m') (π : Equiv.P
     (m.permute π) =α (m'.permute π)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.swap_preserve` (lemma, [line 77](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L77))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.swap_preserve` (lemma, [line 76](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L76))
 
 > Lemma 6.1 [Crole2012]: Swap (transposition) preserves α-equivalence.
 
@@ -60,7 +60,7 @@ lemma AlphaEquiv.swap_preserve {m m' : Term Var} {u v : Var} (h : m =α m') :
     (m.swap u v) =α (m'.swap u v)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.permute_alphaEquiv_of_eqOn_fv` (lemma, [line 86](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L86))
+`Cslib.LambdaCalculus.Named.Untyped.Term.permute_alphaEquiv_of_eqOn_fv` (lemma, [line 85](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L85))
 
 > Lemma 6.2 part 2 [Crole2012]: permutations that agree on the free variables of a term act on
 > it in the same way up to α-equivalence. The paper's hypothesis `free(E) ⊆ AS(π, π')` is
@@ -71,7 +71,7 @@ lemma permute_alphaEquiv_of_eqOn_fv (m : Term Var) (π π' : Equiv.Perm Var)
     (h : Set.EqOn π π' m.fv) : (m.permute π) =α (m.permute π')
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.swap_comp_alphaEquiv_of_notMem_fv` (lemma, [line 102](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L102))
+`Cslib.LambdaCalculus.Named.Untyped.Term.swap_comp_alphaEquiv_of_notMem_fv` (lemma, [line 101](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L101))
 
 > Lemma 6.2 part 2 [Crole2012] (specialized).
 
@@ -81,7 +81,7 @@ lemma swap_comp_alphaEquiv_of_notMem_fv {m : Term Var} {a u z : Var}
     ((m.swap u a).swap z u) =α (m.swap z a)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.abs_swap` (lemma, [line 111](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L111))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.abs_swap` (lemma, [line 110](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L110))
 
 > Renaming the bound variable of an abstraction to a fresh one, by swapping, gives an
 > α-equivalent term.
@@ -91,7 +91,7 @@ lemma AlphaEquiv.abs_swap {m : Term Var} {x y : Var} (hy : y ∉ m.fv) :
     (m.abs x) =α ((m.swap x y).abs y)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.refl` (theorem, [line 117](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L117))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.refl` (theorem, [line 116](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L116))
 
 > Reflexivity of α-equivalence.
 
@@ -99,7 +99,7 @@ lemma AlphaEquiv.abs_swap {m : Term Var} {x y : Var} (hy : y ∉ m.fv) :
 theorem AlphaEquiv.refl (m : Term Var) : m =α m
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.symm` (theorem, [line 122](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L122))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.symm` (theorem, [line 121](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L121))
 
 > Symmetry of α-equivalence.
 
@@ -107,7 +107,7 @@ theorem AlphaEquiv.refl (m : Term Var) : m =α m
 theorem AlphaEquiv.symm {m n : Term Var} : m =α n → n =α m
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.rename_preserve` (theorem, [line 132](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L132))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.rename_preserve` (theorem, [line 131](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L131))
 
 > Renaming α-equivalent terms produces α-equivalent terms.
 
@@ -116,14 +116,14 @@ theorem AlphaEquiv.rename_preserve (m n : Term Var) (x y : Var) :
     y ∉ m.vars ∪ n.vars → m =α n → (m.rename x y) =α (n.rename x y)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.abs_congr` (lemma, [line 139](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L139))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.abs_congr` (lemma, [line 138](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L138))
 
 ```lean
 lemma AlphaEquiv.abs_congr {m m' : Term Var} {x : Var} (h : m =α m') :
     (Term.abs x m) =α (Term.abs x m')
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.abs_elim` (theorem, [line 152](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L152))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.abs_elim` (theorem, [line 151](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L151))
 
 > Elimination rule for α-equivalence of abstractions.
 > It states that if two abstractions are α-equivalent,
@@ -137,7 +137,7 @@ theorem AlphaEquiv.abs_elim {m1 m2 : Term Var} {x1 x2 y : Var} :
     (m1.rename x1 y) =α (m2.rename x2 y)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.trans` (theorem, [line 165](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L165))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.trans` (theorem, [line 164](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L164))
 
 > Transitivity of α-equivalence.
 
@@ -145,7 +145,7 @@ theorem AlphaEquiv.abs_elim {m1 m2 : Term Var} {x1 x2 y : Var} :
 theorem AlphaEquiv.trans {m n p : Term Var} : m =α n → n =α p → m =α p
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.rename_non_fv` (theorem, [line 197](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L197))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.rename_non_fv` (theorem, [line 196](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L196))
 
 > Renaming a non-free variable results in an α-equivalent term
 
@@ -154,7 +154,7 @@ theorem AlphaEquiv.rename_non_fv {m : Term Var} {x y : Var} : x ∉ m.fv → y �
     m =α (m.rename x y)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.abs_non_fv` (theorem, [line 206](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L206))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.abs_non_fv` (theorem, [line 205](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L205))
 
 > Abstracting over an arbitrary non-free variable results in the same term,
 > modulo α-equivalence.
@@ -164,7 +164,7 @@ theorem AlphaEquiv.abs_non_fv {m1 m2 : Term Var} {x1 x2 : Var} :
     m1 =α m2 → x1 ∉ m1.fv → x2 ∉ m2.fv → (Term.abs x1 m1) =α (Term.abs x2 m2)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.abs_rename` (theorem, [line 215](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L215))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.abs_rename` (theorem, [line 214](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L214))
 
 > Renaming an abstraction leads to an α-equivalent term.
 
@@ -173,7 +173,7 @@ theorem AlphaEquiv.abs_rename {m : Term Var} {x y : Var} :
     y ∉ m.vars ∪ {x} → (Term.abs x m) =α (Term.abs y (m.rename x y))
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.Context.complete` (theorem, [line 224](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L224))
+`Cslib.LambdaCalculus.Named.Untyped.Term.Context.complete` (theorem, [line 223](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L223))
 
 > Any `Term` can be obtained by filling a `Context` with a variable. This proves that `Context`
 > completely captures the syntax of terms.
@@ -182,7 +182,7 @@ theorem AlphaEquiv.abs_rename {m : Term Var} {x y : Var} :
 theorem Context.complete (m : Term Var) : ∃ (c : Context Var) (x : Var), m = (c.fill (var x))
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.Context.fill_vars` (theorem, [line 238](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L238))
+`Cslib.LambdaCalculus.Named.Untyped.Term.Context.fill_vars` (theorem, [line 237](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L237))
 
 > The set of variables after filling a context.
 
@@ -190,7 +190,7 @@ theorem Context.complete (m : Term Var) : ∃ (c : Context Var) (x : Var), m = (
 theorem Context.fill_vars {c : Context Var} {m : Term Var} : (c.fill m).vars = c.vars ∪ m.vars
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.context` (theorem, [line 242](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L242))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv.context` (theorem, [line 241](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L241))
 
 > α-equivalence is preserved under context filling.
 
@@ -199,7 +199,7 @@ theorem AlphaEquiv.context {m n : Term Var} {c : Context Var} :
     m =α n → (c.fill m) =α (c.fill n)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.Subst.function_to_relation` (theorem, [line 253](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L253))
+`Cslib.LambdaCalculus.Named.Untyped.Term.Subst.function_to_relation` (theorem, [line 252](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L252))
 
 > The functional definition of substitution satisfies the relational definition of substitution.
 
@@ -207,7 +207,7 @@ theorem AlphaEquiv.context {m n : Term Var} {c : Context Var} :
 theorem Subst.function_to_relation {m r : Term Var} {x : Var} : m.Subst x r (m[x := r])
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.subst.non_free` (theorem, [line 277](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L277))
+`Cslib.LambdaCalculus.Named.Untyped.Term.subst.non_free` (theorem, [line 276](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L276))
 
 > Substituting a non-free variable has no effect.
 
@@ -215,7 +215,7 @@ theorem Subst.function_to_relation {m r : Term Var} {x : Var} : m.Subst x r (m[x
 theorem subst.non_free {m r : Term Var} {x : Var} : x ∉ m.fv → (m[x := r]) =α m
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.subst.abs_fresh` (theorem, [line 385](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L385))
+`Cslib.LambdaCalculus.Named.Untyped.Term.subst.abs_fresh` (theorem, [line 384](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L384))
 
 > Modulo α-equivalence, substituting an abstraction falls back to the fresh variable case only.
 > With this lemma, the three cases in the definition of subst can be reduced to one.
@@ -225,7 +225,7 @@ theorem subst.abs_fresh {m r : Term Var} {x y z : Var} : z ∉ m.vars ∪ r.vars
     ((Term.abs y m)[x := r]) =α (Term.abs z ((m.rename y z)[x := r]))
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.subst.preserve_AlphaEquiv` (theorem, [line 390](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L390))
+`Cslib.LambdaCalculus.Named.Untyped.Term.subst.preserve_AlphaEquiv` (theorem, [line 389](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L389))
 
 > Substituting α-equivalent terms produces α-equivalent terms.
 
@@ -234,7 +234,7 @@ theorem subst.preserve_AlphaEquiv {m m' r r' : Term Var} {x : Var} :
     m =α m' → r =α r' → (m[x := r]) =α (m'[x := r'])
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.Subst.relation_iff_function` (theorem, [line 408](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L408))
+`Cslib.LambdaCalculus.Named.Untyped.Term.Subst.relation_iff_function` (theorem, [line 407](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L407))
 
 > The relational definition of substitution coincides with the functional definition of
 > substitution, modulo α-equivalence.
@@ -244,7 +244,7 @@ theorem Subst.relation_iff_function {m n r : Term Var} {x : Var} :
     m.Subst x r n ↔ n =α (m[x := r])
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.subst.commutativity` (theorem, [line 430](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L430))
+`Cslib.LambdaCalculus.Named.Untyped.Term.subst.commutativity` (theorem, [line 429](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean#L429))
 
 > Commutativity of substitution (a.k.a. the substitution lemma)
 
@@ -263,5 +263,5 @@ theorem subst.commutativity {m r1 r2 : Term Var} {x y : Var} :
 
 ## Sources
 
-- [Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean)
+- [Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquiv.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquiv.json)

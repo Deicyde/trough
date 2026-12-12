@@ -1,0 +1,27 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
+ "module": "Cslib.Computability.Automata.NA.Reindex",
+ "file": "Cslib/Computability/Automata/NA/Reindex.lean",
+ "public": [
+  {"name": "Cslib.Automata.NA.reindex", "kind": "def", "line": 24},
+  {"name": "Cslib.Automata.NA.symm_reindex", "kind": "theorem", "line": 31},
+  {"name": "Cslib.Automata.NA.reindex_toLTS", "kind": "theorem", "line": 35},
+  {"name": "Cslib.Automata.NA.reindex_start", "kind": "theorem", "line": 39},
+  {"name": "Cslib.Automata.NA.reindex_run_iff", "kind": "theorem", "line": 42},
+  {"name": "Cslib.Automata.NA.reindex_run_iff'", "kind": "theorem", "line": 48},
+  {"name": "Cslib.Automata.NA.FinAcc.reindex", "kind": "def", "line": 56},
+  {"name": "Cslib.Automata.NA.FinAcc.reindex_toNA", "kind": "theorem", "line": 63},
+  {"name": "Cslib.Automata.NA.FinAcc.reindex_accept", "kind": "theorem", "line": 67},
+  {"name": "Cslib.Automata.NA.FinAcc.reindex_language_eq", "kind": "theorem", "line": 72},
+  {"name": "Cslib.Automata.NA.Buchi.reindex", "kind": "def", "line": 88},
+  {"name": "Cslib.Automata.NA.Buchi.reindex_toNA", "kind": "theorem", "line": 95},
+  {"name": "Cslib.Automata.NA.Buchi.reindex_accept", "kind": "theorem", "line": 99},
+  {"name": "Cslib.Automata.NA.Buchi.reindex_language_eq", "kind": "theorem", "line": 104}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

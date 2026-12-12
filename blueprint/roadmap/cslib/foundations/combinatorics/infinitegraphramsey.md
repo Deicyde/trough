@@ -7,13 +7,13 @@ proof: formalized
 
 # Ramsey theorem for infinite graphs
 
-`Cslib.Foundations.Combinatorics.InfiniteGraphRamsey`, in [Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean), by Ching-Tsun Chou.
+`Cslib.Foundations.Combinatorics.InfiniteGraphRamsey`, in [Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean), by Ching-Tsun Chou.
 
 > This result really should be in Mathlib, but currently it is not. We do expect
 > the Ramsey theorem for infinite hypergraphs to appear in Mathlib eventually and
 > this result to be derived as a corollary of the more general result.
 
-`Cslib.infinite_pigeonhole_principle` (theorem, [line 29](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean#L29))
+`Cslib.infinite_pigeonhole_principle` (theorem, [line 30](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean#L30))
 
 > An infinite pigeonhole principle.
 
@@ -22,7 +22,7 @@ theorem infinite_pigeonhole_principle {X Y : Type*} [Finite Y] (f : X → Y) {s 
     (h_inf : s.Infinite) : ∃ y, ∃ t, t.Infinite ∧ t ⊆ s ∧ ∀ x ∈ t, f x = y
 ```
 
-`Cslib.infinite_graph_ramsey` (theorem, [line 123](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean#L123))
+`Cslib.infinite_graph_ramsey` (theorem, [line 124](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean#L124))
 
 > If the edges of an infinite complete graph is assigned a finite number of colors,
 > then there must exist a color `c` and an infinite set `s` of vertices such that the edge
@@ -40,5 +40,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean)
+- [Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Combinatorics.InfiniteGraphRamsey.json)

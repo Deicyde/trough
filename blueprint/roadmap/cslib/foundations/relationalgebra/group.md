@@ -7,7 +7,7 @@ proof: formalized
 
 # Group relation algebras
 
-`Cslib.Foundations.RelationAlgebra.Group`, in [Cslib/Foundations/RelationAlgebra/Group.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean), by Chris Henson.
+`Cslib.Foundations.RelationAlgebra.Group`, in [Cslib/Foundations/RelationAlgebra/Group.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean), by Chris Henson.
 
 > Every group forms an atom structure (and thus a complex algebra) by defining composition as
 > `X * Y = {f * g | f ∈ X, g ∈ Y}` and inheriting the inverse and (set containing) identity. These
@@ -20,7 +20,7 @@ proof: formalized
 > * [Steven Givant, *Introduction to Relation Algebras*][Givant2017a], Sections 3.5, 7.6
 > * [J. D. Monk, *On representable relation algebras*][Monk1964]
 
-`Cslib.RelationAlgebra.AtomStructure.ofGroup` (definition, [line 44](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L44))
+`Cslib.RelationAlgebra.AtomStructure.ofGroup` (definition, [line 43](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L43))
 
 > The atom structure of a group.
 
@@ -28,58 +28,58 @@ proof: formalized
 def ofGroup : AtomStructure G
 ```
 
-`Cslib.RelationAlgebra.AtomStructure.ofGroup_conv` (theorem, [line 50](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L50))
+`Cslib.RelationAlgebra.AtomStructure.ofGroup_conv` (theorem, [line 49](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L49))
 
 ```lean
 theorem ofGroup_conv (g : G) : (ofGroup G).conv g = g⁻¹
 ```
 
-`Cslib.RelationAlgebra.AtomStructure.mem_ofGroup_id` (theorem, [line 53](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L53))
+`Cslib.RelationAlgebra.AtomStructure.mem_ofGroup_id` (theorem, [line 52](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L52))
 
 ```lean
 theorem mem_ofGroup_id {g : G} : g ∈ (ofGroup G).id ↔ g = 1
 ```
 
-`Cslib.RelationAlgebra.AtomStructure.mem_ofGroup_cycles` (theorem, [line 56](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L56))
+`Cslib.RelationAlgebra.AtomStructure.mem_ofGroup_cycles` (theorem, [line 55](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L55))
 
 ```lean
 theorem mem_ofGroup_cycles {f g h : G} : (f, g, h) ∈ (ofGroup G).cycles ↔ f * g = h
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.isIntegral_ofGroup` (theorem, [line 72](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L72))
+`Cslib.RelationAlgebra.ComplexAlgebra.isIntegral_ofGroup` (theorem, [line 71](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L71))
 
 ```lean
 theorem isIntegral_ofGroup : IsIntegral (ComplexAlgebra (ofGroup G))
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_isRelRefl_iff` (lemma, [line 75](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L75))
+`Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_isRelRefl_iff` (lemma, [line 74](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L74))
 
 ```lean
 lemma ofGroup_isRelRefl_iff (x : ComplexAlgebra (ofGroup G)) : IsRelRefl x ↔ 1 ∈ x
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_isRelSymm_iff` (lemma, [line 78](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L78))
+`Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_isRelSymm_iff` (lemma, [line 77](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L77))
 
 ```lean
 lemma ofGroup_isRelSymm_iff (x : ComplexAlgebra (ofGroup G)) :
   IsRelSymm x ↔ ∀ {g : G}, g ∈ x → g⁻¹ ∈ x
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_isRelTrans_iff` (lemma, [line 81](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L81))
+`Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_isRelTrans_iff` (lemma, [line 80](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L80))
 
 ```lean
 lemma ofGroup_isRelTrans_iff (x : ComplexAlgebra (ofGroup G)) :
     IsRelTrans x ↔ ∀ {g₁ g₂ : G}, g₁ ∈ x → g₂ ∈ x → g₁ * g₂ ∈ x
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_carrier_eq_subgroup` (theorem, [line 85](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L85))
+`Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_carrier_eq_subgroup` (theorem, [line 84](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L84))
 
 ```lean
 theorem ofGroup_carrier_eq_subgroup (x : ComplexAlgebra (ofGroup G)) :
     IsRelRefl x ∧ IsRelSymm x ∧ IsRelTrans x ↔ ∃ H : Subgroup G, (x : Set G) = H
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.cayley` (definition, [line 97](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L97))
+`Cslib.RelationAlgebra.ComplexAlgebra.cayley` (definition, [line 96](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L96))
 
 > The Cayley representation of the complex algebra of a group.
 
@@ -87,34 +87,34 @@ theorem ofGroup_carrier_eq_subgroup (x : ComplexAlgebra (ofGroup G)) :
 def cayley : RelationAlgebraHom (ComplexAlgebra (ofGroup G)) (SetRel G G)
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.mem_cayley` (theorem, [line 111](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L111))
+`Cslib.RelationAlgebra.ComplexAlgebra.mem_cayley` (theorem, [line 110](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L110))
 
 ```lean
 theorem mem_cayley {x : ComplexAlgebra (ofGroup G)} {g h : G} :
     (g, h) ∈ cayley G x ↔ g⁻¹ * h ∈ x
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.cayley_injective` (theorem, [line 114](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L114))
+`Cslib.RelationAlgebra.ComplexAlgebra.cayley_injective` (theorem, [line 113](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L113))
 
 ```lean
 theorem cayley_injective : Function.Injective (cayley G)
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.mem_range_cayley` (theorem, [line 119](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L119))
+`Cslib.RelationAlgebra.ComplexAlgebra.mem_range_cayley` (theorem, [line 118](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L118))
 
 ```lean
 theorem mem_range_cayley {r : SetRel G G} :
     r ∈ Set.range (cayley G) ↔ ∀ g h k : G, (g, h) ∈ r → (k * g, k * h) ∈ r
 ```
 
-`MulAction.set_mem_fixedPoints_iff` (theorem, [line 132](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L132))
+`MulAction.set_mem_fixedPoints_iff` (theorem, [line 131](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L131))
 
 ```lean
 theorem _root_.MulAction.set_mem_fixedPoints_iff {G α : Type*} [Group G] [MulAction G α]
     {s : Set α} : s ∈ MulAction.fixedPoints G (Set α) ↔ ∀ g : G, g • s ⊆ s
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.range_cayley` (theorem, [line 138](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L138))
+`Cslib.RelationAlgebra.ComplexAlgebra.range_cayley` (theorem, [line 137](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L137))
 
 > `cayley` represents `ComplexAlgebra (ofGroup G)` by the left-invariant relations on `G`.
 
@@ -122,13 +122,13 @@ theorem _root_.MulAction.set_mem_fixedPoints_iff {G α : Type*} [Group G] [MulAc
 theorem range_cayley : Set.range (cayley G) = MulAction.fixedPoints G (SetRel G G)
 ```
 
-`Cslib.RelationAlgebra.ComplexAlgebra.representable_ofGroup` (theorem, [line 143](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L143))
+`Cslib.RelationAlgebra.ComplexAlgebra.representable_ofGroup` (theorem, [line 142](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L142))
 
 ```lean
 theorem representable_ofGroup (G : Type u) [Group G] : Representable (ComplexAlgebra (ofGroup G))
 ```
 
-`Cslib.RelationAlgebra.GroupRepresentable` (definition, [line 149](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L149))
+`Cslib.RelationAlgebra.GroupRepresentable` (definition, [line 148](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L148))
 
 > A relation algebra is `GroupRepresentable` if it embeds into the complex algebra of a group.
 
@@ -136,7 +136,7 @@ theorem representable_ofGroup (G : Type u) [Group G] : Representable (ComplexAlg
 def GroupRepresentable (α : Type u) [RelationAlgebra α] : Prop
 ```
 
-`Cslib.RelationAlgebra.GroupRepresentable.of_injective` (theorem, [line 159](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L159))
+`Cslib.RelationAlgebra.GroupRepresentable.of_injective` (theorem, [line 158](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L158))
 
 > A relation algebra that embeds into an algebra representable over a group is itself
 > representable over a group.
@@ -146,7 +146,7 @@ theorem of_injective (f : RelationAlgebraHom α α') (hf : Function.Injective f)
     GroupRepresentable α' → GroupRepresentable α
 ```
 
-`Cslib.RelationAlgebra.GroupRepresentable.representable` (theorem, [line 164](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L164))
+`Cslib.RelationAlgebra.GroupRepresentable.representable` (theorem, [line 163](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L163))
 
 > A relation algebra representable over a group is representable.
 
@@ -154,7 +154,7 @@ theorem of_injective (f : RelationAlgebraHom α α') (hf : Function.Injective f)
 theorem representable : GroupRepresentable α → Representable α
 ```
 
-`Cslib.RelationAlgebra.GroupRepresentable.isIntegral` (theorem, [line 168](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean#L168))
+`Cslib.RelationAlgebra.GroupRepresentable.isIntegral` (theorem, [line 167](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean#L167))
 
 > A relation algebra representable over a group is integral.
 
@@ -169,5 +169,5 @@ theorem isIntegral : GroupRepresentable α → IsIntegral α
 
 ## Sources
 
-- [Cslib/Foundations/RelationAlgebra/Group.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Group.lean)
+- [Cslib/Foundations/RelationAlgebra/Group.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Group.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.RelationAlgebra.Group.json)

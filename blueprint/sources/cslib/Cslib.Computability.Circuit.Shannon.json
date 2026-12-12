@@ -2,14 +2,14 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Computability.Circuit.Shannon",
  "file": "Cslib/Computability/Circuit/Shannon.lean",
  "public": [
-  {"name": "Cslib.Circuits.Shannon.exists_hard_function_of_card_lt", "kind": "theorem", "line": 57},
-  {"name": "Cslib.Circuits.Shannon.exists_hard_full_function", "kind": "theorem", "line": 67},
-  {"name": "Cslib.Circuits.Shannon.tendsto_card_computableFunctions_div", "kind": "theorem", "line": 157},
-  {"name": "Cslib.Circuits.Shannon.exists_hard_function", "kind": "theorem", "line": 174}
+  {"name": "Cslib.Circuits.Shannon.exists_hard_function_of_card_lt", "kind": "theorem", "line": 53},
+  {"name": "Cslib.Circuits.Shannon.exists_hard_full_function", "kind": "theorem", "line": 63},
+  {"name": "Cslib.Circuits.Shannon.tendsto_card_computableFunctions_div", "kind": "theorem", "line": 153},
+  {"name": "Cslib.Circuits.Shannon.exists_hard_function", "kind": "theorem", "line": 170}
  ],
  "private": [],
  "missing": [],

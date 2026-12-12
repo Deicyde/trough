@@ -1,6 +1,6 @@
 # Languages
 
-15 modules under `Cslib/Computability/Languages/`, with 248 public declarations.
+15 modules under `Cslib/Computability/Languages/`, with 249 public declarations.
 
 - [Congruences](congruences/README.md)
 - [An ω-regular language that is not accepted by any deterministic Buchi automaton](exampleeventuallyzero.md)

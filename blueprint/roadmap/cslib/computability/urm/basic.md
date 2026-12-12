@@ -7,7 +7,7 @@ proof: formalized
 
 # URM Basic Lemmas
 
-`Cslib.Computability.URM.Basic`, in [Cslib/Computability/URM/Basic.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean), by Jesse Alama.
+`Cslib.Computability.URM.Basic`, in [Cslib/Computability/URM/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean), by Jesse Alama.
 
 > This file contains basic lemmas and helper operations for URM types.
 >
@@ -27,13 +27,13 @@ proof: formalized
 
 > ## Register Lemmas
 
-`Cslib.URM.Regs.write_read_self` (theorem, [line 40](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L40))
+`Cslib.URM.Regs.write_read_self` (theorem, [line 42](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L42))
 
 ```lean
 theorem write_read_self (σ : Regs) (n v : ℕ) : (σ.write n v).read n = v
 ```
 
-`Cslib.URM.Regs.write_read_of_ne` (theorem, [line 44](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L44))
+`Cslib.URM.Regs.write_read_of_ne` (theorem, [line 46](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L46))
 
 ```lean
 theorem write_read_of_ne (σ : Regs) (m n v : ℕ) (h : m ≠ n) :
@@ -42,13 +42,13 @@ theorem write_read_of_ne (σ : Regs) (m n v : ℕ) (h : m ≠ n) :
 
 > ## State Lemmas
 
-`Cslib.URM.State.isHalted_iff` (theorem, [line 55](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L55))
+`Cslib.URM.State.isHalted_iff` (theorem, [line 57](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L57))
 
 ```lean
 theorem isHalted_iff (s : State) (p : Program) : s.isHalted p ↔ p.length ≤ s.pc
 ```
 
-`Cslib.URM.State.ext` (theorem, [line 59](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L59))
+`Cslib.URM.State.ext` (theorem, [line 61](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L61))
 
 > Extensionality for State: two states are equal iff their components are equal.
 
@@ -60,7 +60,7 @@ theorem ext {s₁ s₂ : State} (hpc : s₁.pc = s₂.pc) (hregs : s₁.regs = s
 
 > ## Jump Instructions
 
-`Cslib.URM.Instr.IsJump` (definition, [line 71](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L71))
+`Cslib.URM.Instr.IsJump` (definition, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L73))
 
 > An instruction is a jump instruction.
 
@@ -68,7 +68,7 @@ theorem ext {s₁ s₂ : State} (hpc : s₁.pc = s₂.pc) (hregs : s₁.regs = s
 def IsJump : Instr → Prop
 ```
 
-`Cslib.URM.Instr.Z_nonJump` (theorem, [line 80](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L80))
+`Cslib.URM.Instr.Z_nonJump` (theorem, [line 82](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L82))
 
 > Z instruction is not a jump.
 
@@ -76,7 +76,7 @@ def IsJump : Instr → Prop
 theorem Z_nonJump (n : ℕ) : ¬(Z n).IsJump
 ```
 
-`Cslib.URM.Instr.S_nonJump` (theorem, [line 84](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L84))
+`Cslib.URM.Instr.S_nonJump` (theorem, [line 86](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L86))
 
 > S instruction is not a jump.
 
@@ -84,7 +84,7 @@ theorem Z_nonJump (n : ℕ) : ¬(Z n).IsJump
 theorem S_nonJump (n : ℕ) : ¬(S n).IsJump
 ```
 
-`Cslib.URM.Instr.T_nonJump` (theorem, [line 88](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L88))
+`Cslib.URM.Instr.T_nonJump` (theorem, [line 90](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L90))
 
 > T instruction is not a jump.
 
@@ -92,7 +92,7 @@ theorem S_nonJump (n : ℕ) : ¬(S n).IsJump
 theorem T_nonJump (m n : ℕ) : ¬(T m n).IsJump
 ```
 
-`Cslib.URM.Instr.J_IsJump` (theorem, [line 92](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L92))
+`Cslib.URM.Instr.J_IsJump` (theorem, [line 94](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L94))
 
 > J instruction is a jump.
 
@@ -100,7 +100,7 @@ theorem T_nonJump (m n : ℕ) : ¬(T m n).IsJump
 theorem J_IsJump (m n q : ℕ) : (J m n q).IsJump
 ```
 
-`Cslib.URM.Instr.shiftJumps_of_nonJump` (theorem, [line 95](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L95))
+`Cslib.URM.Instr.shiftJumps_of_nonJump` (theorem, [line 97](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L97))
 
 > shiftJumps is identity for non-jumping instructions.
 
@@ -111,7 +111,7 @@ theorem shiftJumps_of_nonJump {instr : Instr}
 
 > ## Bounded Jump Targets
 
-`Cslib.URM.Instr.JumpsBoundedBy` (definition, [line 105](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L105))
+`Cslib.URM.Instr.JumpsBoundedBy` (definition, [line 107](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L107))
 
 > An instruction's jump target is bounded by a given length.
 > Non-jump instructions trivially satisfy this.
@@ -120,7 +120,7 @@ theorem shiftJumps_of_nonJump {instr : Instr}
 def JumpsBoundedBy (len : ℕ) : Instr → Prop
 ```
 
-`Cslib.URM.Instr.jumpsBoundedBy_of_nonJump` (theorem, [line 113](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L113))
+`Cslib.URM.Instr.jumpsBoundedBy_of_nonJump` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L115))
 
 > Non-jumping instructions have bounded jumps for any length.
 
@@ -129,7 +129,7 @@ theorem jumpsBoundedBy_of_nonJump {instr : Instr} (h : ¬instr.IsJump)
     (len : ℕ) : instr.JumpsBoundedBy len
 ```
 
-`Cslib.URM.Instr.JumpsBoundedBy.mono` (theorem, [line 120](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L120))
+`Cslib.URM.Instr.JumpsBoundedBy.mono` (theorem, [line 122](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L122))
 
 > JumpsBoundedBy is monotonic: if bounded for len1, then bounded for any len2 ≥ len1.
 
@@ -139,7 +139,7 @@ theorem JumpsBoundedBy.mono {instr : Instr} {len1 len2 : ℕ}
     instr.JumpsBoundedBy len2
 ```
 
-`Cslib.URM.Instr.JumpsBoundedBy.shiftJumps` (theorem, [line 126](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L126))
+`Cslib.URM.Instr.JumpsBoundedBy.shiftJumps` (theorem, [line 128](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L128))
 
 > shiftJumps preserves bounded jumps with adjusted bound.
 
@@ -151,7 +151,7 @@ theorem JumpsBoundedBy.shiftJumps {instr : Instr} {len offset : ℕ}
 
 > ## Jump Target Capping
 
-`Cslib.URM.Instr.capJump` (definition, [line 137](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L137))
+`Cslib.URM.Instr.capJump` (definition, [line 139](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L139))
 
 > Cap a jump target to be at most `len`. Non-jump instructions are unchanged.
 
@@ -159,32 +159,32 @@ theorem JumpsBoundedBy.shiftJumps {instr : Instr} {len offset : ℕ}
 def capJump (len : ℕ) : Instr → Instr
 ```
 
-`Cslib.URM.Instr.capJump_Z` (theorem, [line 144](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L144))
+`Cslib.URM.Instr.capJump_Z` (theorem, [line 146](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L146))
 
 ```lean
 theorem capJump_Z (len n : ℕ) : (Z n).capJump len = Z n
 ```
 
-`Cslib.URM.Instr.capJump_S` (theorem, [line 147](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L147))
+`Cslib.URM.Instr.capJump_S` (theorem, [line 149](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L149))
 
 ```lean
 theorem capJump_S (len n : ℕ) : (S n).capJump len = S n
 ```
 
-`Cslib.URM.Instr.capJump_T` (theorem, [line 150](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L150))
+`Cslib.URM.Instr.capJump_T` (theorem, [line 152](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L152))
 
 ```lean
 theorem capJump_T (len m n : ℕ) : (T m n).capJump len = T m n
 ```
 
-`Cslib.URM.Instr.capJump_J` (theorem, [line 153](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L153))
+`Cslib.URM.Instr.capJump_J` (theorem, [line 155](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L155))
 
 ```lean
 theorem capJump_J (len m n q : ℕ) :
     (J m n q).capJump len = J m n (min q len)
 ```
 
-`Cslib.URM.Instr.JumpsBoundedBy.capJump` (theorem, [line 157](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L157))
+`Cslib.URM.Instr.JumpsBoundedBy.capJump` (theorem, [line 159](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L159))
 
 > capJump always produces an instruction with bounded jump.
 
@@ -193,7 +193,7 @@ theorem JumpsBoundedBy.capJump (len : ℕ) (instr : Instr) :
     (instr.capJump len).JumpsBoundedBy len
 ```
 
-`Cslib.URM.Instr.capJump_idempotent` (theorem, [line 165](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L165))
+`Cslib.URM.Instr.capJump_idempotent` (theorem, [line 167](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L167))
 
 > capJump is idempotent: capping twice is the same as capping once.
 
@@ -202,7 +202,7 @@ theorem capJump_idempotent (len : ℕ) (instr : Instr) :
     (instr.capJump len).capJump len = instr.capJump len
 ```
 
-`Cslib.URM.Program.mem_maxRegister` (theorem, [line 176](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean#L176))
+`Cslib.URM.Program.mem_maxRegister` (theorem, [line 178](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean#L178))
 
 > Any instruction in a program has maxRegister at most the program's maxRegister.
 
@@ -217,5 +217,5 @@ theorem mem_maxRegister {p : Program} {instr : Instr} (h : instr ∈ p) :
 
 ## Sources
 
-- [Cslib/Computability/URM/Basic.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/URM/Basic.lean)
+- [Cslib/Computability/URM/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Basic.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.URM.Basic.json)

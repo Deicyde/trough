@@ -2,13 +2,13 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Computability.Circuit.Boolean.Counting",
  "file": "Cslib/Computability/Circuit/Boolean/Counting.lean",
  "public": [
-  {"name": "Cslib.Circuits.Boolean.computableFunctions", "kind": "abbrev", "line": 27},
-  {"name": "Cslib.Circuits.Boolean.mem_computableFunctions", "kind": "theorem", "line": 30},
-  {"name": "Cslib.Circuits.Boolean.card_computableFunctions_mul_factorial_le", "kind": "theorem", "line": 36}
+  {"name": "Cslib.Circuits.Boolean.computableFunctions", "kind": "abbrev", "line": 30},
+  {"name": "Cslib.Circuits.Boolean.mem_computableFunctions", "kind": "theorem", "line": 33},
+  {"name": "Cslib.Circuits.Boolean.card_computableFunctions_mul_factorial_le", "kind": "theorem", "line": 39}
  ],
  "private": [],
  "missing": [],

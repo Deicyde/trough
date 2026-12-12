@@ -2,11 +2,11 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Algorithms.Lean.Query.Sort.LowerBound",
  "file": "Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean",
  "public": [
-  {"name": "Cslib.Query.IsSort.lowerBound_infinite", "kind": "theorem", "line": 116}
+  {"name": "Cslib.Query.IsSort.lowerBound_infinite", "kind": "theorem", "line": 115}
  ],
  "private": [],
  "missing": [],

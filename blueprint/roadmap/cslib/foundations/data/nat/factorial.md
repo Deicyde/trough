@@ -7,11 +7,11 @@ proof: formalized
 
 # A logarithmic lower bound for the factorial
 
-`Cslib.Foundations.Data.Nat.Factorial`, in [Cslib/Foundations/Data/Nat/Factorial.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/Nat/Factorial.lean), by Samuel Schlesinger.
+`Cslib.Foundations.Data.Nat.Factorial`, in [Cslib/Foundations/Data/Nat/Factorial.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/Nat/Factorial.lean), by Samuel Schlesinger.
 
 > Bounding one term of the exponential series gives `n log n - n ≤ log (n!)`, including at zero.
 
-`Nat.mul_log_sub_le_log_factorial` (theorem, [line 22](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/Nat/Factorial.lean#L22))
+`Nat.mul_log_sub_le_log_factorial` (theorem, [line 22](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/Nat/Factorial.lean#L22))
 
 > The logarithm of the factorial is at least `n log n - n`.
 
@@ -26,5 +26,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Data/Nat/Factorial.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/Nat/Factorial.lean)
+- [Cslib/Foundations/Data/Nat/Factorial.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/Nat/Factorial.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Data.Nat.Factorial.json)

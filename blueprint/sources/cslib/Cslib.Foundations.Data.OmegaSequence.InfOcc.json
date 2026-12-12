@@ -2,15 +2,15 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Foundations.Data.OmegaSequence.InfOcc",
  "file": "Cslib/Foundations/Data/OmegaSequence/InfOcc.lean",
  "public": [
-  {"name": "Cslib.ωSequence.infOcc", "kind": "def", "line": 30},
-  {"name": "Cslib.ωSequence.frequently_iff_strictMono", "kind": "theorem", "line": 34},
-  {"name": "Cslib.ωSequence.frequently_in_finite_type", "kind": "theorem", "line": 46},
-  {"name": "Cslib.ωSequence.frequently_in_strictMono", "kind": "theorem", "line": 53},
-  {"name": "Cslib.ωSequence.strictMono_of_infinite", "kind": "theorem", "line": 70}
+  {"name": "Cslib.ωSequence.infOcc", "kind": "def", "line": 31},
+  {"name": "Cslib.ωSequence.frequently_iff_strictMono", "kind": "theorem", "line": 35},
+  {"name": "Cslib.ωSequence.frequently_in_finite_type", "kind": "theorem", "line": 47},
+  {"name": "Cslib.ωSequence.frequently_in_strictMono", "kind": "theorem", "line": 54},
+  {"name": "Cslib.ωSequence.strictMono_of_infinite", "kind": "theorem", "line": 71}
  ],
  "private": [],
  "missing": [],

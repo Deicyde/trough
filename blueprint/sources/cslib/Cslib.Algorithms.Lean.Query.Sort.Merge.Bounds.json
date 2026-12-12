@@ -2,12 +2,12 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Algorithms.Lean.Query.Sort.Merge.Bounds",
  "file": "Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean",
  "public": [
-  {"name": "Cslib.Query.mergeSort_lowerBound", "kind": "theorem", "line": 28},
-  {"name": "Cslib.Query.clog_factorial_le_mul_clog", "kind": "theorem", "line": 34}
+  {"name": "Cslib.Query.mergeSort_lowerBound", "kind": "theorem", "line": 32},
+  {"name": "Cslib.Query.clog_factorial_le_mul_clog", "kind": "theorem", "line": 38}
  ],
  "private": [],
  "missing": [],

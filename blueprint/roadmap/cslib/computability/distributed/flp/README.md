@@ -2,7 +2,7 @@
 
 8 modules under `Cslib/Computability/Distributed/FLP/`, with 116 public declarations.
 
-Its [README](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Distributed/FLP/README.md) opens:
+Its [README](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/FLP/README.md) opens:
 
 > This directory contains a formalization of Völzer's proof [Volzer2004] of the famous result in
 > distributed computing, first proved by Fischer, Lynch and Paterson [FLP1985], that asynchronous

@@ -1,14 +1,14 @@
 {"stats":
- {"theorems_with_proof": 12350,
-  "theorems": 12350,
-  "statement_edges": 914,
-  "requested": 5306,
-  "proof_edges": 276,
+ {"theorems_with_proof": 12711,
+  "theorems": 12711,
+  "statement_edges": 941,
+  "requested": 5504,
+  "proof_edges": 279,
   "private": 59,
-  "modules": 332,
+  "modules": 341,
   "missing": 0},
  "schema": "trough-library-deps/v1",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "private":
  ["HuntingtonAlgebra.bot_sup",
   "HuntingtonAlgebra.bot_sup_bot",
@@ -110,10 +110,7 @@
     "Cslib.Logics.Modal.Lean.Basic",
     "Cslib.Logics.Modal.LogicalEquivalence",
     "Cslib.Logics.Modal.Unimodal.Basic"],
-   "proof":
-   ["Cslib.Foundations.Logic.InferenceSystem.Defs",
-    "Cslib.Foundations.Relation.Preserves",
-    "Cslib.Logics.Modal.Semantics"]},
+   "proof": ["Cslib.Foundations.Logic.InferenceSystem.Defs", "Cslib.Logics.Modal.Semantics"]},
   "Cslib.Logics.Modal.Unimodal.Lean.Basic":
   {"statement":
    ["Cslib.Foundations.Data.PFunctor.Basic",
@@ -653,6 +650,13 @@
    "proof": []},
   "Cslib.Foundations.Semantics.LTS.LTSCat.Basic":
   {"statement": ["Cslib.Foundations.Semantics.LTS.Basic"], "proof": []},
+  "Cslib.Foundations.Semantics.LTS.Iso":
+  {"statement":
+   ["Cslib.Foundations.Semantics.LTS.Basic",
+    "Cslib.Foundations.Semantics.LTS.Bisimulation",
+    "Cslib.Foundations.Semantics.LTS.Simulation",
+    "Cslib.Foundations.Semantics.LTS.TraceEq"],
+   "proof": []},
   "Cslib.Foundations.Semantics.LTS.HasTau":
   {"statement":
    ["Cslib.Foundations.Semantics.LTS.Basic",
@@ -708,6 +712,7 @@
   "Cslib.Foundations.RelationAlgebra.SpecialElements":
   {"statement":
    ["Cslib.Foundations.Data.SetRel",
+    "Cslib.Foundations.Order.Residual",
     "Cslib.Foundations.Relation.Defs",
     "Cslib.Foundations.RelationAlgebra.Basic"],
    "proof": []},
@@ -739,7 +744,7 @@
   "Cslib.Foundations.RelationAlgebra.Integral":
   {"statement":
    ["Cslib.Foundations.RelationAlgebra.Basic", "Cslib.Foundations.RelationAlgebra.SpecialElements"],
-   "proof": []},
+   "proof": ["Cslib.Foundations.Order.Residual"]},
   "Cslib.Foundations.RelationAlgebra.Hom":
   {"statement": ["Cslib.Foundations.Data.SetRel", "Cslib.Foundations.RelationAlgebra.Basic"],
    "proof": []},
@@ -751,8 +756,15 @@
     "Cslib.Foundations.RelationAlgebra.Representation",
     "Cslib.Foundations.RelationAlgebra.SpecialElements"],
    "proof": ["Cslib.Foundations.RelationAlgebra.Pi"]},
+  "Cslib.Foundations.RelationAlgebra.Confluence":
+  {"statement":
+   ["Cslib.Foundations.Relation.Defs",
+    "Cslib.Foundations.RelationAlgebra.Basic",
+    "Cslib.Foundations.RelationAlgebra.SpecialElements"],
+   "proof": ["Cslib.Foundations.Order.Residual"]},
   "Cslib.Foundations.RelationAlgebra.Basic":
-  {"statement": ["Cslib.Foundations.Order.Huntington"], "proof": []},
+  {"statement": ["Cslib.Foundations.Order.Huntington", "Cslib.Foundations.Order.Residual"],
+   "proof": []},
   "Cslib.Foundations.RelationAlgebra.AtomStructure":
   {"statement":
    ["Cslib.Foundations.RelationAlgebra.Basic",
@@ -780,6 +792,7 @@
   "Cslib.Foundations.Relation.Basic":
   {"statement": ["Cslib.Foundations.Relation.Defs"], "proof": []},
   "Cslib.Foundations.Relation.Attr": {"statement": [], "proof": []},
+  "Cslib.Foundations.Order.Residual": {"statement": [], "proof": []},
   "Cslib.Foundations.Order.Huntington": {"statement": [], "proof": []},
   "Cslib.Foundations.Order.Heyting": {"statement": [], "proof": []},
   "Cslib.Foundations.Order.FixedPoints": {"statement": [], "proof": []},
@@ -829,6 +842,7 @@
   "Cslib.Foundations.Data.Nat.PolynomialBound": {"statement": [], "proof": []},
   "Cslib.Foundations.Data.Nat.Factorial": {"statement": [], "proof": []},
   "Cslib.Foundations.Data.Nat.Asymptotics": {"statement": [], "proof": []},
+  "Cslib.Foundations.Data.List.Miscellaneous": {"statement": [], "proof": []},
   "Cslib.Foundations.Data.List.IsChainFromTo": {"statement": [], "proof": []},
   "Cslib.Foundations.Data.HasTrue": {"statement": [], "proof": []},
   "Cslib.Foundations.Data.HasFresh": {"statement": [], "proof": []},
@@ -911,7 +925,7 @@
    "proof": []},
   "Cslib.Computability.URM.Execution":
   {"statement": ["Cslib.Computability.URM.Defs", "Cslib.Foundations.Relation.Defs"],
-   "proof": ["Cslib.Foundations.Relation.Confluence", "Cslib.Foundations.Relation.Termination"]},
+   "proof": ["Cslib.Foundations.Relation.Confluence"]},
   "Cslib.Computability.URM.Defs": {"statement": [], "proof": []},
   "Cslib.Computability.URM.Computable":
   {"statement": ["Cslib.Computability.URM.Defs", "Cslib.Computability.URM.Execution"], "proof": []},
@@ -1177,17 +1191,17 @@
    "proof":
    ["Cslib.Computability.Automata.Acceptors.Acceptor",
     "Cslib.Computability.Automata.DA.Buchi",
+    "Cslib.Computability.Automata.DA.RabinPair",
     "Cslib.Computability.Automata.DA.ToNA",
-    "Cslib.Computability.Automata.NA.BuchiEquiv",
     "Cslib.Computability.Automata.NA.BuchiInter",
     "Cslib.Computability.Automata.NA.Concat",
     "Cslib.Computability.Automata.NA.Loop",
     "Cslib.Computability.Automata.NA.Pair",
+    "Cslib.Computability.Automata.NA.Reindex",
     "Cslib.Computability.Automata.NA.Sum",
     "Cslib.Computability.Languages.Congruences.Basic",
     "Cslib.Computability.Languages.Congruences.BuchiCongruence",
     "Cslib.Computability.Languages.ExampleEventuallyZero",
-    "Cslib.Computability.Languages.Language",
     "Cslib.Computability.Languages.RegularLanguage",
     "Cslib.Foundations.Data.OmegaSequence.Flatten",
     "Cslib.Foundations.Data.OmegaSequence.Init",
@@ -1215,10 +1229,12 @@
    ["Cslib.Computability.Automata.Acceptors.Acceptor",
     "Cslib.Computability.Automata.NA.Basic",
     "Cslib.Foundations.Semantics.LTS.Basic",
-    "Cslib.Foundations.Semantics.LTS.Bisimulation",
-    "Cslib.Foundations.Semantics.LTS.Execution"],
+    "Cslib.Foundations.Semantics.LTS.Execution",
+    "Cslib.Foundations.Semantics.LTS.Iso"],
    "proof":
-   ["Cslib.Computability.Languages.Language", "Cslib.Computability.Languages.RegularExpressions"]},
+   ["Cslib.Computability.Automata.NA.Reindex",
+    "Cslib.Computability.Languages.Language",
+    "Cslib.Computability.Languages.RegularExpressions"]},
   "Cslib.Computability.Languages.ExampleEventuallyZero":
   {"statement":
    ["Cslib.Computability.Automata.Acceptors.OmegaAcceptor",
@@ -1398,6 +1414,9 @@
    "proof": []},
   "Cslib.Computability.Circuit.Homomorphism":
   {"statement": ["Cslib.Computability.Circuit.Signature"], "proof": []},
+  "Cslib.Computability.Circuit.Full.Aggregation":
+  {"statement": ["Cslib.Computability.Circuit.Signature", "Cslib.Computability.Circuit.Synthesis"],
+   "proof": ["Cslib.Computability.Circuit.Full"]},
   "Cslib.Computability.Circuit.Full":
   {"statement":
    ["Cslib.Computability.Circuit.Complexity",
@@ -1558,6 +1577,10 @@
     "Cslib.Foundations.Semantics.LTS.Basic"],
    "proof":
    ["Cslib.Foundations.Data.OmegaSequence.Init", "Cslib.Foundations.Semantics.LTS.OmegaExecution"]},
+  "Cslib.Computability.Automata.NA.SafraConstruction.Tree":
+  {"statement": ["Cslib.Computability.Automata.NA.SafraConstruction.DeepLeft"], "proof": []},
+  "Cslib.Computability.Automata.NA.SafraConstruction.DeepLeft":
+  {"statement": [], "proof": ["Cslib.Foundations.Data.List.Miscellaneous"]},
   "Cslib.Computability.Automata.NA.Reverse":
   {"statement":
    ["Cslib.Computability.Automata.Acceptors.Acceptor",
@@ -1565,6 +1588,16 @@
     "Cslib.Foundations.Semantics.LTS.Basic",
     "Cslib.Foundations.Semantics.LTS.Reverse"],
    "proof": []},
+  "Cslib.Computability.Automata.NA.Reindex":
+  {"statement":
+   ["Cslib.Computability.Automata.Acceptors.Acceptor",
+    "Cslib.Computability.Automata.Acceptors.OmegaAcceptor",
+    "Cslib.Computability.Automata.NA.Basic",
+    "Cslib.Computability.Languages.OmegaLanguage",
+    "Cslib.Foundations.Data.OmegaSequence.Defs",
+    "Cslib.Foundations.Semantics.LTS.Basic",
+    "Cslib.Foundations.Semantics.LTS.Iso"],
+   "proof": ["Cslib.Foundations.Semantics.LTS.OmegaExecution"]},
   "Cslib.Computability.Automata.NA.Prod":
   {"statement":
    ["Cslib.Computability.Automata.NA.Basic",
@@ -1655,15 +1688,6 @@
     "Cslib.Foundations.Data.OmegaSequence.Temporal",
     "Cslib.Foundations.Semantics.LTS.Basic",
     "Cslib.Foundations.Semantics.LTS.OmegaExecution"]},
-  "Cslib.Computability.Automata.NA.BuchiEquiv":
-  {"statement":
-   ["Cslib.Computability.Automata.Acceptors.OmegaAcceptor",
-    "Cslib.Computability.Automata.NA.Basic",
-    "Cslib.Computability.Languages.OmegaLanguage",
-    "Cslib.Foundations.Data.OmegaSequence.Defs",
-    "Cslib.Foundations.Semantics.LTS.Basic"],
-   "proof":
-   ["Cslib.Foundations.Data.OmegaSequence.Init", "Cslib.Foundations.Semantics.LTS.OmegaExecution"]},
   "Cslib.Computability.Automata.NA.Basic":
   {"statement":
    ["Cslib.Computability.Automata.Acceptors.Acceptor",
@@ -1730,6 +1754,24 @@
    ["Cslib.Foundations.Data.OmegaSequence.Init",
     "Cslib.Foundations.Semantics.FLTS.Basic",
     "Cslib.Foundations.Semantics.LTS.OmegaExecution"]},
+  "Cslib.Computability.Automata.DA.Reachable":
+  {"statement":
+   ["Cslib.Computability.Automata.Acceptors.OmegaAcceptor",
+    "Cslib.Computability.Automata.DA.Basic",
+    "Cslib.Computability.Languages.OmegaLanguage",
+    "Cslib.Foundations.Data.OmegaSequence.Defs",
+    "Cslib.Foundations.Semantics.FLTS.Basic"],
+   "proof": []},
+  "Cslib.Computability.Automata.DA.RabinPair":
+  {"statement":
+   ["Cslib.Computability.Automata.Acceptors.OmegaAcceptor",
+    "Cslib.Computability.Automata.DA.Basic",
+    "Cslib.Computability.Automata.NA.Basic",
+    "Cslib.Computability.Languages.OmegaLanguage",
+    "Cslib.Foundations.Data.OmegaSequence.Defs",
+    "Cslib.Foundations.Semantics.FLTS.Basic",
+    "Cslib.Foundations.Semantics.LTS.Basic"],
+   "proof": ["Cslib.Foundations.Data.OmegaSequence.Init"]},
   "Cslib.Computability.Automata.DA.Prod":
   {"statement":
    ["Cslib.Computability.Automata.DA.Basic",
@@ -1859,6 +1901,7 @@
     "Cslib.Foundations.Logic.Operators",
     "Cslib.Foundations.Semantics.LTS.Basic",
     "Cslib.Foundations.Semantics.LTS.Bisimulation",
+    "Cslib.Foundations.Semantics.LTS.TraceEq",
     "Cslib.Languages.CCS.Basic",
     "Cslib.Languages.CCS.Semantics",
     "Cslib.Logics.HML.Basic",
@@ -1892,6 +1935,8 @@
   "Cslib.Computability.Automata.DA.Buchi",
   "Cslib.Computability.Automata.DA.Congr",
   "Cslib.Computability.Automata.DA.Prod",
+  "Cslib.Computability.Automata.DA.RabinPair",
+  "Cslib.Computability.Automata.DA.Reachable",
   "Cslib.Computability.Automata.DA.ToNA",
   "Cslib.Computability.Automata.DA.Transducer",
   "Cslib.Computability.Automata.EpsilonNA.Basic",
@@ -1900,7 +1945,6 @@
   "Cslib.Computability.Automata.EpsilonNA.ToNA",
   "Cslib.Computability.Automata.EpsilonNA.ToSingleStartAccept",
   "Cslib.Computability.Automata.NA.Basic",
-  "Cslib.Computability.Automata.NA.BuchiEquiv",
   "Cslib.Computability.Automata.NA.BuchiInter",
   "Cslib.Computability.Automata.NA.Concat",
   "Cslib.Computability.Automata.NA.EpsilonTransducer",
@@ -1909,7 +1953,10 @@
   "Cslib.Computability.Automata.NA.Pair",
   "Cslib.Computability.Automata.NA.Preimage",
   "Cslib.Computability.Automata.NA.Prod",
+  "Cslib.Computability.Automata.NA.Reindex",
   "Cslib.Computability.Automata.NA.Reverse",
+  "Cslib.Computability.Automata.NA.SafraConstruction.DeepLeft",
+  "Cslib.Computability.Automata.NA.SafraConstruction.Tree",
   "Cslib.Computability.Automata.NA.Sum",
   "Cslib.Computability.Automata.NA.ToDA",
   "Cslib.Computability.Automata.NA.ToEpsilonNA",
@@ -1932,6 +1979,7 @@
   "Cslib.Computability.Circuit.Depth",
   "Cslib.Computability.Circuit.Finite",
   "Cslib.Computability.Circuit.Full",
+  "Cslib.Computability.Circuit.Full.Aggregation",
   "Cslib.Computability.Circuit.Homomorphism",
   "Cslib.Computability.Circuit.Normalization",
   "Cslib.Computability.Circuit.Program",
@@ -2040,6 +2088,7 @@
   "Cslib.Foundations.Data.HasFresh",
   "Cslib.Foundations.Data.HasTrue",
   "Cslib.Foundations.Data.List.IsChainFromTo",
+  "Cslib.Foundations.Data.List.Miscellaneous",
   "Cslib.Foundations.Data.Nat.Asymptotics",
   "Cslib.Foundations.Data.Nat.Factorial",
   "Cslib.Foundations.Data.Nat.PolynomialBound",
@@ -2068,6 +2117,7 @@
   "Cslib.Foundations.Order.FixedPoints",
   "Cslib.Foundations.Order.Heyting",
   "Cslib.Foundations.Order.Huntington",
+  "Cslib.Foundations.Order.Residual",
   "Cslib.Foundations.Relation.Attr",
   "Cslib.Foundations.Relation.Basic",
   "Cslib.Foundations.Relation.Confluence",
@@ -2080,6 +2130,7 @@
   "Cslib.Foundations.Relation.Termination",
   "Cslib.Foundations.RelationAlgebra.AtomStructure",
   "Cslib.Foundations.RelationAlgebra.Basic",
+  "Cslib.Foundations.RelationAlgebra.Confluence",
   "Cslib.Foundations.RelationAlgebra.Group",
   "Cslib.Foundations.RelationAlgebra.Hom",
   "Cslib.Foundations.RelationAlgebra.Integral",
@@ -2102,6 +2153,7 @@
   "Cslib.Foundations.Semantics.LTS.ExampleTermination",
   "Cslib.Foundations.Semantics.LTS.Execution",
   "Cslib.Foundations.Semantics.LTS.HasTau",
+  "Cslib.Foundations.Semantics.LTS.Iso",
   "Cslib.Foundations.Semantics.LTS.LTSCat.Basic",
   "Cslib.Foundations.Semantics.LTS.MapHom",
   "Cslib.Foundations.Semantics.LTS.Notation",

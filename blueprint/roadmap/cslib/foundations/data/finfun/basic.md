@@ -7,13 +7,13 @@ proof: formalized
 
 # Finite functions
 
-`Cslib.Foundations.Data.FinFun.Basic`, in [Cslib/Foundations/Data/FinFun/Basic.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean), by Fabrizio Montesi, Xueying Qin.
+`Cslib.Foundations.Data.FinFun.Basic`, in [Cslib/Foundations/Data/FinFun/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean), by Fabrizio Montesi, Xueying Qin.
 
 > Given types `α` and `β`, and assuming that `β` has a `Zero` element,
 > a `FinFun α β` is a function from `α` to `β` where only a finite number of elements
 > in `α` are mapped to non-zero elements.
 
-`Cslib.FinFun` (structure, [line 27](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L27))
+`Cslib.FinFun` (structure, [line 25](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L25))
 
 > A `FinFun` is a function `fn` with a finite `support`.
 >
@@ -29,7 +29,7 @@ structure FinFun (α β : Type*) [Zero β] where
   mem_support_fn {a : α} : a ∈ support ↔ fn a ≠ 0
 ```
 
-`Cslib.FinFun.fromFun` (definition, [line 45](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L45))
+`Cslib.FinFun.fromFun` (definition, [line 43](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L43))
 
 > Constructs a `FinFun` by restricting a function to a given support, filtering out all elements
 > of the support that are mapped to 0.
@@ -39,25 +39,25 @@ def fromFun {α β : Type*} [Zero β] [DecidableEq α]
   [∀ y : β, Decidable (y = 0)] (fn : α → β) (support : Finset α) : α →₀ β
 ```
 
-`Cslib.FinFun.instFunLike` (instance, [line 54](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L54))
+`Cslib.FinFun.instFunLike` (instance, [line 52](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L52))
 
 ```lean
 instance instFunLike [Zero β] : FunLike (α →₀ β) α β
 ```
 
-`Cslib.FinFun.coe_fn` (theorem, [line 61](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L61))
+`Cslib.FinFun.coe_fn` (theorem, [line 59](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L59))
 
 ```lean
 theorem coe_fn [Zero β] {f : α →₀ β} : (f : α → β) = f.fn
 ```
 
-`Cslib.FinFun.coe_eq_fn` (theorem, [line 64](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L64))
+`Cslib.FinFun.coe_eq_fn` (theorem, [line 62](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L62))
 
 ```lean
 theorem coe_eq_fn [Zero β] {f : α →₀ β} : f a = f.fn a
 ```
 
-`Cslib.FinFun.ext` (theorem, [line 69](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L69))
+`Cslib.FinFun.ext` (theorem, [line 67](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L67))
 
 > Extensional equality for `FinFun`.
 
@@ -65,19 +65,19 @@ theorem coe_eq_fn [Zero β] {f : α →₀ β} : f a = f.fn a
 theorem ext [Zero β] {f g : α →₀ β} (h : ∀ (a : α), f a = g a) : f = g
 ```
 
-`Cslib.FinFun.mem_support_not_zero` (theorem, [line 73](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L73))
+`Cslib.FinFun.mem_support_not_zero` (theorem, [line 71](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L71))
 
 ```lean
 theorem mem_support_not_zero [Zero β] {f : α →₀ β} : a ∈ f.support ↔ f a ≠ 0
 ```
 
-`Cslib.FinFun.not_mem_support_zero` (theorem, [line 77](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L77))
+`Cslib.FinFun.not_mem_support_zero` (theorem, [line 75](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L75))
 
 ```lean
 theorem not_mem_support_zero [Zero β] {f : α →₀ β} : a ∉ f.support ↔ f a = 0
 ```
 
-`Cslib.FinFun.eq_fields_eq` (theorem, [line 82](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L82))
+`Cslib.FinFun.eq_fields_eq` (theorem, [line 80](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L80))
 
 > If two `FinFun`s are equal, their underlying functions and supports are equal.
 
@@ -85,7 +85,7 @@ theorem not_mem_support_zero [Zero β] {f : α →₀ β} : a ∉ f.support ↔ 
 theorem eq_fields_eq [Zero β] {f g : α →₀ β} : f = g → f.fn = g.fn ∧ f.support = g.support
 ```
 
-`Cslib.FinFun.fn_eq_eq` (theorem, [line 88](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L88))
+`Cslib.FinFun.fn_eq_eq` (theorem, [line 86](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L86))
 
 > If two functions are equal, two `FinFun`s respectively using them as underlying functions
 > are equal.
@@ -94,13 +94,13 @@ theorem eq_fields_eq [Zero β] {f g : α →₀ β} : f = g → f.fn = g.fn ∧ 
 theorem fn_eq_eq [Zero β] {f g : α →₀ β} (h : f.fn = g.fn) : f = g
 ```
 
-`Cslib.FinFun.congrFinFun` (theorem, [line 92](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L92))
+`Cslib.FinFun.congrFinFun` (theorem, [line 90](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L90))
 
 ```lean
 theorem congrFinFun [Zero β] {f g : α →₀ β} (h : f = g) (a : α) : f a = g a
 ```
 
-`Cslib.FinFun.fromFun_eq` (theorem, [line 95](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L95))
+`Cslib.FinFun.fromFun_eq` (theorem, [line 93](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L93))
 
 ```lean
 theorem fromFun_eq [Zero β] [DecidableEq α] [∀ y : β, Decidable (y = 0)]
@@ -108,7 +108,7 @@ theorem fromFun_eq [Zero β] [DecidableEq α] [∀ y : β, Decidable (y = 0)]
     (f ↾₀ support) = f
 ```
 
-`Cslib.FinFun.fromFun_fn` (theorem, [line 100](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L100))
+`Cslib.FinFun.fromFun_fn` (theorem, [line 98](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L98))
 
 ```lean
 theorem fromFun_fn [Zero β] [DecidableEq α] [∀ y : β, Decidable (y = 0)]
@@ -116,7 +116,7 @@ theorem fromFun_fn [Zero β] [DecidableEq α] [∀ y : β, Decidable (y = 0)]
     (f ↾₀ support).fn = (fun a => if a ∈ support then f a else 0)
 ```
 
-`Cslib.FinFun.fromFun_support` (theorem, [line 106](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L106))
+`Cslib.FinFun.fromFun_support` (theorem, [line 104](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L104))
 
 ```lean
 theorem fromFun_support [Zero β] [DecidableEq α] [∀ y : β, Decidable (y = 0)]
@@ -124,7 +124,7 @@ theorem fromFun_support [Zero β] [DecidableEq α] [∀ y : β, Decidable (y = 0
     (f ↾₀ support).support = support.filter (f · ≠ 0)
 ```
 
-`Cslib.FinFun.fromFun_idem` (theorem, [line 113](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L113))
+`Cslib.FinFun.fromFun_idem` (theorem, [line 111](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L111))
 
 > Restricting a function twice to the same support is idempotent.
 
@@ -134,7 +134,7 @@ theorem fromFun_idem [Zero β] [DecidableEq α]
     (f ↾₀ support) ↾₀ support = f ↾₀ support
 ```
 
-`Cslib.FinFun.coe_fromFun_id` (theorem, [line 119](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L119))
+`Cslib.FinFun.coe_fromFun_id` (theorem, [line 117](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L117))
 
 > Restricting a `FinFun` to its own support is the identity.
 
@@ -143,7 +143,7 @@ theorem coe_fromFun_id [Zero β] [DecidableEq α] [∀ y : β, Decidable (y = 0)
     (f ↾₀ f.support) = f
 ```
 
-`Cslib.FinFun.fromFun_inter` (theorem, [line 124](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L124))
+`Cslib.FinFun.fromFun_inter` (theorem, [line 122](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L122))
 
 > Restricting a function twice to two supports is equal to restricting to their intersection.
 
@@ -153,7 +153,7 @@ theorem fromFun_inter [Zero β] [DecidableEq α]
     (f ↾₀ support1) ↾₀ support2 = f ↾₀ (support1 ∩ support2)
 ```
 
-`Cslib.FinFun.fromFun_comm` (theorem, [line 130](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L130))
+`Cslib.FinFun.fromFun_comm` (theorem, [line 128](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L128))
 
 > Restricting a function is commutative.
 
@@ -163,7 +163,7 @@ theorem fromFun_comm [Zero β] [DecidableEq α]
     (f ↾₀ support1) ↾₀ support2 = (f ↾₀ support2) ↾₀ support1
 ```
 
-`Cslib.FinFun.instDecidableEq` (instance, [line 136](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean#L136))
+`Cslib.FinFun.instDecidableEq` (instance, [line 134](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean#L134))
 
 > Decidable equality
 
@@ -177,5 +177,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Data/FinFun/Basic.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/FinFun/Basic.lean)
+- [Cslib/Foundations/Data/FinFun/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/FinFun/Basic.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Data.FinFun.Basic.json)

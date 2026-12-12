@@ -7,7 +7,7 @@ proof: formalized
 
 # Classical Linear Logic
 
-`Cslib.Logics.LinearLogic.CLL.Basic`, in [Cslib/Logics/LinearLogic/CLL/Basic.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean), by Fabrizio Montesi.
+`Cslib.Logics.LinearLogic.CLL.Basic`, in [Cslib/Logics/LinearLogic/CLL/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean), by Fabrizio Montesi.
 
 > …
 >
@@ -15,7 +15,7 @@ proof: formalized
 >
 > * [J.-Y. Girard, *Linear Logic: its syntax and semantics*][Girard1995]
 
-`Cslib.Logic.CLL.Proposition` (inductive type, [line 32](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L32))
+`Cslib.Logic.CLL.Proposition` (inductive type, [line 29](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L29))
 
 > Propositions.
 
@@ -43,7 +43,7 @@ inductive Proposition (Atom : Type u) : Type u where
 deriving DecidableEq, BEq
 ```
 
-`Cslib.Logic.CLL.Proposition.Context` (inductive type, [line 69](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L69))
+`Cslib.Logic.CLL.Proposition.Context` (inductive type, [line 66](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L66))
 
 > Propositional contexts (single-hole contexts for propositions).
 
@@ -63,7 +63,7 @@ inductive Proposition.Context (Atom : Type u) : Type u where
 deriving DecidableEq, BEq
 ```
 
-`Cslib.Logic.CLL.Proposition.Context.fill` (definition, [line 85](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L85))
+`Cslib.Logic.CLL.Proposition.Context.fill` (definition, [line 82](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L82))
 
 > Replaces the hole in a propositional context with a propositions.
 
@@ -71,7 +71,7 @@ deriving DecidableEq, BEq
 def Proposition.Context.fill (c : Context Atom) (a : Proposition Atom) : Proposition Atom
 ```
 
-`Cslib.Logic.CLL.Proposition.context_fill_def` (theorem, [line 103](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L103))
+`Cslib.Logic.CLL.Proposition.context_fill_def` (theorem, [line 100](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L100))
 
 > Definition of context filling.
 
@@ -80,7 +80,7 @@ theorem Proposition.context_fill_def (c : Context Atom) (a : Proposition Atom) :
   c<[a] = c.fill a
 ```
 
-`Cslib.Logic.CLL.Proposition.positive` (definition, [line 107](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L107))
+`Cslib.Logic.CLL.Proposition.positive` (definition, [line 104](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L104))
 
 > Positive propositions.
 
@@ -88,7 +88,7 @@ theorem Proposition.context_fill_def (c : Context Atom) (a : Proposition Atom) :
 def Proposition.positive : Proposition Atom → Bool
 ```
 
-`Cslib.Logic.CLL.Proposition.negative` (definition, [line 112](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L112))
+`Cslib.Logic.CLL.Proposition.negative` (definition, [line 109](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L109))
 
 > Negative propositions.
 
@@ -96,7 +96,7 @@ def Proposition.positive : Proposition Atom → Bool
 def Proposition.negative : Proposition Atom → Bool
 ```
 
-`Cslib.Logic.CLL.Proposition.positiveDecidable` (instance, [line 117](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L117))
+`Cslib.Logic.CLL.Proposition.positiveDecidable` (instance, [line 114](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L114))
 
 > Whether a `Proposition` is positive is decidable.
 
@@ -104,7 +104,7 @@ def Proposition.negative : Proposition Atom → Bool
 instance Proposition.positiveDecidable (a : Proposition Atom) : Decidable a.positive
 ```
 
-`Cslib.Logic.CLL.Proposition.negativeDecidable` (instance, [line 121](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L121))
+`Cslib.Logic.CLL.Proposition.negativeDecidable` (instance, [line 118](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L118))
 
 > Whether a `Proposition` is negative is decidable.
 
@@ -112,7 +112,7 @@ instance Proposition.positiveDecidable (a : Proposition Atom) : Decidable a.posi
 instance Proposition.negativeDecidable (a : Proposition Atom) : Decidable a.negative
 ```
 
-`Cslib.Logic.CLL.Proposition.dual` (definition, [line 126](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L126))
+`Cslib.Logic.CLL.Proposition.dual` (definition, [line 123](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L123))
 
 > Propositional duality.
 
@@ -120,13 +120,13 @@ instance Proposition.negativeDecidable (a : Proposition Atom) : Decidable a.nega
 def Proposition.dual : Proposition Atom → Proposition Atom
 ```
 
-`Cslib.Logic.CLL.Proposition.top_eq_zero_dual` (theorem, [line 143](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L143))
+`Cslib.Logic.CLL.Proposition.top_eq_zero_dual` (theorem, [line 140](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L140))
 
 ```lean
 theorem Proposition.top_eq_zero_dual : ⊤ = (0⫠ : Proposition Atom)
 ```
 
-`Cslib.Logic.CLL.Proposition.dual_sizeOf` (theorem, [line 147](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L147))
+`Cslib.Logic.CLL.Proposition.dual_sizeOf` (theorem, [line 144](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L144))
 
 > Duality preserves size.
 
@@ -134,7 +134,7 @@ theorem Proposition.top_eq_zero_dual : ⊤ = (0⫠ : Proposition Atom)
 theorem Proposition.dual_sizeOf (a : Proposition Atom) : sizeOf a⫠ = sizeOf a
 ```
 
-`Cslib.Logic.CLL.Proposition.dual_neq` (theorem, [line 152](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L152))
+`Cslib.Logic.CLL.Proposition.dual_neq` (theorem, [line 149](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L149))
 
 > No proposition is equal to its dual.
 
@@ -142,7 +142,7 @@ theorem Proposition.dual_sizeOf (a : Proposition Atom) : sizeOf a⫠ = sizeOf a
 theorem Proposition.dual_neq (a : Proposition Atom) : a ≠ a⫠
 ```
 
-`Cslib.Logic.CLL.Proposition.dual_involution` (theorem, [line 157](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L157))
+`Cslib.Logic.CLL.Proposition.dual_involution` (theorem, [line 154](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L154))
 
 > Duality is an involution.
 
@@ -150,7 +150,7 @@ theorem Proposition.dual_neq (a : Proposition Atom) : a ≠ a⫠
 theorem Proposition.dual_involution (a : Proposition Atom) : a⫠⫠ = a
 ```
 
-`Cslib.Logic.CLL.Proposition.dual_inj` (theorem, [line 162](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L162))
+`Cslib.Logic.CLL.Proposition.dual_inj` (theorem, [line 159](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L159))
 
 > Two propositions are equal iff their respective duals are equal.
 
@@ -158,7 +158,7 @@ theorem Proposition.dual_involution (a : Proposition Atom) : a⫠⫠ = a
 theorem Proposition.dual_inj (a b : Proposition Atom) : a⫠ = b⫠ ↔ a = b
 ```
 
-`Cslib.Logic.CLL.Proposition.linImpl` (definition, [line 167](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L167))
+`Cslib.Logic.CLL.Proposition.linImpl` (definition, [line 164](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L164))
 
 > Linear implication.
 
@@ -166,7 +166,7 @@ theorem Proposition.dual_inj (a b : Proposition Atom) : a⫠ = b⫠ ↔ a = b
 def Proposition.linImpl (a b : Proposition Atom) : Proposition Atom
 ```
 
-`Cslib.Logic.CLL.Sequent` (abbreviation, [line 172](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L172))
+`Cslib.Logic.CLL.Sequent` (abbreviation, [line 169](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L169))
 
 > A sequent in CLL is a multiset of propositions.
 
@@ -174,7 +174,7 @@ def Proposition.linImpl (a b : Proposition Atom) : Proposition Atom
 abbrev Sequent Atom
 ```
 
-`Cslib.Logic.CLL.Sequent.allQuest` (definition, [line 175](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L175))
+`Cslib.Logic.CLL.Sequent.allQuest` (definition, [line 172](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L172))
 
 > Checks that all propositions in a sequent `Γ` are question marks.
 
@@ -182,7 +182,7 @@ abbrev Sequent Atom
 def Sequent.allQuest (Γ : Sequent Atom)
 ```
 
-`Cslib.Logic.CLL.Sequent.Context` (definition, [line 180](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L180))
+`Cslib.Logic.CLL.Sequent.Context` (definition, [line 177](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L177))
 
 > Judgemental contexts for CLL.
 
@@ -190,7 +190,7 @@ def Sequent.allQuest (Γ : Sequent Atom)
 def Sequent.Context Atom
 ```
 
-`Cslib.Logic.CLL.Sequent.Context.fill` (definition, [line 183](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L183))
+`Cslib.Logic.CLL.Sequent.Context.fill` (definition, [line 180](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L180))
 
 > Filling a judgemental context returns a sequent.
 
@@ -198,7 +198,7 @@ def Sequent.Context Atom
 def Sequent.Context.fill (Γc : Sequent.Context Atom) (a : Proposition Atom)
 ```
 
-`Cslib.Logic.CLL.Proof` (inductive type, [line 189](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L189))
+`Cslib.Logic.CLL.Proof` (inductive type, [line 186](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L186))
 
 > A proof in the sequent calculus for classical linear logic.
 
@@ -220,7 +220,7 @@ inductive Proof : Sequent Atom → Type u where
   | bang {Γ : Sequent Atom} {a} : Γ.allQuest → Proof (a ::ₘ Γ) → Proof ((!a) ::ₘ Γ)
 ```
 
-`Cslib.Logic.CLL.Proof.rwConclusion` (definition, [line 212](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L212))
+`Cslib.Logic.CLL.Proof.rwConclusion` (definition, [line 209](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L209))
 
 > Convenience definition for rewriting conclusions in proofs.
 
@@ -228,7 +228,7 @@ inductive Proof : Sequent Atom → Type u where
 def Proof.rwConclusion {Γ Δ : Sequent Atom} (h : Γ = Δ) (p : ⇓Γ)
 ```
 
-`Cslib.Logic.CLL.Proof.ax'` (definition, [line 216](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L216))
+`Cslib.Logic.CLL.Proof.ax'` (definition, [line 213](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L213))
 
 > The axiom, but where the order of propositions is reversed.
 
@@ -236,7 +236,7 @@ def Proof.rwConclusion {Γ Δ : Sequent Atom} (h : Γ = Δ) (p : ⇓Γ)
 def Proof.ax' {a : Proposition Atom} : ⇓({a⫠, a} : Sequent Atom)
 ```
 
-`Cslib.Logic.CLL.Proof.cut'` (definition, [line 221](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L221))
+`Cslib.Logic.CLL.Proof.cut'` (definition, [line 218](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L218))
 
 > Cut, but where the premises are reversed.
 
@@ -244,7 +244,7 @@ def Proof.ax' {a : Proposition Atom} : ⇓({a⫠, a} : Sequent Atom)
 def Proof.cut' (p : ⇓(a⫠ ::ₘ Γ)) (q : ⇓(a ::ₘ Δ)) : ⇓(Γ + Δ)
 ```
 
-`Cslib.Logic.CLL.Proof.parrInversion` (definition, [line 226](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L226))
+`Cslib.Logic.CLL.Proof.parrInversion` (definition, [line 223](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L223))
 
 > Inversion of the ⅋ rule.
 
@@ -252,7 +252,7 @@ def Proof.cut' (p : ⇓(a⫠ ::ₘ Γ)) (q : ⇓(a ::ₘ Δ)) : ⇓(Γ + Δ)
 def Proof.parrInversion {Γ : Sequent Atom} (h : ⇓((a ⅋ b) ::ₘ Γ)) : ⇓(a ::ₘ b ::ₘ Γ)
 ```
 
-`Cslib.Logic.CLL.Proof.botInversion` (definition, [line 231](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L231))
+`Cslib.Logic.CLL.Proof.botInversion` (definition, [line 228](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L228))
 
 > Inversion of the ⊥ rule.
 
@@ -260,7 +260,7 @@ def Proof.parrInversion {Γ : Sequent Atom} (h : ⇓((a ⅋ b) ::ₘ Γ)) : ⇓(
 def Proof.botInversion {Γ : Sequent Atom} (h : ⇓(⊥ ::ₘ Γ)) : ⇓Γ
 ```
 
-`Cslib.Logic.CLL.Proof.withInversion₁` (definition, [line 236](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L236))
+`Cslib.Logic.CLL.Proof.withInversion₁` (definition, [line 233](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L233))
 
 > Inversion of the & rule, first component.
 
@@ -268,7 +268,7 @@ def Proof.botInversion {Γ : Sequent Atom} (h : ⇓(⊥ ::ₘ Γ)) : ⇓Γ
 def Proof.withInversion₁ {Γ : Sequent Atom} (h : ⇓((a & b) ::ₘ Γ)) : ⇓(a ::ₘ Γ)
 ```
 
-`Cslib.Logic.CLL.Proof.withInversion₂` (definition, [line 240](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L240))
+`Cslib.Logic.CLL.Proof.withInversion₂` (definition, [line 237](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L237))
 
 > Inversion of the & rule, second component.
 
@@ -278,7 +278,7 @@ def Proof.withInversion₂ {Γ : Sequent Atom} (h : ⇓((a & b) ::ₘ Γ)) : ⇓
 
 > ## Logical equivalences
 
-`Cslib.Logic.CLL.Proposition.equiv` (definition, [line 249](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L249))
+`Cslib.Logic.CLL.Proposition.equiv` (definition, [line 246](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L246))
 
 > Two propositions are equivalent if one implies the other and vice versa.
 > Proof-relevant version.
@@ -287,7 +287,7 @@ def Proof.withInversion₂ {Γ : Sequent Atom} (h : ⇓((a & b) ::ₘ Γ)) : ⇓
 def Proposition.equiv (a b : Proposition Atom)
 ```
 
-`Cslib.Logic.CLL.Proposition.Equiv` (definition, [line 257](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L257))
+`Cslib.Logic.CLL.Proposition.Equiv` (definition, [line 254](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L254))
 
 > Propositional equivalence, proof-irrelevant version (`Prop`).
 
@@ -295,13 +295,13 @@ def Proposition.equiv (a b : Proposition Atom)
 def Proposition.Equiv (a b : Proposition Atom)
 ```
 
-`Cslib.Logic.CLL.Proposition.prop_equiv_def` (theorem, [line 263](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L263))
+`Cslib.Logic.CLL.Proposition.prop_equiv_def` (theorem, [line 260](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L260))
 
 ```lean
 theorem Proposition.prop_equiv_def {a b : Proposition Atom} : Proposition.Equiv a b ↔ a ≡ b
 ```
 
-`Cslib.Logic.CLL.Proposition.equiv.toProp` (theorem, [line 268](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L268))
+`Cslib.Logic.CLL.Proposition.equiv.toProp` (theorem, [line 265](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L265))
 
 > Conversion from proof-relevant to proof-irrelevant versions of propositional
 > equivalence.
@@ -310,7 +310,7 @@ theorem Proposition.prop_equiv_def {a b : Proposition Atom} : Proposition.Equiv 
 theorem Proposition.equiv.toProp (h : a ≡⇓ b) : a ≡ b
 ```
 
-`Cslib.Logic.CLL.chooseEquiv` (definition, [line 274](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L274))
+`Cslib.Logic.CLL.chooseEquiv` (definition, [line 271](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L271))
 
 > Transforms a proof-irrelevant equivalence into a proof-relevant one (this is not computable).
 
@@ -318,7 +318,7 @@ theorem Proposition.equiv.toProp (h : a ≡⇓ b) : a ≡ b
 noncomputable def chooseEquiv (h : a ≡ b) : a ≡⇓ b
 ```
 
-`Cslib.Logic.CLL.Proposition.equiv.refl` (definition, [line 282](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L282))
+`Cslib.Logic.CLL.Proposition.equiv.refl` (definition, [line 279](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L279))
 
 > Proof-relevant equivalence is reflexive.
 
@@ -326,7 +326,7 @@ noncomputable def chooseEquiv (h : a ≡ b) : a ≡⇓ b
 def equiv.refl (a : Proposition Atom) : a ≡⇓ a
 ```
 
-`Cslib.Logic.CLL.Proposition.equiv.symm` (definition, [line 286](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L286))
+`Cslib.Logic.CLL.Proposition.equiv.symm` (definition, [line 283](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L283))
 
 > Proof-relevant equivalence is symmetric.
 
@@ -334,7 +334,7 @@ def equiv.refl (a : Proposition Atom) : a ≡⇓ a
 def equiv.symm (a : Proposition Atom) (h : a ≡⇓ b) : b ≡⇓ a
 ```
 
-`Cslib.Logic.CLL.Proposition.equiv.trans` (definition, [line 289](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L289))
+`Cslib.Logic.CLL.Proposition.equiv.trans` (definition, [line 286](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L286))
 
 > Proof-relevant equivalence is transitive.
 
@@ -342,7 +342,7 @@ def equiv.symm (a : Proposition Atom) (h : a ≡⇓ b) : b ≡⇓ a
 def equiv.trans {a b c : Proposition Atom} (hab : a ≡⇓ b) (hbc : b ≡⇓ c) : a ≡⇓ c
 ```
 
-`Cslib.Logic.CLL.Proposition.Equiv.refl` (theorem, [line 295](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L295))
+`Cslib.Logic.CLL.Proposition.Equiv.refl` (theorem, [line 292](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L292))
 
 > Proof-irrelevant equivalence is reflexive.
 
@@ -350,7 +350,7 @@ def equiv.trans {a b c : Proposition Atom} (hab : a ≡⇓ b) (hbc : b ≡⇓ c)
 theorem Equiv.refl (a : Proposition Atom) : a ≡ a
 ```
 
-`Cslib.Logic.CLL.Proposition.Equiv.symm` (theorem, [line 299](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L299))
+`Cslib.Logic.CLL.Proposition.Equiv.symm` (theorem, [line 296](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L296))
 
 > Proof-irrelevant equivalence is symmetric.
 
@@ -358,7 +358,7 @@ theorem Equiv.refl (a : Proposition Atom) : a ≡ a
 theorem Equiv.symm {a b : Proposition Atom} (h : a ≡ b) : b ≡ a
 ```
 
-`Cslib.Logic.CLL.Proposition.Equiv.trans` (theorem, [line 302](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L302))
+`Cslib.Logic.CLL.Proposition.Equiv.trans` (theorem, [line 299](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L299))
 
 > Proof-irrelevant equivalence is transitive.
 
@@ -366,7 +366,7 @@ theorem Equiv.symm {a b : Proposition Atom} (h : a ≡ b) : b ≡ a
 theorem Equiv.trans {a b c : Proposition Atom} (hab : a ≡ b) (hbc : b ≡ c) : a ≡ c
 ```
 
-`Cslib.Logic.CLL.Proposition.Equiv.dual` (theorem, [line 308](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L308))
+`Cslib.Logic.CLL.Proposition.Equiv.dual` (theorem, [line 305](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L305))
 
 > Logical equivalence is preserved by duality.
 
@@ -374,7 +374,7 @@ theorem Equiv.trans {a b c : Proposition Atom} (hab : a ≡ b) (hbc : b ≡ c) :
 theorem Equiv.dual {a b : Proposition Atom} (h : a ≡ b) : a⫠ ≡ b⫠
 ```
 
-`Cslib.Logic.CLL.Proposition.propositionSetoid` (definition, [line 314](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L314))
+`Cslib.Logic.CLL.Proposition.propositionSetoid` (definition, [line 311](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L311))
 
 > The canonical equivalence relation for propositions.
 
@@ -382,7 +382,7 @@ theorem Equiv.dual {a b : Proposition Atom} (h : a ≡ b) : a⫠ ≡ b⫠
 def propositionSetoid : Setoid (Proposition Atom)
 ```
 
-`Cslib.Logic.CLL.Proposition.bangTopEqvOne` (definition, [line 324](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L324))
+`Cslib.Logic.CLL.Proposition.bangTopEqvOne` (definition, [line 321](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L321))
 
 > !⊤ ≡⇓ 1
 
@@ -390,7 +390,7 @@ def propositionSetoid : Setoid (Proposition Atom)
 def bangTopEqvOne : (!⊤ : Proposition Atom) ≡⇓ 1
 ```
 
-`Cslib.Logic.CLL.Proposition.questZeroEqvBot` (definition, [line 329](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L329))
+`Cslib.Logic.CLL.Proposition.questZeroEqvBot` (definition, [line 326](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L326))
 
 > ʔ0 ≡⇓ ⊥
 
@@ -398,7 +398,7 @@ def bangTopEqvOne : (!⊤ : Proposition Atom) ≡⇓ 1
 def questZeroEqvBot : (ʔ0 : Proposition Atom) ≡⇓ ⊥
 ```
 
-`Cslib.Logic.CLL.Proposition.tensorZeroEqvZero` (definition, [line 335](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L335))
+`Cslib.Logic.CLL.Proposition.tensorZeroEqvZero` (definition, [line 332](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L332))
 
 > a ⊗ 0 ≡⇓ 0
 
@@ -406,7 +406,7 @@ def questZeroEqvBot : (ʔ0 : Proposition Atom) ≡⇓ ⊥
 def tensorZeroEqvZero (a : Proposition Atom) : a ⊗ 0 ≡⇓ 0
 ```
 
-`Cslib.Logic.CLL.Proposition.parrTopEqvTop` (definition, [line 340](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L340))
+`Cslib.Logic.CLL.Proposition.parrTopEqvTop` (definition, [line 337](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L337))
 
 > a ⅋ ⊤ ≡⇓ ⊤
 
@@ -414,7 +414,7 @@ def tensorZeroEqvZero (a : Proposition Atom) : a ⊗ 0 ≡⇓ 0
 def parrTopEqvTop (a : Proposition Atom) : a ⅋ ⊤ ≡⇓ ⊤
 ```
 
-`Cslib.Logic.CLL.Proposition.tensorDistribOplus` (definition, [line 353](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L353))
+`Cslib.Logic.CLL.Proposition.tensorDistribOplus` (definition, [line 350](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L350))
 
 > ⊗ distributes over ⊕.
 
@@ -422,7 +422,7 @@ def parrTopEqvTop (a : Proposition Atom) : a ⅋ ⊤ ≡⇓ ⊤
 def tensorDistribOplus (a b c : Proposition Atom) : a ⊗ (b ⊕ c) ≡⇓ (a ⊗ b) ⊕ (a ⊗ c)
 ```
 
-`Cslib.Logic.CLL.Proposition.substEqvHead` (definition, [line 372](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L372))
+`Cslib.Logic.CLL.Proposition.substEqvHead` (definition, [line 369](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L369))
 
 > The proposition at the head of a proof can be substituted by an equivalent
 > proposition.
@@ -431,13 +431,13 @@ def tensorDistribOplus (a b c : Proposition Atom) : a ⊗ (b ⊕ c) ≡⇓ (a �
 def substEqvHead {Γ : Sequent Atom} (heqv : a ≡⇓ b) (p : ⇓(a ::ₘ Γ)) : ⇓(b ::ₘ Γ)
 ```
 
-`Cslib.Logic.CLL.Proposition.add_middle_eq_cons` (theorem, [line 375](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L375))
+`Cslib.Logic.CLL.Proposition.add_middle_eq_cons` (theorem, [line 372](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L372))
 
 ```lean
 theorem add_middle_eq_cons {a : Proposition Atom} : Γ + {a} + Δ = a ::ₘ (Γ + Δ)
 ```
 
-`Cslib.Logic.CLL.Proposition.substEqv` (definition, [line 382](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L382))
+`Cslib.Logic.CLL.Proposition.substEqv` (definition, [line 379](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L379))
 
 > Any proposition in a proof (regardless of its position) can be substituted by
 > an equivalent proposition.
@@ -446,7 +446,7 @@ theorem add_middle_eq_cons {a : Proposition Atom} : Γ + {a} + Δ = a ::ₘ (Γ 
 def substEqv {Γ Δ : Sequent Atom} (heqv : a ≡⇓ b) (p : ⇓(Γ + {a} + Δ)) : ⇓(Γ + {b} + Δ)
 ```
 
-`Cslib.Logic.CLL.Proposition.tensorSymm` (definition, [line 559](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L559))
+`Cslib.Logic.CLL.Proposition.tensorSymm` (definition, [line 556](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L556))
 
 > Tensor is commutative.
 
@@ -454,7 +454,7 @@ def substEqv {Γ Δ : Sequent Atom} (heqv : a ≡⇓ b) (p : ⇓(Γ + {a} + Δ))
 def tensorSymm {a b : Proposition Atom} : a ⊗ b ≡⇓ b ⊗ a
 ```
 
-`Cslib.Logic.CLL.Proposition.tensorAssoc` (definition, [line 567](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L567))
+`Cslib.Logic.CLL.Proposition.tensorAssoc` (definition, [line 564](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L564))
 
 > ⊗ is associative.
 
@@ -462,7 +462,7 @@ def tensorSymm {a b : Proposition Atom} : a ⊗ b ≡⇓ b ⊗ a
 def tensorAssoc {a b c : Proposition Atom} : a ⊗ (b ⊗ c) ≡⇓ (a ⊗ b) ⊗ c
 ```
 
-`Cslib.Logic.CLL.Proposition.oplusIdem` (definition, [line 583](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L583))
+`Cslib.Logic.CLL.Proposition.oplusIdem` (definition, [line 580](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L580))
 
 > ⊕ is idempotent.
 
@@ -470,7 +470,7 @@ def tensorAssoc {a b c : Proposition Atom} : a ⊗ (b ⊗ c) ≡⇓ (a ⊗ b) �
 def oplusIdem {a : Proposition Atom} : a ⊕ a ≡⇓ a
 ```
 
-`Cslib.Logic.CLL.Proposition.withIdem` (definition, [line 589](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L589))
+`Cslib.Logic.CLL.Proposition.withIdem` (definition, [line 586](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L586))
 
 > & is idempotent.
 
@@ -478,7 +478,7 @@ def oplusIdem {a : Proposition Atom} : a ⊕ a ≡⇓ a
 def withIdem {a : Proposition Atom} : a & a ≡⇓ a
 ```
 
-`Cslib.Logic.CLL.Proof.cutFree` (definition, [line 598](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean#L598))
+`Cslib.Logic.CLL.Proof.cutFree` (definition, [line 595](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean#L595))
 
 > A proof is cut-free if it does not contain any applications of rule cut.
 
@@ -492,5 +492,5 @@ def Proof.cutFree {Γ : Sequent Atom} : ⇓Γ → Bool
 
 ## Sources
 
-- [Cslib/Logics/LinearLogic/CLL/Basic.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/LinearLogic/CLL/Basic.lean)
+- [Cslib/Logics/LinearLogic/CLL/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/LinearLogic/CLL/Basic.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Logics.LinearLogic.CLL.Basic.json)

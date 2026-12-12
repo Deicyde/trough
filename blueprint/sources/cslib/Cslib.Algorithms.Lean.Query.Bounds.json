@@ -2,14 +2,14 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Algorithms.Lean.Query.Bounds",
  "file": "Cslib/Algorithms/Lean/Query/Bounds.lean",
  "public": [
-  {"name": "Cslib.Query.UpperBound", "kind": "def", "line": 26},
-  {"name": "Cslib.Query.LowerBound", "kind": "def", "line": 33},
-  {"name": "Cslib.Query.UpperBound.of_pointwise", "kind": "theorem", "line": 40},
-  {"name": "Cslib.Query.LowerBound.le_upperBound", "kind": "theorem", "line": 49}
+  {"name": "Cslib.Query.UpperBound", "kind": "def", "line": 25},
+  {"name": "Cslib.Query.LowerBound", "kind": "def", "line": 32},
+  {"name": "Cslib.Query.UpperBound.of_pointwise", "kind": "theorem", "line": 39},
+  {"name": "Cslib.Query.LowerBound.le_upperBound", "kind": "theorem", "line": 48}
  ],
  "private": [],
  "missing": [],

@@ -2,12 +2,12 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.FullBetaEtaConfluence",
  "file": "Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean",
  "public": [
-  {"name": "Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.stronglyCommute_eta_beta", "kind": "lemma", "line": 38},
-  {"name": "Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.confluent_beta_eta", "kind": "theorem", "line": 96}
+  {"name": "Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.stronglyCommute_eta_beta", "kind": "lemma", "line": 41},
+  {"name": "Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.confluent_beta_eta", "kind": "theorem", "line": 99}
  ],
  "private": [],
  "missing": [],

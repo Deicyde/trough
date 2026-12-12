@@ -1,6 +1,6 @@
 # Circuit
 
-23 modules under `Cslib/Computability/Circuit/`, with 387 public declarations.
+24 modules under `Cslib/Computability/Circuit/`, with 391 public declarations.
 
 - [Circuits](basic.md)
 - [Boolean](boolean/README.md)
@@ -10,6 +10,7 @@
 - [Circuit depth bounds](depth.md)
 - [Finite circuit syntax](finite.md)
 - [Circuits over the full basis](full.md)
+- [Full](full-2/README.md)
 - [Homomorphisms of interpretations](homomorphism.md)
 - [Semantic circuit normalization](normalization.md)
 - [Straight-line programs](program.md)

@@ -7,19 +7,19 @@ proof: formalized
 
 # Regular Expressions (additional definitions and theorems)
 
-`Cslib.Computability.Languages.RegularExpressions`, in [Cslib/Computability/Languages/RegularExpressions.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Languages/RegularExpressions.lean), by Chi-Yun Hsu.
+`Cslib.Computability.Languages.RegularExpressions`, in [Cslib/Computability/Languages/RegularExpressions.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularExpressions.lean), by Chi-Yun Hsu.
 
 > This file contains additional definitions and theorems about `RegularExpression`
 > as defined and developed in `Mathlib.Computability.RegularExpressions`.
 
-`RegularExpression.mem_sum_matches'` (theorem, [line 29](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Languages/RegularExpressions.lean#L29))
+`RegularExpression.mem_sum_matches'` (theorem, [line 30](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularExpressions.lean#L30))
 
 ```lean
 theorem mem_sum_matches' (rs : List (RegularExpression α)) (x : List α) :
     x ∈ rs.sum.matches' ↔ ∃ r ∈ rs, x ∈ r.matches'
 ```
 
-`RegularExpression.iSup_matches'` (theorem, [line 36](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Languages/RegularExpressions.lean#L36))
+`RegularExpression.iSup_matches'` (theorem, [line 37](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularExpressions.lean#L37))
 
 ```lean
 theorem iSup_matches' {I : Type*} [Finite I] {s : Set I} {l : I → Language α}
@@ -33,5 +33,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Computability/Languages/RegularExpressions.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Languages/RegularExpressions.lean)
+- [Cslib/Computability/Languages/RegularExpressions.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularExpressions.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.Languages.RegularExpressions.json)

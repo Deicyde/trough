@@ -7,9 +7,9 @@ proof: formalized
 
 # DecidableEqZero
 
-`Cslib.Foundations.Data.DecidableEqZero`, in [Cslib/Foundations/Data/DecidableEqZero.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/DecidableEqZero.lean), by Fabrizio Montesi.
+`Cslib.Foundations.Data.DecidableEqZero`, in [Cslib/Foundations/Data/DecidableEqZero.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/DecidableEqZero.lean), by Fabrizio Montesi.
 
-`Cslib.DecidableEqZero` (abbreviation, [line 18](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/DecidableEqZero.lean#L18))
+`Cslib.DecidableEqZero` (abbreviation, [line 18](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/DecidableEqZero.lean#L18))
 
 > Equality to `Zero` is decidable for all elements of a type (`α`).
 
@@ -23,5 +23,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Data/DecidableEqZero.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/Data/DecidableEqZero.lean)
+- [Cslib/Foundations/Data/DecidableEqZero.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/DecidableEqZero.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Data.DecidableEqZero.json)

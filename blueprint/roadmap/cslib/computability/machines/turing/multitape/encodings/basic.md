@@ -7,7 +7,7 @@ proof: formalized
 
 # Machines on encoded values
 
-`Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic`, in [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean), by Christian Reitwiessner.
+`Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic`, in [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean), by Christian Reitwiessner.
 
 > Machines see only code words, and the machines for the default encodings of `Cslib.Encoding`
 > usually do not depend on the encodings of the components of a value. The complexity of a function
@@ -21,7 +21,7 @@ proof: formalized
 > * `Turing.MultiTapeTM.ComputableInTimeAndSpace.of_realizes`: a function realized by a computable
 >   function on Boolean words is computable within the same bounds.
 
-`Turing.MultiTapeTM.ComputesFunInTimeAndSpace.of_realizes` (theorem, [line 40](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L40))
+`Turing.MultiTapeTM.ComputesFunInTimeAndSpace.of_realizes` (theorem, [line 40](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L40))
 
 > A machine that computes a function `g` on Boolean words computes every function on encoded
 > values that `g` realizes, within the bounds of `g` taken at the code word of the input.
@@ -33,7 +33,7 @@ theorem ComputesFunInTimeAndSpace.of_realizes {k : ℕ} {State : Type*}
     tm.ComputesFunInTimeAndSpace encIn encOut f (fun a => t (encIn a)) (fun a => s (encIn a))
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.of_realizes` (theorem, [line 48](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L48))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.of_realizes` (theorem, [line 48](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L48))
 
 > A function on encoded values that is realized by a computable function `g` on Boolean words is
 > computable within the bounds of `g`, taken at the code word of the input.
@@ -51,5 +51,5 @@ theorem ComputableInTimeAndSpace.of_realizes (hg : ComputableInTimeAndSpace g en
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic.json)

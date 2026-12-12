@@ -7,7 +7,7 @@ proof: formalized
 
 # Modal Logic for scalar multiplication (SMul)
 
-`Cslib.Logics.Modal.Unimodal.Lean.SMul`, in [Cslib/Logics/Modal/Unimodal/Lean/SMul.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean), by Fabrizio Montesi.
+`Cslib.Logics.Modal.Unimodal.Lean.SMul`, in [Cslib/Logics/Modal/Unimodal/Lean/SMul.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean), by Fabrizio Montesi.
 
 > Any scalar multiplication operation `•` induces an accessibility relation where two elements are
 > related if the latter is the result of applying a scalar multiplication to the former.
@@ -16,7 +16,7 @@ proof: formalized
 > on a commutative semigroup yields a relation with the `Diamond` property. This bridge allows for
 > studying properties of the operation using modal logic.
 
-`Relation.ofSMul` (definition, [line 28](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L28))
+`Relation.ofSMul` (definition, [line 29](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L29))
 
 > The accessibility relation induced by a scalar multiplication operation: `x` is related to `y`
 > when there exists `m` such that `m • x = y`.
@@ -25,7 +25,7 @@ proof: formalized
 def ofSMul (M α : Type*) [SMul M α] (x y : α) : Prop
 ```
 
-`Relation.ofSMul_diamond` (theorem, [line 61](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L61))
+`Relation.ofSMul_diamond` (theorem, [line 62](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L62))
 
 > The relation induced by an action commuting with itself has the diamond property.
 
@@ -33,7 +33,7 @@ def ofSMul (M α : Type*) [SMul M α] (x y : α) : Prop
 theorem ofSMul_diamond [SMul M α] [SMulCommClass M M α] : Diamond (ofSMul M α)
 ```
 
-`Relation.ofSMul_preserves_iff` (theorem, [line 67](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L67))
+`Relation.ofSMul_preserves_iff` (theorem, [line 68](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L68))
 
 > Preservation by an action-induced relation is exactly closure under the action.
 
@@ -42,7 +42,7 @@ theorem ofSMul_preserves_iff [SMul M α] {P : α → Prop} :
     Preserves (ofSMul M α) P ↔ ∀ m : M, ∀ x, P x → P (m • x)
 ```
 
-`Relation.ofSMul_preserves_mem` (theorem, [line 80](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L80))
+`Relation.ofSMul_preserves_mem` (theorem, [line 81](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L81))
 
 > Membership in a type closed under a scalar action is preserved by the relation induced by the
 > action.
@@ -52,14 +52,14 @@ theorem ofSMul_preserves_mem [SMul M α] [SetLike S α] [SMulMemClass S M α]
     (s : S) : Preserves (ofSMul M α) (· ∈ s)
 ```
 
-`Relation.ofSMul_mem_of_mem` (theorem, [line 86](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L86))
+`Relation.ofSMul_mem_of_mem` (theorem, [line 87](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L87))
 
 ```lean
 theorem ofSMul_mem_of_mem [SMul M α] [SetLike S α] [SMulMemClass S M α]
     {p : S} {a b : α} (hab : Relation.ofSMul M α a b) (ha : a ∈ p) : b ∈ p
 ```
 
-`Cslib.Logic.Modal.Proposition.ofSMul_diamond_denotation` (theorem, [line 99](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L99))
+`Cslib.Logic.Modal.Proposition.ofSMul_diamond_denotation` (theorem, [line 100](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L100))
 
 > Characterisation of the denotation of a `◇p` under `ofSMul`.
 
@@ -70,7 +70,7 @@ theorem ofSMul_diamond_denotation [SMul M α] [Membership α β] (p : β) :
       {x | ∃ m : M, m • x ∈ p}
 ```
 
-`Cslib.Logic.Modal.Proposition.ofSMul_diamond_and_equiv` (theorem, [line 113](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L113))
+`Cslib.Logic.Modal.Proposition.ofSMul_diamond_and_equiv` (theorem, [line 114](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean#L114))
 
 > For `SetLike` objects closed under a commutative semigroup action, simultaneous reachability is
 > equivalent to separate reachability.
@@ -88,11 +88,7 @@ theorem ofSMul_diamond_and_equiv [CommSemigroup M] [SemigroupAction M α] [SetLi
 - [Modal Logic for Lean](../../lean/basic.md)
 - [Basic Modal Logic](../basic.md)
 
-## Proof depends on
-
-- [Relations: preservation of properties](../../../../foundations/relation/preserves.md)
-
 ## Sources
 
-- [Cslib/Logics/Modal/Unimodal/Lean/SMul.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean)
+- [Cslib/Logics/Modal/Unimodal/Lean/SMul.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Modal/Unimodal/Lean/SMul.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Logics.Modal.Unimodal.Lean.SMul.json)

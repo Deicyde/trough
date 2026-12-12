@@ -2,15 +2,15 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Computability.Automata.EpsilonNA.Basic",
  "file": "Cslib/Computability/Automata/EpsilonNA/Basic.lean",
  "public": [
-  {"name": "Cslib.Automata.εNA", "kind": "structure", "line": 25},
-  {"name": "Cslib.Automata.εNA.εClosure", "kind": "abbrev", "line": 37},
-  {"name": "Cslib.Automata.εNA.filter_ne_τ_eq_map_some", "kind": "theorem", "line": 41},
-  {"name": "Cslib.Automata.εNA.FinAcc", "kind": "structure", "line": 48},
-  {"name": "Cslib.Automata.εNA.FinAcc.mem_language_iff", "kind": "theorem", "line": 63}
+  {"name": "Cslib.Automata.εNA", "kind": "structure", "line": 24},
+  {"name": "Cslib.Automata.εNA.εClosure", "kind": "abbrev", "line": 36},
+  {"name": "Cslib.Automata.εNA.filter_ne_τ_eq_map_some", "kind": "theorem", "line": 40},
+  {"name": "Cslib.Automata.εNA.FinAcc", "kind": "structure", "line": 47},
+  {"name": "Cslib.Automata.εNA.FinAcc.mem_language_iff", "kind": "theorem", "line": 62}
  ],
  "private": [],
  "missing": [],

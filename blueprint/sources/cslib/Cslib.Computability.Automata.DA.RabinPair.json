@@ -1,0 +1,21 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
+ "module": "Cslib.Computability.Automata.DA.RabinPair",
+ "file": "Cslib/Computability/Automata/DA/RabinPair.lean",
+ "public": [
+  {"name": "Cslib.Automata.DA.RabinPair", "kind": "structure", "line": 27},
+  {"name": "Cslib.Automata.DA.RabinPair.toBuchiNA", "kind": "def", "line": 46},
+  {"name": "Cslib.Automata.DA.RabinPair.toBuchiNA_run_fst", "kind": "lemma", "line": 52},
+  {"name": "Cslib.Automata.DA.RabinPair.toBuchiNA_fst_notMem_pair_snd", "kind": "lemma", "line": 59},
+  {"name": "Cslib.Automata.DA.RabinPair.toBuchiNA.to_rabinPair_accepts", "kind": "theorem", "line": 66},
+  {"name": "Cslib.Automata.DA.RabinPair.toBuchiNA.of_rabinPair_accepts", "kind": "theorem", "line": 78},
+  {"name": "Cslib.Automata.DA.RabinPair.toBuchiNA_language_eq", "kind": "theorem", "line": 91},
+  {"name": "Cslib.Automata.DA.Rabin.rabin_language_eq_iSup_rabinPair", "kind": "theorem", "line": 103}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

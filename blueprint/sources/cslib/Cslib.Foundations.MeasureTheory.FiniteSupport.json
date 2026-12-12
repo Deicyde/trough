@@ -2,14 +2,14 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Foundations.MeasureTheory.FiniteSupport",
  "file": "Cslib/Foundations/MeasureTheory/FiniteSupport.lean",
  "public": [
-  {"name": "MeasureTheory.HasFiniteSupport", "kind": "class", "line": 49},
-  {"name": "MeasureTheory.HasFiniteSupport.exists_eq_sum_smul_dirac", "kind": "theorem", "line": 56},
-  {"name": "MeasureTheory.HasFiniteSupport.isFiniteMeasure", "kind": "instance", "line": 66},
-  {"name": "MeasureTheory.NullMeasurableSet.of_hasFiniteSupport", "kind": "theorem", "line": 75}
+  {"name": "MeasureTheory.HasFiniteSupport", "kind": "class", "line": 48},
+  {"name": "MeasureTheory.HasFiniteSupport.exists_eq_sum_smul_dirac", "kind": "theorem", "line": 55},
+  {"name": "MeasureTheory.HasFiniteSupport.isFiniteMeasure", "kind": "instance", "line": 65},
+  {"name": "MeasureTheory.NullMeasurableSet.of_hasFiniteSupport", "kind": "theorem", "line": 74}
  ],
  "private": [],
  "missing": [],

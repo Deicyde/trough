@@ -2,13 +2,13 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases",
  "file": "Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean",
  "public": [
-  {"name": "Cslib.Encoding.headCases", "kind": "def", "line": 41},
-  {"name": "Cslib.Encoding.length_headCases_le", "kind": "theorem", "line": 51},
-  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_headCases", "kind": "theorem", "line": 94}
+  {"name": "Cslib.Encoding.headCases", "kind": "def", "line": 40},
+  {"name": "Cslib.Encoding.length_headCases_le", "kind": "theorem", "line": 50},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_headCases", "kind": "theorem", "line": 93}
  ],
  "private": [],
  "missing": [],

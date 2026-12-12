@@ -1,6 +1,6 @@
 # Semantics
 
-25 modules under `Cslib/Foundations/Semantics/`, with 406 public declarations.
+26 modules under `Cslib/Foundations/Semantics/`, with 429 public declarations.
 
 - [FLTS](flts/README.md)
 - [Frame](frame/README.md)

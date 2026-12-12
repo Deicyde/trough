@@ -2,16 +2,16 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
  "module": "Cslib.Algorithms.Lean.Query.Arith.Lemmas",
  "file": "Cslib/Algorithms/Lean/Query/Arith/Lemmas.lean",
  "public": [
-  {"name": "Cslib.Query.complexMulNaive_eval_honest", "kind": "theorem", "line": 33},
-  {"name": "Cslib.Query.complexMulGauss_eval_honest", "kind": "theorem", "line": 37},
-  {"name": "Cslib.Query.complexMulNaive_cost", "kind": "theorem", "line": 44},
-  {"name": "Cslib.Query.complexMulGauss_cost", "kind": "theorem", "line": 51},
-  {"name": "Cslib.Query.gauss_le_naive", "kind": "theorem", "line": 60},
-  {"name": "Cslib.Query.gauss_le_naive_iff", "kind": "theorem", "line": 67}
+  {"name": "Cslib.Query.complexMulNaive_eval_honest", "kind": "theorem", "line": 34},
+  {"name": "Cslib.Query.complexMulGauss_eval_honest", "kind": "theorem", "line": 38},
+  {"name": "Cslib.Query.complexMulNaive_cost", "kind": "theorem", "line": 45},
+  {"name": "Cslib.Query.complexMulGauss_cost", "kind": "theorem", "line": 52},
+  {"name": "Cslib.Query.gauss_le_naive", "kind": "theorem", "line": 61},
+  {"name": "Cslib.Query.gauss_le_naive_iff", "kind": "theorem", "line": 68}
  ],
  "private": [],
  "missing": [],

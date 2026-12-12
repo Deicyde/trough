@@ -1,0 +1,20 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
+ "module": "Cslib.Computability.Automata.DA.Reachable",
+ "file": "Cslib/Computability/Automata/DA/Reachable.lean",
+ "public": [
+  {"name": "Cslib.Automata.DA.reachable", "kind": "def", "line": 29},
+  {"name": "Cslib.Automata.DA.run_reachable", "kind": "theorem", "line": 33},
+  {"name": "Cslib.Automata.DA.reachable_tr", "kind": "lemma", "line": 37},
+  {"name": "Cslib.Automata.DA.toReachableDA", "kind": "def", "line": 45},
+  {"name": "Cslib.Automata.DA.toReachableDA_run", "kind": "theorem", "line": 51},
+  {"name": "Cslib.Automata.DA.Rabin.toReachableDA", "kind": "def", "line": 63},
+  {"name": "Cslib.Automata.DA.Rabin.toReachableDA_language_eq", "kind": "theorem", "line": 69}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}
