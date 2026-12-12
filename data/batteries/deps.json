@@ -1,14 +1,14 @@
 {"stats":
- {"theorems_with_proof": 6234,
-  "theorems": 6234,
+ {"theorems_with_proof": 6264,
+  "theorems": 6264,
   "statement_edges": 71,
-  "requested": 3052,
+  "requested": 3070,
   "proof_edges": 35,
   "private": 67,
   "modules": 200,
   "missing": 1},
  "schema": "trough-library-deps/v1",
- "rev": "647da92a5d4481809bf0f1d3fbe6165a219efbe2",
+ "rev": "7ff8340f517efe4a0ffb8c43926d8e464bfe982b",
  "private":
  ["Batteries.BinaryHeap.InSubtree",
   "Batteries.BinaryHeap.InSubtree.le",

@@ -7,33 +7,33 @@ proof: formalized
 
 # Correctness of `Array.qsort`
 
-`Batteries.Data.Array.QSort`, in [Batteries/Data/Array/QSort.lean](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/Array/QSort.lean), by Mario Carneiro, François G. Dorais.
+`Batteries.Data.Array.QSort`, in [Batteries/Data/Array/QSort.lean](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/QSort.lean), by Mario Carneiro, François G. Dorais.
 
 > We prove that `Array.qsort lt lo hi` permutes its input, leaves the array unchanged outside the
 > range `lo..=hi`, and sorts that range whenever `lt` is asymmetric and `¬lt` is transitive.
 
-`Array.qsort_perm` (theorem, [line 208](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/Array/QSort.lean#L208))
+`Array.qsort_perm` (theorem, [line 208](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/QSort.lean#L208))
 
 ```lean
 public theorem qsort_perm {xs : Array α} {lt : α → α → Bool} {lo hi : Nat} :
     (xs.qsort lt lo hi).Perm xs
 ```
 
-`Array.size_qsort` (theorem, [line 215](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/Array/QSort.lean#L215))
+`Array.size_qsort` (theorem, [line 215](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/QSort.lean#L215))
 
 ```lean
 public theorem size_qsort {xs : Array α} {lt : α → α → Bool} {lo hi : Nat} :
     (xs.qsort lt lo hi).size = xs.size
 ```
 
-`Array.mem_qsort` (theorem, [line 219](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/Array/QSort.lean#L219))
+`Array.mem_qsort` (theorem, [line 219](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/QSort.lean#L219))
 
 ```lean
 public theorem mem_qsort {xs : Array α} {lt : α → α → Bool} {lo hi : Nat} {a : α} :
     a ∈ xs.qsort lt lo hi ↔ a ∈ xs
 ```
 
-`Array.getElem_qsort_of_lt_or_gt` (theorem, [line 224](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/Array/QSort.lean#L224))
+`Array.getElem_qsort_of_lt_or_gt` (theorem, [line 224](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/QSort.lean#L224))
 
 > `Array.qsort lt lo hi` does not change the array outside the range `lo..=hi`.
 
@@ -43,7 +43,7 @@ public theorem getElem_qsort_of_lt_or_gt {xs : Array α} {lt : α → α → Boo
     (xs.qsort lt lo hi)[k] = xs[k]'(by simpa using hk)
 ```
 
-`Array.qsort_sorted` (theorem, [line 244](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/Array/QSort.lean#L244))
+`Array.qsort_sorted` (theorem, [line 244](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/QSort.lean#L244))
 
 > `Array.qsort lt lo hi` sorts the range `lo..=hi` of the array, as long as `lt` is asymmetric
 > and its negation is transitive (`¬lt a b → ¬lt b c → ¬lt a c`).
@@ -56,7 +56,7 @@ public theorem qsort_sorted {xs : Array α} {lt : α → α → Bool} {lo hi : N
     ¬lt (xs.qsort lt lo hi)[j] (xs.qsort lt lo hi)[i]
 ```
 
-`Array.pairwise_qsort` (theorem, [line 260](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/Array/QSort.lean#L260))
+`Array.pairwise_qsort` (theorem, [line 260](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/QSort.lean#L260))
 
 > The result of `Array.qsort` is sorted, as long as `lt` is asymmetric and its negation is
 > transitive (`¬lt a b → ¬lt b c → ¬lt a c`).
@@ -73,5 +73,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Data/Array/QSort.lean at 647da92a](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/Array/QSort.lean)
+- [Batteries/Data/Array/QSort.lean at 7ff8340f](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/QSort.lean)
 - [Declaration ledger](../../../../../sources/batteries/Batteries.Data.Array.QSort.json)

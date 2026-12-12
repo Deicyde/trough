@@ -1,7 +1,7 @@
 {
  "repo": "leanprover-community/batteries",
- "rev": "647da92a5d4481809bf0f1d3fbe6165a219efbe2",
- "date": "2026-12-04T21:42:38Z",
+ "rev": "7ff8340f517efe4a0ffb8c43926d8e464bfe982b",
+ "date": "2026-12-12T15:27:44Z",
  "toolchain": "v4.37.0-rc2",
  "mathlib": "",
  "license": "Apache-2.0"

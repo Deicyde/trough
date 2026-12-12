@@ -7,9 +7,9 @@ proof: formalized
 
 # PrintPrefix
 
-`Batteries.Tactic.PrintPrefix`, in [Batteries/Tactic/PrintPrefix.lean](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Tactic/PrintPrefix.lean), by Shing Tak Lam, Daniel Selsam, Mario Carneiro.
+`Batteries.Tactic.PrintPrefix`, in [Batteries/Tactic/PrintPrefix.lean](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Tactic/PrintPrefix.lean), by Shing Tak Lam, Daniel Selsam, Mario Carneiro.
 
-`Batteries.Tactic.PrintPrefixConfig` (structure, [line 23](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Tactic/PrintPrefix.lean#L23))
+`Batteries.Tactic.PrintPrefixConfig` (structure, [line 23](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Tactic/PrintPrefix.lean#L23))
 
 > Options to control `#print prefix` command and `getMatchingConstants`.
 
@@ -39,5 +39,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Tactic/PrintPrefix.lean at 647da92a](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Tactic/PrintPrefix.lean)
+- [Batteries/Tactic/PrintPrefix.lean at 7ff8340f](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Tactic/PrintPrefix.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Tactic.PrintPrefix.json)

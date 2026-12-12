@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "Batteries",
  "repo": "leanprover-community/batteries",
- "rev": "647da92a5d4481809bf0f1d3fbe6165a219efbe2",
+ "rev": "7ff8340f517efe4a0ffb8c43926d8e464bfe982b",
  "module": "Batteries.Data.Except",
  "file": "Batteries/Data/Except.lean",
  "public": [

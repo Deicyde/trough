@@ -2,7 +2,7 @@
 
 11 modules under `Batteries/Data/List/`, with 583 public declarations.
 
-These modules declare nothing public by name, so they have no article: [`Batteries.Data.List.Init.Lemmas`](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/List/Init/Lemmas.lean), [`Batteries.Data.List.Matcher`](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/List/Matcher.lean) and [`Batteries.Data.List.Monadic`](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Data/List/Monadic.lean).
+These modules declare nothing public by name, so they have no article: [`Batteries.Data.List.Init.Lemmas`](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/List/Init/Lemmas.lean), [`Batteries.Data.List.Matcher`](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/List/Matcher.lean) and [`Batteries.Data.List.Monadic`](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/List/Monadic.lean).
 
 ## [ArrayMap to List Permutations](part-01/README.md)
 

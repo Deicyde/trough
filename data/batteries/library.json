@@ -1,6 +1,6 @@
 {
  "schema": "trough-batteries/v1",
- "rev": "647da92a5d4481809bf0f1d3fbe6165a219efbe2",
+ "rev": "7ff8340f517efe4a0ffb8c43926d8e464bfe982b",
  "readme": [
   "The \"batteries included\" extended library for Lean 4. This is a collection of data structures and tactics intended for use by both computer-science applications and mathematics applications of Lean 4."
  ],
@@ -2806,9 +2806,41 @@
      "sorry": false
     },
     {
+     "name": "Batteries.AssocList.All.iff_forall_mem",
+     "kind": "theorem",
+     "line": 132,
+     "doc": "",
+     "statement": "theorem All.iff_forall_mem {p : α → β → Prop} {l : AssocList α β} :\n    All p l ↔ ∀ a ∈ l.toList, p a.1 a.2",
+     "sorry": false
+    },
+    {
+     "name": "Batteries.AssocList.All.nil",
+     "kind": "theorem",
+     "line": 135,
+     "doc": "",
+     "statement": "theorem All.nil (p : α → β → Prop) : All p (nil : AssocList α β)",
+     "sorry": false
+    },
+    {
+     "name": "Batteries.AssocList.All.cons_iff",
+     "kind": "theorem",
+     "line": 137,
+     "doc": "",
+     "statement": "theorem All.cons_iff {p : α → β → Prop} :\n    All p (cons a b t) ↔ p a b ∧ All p t",
+     "sorry": false
+    },
+    {
+     "name": "Batteries.AssocList.all_eq_true",
+     "kind": "theorem",
+     "line": 141,
+     "doc": "",
+     "statement": "theorem all_eq_true {p : α → β → Bool} {l : AssocList α β} :\n    all p l = true ↔ All (fun a b => p a b) l",
+     "sorry": false
+    },
+    {
      "name": "Batteries.AssocList.contains",
      "kind": "def",
-     "line": 134,
+     "line": 147,
      "doc": "`O(n)`. Returns true if there is an element in the list whose key is equal to `a`.",
      "statement": "def contains [BEq α] (a : α) (l : AssocList α β) : Bool",
      "sorry": false
@@ -2816,7 +2848,7 @@
     {
      "name": "Batteries.AssocList.replace",
      "kind": "def",
-     "line": 140,
+     "line": 153,
      "doc": "`O(n)`. Replace the first entry in the list\nwith key equal to `a` to have key `a` and value `b`.",
      "statement": "def replace [BEq α] (a : α) (b : β) : AssocList α β → AssocList α β",
      "sorry": false
@@ -2824,7 +2856,7 @@
     {
      "name": "Batteries.AssocList.eraseP",
      "kind": "def",
-     "line": 147,
+     "line": 160,
      "doc": "`O(n)`. Remove the first entry in the list with key equal to `a`.",
      "statement": "def eraseP (p : α → β → Bool) : AssocList α β → AssocList α β",
      "sorry": false
@@ -2832,7 +2864,7 @@
     {
      "name": "Batteries.AssocList.erase",
      "kind": "def",
-     "line": 152,
+     "line": 165,
      "doc": "`O(n)`. Remove the first entry in the list with key equal to `a`.",
      "statement": "def erase [BEq α] (a : α) (l : AssocList α β) : AssocList α β",
      "sorry": false
@@ -2840,7 +2872,7 @@
     {
      "name": "Batteries.AssocList.modify",
      "kind": "def",
-     "line": 159,
+     "line": 172,
      "doc": "`O(n)`. Replace the first entry `a', b` in the list\nwith key equal to `a` to have key `a` and value `f a' b`.",
      "statement": "def modify [BEq α] (a : α) (f : α → β → β) : AssocList α β → AssocList α β",
      "sorry": false
@@ -2848,7 +2880,7 @@
     {
      "name": "Batteries.AssocList.forIn",
      "kind": "def",
-     "line": 166,
+     "line": 179,
      "doc": "The implementation of `ForIn`, which enables `for (k, v) in aList do ...` notation.",
      "statement": "protected def forIn [Monad m]\n    (as : AssocList α β) (init : δ) (f : (α × β) → δ → m (ForInStep δ)) : m δ",
      "sorry": false
@@ -2856,15 +2888,47 @@
     {
      "name": "Batteries.AssocList.pop?",
      "kind": "def",
-     "line": 179,
+     "line": 192,
      "doc": "Split the list into head and tail, if possible.",
      "statement": "def pop? : AssocList α β → Option ((α × β) × AssocList α β)",
      "sorry": false
     },
     {
+     "name": "Batteries.AssocList.pop?_nil",
+     "kind": "theorem",
+     "line": 196,
+     "doc": "",
+     "statement": "theorem pop?_nil : (nil : AssocList α β).pop? = none",
+     "sorry": false
+    },
+    {
+     "name": "Batteries.AssocList.pop?_cons",
+     "kind": "theorem",
+     "line": 198,
+     "doc": "",
+     "statement": "theorem pop?_cons : (cons a b t).pop? = some ((a, b), t)",
+     "sorry": false
+    },
+    {
+     "name": "Batteries.AssocList.pop?_eq_none_iff",
+     "kind": "theorem",
+     "line": 200,
+     "doc": "",
+     "statement": "theorem pop?_eq_none_iff {l : AssocList α β} : l.pop? = none ↔ l = nil",
+     "sorry": false
+    },
+    {
+     "name": "Batteries.AssocList.pop?_eq_some_iff",
+     "kind": "theorem",
+     "line": 203,
+     "doc": "",
+     "statement": "theorem pop?_eq_some_iff {l : AssocList α β} : l.pop? = some (e, t) ↔ l = cons e.1 e.2 t",
+     "sorry": false
+    },
+    {
      "name": "List.toAssocList",
      "kind": "def",
-     "line": 187,
+     "line": 210,
      "doc": "Converts a list into an `AssocList`. This is the inverse function to `AssocList.toList`.",
      "statement": "def _root_.List.toAssocList : List (α × β) → AssocList α β",
      "sorry": false
@@ -2872,7 +2936,7 @@
     {
      "name": "Batteries.AssocList.beq",
      "kind": "def",
-     "line": 192,
+     "line": 215,
      "doc": "Implementation of `==` on `AssocList`.",
      "statement": "protected def beq [BEq α] [BEq β] : AssocList α β → AssocList α β → Bool",
      "sorry": false
@@ -6101,6 +6165,54 @@
      "line": 170,
      "doc": "",
      "statement": "theorem any_eq_true_iff_exists_eq_true : Char.any p = true ↔ ∃ c, p c = true",
+     "sorry": false
+    },
+    {
+     "name": "Char.forall_toNat_lt_iff",
+     "kind": "theorem",
+     "line": 194,
+     "doc": "",
+     "statement": "theorem forall_toNat_lt_iff {n : Nat} {P : Char → Prop} :\n    (∀ c : Char, c.toNat < n → P c) ↔ ∀ k, k < n → ∀ h : k.isValidChar, P (.ofNatAux k h)",
+     "sorry": false
+    },
+    {
+     "name": "Char.exists_toNat_lt_iff",
+     "kind": "theorem",
+     "line": 204,
+     "doc": "",
+     "statement": "theorem exists_toNat_lt_iff {n : Nat} {P : Char → Prop} :\n    (∃ c : Char, c.toNat < n ∧ P c) ↔ ∃ k, k < n ∧ ∃ h : k.isValidChar, P (.ofNatAux k h)",
+     "sorry": false
+    },
+    {
+     "name": "Char.decidableBallToNatLT",
+     "kind": "instance",
+     "line": 214,
+     "doc": "",
+     "statement": "instance (priority := high) decidableBallToNatLT (n : Nat) (P : Char → Prop) [DecidablePred P] :\n    Decidable (∀ c : Char, c.toNat < n → P c)",
+     "sorry": false
+    },
+    {
+     "name": "Char.decidableBallValLT",
+     "kind": "instance",
+     "line": 218,
+     "doc": "",
+     "statement": "instance (priority := high) decidableBallValLT (n : UInt32) (P : Char → Prop) [DecidablePred P] :\n    Decidable (∀ c : Char, c.val < n → P c)",
+     "sorry": false
+    },
+    {
+     "name": "Char.decidableBexToNatLT",
+     "kind": "instance",
+     "line": 223,
+     "doc": "",
+     "statement": "instance (priority := high) decidableBexToNatLT (n : Nat) (P : Char → Prop) [DecidablePred P] :\n    Decidable (∃ c : Char, c.toNat < n ∧ P c)",
+     "sorry": false
+    },
+    {
+     "name": "Char.decidableBexValLT",
+     "kind": "instance",
+     "line": 227,
+     "doc": "",
+     "statement": "instance (priority := high) decidableBexValLT (n : UInt32) (P : Char → Prop) [DecidablePred P] :\n    Decidable (∃ c : Char, c.val < n ∧ P c)",
      "sorry": false
     }
    ]
@@ -16205,9 +16317,17 @@
      "sorry": false
     },
     {
+     "name": "Nat.strongRecMeasure_eq",
+     "kind": "theorem",
+     "line": 35,
+     "doc": "",
+     "statement": "theorem strongRecMeasure_eq (f : α → Nat) {motive : α → Sort _}\n    (ind : ∀ x, (∀ y, f y < f x → motive y) → motive x) (x : α) :\n    strongRecMeasure f ind x = ind x fun y _ => strongRecMeasure f ind y",
+     "sorry": false
+    },
+    {
      "name": "Nat.recDiagAux",
      "kind": "def",
-     "line": 39,
+     "line": 44,
      "doc": "Simple diagonal recursor for `Nat`",
      "statement": "protected def recDiagAux {motive : Nat → Nat → Sort _}\n  (zero_left : ∀ n, motive 0 n)\n  (zero_right : ∀ m, motive m 0)\n  (succ_succ : ∀ m n, motive m n → motive (m+1) (n+1)) :\n    (m n : Nat) → motive m n",
      "sorry": false
@@ -16215,7 +16335,7 @@
     {
      "name": "Nat.recDiag",
      "kind": "def",
-     "line": 52,
+     "line": 57,
      "doc": "Diagonal recursor for `Nat`",
      "statement": "protected def recDiag {motive : Nat → Nat → Sort _}\n  (zero_zero : motive 0 0)\n  (zero_succ : ∀ n, motive 0 n → motive 0 (n+1))\n  (succ_zero : ∀ m, motive m 0 → motive (m+1) 0)\n  (succ_succ : ∀ m n, motive m n → motive (m+1) (n+1)) :\n    (m n : Nat) → motive m n",
      "sorry": false
@@ -16223,7 +16343,7 @@
     {
      "name": "Nat.recDiagOn",
      "kind": "def",
-     "line": 72,
+     "line": 77,
      "doc": "Diagonal recursor for `Nat`",
      "statement": "protected def recDiagOn {motive : Nat → Nat → Sort _} (m n : Nat)\n  (zero_zero : motive 0 0)\n  (zero_succ : ∀ n, motive 0 n → motive 0 (n+1))\n  (succ_zero : ∀ m, motive m 0 → motive (m+1) 0)\n  (succ_succ : ∀ m n, motive m n → motive (m+1) (n+1)) :\n    motive m n",
      "sorry": false
@@ -16231,7 +16351,7 @@
     {
      "name": "Nat.casesDiagOn",
      "kind": "def",
-     "line": 83,
+     "line": 88,
      "doc": "Diagonal recursor for `Nat`",
      "statement": "protected def casesDiagOn {motive : Nat → Nat → Sort _} (m n : Nat)\n  (zero_zero : motive 0 0)\n  (zero_succ : ∀ n, motive 0 (n+1))\n  (succ_zero : ∀ m, motive (m+1) 0)\n  (succ_succ : ∀ m n, motive (m+1) (n+1)) :\n    motive m n",
      "sorry": false
@@ -16239,7 +16359,7 @@
     {
      "name": "Nat.ofBits",
      "kind": "def",
-     "line": 95,
+     "line": 100,
      "doc": "Construct a natural number from a sequence of bits using little endian convention.",
      "statement": "def ofBits (f : Fin n → Bool) : Nat",
      "sorry": false
@@ -16247,7 +16367,7 @@
     {
      "name": "Nat.mkDivMod",
      "kind": "def",
-     "line": 103,
+     "line": 108,
      "doc": "Compute the element of Nat with quotient `i : Nat` and remainder `j : Fin n` when\ndivided by `n`.",
      "statement": "def mkDivMod (i : Nat) {n : Nat} (j : Fin n) : Nat",
      "sorry": false
@@ -17383,6 +17503,34 @@
      "line": 311,
      "doc": "",
      "statement": "theorem add_mul_lt_mul_of_lt_of_lt {m n x y : Nat} (hx : x < m) (hy : y < n) :\n    x + m * y < m * n",
+     "sorry": false
+    },
+    {
+     "line": 316,
+     "note": "### log2 and sqrt"
+    },
+    {
+     "name": "Nat.log2_mul_two_pow",
+     "kind": "theorem",
+     "line": 319,
+     "doc": "Multiplying by `2 ^ d` adds `d` to `log2`.",
+     "statement": "theorem log2_mul_two_pow (m d : Nat) (hm : m ≠ 0) : (m * 2 ^ d).log2 = m.log2 + d",
+     "sorry": false
+    },
+    {
+     "name": "Nat.le_sqrt",
+     "kind": "theorem",
+     "line": 329,
+     "doc": "`m ≤ sqrt n` exactly when `m * m ≤ n`.",
+     "statement": "theorem le_sqrt {m n : Nat} : m ≤ n.sqrt ↔ m * m ≤ n",
+     "sorry": false
+    },
+    {
+     "name": "Nat.log2_div_two_le_log2_sqrt",
+     "kind": "theorem",
+     "line": 340,
+     "doc": "`log2 (sqrt n)` is at least half of `log2 n`.",
+     "statement": "theorem log2_div_two_le_log2_sqrt (n : Nat) (hn : n ≠ 0) : n.log2 / 2 ≤ n.sqrt.log2",
      "sorry": false
     }
    ]
@@ -25985,7 +26133,7 @@
      "kind": "structure",
      "line": 79,
      "doc": "Context for the `MAbs` monad.",
-     "statement": "structure AContext where\n  /-- The local fvars corresponding to bound variables.\n  Abstraction needs to be sure that these variables do not appear in abstracted terms. -/\n  fvars : Array Expr := #[]\n  /-- A copy of `propToFVar` from `GState`. -/\n  propToFVar : ExprMap Expr\n  /-- The recursion depth, for how many times `visit` is called from within `visitProof. -/\n  depth : Nat := 0\n  /-- The initial local context, for resetting when recursing. -/\n  initLCtx : LocalContext\n  /-- The tactic configuration. -/\n  config : Config",
+     "statement": "structure AContext where\n  /-- The local fvars corresponding to bound variables.\n  Abstraction needs to be sure that these variables do not appear in abstracted terms. -/\n  fvars : Array Expr := #[]\n  /-- A copy of `propToFVar` from `GState`. -/\n  propToFVar : ExprMap Expr\n  /-- The recursion depth, for how many times `visit` is called from within `visitProof`. -/\n  depth : Nat := 0\n  /-- The initial local context, for resetting when recursing. -/\n  initLCtx : LocalContext\n  /-- The tactic configuration. -/\n  config : Config",
      "sorry": false
     },
     {
@@ -26081,21 +26229,21 @@
      "kind": "def",
      "line": 352,
      "doc": "Generalizes the proofs in the type `e` and runs `k` in a local context with these propositions.\nThis continuation `k` is passed\n1. an array of fvars for the propositions\n2. an array of proof terms (extracted from `e`) that prove these propositions\n3. the generalized `e`, which refers to these fvars\n\nThe `propToFVar` map is updated with the new proposition fvars.",
-     "statement": "partial def withGeneralizedProofs {α : Type} [Nonempty α] (e : Expr) (ty? : Option Expr)\n    (k : Array Expr → Array Expr → Expr → MGen α) :\n    MGen α",
+     "statement": "partial def withGeneralizedProofs {α : Type} (e : Expr) (ty? : Option Expr)\n    (k : Array Expr → Array Expr → Expr → MGen α) :\n    MGen α",
      "sorry": false
     },
     {
      "name": "Batteries.Tactic.GeneralizeProofs.generalizeProofsCore",
      "kind": "def",
-     "line": 385,
-     "doc": "Main loop for `Lean.MVarId.generalizeProofs`.\nThe `fvars` array is the array of fvars to generalize proofs for,\nand `rfvars` is the array of fvars that have been reverted.\nThe `g` metavariable has all of these fvars reverted.",
+     "line": 387,
+     "doc": "Main loop for `Lean.MVarId.generalizeProofs`.\nThe `fvars` array is the array of fvars to generalize proofs for,\nand `rfvars` is the array of fvars that have been reverted.\nThe `g` metavariable has all of these fvars reverted.\nReturns the array of fvars corresponding to the generalized proofs,\nand a new goal in which the proofs have been generalized.",
      "statement": "partial def generalizeProofsCore\n    (g : MVarId) (fvars rfvars : Array FVarId) (target : Bool) :\n    MGen (Array Expr × MVarId)",
      "sorry": false
     },
     {
      "name": "Lean.MVarId.generalizeProofs",
      "kind": "def",
-     "line": 471,
+     "line": 473,
      "doc": "Generalize proofs in the hypotheses `fvars` and, if `target` is true, the target.\nReturns the fvars for the generalized proofs and the new goal.\n\nIf a hypothesis is a proposition and a `let` binding, this will clear the value of the let binding.\n\nIf a hypothesis is a proposition that already appears in the local context, it will be eliminated.\n\nOnly *nontrivial* proofs are generalized. These are proofs that aren't of the form `f a b ...`\nwhere `f` is atomic and `a b ...` are bound variables.\nThese sorts of proofs cannot be meaningfully generalized, and also these are the sorts of proofs\nthat are left in a term after generalization.",
      "statement": "partial def _root_.Lean.MVarId.generalizeProofs\n    (g : MVarId) (fvars : Array FVarId) (target : Bool) (config : GeneralizeProofs.Config := {}) :\n    MetaM (Array Expr × MVarId)",
      "sorry": false
