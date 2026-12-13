@@ -1,0 +1,22 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.DifSpec",
+ "file": "CompPoly/Univariate/NTTFast/Packed/DifSpec.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.dftValue", "kind": "def", "line": 28},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.dftValue_eq_nttAt", "kind": "theorem", "line": 32},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.difSpec", "kind": "def", "line": 38},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.size_difSpec", "kind": "theorem", "line": 42},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_difSpec", "kind": "theorem", "line": 47},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.loadNaturalArray_eq_self", "kind": "theorem", "line": 57},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.planStages_eq_difSpec", "kind": "theorem", "line": 65},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.decodedFields_difSpec", "kind": "theorem", "line": 72},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.powDomain", "kind": "def", "line": 87}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

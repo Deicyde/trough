@@ -7,7 +7,7 @@ proof: formalized
 
 # BinaryField128Ghash
 
-`CompPoly.Fields.Binary.BF128Ghash.Basic`, in [CompPoly/Fields/Binary/BF128Ghash/Basic.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean), by Chung Thai Nguyen, Quang Dao.
+`CompPoly.Fields.Binary.BF128Ghash.Basic`, in [CompPoly/Fields/Binary/BF128Ghash/Basic.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean), by Chung Thai Nguyen, Quang Dao.
 
 > Define `GF(2^128)` as a single field extension over `GF(2)` using the GHASH polynomial
 > from AES-GCM: `P(X) = X^128 + X^7 + X^2 + X + 1`.
@@ -42,7 +42,7 @@ proof: formalized
 > * [Rabin80] Michael O. Rabin. Probabilistic Algorithms in Finite Fields.
 >   SIAM Journal on Computing, 9(2):273-280, 1980. https://doi.org/10.1137/0209024
 
-`BF128Ghash.ghashPoly_irreducible` (theorem, [line 60](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L60))
+`BF128Ghash.ghashPoly_irreducible` (theorem, [line 60](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L60))
 
 > `ghashPoly` is irreducible. It is `modulus 128 [0, 1, 2, 7]`, and the kernel evaluates the
 > Boolean `CompPoly.RabinCert.BinarySparse.check` with the single cofactor for `128 / 2 = 64`, which
@@ -52,7 +52,7 @@ proof: formalized
 theorem ghashPoly_irreducible : Irreducible ghashPoly
 ```
 
-`BF128Ghash.BF128Ghash` (abbreviation, [line 74](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L74))
+`BF128Ghash.BF128Ghash` (abbreviation, [line 74](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L74))
 
 > GF(2^128) as the quotient field GF(2)[X]/(P(X)) where P is the GHASH polynomial.
 
@@ -60,7 +60,7 @@ theorem ghashPoly_irreducible : Irreducible ghashPoly
 abbrev BF128Ghash : Type
 ```
 
-`BF128Ghash.instFieldBF128Ghash` (instance, [line 77](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L77))
+`BF128Ghash.instFieldBF128Ghash` (instance, [line 77](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L77))
 
 > BF128Ghash is a field.
 
@@ -68,7 +68,7 @@ abbrev BF128Ghash : Type
 instance instFieldBF128Ghash : Field BF128Ghash
 ```
 
-`BF128Ghash.instCommRingBF128Ghash` (instance, [line 80](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L80))
+`BF128Ghash.instCommRingBF128Ghash` (instance, [line 80](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L80))
 
 > BF128Ghash is a commutative ring.
 
@@ -76,7 +76,7 @@ instance instFieldBF128Ghash : Field BF128Ghash
 instance instCommRingBF128Ghash : CommRing BF128Ghash
 ```
 
-`BF128Ghash.instNontrivialBF128Ghash` (instance, [line 83](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L83))
+`BF128Ghash.instNontrivialBF128Ghash` (instance, [line 83](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L83))
 
 > BF128Ghash is nontrivial.
 
@@ -84,7 +84,7 @@ instance instCommRingBF128Ghash : CommRing BF128Ghash
 instance instNontrivialBF128Ghash : Nontrivial BF128Ghash
 ```
 
-`BF128Ghash.ofGF2` (definition, [line 97](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L97))
+`BF128Ghash.ofGF2` (definition, [line 97](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L97))
 
 > The canonical embedding of GF(2) into BF128Ghash.
 
@@ -92,7 +92,7 @@ instance instNontrivialBF128Ghash : Nontrivial BF128Ghash
 def ofGF2 : ZMod 2 →+* BF128Ghash
 ```
 
-`BF128Ghash.root` (definition, [line 100](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L100))
+`BF128Ghash.root` (definition, [line 100](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L100))
 
 > The generator of the field (root of the GHASH polynomial).
 
@@ -100,7 +100,7 @@ def ofGF2 : ZMod 2 →+* BF128Ghash
 def root : BF128Ghash
 ```
 
-`BF128Ghash.root_satisfies_poly` (theorem, [line 104](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L104))
+`BF128Ghash.root_satisfies_poly` (theorem, [line 104](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L104))
 
 > The root satisfies the GHASH polynomial equation:
 > root^128 + root^7 + root^2 + root + 1 = 0
@@ -109,7 +109,7 @@ def root : BF128Ghash
 theorem root_satisfies_poly : root^128 + root^7 + root^2 + root + 1 = 0
 ```
 
-`BF128Ghash.BF128Ghash_card` (theorem, [line 127](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L127))
+`BF128Ghash.BF128Ghash_card` (theorem, [line 127](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean#L127))
 
 > The cardinality of BF128Ghash is 2^128.
 
@@ -127,5 +127,5 @@ theorem BF128Ghash_card : Fintype.card BF128Ghash = 2^128
 
 ## Sources
 
-- [CompPoly/Fields/Binary/BF128Ghash/Basic.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Basic.lean)
+- [CompPoly/Fields/Binary/BF128Ghash/Basic.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Basic.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.Binary.BF128Ghash.Basic.json)

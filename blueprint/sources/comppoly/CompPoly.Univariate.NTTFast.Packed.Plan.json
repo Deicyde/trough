@@ -1,0 +1,20 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.Plan",
+ "file": "CompPoly/Univariate/NTTFast/Packed/Plan.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.PackedNTT", "kind": "class", "line": 34},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Plan", "kind": "structure", "line": 41},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Plan.ofDomain", "kind": "def", "line": 55},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Plan.forwardPacked", "kind": "def", "line": 76},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Plan.inversePacked", "kind": "def", "line": 81},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Plan.forwardPacked_correct", "kind": "theorem", "line": 104},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Plan.inversePacked_correct", "kind": "theorem", "line": 111}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

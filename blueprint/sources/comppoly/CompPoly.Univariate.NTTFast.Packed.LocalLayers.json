@@ -1,0 +1,23 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.LocalLayers",
+ "file": "CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.localLayer", "kind": "def", "line": 17},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.localLayer_comm", "kind": "theorem", "line": 23},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.layer16_8_eq_localLayer", "kind": "theorem", "line": 38},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.layer16_4_eq_localLayer", "kind": "theorem", "line": 42},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.layer16_2_eq_localLayer", "kind": "theorem", "line": 46},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.layer16_1_eq_localLayer", "kind": "theorem", "line": 50},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.foldl_range_groups", "kind": "theorem", "line": 54},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.fold_localLayer", "kind": "theorem", "line": 68},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.fold_leaf16Stages", "kind": "theorem", "line": 84},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.fold_leaf16Stages_eq_radix4", "kind": "theorem", "line": 102}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

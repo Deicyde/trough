@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Fields.KoalaBear.FastExt4",
+ "file": "CompPoly/Fields/KoalaBear/FastExt4.lean",
+ "public": [
+  {"name": "KoalaBear.Fast.irreducible_X_pow_four_sub_three", "kind": "theorem", "line": 29},
+  {"name": "KoalaBear.Fast.instBinomial4", "kind": "instance", "line": 36},
+  {"name": "KoalaBear.Fast.Ext4", "kind": "abbrev", "line": 43},
+  {"name": "KoalaBear.Fast.Ext4.ringEquivZMod", "kind": "def", "line": 46}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

@@ -7,7 +7,7 @@ proof: formalized
 
 # Kernel-checked irreducibility of sparse polynomials over `𝔽₂`
 
-`CompPoly.Data.Polynomial.RabinCertificateBinarySparse`, in [CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean), by Alex Ozdemir.
+`CompPoly.Data.Polynomial.RabinCertificateBinarySparse`, in [CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean), by Alex Ozdemir.
 
 > `CompPoly.RabinCert.BinarySparse.check n es certs` is a Boolean that implies that the polynomial
 > `X ^ n + ∑ e ∈ es, X ^ e` over `ZMod 2` is irreducible
@@ -62,7 +62,7 @@ proof: formalized
 > * [Rabin80] Michael O. Rabin, *Probabilistic Algorithms in Finite Fields*,
 >   SIAM Journal on Computing 9(2), 1980.
 
-`CompPoly.RabinCert.BinarySparse.modulus` (definition, [line 81](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L81))
+`CompPoly.RabinCert.BinarySparse.modulus` (definition, [line 81](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L81))
 
 > The modulus `X ^ n + ∑ e ∈ es, X ^ e` over `𝔽₂`.
 
@@ -72,7 +72,7 @@ noncomputable def modulus (n : ℕ) (es : List ℕ) : (ZMod 2)[X]
 
 > ### The checker
 
-`CompPoly.RabinCert.BinarySparse.forceNat` (definition, [line 87](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L87))
+`CompPoly.RabinCert.BinarySparse.forceNat` (definition, [line 87](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L87))
 
 > Evaluate a natural number before passing it on.
 
@@ -80,7 +80,7 @@ noncomputable def modulus (n : ℕ) (es : List ℕ) : (ZMod 2)[X]
 def forceNat {α : Type} (n : ℕ) (k : ℕ → α) : α
 ```
 
-`CompPoly.RabinCert.BinarySparse.spreadBits` (definition, [line 93](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L93))
+`CompPoly.RabinCert.BinarySparse.spreadBits` (definition, [line 93](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L93))
 
 > Spread the bits of `x`, inserting a zero after each bit. Valid for `x < 2 ^ 1024`.
 
@@ -88,7 +88,7 @@ def forceNat {α : Type} (n : ℕ) (k : ℕ → α) : α
 def spreadBits (x : ℕ) : ℕ
 ```
 
-`CompPoly.RabinCert.BinarySparse.addShifts` (definition, [line 103](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L103))
+`CompPoly.RabinCert.BinarySparse.addShifts` (definition, [line 103](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L103))
 
 > `acc ⊕ ⨁_{e ∈ es} h <<< e`.
 
@@ -96,7 +96,7 @@ def spreadBits (x : ℕ) : ℕ
 def addShifts (h : ℕ) : List ℕ → ℕ → ℕ
 ```
 
-`CompPoly.RabinCert.BinarySparse.reduceHigh` (definition, [line 109](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L109))
+`CompPoly.RabinCert.BinarySparse.reduceHigh` (definition, [line 109](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L109))
 
 > One reduction step modulo `X ^ n + ∑ e ∈ es, X ^ e`: the high part `s >>> n` is added back
 > at the positions `es`.
@@ -105,7 +105,7 @@ def addShifts (h : ℕ) : List ℕ → ℕ → ℕ
 def reduceHigh (n : ℕ) (es : List ℕ) (s : ℕ) : ℕ
 ```
 
-`CompPoly.RabinCert.BinarySparse.sqMod` (definition, [line 113](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L113))
+`CompPoly.RabinCert.BinarySparse.sqMod` (definition, [line 113](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L113))
 
 > Squaring modulo `f`, for `x < 2 ^ n`.
 
@@ -113,7 +113,7 @@ def reduceHigh (n : ℕ) (es : List ℕ) (s : ℕ) : ℕ
 def sqMod (n : ℕ) (es : List ℕ) (x : ℕ) : ℕ
 ```
 
-`CompPoly.RabinCert.BinarySparse.frobIter` (definition, [line 117](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L117))
+`CompPoly.RabinCert.BinarySparse.frobIter` (definition, [line 117](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L117))
 
 > `k` squarings of `x` modulo `f`.
 
@@ -121,7 +121,7 @@ def sqMod (n : ℕ) (es : List ℕ) (x : ℕ) : ℕ
 def frobIter (n : ℕ) (es : List ℕ) : ℕ → ℕ → ℕ
 ```
 
-`CompPoly.RabinCert.BinarySparse.isInverse` (definition, [line 122](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L122))
+`CompPoly.RabinCert.BinarySparse.isInverse` (definition, [line 122](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L122))
 
 > Check that `c * (r + z) = 1` modulo `f`, where `z` is the class of `X`.
 
@@ -129,7 +129,7 @@ def frobIter (n : ℕ) (es : List ℕ) : ℕ → ℕ → ℕ
 def isInverse (n : ℕ) (es : List ℕ) (c r : ℕ) : Bool
 ```
 
-`CompPoly.RabinCert.BinarySparse.coversPrimeFactors` (definition, [line 127](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L127))
+`CompPoly.RabinCert.BinarySparse.coversPrimeFactors` (definition, [line 127](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L127))
 
 > Check that every prime divisor `ℓ` of `n` has the cofactor for `n / ℓ` in `ms`. A number `ℓ`
 > with a divisor `d` where `2 ≤ d < ℓ` is not prime and is skipped.
@@ -138,7 +138,7 @@ def isInverse (n : ℕ) (es : List ℕ) (c r : ℕ) : Bool
 def coversPrimeFactors (n : ℕ) (ms : List ℕ) : Bool
 ```
 
-`CompPoly.RabinCert.BinarySparse.check` (definition, [line 137](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L137))
+`CompPoly.RabinCert.BinarySparse.check` (definition, [line 137](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L137))
 
 > The Boolean test of Rabin's criterion for `modulus n es`.
 >
@@ -155,7 +155,7 @@ def check (n : ℕ) (es : List ℕ) (certs : List (ℕ × ℕ)) : Bool
 
 > ### Degree of the modulus
 
-`CompPoly.RabinCert.BinarySparse.degree_modulus` (theorem, [line 186](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L186))
+`CompPoly.RabinCert.BinarySparse.degree_modulus` (theorem, [line 186](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L186))
 
 > `modulus n es` has degree `n` if every `e ∈ es` is below `n`.
 
@@ -164,7 +164,7 @@ theorem degree_modulus {n : ℕ} {es : List ℕ} (h : ∀ e ∈ es, e < n) :
     (modulus n es).degree = n
 ```
 
-`CompPoly.RabinCert.BinarySparse.natDegree_modulus` (theorem, [line 192](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L192))
+`CompPoly.RabinCert.BinarySparse.natDegree_modulus` (theorem, [line 192](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L192))
 
 > `modulus n es` has `natDegree` equal to `n` if every `e ∈ es` is below `n`.
 
@@ -173,7 +173,7 @@ theorem natDegree_modulus {n : ℕ} {es : List ℕ} (h : ∀ e ∈ es, e < n) :
     (modulus n es).natDegree = n
 ```
 
-`CompPoly.RabinCert.BinarySparse.monic_modulus` (theorem, [line 197](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L197))
+`CompPoly.RabinCert.BinarySparse.monic_modulus` (theorem, [line 197](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L197))
 
 > `modulus n es` is monic if every `e ∈ es` is below `n`.
 
@@ -191,7 +191,7 @@ theorem monic_modulus {n : ℕ} {es : List ℕ} (h : ∀ e ∈ es, e < n) : (mod
 
 > ### Primes and soundness
 
-`CompPoly.RabinCert.BinarySparse.irreducible_of_check` (theorem, [line 502](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L502))
+`CompPoly.RabinCert.BinarySparse.irreducible_of_check` (theorem, [line 502](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean#L502))
 
 > **Soundness of `check`.** If `check n es certs` holds, then `X ^ n + ∑ e ∈ es, X ^ e` is
 > irreducible over `𝔽₂`.
@@ -211,5 +211,5 @@ theorem irreducible_of_check {n : ℕ} {es : List ℕ} {certs : List (ℕ × ℕ
 
 ## Sources
 
-- [CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean)
+- [CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Data.Polynomial.RabinCertificateBinarySparse.json)

@@ -1,10 +1,11 @@
 # NTT
 
-13 modules under `CompPoly/Univariate/NTT/`, with 150 public declarations.
+14 modules under `CompPoly/Univariate/NTT/`, with 157 public declarations.
 
 - [BabyBear NTT Domains](babybear.md)
 - [Barycentric Interpolation on an NTT Domain](barycentric.md)
 - [Coset NTT](coset.md)
+- [Barycentric evaluation from a coset into an extension field](cosetbarycentric.md)
 - [NTT Domain](domain.md)
 - [NTT and Evaluation](evaluation.md)
 - [Fast Multiplication via NTT](fastmul.md)

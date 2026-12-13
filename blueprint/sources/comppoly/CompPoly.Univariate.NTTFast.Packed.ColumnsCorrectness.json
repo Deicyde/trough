@@ -1,0 +1,22 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.ColumnsCorrectness",
+ "file": "CompPoly/Univariate/NTTFast/Packed/ColumnsCorrectness.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.copySlice_encode_fields", "kind": "theorem", "line": 35},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.foldl_copySlice_encode", "kind": "theorem", "line": 41},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.appendRows_spec", "kind": "theorem", "line": 53},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.gatherWords_encode", "kind": "theorem", "line": 89},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.columnWords_encode", "kind": "theorem", "line": 109},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.leafWords_encode", "kind": "theorem", "line": 172},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.leafStages_eq_leafPasses", "kind": "theorem", "line": 182},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.runColumns_encode", "kind": "theorem", "line": 205},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.run_dft", "kind": "theorem", "line": 308}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

@@ -1,0 +1,21 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Columns",
+ "file": "CompPoly/Univariate/NTTFast/Columns.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Columns.copyGo", "kind": "def", "line": 25},
+  {"name": "CompPoly.CPolynomial.NTTFast.Columns.copyRange", "kind": "def", "line": 50},
+  {"name": "CompPoly.CPolynomial.NTTFast.Columns.columnCount", "kind": "def", "line": 61},
+  {"name": "CompPoly.CPolynomial.NTTFast.Columns.gatherRows", "kind": "def", "line": 65},
+  {"name": "CompPoly.CPolynomial.NTTFast.Columns.columnPasses", "kind": "def", "line": 70},
+  {"name": "CompPoly.CPolynomial.NTTFast.Columns.columnTask", "kind": "def", "line": 78},
+  {"name": "CompPoly.CPolynomial.NTTFast.Columns.lastPair", "kind": "def", "line": 83},
+  {"name": "CompPoly.CPolynomial.NTTFast.Columns.leafPasses", "kind": "def", "line": 87}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

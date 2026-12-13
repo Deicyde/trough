@@ -7,7 +7,7 @@ proof: formalized
 
 # Carry-less multiplication of natural numbers
 
-`CompPoly.Fields.Binary.Common.CarryLessNat`, in [CompPoly/Fields/Binary/Common/CarryLessNat.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean), by Quang Dao.
+`CompPoly.Fields.Binary.Common.CarryLessNat`, in [CompPoly/Fields/Binary/Common/CarryLessNat.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean), by Quang Dao.
 
 > A natural number denotes a binary polynomial: bit `i` is the coefficient of `X^i`.
 > `carryLessMulNat a b n` multiplies the polynomial of `a`, truncated below `X^n`, by the
@@ -27,13 +27,13 @@ proof: formalized
 
 > ### Exclusive-or normal forms
 
-`BinaryField.nat_xor_xor_xor_cancel` (theorem, [line 40](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L40))
+`BinaryField.nat_xor_xor_xor_cancel` (theorem, [line 40](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L40))
 
 ```lean
 theorem nat_xor_xor_xor_cancel (a b c : ℕ) : (a ^^^ c) ^^^ (b ^^^ c) = a ^^^ b
 ```
 
-`BinaryField.shiftLeft_shiftRight_of_le` (theorem, [line 44](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L44))
+`BinaryField.shiftLeft_shiftRight_of_le` (theorem, [line 44](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L44))
 
 > Shifting left then right by at least as much is a single right shift.
 
@@ -42,7 +42,7 @@ theorem shiftLeft_shiftRight_of_le (n k m : ℕ) (h : k ≤ m) :
     n <<< k >>> m = n >>> (m - k)
 ```
 
-`BinaryField.shiftLeft_mod_two_pow` (theorem, [line 52](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L52))
+`BinaryField.shiftLeft_mod_two_pow` (theorem, [line 52](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L52))
 
 > Truncating a left shift at a width above the shift.
 
@@ -51,7 +51,7 @@ theorem shiftLeft_mod_two_pow (n k m : ℕ) (h : k ≤ m) :
     n <<< k % 2 ^ m = (n % 2 ^ (m - k)) <<< k
 ```
 
-`BinaryField.shiftLeft_shiftRight_of_ge` (theorem, [line 64](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L64))
+`BinaryField.shiftLeft_shiftRight_of_ge` (theorem, [line 64](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L64))
 
 > Shifting left then right by at most as much is a single left shift.
 
@@ -60,7 +60,7 @@ theorem shiftLeft_shiftRight_of_ge (n k m : ℕ) (h : m ≤ k) :
     n <<< k >>> m = n <<< (k - m)
 ```
 
-`BinaryField.shiftLeft_mod_two_pow_of_le` (theorem, [line 74](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L74))
+`BinaryField.shiftLeft_mod_two_pow_of_le` (theorem, [line 74](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L74))
 
 > A left shift by at least the width truncates to zero.
 
@@ -68,7 +68,7 @@ theorem shiftLeft_shiftRight_of_ge (n k m : ℕ) (h : m ≤ k) :
 theorem shiftLeft_mod_two_pow_of_le (n k m : ℕ) (h : m ≤ k) : n <<< k % 2 ^ m = 0
 ```
 
-`BinaryField.add_mul_two_pow_eq_xor` (theorem, [line 82](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L82))
+`BinaryField.add_mul_two_pow_eq_xor` (theorem, [line 82](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L82))
 
 > Disjoint limbs combine by exclusive-or.
 
@@ -77,7 +77,7 @@ theorem add_mul_two_pow_eq_xor {lo : ℕ} (hi : ℕ) {w : ℕ} (hlo : lo < 2 ^ w
     lo + hi * 2 ^ w = lo ^^^ hi <<< w
 ```
 
-`BinaryField.testBit_lt_two_pow_of_le` (theorem, [line 94](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L94))
+`BinaryField.testBit_lt_two_pow_of_le` (theorem, [line 94](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L94))
 
 > A number below `2 ^ W` has no set bit at or above `W`.
 
@@ -88,7 +88,7 @@ theorem testBit_lt_two_pow_of_le {X W n : ℕ} (hX : X < 2 ^ W) (hn : W ≤ n) :
 
 > ### The product
 
-`BinaryField.carryLessMulNat` (definition, [line 102](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L102))
+`BinaryField.carryLessMulNat` (definition, [line 102](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L102))
 
 > The carry-less product of the polynomial of `a`, truncated below `X^n`, with the
 > polynomial of `b`: the exclusive-or of `b <<< i` over the set bits `i < n` of `a`.
@@ -97,13 +97,13 @@ theorem testBit_lt_two_pow_of_le {X W n : ℕ} (hX : X < 2 ^ W) (hn : W ≤ n) :
 def carryLessMulNat (a b : ℕ) : ℕ → ℕ
 ```
 
-`BinaryField.carryLessMulNat_zero` (theorem, [line 106](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L106))
+`BinaryField.carryLessMulNat_zero` (theorem, [line 106](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L106))
 
 ```lean
 theorem carryLessMulNat_zero (a b : ℕ) : carryLessMulNat a b 0 = 0
 ```
 
-`BinaryField.carryLessMulNat_succ` (theorem, [line 108](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L108))
+`BinaryField.carryLessMulNat_succ` (theorem, [line 108](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L108))
 
 ```lean
 theorem carryLessMulNat_succ (a b n : ℕ) :
@@ -111,7 +111,7 @@ theorem carryLessMulNat_succ (a b n : ℕ) :
       carryLessMulNat a b n ^^^ (if a.testBit n then b <<< n else 0)
 ```
 
-`BinaryField.carryLessMulNat_xor_left` (theorem, [line 113](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L113))
+`BinaryField.carryLessMulNat_xor_left` (theorem, [line 113](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L113))
 
 > The product distributes over exclusive-or in its first factor.
 
@@ -120,7 +120,7 @@ theorem carryLessMulNat_xor_left (a a' b n : ℕ) :
     carryLessMulNat (a ^^^ a') b n = carryLessMulNat a b n ^^^ carryLessMulNat a' b n
 ```
 
-`BinaryField.carryLessMulNat_xor_right` (theorem, [line 124](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L124))
+`BinaryField.carryLessMulNat_xor_right` (theorem, [line 124](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L124))
 
 > The product distributes over exclusive-or in its second factor.
 
@@ -129,7 +129,7 @@ theorem carryLessMulNat_xor_right (a b b' n : ℕ) :
     carryLessMulNat a (b ^^^ b') n = carryLessMulNat a b n ^^^ carryLessMulNat a b' n
 ```
 
-`BinaryField.carryLessMulNat_shiftLeft_right` (theorem, [line 136](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L136))
+`BinaryField.carryLessMulNat_shiftLeft_right` (theorem, [line 136](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L136))
 
 > Shifting the second factor shifts the product.
 
@@ -138,7 +138,7 @@ theorem carryLessMulNat_shiftLeft_right (a b k n : ℕ) :
     carryLessMulNat a (b <<< k) n = carryLessMulNat a b n <<< k
 ```
 
-`BinaryField.carryLessMulNat_eq_zero` (theorem, [line 147](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L147))
+`BinaryField.carryLessMulNat_eq_zero` (theorem, [line 147](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L147))
 
 > A first factor with no set bits below `n` contributes nothing.
 
@@ -147,7 +147,7 @@ theorem carryLessMulNat_eq_zero (a b n : ℕ) (h : ∀ i < n, a.testBit i = fals
     carryLessMulNat a b n = 0
 ```
 
-`BinaryField.carryLessMulNat_of_lt` (theorem, [line 156](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L156))
+`BinaryField.carryLessMulNat_of_lt` (theorem, [line 156](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L156))
 
 > Bits of the first factor at or above its width contribute nothing.
 
@@ -156,7 +156,7 @@ theorem carryLessMulNat_of_lt (a b : ℕ) {m n : ℕ} (ha : a < 2 ^ m) (hmn : m 
     carryLessMulNat a b n = carryLessMulNat a b m
 ```
 
-`BinaryField.carryLessMulNat_shiftLeft_left` (theorem, [line 169](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L169))
+`BinaryField.carryLessMulNat_shiftLeft_left` (theorem, [line 169](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L169))
 
 > Shifting the first factor shifts the product.
 
@@ -165,7 +165,7 @@ theorem carryLessMulNat_shiftLeft_left (a b k n : ℕ) :
     carryLessMulNat (a <<< k) b (n + k) = carryLessMulNat a b n <<< k
 ```
 
-`BinaryField.carryLessMulNat_one_right` (theorem, [line 187](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L187))
+`BinaryField.carryLessMulNat_one_right` (theorem, [line 187](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L187))
 
 > Multiplying by one truncates the first factor.
 
@@ -173,7 +173,7 @@ theorem carryLessMulNat_shiftLeft_left (a b k n : ℕ) :
 theorem carryLessMulNat_one_right (a n : ℕ) : carryLessMulNat a 1 n = a % 2 ^ n
 ```
 
-`BinaryField.carryLessMulNat_lt` (theorem, [line 205](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L205))
+`BinaryField.carryLessMulNat_lt` (theorem, [line 205](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L205))
 
 > The product of operands below `2 ^ n` and `2 ^ m` is below `2 ^ (n + m)`.
 
@@ -184,7 +184,7 @@ theorem carryLessMulNat_lt {b m : ℕ} (a n : ℕ) (hb : b < 2 ^ m) :
 
 > ### Coefficients
 
-`BinaryField.clCount` (definition, [line 224](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L224))
+`BinaryField.clCount` (definition, [line 224](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L224))
 
 > The number of pairs `i + j = k` with `i < n`, bit `i` of `a` set and bit `j` of `b`
 > set. Its parity is coefficient `k` of the carry-less product.
@@ -193,14 +193,14 @@ theorem carryLessMulNat_lt {b m : ℕ} (a n : ℕ) (hb : b < 2 ^ m) :
 def clCount (a b n k : ℕ) : ℕ
 ```
 
-`BinaryField.clCount_succ` (theorem, [line 227](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L227))
+`BinaryField.clCount_succ` (theorem, [line 227](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L227))
 
 ```lean
 theorem clCount_succ (a b n k : ℕ) : clCount a b (n + 1) k = clCount a b n k +
     if a.testBit n = true ∧ n ≤ k ∧ b.testBit (k - n) = true then 1 else 0
 ```
 
-`BinaryField.decide_add_mod_two` (theorem, [line 232](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L232))
+`BinaryField.decide_add_mod_two` (theorem, [line 232](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L232))
 
 > Adding at most one to a count flips its parity exactly when one is added.
 
@@ -209,7 +209,7 @@ theorem decide_add_mod_two (s t : ℕ) (ht : t ≤ 1) :
     decide ((s + t) % 2 = 1) = (decide (s % 2 = 1) ^^ decide (t = 1))
 ```
 
-`BinaryField.testBit_carryLessMulNat` (theorem, [line 238](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L238))
+`BinaryField.testBit_carryLessMulNat` (theorem, [line 238](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L238))
 
 > Bit `k` of the carry-less product is the parity of `clCount`.
 
@@ -220,7 +220,7 @@ theorem testBit_carryLessMulNat (a b n k : ℕ) :
 
 > ### Squares
 
-`BinaryField.sum_range_symm_mod_two` (theorem, [line 256](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L256))
+`BinaryField.sum_range_symm_mod_two` (theorem, [line 256](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L256))
 
 > A sum over `0, …, k` of a function symmetric under `i ↦ k - i` has the parity of its
 > middle term.
@@ -230,7 +230,7 @@ theorem sum_range_symm_mod_two {g : ℕ → ℕ} {k : ℕ} (hg : ∀ i ≤ k, g 
     (∑ i ∈ Finset.range (k + 1), g i) % 2 = (if k % 2 = 0 then g (k / 2) else 0) % 2
 ```
 
-`BinaryField.testBit_carryLessMulNat_self` (theorem, [line 282](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L282))
+`BinaryField.testBit_carryLessMulNat_self` (theorem, [line 282](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L282))
 
 > The carry-less square of a word spreads its bits: bit `2 i` is bit `i`, and odd bits are
 > zero.
@@ -242,7 +242,7 @@ theorem testBit_carryLessMulNat_self {a n : ℕ} (ha : a < 2 ^ n) (k : ℕ) :
 
 > ### Bit vectors
 
-`BinaryField.toNat_carryLessMul` (theorem, [line 313](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L313))
+`BinaryField.toNat_carryLessMul` (theorem, [line 313](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L313))
 
 > The bit-vector carry-less product is `carryLessMulNat`, truncated to the result
 > width.
@@ -252,7 +252,7 @@ theorem toNat_carryLessMul {v w : ℕ} (a b : BitVec v) (h : v ≤ w) :
     (carryLessMul (w := w) a b).toNat = carryLessMulNat a.toNat b.toNat v % 2 ^ w
 ```
 
-`BinaryField.toNat_clMul` (theorem, [line 331](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L331))
+`BinaryField.toNat_clMul` (theorem, [line 331](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean#L331))
 
 > The 128-bit carry-less product is `carryLessMulNat` over the 128 bits of `a`.
 
@@ -267,5 +267,5 @@ theorem toNat_clMul (a b : B128) :
 
 ## Sources
 
-- [CompPoly/Fields/Binary/Common/CarryLessNat.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/Common/CarryLessNat.lean)
+- [CompPoly/Fields/Binary/Common/CarryLessNat.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/CarryLessNat.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.Binary.Common.CarryLessNat.json)

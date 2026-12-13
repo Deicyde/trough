@@ -1,6 +1,6 @@
 # Correctness
 
-6 modules under `CompPoly/Univariate/NTTFast/Correctness/`, with 65 public declarations.
+6 modules under `CompPoly/Univariate/NTTFast/Correctness/`, with 66 public declarations.
 
 - [Basic NTTFast correctness facts](basic.md)
 - [DIF NTTFast correctness](dif.md)

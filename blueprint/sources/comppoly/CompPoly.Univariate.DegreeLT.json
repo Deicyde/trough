@@ -1,0 +1,29 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.DegreeLT",
+ "file": "CompPoly/Univariate/DegreeLT.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.DegreeLT", "kind": "abbrev", "line": 67},
+  {"name": "CompPoly.CPolynomial.neg_mem_degreeLT", "kind": "theorem", "line": 73},
+  {"name": "CompPoly.CPolynomial.sub_mem_degreeLT", "kind": "theorem", "line": 80},
+  {"name": "CompPoly.CPolynomial.mul_mem_degreeLT", "kind": "theorem", "line": 90},
+  {"name": "CompPoly.CPolynomial.divByMonic_mem_degreeLT", "kind": "theorem", "line": 111},
+  {"name": "CompPoly.CPolynomial.DegreeLT.castLE", "kind": "def", "line": 135},
+  {"name": "CompPoly.CPolynomial.DegreeLT.val_castLE", "kind": "theorem", "line": 140},
+  {"name": "CompPoly.CPolynomial.DegreeLT.toPoly", "kind": "def", "line": 152},
+  {"name": "CompPoly.CPolynomial.DegreeLT.coe_toPoly", "kind": "theorem", "line": 157},
+  {"name": "CompPoly.CPolynomial.DegreeLT.toPoly_injective", "kind": "theorem", "line": 161},
+  {"name": "CompPoly.CPolynomial.DegreeLT.toPoly_surjective", "kind": "theorem", "line": 166},
+  {"name": "CompPoly.CPolynomial.DegreeLT.eval_eq_eval_toPoly", "kind": "theorem", "line": 173},
+  {"name": "CompPoly.CPolynomial.DegreeLT.interpolate", "kind": "def", "line": 184},
+  {"name": "CompPoly.CPolynomial.DegreeLT.val_interpolate", "kind": "theorem", "line": 190},
+  {"name": "CompPoly.CPolynomial.DegreeLT.divByMonic", "kind": "def", "line": 197},
+  {"name": "CompPoly.CPolynomial.DegreeLT.val_divByMonic", "kind": "theorem", "line": 203}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

@@ -1,0 +1,19 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+ "file": "CompPoly/Univariate/NTTFast/Packed/ArrayLemmas.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_ofFn_bounded", "kind": "theorem", "line": 16},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_setIfInBounds", "kind": "theorem", "line": 22},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_extract", "kind": "theorem", "line": 32},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.array_eq_of_getD", "kind": "theorem", "line": 39},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_toArray", "kind": "theorem", "line": 48},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.size_literal16", "kind": "theorem", "line": 53}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

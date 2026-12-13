@@ -2,9 +2,9 @@
 
 9 modules under `CompPoly/Multilinear/`, with 124 public declarations.
 
-This module declares nothing public by name, so it has no article: [`CompPoly.Multilinear.ManyEval`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Multilinear/ManyEval.lean).
+This module declares nothing public by name, so it has no article: [`CompPoly.Multilinear.ManyEval`](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval.lean).
 
-The docstrings, Lean statements and README text are quoted from [Verified-zkEVM/CompPoly](https://github.com/Verified-zkEVM/CompPoly) at commit [46a6c395](https://github.com/Verified-zkEVM/CompPoly/tree/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3), under its Apache-2.0 license.
+The docstrings, Lean statements and README text are quoted from [Verified-zkEVM/CompPoly](https://github.com/Verified-zkEVM/CompPoly) at commit [ab99722d](https://github.com/Verified-zkEVM/CompPoly/tree/ab99722d732540d50314d07589c202266ed0b845), under its Apache-2.0 license.
 
 - [Array kernels for multilinear evaluation](arraykernels.md)
 - [Multilinear Polynomials](basic.md)

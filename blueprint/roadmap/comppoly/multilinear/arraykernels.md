@@ -7,7 +7,7 @@ proof: formalized
 
 # Array kernels for multilinear evaluation
 
-`CompPoly.Multilinear.ArrayKernels`, in [CompPoly/Multilinear/ArrayKernels.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Multilinear/ArrayKernels.lean), by Quang Dao.
+`CompPoly.Multilinear.ArrayKernels`, in [CompPoly/Multilinear/ArrayKernels.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ArrayKernels.lean), by Quang Dao.
 
 > Two kernels on hypercube tables, each proved equal to its specification in
 > `CompPoly.Multilinear.Basic`:
@@ -26,7 +26,7 @@ proof: formalized
 
 > ### The in-place fold
 
-`CompPoly.CMlPolynomialEval.evalMleFold` (definition, [line 57](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Multilinear/ArrayKernels.lean#L57))
+`CompPoly.CMlPolynomialEval.evalMleFold` (definition, [line 57](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ArrayKernels.lean#L57))
 
 > Evaluate the multilinear extension of a hypercube table by folding it in place, one
 > variable at a time, low variable first. It computes `evalMle p x` with one multiplication per
@@ -38,7 +38,7 @@ def evalMleFold (p : CMlPolynomialEval R n) (x : Vector R n) : R
 
 > ### The `eq` table by doubling
 
-`CompPoly.CMlPolynomialEval.lagrangeBasisFast` (definition, [line 94](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Multilinear/ArrayKernels.lean#L94))
+`CompPoly.CMlPolynomialEval.lagrangeBasisFast` (definition, [line 94](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ArrayKernels.lean#L94))
 
 > The table `k ↦ eq̃(w, k)` of length `2 ^ n`, built by doubling with one multiplication
 > per new entry. It equals `lagrangeBasis w` (`lagrangeBasisFast_eq_lagrangeBasis`).
@@ -49,7 +49,7 @@ def lagrangeBasisFast (w : Vector R n) : Vector R (2 ^ n)
 
 > ### Correctness of the fold
 
-`CompPoly.CMlPolynomialEval.evalMleFold_eq_evalMle` (theorem, [line 182](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Multilinear/ArrayKernels.lean#L182))
+`CompPoly.CMlPolynomialEval.evalMleFold_eq_evalMle` (theorem, [line 182](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ArrayKernels.lean#L182))
 
 > The in-place fold computes `evalMle`.
 
@@ -60,7 +60,7 @@ theorem evalMleFold_eq_evalMle (p : CMlPolynomialEval R n) (x : Vector R n) :
 
 > ### Correctness of the `eq` table
 
-`CompPoly.CMlPolynomialEval.lagrangeBasisFast_eq_lagrangeBasis` (theorem, [line 277](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Multilinear/ArrayKernels.lean#L277))
+`CompPoly.CMlPolynomialEval.lagrangeBasisFast_eq_lagrangeBasis` (theorem, [line 277](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ArrayKernels.lean#L277))
 
 > The doubling table is the Lagrange basis.
 
@@ -75,5 +75,5 @@ theorem lagrangeBasisFast_eq_lagrangeBasis (w : Vector R n) :
 
 ## Sources
 
-- [CompPoly/Multilinear/ArrayKernels.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Multilinear/ArrayKernels.lean)
+- [CompPoly/Multilinear/ArrayKernels.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ArrayKernels.lean)
 - [Declaration ledger](../../../sources/comppoly/CompPoly.Multilinear.ArrayKernels.json)

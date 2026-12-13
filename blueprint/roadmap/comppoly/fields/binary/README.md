@@ -2,7 +2,7 @@
 
 68 modules under `CompPoly/Fields/Binary/`, with 1,607 public declarations.
 
-This module declares nothing public by name, so it has no article: [`CompPoly.Fields.Binary.BF64`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF64.lean).
+This module declares nothing public by name, so it has no article: [`CompPoly.Fields.Binary.BF64`](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64.lean).
 
 - [AdditiveNTT](additiventt/README.md)
 - [Aes](aes/README.md)

@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Reverse32",
+ "file": "CompPoly/Univariate/NTTFast/Reverse32.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.reverse32", "kind": "def", "line": 17},
+  {"name": "CompPoly.CPolynomial.NTTFast.reverse32_toBitVec", "kind": "theorem", "line": 29},
+  {"name": "CompPoly.CPolynomial.NTTFast.bitRevNat_testBit", "kind": "theorem", "line": 47},
+  {"name": "CompPoly.CPolynomial.NTTFast.reverse32_shift_eq_bitRevNat", "kind": "theorem", "line": 75}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

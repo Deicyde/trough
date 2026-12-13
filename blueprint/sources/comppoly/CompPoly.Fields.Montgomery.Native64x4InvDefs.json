@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CompPoly",
  "repo": "Verified-zkEVM/CompPoly",
- "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
  "module": "CompPoly.Fields.Montgomery.Native64x4InvDefs",
  "file": "CompPoly/Fields/Montgomery/Native64x4InvDefs.lean",
  "public": [
@@ -18,10 +18,10 @@
   {"name": "Montgomery.Native64x4.gcdNumBits", "kind": "def", "line": 132},
   {"name": "Montgomery.Native64x4.gcdApprox", "kind": "def", "line": 142},
   {"name": "Montgomery.Native64x4.gcdMainLoop", "kind": "def", "line": 157},
-  {"name": "Montgomery.Native64x4.gcdFinalChunks", "kind": "def", "line": 177},
-  {"name": "Montgomery.Native64x4.gcdInvCandidate", "kind": "def", "line": 188},
-  {"name": "Montgomery.Native64x4.montPow", "kind": "def", "line": 196},
-  {"name": "Montgomery.Native64x4.invGcdRaw", "kind": "def", "line": 205}
+  {"name": "Montgomery.Native64x4.gcdFinalChunks", "kind": "def", "line": 179},
+  {"name": "Montgomery.Native64x4.gcdInvCandidate", "kind": "def", "line": 192},
+  {"name": "Montgomery.Native64x4.montPow", "kind": "def", "line": 202},
+  {"name": "Montgomery.Native64x4.invGcdRaw", "kind": "def", "line": 211}
  ],
  "private": [],
  "missing": [],

@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CompPoly",
  "repo": "Verified-zkEVM/CompPoly",
- "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
  "module": "CompPoly.Univariate.Lagrange",
  "file": "CompPoly/Univariate/Lagrange.lean",
  "public": [
@@ -17,9 +17,11 @@
   {"name": "CompPoly.CPolynomial.CLagrange.interpolateRaw", "kind": "def", "line": 155},
   {"name": "CompPoly.CPolynomial.CLagrange.interpolate", "kind": "def", "line": 195},
   {"name": "CompPoly.CPolynomial.CLagrange.cinterpolate_eq_interpolate", "kind": "lemma", "line": 226},
-  {"name": "CompPoly.CPolynomial.CLagrange.interpolatePow", "kind": "def", "line": 237},
-  {"name": "CompPoly.CPolynomial.CLagrange.eq_of_pow_eq_pow_of_lt_orderOf", "kind": "theorem", "line": 243},
-  {"name": "CompPoly.CPolynomial.CLagrange.eval_interpolatePow_at_node", "kind": "lemma", "line": 255}
+  {"name": "CompPoly.CPolynomial.CLagrange.interpolate_mem_degreeLT", "kind": "theorem", "line": 234},
+  {"name": "CompPoly.CPolynomial.CLagrange.eval_interpolate_at_node", "kind": "theorem", "line": 242},
+  {"name": "CompPoly.CPolynomial.CLagrange.interpolatePow", "kind": "def", "line": 253},
+  {"name": "CompPoly.CPolynomial.CLagrange.eq_of_pow_eq_pow_of_lt_orderOf", "kind": "theorem", "line": 259},
+  {"name": "CompPoly.CPolynomial.CLagrange.eval_interpolatePow_at_node", "kind": "lemma", "line": 271}
  ],
  "private": [],
  "missing": [],

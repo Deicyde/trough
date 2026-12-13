@@ -1,0 +1,23 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.Arrays",
+ "file": "CompPoly/Univariate/NTTFast/Packed/Arrays.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.tabulateGo", "kind": "def", "line": 19},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.tabulate", "kind": "def", "line": 26},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.tabulate_eq", "kind": "theorem", "line": 36},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.splice", "kind": "def", "line": 40},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.size_splice", "kind": "theorem", "line": 44},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.size_splice16", "kind": "theorem", "line": 52},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.extract_extract_tail", "kind": "theorem", "line": 61},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.splice_cursor", "kind": "theorem", "line": 68},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_splice", "kind": "theorem", "line": 89},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.splice_singleton", "kind": "theorem", "line": 113}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

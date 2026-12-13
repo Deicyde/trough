@@ -1,0 +1,20 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTT.CosetBarycentric",
+ "file": "CompPoly/Univariate/NTT/CosetBarycentric.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTT.Domain.cosetNode", "kind": "def", "line": 40},
+  {"name": "CompPoly.CPolynomial.NTT.Domain.cosetNode_pow_n", "kind": "theorem", "line": 42},
+  {"name": "CompPoly.CPolynomial.NTT.Domain.cosetNode_injective", "kind": "theorem", "line": 46},
+  {"name": "CompPoly.CPolynomial.NTT.Domain.cosetNodal_eq", "kind": "theorem", "line": 51},
+  {"name": "CompPoly.CPolynomial.NTT.Domain.natCast_n_ne_zero", "kind": "theorem", "line": 70},
+  {"name": "CompPoly.CPolynomial.NTT.Domain.cosetNodalWeight_eq", "kind": "theorem", "line": 75},
+  {"name": "CompPoly.CPolynomial.NTT.Domain.aeval_eq_cosetBarycentric", "kind": "theorem", "line": 93}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

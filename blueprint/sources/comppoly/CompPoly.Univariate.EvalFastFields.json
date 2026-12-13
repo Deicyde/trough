@@ -1,0 +1,27 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.EvalFastFields",
+ "file": "CompPoly/Univariate/EvalFastFields.lean",
+ "public": [
+  {"name": "Goldilocks.Fast.evalStep", "kind": "def", "line": 24},
+  {"name": "Goldilocks.Fast.evalLazyRange", "kind": "def", "line": 31},
+  {"name": "Goldilocks.Fast.evalLazyRange_eq", "kind": "theorem", "line": 46},
+  {"name": "Montgomery.Native32.Eval.step", "kind": "def", "line": 71},
+  {"name": "Montgomery.Native32.Eval.step_nat", "kind": "theorem", "line": 79},
+  {"name": "KoalaBear.Fast.evalStep", "kind": "def", "line": 132},
+  {"name": "KoalaBear.Fast.evalLazyRange", "kind": "def", "line": 206},
+  {"name": "KoalaBear.Fast.evalLazyRange_eq", "kind": "theorem", "line": 214},
+  {"name": "BN254.Fast.evalProduct", "kind": "def", "line": 235},
+  {"name": "BN254.Fast.evalStep", "kind": "def", "line": 241},
+  {"name": "BN254.Fast.evalScalarLoop", "kind": "def", "line": 355},
+  {"name": "BN254.Fast.evalScalarRange", "kind": "def", "line": 381},
+  {"name": "BN254.Fast.evalLazyRange", "kind": "def", "line": 467},
+  {"name": "BN254.Fast.evalLazyRange_eq", "kind": "theorem", "line": 476}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

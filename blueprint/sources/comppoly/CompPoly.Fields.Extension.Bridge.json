@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CompPoly",
  "repo": "Verified-zkEVM/CompPoly",
- "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
  "module": "CompPoly.Fields.Extension.Bridge",
  "file": "CompPoly/Fields/Extension/Bridge.lean",
  "public": [
@@ -41,10 +41,11 @@
   {"name": "CompPoly.Extension.Ext.algebraMap_eq_ofBase", "kind": "theorem", "line": 370},
   {"name": "CompPoly.Extension.Ext.toQuot_sum", "kind": "theorem", "line": 372},
   {"name": "CompPoly.Extension.Ext.gen_pow_d", "kind": "theorem", "line": 381},
-  {"name": "CompPoly.Extension.Ext.aeval_gen_poly", "kind": "theorem", "line": 385},
-  {"name": "CompPoly.Extension.Ext.toQuotRingHom", "kind": "def", "line": 401},
-  {"name": "CompPoly.Extension.Ext.rt_pow_d_binomial", "kind": "theorem", "line": 416},
-  {"name": "CompPoly.Extension.Ext.gen_pow_d_binomial", "kind": "theorem", "line": 432}
+  {"name": "CompPoly.Extension.Ext.gen_pow_of_lt", "kind": "theorem", "line": 386},
+  {"name": "CompPoly.Extension.Ext.aeval_gen_poly", "kind": "theorem", "line": 396},
+  {"name": "CompPoly.Extension.Ext.toQuotRingHom", "kind": "def", "line": 412},
+  {"name": "CompPoly.Extension.Ext.rt_pow_d_binomial", "kind": "theorem", "line": 427},
+  {"name": "CompPoly.Extension.Ext.gen_pow_d_binomial", "kind": "theorem", "line": 443}
  ],
  "private": [],
  "missing": [],

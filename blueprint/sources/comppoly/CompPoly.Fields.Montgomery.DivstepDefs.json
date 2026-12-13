@@ -2,12 +2,14 @@
  "schema": "trough-ledger/v1",
  "library": "CompPoly",
  "repo": "Verified-zkEVM/CompPoly",
- "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
  "module": "CompPoly.Fields.Montgomery.DivstepDefs",
  "file": "CompPoly/Fields/Montgomery/DivstepDefs.lean",
  "public": [
   {"name": "Montgomery.gcdBitLen", "kind": "def", "line": 25},
-  {"name": "Montgomery.gcdInner", "kind": "def", "line": 38}
+  {"name": "Montgomery.gcdInner", "kind": "def", "line": 38},
+  {"name": "Montgomery.gcdInnerWord", "kind": "def", "line": 54},
+  {"name": "Montgomery.gcdInnerFast", "kind": "def", "line": 67}
  ],
  "private": [],
  "missing": [],

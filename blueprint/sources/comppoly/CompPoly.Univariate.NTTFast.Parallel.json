@@ -1,0 +1,26 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Parallel",
+ "file": "CompPoly/Univariate/NTTFast/Parallel.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.butterflyDIFRadix4Inner_append_left", "kind": "theorem", "line": 45},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.butterflyDIFRadix4Inner_append_right", "kind": "theorem", "line": 69},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.butterflyDIFRadix4Blocks_append_left", "kind": "theorem", "line": 86},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.butterflyDIFRadix4Blocks_append_right", "kind": "theorem", "line": 107},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.butterflyDIFRadix4Blocks_append", "kind": "theorem", "line": 146},
+  {"name": "CompPoly.CPolynomial.NTTFast.Parallel.step", "kind": "def", "line": 163},
+  {"name": "CompPoly.CPolynomial.NTTFast.Parallel.size_step", "kind": "theorem", "line": 169},
+  {"name": "CompPoly.CPolynomial.NTTFast.Parallel.step_append", "kind": "theorem", "line": 175},
+  {"name": "CompPoly.CPolynomial.NTTFast.Parallel.runPasses", "kind": "def", "line": 188},
+  {"name": "CompPoly.CPolynomial.NTTFast.Parallel.size_runPasses", "kind": "theorem", "line": 192},
+  {"name": "CompPoly.CPolynomial.NTTFast.Parallel.runPasses_append", "kind": "theorem", "line": 202},
+  {"name": "CompPoly.CPolynomial.NTTFast.Parallel.forwardPasses", "kind": "def", "line": 223},
+  {"name": "CompPoly.CPolynomial.NTTFast.Parallel.forwardStages_eq", "kind": "theorem", "line": 248}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

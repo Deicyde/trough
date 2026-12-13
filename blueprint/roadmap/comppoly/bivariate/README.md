@@ -2,13 +2,13 @@
 
 62 modules under `CompPoly/Bivariate/`, with 741 public declarations.
 
-This module declares nothing public by name, so it has no article: [`CompPoly.Bivariate.GuruswamiSudan`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Bivariate/GuruswamiSudan.lean).
+This module declares nothing public by name, so it has no article: [`CompPoly.Bivariate.GuruswamiSudan`](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Bivariate/GuruswamiSudan.lean).
 
-Its [README](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Bivariate/README.md) opens:
+Its [README](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Bivariate/README.md) opens:
 
-> Formally verified computable bivariate polynomials for [CompPoly](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/README.md), represented as `CPolynomial (CPolynomial R)` — polynomials in Y whose coefficients are univariate polynomials in X. Matches Mathlib's `R[X][Y]` and is compatible with [ArkLib](https://github.com/Verified-zkEVM/ArkLib)'s `Polynomial.Bivariate` interface.
+> Formally verified computable bivariate polynomials for [CompPoly](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/README.md), represented as `CPolynomial (CPolynomial R)` — polynomials in Y whose coefficients are univariate polynomials in X. Matches Mathlib's `R[X][Y]` and is compatible with [ArkLib](https://github.com/Verified-zkEVM/ArkLib)'s `Polynomial.Bivariate` interface.
 
-The docstrings, Lean statements and README text are quoted from [Verified-zkEVM/CompPoly](https://github.com/Verified-zkEVM/CompPoly) at commit [46a6c395](https://github.com/Verified-zkEVM/CompPoly/tree/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3), under its Apache-2.0 license.
+The docstrings, Lean statements and README text are quoted from [Verified-zkEVM/CompPoly](https://github.com/Verified-zkEVM/CompPoly) at commit [ab99722d](https://github.com/Verified-zkEVM/CompPoly/tree/ab99722d732540d50314d07589c202266ed0b845), under its Apache-2.0 license.
 
 - [Computable Bivariate Polynomials](basic.md)
 - [Serialization of bivariate polynomials](bytes.md)

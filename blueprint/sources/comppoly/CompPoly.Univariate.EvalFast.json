@@ -1,0 +1,25 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.EvalFast",
+ "file": "CompPoly/Univariate/EvalFast.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.evalRange", "kind": "def", "line": 33},
+  {"name": "CompPoly.CPolynomial.EvalKernel", "kind": "class", "line": 37},
+  {"name": "CompPoly.CPolynomial.evalPower", "kind": "def", "line": 51},
+  {"name": "CompPoly.CPolynomial.evalPower_eq_pow", "kind": "theorem", "line": 59},
+  {"name": "CompPoly.CPolynomial.evalParallelTask", "kind": "def", "line": 76},
+  {"name": "CompPoly.CPolynomial.evalJoin", "kind": "def", "line": 89},
+  {"name": "CompPoly.CPolynomial.evalParallel", "kind": "def", "line": 98},
+  {"name": "CompPoly.CPolynomial.evalFast", "kind": "def", "line": 109},
+  {"name": "CompPoly.CPolynomial.evalParallelTask_get_eq_evalRange", "kind": "theorem", "line": 137},
+  {"name": "CompPoly.CPolynomial.evalParallel_eq_evalRange", "kind": "theorem", "line": 152},
+  {"name": "CompPoly.CPolynomial.evalFast_eq_evalHorner", "kind": "theorem", "line": 167},
+  {"name": "CompPoly.CPolynomial.evalFast_eq_eval", "kind": "theorem", "line": 173}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

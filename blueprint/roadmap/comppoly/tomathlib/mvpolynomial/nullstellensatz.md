@@ -7,13 +7,13 @@ proof: formalized
 
 # Polynomials of degree at most one per variable
 
-`CompPoly.ToMathlib.MvPolynomial.Nullstellensatz`, in [CompPoly/ToMathlib/MvPolynomial/Nullstellensatz.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/ToMathlib/MvPolynomial/Nullstellensatz.lean), by Thomas Coratger.
+`CompPoly.ToMathlib.MvPolynomial.Nullstellensatz`, in [CompPoly/ToMathlib/MvPolynomial/Nullstellensatz.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/ToMathlib/MvPolynomial/Nullstellensatz.lean), by Thomas Coratger.
 
 > Such a polynomial is fixed by its values on the Boolean hypercube $\{0, 1\}^\sigma$.
 >
 > This is a corollary of the combinatorial Nullstellensatz.
 
-`MvPolynomial.eq_of_degreeOf_le_one_of_eval_zeroOne` (theorem, [line 30](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/ToMathlib/MvPolynomial/Nullstellensatz.lean#L30))
+`MvPolynomial.eq_of_degreeOf_le_one_of_eval_zeroOne` (theorem, [line 30](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/ToMathlib/MvPolynomial/Nullstellensatz.lean#L30))
 
 > Two polynomials of degree at most one per variable that agree on the hypercube are equal.
 >
@@ -31,5 +31,5 @@ Its statements use no other CompPoly module's declarations.
 
 ## Sources
 
-- [CompPoly/ToMathlib/MvPolynomial/Nullstellensatz.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/ToMathlib/MvPolynomial/Nullstellensatz.lean)
+- [CompPoly/ToMathlib/MvPolynomial/Nullstellensatz.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/ToMathlib/MvPolynomial/Nullstellensatz.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.ToMathlib.MvPolynomial.Nullstellensatz.json)

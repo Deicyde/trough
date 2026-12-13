@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CompPoly",
  "repo": "Verified-zkEVM/CompPoly",
- "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
  "module": "CompPoly.Fields.Montgomery.Native64x4Mul",
  "file": "CompPoly/Fields/Montgomery/Native64x4Mul.lean",
  "public": [
@@ -13,7 +13,9 @@
   {"name": "Montgomery.Native64x4.mulAccum_spec", "kind": "theorem", "line": 77},
   {"name": "Montgomery.Native64x4.mulReduce_spec", "kind": "theorem", "line": 98},
   {"name": "Montgomery.Native64x4.mulRound_spec", "kind": "theorem", "line": 128},
-  {"name": "Montgomery.Native64x4.mul_spec", "kind": "theorem", "line": 174}
+  {"name": "Montgomery.Native64x4.mulUnreduced_spec", "kind": "theorem", "line": 160},
+  {"name": "Montgomery.Native64x4.mul_spec", "kind": "theorem", "line": 190},
+  {"name": "Montgomery.Native64x4.squareCached_eq_mul", "kind": "theorem", "line": 211}
  ],
  "private": [],
  "missing": [],

@@ -7,7 +7,7 @@ proof: formalized
 
 # Fast GHASH arithmetic: runtime definitions (zero-import)
 
-`CompPoly.Fields.Binary.BF128Ghash.Fast.Defs`, in [CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean), by Quang Dao.
+`CompPoly.Fields.Binary.BF128Ghash.Fast.Defs`, in [CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean), by Quang Dao.
 
 > The runtime definitions of the two-limb GHASH carrier `FastBF128Ghash`. An element of
 > `GF(2)[X] / (X^128 + X^7 + X^2 + X + 1)` is stored in the polynomial basis of
@@ -36,7 +36,7 @@ proof: formalized
 
 > ## The two-limb carrier
 
-`BF128Ghash.Fast.FastBF128Ghash` (structure, [line 82](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L82))
+`BF128Ghash.Fast.FastBF128Ghash` (structure, [line 82](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L82))
 
 > An element of `GF(2)[X] / (X^128 + X^7 + X^2 + X + 1)` in the polynomial basis, as two
 > limbs: `lo` holds the coefficients of `X^0` to `X^63`, and `hi` those of `X^64` to
@@ -51,7 +51,7 @@ structure FastBF128Ghash where
   deriving DecidableEq, Inhabited, Repr
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.zero` (definition, [line 94](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L94))
+`BF128Ghash.Fast.FastBF128Ghash.zero` (definition, [line 94](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L94))
 
 > Zero.
 
@@ -59,7 +59,7 @@ structure FastBF128Ghash where
 def zero : FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.one` (definition, [line 97](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L97))
+`BF128Ghash.Fast.FastBF128Ghash.one` (definition, [line 97](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L97))
 
 > One.
 
@@ -67,7 +67,7 @@ def zero : FastBF128Ghash
 def one : FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.add` (definition, [line 100](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L100))
+`BF128Ghash.Fast.FastBF128Ghash.add` (definition, [line 100](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L100))
 
 > Addition is limbwise exclusive-or.
 
@@ -75,7 +75,7 @@ def one : FastBF128Ghash
 def add (a b : FastBF128Ghash) : FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.reduce` (definition, [line 105](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L105))
+`BF128Ghash.Fast.FastBF128Ghash.reduce` (definition, [line 105](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L105))
 
 > Reduce the 256-bit carry-less product `w0 + w1 X^64 + w2 X^128 + w3 X^192` modulo
 > `X^128 + X^7 + X^2 + X + 1`. The limb `w3` folds into `w1` and `w2` through
@@ -85,7 +85,7 @@ def add (a b : FastBF128Ghash) : FastBF128Ghash
 def reduce (w0 w1 w2 w3 : UInt64) : FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.mul` (definition, [line 113](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L113))
+`BF128Ghash.Fast.FastBF128Ghash.mul` (definition, [line 113](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L113))
 
 > Multiplication: Karatsuba over the limbs, with each 64-by-64 product from `bmul64` and
 > `bmul64Hi`, then `reduce`.
@@ -94,7 +94,7 @@ def reduce (w0 w1 w2 w3 : UInt64) : FastBF128Ghash
 def mul (a b : FastBF128Ghash) : FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.square` (definition, [line 136](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L136))
+`BF128Ghash.Fast.FastBF128Ghash.square` (definition, [line 136](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L136))
 
 > Squaring: spread each 32-bit quarter of the limbs into one limb of the carry-less square,
 > then `reduce`.
@@ -103,7 +103,7 @@ def mul (a b : FastBF128Ghash) : FastBF128Ghash
 def square (a : FastBF128Ghash) : FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.powTwoPow` (definition, [line 140](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L140))
+`BF128Ghash.Fast.FastBF128Ghash.powTwoPow` (definition, [line 140](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L140))
 
 > `a ^ (2 ^ k)`, by repeated squaring.
 
@@ -111,7 +111,7 @@ def square (a : FastBF128Ghash) : FastBF128Ghash
 def powTwoPow (a : FastBF128Ghash) : Nat → FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.inv` (definition, [line 146](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L146))
+`BF128Ghash.Fast.FastBF128Ghash.inv` (definition, [line 146](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L146))
 
 > Inversion by the Itoh–Tsujii addition chain of `BF128Ghash.invItohTsujii`.
 > Zero maps to zero, and a nonzero `a` maps to `a ^ (2 ^ 128 - 2)`.
@@ -120,7 +120,7 @@ def powTwoPow (a : FastBF128Ghash) : Nat → FastBF128Ghash
 def inv (a : FastBF128Ghash) : FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.npowGo` (definition, [line 164](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L164))
+`BF128Ghash.Fast.FastBF128Ghash.npowGo` (definition, [line 164](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L164))
 
 > `acc * base ^ n`, by binary exponentiation from the low bit of `n`.
 
@@ -128,7 +128,7 @@ def inv (a : FastBF128Ghash) : FastBF128Ghash
 def npowGo (acc base : FastBF128Ghash) (n : Nat) : FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.npow` (definition, [line 172](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L172))
+`BF128Ghash.Fast.FastBF128Ghash.npow` (definition, [line 172](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L172))
 
 > `a ^ n`, by binary exponentiation.
 
@@ -136,7 +136,7 @@ def npowGo (acc base : FastBF128Ghash) (n : Nat) : FastBF128Ghash
 def npow (a : FastBF128Ghash) (n : Nat) : FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.ofNat` (definition, [line 175](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L175))
+`BF128Ghash.Fast.FastBF128Ghash.ofNat` (definition, [line 175](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L175))
 
 > Truncating constructor from `Nat`, low limb first.
 
@@ -144,7 +144,7 @@ def npow (a : FastBF128Ghash) (n : Nat) : FastBF128Ghash
 def ofNat (n : Nat) : FastBF128Ghash
 ```
 
-`BF128Ghash.Fast.FastBF128Ghash.toNat` (definition, [line 178](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L178))
+`BF128Ghash.Fast.FastBF128Ghash.toNat` (definition, [line 178](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean#L178))
 
 > The polynomial-basis word of an element, as a natural number.
 
@@ -158,5 +158,5 @@ def toNat (v : FastBF128Ghash) : Nat
 
 ## Sources
 
-- [CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean)
+- [CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean)
 - [Declaration ledger](../../../../../../sources/comppoly/CompPoly.Fields.Binary.BF128Ghash.Fast.Defs.json)

@@ -1,0 +1,15 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.BatchCorrectness",
+ "file": "CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.getD_step16Field", "kind": "theorem", "line": 20},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.step16Field_eq_quadCells", "kind": "theorem", "line": 80}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

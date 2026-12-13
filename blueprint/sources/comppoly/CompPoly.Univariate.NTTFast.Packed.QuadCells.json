@@ -1,0 +1,18 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.QuadCells",
+ "file": "CompPoly/Univariate/NTTFast/Packed/QuadCells.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.quadCells", "kind": "def", "line": 18},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.size_quadCells", "kind": "theorem", "line": 28},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_quadCells", "kind": "theorem", "line": 36},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.butterflyDIFRadix4Inner_eq_quadCells", "kind": "theorem", "line": 50},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.quadCells_add", "kind": "theorem", "line": 68}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

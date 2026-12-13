@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.PassRefinement",
+ "file": "CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.fold_inner16_encode", "kind": "theorem", "line": 23},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.blocks16Loop_congr", "kind": "theorem", "line": 52},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.blocks16Loop_encode", "kind": "theorem", "line": 60},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.blocks16Loop_encode_pass", "kind": "theorem", "line": 97}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

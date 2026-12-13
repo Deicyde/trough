@@ -1,0 +1,25 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.FieldStorage",
+ "file": "CompPoly/Univariate/NTTFast/Packed/FieldStorage.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.encode_eq_map_val", "kind": "theorem", "line": 25},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.size_encode_fields", "kind": "theorem", "line": 31},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_map_val", "kind": "theorem", "line": 36},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.map_val_extract", "kind": "theorem", "line": 48},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.readUOffset_encode", "kind": "theorem", "line": 54},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.read_encode", "kind": "theorem", "line": 62},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.write16U_encode", "kind": "theorem", "line": 70},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.write_encode", "kind": "theorem", "line": 107},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.write_prefix", "kind": "theorem", "line": 130},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.generateGo_encodeWords", "kind": "theorem", "line": 164},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.generate_eq", "kind": "theorem", "line": 182},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.encodeFields_eq", "kind": "theorem", "line": 193}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

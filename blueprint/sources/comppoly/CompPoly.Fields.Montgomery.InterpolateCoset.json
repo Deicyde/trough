@@ -1,0 +1,29 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Fields.Montgomery.InterpolateCoset",
+ "file": "CompPoly/Fields/Montgomery/InterpolateCoset.lean",
+ "public": [
+  {"name": "Montgomery.Native32.Ext4.powTwo", "kind": "def", "line": 35},
+  {"name": "Montgomery.Native32.Ext4.toSpec_powTwo", "kind": "theorem", "line": 39},
+  {"name": "Montgomery.Native32.Ext4.toSpec_foldl_add", "kind": "theorem", "line": 47},
+  {"name": "Montgomery.Native32.cosetNodes", "kind": "def", "line": 64},
+  {"name": "Montgomery.Native32.cosetWeights", "kind": "def", "line": 69},
+  {"name": "Montgomery.Native32.cosetFactor", "kind": "def", "line": 75},
+  {"name": "Montgomery.Native32.interpolateCoset", "kind": "def", "line": 83},
+  {"name": "Montgomery.Native32.getElem_prefixProducts_replicate", "kind": "theorem", "line": 99},
+  {"name": "Montgomery.Native32.length_cosetNodes", "kind": "theorem", "line": 115},
+  {"name": "Montgomery.Native32.getElem_cosetNodes", "kind": "theorem", "line": 119},
+  {"name": "Montgomery.Native32.length_cosetWeights", "kind": "theorem", "line": 123},
+  {"name": "Montgomery.Native32.toSpec_getElem_cosetWeights", "kind": "theorem", "line": 128},
+  {"name": "Montgomery.Native32.size_interpolateCoset", "kind": "theorem", "line": 158},
+  {"name": "Montgomery.Native32.toSpec_getElem_interpolateCoset", "kind": "theorem", "line": 165},
+  {"name": "Montgomery.Native32.toSpec_ne_cosetNode", "kind": "theorem", "line": 187},
+  {"name": "Montgomery.Native32.toSpec_interpolateCoset", "kind": "theorem", "line": 199}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

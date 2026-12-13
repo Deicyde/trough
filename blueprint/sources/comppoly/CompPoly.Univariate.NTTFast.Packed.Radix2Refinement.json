@@ -1,0 +1,22 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.Radix2Refinement",
+ "file": "CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.butterflyDIFInner_succ", "kind": "theorem", "line": 32},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.butterflyDIFInner_split", "kind": "theorem", "line": 42},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.pair16Field", "kind": "def", "line": 63},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.pair16_encode", "kind": "theorem", "line": 68},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.pair16Field_eq", "kind": "theorem", "line": 83},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.pair16Loop_congr", "kind": "theorem", "line": 119},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.pair16Loop_encode", "kind": "theorem", "line": 126},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.pairInner_encode", "kind": "theorem", "line": 151},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.pairs_encode", "kind": "theorem", "line": 171}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

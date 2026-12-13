@@ -1,0 +1,26 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+ "file": "CompPoly/Univariate/NTTFast/Packed/Arithmetic.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.reduceOnce", "kind": "def", "line": 27},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.add", "kind": "def", "line": 32},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.sub", "kind": "def", "line": 36},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.mul", "kind": "def", "line": 45},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.ofWord", "kind": "def", "line": 50},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.ofWord_val", "kind": "theorem", "line": 55},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.reduceOnce_eq", "kind": "theorem", "line": 60},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.add_val", "kind": "theorem", "line": 69},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.sub_eq", "kind": "theorem", "line": 74},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.sub_val", "kind": "theorem", "line": 83},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.mont_quotients", "kind": "theorem", "line": 90},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.mul_eq_reduceOnce", "kind": "theorem", "line": 115},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.mul_val", "kind": "theorem", "line": 209}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

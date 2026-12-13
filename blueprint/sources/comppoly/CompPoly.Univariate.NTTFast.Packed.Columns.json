@@ -1,0 +1,18 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.Columns",
+ "file": "CompPoly/Univariate/NTTFast/Packed/Columns.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.gatherWords", "kind": "def", "line": 28},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.columnWords", "kind": "def", "line": 34},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.leafWords", "kind": "def", "line": 42},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.runColumns", "kind": "def", "line": 50},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.run", "kind": "def", "line": 63}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

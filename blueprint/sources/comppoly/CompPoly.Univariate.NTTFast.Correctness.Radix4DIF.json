@@ -2,13 +2,14 @@
  "schema": "trough-ledger/v1",
  "library": "CompPoly",
  "repo": "Verified-zkEVM/CompPoly",
- "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
  "module": "CompPoly.Univariate.NTTFast.Correctness.Radix4DIF",
  "file": "CompPoly/Univariate/NTTFast/Correctness/Radix4DIF.lean",
  "public": [
   {"name": "CompPoly.CPolynomial.NTTFast.Plan.radix4DIFCell", "kind": "def", "line": 180},
   {"name": "CompPoly.CPolynomial.NTTFast.Plan.size_radix4DIFCell", "kind": "theorem", "line": 193},
-  {"name": "CompPoly.CPolynomial.NTTFast.Plan.runStagesDIFRadix4WithTwiddles_correct", "kind": "theorem", "line": 727}
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.runStagesDIFRadix4WithTwiddles_eq_top", "kind": "theorem", "line": 759},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.runStagesDIFRadix4WithTwiddles_correct", "kind": "theorem", "line": 794}
  ],
  "private": [],
  "missing": [],

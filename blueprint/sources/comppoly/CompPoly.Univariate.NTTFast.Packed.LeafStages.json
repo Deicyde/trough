@@ -1,0 +1,31 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.LeafStages",
+ "file": "CompPoly/Univariate/NTTFast/Packed/LeafStages.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.splice8", "kind": "def", "line": 26},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.size_splice8", "kind": "theorem", "line": 31},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_splice8_in", "kind": "theorem", "line": 36},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_splice8_out", "kind": "theorem", "line": 49},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.size_literal8", "kind": "theorem", "line": 56},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.splice8_eq_splice", "kind": "theorem", "line": 60},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage8Field", "kind": "def", "line": 76},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage4Field", "kind": "def", "line": 81},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage2Field", "kind": "def", "line": 86},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage1Field", "kind": "def", "line": 91},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage8Field", "kind": "theorem", "line": 94},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage8Field_eq", "kind": "theorem", "line": 100},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage4Field", "kind": "theorem", "line": 118},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage4Field_eq", "kind": "theorem", "line": 124},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage2Field", "kind": "theorem", "line": 142},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage2Field_eq", "kind": "theorem", "line": 148},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage1Field", "kind": "theorem", "line": 166},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage1Field_eq", "kind": "theorem", "line": 172}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

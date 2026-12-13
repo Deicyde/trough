@@ -1,0 +1,28 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Data.List.BatchInv",
+ "file": "CompPoly/Data/List/BatchInv.lean",
+ "public": [
+  {"name": "CompPoly.List.prefixProducts", "kind": "def", "line": 35},
+  {"name": "CompPoly.List.productFrom", "kind": "def", "line": 40},
+  {"name": "CompPoly.List.batchInvGo", "kind": "def", "line": 46},
+  {"name": "CompPoly.List.batchInv", "kind": "def", "line": 51},
+  {"name": "CompPoly.List.length_prefixProducts", "kind": "theorem", "line": 54},
+  {"name": "CompPoly.List.length_batchInvGo", "kind": "theorem", "line": 60},
+  {"name": "CompPoly.List.length_batchInv", "kind": "theorem", "line": 71},
+  {"name": "CompPoly.List.prefixProducts_map", "kind": "theorem", "line": 84},
+  {"name": "CompPoly.List.productFrom_map", "kind": "theorem", "line": 90},
+  {"name": "CompPoly.List.batchInvGo_map", "kind": "theorem", "line": 96},
+  {"name": "CompPoly.List.batchInv_map", "kind": "theorem", "line": 109},
+  {"name": "CompPoly.List.productFrom_eq", "kind": "theorem", "line": 125},
+  {"name": "CompPoly.List.prefixProducts_append_singleton", "kind": "theorem", "line": 130},
+  {"name": "CompPoly.List.batchInvGo_spec_reverse", "kind": "theorem", "line": 137},
+  {"name": "CompPoly.List.batchInv_eq", "kind": "theorem", "line": 160}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

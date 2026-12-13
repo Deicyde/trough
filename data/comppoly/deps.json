@@ -1,15 +1,38 @@
 {"stats":
- {"theorems_with_proof": 13583,
-  "theorems": 13583,
-  "statement_edges": 1450,
-  "requested": 6798,
-  "proof_edges": 703,
-  "private": 0,
-  "modules": 417,
+ {"theorems_with_proof": 20500,
+  "theorems": 20500,
+  "statement_edges": 1749,
+  "requested": 7808,
+  "proof_edges": 849,
+  "private": 23,
+  "modules": 482,
   "missing": 0},
  "schema": "trough-library-deps/v1",
- "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
- "private": [],
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "private":
+ ["CompPoly.CPolynomial.NTTFast.Packed.Unrolled.Dialect",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.add",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.lastHalf",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.layers",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.leaf16",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.leafStage",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.lets",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.line",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.lit",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.mul",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.mul16",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.name",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.pair16",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.pair16Scaled",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.read",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.scaledRead",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.step16",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.store16",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.sub",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.tile16",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.tile8",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.transposeStep",
+  "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.twiddles"],
  "modules":
  {"CompPoly.Univariate.Vanishing":
   {"statement":
@@ -456,6 +479,8 @@
   "CompPoly.Univariate.Quotient.Core":
   {"statement": ["CompPoly.Univariate.Raw.Core", "CompPoly.Univariate.Raw.Ops"],
    "proof": ["CompPoly.Data.Array.Lemmas", "CompPoly.Univariate.Raw.Proofs"]},
+  "CompPoly.Univariate.NTTFast.Reverse32":
+  {"statement": ["CompPoly.Univariate.NTT.Transform"], "proof": []},
   "CompPoly.Univariate.NTTFast.Plan":
   {"statement":
    ["CompPoly.Univariate.Basic",
@@ -463,6 +488,408 @@
     "CompPoly.Univariate.NTT.FastMul",
     "CompPoly.Univariate.Raw.Core"],
    "proof": []},
+  "CompPoly.Univariate.NTTFast.Permutation":
+  {"statement": ["CompPoly.Univariate.NTT.Transform"], "proof": []},
+  "CompPoly.Univariate.NTTFast.Parallel":
+  {"statement":
+   ["CompPoly.Univariate.NTT.Domain",
+    "CompPoly.Univariate.NTTFast.Butterfly",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof": ["CompPoly.Univariate.NTTFast.Correctness.Basic"]},
+  "CompPoly.Univariate.NTTFast.Packed.Unrolled": {"statement": [], "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.Twiddles":
+  {"statement":
+   ["CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTT.Domain",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof": ["CompPoly.Univariate.NTTFast.Correctness.Basic"]},
+  "CompPoly.Univariate.NTTFast.Packed.StorageLemmas":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Pack",
+    "CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Univariate.NTTFast.Packed.Native"],
+   "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.Rows":
+  {"statement": ["CompPoly.Data.ByteArray.Packed"], "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.Radix4Lemmas":
+  {"statement": ["CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas"]},
+  "CompPoly.Univariate.NTTFast.Packed.Radix2Refinement":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.Native",
+    "CompPoly.Univariate.NTTFast.Packed.Rows",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+    "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.ButterflyLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage"]},
+  "CompPoly.Univariate.NTTFast.Packed.QuadCells":
+  {"statement":
+   ["CompPoly.Univariate.NTTFast.Packed.Radix4Lemmas", "CompPoly.Univariate.NTTFast.Plan"],
+   "proof": ["CompPoly.Univariate.NTTFast.Correctness.Basic"]},
+  "CompPoly.Univariate.NTTFast.Packed.Plan":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTT.Domain",
+    "CompPoly.Univariate.NTT.Forward",
+    "CompPoly.Univariate.NTT.Inverse",
+    "CompPoly.Univariate.NTTFast.Packed.Columns",
+    "CompPoly.Univariate.NTTFast.Packed.Native",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.ColumnsCorrectness",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage"]},
+  "CompPoly.Univariate.NTTFast.Packed.PassRefinement":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Packed.Native",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Correctness.Radix4DIF",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage",
+    "CompPoly.Univariate.NTTFast.Packed.Folds",
+    "CompPoly.Univariate.NTTFast.Packed.LoopRefinement",
+    "CompPoly.Univariate.NTTFast.Packed.QuadCells"]},
+  "CompPoly.Univariate.NTTFast.Packed.NativeOrderCorrectness":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Pack",
+    "CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTT.Transform",
+    "CompPoly.Univariate.NTTFast.Packed.Decoder",
+    "CompPoly.Univariate.NTTFast.Packed.Native",
+    "CompPoly.Univariate.NTTFast.Packed.NativeOrder",
+    "CompPoly.Univariate.NTTFast.Packed.Rows"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.BitReversal",
+    "CompPoly.Univariate.NTTFast.Packed.DifSpec",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage",
+    "CompPoly.Univariate.NTTFast.Packed.StorageLemmas"]},
+  "CompPoly.Univariate.NTTFast.Packed.NativeOrder":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Pack",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+    "CompPoly.Univariate.NTTFast.Packed.Native"],
+   "proof": ["CompPoly.Data.ByteArray.Packed"]},
+  "CompPoly.Univariate.NTTFast.Packed.NativeLastCorrectness":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTT.Domain",
+    "CompPoly.Univariate.NTT.Transform",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.Decoder",
+    "CompPoly.Univariate.NTTFast.Packed.KernelCorrectness",
+    "CompPoly.Univariate.NTTFast.Packed.KernelModels",
+    "CompPoly.Univariate.NTTFast.Packed.Native",
+    "CompPoly.Univariate.NTTFast.Packed.NativeLast",
+    "CompPoly.Univariate.NTTFast.Packed.NativeOrder",
+    "CompPoly.Univariate.NTTFast.Packed.Twiddles",
+    "CompPoly.Univariate.NTTFast.Plan",
+    "CompPoly.Univariate.NTTFast.Reverse32"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Butterfly",
+    "CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Correctness.Radix4DIF",
+    "CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+    "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.BitReversal",
+    "CompPoly.Univariate.NTTFast.Packed.DifSpec",
+    "CompPoly.Univariate.NTTFast.Packed.Expressions",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage",
+    "CompPoly.Univariate.NTTFast.Packed.Folds",
+    "CompPoly.Univariate.NTTFast.Packed.KernelSpecialization",
+    "CompPoly.Univariate.NTTFast.Packed.LeafLayers",
+    "CompPoly.Univariate.NTTFast.Packed.LocalLayers",
+    "CompPoly.Univariate.NTTFast.Packed.PassRefinement",
+    "CompPoly.Univariate.NTTFast.Packed.Radix2Refinement",
+    "CompPoly.Univariate.NTTFast.Packed.StorageLemmas",
+    "CompPoly.Univariate.NTTFast.Permutation"]},
+  "CompPoly.Univariate.NTTFast.Packed.NativeLast":
+  {"statement":
+   ["CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+    "CompPoly.Univariate.NTTFast.Packed.Native",
+    "CompPoly.Univariate.NTTFast.Packed.NativeOrder",
+    "CompPoly.Univariate.NTTFast.Reverse32"],
+   "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.Native":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Pack",
+    "CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Reverse32"],
+   "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.LoopRefinement":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Packed.Native",
+    "CompPoly.Univariate.NTTFast.Packed.QuadCells",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+    "CompPoly.Univariate.NTTFast.Packed.BatchCorrectness",
+    "CompPoly.Univariate.NTTFast.Packed.Expressions",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage",
+    "CompPoly.Univariate.NTTFast.Packed.KernelModels",
+    "CompPoly.Univariate.NTTFast.Packed.KernelRefinement",
+    "CompPoly.Univariate.NTTFast.Packed.KernelSpecialization"]},
+  "CompPoly.Univariate.NTTFast.Packed.LocalLayers":
+  {"statement":
+   ["CompPoly.Univariate.NTTFast.Packed.KernelCorrectness",
+    "CompPoly.Univariate.NTTFast.Packed.LeafLayers",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Correctness.Radix4DIF"]},
+  "CompPoly.Univariate.NTTFast.Packed.LeafStages":
+  {"statement":
+   ["CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.Expressions",
+    "CompPoly.Univariate.NTTFast.Packed.LeafLayers"],
+   "proof": ["CompPoly.Univariate.NTTFast.Packed.ArrayLemmas"]},
+  "CompPoly.Univariate.NTTFast.Packed.LeafLayers":
+  {"statement": ["CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Packed.ButterflyLemmas"]},
+  "CompPoly.Univariate.NTTFast.Packed.KernelSpecialization":
+  {"statement":
+   ["CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Packed.Expressions",
+    "CompPoly.Univariate.NTTFast.Packed.KernelModels"],
+   "proof": ["CompPoly.Univariate.NTTFast.Packed.Arrays"]},
+  "CompPoly.Univariate.NTTFast.Packed.KernelRefinement":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Packed.KernelModels",
+    "CompPoly.Univariate.NTTFast.Packed.Native"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage"]},
+  "CompPoly.Univariate.NTTFast.Packed.KernelModels":
+  {"statement":
+   ["CompPoly.Fields.Montgomery.Native32Field", "CompPoly.Univariate.NTTFast.Packed.Arrays"],
+   "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.KernelCorrectness":
+  {"statement":
+   ["CompPoly.Univariate.NTTFast.Packed.Expressions",
+    "CompPoly.Univariate.NTTFast.Packed.LeafLayers"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.Native"]},
+  "CompPoly.Univariate.NTTFast.Packed.Instances":
+  {"statement":
+   ["CompPoly.Fields.BabyBear.Basic",
+    "CompPoly.Fields.BabyBear.Fast",
+    "CompPoly.Fields.KoalaBear.Basic",
+    "CompPoly.Fields.KoalaBear.Fast",
+    "CompPoly.Univariate.NTTFast.Packed.Columns",
+    "CompPoly.Univariate.NTTFast.Packed.CosetLde",
+    "CompPoly.Univariate.NTTFast.Packed.Plan"],
+   "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.Folds":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field"],
+   "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.FieldStorage":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.Native"],
+   "proof": ["CompPoly.Univariate.NTTFast.Packed.StorageLemmas"]},
+  "CompPoly.Univariate.NTTFast.Packed.Expressions":
+  {"statement": ["CompPoly.Univariate.NTTFast.Packed.Arrays"], "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.DifSpec":
+  {"statement":
+   ["CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTT.Domain",
+    "CompPoly.Univariate.NTT.Forward",
+    "CompPoly.Univariate.NTT.Transform",
+    "CompPoly.Univariate.NTTFast.Packed.Decoder",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Correctness.Radix4DIF",
+    "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+    "CompPoly.Univariate.NTTFast.Permutation"]},
+  "CompPoly.Univariate.NTTFast.Packed.Decoder":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTT.Transform",
+    "CompPoly.Univariate.NTTFast.Packed.Native",
+    "CompPoly.Univariate.NTTFast.Reverse32"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage"]},
+  "CompPoly.Univariate.NTTFast.Packed.CosetLdeTransposes":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Pack",
+    "CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.CosetLde",
+    "CompPoly.Univariate.NTTFast.Packed.Native"],
+   "proof":
+   ["CompPoly.Univariate.NTT.Transform",
+    "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage",
+    "CompPoly.Univariate.NTTFast.Packed.NativeOrder",
+    "CompPoly.Univariate.NTTFast.Packed.NativeOrderCorrectness",
+    "CompPoly.Univariate.NTTFast.Packed.Rows",
+    "CompPoly.Univariate.NTTFast.Packed.StorageLemmas"]},
+  "CompPoly.Univariate.NTTFast.Packed.CosetLdeCorrectness":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.Basic",
+    "CompPoly.Univariate.Lagrange",
+    "CompPoly.Univariate.NTT.Domain",
+    "CompPoly.Univariate.NTT.Forward",
+    "CompPoly.Univariate.NTT.Transform",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.CosetLde",
+    "CompPoly.Univariate.NTTFast.Packed.CosetLdeTransposes",
+    "CompPoly.Univariate.NTTFast.Packed.DifSpec",
+    "CompPoly.Univariate.NTTFast.Packed.KernelCorrectness",
+    "CompPoly.Univariate.NTTFast.Packed.KernelModels",
+    "CompPoly.Univariate.NTTFast.Packed.LeafLayers",
+    "CompPoly.Univariate.NTTFast.Packed.LeafStages",
+    "CompPoly.Univariate.NTTFast.Packed.Native",
+    "CompPoly.Univariate.NTTFast.Packed.NativeLast",
+    "CompPoly.Univariate.NTTFast.Packed.Twiddles",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Data.Tasks",
+    "CompPoly.Univariate.NTT.Coset",
+    "CompPoly.Univariate.NTT.Interpolation",
+    "CompPoly.Univariate.NTT.Inverse",
+    "CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Coset",
+    "CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+    "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.BitReversal",
+    "CompPoly.Univariate.NTTFast.Packed.ButterflyLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.Decoder",
+    "CompPoly.Univariate.NTTFast.Packed.Expressions",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage",
+    "CompPoly.Univariate.NTTFast.Packed.Folds",
+    "CompPoly.Univariate.NTTFast.Packed.KernelSpecialization",
+    "CompPoly.Univariate.NTTFast.Packed.LocalLayers",
+    "CompPoly.Univariate.NTTFast.Packed.NativeLastCorrectness",
+    "CompPoly.Univariate.NTTFast.Packed.Radix2Refinement",
+    "CompPoly.Univariate.NTTFast.Packed.Rows",
+    "CompPoly.Univariate.NTTFast.Packed.StorageLemmas",
+    "CompPoly.Univariate.Raw.Core",
+    "CompPoly.Univariate.Raw.Ops",
+    "CompPoly.Univariate.ToPoly.Core",
+    "CompPoly.Univariate.ToPoly.Impl"]},
+  "CompPoly.Univariate.NTTFast.Packed.CosetLde":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Pack",
+    "CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Data.Tasks",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTT.Domain",
+    "CompPoly.Univariate.NTT.Transform",
+    "CompPoly.Univariate.NTTFast.Coset",
+    "CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+    "CompPoly.Univariate.NTTFast.Packed.DifSpec",
+    "CompPoly.Univariate.NTTFast.Packed.Native",
+    "CompPoly.Univariate.NTTFast.Packed.NativeLast",
+    "CompPoly.Univariate.NTTFast.Packed.NativeOrder",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof": ["CompPoly.Univariate.NTTFast.Packed.FieldStorage"]},
+  "CompPoly.Univariate.NTTFast.Packed.ColumnsCorrectness":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTT.Domain",
+    "CompPoly.Univariate.NTT.Forward",
+    "CompPoly.Univariate.NTTFast.Columns",
+    "CompPoly.Univariate.NTTFast.Packed.Columns",
+    "CompPoly.Univariate.NTTFast.Packed.Decoder",
+    "CompPoly.Univariate.NTTFast.Packed.DifSpec",
+    "CompPoly.Univariate.NTTFast.Parallel",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Data.Tasks",
+    "CompPoly.Univariate.NTTFast.Butterfly",
+    "CompPoly.Univariate.NTTFast.ColumnsCorrectness",
+    "CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.FieldStorage",
+    "CompPoly.Univariate.NTTFast.Packed.Folds",
+    "CompPoly.Univariate.NTTFast.Packed.NativeLast",
+    "CompPoly.Univariate.NTTFast.Packed.NativeLastCorrectness",
+    "CompPoly.Univariate.NTTFast.Packed.NativeOrder",
+    "CompPoly.Univariate.NTTFast.Packed.NativeOrderCorrectness",
+    "CompPoly.Univariate.NTTFast.Packed.Twiddles"]},
+  "CompPoly.Univariate.NTTFast.Packed.Columns":
+  {"statement":
+   ["CompPoly.Data.Tasks",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Columns",
+    "CompPoly.Univariate.NTTFast.Packed.NativeLast",
+    "CompPoly.Univariate.NTTFast.Packed.NativeOrder"],
+   "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.ButterflyLemmas":
+  {"statement": ["CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas"]},
+  "CompPoly.Univariate.NTTFast.Packed.BitReversal":
+  {"statement": ["CompPoly.Univariate.NTT.Transform"],
+   "proof": ["CompPoly.Univariate.NTTFast.Reverse32"]},
+  "CompPoly.Univariate.NTTFast.Packed.BatchCorrectness":
+  {"statement":
+   ["CompPoly.Univariate.NTTFast.Packed.Expressions",
+    "CompPoly.Univariate.NTTFast.Packed.QuadCells",
+    "CompPoly.Univariate.NTTFast.Packed.Radix4Lemmas"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+    "CompPoly.Univariate.NTTFast.Packed.Arrays",
+    "CompPoly.Univariate.NTTFast.Packed.Native"]},
+  "CompPoly.Univariate.NTTFast.Packed.Arrays": {"statement": [], "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas": {"statement": [], "proof": []},
+  "CompPoly.Univariate.NTTFast.Packed.Arithmetic":
+  {"statement": ["CompPoly.Fields.Montgomery.Native32Field"], "proof": []},
   "CompPoly.Univariate.NTTFast.Interpolation":
   {"statement":
    ["CompPoly.Univariate.Basic",
@@ -569,6 +996,26 @@
     "CompPoly.Univariate.NTTFast.Plan"],
    "proof": []},
   "CompPoly.Univariate.NTTFast.Correctness": {"statement": [], "proof": []},
+  "CompPoly.Univariate.NTTFast.ColumnsCorrectness":
+  {"statement":
+   ["CompPoly.Univariate.NTT.Domain",
+    "CompPoly.Univariate.NTTFast.Butterfly",
+    "CompPoly.Univariate.NTTFast.Columns",
+    "CompPoly.Univariate.NTTFast.Packed.Radix4Lemmas",
+    "CompPoly.Univariate.NTTFast.Parallel",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof":
+   ["CompPoly.Univariate.NTTFast.Correctness.Basic",
+    "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas"]},
+  "CompPoly.Univariate.NTTFast.Columns":
+  {"statement":
+   ["CompPoly.Univariate.NTTFast.Butterfly",
+    "CompPoly.Univariate.NTTFast.Parallel",
+    "CompPoly.Univariate.NTTFast.Plan"],
+   "proof": []},
+  "CompPoly.Univariate.NTTFast.Butterfly":
+  {"statement": ["CompPoly.Univariate.NTT.Domain", "CompPoly.Univariate.NTTFast.Plan"],
+   "proof": []},
   "CompPoly.Univariate.NTT.Transform":
   {"statement": ["CompPoly.Univariate.NTT.Domain"], "proof": ["CompPoly.Data.Nat.Bitwise"]},
   "CompPoly.Univariate.NTT.KoalaBear":
@@ -639,6 +1086,9 @@
     "CompPoly.Univariate.ToPoly.Core"],
    "proof": []},
   "CompPoly.Univariate.NTT.Domain": {"statement": ["CompPoly.Univariate.Raw.Core"], "proof": []},
+  "CompPoly.Univariate.NTT.CosetBarycentric":
+  {"statement": ["CompPoly.Univariate.NTT.Domain"],
+   "proof": ["CompPoly.Univariate.NTT.Barycentric"]},
   "CompPoly.Univariate.NTT.Coset":
   {"statement":
    ["CompPoly.Univariate.Basic",
@@ -689,10 +1139,33 @@
   "CompPoly.Univariate.Lagrange":
   {"statement":
    ["CompPoly.Univariate.Basic",
+    "CompPoly.Univariate.Linear",
     "CompPoly.Univariate.Raw.Core",
     "CompPoly.Univariate.Raw.Ops",
     "CompPoly.Univariate.ToPoly.Core"],
    "proof": ["CompPoly.Univariate.ToPoly.Equiv", "CompPoly.Univariate.ToPoly.Impl"]},
+  "CompPoly.Univariate.EvalFastFields":
+  {"statement":
+   ["CompPoly.Fields.BN254.Basic",
+    "CompPoly.Fields.BN254.Fast",
+    "CompPoly.Fields.Basic",
+    "CompPoly.Fields.Goldilocks.Basic",
+    "CompPoly.Fields.Goldilocks.Fast",
+    "CompPoly.Fields.Goldilocks.FastDefs",
+    "CompPoly.Fields.KoalaBear.Basic",
+    "CompPoly.Fields.KoalaBear.Fast",
+    "CompPoly.Fields.Montgomery.Basic",
+    "CompPoly.Fields.Montgomery.Native32",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Fields.Montgomery.Native64x4Defs",
+    "CompPoly.Fields.Montgomery.Native64x4Field",
+    "CompPoly.Univariate.EvalFast"],
+   "proof":
+   ["CompPoly.Fields.Goldilocks.FastReduction",
+    "CompPoly.Fields.Montgomery.Native64x4",
+    "CompPoly.Fields.Montgomery.Native64x4Mul"]},
+  "CompPoly.Univariate.EvalFast":
+  {"statement": ["CompPoly.Univariate.Basic", "CompPoly.Univariate.Raw.Core"], "proof": []},
   "CompPoly.Univariate.EuclideanAlgorithm":
   {"statement":
    ["CompPoly.Univariate.Basic", "CompPoly.Univariate.Raw.Core", "CompPoly.Univariate.ToPoly.Core"],
@@ -724,6 +1197,18 @@
   {"statement":
    ["CompPoly.Univariate.Basic", "CompPoly.Univariate.Raw.Core", "CompPoly.Univariate.ToPoly.Core"],
    "proof": ["CompPoly.Univariate.ToPoly.Equiv", "CompPoly.Univariate.ToPoly.Impl"]},
+  "CompPoly.Univariate.DegreeLT":
+  {"statement":
+   ["CompPoly.Univariate.Basic",
+    "CompPoly.Univariate.Lagrange",
+    "CompPoly.Univariate.Linear",
+    "CompPoly.Univariate.ToPoly.Core"],
+   "proof":
+   ["CompPoly.Univariate.DivisionCorrectness",
+    "CompPoly.Univariate.Raw.Core",
+    "CompPoly.Univariate.ToPoly.Degree",
+    "CompPoly.Univariate.ToPoly.Equiv",
+    "CompPoly.Univariate.ToPoly.Impl"]},
   "CompPoly.Univariate.Context":
   {"statement":
    ["CompPoly.Univariate.Basic",
@@ -843,9 +1328,11 @@
     "CompPoly.Multivariate.Lawful",
     "CompPoly.Multivariate.MvPolyEquiv.Core"],
    "proof":
-   ["CompPoly.Multivariate.CMvMonomial",
+   ["CompPoly.Data.ExtTreeMap.ExtTreeMap",
+    "CompPoly.Multivariate.CMvMonomial",
     "CompPoly.Multivariate.MvPolyEquiv.Eval",
-    "CompPoly.Multivariate.MvPolyEquiv.Instances"]},
+    "CompPoly.Multivariate.MvPolyEquiv.Instances",
+    "CompPoly.Multivariate.Unlawful"]},
   "CompPoly.Multivariate.Unlawful":
   {"statement": ["CompPoly.Multivariate.CMvMonomial"],
    "proof": ["CompPoly.Data.ExtTreeMap.ExtTreeMap"]},
@@ -874,12 +1361,10 @@
    ["CompPoly.Multivariate.Basic",
     "CompPoly.Multivariate.CMvMonomial",
     "CompPoly.Multivariate.Lawful",
-    "CompPoly.Multivariate.Operations"],
-   "proof":
-   ["CompPoly.Multivariate.MvPolyEquiv.Core",
     "CompPoly.Multivariate.MvPolyEquiv.Eval",
     "CompPoly.Multivariate.MvPolyEquiv.Instances",
-    "CompPoly.Multivariate.Unlawful"]},
+    "CompPoly.Multivariate.Operations"],
+   "proof": ["CompPoly.Multivariate.MvPolyEquiv.Core", "CompPoly.Multivariate.Unlawful"]},
   "CompPoly.Multivariate.Operations":
   {"statement":
    ["CompPoly.Multivariate.Basic",
@@ -1478,9 +1963,22 @@
   "CompPoly.Fields.Montgomery.Native32Field":
   {"statement": ["CompPoly.Fields.Basic", "CompPoly.Fields.Montgomery.Native32"],
    "proof": ["CompPoly.Fields.Montgomery.Basic"]},
+  "CompPoly.Fields.Montgomery.Native32Ext4":
+  {"statement":
+   ["CompPoly.Data.Bytes.Codec",
+    "CompPoly.Fields.Extension.Arithmetic",
+    "CompPoly.Fields.Extension.Bridge",
+    "CompPoly.Fields.Extension.Bytes",
+    "CompPoly.Fields.Extension.Cardinality",
+    "CompPoly.Fields.Extension.Defs",
+    "CompPoly.Fields.Extension.Field",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field"],
+   "proof": ["CompPoly.Data.Bytes.Vector"]},
   "CompPoly.Fields.Montgomery.Native32Bytes":
   {"statement":
-   ["CompPoly.Data.Bytes.CanonicalNat",
+   ["CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Data.Bytes.CanonicalNat",
     "CompPoly.Data.Bytes.Codec",
     "CompPoly.Data.Bytes.LittleEndian",
     "CompPoly.Data.Classes.CanonicalNat",
@@ -1488,10 +1986,50 @@
    "proof": []},
   "CompPoly.Fields.Montgomery.Native32":
   {"statement": ["CompPoly.Fields.Montgomery.Basic"], "proof": []},
+  "CompPoly.Fields.Montgomery.InterpolateCosetPackedCorrectness":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Pack",
+    "CompPoly.Data.ByteArray.Packed",
+    "CompPoly.Fields.Extension.Arithmetic",
+    "CompPoly.Fields.Extension.Bridge",
+    "CompPoly.Fields.Extension.Cardinality",
+    "CompPoly.Fields.Extension.Field",
+    "CompPoly.Fields.Montgomery.InterpolateCoset",
+    "CompPoly.Fields.Montgomery.InterpolateCosetPacked",
+    "CompPoly.Fields.Montgomery.Native32Ext4",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTT.Domain",
+    "CompPoly.Univariate.NTTFast.Packed.Native"],
+   "proof": ["CompPoly.Univariate.NTTFast.Packed.StorageLemmas"]},
+  "CompPoly.Fields.Montgomery.InterpolateCosetPacked":
+  {"statement":
+   ["CompPoly.Data.ByteArray.Pack",
+    "CompPoly.Fields.Montgomery.InterpolateCoset",
+    "CompPoly.Fields.Montgomery.Native32Ext4",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTTFast.Packed.Native"],
+   "proof": []},
+  "CompPoly.Fields.Montgomery.InterpolateCoset":
+  {"statement":
+   ["CompPoly.Data.List.BatchInv",
+    "CompPoly.Fields.Extension.Arithmetic",
+    "CompPoly.Fields.Extension.Bridge",
+    "CompPoly.Fields.Extension.Cardinality",
+    "CompPoly.Fields.Extension.Field",
+    "CompPoly.Fields.Montgomery.Native32Ext4",
+    "CompPoly.Fields.Montgomery.Native32Field",
+    "CompPoly.Univariate.NTT.Domain"],
+   "proof": ["CompPoly.Fields.Extension.Defs", "CompPoly.Univariate.NTT.CosetBarycentric"]},
   "CompPoly.Fields.Montgomery.DivstepDefs": {"statement": [], "proof": []},
   "CompPoly.Fields.Montgomery.Divstep":
   {"statement": ["CompPoly.Fields.Montgomery.DivstepDefs"], "proof": []},
   "CompPoly.Fields.Montgomery.Basic": {"statement": [], "proof": []},
+  "CompPoly.Fields.Mersenne31.LineFold":
+  {"statement":
+   ["CompPoly.Fields.Mersenne31.Basic",
+    "CompPoly.Fields.Mersenne31.Circle",
+    "CompPoly.Fields.Mersenne31.CircleFold"],
+   "proof": ["CompPoly.Fields.Basic"]},
   "CompPoly.Fields.Mersenne31.Fast":
   {"statement": ["CompPoly.Fields.Basic", "CompPoly.Fields.Mersenne31.Basic"], "proof": []},
   "CompPoly.Fields.Mersenne31.CircleFold":
@@ -1510,6 +2048,40 @@
   "CompPoly.Fields.Mersenne31.Basic":
   {"statement": ["CompPoly.Fields.Basic"], "proof": ["CompPoly.Fields.PrattCertificate"]},
   "CompPoly.Fields.Mersenne31": {"statement": [], "proof": []},
+  "CompPoly.Fields.KoalaBear.InterpolateCoset":
+  {"statement":
+   ["CompPoly.Fields.KoalaBear.Basic",
+    "CompPoly.Fields.KoalaBear.Fast",
+    "CompPoly.Fields.KoalaBear.FastExt4",
+    "CompPoly.Fields.Montgomery.InterpolateCosetPacked"],
+   "proof":
+   ["CompPoly.Fields.Montgomery.Native32Ext4", "CompPoly.Fields.Montgomery.Native32Field"]},
+  "CompPoly.Fields.KoalaBear.FastExt5":
+  {"statement":
+   ["CompPoly.Data.Bytes.Codec",
+    "CompPoly.Fields.Extension.Arithmetic",
+    "CompPoly.Fields.Extension.Bridge",
+    "CompPoly.Fields.Extension.Bytes",
+    "CompPoly.Fields.Extension.Cardinality",
+    "CompPoly.Fields.Extension.Defs",
+    "CompPoly.Fields.Extension.Field",
+    "CompPoly.Fields.Extension.Map",
+    "CompPoly.Fields.KoalaBear.Basic",
+    "CompPoly.Fields.KoalaBear.Ext5",
+    "CompPoly.Fields.KoalaBear.Fast",
+    "CompPoly.Fields.Montgomery.Native32Bytes",
+    "CompPoly.Fields.Montgomery.Native32Field"],
+   "proof": ["CompPoly.Data.Bytes.Vector"]},
+  "CompPoly.Fields.KoalaBear.FastExt4":
+  {"statement":
+   ["CompPoly.Fields.Extension.Arithmetic",
+    "CompPoly.Fields.Extension.Map",
+    "CompPoly.Fields.KoalaBear.Basic",
+    "CompPoly.Fields.KoalaBear.Ext4",
+    "CompPoly.Fields.KoalaBear.Fast",
+    "CompPoly.Fields.Montgomery.Native32Ext4",
+    "CompPoly.Fields.Montgomery.Native32Field"],
+   "proof": ["CompPoly.Fields.Extension.Defs"]},
   "CompPoly.Fields.KoalaBear.Fast":
   {"statement": ["CompPoly.Fields.KoalaBear.Basic", "CompPoly.Fields.Montgomery.Native32Field"],
    "proof": []},
@@ -1605,6 +2177,12 @@
   "CompPoly.Fields.Extension.Quadratic":
   {"statement": ["CompPoly.Fields.Extension.Arithmetic"],
    "proof": ["CompPoly.Fields.Extension.Bridge"]},
+  "CompPoly.Fields.Extension.Map":
+  {"statement":
+   ["CompPoly.Fields.Extension.Arithmetic",
+    "CompPoly.Fields.Extension.Defs",
+    "CompPoly.Fields.Extension.Field"],
+   "proof": []},
   "CompPoly.Fields.Extension.Field":
   {"statement":
    ["CompPoly.Fields.Extension.Arithmetic",
@@ -2014,6 +2592,25 @@
    "proof": ["CompPoly.Data.Fin.BigOperators", "CompPoly.Data.Polynomial.Frobenius"]},
   "CompPoly.Fields.Binary.AdditiveNTT.AdditiveNTT": {"statement": [], "proof": []},
   "CompPoly.Fields.Basic": {"statement": [], "proof": []},
+  "CompPoly.Fields.BabyBear.InterpolateCoset":
+  {"statement":
+   ["CompPoly.Fields.BabyBear.Basic",
+    "CompPoly.Fields.BabyBear.Fast",
+    "CompPoly.Fields.BabyBear.FastExt4",
+    "CompPoly.Fields.Montgomery.InterpolateCosetPacked"],
+   "proof":
+   ["CompPoly.Fields.Montgomery.Native32Ext4", "CompPoly.Fields.Montgomery.Native32Field"]},
+  "CompPoly.Fields.BabyBear.FastExt4":
+  {"statement":
+   ["CompPoly.Fields.BabyBear.Basic",
+    "CompPoly.Fields.BabyBear.Fast",
+    "CompPoly.Fields.Montgomery.Native32Ext4",
+    "CompPoly.Fields.Montgomery.Native32Field"],
+   "proof":
+   ["CompPoly.Fields.BabyBear.Ext4",
+    "CompPoly.Fields.Extension.Arithmetic",
+    "CompPoly.Fields.Extension.Defs",
+    "CompPoly.Fields.Extension.Map"]},
   "CompPoly.Fields.BabyBear.Fast":
   {"statement": ["CompPoly.Fields.BabyBear.Basic", "CompPoly.Fields.Montgomery.Native32Field"],
    "proof": []},
@@ -2056,6 +2653,7 @@
   {"statement": [], "proof": ["CompPoly.Fields.PrattCertificate"]},
   "CompPoly.Fields.BLS12_377": {"statement": [], "proof": []},
   "CompPoly.Data.Vector.Basic": {"statement": [], "proof": ["CompPoly.Data.List.Lemmas"]},
+  "CompPoly.Data.Tasks": {"statement": [], "proof": []},
   "CompPoly.Data.RingTheory.CanonicalEuclideanDomain": {"statement": [], "proof": []},
   "CompPoly.Data.RingTheory.AlgebraTower.Coordinates":
   {"statement": ["CompPoly.Data.RingTheory.AlgebraTower"], "proof": []},
@@ -2086,6 +2684,7 @@
   "CompPoly.Data.Nat.BitSplit": {"statement": [], "proof": []},
   "CompPoly.Data.MvPolynomial.Notation": {"statement": [], "proof": []},
   "CompPoly.Data.List.Lemmas": {"statement": [], "proof": []},
+  "CompPoly.Data.List.BatchInv": {"statement": [], "proof": []},
   "CompPoly.Data.Fin.BigOperators": {"statement": [], "proof": []},
   "CompPoly.Data.ExtTreeMap.ExtTreeMap":
   {"statement": [],
@@ -2121,6 +2720,10 @@
     "CompPoly.Data.Bytes.LittleEndian",
     "CompPoly.Data.Classes.CanonicalNat"],
    "proof": []},
+  "CompPoly.Data.ByteArray.Packed":
+  {"statement": ["CompPoly.Data.ByteArray.Pack", "CompPoly.Data.Bytes.LittleEndian"], "proof": []},
+  "CompPoly.Data.ByteArray.PackConfig": {"statement": [], "proof": []},
+  "CompPoly.Data.ByteArray.Pack": {"statement": [], "proof": []},
   "CompPoly.Data.Array.Lemmas": {"statement": ["CompPoly.Data.List.Lemmas"], "proof": []},
   "CompPoly.Bivariate.ToPoly":
   {"statement":
@@ -2966,6 +3569,9 @@
   "CompPoly.Bivariate.Kronecker",
   "CompPoly.Bivariate.ToPoly",
   "CompPoly.Data.Array.Lemmas",
+  "CompPoly.Data.ByteArray.Pack",
+  "CompPoly.Data.ByteArray.PackConfig",
+  "CompPoly.Data.ByteArray.Packed",
   "CompPoly.Data.Bytes.Bias",
   "CompPoly.Data.Bytes.CanonicalNat",
   "CompPoly.Data.Bytes.Codec",
@@ -2981,6 +3587,7 @@
   "CompPoly.Data.ExtTreeMap.ExtDTreeMap",
   "CompPoly.Data.ExtTreeMap.ExtTreeMap",
   "CompPoly.Data.Fin.BigOperators",
+  "CompPoly.Data.List.BatchInv",
   "CompPoly.Data.List.Lemmas",
   "CompPoly.Data.MvPolynomial.Notation",
   "CompPoly.Data.Nat.BitSplit",
@@ -2996,6 +3603,7 @@
   "CompPoly.Data.RingTheory.AlgebraTower.Basis",
   "CompPoly.Data.RingTheory.AlgebraTower.Coordinates",
   "CompPoly.Data.RingTheory.CanonicalEuclideanDomain",
+  "CompPoly.Data.Tasks",
   "CompPoly.Data.Vector.Basic",
   "CompPoly.Fields.BLS12_377",
   "CompPoly.Fields.BLS12_377.Basic",
@@ -3010,6 +3618,8 @@
   "CompPoly.Fields.BabyBear.Basic",
   "CompPoly.Fields.BabyBear.Ext4",
   "CompPoly.Fields.BabyBear.Fast",
+  "CompPoly.Fields.BabyBear.FastExt4",
+  "CompPoly.Fields.BabyBear.InterpolateCoset",
   "CompPoly.Fields.Basic",
   "CompPoly.Fields.Binary.AdditiveNTT.AdditiveNTT",
   "CompPoly.Fields.Binary.AdditiveNTT.Algorithm",
@@ -3087,6 +3697,7 @@
   "CompPoly.Fields.Extension.Cardinality",
   "CompPoly.Fields.Extension.Defs",
   "CompPoly.Fields.Extension.Field",
+  "CompPoly.Fields.Extension.Map",
   "CompPoly.Fields.Extension.Quadratic",
   "CompPoly.Fields.Goldilocks",
   "CompPoly.Fields.Goldilocks.Basic",
@@ -3107,17 +3718,25 @@
   "CompPoly.Fields.KoalaBear.Ext6.SexticCertData",
   "CompPoly.Fields.KoalaBear.Ext6.SexticIrreducible",
   "CompPoly.Fields.KoalaBear.Fast",
+  "CompPoly.Fields.KoalaBear.FastExt4",
+  "CompPoly.Fields.KoalaBear.FastExt5",
+  "CompPoly.Fields.KoalaBear.InterpolateCoset",
   "CompPoly.Fields.Mersenne31",
   "CompPoly.Fields.Mersenne31.Basic",
   "CompPoly.Fields.Mersenne31.Bytes",
   "CompPoly.Fields.Mersenne31.Circle",
   "CompPoly.Fields.Mersenne31.CircleFold",
   "CompPoly.Fields.Mersenne31.Fast",
+  "CompPoly.Fields.Mersenne31.LineFold",
   "CompPoly.Fields.Montgomery.Basic",
   "CompPoly.Fields.Montgomery.Divstep",
   "CompPoly.Fields.Montgomery.DivstepDefs",
+  "CompPoly.Fields.Montgomery.InterpolateCoset",
+  "CompPoly.Fields.Montgomery.InterpolateCosetPacked",
+  "CompPoly.Fields.Montgomery.InterpolateCosetPackedCorrectness",
   "CompPoly.Fields.Montgomery.Native32",
   "CompPoly.Fields.Montgomery.Native32Bytes",
+  "CompPoly.Fields.Montgomery.Native32Ext4",
   "CompPoly.Fields.Montgomery.Native32Field",
   "CompPoly.Fields.Montgomery.Native64x4",
   "CompPoly.Fields.Montgomery.Native64x4Bytes",
@@ -3231,9 +3850,12 @@
   "CompPoly.Univariate.CMvEquiv",
   "CompPoly.Univariate.CoefficientInterpolation",
   "CompPoly.Univariate.Context",
+  "CompPoly.Univariate.DegreeLT",
   "CompPoly.Univariate.Deriv",
   "CompPoly.Univariate.DivisionCorrectness",
   "CompPoly.Univariate.EuclideanAlgorithm",
+  "CompPoly.Univariate.EvalFast",
+  "CompPoly.Univariate.EvalFastFields",
   "CompPoly.Univariate.Lagrange",
   "CompPoly.Univariate.LagrangeArray",
   "CompPoly.Univariate.Linear",
@@ -3244,6 +3866,7 @@
   "CompPoly.Univariate.NTT.BabyBear",
   "CompPoly.Univariate.NTT.Barycentric",
   "CompPoly.Univariate.NTT.Coset",
+  "CompPoly.Univariate.NTT.CosetBarycentric",
   "CompPoly.Univariate.NTT.Domain",
   "CompPoly.Univariate.NTT.Evaluation",
   "CompPoly.Univariate.NTT.FastMul",
@@ -3254,6 +3877,9 @@
   "CompPoly.Univariate.NTT.Kernel",
   "CompPoly.Univariate.NTT.KoalaBear",
   "CompPoly.Univariate.NTT.Transform",
+  "CompPoly.Univariate.NTTFast.Butterfly",
+  "CompPoly.Univariate.NTTFast.Columns",
+  "CompPoly.Univariate.NTTFast.ColumnsCorrectness",
   "CompPoly.Univariate.NTTFast.Correctness",
   "CompPoly.Univariate.NTTFast.Correctness.Basic",
   "CompPoly.Univariate.NTTFast.Correctness.DIF",
@@ -3266,7 +3892,49 @@
   "CompPoly.Univariate.NTTFast.FastMul",
   "CompPoly.Univariate.NTTFast.FastMulLow",
   "CompPoly.Univariate.NTTFast.Interpolation",
+  "CompPoly.Univariate.NTTFast.Packed.Arithmetic",
+  "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+  "CompPoly.Univariate.NTTFast.Packed.Arrays",
+  "CompPoly.Univariate.NTTFast.Packed.BatchCorrectness",
+  "CompPoly.Univariate.NTTFast.Packed.BitReversal",
+  "CompPoly.Univariate.NTTFast.Packed.ButterflyLemmas",
+  "CompPoly.Univariate.NTTFast.Packed.Columns",
+  "CompPoly.Univariate.NTTFast.Packed.ColumnsCorrectness",
+  "CompPoly.Univariate.NTTFast.Packed.CosetLde",
+  "CompPoly.Univariate.NTTFast.Packed.CosetLdeCorrectness",
+  "CompPoly.Univariate.NTTFast.Packed.CosetLdeTransposes",
+  "CompPoly.Univariate.NTTFast.Packed.Decoder",
+  "CompPoly.Univariate.NTTFast.Packed.DifSpec",
+  "CompPoly.Univariate.NTTFast.Packed.Expressions",
+  "CompPoly.Univariate.NTTFast.Packed.FieldStorage",
+  "CompPoly.Univariate.NTTFast.Packed.Folds",
+  "CompPoly.Univariate.NTTFast.Packed.Instances",
+  "CompPoly.Univariate.NTTFast.Packed.KernelCorrectness",
+  "CompPoly.Univariate.NTTFast.Packed.KernelModels",
+  "CompPoly.Univariate.NTTFast.Packed.KernelRefinement",
+  "CompPoly.Univariate.NTTFast.Packed.KernelSpecialization",
+  "CompPoly.Univariate.NTTFast.Packed.LeafLayers",
+  "CompPoly.Univariate.NTTFast.Packed.LeafStages",
+  "CompPoly.Univariate.NTTFast.Packed.LocalLayers",
+  "CompPoly.Univariate.NTTFast.Packed.LoopRefinement",
+  "CompPoly.Univariate.NTTFast.Packed.Native",
+  "CompPoly.Univariate.NTTFast.Packed.NativeLast",
+  "CompPoly.Univariate.NTTFast.Packed.NativeLastCorrectness",
+  "CompPoly.Univariate.NTTFast.Packed.NativeOrder",
+  "CompPoly.Univariate.NTTFast.Packed.NativeOrderCorrectness",
+  "CompPoly.Univariate.NTTFast.Packed.PassRefinement",
+  "CompPoly.Univariate.NTTFast.Packed.Plan",
+  "CompPoly.Univariate.NTTFast.Packed.QuadCells",
+  "CompPoly.Univariate.NTTFast.Packed.Radix2Refinement",
+  "CompPoly.Univariate.NTTFast.Packed.Radix4Lemmas",
+  "CompPoly.Univariate.NTTFast.Packed.Rows",
+  "CompPoly.Univariate.NTTFast.Packed.StorageLemmas",
+  "CompPoly.Univariate.NTTFast.Packed.Twiddles",
+  "CompPoly.Univariate.NTTFast.Packed.Unrolled",
+  "CompPoly.Univariate.NTTFast.Parallel",
+  "CompPoly.Univariate.NTTFast.Permutation",
   "CompPoly.Univariate.NTTFast.Plan",
+  "CompPoly.Univariate.NTTFast.Reverse32",
   "CompPoly.Univariate.Quotient.Core",
   "CompPoly.Univariate.Quotient.Equiv",
   "CompPoly.Univariate.Raw",

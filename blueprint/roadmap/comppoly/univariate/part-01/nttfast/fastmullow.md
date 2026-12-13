@@ -7,12 +7,12 @@ proof: formalized
 
 # Low Product via NTTFast
 
-`CompPoly.Univariate.NTTFast.FastMulLow`, in [CompPoly/Univariate/NTTFast/FastMulLow.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/NTTFast/FastMulLow.lean), by Valerii Huhnin.
+`CompPoly.Univariate.NTTFast.FastMulLow`, in [CompPoly/Univariate/NTTFast/FastMulLow.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/FastMulLow.lean), by Valerii Huhnin.
 
 > This file exposes an `NTTFast`-backed `Raw.MulLowContext` for computing the low
 > coefficients of a raw polynomial product.
 
-`CompPoly.CPolynomial.NTTFast.FastMulLow.run` (definition, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/NTTFast/FastMulLow.lean#L49))
+`CompPoly.CPolynomial.NTTFast.FastMulLow.run` (definition, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/FastMulLow.lean#L49))
 
 ```lean
 def run
@@ -21,7 +21,7 @@ def run
     (k : Nat) (p q : CPolynomial.Raw R) : CPolynomial.Raw R
 ```
 
-`CompPoly.CPolynomial.NTTFast.FastMulLow.withFallback` (definition, [line 71](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/NTTFast/FastMulLow.lean#L71))
+`CompPoly.CPolynomial.NTTFast.FastMulLow.withFallback` (definition, [line 71](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/FastMulLow.lean#L71))
 
 > NTTFast-backed low-product context with low-convolution as a fallback.
 >
@@ -40,7 +40,7 @@ def withFallback
 ## Depends on
 
 - [Fast multiplication via NTT](fastmul.md)
-- [Raw Univariate Polynomial Proofs](../raw/proofs.md)
+- [Raw Univariate Polynomial Proofs](../../part-02/raw/proofs.md)
 
 ## Proof depends on
 
@@ -48,5 +48,5 @@ def withFallback
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/FastMulLow.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/NTTFast/FastMulLow.lean)
+- [CompPoly/Univariate/NTTFast/FastMulLow.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/FastMulLow.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.FastMulLow.json)

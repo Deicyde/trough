@@ -1,0 +1,19 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.KernelSpecialization",
+ "file": "CompPoly/Univariate/NTTFast/Packed/KernelSpecialization.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.readField_eq_expression", "kind": "theorem", "line": 20},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.fieldAdd_eq_expression", "kind": "theorem", "line": 23},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.fieldSub_eq_expression", "kind": "theorem", "line": 26},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.fieldMul_eq_expression", "kind": "theorem", "line": 29},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.step16Field_eq_expression", "kind": "theorem", "line": 33},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.leaf16Field_eq_expression", "kind": "theorem", "line": 42}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

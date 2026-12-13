@@ -1,0 +1,18 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.ButterflyLemmas",
+ "file": "CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.difValue", "kind": "def", "line": 17},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner", "kind": "theorem", "line": 54},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner_left", "kind": "theorem", "line": 71},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner_right", "kind": "theorem", "line": 81},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner_outside", "kind": "theorem", "line": 92}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

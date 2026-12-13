@@ -7,7 +7,7 @@ proof: formalized
 
 # Fast BLS12-377 Scalar Field
 
-`CompPoly.Fields.BLS12_377.Fast`, in [CompPoly/Fields/BLS12_377/Fast.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/BLS12_377/Fast.lean), by Georgios Raikos.
+`CompPoly.Fields.BLS12_377.Fast`, in [CompPoly/Fields/BLS12_377/Fast.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Fast.lean), by Georgios Raikos.
 
 > A native four-limb Montgomery implementation of BLS12-377 scalar arithmetic
 > (`CompPoly.Fields.Montgomery.Native64x4Field`). This module supplies the BLS12-377
@@ -15,7 +15,7 @@ proof: formalized
 
 > ## Parameters and carrier
 
-`BLS12_377.Fast.instGcdData` (instance, [line 30](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/BLS12_377/Fast.lean#L30))
+`BLS12_377.Fast.instGcdData` (instance, [line 30](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Fast.lean#L30))
 
 > Divstep schedule of the binary-GCD inverse candidate.
 
@@ -23,7 +23,7 @@ proof: formalized
 instance instGcdData : GcdData BLS12_377.scalarFieldSize
 ```
 
-`BLS12_377.Fast.instMont64x4Field` (instance, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/BLS12_377/Fast.lean#L36))
+`BLS12_377.Fast.instMont64x4Field` (instance, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Fast.lean#L36))
 
 > The per-field data realizing BLS12-377's scalar field as a fast four-limb Montgomery
 > field.
@@ -32,7 +32,7 @@ instance instGcdData : GcdData BLS12_377.scalarFieldSize
 instance instMont64x4Field : Mont64x4Field BLS12_377.scalarFieldSize
 ```
 
-`BLS12_377.Fast.ScalarField` (abbreviation, [line 47](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/BLS12_377/Fast.lean#L47))
+`BLS12_377.Fast.ScalarField` (abbreviation, [line 47](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Fast.lean#L47))
 
 > The four-limb BLS12-377 scalar field carrier, stored as a Montgomery residue.
 
@@ -40,7 +40,7 @@ instance instMont64x4Field : Mont64x4Field BLS12_377.scalarFieldSize
 abbrev ScalarField : Type
 ```
 
-`BLS12_377.Fast.ofField` (definition, [line 51](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/BLS12_377/Fast.lean#L51))
+`BLS12_377.Fast.ofField` (definition, [line 51](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Fast.lean#L51))
 
 > Convert from the canonical `BLS12_377.ScalarField` field into fast Montgomery form.
 
@@ -48,7 +48,7 @@ abbrev ScalarField : Type
 def ofField (x : BLS12_377.ScalarField) : ScalarField
 ```
 
-`BLS12_377.Fast.ringEquiv` (definition, [line 56](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/BLS12_377/Fast.lean#L56))
+`BLS12_377.Fast.ringEquiv` (definition, [line 56](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Fast.lean#L56))
 
 > Ring equivalence between the four-limb representation and the canonical
 > `BLS12_377.ScalarField`.
@@ -60,10 +60,10 @@ def ringEquiv : ScalarField ≃+* BLS12_377.ScalarField
 ## Depends on
 
 - [The BLS12-377 scalar prime field](basic.md)
-- [Fast four-limb Montgomery fields](../montgomery/native64x4field.md)
-- [Four-limb inversion: runtime definitions (Mathlib-free)](../montgomery/native64x4invdefs.md)
+- [Fast four-limb Montgomery fields](../montgomery/part-01/native64x4field.md)
+- [Four-limb inversion: runtime definitions (Mathlib-free)](../montgomery/part-02/native64x4invdefs.md)
 
 ## Sources
 
-- [CompPoly/Fields/BLS12_377/Fast.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/BLS12_377/Fast.lean)
+- [CompPoly/Fields/BLS12_377/Fast.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Fast.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Fields.BLS12_377.Fast.json)

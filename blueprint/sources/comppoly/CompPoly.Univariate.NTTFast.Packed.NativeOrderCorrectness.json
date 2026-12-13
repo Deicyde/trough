@@ -1,0 +1,26 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.NativeOrderCorrectness",
+ "file": "CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.lineFits_encodeWords", "kind": "theorem", "line": 36},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.line_encodeWords", "kind": "theorem", "line": 49},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.sel16", "kind": "def", "line": 68},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.extract_literal16", "kind": "theorem", "line": 73},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.write16U_pack_cursor", "kind": "theorem", "line": 79},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.usize_add_numeral", "kind": "theorem", "line": 100},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.transposeStep_encodeWords", "kind": "theorem", "line": 107},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.transposeGo_encodeWords", "kind": "theorem", "line": 166},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.sel16_bitRev", "kind": "theorem", "line": 212},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.interleaveRange_encodeWords", "kind": "theorem", "line": 218},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.foldl_blocks", "kind": "theorem", "line": 245},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.naturalLeaves_encodeWords", "kind": "theorem", "line": 263},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.naturalLeaves_encode", "kind": "theorem", "line": 300}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

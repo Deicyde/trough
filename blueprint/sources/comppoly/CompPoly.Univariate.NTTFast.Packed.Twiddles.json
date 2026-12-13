@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.Twiddles",
+ "file": "CompPoly/Univariate/NTTFast/Packed/Twiddles.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.TwiddleSizes", "kind": "def", "line": 21},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.TwiddleOnes", "kind": "def", "line": 25},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.twiddle_zero_eq_one", "kind": "theorem", "line": 29},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.twiddleTable_invariants", "kind": "theorem", "line": 39}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

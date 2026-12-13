@@ -1,0 +1,16 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.KernelCorrectness",
+ "file": "CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.leaf16Stages", "kind": "def", "line": 18},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.leaf16Field_eq_stages", "kind": "theorem", "line": 25},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leaf16Stages", "kind": "theorem", "line": 62}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

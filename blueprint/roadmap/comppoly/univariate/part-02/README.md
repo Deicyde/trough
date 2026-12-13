@@ -2,9 +2,12 @@
 navigation: transparent
 ---
 
-# ReedSolomon to Vanishing Polynomials for Array…
+# Quotient to Vanishing Polynomials for Array…
 
-- [ReedSolomon](reedsolomon/README.md)
+- [Quotient](quotient/README.md)
+- [Raw](raw/README.md)
+- [Reed-Solomon Codes](reedsolomon.md)
+- [ReedSolomon](reedsolomon-2/README.md)
 - [Roots](roots/README.md)
 - [ToPoly](topoly/README.md)
 - [Vanishing Polynomials for Array Nodes](vanishing.md)

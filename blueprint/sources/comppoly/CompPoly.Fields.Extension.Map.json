@@ -1,0 +1,20 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Fields.Extension.Map",
+ "file": "CompPoly/Fields/Extension/Map.lean",
+ "public": [
+  {"name": "CompPoly.Extension.irreducible_map_ringEquiv", "kind": "theorem", "line": 29},
+  {"name": "CompPoly.Extension.ExtensionParams.map", "kind": "def", "line": 36},
+  {"name": "CompPoly.Extension.ExtensionParams.map_d", "kind": "theorem", "line": 42},
+  {"name": "CompPoly.Extension.ExtensionParams.map_q", "kind": "theorem", "line": 43},
+  {"name": "CompPoly.Extension.ExtensionParams.map_poly", "kind": "theorem", "line": 45},
+  {"name": "CompPoly.Extension.ExtensionParams.irreducible_map_poly", "kind": "theorem", "line": 52},
+  {"name": "CompPoly.Extension.Ext.ringEquivOfMapPoly", "kind": "def", "line": 60}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

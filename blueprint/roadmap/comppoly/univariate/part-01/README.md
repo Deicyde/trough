@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Barycentric Interpolation to Reed-Solomon Codes
+# Barycentric Interpolation to NTTFast
 
 - [Barycentric Interpolation](barycentric.md)
 - [Computable Univariate Polynomials](basic.md)
@@ -11,9 +11,12 @@ navigation: transparent
 - [Equivalence between `CPolynomial` and `CMvPolynomial 1`](cmvequiv.md)
 - [Coefficient-Form Interpolation from a Vanishing Polynomial](coefficientinterpolation.md)
 - [Univariate Algorithm Contexts](context.md)
+- [Polynomials of bounded degree](degreelt.md)
 - [Formal Derivative and Taylor Shift of Computable Univariate Polynomials](deriv.md)
 - [Univariate Division Correctness](divisioncorrectness.md)
 - [Extended Euclidean Algorithm for `CPolynomial`](euclideanalgorithm.md)
+- [Parallel evaluation at one point](evalfast.md)
+- [Lazy arithmetic for parallel polynomial evaluation](evalfastfields.md)
 - [Lagrange Interpolation](lagrange.md)
 - [Array Wrappers for Computable Lagrange Interpolation](lagrangearray.md)
 - [Linear Algebra API for Computable Univariate Polynomials](linear.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Modular Operations on Univariate Polynomials](modular.md)
 - [NTT](ntt/README.md)
 - [NTTFast](nttfast/README.md)
-- [Quotient](quotient/README.md)
-- [Raw](raw/README.md)
-- [Reed-Solomon Codes](reedsolomon.md)

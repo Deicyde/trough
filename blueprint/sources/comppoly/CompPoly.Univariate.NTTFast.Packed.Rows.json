@@ -1,0 +1,24 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.Rows",
+ "file": "CompPoly/Univariate/NTTFast/Packed/Rows.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.lit16", "kind": "def", "line": 22},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.size_lit16", "kind": "theorem", "line": 25},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_lit16", "kind": "theorem", "line": 27},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.rows", "kind": "def", "line": 32},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.size_rows", "kind": "theorem", "line": 36},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_append_eq", "kind": "theorem", "line": 43},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_rows", "kind": "theorem", "line": 50},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.rows_add", "kind": "theorem", "line": 64},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.rows_congr", "kind": "theorem", "line": 71},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.getD_map_range", "kind": "theorem", "line": 82},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.Native.emptyWithCapacity_eq_encodeWords", "kind": "theorem", "line": 88}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

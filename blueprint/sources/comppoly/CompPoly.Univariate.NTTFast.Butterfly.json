@@ -1,0 +1,31 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Butterfly",
+ "file": "CompPoly/Univariate/NTTFast/Butterfly.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.boundedDIF", "kind": "def", "line": 21},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.boundedDIF_eq", "kind": "theorem", "line": 52},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.usize_add_one", "kind": "theorem", "line": 80},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.boundedUDIF", "kind": "def", "line": 85},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.boundedUDIF_eq", "kind": "theorem", "line": 129},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.checkedDIF", "kind": "def", "line": 160},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.checkedDIF_eq", "kind": "theorem", "line": 176},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.checkedBlocks", "kind": "def", "line": 192},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.checkedBlocks_eq", "kind": "theorem", "line": 204},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.size_boundedUDIF", "kind": "theorem", "line": 215},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.stageUBlocksDIF", "kind": "def", "line": 230},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.stageUBlocksDIF_eq", "kind": "theorem", "line": 264},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.unitUBlocksDIF", "kind": "def", "line": 299},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.unitUBlocksDIF_eq", "kind": "theorem", "line": 337},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.stageBlocksDIF", "kind": "def", "line": 366},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.stageBlocksDIF_eq", "kind": "theorem", "line": 392},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.checkedStages", "kind": "def", "line": 417},
+  {"name": "CompPoly.CPolynomial.NTTFast.Plan.checkedStages_eq", "kind": "theorem", "line": 432}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

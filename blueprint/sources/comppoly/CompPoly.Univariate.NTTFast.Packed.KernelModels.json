@@ -1,0 +1,19 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "module": "CompPoly.Univariate.NTTFast.Packed.KernelModels",
+ "file": "CompPoly/Univariate/NTTFast/Packed/KernelModels.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.readField", "kind": "def", "line": 20},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.fieldAdd", "kind": "def", "line": 23},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.fieldSub", "kind": "def", "line": 25},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.fieldMul", "kind": "def", "line": 27},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.step16Field", "kind": "def", "line": 30},
+  {"name": "CompPoly.CPolynomial.NTTFast.Packed.leaf16Field", "kind": "def", "line": 35}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}
