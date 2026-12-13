@@ -1,0 +1,462 @@
+name: 'Scratch 4: Atlas site from atlas-lean 7d8646a93a without Lean, MkDocs crash diagnostics'
+'on':
+  push:
+    branches:
+    - scratch/atlas-site-main-4
+permissions:
+  contents: read
+jobs:
+  replica-md3103:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+    - &id001
+      name: Check out the 12-06 Lean extraction
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        persist-credentials: false
+        path: scratch-data
+    - &id002
+      name: Move the extraction and the helpers out of the workspace
+      run: |
+        set -euo pipefail
+        mv scratch-data/data "$RUNNER_TEMP/lean-extraction"
+        mv scratch-data/helpers "$RUNNER_TEMP/helpers"
+        rm -rf scratch-data
+        ls -l "$RUNNER_TEMP/lean-extraction" "$RUNNER_TEMP/helpers"
+    - &id003
+      name: Check out project
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        persist-credentials: false
+        sparse-checkout: |
+          /*
+          !/autoform/
+        sparse-checkout-cone-mode: false
+        repository: facebookresearch/atlas-lean
+        ref: 7d8646a93a41f33838882cb044c6eb3fd41366ae
+    - &id004
+      name: Check out AutoformBot
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        persist-credentials: false
+        path: autoform-engine
+        sparse-checkout: /autoform/
+        sparse-checkout-cone-mode: false
+        repository: facebookresearch/atlas-lean
+        ref: 7d8646a93a41f33838882cb044c6eb3fd41366ae
+    - &id005
+      name: Move AutoformBot out of the workspace
+      run: |
+        set -euo pipefail
+        mv autoform-engine "$RUNNER_TEMP/autoform-engine"
+        echo "AUTOFORM=$RUNNER_TEMP/autoform-engine/autoform" >> "$GITHUB_ENV"
+    - &id006
+      name: Install uv
+      uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9
+      with:
+        version: 0.12.1
+    - &id007
+      name: Find the graph's folder
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -euo pipefail
+        folder="$(python3 -I scripts/graph/graph_folder.py HEAD)"
+        echo "GRAPH_DIR=$folder" >> "$GITHUB_ENV"
+    - &id008
+      name: Place the 12-06 Lean extraction where the Lean steps leave theirs
+      run: |
+        set -euo pipefail
+        mkdir -p build
+        gunzip -c "$RUNNER_TEMP/lean-extraction/lean-dependencies.json.gz" > build/lean-dependencies.json
+        gunzip -c "$RUNNER_TEMP/lean-extraction/mathlib-registry.json.gz" > build/mathlib-registry.json
+        cp "$RUNNER_TEMP/lean-extraction/mathlib-names.txt" build/mathlib-names.txt
+        git log -1 --format='%H %cI'
+        ls -l build
+    - &id009
+      name: Check the move ledger the site serves
+      continue-on-error: true
+      timeout-minutes: 5
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -euo pipefail
+        rm -f build/card-moves.json
+        uv run --locked --project "$AUTOFORM" \
+          python scripts/cards.py moves build/card-moves.json
+    - &id010
+      name: Render the blueprint
+      run: |-
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        uv run --locked --project "$AUTOFORM" autoform render "$GRAPH_DIR" --output site-src --lean-root . --require-declarations
+    - &id011
+      name: List the ready formalization tasks
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -euo pipefail
+        # The vault by name: a directory roadmap/ at the root would make `.` ambiguous.
+        uv run --locked --project "$AUTOFORM" autoform work list "$GRAPH_DIR" --json > build/work-list.json
+        # Read apart, so that a failure stops the step; `--verify` and `--` keep a file named HEAD from making the
+        # revision ambiguous.
+        commit=$(git rev-parse --verify HEAD)
+        commit_date=$(git log -1 --format=%cI HEAD --)
+        jq --slurp --compact-output --arg commit "$commit" \
+          --arg commit_date "$commit_date" \
+          'if length != 1 or (.[0] | type) != "object"
+           then error("autoform work list did not write one JSON object") else .[0] end
+           | if .schema != "autoform-work/v2" or (.items | type) != "array"
+             then error("autoform work list wrote another format than autoform-work/v2")
+             elif .items == [] then error("autoform work list found no ready task")
+             elif any(.items[]; type != "object"
+                      or ((.node_id | type) == "string" and (.node_id | test("\\S")) | not)
+                      or ((.article_id | type) == "string" and (.article_id | test("\\Aaf_[0-9a-f]{24}\\z")) | not)
+                      or .ready != true
+                      or ([.phase, .state] | IN(["statement", "can_state"], ["proof", "can_prove"]) | not)
+                      or (.lean_targets | type) != "array" or (.phase == "proof" and .lean_targets == [])
+                      or any(.lean_targets[]; type != "object"
+                             or ((.declaration | type) == "string" and (.declaration | test("\\S")) | not)))
+             then error("autoform work list wrote a task without its node, id, ready phase or Lean declarations")
+             elif (.items | map(.node_id) | unique | length) != (.items | length)
+               or (.items | map(.article_id) | unique | length) != (.items | length)
+             then error("autoform work list gave two tasks one node or article id")
+             else . + {commit: $commit, commit_date: $commit_date} end' \
+          build/work-list.json > build/tasks.json.part
+        mv build/tasks.json.part build/tasks.json
+        cp build/tasks.json site-src/tasks.json
+      continue-on-error: true
+    - &id012
+      name: List the nodes still to expand
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -euo pipefail
+        jq --compact-output --slurpfile tasks build/tasks.json \
+          'if .schema != "autoform-dag-search/v1" or (.nodes | type) != "array"
+              or any(.nodes[]; type != "object" or (.kind | type) != "string" or (.status | type) != "string")
+           then error("the index is not autoform-dag-search/v1 with a kind and a status for each node") else . end
+           | {schema: "atlas-graph-tasks/v1", commit: $tasks[0].commit, commit_date: $tasks[0].commit_date,
+              nodes: [.nodes[] | select(.kind == "node" and .status == "not_ready")
+                      | {node_id: .id, title: .title,
+                         page: (if (.route | type) == "string" then .route | ltrimstr("../") else null end)}]}
+           | if any(.nodes[]; (.node_id | type) != "string" or (.node_id | test("\\S") | not)
+                              or (.node_id | test("[\\n\\r]")))
+                or (.nodes | map(.node_id) | unique | length) != (.nodes | length)
+             then error("the index marks a node to expand without an id, with a line break in its id (a `Nodes:` "
+                        + "claim line cannot spell it), or one id twice") else . end
+           | ($tasks[0].items | map({key: .node_id, value: true}) | from_entries) as $ready
+           | if any(.nodes[]; $ready[.node_id])
+             then error("a node is both a task and a node to expand") else . end' \
+          site-src/dependencies/index.json > build/graph-tasks.json.part
+        mv build/graph-tasks.json.part site-src/graph-tasks.json
+      continue-on-error: true
+    - name: Start the Markdown site build in the background
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -euo pipefail
+        mkdir -p build/diag
+        git log -1 --format='%H %cI' > build/diag/commit.txt
+        { find site-src -type f | wc -l; du -sh site-src; ls -l build; } > build/diag/inputs.txt
+        # More swap: what MkDocs holds of the pages it has read is touched again only when it builds them.
+        { sudo fallocate -l 24G /mnt/scratch-swap && sudo chmod 600 /mnt/scratch-swap && sudo mkswap /mnt/scratch-swap > /dev/null && sudo swapon /mnt/scratch-swap; } || echo 'no extra swap'
+        { free -m; swapon --show; df -h / /mnt; } > build/diag/memory.txt
+        ( set +e
+          ulimit -s unlimited || ulimit -s 4194304
+          ulimit -s > build/diag/stack-limit.txt
+          uv run --no-project --with mkdocs==1.6.1 --with mkdocs-material==9.8.0 --with mkdocs-literate-nav==0.6.2 --with pymdown-extensions==11.0.1 --with markdown==3.10.3 python "$RUNNER_TEMP/helpers/mkdocs_run.py" build/diag/stacks.txt 180 build/diag/pages.txt patch build --config-file website/mkdocs.yml > build/diag/mkdocs.log 2>&1
+          echo $? > build/diag/mkdocs.status.part; mv build/diag/mkdocs.status.part build/diag/mkdocs.status
+        ) > /dev/null 2>&1 < /dev/null &
+        echo "started $(date -u +%T)" | tee build/diag/progress.txt
+    - name: Pack the site source
+      continue-on-error: true
+      run: |
+        set -euo pipefail
+        files=(site-src graph/links)
+        for f in build/card-moves.json build/cards.json build/tasks.json build/work-list.json build/graph-tasks.json; do if [ -e "$f" ]; then files+=("$f"); fi; done
+        tar -cf - "${files[@]}" | zstd -q -T2 -3 -o "$RUNNER_TEMP/site-src.tar.zst"
+        ls -l "$RUNNER_TEMP/site-src.tar.zst"
+    - name: Keep the site source
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: site-src-replica-md3103
+        path: ${{ runner.temp }}/site-src.tar.zst
+        if-no-files-found: error
+        retention-days: 7
+      continue-on-error: true
+    - name: Watch the site build for 12 minutes
+      run: |
+        set -uo pipefail
+        for i in $(seq 1 12); do
+          sleep 60
+          echo "$(date -u +%T) html=$(find site -type f -name '*.html' 2>/dev/null | wc -l) used_mb=$(free -m | awk 'NR==2 {print $3}') swap_mb=$(free -m | awk 'NR==3 {print $3}') page=$(cat build/diag/current-page.txt 2>/dev/null) status=$(cat build/diag/mkdocs.status 2>/dev/null || echo running)" | tee -a build/diag/progress.txt
+          if [ -f build/diag/mkdocs.status ]; then break; fi
+        done
+    - name: Keep the diagnostics at 12 minutes
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: diag-replica-md3103-12min
+        path: build/diag
+        if-no-files-found: error
+        retention-days: 7
+      continue-on-error: true
+    - name: Wait for the site build
+      run: |
+        set -uo pipefail
+        while [ ! -f build/diag/mkdocs.status ]; do
+          sleep 60
+          echo "$(date -u +%T) html=$(find site -type f -name '*.html' 2>/dev/null | wc -l) used_mb=$(free -m | awk 'NR==2 {print $3}') swap_mb=$(free -m | awk 'NR==3 {print $3}') page=$(cat build/diag/current-page.txt 2>/dev/null) status=$(cat build/diag/mkdocs.status 2>/dev/null || echo running)" >> build/diag/progress.txt
+        done
+        tail -3 build/diag/progress.txt; cat build/diag/pages.txt
+        grep -c WARNING build/diag/mkdocs.log || true
+        grep -v '^  - ' build/diag/mkdocs.log | tail -40
+        exit "$(cat build/diag/mkdocs.status)"
+    - name: Keep the built site
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: atlas-site-main-replica-md3103
+        path: site
+        if-no-files-found: error
+        retention-days: 7
+    - name: Keep the final diagnostics
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: diag-replica-md3103-final
+        path: build/diag
+        if-no-files-found: error
+        retention-days: 7
+      if: always()
+      continue-on-error: true
+  replica-md3114:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+    - *id001
+    - *id002
+    - *id003
+    - *id004
+    - *id005
+    - *id006
+    - *id007
+    - *id008
+    - *id009
+    - *id010
+    - *id011
+    - *id012
+    - name: Start the Markdown site build in the background
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -euo pipefail
+        mkdir -p build/diag
+        git log -1 --format='%H %cI' > build/diag/commit.txt
+        { find site-src -type f | wc -l; du -sh site-src; ls -l build; } > build/diag/inputs.txt
+        # More swap: what MkDocs holds of the pages it has read is touched again only when it builds them.
+        { sudo fallocate -l 24G /mnt/scratch-swap && sudo chmod 600 /mnt/scratch-swap && sudo mkswap /mnt/scratch-swap > /dev/null && sudo swapon /mnt/scratch-swap; } || echo 'no extra swap'
+        { free -m; swapon --show; df -h / /mnt; } > build/diag/memory.txt
+        ( set +e
+          ulimit -s unlimited || ulimit -s 4194304
+          ulimit -s > build/diag/stack-limit.txt
+          uv run --no-project --with mkdocs==1.6.1 --with mkdocs-material==9.8.0 --with mkdocs-literate-nav==0.6.2 --with pymdown-extensions==11.0.1 --with markdown==3.11.4 python "$RUNNER_TEMP/helpers/mkdocs_run.py" build/diag/stacks.txt 180 build/diag/pages.txt plain build --config-file website/mkdocs.yml > build/diag/mkdocs.log 2>&1
+          echo $? > build/diag/mkdocs.status.part; mv build/diag/mkdocs.status.part build/diag/mkdocs.status
+        ) > /dev/null 2>&1 < /dev/null &
+        echo "started $(date -u +%T)" | tee build/diag/progress.txt
+    - name: Watch the site build for 12 minutes
+      run: |
+        set -uo pipefail
+        for i in $(seq 1 12); do
+          sleep 60
+          echo "$(date -u +%T) html=$(find site -type f -name '*.html' 2>/dev/null | wc -l) used_mb=$(free -m | awk 'NR==2 {print $3}') swap_mb=$(free -m | awk 'NR==3 {print $3}') page=$(cat build/diag/current-page.txt 2>/dev/null) status=$(cat build/diag/mkdocs.status 2>/dev/null || echo running)" | tee -a build/diag/progress.txt
+          if [ -f build/diag/mkdocs.status ]; then break; fi
+        done
+    - name: Keep the diagnostics at 12 minutes
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: diag-replica-md3114-12min
+        path: build/diag
+        if-no-files-found: error
+        retention-days: 7
+      continue-on-error: true
+    - name: Wait for the site build
+      run: |
+        set -uo pipefail
+        while [ ! -f build/diag/mkdocs.status ]; do
+          sleep 60
+          echo "$(date -u +%T) html=$(find site -type f -name '*.html' 2>/dev/null | wc -l) used_mb=$(free -m | awk 'NR==2 {print $3}') swap_mb=$(free -m | awk 'NR==3 {print $3}') page=$(cat build/diag/current-page.txt 2>/dev/null) status=$(cat build/diag/mkdocs.status 2>/dev/null || echo running)" >> build/diag/progress.txt
+        done
+        tail -3 build/diag/progress.txt; cat build/diag/pages.txt
+        grep -c WARNING build/diag/mkdocs.log || true
+        grep -v '^  - ' build/diag/mkdocs.log | tail -40
+        exit "$(cat build/diag/mkdocs.status)"
+    - name: Keep the built site
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: atlas-site-main-replica-md3114
+        path: site
+        if-no-files-found: error
+        retention-days: 7
+    - name: Keep the final diagnostics
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: diag-replica-md3114-final
+        path: build/diag
+        if-no-files-found: error
+        retention-days: 7
+      if: always()
+      continue-on-error: true
+  full-md3103:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+    - *id001
+    - *id002
+    - *id003
+    - *id004
+    - *id005
+    - *id006
+    - *id007
+    - *id008
+    - name: Add the Lean-owned facts the 12-06 extraction has
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -uo pipefail
+        helper="$RUNNER_TEMP/helpers/lean_facts_stale.py"
+        if uv run --locked --project "$AUTOFORM" python "$helper" build/lean-dependencies.json build/mathlib-registry.json; then
+          exit 0
+        fi
+        echo "::warning::lean-facts with the 12-06 registry failed; again without it"
+        git checkout -- graph && git clean -fdq -- graph
+        uv run --locked --project "$AUTOFORM" python "$helper" build/lean-dependencies.json
+      continue-on-error: true
+      timeout-minutes: 30
+    - name: Check the move ledger the site serves
+      continue-on-error: true
+      timeout-minutes: 5
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -euo pipefail
+        rm -f build/card-moves.json
+        uv run --locked --project "$AUTOFORM" \
+          python scripts/cards.py moves build/card-moves.json
+    - name: Derive the card data the site shows
+      continue-on-error: true
+      timeout-minutes: 30
+      run: |-
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        uv run --locked --project "$AUTOFORM" --with PyYAML==6.0.3 --with mkdocs==1.6.1 --with mkdocs-material==9.8.0 --with mkdocs-literate-nav==0.6.2 --with pymdown-extensions==11.0.1 --with markdown==3.10.3 python "$RUNNER_TEMP/helpers/cards_rollup_stale.py" build/rollup-errors.txt rollup build/cards.json --dependencies build/lean-dependencies.json --registry build/mathlib-registry.json
+    - name: Render the blueprint
+      run: |-
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        uv run --locked --project "$AUTOFORM" autoform render "$GRAPH_DIR" --output site-src --lean-root . --require-declarations
+    - name: List the ready formalization tasks
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -euo pipefail
+        # The vault by name: a directory roadmap/ at the root would make `.` ambiguous.
+        uv run --locked --project "$AUTOFORM" autoform work list "$GRAPH_DIR" --json > build/work-list.json
+        # Read apart, so that a failure stops the step; `--verify` and `--` keep a file named HEAD from making the
+        # revision ambiguous.
+        commit=$(git rev-parse --verify HEAD)
+        commit_date=$(git log -1 --format=%cI HEAD --)
+        jq --slurp --compact-output --arg commit "$commit" \
+          --arg commit_date "$commit_date" \
+          'if length != 1 or (.[0] | type) != "object"
+           then error("autoform work list did not write one JSON object") else .[0] end
+           | if .schema != "autoform-work/v2" or (.items | type) != "array"
+             then error("autoform work list wrote another format than autoform-work/v2")
+             elif .items == [] then error("autoform work list found no ready task")
+             elif any(.items[]; type != "object"
+                      or ((.node_id | type) == "string" and (.node_id | test("\\S")) | not)
+                      or ((.article_id | type) == "string" and (.article_id | test("\\Aaf_[0-9a-f]{24}\\z")) | not)
+                      or .ready != true
+                      or ([.phase, .state] | IN(["statement", "can_state"], ["proof", "can_prove"]) | not)
+                      or (.lean_targets | type) != "array" or (.phase == "proof" and .lean_targets == [])
+                      or any(.lean_targets[]; type != "object"
+                             or ((.declaration | type) == "string" and (.declaration | test("\\S")) | not)))
+             then error("autoform work list wrote a task without its node, id, ready phase or Lean declarations")
+             elif (.items | map(.node_id) | unique | length) != (.items | length)
+               or (.items | map(.article_id) | unique | length) != (.items | length)
+             then error("autoform work list gave two tasks one node or article id")
+             else . + {commit: $commit, commit_date: $commit_date} end' \
+          build/work-list.json > build/tasks.json.part
+        mv build/tasks.json.part build/tasks.json
+        cp build/tasks.json site-src/tasks.json
+      continue-on-error: true
+    - name: List the nodes still to expand
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -euo pipefail
+        jq --compact-output --slurpfile tasks build/tasks.json \
+          'if .schema != "autoform-dag-search/v1" or (.nodes | type) != "array"
+              or any(.nodes[]; type != "object" or (.kind | type) != "string" or (.status | type) != "string")
+           then error("the index is not autoform-dag-search/v1 with a kind and a status for each node") else . end
+           | {schema: "atlas-graph-tasks/v1", commit: $tasks[0].commit, commit_date: $tasks[0].commit_date,
+              nodes: [.nodes[] | select(.kind == "node" and .status == "not_ready")
+                      | {node_id: .id, title: .title,
+                         page: (if (.route | type) == "string" then .route | ltrimstr("../") else null end)}]}
+           | if any(.nodes[]; (.node_id | type) != "string" or (.node_id | test("\\S") | not)
+                              or (.node_id | test("[\\n\\r]")))
+                or (.nodes | map(.node_id) | unique | length) != (.nodes | length)
+             then error("the index marks a node to expand without an id, with a line break in its id (a `Nodes:` "
+                        + "claim line cannot spell it), or one id twice") else . end
+           | ($tasks[0].items | map({key: .node_id, value: true}) | from_entries) as $ready
+           | if any(.nodes[]; $ready[.node_id])
+             then error("a node is both a task and a node to expand") else . end' \
+          site-src/dependencies/index.json > build/graph-tasks.json.part
+        mv build/graph-tasks.json.part site-src/graph-tasks.json
+      continue-on-error: true
+    - name: Start the Markdown site build in the background
+      run: |
+        export GITHUB_REPOSITORY=facebookresearch/atlas-lean GITHUB_SHA=7d8646a93a41f33838882cb044c6eb3fd41366ae
+        set -euo pipefail
+        mkdir -p build/diag
+        git log -1 --format='%H %cI' > build/diag/commit.txt
+        { find site-src -type f | wc -l; du -sh site-src; ls -l build; } > build/diag/inputs.txt
+        # More swap: what MkDocs holds of the pages it has read is touched again only when it builds them.
+        { sudo fallocate -l 24G /mnt/scratch-swap && sudo chmod 600 /mnt/scratch-swap && sudo mkswap /mnt/scratch-swap > /dev/null && sudo swapon /mnt/scratch-swap; } || echo 'no extra swap'
+        { free -m; swapon --show; df -h / /mnt; } > build/diag/memory.txt
+        ( set +e
+          ulimit -s unlimited || ulimit -s 4194304
+          ulimit -s > build/diag/stack-limit.txt
+          uv run --no-project --with mkdocs==1.6.1 --with mkdocs-material==9.8.0 --with mkdocs-literate-nav==0.6.2 --with pymdown-extensions==11.0.1 --with markdown==3.10.3 python "$RUNNER_TEMP/helpers/mkdocs_run.py" build/diag/stacks.txt 180 build/diag/pages.txt patch build --config-file website/mkdocs.yml > build/diag/mkdocs.log 2>&1
+          echo $? > build/diag/mkdocs.status.part; mv build/diag/mkdocs.status.part build/diag/mkdocs.status
+        ) > /dev/null 2>&1 < /dev/null &
+        echo "started $(date -u +%T)" | tee build/diag/progress.txt
+    - name: Watch the site build for 12 minutes
+      run: |
+        set -uo pipefail
+        for i in $(seq 1 12); do
+          sleep 60
+          echo "$(date -u +%T) html=$(find site -type f -name '*.html' 2>/dev/null | wc -l) used_mb=$(free -m | awk 'NR==2 {print $3}') swap_mb=$(free -m | awk 'NR==3 {print $3}') page=$(cat build/diag/current-page.txt 2>/dev/null) status=$(cat build/diag/mkdocs.status 2>/dev/null || echo running)" | tee -a build/diag/progress.txt
+          if [ -f build/diag/mkdocs.status ]; then break; fi
+        done
+    - name: Keep the diagnostics at 12 minutes
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: diag-full-md3103-12min
+        path: build/diag
+        if-no-files-found: error
+        retention-days: 7
+      continue-on-error: true
+    - name: Wait for the site build
+      run: |
+        set -uo pipefail
+        while [ ! -f build/diag/mkdocs.status ]; do
+          sleep 60
+          echo "$(date -u +%T) html=$(find site -type f -name '*.html' 2>/dev/null | wc -l) used_mb=$(free -m | awk 'NR==2 {print $3}') swap_mb=$(free -m | awk 'NR==3 {print $3}') page=$(cat build/diag/current-page.txt 2>/dev/null) status=$(cat build/diag/mkdocs.status 2>/dev/null || echo running)" >> build/diag/progress.txt
+        done
+        tail -3 build/diag/progress.txt; cat build/diag/pages.txt
+        grep -c WARNING build/diag/mkdocs.log || true
+        grep -v '^  - ' build/diag/mkdocs.log | tail -40
+        exit "$(cat build/diag/mkdocs.status)"
+    - name: Keep the built site
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: atlas-site-main-full-md3103
+        path: site
+        if-no-files-found: error
+        retention-days: 7
+    - name: Keep the final diagnostics
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: diag-full-md3103-final
+        path: build/diag
+        if-no-files-found: error
+        retention-days: 7
+      if: always()
+      continue-on-error: true
