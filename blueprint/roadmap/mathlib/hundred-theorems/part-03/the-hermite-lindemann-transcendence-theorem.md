@@ -28,9 +28,9 @@ Complex.linearIndependent_exp.{u_1} {ι : Type u_1} (u : ι → ℂ) (hu : ∀ (
 ## Sources
 
 - [Mathlib documentation: `Complex.linearIndependent_exp`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Transcendental/Lindemann/Basic.html#Complex.linearIndependent_exp)
-- [Source of `Complex.linearIndependent_exp` in Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean#L86)
-- [Freek Wiedijk's 100 theorems, no. 56](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L287)
-- [1000+ theorems list: Q1572474](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1787)
+- [Source of `Complex.linearIndependent_exp` in Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean#L86)
+- [Freek Wiedijk's 100 theorems, no. 56](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L287)
+- [1000+ theorems list: Q1572474](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1787)
 - [1000+ theorems project: Q1572474](https://1000-plus.github.io/all.html?length=-1#Q1572474)
 - [Wikipedia: Lindemann–Weierstrass theorem](https://en.wikipedia.org/wiki/Lindemann%E2%80%93Weierstrass_theorem)
 - [Wikidata: Q1572474](https://www.wikidata.org/wiki/Q1572474)

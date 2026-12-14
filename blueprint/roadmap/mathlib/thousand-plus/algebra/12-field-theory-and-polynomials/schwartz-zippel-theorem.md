@@ -29,8 +29,8 @@ MvPolynomial.schwartz_zippel_sup_sum.{u_1} {R : Type u_1} [CommRing R] [IsDomain
 ## Sources
 
 - [Mathlib documentation: `MvPolynomial.schwartz_zippel_sup_sum`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/MvPolynomial/SchwartzZippel.html#MvPolynomial.schwartz_zippel_sup_sum)
-- [Source of `MvPolynomial.schwartz_zippel_sup_sum` in Mathlib/Algebra/MvPolynomial/SchwartzZippel.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/MvPolynomial/SchwartzZippel.lean#L67)
-- [1000+ theorems list: Q7433182](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L3796)
+- [Source of `MvPolynomial.schwartz_zippel_sup_sum` in Mathlib/Algebra/MvPolynomial/SchwartzZippel.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/MvPolynomial/SchwartzZippel.lean#L67)
+- [1000+ theorems list: Q7433182](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L3796)
 - [1000+ theorems project: Q7433182](https://1000-plus.github.io/all.html?length=-1#Q7433182)
 - [Wikipedia: Schwartz–Zippel theorem](https://en.wikipedia.org/wiki/Schwartz%E2%80%93Zippel_theorem)
 - [Wikidata: Q7433182](https://www.wikidata.org/wiki/Q7433182)

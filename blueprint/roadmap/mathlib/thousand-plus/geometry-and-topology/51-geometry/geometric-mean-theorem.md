@@ -1,6 +1,6 @@
 # Geometric mean theorem
 
-**Geometric mean theorem** (or right triangle altitude theorem): in a right-angled triangle
+**Geometric mean theorem** \(or right triangle altitude theorem\): in a right-angled triangle
 `p₁ p₂ p₃` with the right angle at `p₂`, the square of the altitude `dist p₂ p₄` to the
 hypotenuse is the product of the two segments `dist p₁ p₄` and `dist p₃ p₄` into which its foot
 `p₄` divides the hypotenuse.
@@ -22,8 +22,8 @@ EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two.{u_1, u_2} {V 
 ## Sources
 
 - [Mathlib documentation: `EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.html#EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two)
-- [Source of `EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two` in Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean#L499)
-- [1000+ theorems list: Q2226868](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L2125)
+- [Source of `EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two` in Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean#L502)
+- [1000+ theorems list: Q2226868](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2125)
 - [1000+ theorems project: Q2226868](https://1000-plus.github.io/all.html?length=-1#Q2226868)
 - [Wikipedia: Geometric mean theorem](https://en.wikipedia.org/wiki/Geometric_mean_theorem)
 - [Wikidata: Q2226868](https://www.wikidata.org/wiki/Q2226868)

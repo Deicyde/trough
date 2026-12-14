@@ -27,9 +27,9 @@ hasSum_zeta_two : HasSum (fun n => 1 / ↑n ^ 2) (Real.pi ^ 2 / 6)
 ## Sources
 
 - [Mathlib documentation: `hasSum_zeta_two`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ZetaValues.html#hasSum_zeta_two)
-- [Source of `hasSum_zeta_two` in Mathlib/NumberTheory/ZetaValues.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/ZetaValues.lean#L450)
-- [Freek Wiedijk's 100 theorems, no. 14](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L73)
-- [1000+ theorems list: Q810431](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L909)
+- [Source of `hasSum_zeta_two` in Mathlib/NumberTheory/ZetaValues.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/ZetaValues.lean#L453)
+- [Freek Wiedijk's 100 theorems, no. 14](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L73)
+- [1000+ theorems list: Q810431](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L909)
 - [1000+ theorems project: Q810431](https://1000-plus.github.io/all.html?length=-1#Q810431)
 - [Wikipedia: Basel problem](https://en.wikipedia.org/wiki/Basel_problem)
 - [Wikidata: Q810431](https://www.wikidata.org/wiki/Q810431)

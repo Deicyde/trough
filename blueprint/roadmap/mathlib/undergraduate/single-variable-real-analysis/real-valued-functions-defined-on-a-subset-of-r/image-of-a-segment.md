@@ -23,5 +23,5 @@ ContinuousOn.image_Icc.{u_2, u_3} {α : Type u_2} {β : Type u_3} [Conditionally
 ## Sources
 
 - [Mathlib documentation: `ContinuousOn.image_Icc`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Compact.html#ContinuousOn.image_Icc)
-- [Source of `ContinuousOn.image_Icc` in Mathlib/Topology/Order/Compact.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Topology/Order/Compact.lean#L545)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Real-valued functions defined on a subset of $\R$](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L310)
+- [Source of `ContinuousOn.image_Icc` in Mathlib/Topology/Order/Compact.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Order/Compact.lean#L550)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Real-valued functions defined on a subset of $\R$](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L310)

@@ -23,5 +23,5 @@ Stream'.WSeq.{u_1} (α : Type u_1) : Type u_1
 ## Sources
 
 - [Mathlib documentation: `Stream'.WSeq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/WSeq/Basic.html#Stream'.WSeq)
-- [Source of `Stream'.WSeq` in Mathlib/Data/WSeq/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Data/WSeq/Basic.lean#L25)
-- [Mathlib overview: Data structures › List-like structures](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L576)
+- [Source of `Stream'.WSeq` in Mathlib/Data/WSeq/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Data/WSeq/Basic.lean#L28)
+- [Mathlib overview: Data structures › List-like structures](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L576)

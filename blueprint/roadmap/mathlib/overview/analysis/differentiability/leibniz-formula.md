@@ -28,5 +28,5 @@ fderiv_mul.{u_1, u_2, u_5} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E :
 ## Sources
 
 - [Mathlib documentation: `fderiv_mul`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/FDeriv/Mul.html#fderiv_mul)
-- [Source of `fderiv_mul` in Mathlib/Analysis/Calculus/FDeriv/Mul.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/FDeriv/Mul.lean#L264)
-- [Mathlib overview: Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L314)
+- [Source of `fderiv_mul` in Mathlib/Analysis/Calculus/FDeriv/Mul.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/FDeriv/Mul.lean#L267)
+- [Mathlib overview: Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L314)

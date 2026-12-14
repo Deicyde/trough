@@ -20,5 +20,5 @@ irrational_sqrt_two : Irrational √2
 ## Sources
 
 - [Mathlib documentation: `irrational_sqrt_two`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Real/Irrational.html#irrational_sqrt_two)
-- [Source of `irrational_sqrt_two` in Mathlib/NumberTheory/Real/Irrational.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/Real/Irrational.lean#L137)
-- [Freek Wiedijk's 100 theorems, no. 1](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L8)
+- [Source of `irrational_sqrt_two` in Mathlib/NumberTheory/Real/Irrational.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/Real/Irrational.lean#L137)
+- [Freek Wiedijk's 100 theorems, no. 1](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L8)

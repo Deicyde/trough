@@ -15,5 +15,5 @@ SimpleGraph.Subgraph.IsMatching.{u_1} {V : Type u_1} {G : SimpleGraph V} (M : G.
 ## Sources
 
 - [Mathlib documentation: `SimpleGraph.Subgraph.IsMatching`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Matching.html#SimpleGraph.Subgraph.IsMatching)
-- [Source of `SimpleGraph.Subgraph.IsMatching` in Mathlib/Combinatorics/SimpleGraph/Matching.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Combinatorics/SimpleGraph/Matching.lean#L63)
-- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L525)
+- [Source of `SimpleGraph.Subgraph.IsMatching` in Mathlib/Combinatorics/SimpleGraph/Matching.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/SimpleGraph/Matching.lean#L61)
+- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L525)

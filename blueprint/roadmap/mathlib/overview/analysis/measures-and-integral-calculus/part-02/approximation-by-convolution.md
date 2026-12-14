@@ -1,10 +1,14 @@
 # Approximation by convolution
 
 `(φ i ⋆ g i) (k i)` tends to `z₀` as `i` tends to some filter `l` if
+
 * `φ` is a sequence of normed bump functions
   such that `(φ i).rOut` tends to `0` as `i` tends to `l`;
+
 * `g i` is `μ`-a.e. strongly measurable as `i` tends to `l`;
+
 * `g i x` tends to `z₀` as `(i, x)` tends to `l ×ˢ 𝓝 x₀`;
+
 * `k i` tends to `x₀`.
 
 ```lean
@@ -43,6 +47,6 @@ ContDiffBump.convolution_tendsto_right.{uG, uE', u_1} {G : Type uG} {E' : Type u
 ## Sources
 
 - [Mathlib documentation: `ContDiffBump.convolution_tendsto_right`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/BumpFunction/Convolution.html#ContDiffBump.convolution_tendsto_right)
-- [Source of `ContDiffBump.convolution_tendsto_right` in Mathlib/Analysis/Calculus/BumpFunction/Convolution.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/BumpFunction/Convolution.lean#L77)
-- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L360)
-- [Mathlib undergraduate list: Measures and integral calculus › Integration](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L529)
+- [Source of `ContDiffBump.convolution_tendsto_right` in Mathlib/Analysis/Calculus/BumpFunction/Convolution.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/BumpFunction/Convolution.lean#L80)
+- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L360)
+- [Mathlib undergraduate list: Measures and integral calculus › Integration](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L529)

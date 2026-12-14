@@ -56,6 +56,6 @@ Mathlib defines subfields for any division ring, not only for fields, so its not
 ## Sources
 
 - [Mathlib documentation: `Subfield`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/Subfield/Defs.html#Subfield)
-- [Source of `Subfield` in Mathlib/Algebra/Field/Subfield/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/Field/Subfield/Defs.lean#L128)
-- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L121)
-- [Mathlib undergraduate list: Ring Theory › Field Theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L175)
+- [Source of `Subfield` in Mathlib/Algebra/Field/Subfield/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Field/Subfield/Defs.lean#L132)
+- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L121)
+- [Mathlib undergraduate list: Ring Theory › Field Theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L175)

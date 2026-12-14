@@ -125,6 +125,6 @@ adjoining a root of a polynomial is defined directly as a quotient.
 ## Sources
 
 - [Mathlib documentation: `Ideal.Quotient.ring`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Quotient/Defs.html#Ideal.Quotient.ring)
-- [Source of `Ideal.Quotient.ring` in Mathlib/RingTheory/Ideal/Quotient/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RingTheory/Ideal/Quotient/Defs.lean#L62)
-- [Mathlib overview: General algebra › Ideals and quotients](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L76)
-- [Mathlib undergraduate list: Ring Theory › Ideals and Quotients](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L133)
+- [Source of `Ideal.Quotient.ring` in Mathlib/RingTheory/Ideal/Quotient/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/Ideal/Quotient/Defs.lean#L65)
+- [Mathlib overview: General algebra › Ideals and quotients](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L76)
+- [Mathlib undergraduate list: Ring Theory › Ideals and Quotients](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L133)

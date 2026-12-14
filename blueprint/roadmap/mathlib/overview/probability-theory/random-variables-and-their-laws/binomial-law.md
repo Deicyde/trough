@@ -20,6 +20,6 @@ ProbabilityTheory.binomial (n : ℕ) (p : ↑unitInterval) : MeasureTheory.Measu
 ## Sources
 
 - [Mathlib documentation: `ProbabilityTheory.binomial`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Distributions/Binomial.html#ProbabilityTheory.binomial)
-- [Source of `ProbabilityTheory.binomial` in Mathlib/Probability/Distributions/Binomial.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Probability/Distributions/Binomial.lean#L54)
-- [Mathlib overview: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L407)
-- [Mathlib undergraduate list: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L567)
+- [Source of `ProbabilityTheory.binomial` in Mathlib/Probability/Distributions/Binomial.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Probability/Distributions/Binomial.lean#L57)
+- [Mathlib overview: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L407)
+- [Mathlib undergraduate list: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L567)

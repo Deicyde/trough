@@ -52,11 +52,11 @@ intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le.{u_3} {E : Type u_3} [N
 ## Sources
 
 - [Mathlib documentation: `intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.html#intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right)
-- [Source of `intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right` in Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean#L610)
+- [Source of `intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right` in Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean#L615)
 - [Mathlib documentation: `intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.html#intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le)
-- [Source of `intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le` in Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean#L1109)
-- [Freek Wiedijk's 100 theorems, no. 15](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L77)
-- [1000+ theorems list: Q1217677](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1540)
+- [Source of `intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le` in Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean#L1116)
+- [Freek Wiedijk's 100 theorems, no. 15](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L77)
+- [1000+ theorems list: Q1217677](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1540)
 - [1000+ theorems project: Q1217677](https://1000-plus.github.io/all.html?length=-1#Q1217677)
 - [Wikipedia: Fundamental theorem of calculus](https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus)
 - [Wikidata: Q1217677](https://www.wikidata.org/wiki/Q1217677)

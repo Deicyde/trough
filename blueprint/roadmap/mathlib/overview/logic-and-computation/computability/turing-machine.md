@@ -2,7 +2,7 @@
 
 A Post-Turing machine with symbol type `Γ` and label type `Λ`
 is a function which, given the current state `q : Λ` and
-the tape head `a : Γ`, either halts (returns `none`) or returns
+the tape head `a : Γ`, either halts \(returns `none`\) or returns
 a new state `q' : Λ` and a `Stmt` describing what to do,
 either a move left or right, or a write command.
 
@@ -22,5 +22,5 @@ Its statement uses no other concept on these lists.
 ## Sources
 
 - [Mathlib documentation: `Turing.TM0.Machine`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/TuringMachine/PostTuringMachine.html#Turing.TM0.Machine)
-- [Source of `Turing.TM0.Machine` in Mathlib/Computability/TuringMachine/PostTuringMachine.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Computability/TuringMachine/PostTuringMachine.lean#L122)
-- [Mathlib overview: Logic and computation › Computability](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L606)
+- [Source of `Turing.TM0.Machine` in Mathlib/Computability/TuringMachine/PostTuringMachine.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Computability/TuringMachine/PostTuringMachine.lean#L125)
+- [Mathlib overview: Logic and computation › Computability](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L606)

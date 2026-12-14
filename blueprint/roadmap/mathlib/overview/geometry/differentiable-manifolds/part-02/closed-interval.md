@@ -23,5 +23,5 @@ instIsManifoldIcc (x y : ℝ) [Fact (x < y)] {n : WithTop ℕ∞} :
 ## Sources
 
 - [Mathlib documentation: `instIsManifoldIcc`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Instances/Real.html#instIsManifoldIcc)
-- [Source of `instIsManifoldIcc` in Mathlib/Geometry/Manifold/Instances/Real.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Manifold/Instances/Real.lean#L553)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L461)
+- [Source of `instIsManifoldIcc` in Mathlib/Geometry/Manifold/Instances/Real.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Manifold/Instances/Real.lean#L558)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L461)

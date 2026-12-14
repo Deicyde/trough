@@ -3,9 +3,10 @@
 Conditional expectation of a function, with notation `μ[f | m]`.
 
 It is defined as 0 if any one of the following conditions is true:
-- `m` is not a sub-σ-algebra of `m₀`,
-- `μ` is not σ-finite with respect to `m`,
-- `f` is not integrable.
+
+* `m` is not a sub-σ-algebra of `m₀`,
+* `μ` is not σ-finite with respect to `m`,
+* `f` is not integrable.
 
 ```lean
 MeasureTheory.condExp.{u_1, u_3} {α : Type u_1} {E : Type u_3} (m : MeasurableSpace α)
@@ -28,5 +29,5 @@ MeasureTheory.condExp.{u_1, u_3} {α : Type u_1} {E : Type u_3} (m : MeasurableS
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.condExp`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.html#MeasureTheory.condExp)
-- [Source of `MeasureTheory.condExp` in Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean#L93)
-- [Mathlib overview: Probability Theory › Definitions in probability theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L396)
+- [Source of `MeasureTheory.condExp` in Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean#L94)
+- [Mathlib overview: Probability Theory › Definitions in probability theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L396)

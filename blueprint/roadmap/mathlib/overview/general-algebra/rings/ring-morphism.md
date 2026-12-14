@@ -138,6 +138,6 @@ characteristic $p$ and characteristic zero with $p = 1$.
 ## Sources
 
 - [Mathlib documentation: `RingHom`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Hom/Defs.html#RingHom)
-- [Source of `RingHom` in Mathlib/Algebra/Ring/Hom/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/Ring/Hom/Defs.lean#L303)
-- [Mathlib overview: General algebra › Rings](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L66)
-- [Mathlib undergraduate list: Ring Theory › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L128)
+- [Source of `RingHom` in Mathlib/Algebra/Ring/Hom/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Ring/Hom/Defs.lean#L307)
+- [Mathlib overview: General algebra › Rings](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L66)
+- [Mathlib undergraduate list: Ring Theory › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L128)

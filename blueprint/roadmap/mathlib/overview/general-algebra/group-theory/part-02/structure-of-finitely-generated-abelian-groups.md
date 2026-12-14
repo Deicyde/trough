@@ -160,6 +160,6 @@ direct sum replaced by a product.
 ## Sources
 
 - [Mathlib documentation: `AddCommGroup.equiv_free_prod_directSum_zmod`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/FiniteAbelian/Basic.html#AddCommGroup.equiv_free_prod_directSum_zmod)
-- [Source of `AddCommGroup.equiv_free_prod_directSum_zmod` in Mathlib/GroupTheory/FiniteAbelian/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/GroupTheory/FiniteAbelian/Basic.lean#L119)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L58)
-- [Mathlib undergraduate list: Group Theory › Abelian group](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L95)
+- [Source of `AddCommGroup.equiv_free_prod_directSum_zmod` in Mathlib/GroupTheory/FiniteAbelian/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/FiniteAbelian/Basic.lean#L119)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L58)
+- [Mathlib undergraduate list: Group Theory › Abelian group](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L95)

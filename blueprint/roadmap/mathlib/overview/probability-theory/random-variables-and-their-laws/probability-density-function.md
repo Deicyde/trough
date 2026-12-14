@@ -1,9 +1,9 @@
 # Probability density function
 
-A random variable `X : Ω → E` is said to have a probability density function (`HasPDF`)
+A random variable `X : Ω → E` is said to have a probability density function \(`HasPDF`\)
 with respect to the measure `ℙ` on `Ω` and `μ` on `E`
 if the push-forward measure of `ℙ` along `X` is absolutely continuous with respect to `μ`
-and they have a Lebesgue decomposition (`HaveLebesgueDecomposition`).
+and they have a Lebesgue decomposition \(`HaveLebesgueDecomposition`\).
 
 ```lean
 MeasureTheory.HasPDF.{u_1, u_2} {Ω : Type u_1} {E : Type u_2} [MeasurableSpace E]
@@ -23,6 +23,6 @@ MeasureTheory.HasPDF.{u_1, u_2} {Ω : Type u_1} {E : Type u_2} [MeasurableSpace 
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.HasPDF`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Density.html#MeasureTheory.HasPDF)
-- [Source of `MeasureTheory.HasPDF` in Mathlib/Probability/Density.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Probability/Density.lean#L60)
-- [Mathlib overview: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L400)
-- [Mathlib undergraduate list: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L559)
+- [Source of `MeasureTheory.HasPDF` in Mathlib/Probability/Density.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Probability/Density.lean#L63)
+- [Mathlib overview: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L400)
+- [Mathlib undergraduate list: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L559)

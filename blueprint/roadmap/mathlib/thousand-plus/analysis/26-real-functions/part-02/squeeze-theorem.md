@@ -1,6 +1,6 @@
 # Squeeze theorem
 
-**Squeeze theorem** (also known as **sandwich theorem**). This version assumes that inequalities
+**Squeeze theorem** \(also known as **sandwich theorem**\). This version assumes that inequalities
 hold eventually for the filter.
 
 ```lean
@@ -23,8 +23,8 @@ tendsto_of_tendsto_of_tendsto_of_le_of_le'.{u, v} {α : Type u} {β : Type v}
 ## Sources
 
 - [Mathlib documentation: `tendsto_of_tendsto_of_tendsto_of_le_of_le'`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Basic.html#tendsto_of_tendsto_of_tendsto_of_le_of_le')
-- [Source of `tendsto_of_tendsto_of_tendsto_of_le_of_le'` in Mathlib/Topology/Order/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Topology/Order/Basic.lean#L216)
-- [1000+ theorems list: Q1065257](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1290)
+- [Source of `tendsto_of_tendsto_of_tendsto_of_le_of_le'` in Mathlib/Topology/Order/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Order/Basic.lean#L219)
+- [1000+ theorems list: Q1065257](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1290)
 - [1000+ theorems project: Q1065257](https://1000-plus.github.io/all.html?length=-1#Q1065257)
 - [Wikipedia: Squeeze theorem](https://en.wikipedia.org/wiki/Squeeze_theorem)
 - [Wikidata: Q1065257](https://www.wikidata.org/wiki/Q1065257)

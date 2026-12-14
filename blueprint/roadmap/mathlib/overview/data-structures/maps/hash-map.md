@@ -36,4 +36,4 @@ Std.HashMap.{u, v} (α : Type u) (β : Type v) [BEq α] [Hashable α] : Type (ma
 ## Sources
 
 - [Mathlib documentation: `Std.HashMap`](https://leanprover-community.github.io/mathlib4_docs/Std/Data/HashMap/Basic.html#Std.HashMap)
-- [Mathlib overview: Data structures › Maps](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L588)
+- [Mathlib overview: Data structures › Maps](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L588)

@@ -13,5 +13,5 @@ ContextFreeGrammar.{u_1} (T : Type u_1) : Type (max 1 u_1)
 ## Sources
 
 - [Mathlib documentation: `ContextFreeGrammar`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/ContextFreeGrammar.html#ContextFreeGrammar)
-- [Source of `ContextFreeGrammar` in Mathlib/Computability/ContextFreeGrammar.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Computability/ContextFreeGrammar.lean#L56)
-- [Mathlib overview: Logic and computation › Formal languages](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L621)
+- [Source of `ContextFreeGrammar` in Mathlib/Computability/ContextFreeGrammar.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Computability/ContextFreeGrammar.lean#L56)
+- [Mathlib overview: Logic and computation › Formal languages](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L621)

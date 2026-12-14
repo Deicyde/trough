@@ -28,5 +28,5 @@ HasFDerivAt.of_local_left_inverse.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_
 ## Sources
 
 - [Mathlib documentation: `HasFDerivAt.of_local_left_inverse`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.html#HasFDerivAt.of_local_left_inverse)
-- [Source of `HasFDerivAt.of_local_left_inverse` in Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.lean#L160)
-- [Mathlib overview: Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L309)
+- [Source of `HasFDerivAt.of_local_left_inverse` in Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.lean#L163)
+- [Mathlib overview: Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L309)

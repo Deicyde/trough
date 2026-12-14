@@ -14,5 +14,5 @@ MeasureTheory.Measure.instMeasurableSpace.{u_1} {α : Type u_1} {mα : Measurabl
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.Measure.instMeasurableSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/GiryMonad.html#MeasureTheory.Measure.instMeasurableSpace)
-- [Source of `MeasureTheory.Measure.instMeasurableSpace` in Mathlib/MeasureTheory/Measure/GiryMonad.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Measure/GiryMonad.lean#L47)
-- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L346)
+- [Source of `MeasureTheory.Measure.instMeasurableSpace` in Mathlib/MeasureTheory/Measure/GiryMonad.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Measure/GiryMonad.lean#L50)
+- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L346)

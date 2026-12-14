@@ -23,5 +23,5 @@ SchwartzMap.bilinLeftCLM.{u_2, u_4, u_5, u_6, u_7} {𝕜 : Type u_2} {D : Type u
 ## Sources
 
 - [Mathlib documentation: `SchwartzMap.bilinLeftCLM`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Distribution/SchwartzSpace/Basic.html#SchwartzMap.bilinLeftCLM)
-- [Source of `SchwartzMap.bilinLeftCLM` in Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean#L675)
-- [Mathlib undergraduate list: Distribution calculus › Spaces $\mathcal{S}(\R^d)$](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L609)
+- [Source of `SchwartzMap.bilinLeftCLM` in Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean#L691)
+- [Mathlib undergraduate list: Distribution calculus › Spaces $\mathcal{S}(\R^d)$](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L609)

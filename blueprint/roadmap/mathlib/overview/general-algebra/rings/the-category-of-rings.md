@@ -137,5 +137,5 @@ category, with forgetful functors between them.
 ## Sources
 
 - [Mathlib documentation: `RingCat`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Category/Ring/Basic.html#RingCat)
-- [Source of `RingCat` in Mathlib/Algebra/Category/Ring/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/Category/Ring/Basic.lean#L188)
-- [Mathlib overview: General algebra › Rings](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L67)
+- [Source of `RingCat` in Mathlib/Algebra/Category/Ring/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Category/Ring/Basic.lean#L192)
+- [Mathlib overview: General algebra › Rings](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L67)

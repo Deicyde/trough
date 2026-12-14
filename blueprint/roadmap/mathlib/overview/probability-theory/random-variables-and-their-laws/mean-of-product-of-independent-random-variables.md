@@ -29,5 +29,5 @@ ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral.{u_1, u_2} {Ω : Type u_
 ## Sources
 
 - [Mathlib documentation: `ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Independence/Integration.html#ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral)
-- [Source of `ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral` in Mathlib/Probability/Independence/Integration.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Probability/Independence/Integration.lean#L403)
-- [Mathlib overview: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L404)
+- [Source of `ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral` in Mathlib/Probability/Independence/Integration.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Probability/Independence/Integration.lean#L413)
+- [Mathlib overview: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L404)

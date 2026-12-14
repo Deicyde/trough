@@ -8,7 +8,7 @@ Mathlib records this with 4 declarations.
 ```lean
 Ideal.exists_ideal_over_prime_of_isIntegral_of_isDomain.{u_1, u_2} {R : Type u_1} [CommRing R]
   {S : Type u_2} [CommRing S] [Algebra R S] [IsDomain S] [Algebra.IsIntegral R S] (P : Ideal R)
-  [P.IsPrime] (hP : RingHom.ker (algebraMap R S) ≤ P) : ∃ Q, Q.IsPrime ∧ Ideal.under R Q = P
+  [P.IsPrime] (hP : (algebraMap R S).ker ≤ P) : ∃ Q, Q.IsPrime ∧ Ideal.under R Q = P
 ```
 
 `Ideal.exists_ideal_over_prime_of_isIntegral_of_isPrime`: More general going-up theorem than `exists_ideal_over_prime_of_isIntegral_of_isDomain`.
@@ -60,14 +60,14 @@ Algebra.HasGoingDown.of_comap_localRingHom_surjective.{u_3, u_4} {R : Type u_3} 
 ## Sources
 
 - [Mathlib documentation: `Ideal.exists_ideal_over_prime_of_isIntegral_of_isDomain`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/GoingUp.html#Ideal.exists_ideal_over_prime_of_isIntegral_of_isDomain)
-- [Source of `Ideal.exists_ideal_over_prime_of_isIntegral_of_isDomain` in Mathlib/RingTheory/Ideal/GoingUp.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RingTheory/Ideal/GoingUp.lean#L283)
+- [Source of `Ideal.exists_ideal_over_prime_of_isIntegral_of_isDomain` in Mathlib/RingTheory/Ideal/GoingUp.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/Ideal/GoingUp.lean#L286)
 - [Mathlib documentation: `Ideal.exists_ideal_over_prime_of_isIntegral_of_isPrime`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/GoingUp.html#Ideal.exists_ideal_over_prime_of_isIntegral_of_isPrime)
-- [Source of `Ideal.exists_ideal_over_prime_of_isIntegral_of_isPrime` in Mathlib/RingTheory/Ideal/GoingUp.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RingTheory/Ideal/GoingUp.lean#L304)
+- [Source of `Ideal.exists_ideal_over_prime_of_isIntegral_of_isPrime` in Mathlib/RingTheory/Ideal/GoingUp.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/Ideal/GoingUp.lean#L307)
 - [Mathlib documentation: `Algebra.HasGoingDown.iff_generalizingMap_primeSpectrumComap`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/GoingDown.html#Algebra.HasGoingDown.iff_generalizingMap_primeSpectrumComap)
-- [Source of `Algebra.HasGoingDown.iff_generalizingMap_primeSpectrumComap` in Mathlib/RingTheory/Ideal/GoingDown.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RingTheory/Ideal/GoingDown.lean#L102)
+- [Source of `Algebra.HasGoingDown.iff_generalizingMap_primeSpectrumComap` in Mathlib/RingTheory/Ideal/GoingDown.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/Ideal/GoingDown.lean#L105)
 - [Mathlib documentation: `Algebra.HasGoingDown.of_comap_localRingHom_surjective`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/GoingDown.html#Algebra.HasGoingDown.of_comap_localRingHom_surjective)
-- [Source of `Algebra.HasGoingDown.of_comap_localRingHom_surjective` in Mathlib/RingTheory/Ideal/GoingDown.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RingTheory/Ideal/GoingDown.lean#L133)
-- [1000+ theorems list: Q2379132](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L2203)
+- [Source of `Algebra.HasGoingDown.of_comap_localRingHom_surjective` in Mathlib/RingTheory/Ideal/GoingDown.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/Ideal/GoingDown.lean#L136)
+- [1000+ theorems list: Q2379132](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2203)
 - [1000+ theorems project: Q2379132](https://1000-plus.github.io/all.html?length=-1#Q2379132)
 - [Wikipedia: Going up and going down](https://en.wikipedia.org/wiki/Going_up_and_going_down)
 - [Wikidata: Q2379132](https://www.wikidata.org/wiki/Q2379132)

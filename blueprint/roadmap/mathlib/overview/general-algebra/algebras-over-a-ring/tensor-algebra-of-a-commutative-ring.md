@@ -121,5 +121,5 @@ a commutative ring.
 ## Sources
 
 - [Mathlib documentation: `TensorAlgebra`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/TensorAlgebra/Basic.html#TensorAlgebra)
-- [Source of `TensorAlgebra` in Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean#L62)
-- [Mathlib overview: General algebra › Algebras over a ring](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L114)
+- [Source of `TensorAlgebra` in Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean#L65)
+- [Mathlib overview: General algebra › Algebras over a ring](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L114)

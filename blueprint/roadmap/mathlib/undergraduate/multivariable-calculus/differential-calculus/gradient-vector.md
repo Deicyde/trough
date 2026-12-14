@@ -3,7 +3,7 @@
 Gradient of `f` at the point `x`, if it exists.  Zero otherwise.
 Denoted as `∇` within the Gradient namespace.
 
-If the derivative exists (i.e., `∃ f', HasGradientAt f f' x`), then
+If the derivative exists \(i.e., `∃ f', HasGradientAt f f' x`\), then
 `f x' = f x + ⟨f', x' - x⟩ + o (x' - x)` where `x'` converges to `x`.
 
 ```lean
@@ -19,5 +19,5 @@ gradient.{u_1, u_2} {𝕜 : Type u_1} {F : Type u_2} [RCLike 𝕜] [NormedAddCom
 ## Sources
 
 - [Mathlib documentation: `gradient`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Gradient/Basic.html#gradient)
-- [Source of `gradient` in Mathlib/Analysis/Calculus/Gradient/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/Gradient/Basic.lean#L78)
-- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L460)
+- [Source of `gradient` in Mathlib/Analysis/Calculus/Gradient/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/Gradient/Basic.lean#L84)
+- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L460)

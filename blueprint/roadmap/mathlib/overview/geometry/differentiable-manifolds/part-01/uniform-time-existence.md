@@ -4,7 +4,7 @@ If there exists `ε > 0` such that the local integral curve at each point `x : M
 least on an open interval `Ioo (-ε) ε`, then every point on `M` has a global integral curve
 passing through it.
 
-See Lemma 9.15, [J.M. Lee (2012)][lee2012].
+See Lemma 9.15, [J.M. Lee \(2012\)][lee2012].
 
 ```lean
 exists_isMIntegralCurve_of_isMIntegralCurveOn.{u_1, u_2, u_3} {E : Type u_1} [NormedAddCommGroup E]
@@ -33,5 +33,5 @@ exists_isMIntegralCurve_of_isMIntegralCurveOn.{u_1, u_2, u_3} {E : Type u_1} [No
 ## Sources
 
 - [Mathlib documentation: `exists_isMIntegralCurve_of_isMIntegralCurveOn`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.html#exists_isMIntegralCurve_of_isMIntegralCurveOn)
-- [Source of `exists_isMIntegralCurve_of_isMIntegralCurveOn` in Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.lean#L163)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L455)
+- [Source of `exists_isMIntegralCurve_of_isMIntegralCurveOn` in Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.lean#L168)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L455)

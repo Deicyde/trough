@@ -133,5 +133,5 @@ the sign are proved in Mathlib by the induction principle on disjoint cycles.
 ## Sources
 
 - [Mathlib documentation: `Equiv.Perm.truncCycleFactors`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Cycle/Factors.html#Equiv.Perm.truncCycleFactors)
-- [Source of `Equiv.Perm.truncCycleFactors` in Mathlib/GroupTheory/Perm/Cycle/Factors.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/GroupTheory/Perm/Cycle/Factors.lean#L500)
-- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L101)
+- [Source of `Equiv.Perm.truncCycleFactors` in Mathlib/GroupTheory/Perm/Cycle/Factors.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/Perm/Cycle/Factors.lean#L503)
+- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L101)

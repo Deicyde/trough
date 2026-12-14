@@ -24,5 +24,5 @@ SchwartzMap.tsum_eq_tsum_fourier (f : SchwartzMap ℝ ℂ) (x : ℝ) :
 ## Sources
 
 - [Mathlib documentation: `SchwartzMap.tsum_eq_tsum_fourier`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/PoissonSummation.html#SchwartzMap.tsum_eq_tsum_fourier)
-- [Source of `SchwartzMap.tsum_eq_tsum_fourier` in Mathlib/Analysis/Fourier/PoissonSummation.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Fourier/PoissonSummation.lean#L215)
-- [Mathlib undergraduate list: Distribution calculus › Applications](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L626)
+- [Source of `SchwartzMap.tsum_eq_tsum_fourier` in Mathlib/Analysis/Fourier/PoissonSummation.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Fourier/PoissonSummation.lean#L220)
+- [Mathlib undergraduate list: Distribution calculus › Applications](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L626)

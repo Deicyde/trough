@@ -2,7 +2,7 @@
 
 Line derivative of `f` at the point `x` in the direction `v`, if it exists.  Zero otherwise.
 
-If the line derivative exists (i.e., `∃ f', HasLineDerivAt 𝕜 f f' x v`), then
+If the line derivative exists \(i.e., `∃ f', HasLineDerivAt 𝕜 f f' x v`\), then
 `f (x + t v) = f x + t lineDeriv 𝕜 f x v + o (t)` when `t` tends to `0`.
 
 ```lean
@@ -19,5 +19,5 @@ lineDeriv.{u_1, u_2, u_3} (𝕜 : Type u_1) [NontriviallyNormedField 𝕜] {F : 
 ## Sources
 
 - [Mathlib documentation: `lineDeriv`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LineDeriv/Basic.html#lineDeriv)
-- [Source of `lineDeriv` in Mathlib/Analysis/Calculus/LineDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/LineDeriv/Basic.lean#L104)
-- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L457)
+- [Source of `lineDeriv` in Mathlib/Analysis/Calculus/LineDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/LineDeriv/Basic.lean#L109)
+- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L457)

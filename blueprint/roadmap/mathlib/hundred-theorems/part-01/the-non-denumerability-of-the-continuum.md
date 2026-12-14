@@ -26,9 +26,9 @@ Cardinal.not_countable_real : ¬Set.univ.Countable
 ## Sources
 
 - [Mathlib documentation: `Cardinal.not_countable_real`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Real/Cardinality.html#Cardinal.not_countable_real)
-- [Source of `Cardinal.not_countable_real` in Mathlib/Analysis/Real/Cardinality.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Real/Cardinality.lean#L205)
-- [Freek Wiedijk's 100 theorems, no. 22](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L108)
-- [1000+ theorems list: Q22952648](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L4208)
+- [Source of `Cardinal.not_countable_real` in Mathlib/Analysis/Real/Cardinality.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Real/Cardinality.lean#L208)
+- [Freek Wiedijk's 100 theorems, no. 22](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L108)
+- [1000+ theorems list: Q22952648](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L4208)
 - [1000+ theorems project: Q22952648](https://1000-plus.github.io/all.html?length=-1#Q22952648)
 - [Wikipedia: Cardinality of the continuum § Uncountability](https://en.wikipedia.org/wiki/Cardinality_of_the_continuum#Uncountability)
 - [Wikidata: Q22952648](https://www.wikidata.org/wiki/Q22952648)

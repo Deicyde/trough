@@ -11,7 +11,7 @@ AddCircle.exists_norm_nsmul_le {T : ℝ} [hT : Fact (0 < T)] (ξ : AddCircle T) 
   ∃ j ∈ Set.Icc 1 n, ‖j • ξ‖ ≤ T / ↑(n + 1)
 ```
 
-`Real.exists_int_int_abs_mul_sub_le`: *Dirichlet's approximation theorem:*
+`Real.exists_int_int_abs_mul_sub_le`: _Dirichlet's approximation theorem:_
 For any real number `ξ` and positive natural `n`, there are integers `j` and `k`,
 with `0 < k ≤ n` and `|k*ξ - j| ≤ 1/(n+1)`.
 
@@ -22,7 +22,7 @@ Real.exists_int_int_abs_mul_sub_le (ξ : ℝ) {n : ℕ} (n_pos : 0 < n) :
   ∃ j k, 0 < k ∧ k ≤ ↑n ∧ |↑k * ξ - ↑j| ≤ 1 / (↑n + 1)
 ```
 
-`Real.exists_nat_abs_mul_sub_round_le`: *Dirichlet's approximation theorem:*
+`Real.exists_nat_abs_mul_sub_round_le`: _Dirichlet's approximation theorem:_
 For any real number `ξ` and positive natural `n`, there is a natural number `k`,
 with `0 < k ≤ n` such that `|k*ξ - round(k*ξ)| ≤ 1/(n+1)`.
 
@@ -31,7 +31,7 @@ Real.exists_nat_abs_mul_sub_round_le (ξ : ℝ) {n : ℕ} (n_pos : 0 < n) :
   ∃ k, 0 < k ∧ k ≤ n ∧ |↑k * ξ - ↑(round (↑k * ξ))| ≤ 1 / (↑n + 1)
 ```
 
-`Real.exists_rat_abs_sub_le_and_den_le`: *Dirichlet's approximation theorem:*
+`Real.exists_rat_abs_sub_le_and_den_le`: _Dirichlet's approximation theorem:_
 For any real number `ξ` and positive natural `n`, there is a fraction `q`
 such that `q.den ≤ n` and `|ξ - q| ≤ 1/((n+1)*q.den)`.
 
@@ -68,14 +68,14 @@ Real.exists_rat_abs_sub_le_and_den_le (ξ : ℝ) {n : ℕ} (n_pos : 0 < n) :
 ## Sources
 
 - [Mathlib documentation: `AddCircle.exists_norm_nsmul_le`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/WellApproximable.html#AddCircle.exists_norm_nsmul_le)
-- [Source of `AddCircle.exists_norm_nsmul_le` in Mathlib/NumberTheory/WellApproximable.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/WellApproximable.lean#L354)
+- [Source of `AddCircle.exists_norm_nsmul_le` in Mathlib/NumberTheory/WellApproximable.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/WellApproximable.lean#L354)
 - [Mathlib documentation: `Real.exists_int_int_abs_mul_sub_le`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/DiophantineApproximation/Basic.html#Real.exists_int_int_abs_mul_sub_le)
-- [Source of `Real.exists_int_int_abs_mul_sub_le` in Mathlib/NumberTheory/DiophantineApproximation/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/DiophantineApproximation/Basic.lean#L90)
+- [Source of `Real.exists_int_int_abs_mul_sub_le` in Mathlib/NumberTheory/DiophantineApproximation/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/DiophantineApproximation/Basic.lean#L93)
 - [Mathlib documentation: `Real.exists_nat_abs_mul_sub_round_le`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/DiophantineApproximation/Basic.html#Real.exists_nat_abs_mul_sub_round_le)
-- [Source of `Real.exists_nat_abs_mul_sub_round_le` in Mathlib/NumberTheory/DiophantineApproximation/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/DiophantineApproximation/Basic.lean#L131)
+- [Source of `Real.exists_nat_abs_mul_sub_round_le` in Mathlib/NumberTheory/DiophantineApproximation/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/DiophantineApproximation/Basic.lean#L134)
 - [Mathlib documentation: `Real.exists_rat_abs_sub_le_and_den_le`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/DiophantineApproximation/Basic.html#Real.exists_rat_abs_sub_le_and_den_le)
-- [Source of `Real.exists_rat_abs_sub_le_and_den_le` in Mathlib/NumberTheory/DiophantineApproximation/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/DiophantineApproximation/Basic.lean#L142)
-- [1000+ theorems list: Q1227703](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1557)
+- [Source of `Real.exists_rat_abs_sub_le_and_den_le` in Mathlib/NumberTheory/DiophantineApproximation/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/DiophantineApproximation/Basic.lean#L145)
+- [1000+ theorems list: Q1227703](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1557)
 - [1000+ theorems project: Q1227703](https://1000-plus.github.io/all.html?length=-1#Q1227703)
 - [Wikipedia: Dirichlet's approximation theorem](https://en.wikipedia.org/wiki/Dirichlet's_approximation_theorem)
 - [Wikidata: Q1227703](https://www.wikidata.org/wiki/Q1227703)

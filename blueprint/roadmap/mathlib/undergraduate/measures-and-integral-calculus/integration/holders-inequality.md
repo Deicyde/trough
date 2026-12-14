@@ -25,5 +25,5 @@ NNReal.lintegral_mul_le_Lp_mul_Lq.{u_1} {α : Type u_1} [MeasurableSpace α]
 ## Sources
 
 - [Mathlib documentation: `NNReal.lintegral_mul_le_Lp_mul_Lq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/MeanInequalities.html#NNReal.lintegral_mul_le_Lp_mul_Lq)
-- [Source of `NNReal.lintegral_mul_le_Lp_mul_Lq` in Mathlib/MeasureTheory/Integral/MeanInequalities.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Integral/MeanInequalities.lean#L476)
-- [Mathlib undergraduate list: Measures and integral calculus › Integration](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L523)
+- [Source of `NNReal.lintegral_mul_le_Lp_mul_Lq` in Mathlib/MeasureTheory/Integral/MeanInequalities.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Integral/MeanInequalities.lean#L481)
+- [Mathlib undergraduate list: Measures and integral calculus › Integration](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L523)

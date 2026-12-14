@@ -22,8 +22,8 @@ Hindman.FP_partition_regular.{u_1} {M : Type u_1} [Semigroup M] (a : Stream' M) 
 ## Sources
 
 - [Mathlib documentation: `Hindman.FP_partition_regular`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Hindman.html#Hindman.FP_partition_regular)
-- [Source of `Hindman.FP_partition_regular` in Mathlib/Combinatorics/Hindman.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Combinatorics/Hindman.lean#L188)
-- [1000+ theorems list: Q1566341](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1770)
+- [Source of `Hindman.FP_partition_regular` in Mathlib/Combinatorics/Hindman.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/Hindman.lean#L191)
+- [1000+ theorems list: Q1566341](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1770)
 - [1000+ theorems project: Q1566341](https://1000-plus.github.io/all.html?length=-1#Q1566341)
 - [Wikipedia: Hindman's theorem](https://en.wikipedia.org/wiki/Hindman's_theorem)
 - [Wikidata: Q1566341](https://www.wikidata.org/wiki/Q1566341)

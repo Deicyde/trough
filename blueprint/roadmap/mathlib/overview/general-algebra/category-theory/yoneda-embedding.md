@@ -130,5 +130,5 @@ representable.
 ## Sources
 
 - [Mathlib documentation: `CategoryTheory.yoneda`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Yoneda.html#CategoryTheory.yoneda)
-- [Source of `CategoryTheory.yoneda` in Mathlib/CategoryTheory/Yoneda.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/CategoryTheory/Yoneda.lean#L40)
-- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L7)
+- [Source of `CategoryTheory.yoneda` in Mathlib/CategoryTheory/Yoneda.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/CategoryTheory/Yoneda.lean#L43)
+- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L7)

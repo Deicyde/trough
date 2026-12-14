@@ -28,5 +28,5 @@ SimpleGraph.triangle_counting.{u_1} {α : Type u_1} (G : SimpleGraph α) [Decida
 ## Sources
 
 - [Mathlib documentation: `SimpleGraph.triangle_counting`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.html#SimpleGraph.triangle_counting)
-- [Source of `SimpleGraph.triangle_counting` in Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean#L149)
-- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L531)
+- [Source of `SimpleGraph.triangle_counting` in Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean#L152)
+- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L531)

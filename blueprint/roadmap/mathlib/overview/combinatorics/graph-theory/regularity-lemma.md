@@ -1,7 +1,7 @@
 # Regularity lemma
 
 Effective **Szemerédi Regularity Lemma**: For any sufficiently large graph, there is an
-`ε`-uniform equipartition of bounded size (where the bound does not depend on the graph).
+`ε`-uniform equipartition of bounded size \(where the bound does not depend on the graph\).
 
 ```lean
 szemeredi_regularity.{u_1} {α : Type u_1} [DecidableEq α] [Fintype α] (G : SimpleGraph α)
@@ -25,5 +25,5 @@ szemeredi_regularity.{u_1} {α : Type u_1} [DecidableEq α] [Fintype α] (G : Si
 ## Sources
 
 - [Mathlib documentation: `szemeredi_regularity`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.html#szemeredi_regularity)
-- [Source of `szemeredi_regularity` in Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean#L73)
-- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L530)
+- [Source of `szemeredi_regularity` in Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean#L76)
+- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L530)

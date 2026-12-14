@@ -18,5 +18,5 @@ LocallyConvexSpace.{u_1, u_2} (𝕜 : Type u_1) (E : Type u_2) [Semiring 𝕜] [
 ## Sources
 
 - [Mathlib documentation: `LocallyConvexSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Module/LocallyConvex.html#LocallyConvexSpace)
-- [Source of `LocallyConvexSpace` in Mathlib/Topology/Algebra/Module/LocallyConvex.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Topology/Algebra/Module/LocallyConvex.lean#L47)
-- [Mathlib overview: Analysis › Topological vector spaces](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L274)
+- [Source of `LocallyConvexSpace` in Mathlib/Topology/Algebra/Module/LocallyConvex.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Algebra/Module/LocallyConvex.lean#L50)
+- [Mathlib overview: Analysis › Topological vector spaces](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L274)

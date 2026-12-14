@@ -40,10 +40,10 @@ NumberField.Units.exist_unique_eq_mul_prod.{u_1} (K : Type u_1) [Field K] [Numbe
 ## Sources
 
 - [Mathlib documentation: `NumberField.Units.basisModTorsion`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.html#NumberField.Units.basisModTorsion)
-- [Source of `NumberField.Units.basisModTorsion` in Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean#L451)
+- [Source of `NumberField.Units.basisModTorsion` in Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean#L451)
 - [Mathlib documentation: `NumberField.Units.exist_unique_eq_mul_prod`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.html#NumberField.Units.exist_unique_eq_mul_prod)
-- [Source of `NumberField.Units.exist_unique_eq_mul_prod` in Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean#L490)
-- [1000+ theorems list: Q1227702](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1550)
+- [Source of `NumberField.Units.exist_unique_eq_mul_prod` in Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean#L490)
+- [1000+ theorems list: Q1227702](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1550)
 - [1000+ theorems project: Q1227702](https://1000-plus.github.io/all.html?length=-1#Q1227702)
 - [Wikipedia: Dirichlet's unit theorem](https://en.wikipedia.org/wiki/Dirichlet's_unit_theorem)
 - [Wikidata: Q1227702](https://www.wikidata.org/wiki/Q1227702)

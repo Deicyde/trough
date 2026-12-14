@@ -5,7 +5,7 @@ is `n` times continuously differentiable.
 
 `f` is `n` times continuously differentiable if it is continuous and, for any pair of points,
 it is `n` times continuously differentiable in the charts around these points.
-The parameter `n` belongs to `ℕ∞ω` (accessible in the `ContDiff` scope), i.e. it can be a natural
+The parameter `n` belongs to `ℕ∞ω` \(accessible in the `ContDiff` scope\), i.e. it can be a natural
 number, `∞`, or `ω`, where `C^ω` corresponds to analytic functions.
 
 ```lean
@@ -29,5 +29,5 @@ ContMDiff.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {𝕜 : Type u_1} [NontriviallyNor
 ## Sources
 
 - [Mathlib documentation: `ContMDiff`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/ContMDiff/Defs.html#ContMDiff)
-- [Source of `ContMDiff` in Mathlib/Geometry/Manifold/ContMDiff/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Manifold/ContMDiff/Defs.lean#L202)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L441)
+- [Source of `ContMDiff` in Mathlib/Geometry/Manifold/ContMDiff/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Manifold/ContMDiff/Defs.lean#L209)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L441)

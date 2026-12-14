@@ -17,5 +17,5 @@ SimpleGraph.adjMatrix.{u_1, u_2} (α : Type u_1) {V : Type u_2} (G : SimpleGraph
 ## Sources
 
 - [Mathlib documentation: `SimpleGraph.adjMatrix`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/AdjMatrix.html#SimpleGraph.adjMatrix)
-- [Source of `SimpleGraph.adjMatrix` in Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean#L233)
-- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L526)
+- [Source of `SimpleGraph.adjMatrix` in Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean#L232)
+- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L526)

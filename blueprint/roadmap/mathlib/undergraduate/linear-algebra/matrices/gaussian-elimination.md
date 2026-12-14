@@ -20,10 +20,10 @@ Matrix.Pivot.exists_list_transvec_mul_mul_list_transvec_eq_diagonal.{u_1, u_3} {
 
 ## Proof depends on
 
-- [Associative algebra over a commutative ring](../../../overview/general-algebra/algebras-over-a-ring/associative-algebra-over-a-commutative-ring.md)
+- [Module](../../../overview/linear-algebra/fundamentals/module.md)
 
 ## Sources
 
 - [Mathlib documentation: `Matrix.Pivot.exists_list_transvec_mul_mul_list_transvec_eq_diagonal`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Transvection.html#Matrix.Pivot.exists_list_transvec_mul_mul_list_transvec_eq_diagonal)
-- [Source of `Matrix.Pivot.exists_list_transvec_mul_mul_list_transvec_eq_diagonal` in Mathlib/LinearAlgebra/Matrix/Transvection.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/Matrix/Transvection.lean#L665)
-- [Mathlib undergraduate list: Linear algebra › Matrices](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L51)
+- [Source of `Matrix.Pivot.exists_list_transvec_mul_mul_list_transvec_eq_diagonal` in Mathlib/LinearAlgebra/Matrix/Transvection.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/LinearAlgebra/Matrix/Transvection.lean#L613)
+- [Mathlib undergraduate list: Linear algebra › Matrices](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L51)

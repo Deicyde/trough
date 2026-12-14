@@ -23,8 +23,8 @@ Bernoulli.vonStaudt_clausen (k : ℕ) :
 ## Sources
 
 - [Mathlib documentation: `Bernoulli.vonStaudt_clausen`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bernoulli.html#Bernoulli.vonStaudt_clausen)
-- [Source of `Bernoulli.vonStaudt_clausen` in Mathlib/NumberTheory/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/Bernoulli.lean#L695)
-- [1000+ theorems list: Q3527230](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L2572)
+- [Source of `Bernoulli.vonStaudt_clausen` in Mathlib/NumberTheory/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/Bernoulli.lean#L695)
+- [1000+ theorems list: Q3527230](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2572)
 - [1000+ theorems project: Q3527230](https://1000-plus.github.io/all.html?length=-1#Q3527230)
 - [Wikipedia: Von Staudt–Clausen theorem](https://en.wikipedia.org/wiki/Von_Staudt%E2%80%93Clausen_theorem)
 - [Wikidata: Q3527230](https://www.wikidata.org/wiki/Q3527230)

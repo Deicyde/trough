@@ -1,6 +1,6 @@
 # Ionescu-Tulcea theorem
 
-*Ionescu-Tulcea Theorem* : Given a family of kernels `κ n` taking variables in `Iic n` with
+_Ionescu-Tulcea Theorem_ : Given a family of kernels `κ n` taking variables in `Iic n` with
 value in `X (n + 1)`, the kernel `traj κ a` takes a variable `x` depending on the
 variables `i ≤ a` and associates to it a kernel on trajectories depending on all variables,
 where the entries with index `≤ a` are those of `x`, and then one follows iteratively the
@@ -31,8 +31,8 @@ ProbabilityTheory.Kernel.traj.{u_1} {X : ℕ → Type u_1} [(n : ℕ) → Measur
 ## Sources
 
 - [Mathlib documentation: `ProbabilityTheory.Kernel.traj`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Kernel/IonescuTulcea/Traj.html#ProbabilityTheory.Kernel.traj)
-- [Source of `ProbabilityTheory.Kernel.traj` in Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean#L510)
-- [1000+ theorems list: Q25378690](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L4237)
+- [Source of `ProbabilityTheory.Kernel.traj` in Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean#L512)
+- [1000+ theorems list: Q25378690](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L4237)
 - [1000+ theorems project: Q25378690](https://1000-plus.github.io/all.html?length=-1#Q25378690)
 - [Wikipedia: Ionescu-Tulcea theorem](https://en.wikipedia.org/wiki/Ionescu-Tulcea_theorem)
 - [Wikidata: Q25378690](https://www.wikidata.org/wiki/Q25378690)

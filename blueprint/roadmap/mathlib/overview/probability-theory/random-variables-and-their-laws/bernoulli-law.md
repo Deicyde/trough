@@ -1,7 +1,7 @@
 # Bernoulli law
 
 The **Bernoulli distribution** over an arbitrary measurable space `X`.
-Given `x y : X` and `p : I` (`I` is the `unitInterval`),
+Given `x y : X` and `p : I` \(`I` is the `unitInterval`\),
 it is the measure which gives mass `p` to `{x}` and `1 - p` to `{y}`.
 
 ```lean
@@ -18,6 +18,6 @@ ProbabilityTheory.bernoulliMeasure.{u_1} {X : Type u_1} [MeasurableSpace X] (x y
 ## Sources
 
 - [Mathlib documentation: `ProbabilityTheory.bernoulliMeasure`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Distributions/Bernoulli.html#ProbabilityTheory.bernoulliMeasure)
-- [Source of `ProbabilityTheory.bernoulliMeasure` in Mathlib/Probability/Distributions/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Probability/Distributions/Bernoulli.lean#L41)
-- [Mathlib overview: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L406)
-- [Mathlib undergraduate list: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L566)
+- [Source of `ProbabilityTheory.bernoulliMeasure` in Mathlib/Probability/Distributions/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Probability/Distributions/Bernoulli.lean#L44)
+- [Mathlib overview: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L406)
+- [Mathlib undergraduate list: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L566)

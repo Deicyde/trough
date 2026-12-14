@@ -125,5 +125,5 @@ computation in $S_5$ rather than from simplicity.
 ## Sources
 
 - [Mathlib documentation: `alternatingGroup.isSimpleGroup`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.html#alternatingGroup.isSimpleGroup)
-- [Source of `alternatingGroup.isSimpleGroup` in Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean#L200)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L56)
+- [Source of `alternatingGroup.isSimpleGroup` in Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean#L200)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L56)

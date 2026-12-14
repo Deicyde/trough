@@ -126,6 +126,6 @@ carries the same basic results.
 ## Sources
 
 - [Mathlib documentation: `FDRep.character`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RepresentationTheory/Character.html#FDRep.character)
-- [Source of `FDRep.character` in Mathlib/RepresentationTheory/Character.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RepresentationTheory/Character.lean#L169)
-- [Mathlib overview: General algebra › Representation theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L164)
-- [Mathlib undergraduate list: Group Theory › Representation theory of finite groups](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L119)
+- [Source of `FDRep.character` in Mathlib/RepresentationTheory/Character.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RepresentationTheory/Character.lean#L177)
+- [Mathlib overview: General algebra › Representation theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L164)
+- [Mathlib undergraduate list: Group Theory › Representation theory of finite groups](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L119)

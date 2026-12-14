@@ -123,9 +123,9 @@ infinite index as $0$, so it holds for every group, finite or not.
 ## Sources
 
 - [Mathlib documentation: `QuotientGroup.quotientQuotientEquivQuotient`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/QuotientGroup/Basic.html#QuotientGroup.quotientQuotientEquivQuotient)
-- [Source of `QuotientGroup.quotientQuotientEquivQuotient` in Mathlib/GroupTheory/QuotientGroup/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/GroupTheory/QuotientGroup/Basic.lean#L342)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L46)
-- [1000+ theorems list: Q3527189](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L2532)
+- [Source of `QuotientGroup.quotientQuotientEquivQuotient` in Mathlib/GroupTheory/QuotientGroup/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/QuotientGroup/Basic.lean#L347)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L46)
+- [1000+ theorems list: Q3527189](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2532)
 - [1000+ theorems project: Q3527189](https://1000-plus.github.io/all.html?length=-1#Q3527189)
 - [Wikipedia: Lattice theorem](https://en.wikipedia.org/wiki/Lattice_theorem)
 - [Wikidata: Q3527189](https://www.wikidata.org/wiki/Q3527189)

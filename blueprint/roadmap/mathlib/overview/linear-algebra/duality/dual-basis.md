@@ -17,6 +17,6 @@ Module.Basis.dualBasis.{uR, uM, uι} {R : Type uR} {M : Type uM} {ι : Type uι}
 ## Sources
 
 - [Mathlib documentation: `Module.Basis.dualBasis`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Dual/Basis.html#Module.Basis.dualBasis)
-- [Source of `Module.Basis.dualBasis` in Mathlib/LinearAlgebra/Dual/Basis.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/Dual/Basis.lean#L131)
-- [Mathlib overview: Linear algebra › Duality](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L182)
-- [Mathlib undergraduate list: Linear algebra › Duality](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L25)
+- [Source of `Module.Basis.dualBasis` in Mathlib/LinearAlgebra/Dual/Basis.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/LinearAlgebra/Dual/Basis.lean#L134)
+- [Mathlib overview: Linear algebra › Duality](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L182)
+- [Mathlib undergraduate list: Linear algebra › Duality](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L25)

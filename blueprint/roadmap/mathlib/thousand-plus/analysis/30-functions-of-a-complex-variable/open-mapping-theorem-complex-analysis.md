@@ -1,8 +1,8 @@
 # Open mapping theorem (complex analysis)
 
 The *open mapping theorem* for holomorphic functions, global version: if a function `g : E → ℂ`
-is analytic on a connected set `U`, then either it is constant on `U`, or it is open on `U` (in the
-sense that it maps any open set contained in `U` to an open set in `ℂ`).
+is analytic on a connected set `U`, then either it is constant on `U`, or it is open on `U` \(in the
+sense that it maps any open set contained in `U` to an open set in `ℂ`\).
 
 ```lean
 AnalyticOnNhd.is_constant_or_isOpen.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℂ E]
@@ -27,8 +27,8 @@ AnalyticOnNhd.is_constant_or_isOpen.{u_1} {E : Type u_1} [NormedAddCommGroup E] 
 ## Sources
 
 - [Mathlib documentation: `AnalyticOnNhd.is_constant_or_isOpen`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/OpenMapping.html#AnalyticOnNhd.is_constant_or_isOpen)
-- [Source of `AnalyticOnNhd.is_constant_or_isOpen` in Mathlib/Analysis/Complex/OpenMapping.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Complex/OpenMapping.lean#L162)
-- [1000+ theorems list: Q967972](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1161)
+- [Source of `AnalyticOnNhd.is_constant_or_isOpen` in Mathlib/Analysis/Complex/OpenMapping.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Complex/OpenMapping.lean#L165)
+- [1000+ theorems list: Q967972](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1161)
 - [1000+ theorems project: Q967972](https://1000-plus.github.io/all.html?length=-1#Q967972)
 - [Wikipedia: Open mapping theorem (complex analysis)](https://en.wikipedia.org/wiki/Open_mapping_theorem_%28complex_analysis%29)
 - [Wikidata: Q967972](https://www.wikidata.org/wiki/Q967972)

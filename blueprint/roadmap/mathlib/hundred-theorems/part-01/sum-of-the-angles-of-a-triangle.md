@@ -1,7 +1,7 @@
 # Sum of the Angles of a Triangle
 
-The **sum of the angles of a triangle** (possibly degenerate, where two
-given vertices are distinct), angle-at-point.
+The **sum of the angles of a triangle** \(possibly degenerate, where two
+given vertices are distinct\), angle-at-point.
 
 ```lean
 EuclideanGeometry.angle_add_angle_add_angle_eq_pi.{u_1, u_2} {V : Type u_1} {P : Type u_2}
@@ -26,5 +26,5 @@ EuclideanGeometry.angle_add_angle_add_angle_eq_pi.{u_1, u_2} {V : Type u_1} {P :
 ## Sources
 
 - [Mathlib documentation: `EuclideanGeometry.angle_add_angle_add_angle_eq_pi`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Triangle.html#EuclideanGeometry.angle_add_angle_add_angle_eq_pi)
-- [Source of `EuclideanGeometry.angle_add_angle_add_angle_eq_pi` in Mathlib/Geometry/Euclidean/Triangle.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Euclidean/Triangle.lean#L313)
-- [Freek Wiedijk's 100 theorems, no. 27](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L131)
+- [Source of `EuclideanGeometry.angle_add_angle_add_angle_eq_pi` in Mathlib/Geometry/Euclidean/Triangle.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Euclidean/Triangle.lean#L316)
+- [Freek Wiedijk's 100 theorems, no. 27](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L131)

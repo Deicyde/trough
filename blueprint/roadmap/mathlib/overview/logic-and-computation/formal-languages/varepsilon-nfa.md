@@ -1,7 +1,7 @@
 # $\varepsilon$-NFA
 
-An `εNFA` is a set of states (`σ`), a transition function from state to state labelled by the
-alphabet (`step`), a starting state (`start`) and a set of acceptance states (`accept`).
+An `εNFA` is a set of states \(`σ`\), a transition function from state to state labelled by the
+alphabet \(`step`\), a starting state \(`start`\) and a set of acceptance states \(`accept`\).
 Note the transition function sends a state to a `Set` of states and can make ε-transitions by
 inputting `none`.
 Since this definition allows for Automata with infinite states, a `Fintype` instance must be
@@ -18,5 +18,5 @@ supplied for true `εNFA`'s.
 ## Sources
 
 - [Mathlib documentation: `εNFA`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/EpsilonNFA.html#%CE%B5NFA)
-- [Source of `εNFA` in Mathlib/Computability/EpsilonNFA.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Computability/EpsilonNFA.lean#L33)
-- [Mathlib overview: Logic and computation › Formal languages](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L618)
+- [Source of `εNFA` in Mathlib/Computability/EpsilonNFA.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Computability/EpsilonNFA.lean#L36)
+- [Mathlib overview: Logic and computation › Formal languages](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L618)

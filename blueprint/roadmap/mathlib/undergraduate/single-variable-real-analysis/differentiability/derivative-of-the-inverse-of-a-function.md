@@ -27,5 +27,5 @@ HasStrictDerivAt.of_local_left_inverse.{u} {𝕜 : Type u} [NontriviallyNormedFi
 ## Sources
 
 - [Mathlib documentation: `HasStrictDerivAt.of_local_left_inverse`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Deriv/Inverse.html#HasStrictDerivAt.of_local_left_inverse)
-- [Source of `HasStrictDerivAt.of_local_left_inverse` in Mathlib/Analysis/Calculus/Deriv/Inverse.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/Deriv/Inverse.lean#L54)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L317)
+- [Source of `HasStrictDerivAt.of_local_left_inverse` in Mathlib/Analysis/Calculus/Deriv/Inverse.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/Deriv/Inverse.lean#L54)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L317)

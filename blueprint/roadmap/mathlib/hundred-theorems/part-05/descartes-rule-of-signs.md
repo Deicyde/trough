@@ -20,6 +20,6 @@ Polynomial.roots_countP_pos_le_signVariations.{u_1} {R : Type u_1} [CommRing R] 
 ## Sources
 
 - [Mathlib documentation: `Polynomial.roots_countP_pos_le_signVariations`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Polynomial/RuleOfSigns.html#Polynomial.roots_countP_pos_le_signVariations)
-- [Source of `Polynomial.roots_countP_pos_le_signVariations` in Mathlib/Algebra/Polynomial/RuleOfSigns.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/Polynomial/RuleOfSigns.lean#L343)
-- [Freek Wiedijk's 100 theorems, no. 100](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L517)
+- [Source of `Polynomial.roots_countP_pos_le_signVariations` in Mathlib/Algebra/Polynomial/RuleOfSigns.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Polynomial/RuleOfSigns.lean#L346)
+- [Freek Wiedijk's 100 theorems, no. 100](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L517)
 - [Outside Mathlib: github](https://github.com/Timeroot/lean-descartes-signs/)

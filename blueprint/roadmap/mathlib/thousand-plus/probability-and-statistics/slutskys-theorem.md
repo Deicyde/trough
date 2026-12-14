@@ -51,8 +51,8 @@ MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_c
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/ConvergenceInDistribution.html#MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const)
-- [Source of `MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const` in Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean#L328)
-- [1000+ theorems list: Q643826](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L667)
+- [Source of `MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const` in Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean#L331)
+- [1000+ theorems list: Q643826](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L667)
 - [1000+ theorems project: Q643826](https://1000-plus.github.io/all.html?length=-1#Q643826)
 - [Wikipedia: Slutsky's theorem](https://en.wikipedia.org/wiki/Slutsky's_theorem)
 - [Wikidata: Q643826](https://www.wikidata.org/wiki/Q643826)

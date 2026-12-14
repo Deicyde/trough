@@ -20,8 +20,8 @@ Order.iso_of_countable_dense.{u_1, u_2} (α : Type u_1) (β : Type u_2) [LinearO
 ## Sources
 
 - [Mathlib documentation: `Order.iso_of_countable_dense`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/CountableDenseLinearOrder.html#Order.iso_of_countable_dense)
-- [Source of `Order.iso_of_countable_dense` in Mathlib/Order/CountableDenseLinearOrder.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Order/CountableDenseLinearOrder.lean#L243)
-- [1000+ theorems list: Q107710112](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L4302)
+- [Source of `Order.iso_of_countable_dense` in Mathlib/Order/CountableDenseLinearOrder.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Order/CountableDenseLinearOrder.lean#L247)
+- [1000+ theorems list: Q107710112](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L4302)
 - [1000+ theorems project: Q107710112](https://1000-plus.github.io/all.html?length=-1#Q107710112)
 - [Wikipedia: Cantor's isomorphism theorem](https://en.wikipedia.org/wiki/Cantor's_isomorphism_theorem)
 - [Wikidata: Q107710112](https://www.wikidata.org/wiki/Q107710112)

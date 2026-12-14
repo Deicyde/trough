@@ -122,5 +122,5 @@ are stated for finite groups. An additive version covers additive groups.
 ## Sources
 
 - [Mathlib documentation: `ConjClasses`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Conj.html#ConjClasses)
-- [Source of `ConjClasses` in Mathlib/Algebra/Group/Conj.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/Group/Conj.lean#L131)
-- [Mathlib undergraduate list: Group Theory › Basic definitions](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L92)
+- [Source of `ConjClasses` in Mathlib/Algebra/Group/Conj.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Group/Conj.lean#L131)
+- [Mathlib undergraduate list: Group Theory › Basic definitions](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L92)

@@ -20,5 +20,5 @@ Ordinal.epsilon.{u_1} : Ordinal.{u_1} → Ordinal.{u_1}
 ## Sources
 
 - [Mathlib documentation: `Ordinal.epsilon`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Ordinal/Veblen.html#Ordinal.epsilon)
-- [Source of `Ordinal.epsilon` in Mathlib/SetTheory/Ordinal/Veblen.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/SetTheory/Ordinal/Veblen.lean#L528)
-- [Mathlib overview: Logic and computation › Set theory › Ordinals](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L627)
+- [Source of `Ordinal.epsilon` in Mathlib/SetTheory/Ordinal/Veblen.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/SetTheory/Ordinal/Veblen.lean#L531)
+- [Mathlib overview: Logic and computation › Set theory › Ordinals](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L627)

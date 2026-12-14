@@ -126,5 +126,5 @@ groups covers only $n = 2$.
 ## Sources
 
 - [Mathlib documentation: `IsSimpleGroup`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Subgroup/Simple.html#IsSimpleGroup)
-- [Source of `IsSimpleGroup` in Mathlib/GroupTheory/Subgroup/Simple.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/GroupTheory/Subgroup/Simple.lean#L35)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L41)
+- [Source of `IsSimpleGroup` in Mathlib/GroupTheory/Subgroup/Simple.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/Subgroup/Simple.lean#L38)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L41)

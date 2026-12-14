@@ -5,6 +5,7 @@ The `aleph` function gives the infinite cardinals listed by their ordinal index.
 
 For a version including finite cardinals, see `Cardinal.preAleph`.
 
+
 Conventions for notations in identifiers:
 
  * The recommended spelling of `ℵ_` in identifiers is `aleph`.
@@ -22,5 +23,5 @@ Cardinal.aleph.{u_1} : Ordinal.{u_1} ↪o Cardinal.{u_1}
 ## Sources
 
 - [Mathlib documentation: `Cardinal.aleph`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Aleph.html#Cardinal.aleph)
-- [Source of `Cardinal.aleph` in Mathlib/SetTheory/Cardinal/Aleph.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/SetTheory/Cardinal/Aleph.lean#L398)
-- [Mathlib overview: Logic and computation › Set theory › Cardinals](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L631)
+- [Source of `Cardinal.aleph` in Mathlib/SetTheory/Cardinal/Aleph.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/SetTheory/Cardinal/Aleph.lean#L405)
+- [Mathlib overview: Logic and computation › Set theory › Cardinals](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L631)

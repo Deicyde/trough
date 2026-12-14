@@ -120,5 +120,5 @@ for groups written with $+$, is
 ## Sources
 
 - [Mathlib documentation: `CommGroup.is_simple_iff_prime_card`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/SpecificGroups/Cyclic.html#CommGroup.is_simple_iff_prime_card)
-- [Source of `CommGroup.is_simple_iff_prime_card` in Mathlib/GroupTheory/SpecificGroups/Cyclic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/GroupTheory/SpecificGroups/Cyclic.lean#L266)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L57)
+- [Source of `CommGroup.is_simple_iff_prime_card` in Mathlib/GroupTheory/SpecificGroups/Cyclic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/SpecificGroups/Cyclic.lean#L269)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L57)

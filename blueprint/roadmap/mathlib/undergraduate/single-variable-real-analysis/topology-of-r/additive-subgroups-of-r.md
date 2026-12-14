@@ -18,5 +18,5 @@ AddSubgroup.dense_or_isCyclic.{u_1} {G : Type u_1} [AddCommGroup G] [LinearOrder
 ## Sources
 
 - [Mathlib documentation: `AddSubgroup.dense_or_isCyclic`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.html#AddSubgroup.dense_or_isCyclic)
-- [Source of `AddSubgroup.dense_or_isCyclic` in Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean#L64)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Topology of R](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L295)
+- [Source of `AddSubgroup.dense_or_isCyclic` in Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean#L64)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Topology of R](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L295)

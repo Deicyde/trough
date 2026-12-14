@@ -1,7 +1,7 @@
 # Jacobi/Leibniz identity
 
 The Lie bracket of vector fields in manifolds satisfies the Leibniz identity
-`[U, [V, W]] = [[U, V], W] + [V, [U, W]]` (also called Jacobi identity).
+`[U, [V, W]] = [[U, V], W] + [V, [U, W]]` \(also called Jacobi identity\).
 
 ```lean
 VectorField.leibniz_identity_mlieBracket.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1}
@@ -37,5 +37,5 @@ VectorField.leibniz_identity_mlieBracket.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1}
 ## Sources
 
 - [Mathlib documentation: `VectorField.leibniz_identity_mlieBracket`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/VectorField/LieBracket.html#VectorField.leibniz_identity_mlieBracket)
-- [Source of `VectorField.leibniz_identity_mlieBracket` in Mathlib/Geometry/Manifold/VectorField/LieBracket.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Manifold/VectorField/LieBracket.lean#L1150)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L452)
+- [Source of `VectorField.leibniz_identity_mlieBracket` in Mathlib/Geometry/Manifold/VectorField/LieBracket.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Manifold/VectorField/LieBracket.lean#L1157)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L452)

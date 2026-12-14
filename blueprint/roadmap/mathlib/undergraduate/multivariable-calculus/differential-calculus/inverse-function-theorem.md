@@ -24,5 +24,5 @@ HasStrictDerivAt.to_localInverse.{u_1} {𝕜 : Type u_1} [NontriviallyNormedFiel
 ## Sources
 
 - [Mathlib documentation: `HasStrictDerivAt.to_localInverse`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/InverseFunctionTheorem/Deriv.html#HasStrictDerivAt.to_localInverse)
-- [Source of `HasStrictDerivAt.to_localInverse` in Mathlib/Analysis/Calculus/InverseFunctionTheorem/Deriv.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/InverseFunctionTheorem/Deriv.lean#L50)
-- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L473)
+- [Source of `HasStrictDerivAt.to_localInverse` in Mathlib/Analysis/Calculus/InverseFunctionTheorem/Deriv.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/InverseFunctionTheorem/Deriv.lean#L50)
+- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L473)

@@ -31,5 +31,5 @@ Complex.norm_le_norm_of_mapsTo_ball.{u_1, u_2} {E : Type u_1} {F : Type u_2} [No
 ## Sources
 
 - [Mathlib documentation: `Complex.norm_le_norm_of_mapsTo_ball`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Schwarz.html#Complex.norm_le_norm_of_mapsTo_ball)
-- [Source of `Complex.norm_le_norm_of_mapsTo_ball` in Mathlib/Analysis/Complex/Schwarz.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Complex/Schwarz.lean#L232)
-- [Mathlib overview: Analysis › Complex analysis](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L372)
+- [Source of `Complex.norm_le_norm_of_mapsTo_ball` in Mathlib/Analysis/Complex/Schwarz.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Complex/Schwarz.lean#L232)
+- [Mathlib overview: Analysis › Complex analysis](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L372)

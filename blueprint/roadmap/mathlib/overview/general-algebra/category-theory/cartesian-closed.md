@@ -48,5 +48,5 @@ Mathlib has no separate class for cartesian closed categories: a cartesian close
 ## Sources
 
 - [Mathlib documentation: `CategoryTheory.MonoidalClosed`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Monoidal/Closed/Basic.html#CategoryTheory.MonoidalClosed)
-- [Source of `CategoryTheory.MonoidalClosed` in Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean#L45)
-- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L16)
+- [Source of `CategoryTheory.MonoidalClosed` in Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean#L48)
+- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L16)

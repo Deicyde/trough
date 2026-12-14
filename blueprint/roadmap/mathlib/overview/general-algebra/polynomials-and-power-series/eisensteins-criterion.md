@@ -134,6 +134,6 @@ Taking $K$ to be the field of fractions of $R/P$ and $q = x$ gives Eisenstein's 
 ## Sources
 
 - [Mathlib documentation: `Polynomial.irreducible_of_eisenstein_criterion`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/Eisenstein/Criterion.html#Polynomial.irreducible_of_eisenstein_criterion)
-- [Source of `Polynomial.irreducible_of_eisenstein_criterion` in Mathlib/RingTheory/Polynomial/Eisenstein/Criterion.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RingTheory/Polynomial/Eisenstein/Criterion.lean#L170)
-- [Mathlib overview: General algebra › Polynomials and power series](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L105)
-- [Mathlib undergraduate list: Ring Theory › Polynomial rings](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L161)
+- [Source of `Polynomial.irreducible_of_eisenstein_criterion` in Mathlib/RingTheory/Polynomial/Eisenstein/Criterion.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/Polynomial/Eisenstein/Criterion.lean#L174)
+- [Mathlib overview: General algebra › Polynomials and power series](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L105)
+- [Mathlib undergraduate list: Ring Theory › Polynomial rings](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L161)

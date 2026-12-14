@@ -16,5 +16,5 @@ Complex.exp (z : ℂ) : ℂ
 ## Sources
 
 - [Mathlib documentation: `Complex.exp`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Exponential.html#Complex.exp)
-- [Source of `Complex.exp` in Mathlib/Analysis/Complex/Exponential.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Complex/Exponential.lean#L62)
-- [Mathlib undergraduate list: Single Variable Complex Analysis › Complex-valued series](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L374)
+- [Source of `Complex.exp` in Mathlib/Analysis/Complex/Exponential.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Complex/Exponential.lean#L62)
+- [Mathlib undergraduate list: Single Variable Complex Analysis › Complex-valued series](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L374)

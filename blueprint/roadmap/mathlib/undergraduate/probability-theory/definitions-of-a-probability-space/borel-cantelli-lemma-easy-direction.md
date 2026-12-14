@@ -1,11 +1,11 @@
 # Borel-Cantelli lemma (easy direction)
 
 One direction of the **Borel-Cantelli lemma**
-(sometimes called the "*first* Borel-Cantelli lemma"):
+\(sometimes called the "*first* Borel-Cantelli lemma"\):
 if `(s i)` is a sequence of sets such that `∑' i, μ (s i)` is finite,
 then the limit superior of the `s i` along the `atTop` filter is a null set.
 
-Note: for the *second* Borel-Cantelli lemma (applying to independent sets in a probability space),
+Note: for the *second* Borel-Cantelli lemma \(applying to independent sets in a probability space\),
 see `ProbabilityTheory.measure_limsup_eq_one`.
 
 ```lean
@@ -26,5 +26,5 @@ MeasureTheory.measure_limsup_atTop_eq_zero.{u_1, u_3} {α : Type u_1} {F : Type 
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.measure_limsup_atTop_eq_zero`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/OuterMeasure/BorelCantelli.html#MeasureTheory.measure_limsup_atTop_eq_zero)
-- [Source of `MeasureTheory.measure_limsup_atTop_eq_zero` in Mathlib/MeasureTheory/OuterMeasure/BorelCantelli.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/OuterMeasure/BorelCantelli.lean#L55)
-- [Mathlib undergraduate list: Probability Theory › Definitions of a probability space](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L552)
+- [Source of `MeasureTheory.measure_limsup_atTop_eq_zero` in Mathlib/MeasureTheory/OuterMeasure/BorelCantelli.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/OuterMeasure/BorelCantelli.lean#L58)
+- [Mathlib undergraduate list: Probability Theory › Definitions of a probability space](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L552)

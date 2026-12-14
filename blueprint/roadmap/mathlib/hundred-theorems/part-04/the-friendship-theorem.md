@@ -1,7 +1,7 @@
 # The Friendship Theorem
 
-**Friendship theorem**: We wish to show that a friendship graph has a politician (a vertex
-adjacent to all others). We proceed by contradiction, and assume the graph has no politician.
+**Friendship theorem**: We wish to show that a friendship graph has a politician \(a vertex
+adjacent to all others\). We proceed by contradiction, and assume the graph has no politician.
 We have already proven that a friendship graph with no politician is `d`-regular for some `d`,
 and now we do casework on `d`.
 If the degree is at most 2, we observe by casework that it has a politician anyway.
@@ -31,9 +31,9 @@ Theorems100.friendship_theorem.{u} {V : Type u} [Fintype V] {G : SimpleGraph V}
 ## Sources
 
 - [Mathlib documentation: `Theorems100.friendship_theorem`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/FriendshipGraphs.html#Theorems100.friendship_theorem)
-- [Source of `Theorems100.friendship_theorem` in Archive/Wiedijk100Theorems/FriendshipGraphs.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Archive/Wiedijk100Theorems/FriendshipGraphs.lean#L325)
-- [Freek Wiedijk's 100 theorems, no. 83](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L425)
-- [1000+ theorems list: Q5504427](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L3247)
+- [Source of `Theorems100.friendship_theorem` in Archive/Wiedijk100Theorems/FriendshipGraphs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Archive/Wiedijk100Theorems/FriendshipGraphs.lean#L329)
+- [Freek Wiedijk's 100 theorems, no. 83](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L425)
+- [1000+ theorems list: Q5504427](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L3247)
 - [1000+ theorems project: Q5504427](https://1000-plus.github.io/all.html?length=-1#Q5504427)
 - [Wikipedia: Friendship theorem](https://en.wikipedia.org/wiki/Friendship_theorem)
 - [Wikidata: Q5504427](https://www.wikidata.org/wiki/Q5504427)

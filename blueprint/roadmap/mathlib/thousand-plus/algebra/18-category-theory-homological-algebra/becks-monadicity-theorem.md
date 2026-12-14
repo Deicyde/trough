@@ -21,8 +21,8 @@ CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers.{v₁, u₁, u₂} {C : 
 ## Sources
 
 - [Mathlib documentation: `CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Monad/Monadicity.html#CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers)
-- [Source of `CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers` in Mathlib/CategoryTheory/Monad/Monadicity.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/CategoryTheory/Monad/Monadicity.lean#L347)
-- [1000+ theorems list: Q4878586](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L2888)
+- [Source of `CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers` in Mathlib/CategoryTheory/Monad/Monadicity.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/CategoryTheory/Monad/Monadicity.lean#L347)
+- [1000+ theorems list: Q4878586](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2888)
 - [1000+ theorems project: Q4878586](https://1000-plus.github.io/all.html?length=-1#Q4878586)
 - [Wikipedia: Beck's monadicity theorem](https://en.wikipedia.org/wiki/Beck's_monadicity_theorem)
 - [Wikidata: Q4878586](https://www.wikidata.org/wiki/Q4878586)

@@ -26,5 +26,5 @@ HasFPowerSeriesOnBall.differentiableOn.{u, v, u_1} {𝕜 : Type u_1} [Nontrivial
 ## Sources
 
 - [Mathlib documentation: `HasFPowerSeriesOnBall.differentiableOn`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/FDeriv/Analytic.html#HasFPowerSeriesOnBall.differentiableOn)
-- [Source of `HasFPowerSeriesOnBall.differentiableOn` in Mathlib/Analysis/Calculus/FDeriv/Analytic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/FDeriv/Analytic.lean#L167)
-- [Mathlib undergraduate list: Single Variable Complex Analysis › Complex-valued series](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L372)
+- [Source of `HasFPowerSeriesOnBall.differentiableOn` in Mathlib/Analysis/Calculus/FDeriv/Analytic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/FDeriv/Analytic.lean#L170)
+- [Mathlib undergraduate list: Single Variable Complex Analysis › Complex-valued series](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L372)

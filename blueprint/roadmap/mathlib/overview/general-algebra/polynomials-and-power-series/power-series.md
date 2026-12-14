@@ -107,5 +107,5 @@ Convergent power series of analysis are formalized separately, as formal multili
 ## Sources
 
 - [Mathlib documentation: `PowerSeries`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/PowerSeries/Basic.html#PowerSeries)
-- [Source of `PowerSeries` in Mathlib/RingTheory/PowerSeries/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RingTheory/PowerSeries/Basic.lean#L54)
-- [Mathlib overview: General algebra › Polynomials and power series](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L107)
+- [Source of `PowerSeries` in Mathlib/RingTheory/PowerSeries/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/PowerSeries/Basic.lean#L58)
+- [Mathlib overview: General algebra › Polynomials and power series](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L107)

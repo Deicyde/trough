@@ -22,5 +22,5 @@ Polynomial.annIdeal.{u_1, u_2} (R : Type u_1) {A : Type u_2} [CommSemiring R] [S
 ## Sources
 
 - [Mathlib documentation: `Polynomial.annIdeal`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AnnihilatingPolynomial.html#Polynomial.annIdeal)
-- [Source of `Polynomial.annIdeal` in Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean#L47)
-- [Mathlib undergraduate list: Linear algebra › Endomorphism polynomials](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L54)
+- [Source of `Polynomial.annIdeal` in Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean#L51)
+- [Mathlib undergraduate list: Linear algebra › Endomorphism polynomials](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L54)

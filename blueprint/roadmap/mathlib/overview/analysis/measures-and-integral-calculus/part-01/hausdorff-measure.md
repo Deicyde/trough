@@ -1,6 +1,6 @@
 # Hausdorff measure
 
-Hausdorff measure on an (e)metric space.
+Hausdorff measure on an \(e\)metric space.
 
 ```lean
 MeasureTheory.Measure.hausdorffMeasure.{u_2} {X : Type u_2} [EMetricSpace X] [MeasurableSpace X]
@@ -16,5 +16,5 @@ MeasureTheory.Measure.hausdorffMeasure.{u_2} {X : Type u_2} [EMetricSpace X] [Me
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.Measure.hausdorffMeasure`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Hausdorff.html#MeasureTheory.Measure.hausdorffMeasure)
-- [Source of `MeasureTheory.Measure.hausdorffMeasure` in Mathlib/MeasureTheory/Measure/Hausdorff.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Measure/Hausdorff.lean#L529)
-- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L344)
+- [Source of `MeasureTheory.Measure.hausdorffMeasure` in Mathlib/MeasureTheory/Measure/Hausdorff.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Measure/Hausdorff.lean#L533)
+- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L344)

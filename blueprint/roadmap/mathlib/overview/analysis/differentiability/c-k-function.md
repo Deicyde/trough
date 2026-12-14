@@ -1,13 +1,13 @@
 # $C^k$ function
 
 A function is continuously differentiable up to `n` if it admits derivatives up to
-order `n`, which are continuous. Contrary to the case of definitions in domains (where derivatives
-might not be unique) we do not need to localize the definition in space or time.
-The parameter `n` belongs to `ℕ∞ω` (accessible in the `ContDiff` scope), i.e. it can be a natural
+order `n`, which are continuous. Contrary to the case of definitions in domains \(where derivatives
+might not be unique\) we do not need to localize the definition in space or time.
+The parameter `n` belongs to `ℕ∞ω` \(accessible in the `ContDiff` scope\), i.e. it can be a natural
 number, `∞`, or `ω`.
 
 For `n = ω`, we require the function to be analytic. The precise
-definition we give (all the derivatives should be analytic) is more involved to work around issues
+definition we give \(all the derivatives should be analytic\) is more involved to work around issues
 when the space is not complete, but it is equivalent when the space is complete.
 
 ```lean
@@ -25,7 +25,7 @@ ContDiff.{u, uE, uF} (𝕜 : Type u) [NontriviallyNormedField 𝕜] {E : Type uE
 ## Sources
 
 - [Mathlib documentation: `ContDiff`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/ContDiff/Defs.html#ContDiff)
-- [Source of `ContDiff` in Mathlib/Analysis/Calculus/ContDiff/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/ContDiff/Defs.lean#L1055)
-- [Mathlib overview: Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L313)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L321)
-- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L465)
+- [Source of `ContDiff` in Mathlib/Analysis/Calculus/ContDiff/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/ContDiff/Defs.lean#L1058)
+- [Mathlib overview: Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L313)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L321)
+- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L465)

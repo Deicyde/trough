@@ -24,8 +24,8 @@ Polynomial.abc.{u_1} {k : Type u_1} [Field k] [DecidableEq k] {a b c : Polynomia
 ## Sources
 
 - [Mathlib documentation: `Polynomial.abc`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/FLT/MasonStothers.html#Polynomial.abc)
-- [Source of `Polynomial.abc` in Mathlib/NumberTheory/FLT/MasonStothers.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/FLT/MasonStothers.lean#L53)
-- [1000+ theorems list: Q6783821](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L3545)
+- [Source of `Polynomial.abc` in Mathlib/NumberTheory/FLT/MasonStothers.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/FLT/MasonStothers.lean#L56)
+- [1000+ theorems list: Q6783821](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L3545)
 - [1000+ theorems project: Q6783821](https://1000-plus.github.io/all.html?length=-1#Q6783821)
 - [Wikipedia: Mason–Stothers theorem](https://en.wikipedia.org/wiki/Mason%E2%80%93Stothers_theorem)
 - [Wikidata: Q6783821](https://www.wikidata.org/wiki/Q6783821)

@@ -14,5 +14,5 @@ Int.instCommRing : CommRing ℤ
 ## Sources
 
 - [Mathlib documentation: `Int.instCommRing`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Int/Defs.html#Int.instCommRing)
-- [Source of `Int.instCommRing` in Mathlib/Algebra/Ring/Int/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/Ring/Int/Defs.lean#L28)
-- [Mathlib undergraduate list: Ring Theory › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L129)
+- [Source of `Int.instCommRing` in Mathlib/Algebra/Ring/Int/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Ring/Int/Defs.lean#L31)
+- [Mathlib undergraduate list: Ring Theory › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L129)

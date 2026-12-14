@@ -28,5 +28,5 @@ Complex.differentiableOn_update_limUnder_insert_of_isLittleO.{u} {E : Type u} [N
 ## Sources
 
 - [Mathlib documentation: `Complex.differentiableOn_update_limUnder_insert_of_isLittleO`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/RemovableSingularity.html#Complex.differentiableOn_update_limUnder_insert_of_isLittleO)
-- [Source of `Complex.differentiableOn_update_limUnder_insert_of_isLittleO` in Mathlib/Analysis/Complex/RemovableSingularity.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Complex/RemovableSingularity.lean#L88)
-- [Mathlib overview: Analysis › Complex analysis](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L373)
+- [Source of `Complex.differentiableOn_update_limUnder_insert_of_isLittleO` in Mathlib/Analysis/Complex/RemovableSingularity.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Complex/RemovableSingularity.lean#L88)
+- [Mathlib overview: Analysis › Complex analysis](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L373)

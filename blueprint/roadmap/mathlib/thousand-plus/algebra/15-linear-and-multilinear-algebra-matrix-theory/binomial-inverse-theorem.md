@@ -1,6 +1,6 @@
 # Binomial inverse theorem
 
-The **Binomial Inverse Theorem** (`⅟` version).
+The **Binomial Inverse Theorem** \(`⅟` version\).
 
 See `Matrix.invOf_add_mul_mul` for the Woodbury identity.
 
@@ -23,8 +23,8 @@ Matrix.invOf_add_mul_mul'.{u_1, u_2, u_3} {m : Type u_1} {n : Type u_2} {α : Ty
 ## Sources
 
 - [Mathlib documentation: `Matrix.invOf_add_mul_mul'`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Invertible.html#Matrix.invOf_add_mul_mul')
-- [Source of `Matrix.invOf_add_mul_mul'` in Mathlib/LinearAlgebra/Matrix/Invertible.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/Matrix/Invertible.lean#L240)
-- [1000+ theorems list: Q1551745](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1758)
+- [Source of `Matrix.invOf_add_mul_mul'` in Mathlib/LinearAlgebra/Matrix/Invertible.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/LinearAlgebra/Matrix/Invertible.lean#L243)
+- [1000+ theorems list: Q1551745](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1758)
 - [1000+ theorems project: Q1551745](https://1000-plus.github.io/all.html?length=-1#Q1551745)
 - [Wikipedia: Binomial inverse theorem](https://en.wikipedia.org/wiki/Binomial_inverse_theorem)
 - [Wikidata: Q1551745](https://www.wikidata.org/wiki/Q1551745)

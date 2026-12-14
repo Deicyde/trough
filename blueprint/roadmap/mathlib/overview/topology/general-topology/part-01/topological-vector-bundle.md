@@ -1,8 +1,8 @@
 # Topological vector bundle
 
-The space `Bundle.TotalSpace F E` (for `E : B → Type*` such that each `E x` is a topological
-vector space) has a topological vector space structure with fiber `F` (denoted with
-`VectorBundle R F E`) if around every point there is a fiber bundle trivialization which is linear
+The space `Bundle.TotalSpace F E` \(for `E : B → Type*` such that each `E x` is a topological
+vector space\) has a topological vector space structure with fiber `F` \(denoted with
+`VectorBundle R F E`\) if around every point there is a fiber bundle trivialization which is linear
 in the fibers.
 
 ```lean
@@ -22,5 +22,5 @@ VectorBundle.{u_1, u_2, u_3, u_4} (R : Type u_1) {B : Type u_2} (F : Type u_3) (
 ## Sources
 
 - [Mathlib documentation: `VectorBundle`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/VectorBundle/Basic.html#VectorBundle)
-- [Source of `VectorBundle` in Mathlib/Topology/VectorBundle/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Topology/VectorBundle/Basic.lean#L372)
-- [Mathlib overview: Topology › General topology](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L234)
+- [Source of `VectorBundle` in Mathlib/Topology/VectorBundle/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/VectorBundle/Basic.lean#L375)
+- [Mathlib overview: Topology › General topology](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L234)

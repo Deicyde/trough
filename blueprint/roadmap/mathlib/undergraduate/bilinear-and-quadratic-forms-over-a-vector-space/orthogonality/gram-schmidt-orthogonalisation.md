@@ -24,5 +24,5 @@ InnerProductSpace.gramSchmidt_orthogonal.{u_1, u_2, u_3} (𝕜 : Type u_1) {E : 
 ## Sources
 
 - [Mathlib documentation: `InnerProductSpace.gramSchmidt_orthogonal`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.html#InnerProductSpace.gramSchmidt_orthogonal)
-- [Source of `InnerProductSpace.gramSchmidt_orthogonal` in Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean#L77)
-- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L213)
+- [Source of `InnerProductSpace.gramSchmidt_orthogonal` in Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean#L80)
+- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L213)

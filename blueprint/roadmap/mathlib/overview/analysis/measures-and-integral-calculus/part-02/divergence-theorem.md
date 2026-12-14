@@ -14,7 +14,7 @@ We represent both faces `x i = a i` and `x i = b i` as the box
 `Fin.succAbove : Fin n ↪o Fin (n + 1)` is the order embedding with range `{i}ᶜ`. The restrictions
 of `f : ℝⁿ⁺¹ → Eⁿ⁺¹` to these faces are given by `f ∘ backFace i` and `f ∘ frontFace i`, where
 `backFace i = Fin.insertNth i (a i)` and `frontFace i = Fin.insertNth i (b i)` are embeddings
-`ℝⁿ → ℝⁿ⁺¹` that take `y : ℝⁿ` and insert `a i` (resp., `b i`) as `i`-th coordinate.
+`ℝⁿ → ℝⁿ⁺¹` that take `y : ℝⁿ` and insert `a i` \(resp., `b i`\) as `i`-th coordinate.
 
 ```lean
 MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable.{u} {E : Type u}
@@ -55,9 +55,9 @@ MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable.{u} {E : Type u}
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/DivergenceTheorem.html#MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable)
-- [Source of `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable` in Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean#L251)
-- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L363)
-- [1000+ theorems list: Q338886](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L373)
+- [Source of `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable` in Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean#L252)
+- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L363)
+- [1000+ theorems list: Q338886](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L373)
 - [1000+ theorems project: Q338886](https://1000-plus.github.io/all.html?length=-1#Q338886)
 - [Wikipedia: Divergence theorem](https://en.wikipedia.org/wiki/Divergence_theorem)
 - [Wikidata: Q338886](https://www.wikidata.org/wiki/Q338886)

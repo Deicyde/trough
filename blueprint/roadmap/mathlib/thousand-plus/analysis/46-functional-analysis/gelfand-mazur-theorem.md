@@ -3,7 +3,7 @@
 Mathlib records this with 3 declarations.
 
 `NormedRing.algEquivComplexOfComplete`: **Gelfand-Mazur theorem**: For a complex Banach division algebra, the natural `algebraMap ℂ A`
-is an algebra isomorphism whose inverse is given by selecting the (unique) element of
+is an algebra isomorphism whose inverse is given by selecting the \(unique\) element of
 `spectrum ℂ a`. In addition, `algebraMap_isometry` guarantees this map is an isometry.
 
 Note: because `NormedDivisionRing` requires the field `norm_mul : ∀ a b, ‖a * b‖ = ‖a‖ * ‖b‖`, we
@@ -56,12 +56,12 @@ The first two are over the complex numbers (with different assumptions), the thi
 ## Sources
 
 - [Mathlib documentation: `NormedRing.algEquivComplexOfComplete`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Algebra/GelfandFormula.html#NormedRing.algEquivComplexOfComplete)
-- [Source of `NormedRing.algEquivComplexOfComplete` in Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean#L214)
+- [Source of `NormedRing.algEquivComplexOfComplete` in Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean#L217)
 - [Mathlib documentation: `NormedAlgebra.Complex.algEquivOfNormMul`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Algebra/GelfandMazur.html#NormedAlgebra.Complex.algEquivOfNormMul)
-- [Source of `NormedAlgebra.Complex.algEquivOfNormMul` in Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean#L235)
+- [Source of `NormedAlgebra.Complex.algEquivOfNormMul` in Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean#L235)
 - [Mathlib documentation: `NormedAlgebra.Real.nonempty_algEquiv_or`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Algebra/GelfandMazur.html#NormedAlgebra.Real.nonempty_algEquiv_or)
-- [Source of `NormedAlgebra.Real.nonempty_algEquiv_or` in Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean#L401)
-- [1000+ theorems list: Q2226677](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L2070)
+- [Source of `NormedAlgebra.Real.nonempty_algEquiv_or` in Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean#L401)
+- [1000+ theorems list: Q2226677](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2070)
 - [1000+ theorems project: Q2226677](https://1000-plus.github.io/all.html?length=-1#Q2226677)
 - [Wikipedia: Gelfand–Mazur theorem](https://en.wikipedia.org/wiki/Gelfand%E2%80%93Mazur_theorem)
 - [Wikidata: Q2226677](https://www.wikidata.org/wiki/Q2226677)

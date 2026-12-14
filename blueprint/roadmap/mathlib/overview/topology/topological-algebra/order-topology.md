@@ -16,5 +16,5 @@ OrderTopology.{u_1} (α : Type u_1) [t : TopologicalSpace α] [Preorder α] : Pr
 ## Sources
 
 - [Mathlib documentation: `OrderTopology`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Basic.html#OrderTopology)
-- [Source of `OrderTopology` in Mathlib/Topology/Order/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Topology/Order/Basic.lean#L71)
-- [Mathlib overview: Topology › Topological algebra](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L247)
+- [Source of `OrderTopology` in Mathlib/Topology/Order/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Order/Basic.lean#L74)
+- [Mathlib overview: Topology › Topological algebra](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L247)

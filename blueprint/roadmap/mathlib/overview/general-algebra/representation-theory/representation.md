@@ -135,5 +135,5 @@ be semisimple.
 ## Sources
 
 - [Mathlib documentation: `Representation`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RepresentationTheory/Basic.html#Representation)
-- [Source of `Representation` in Mathlib/RepresentationTheory/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RepresentationTheory/Basic.lean#L46)
-- [Mathlib overview: General algebra › Representation theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L162)
+- [Source of `Representation` in Mathlib/RepresentationTheory/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RepresentationTheory/Basic.lean#L46)
+- [Mathlib overview: General algebra › Representation theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L162)

@@ -1,6 +1,6 @@
 # Lie group
 
-A (multiplicative) Lie group is a group and a `C^n` manifold at the same time in which
+A \(multiplicative\) Lie group is a group and a `C^n` manifold at the same time in which
 the multiplication and inverse operations are `C^n`.
 
 ```lean
@@ -18,5 +18,5 @@ LieGroup.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {
 ## Sources
 
 - [Mathlib documentation: `LieGroup`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Algebra/LieGroup.html#LieGroup)
-- [Source of `LieGroup` in Mathlib/Geometry/Manifold/Algebra/LieGroup.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Manifold/Algebra/LieGroup.lean#L69)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L458)
+- [Source of `LieGroup` in Mathlib/Geometry/Manifold/Algebra/LieGroup.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Manifold/Algebra/LieGroup.lean#L72)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L458)

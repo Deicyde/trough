@@ -21,5 +21,5 @@ GroupLieAlgebra.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} [NontriviallyNormedField 
 ## Sources
 
 - [Mathlib documentation: `GroupLieAlgebra`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/GroupLieAlgebra.html#GroupLieAlgebra)
-- [Source of `GroupLieAlgebra` in Mathlib/Geometry/Manifold/GroupLieAlgebra.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Manifold/GroupLieAlgebra.lean#L55)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L459)
+- [Source of `GroupLieAlgebra` in Mathlib/Geometry/Manifold/GroupLieAlgebra.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Manifold/GroupLieAlgebra.lean#L55)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L459)

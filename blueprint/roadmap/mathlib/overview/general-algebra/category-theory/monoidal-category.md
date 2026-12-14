@@ -122,5 +122,5 @@ morphism between any two objects; the strictification theorem is not formalized.
 ## Sources
 
 - [Mathlib documentation: `CategoryTheory.MonoidalCategory`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Monoidal/Category.html#CategoryTheory.MonoidalCategory)
-- [Source of `CategoryTheory.MonoidalCategory` in Mathlib/CategoryTheory/Monoidal/Category.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/CategoryTheory/Monoidal/Category.lean#L153)
-- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L15)
+- [Source of `CategoryTheory.MonoidalCategory` in Mathlib/CategoryTheory/Monoidal/Category.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/CategoryTheory/Monoidal/Category.lean#L158)
+- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L15)

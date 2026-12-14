@@ -116,5 +116,5 @@ groups, as the least size of a finite generating set.
 ## Sources
 
 - [Mathlib documentation: `Subgroup.closure_mul_image_eq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Schreier.html#Subgroup.closure_mul_image_eq)
-- [Source of `Subgroup.closure_mul_image_eq` in Mathlib/GroupTheory/Schreier.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/GroupTheory/Schreier.lean#L90)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L50)
+- [Source of `Subgroup.closure_mul_image_eq` in Mathlib/GroupTheory/Schreier.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/Schreier.lean#L93)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L50)

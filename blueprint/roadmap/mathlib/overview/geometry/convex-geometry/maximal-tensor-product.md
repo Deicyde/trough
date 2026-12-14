@@ -1,6 +1,6 @@
 # Maximal tensor product
 
-The maximal tensor product of two cones is the dual (pointed cone) of the minimal tensor product
+The maximal tensor product of two cones is the dual \(pointed cone\) of the minimal tensor product
 of the dual cones.
 
 ```lean
@@ -19,5 +19,5 @@ PointedCone.maxTensorProduct.{u_1, u_2, u_3} {R : Type u_1} [CommRing R] [Linear
 ## Sources
 
 - [Mathlib documentation: `PointedCone.maxTensorProduct`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Convex/Cone/TensorProduct.html#PointedCone.maxTensorProduct)
-- [Source of `PointedCone.maxTensorProduct` in Mathlib/Geometry/Convex/Cone/TensorProduct.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Convex/Cone/TensorProduct.lean#L61)
-- [Mathlib overview: Geometry › Convex geometry](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L494)
+- [Source of `PointedCone.maxTensorProduct` in Mathlib/Geometry/Convex/Cone/TensorProduct.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Convex/Cone/TensorProduct.lean#L64)
+- [Mathlib overview: Geometry › Convex geometry](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L494)

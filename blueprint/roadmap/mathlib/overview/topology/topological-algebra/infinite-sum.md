@@ -1,11 +1,11 @@
 # Infinite sum
 
-`HasSum f a L` means that the (potentially infinite) sum of the `f b` for `b : β`
+`HasSum f a L` means that the \(potentially infinite\) sum of the `f b` for `b : β`
 converges to `a` along the SummationFilter `L`.
 
 By default `L` is the `unconditional` one, corresponding to the limit of all finite sets towards
 the entire type. So we take the sum over bigger and bigger finite sets. This sum operation is
-invariant under permuting the terms (while sums for more general summation filters usually are not).
+invariant under permuting the terms \(while sums for more general summation filters usually are not\).
 This is based on Mario Carneiro's
 [infinite sum `df-tsms` in Metamath](http://us.metamath.org/mpeuni/df-tsms.html).
 
@@ -15,7 +15,7 @@ takes limits of sums over `n ∈ {0, ..., X}` as `X → ∞`. However, a series 
 convergent with respect to the conditional summation filter is in fact unconditionally summable.
 
 For the definition and many statements, `α` does not need to be a topological additive monoid,
-only an additive monoid with a topology (i.e. the addition is not assumed to be continuous). We
+only an additive monoid with a topology \(i.e. the addition is not assumed to be continuous\). We
 only add this assumption later, for the lemmas where it is relevant.
 
 ```lean
@@ -33,5 +33,5 @@ HasSum.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [Topologica
 ## Sources
 
 - [Mathlib documentation: `HasSum`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/InfiniteSum/Defs.html#HasSum)
-- [Source of `HasSum` in Mathlib/Topology/Algebra/InfiniteSum/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Topology/Algebra/InfiniteSum/Defs.lean#L90)
-- [Mathlib overview: Topology › Topological algebra](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L253)
+- [Source of `HasSum` in Mathlib/Topology/Algebra/InfiniteSum/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Algebra/InfiniteSum/Defs.lean#L94)
+- [Mathlib overview: Topology › Topological algebra](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L253)

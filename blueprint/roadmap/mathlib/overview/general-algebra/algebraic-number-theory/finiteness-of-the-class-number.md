@@ -136,5 +136,5 @@ rings of integers are principal ideal domains.
 ## Sources
 
 - [Mathlib documentation: `NumberField.RingOfIntegers.instFintypeClassGroup`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/NumberField/ClassNumber.html#NumberField.RingOfIntegers.instFintypeClassGroup)
-- [Source of `NumberField.RingOfIntegers.instFintypeClassGroup` in Mathlib/NumberTheory/NumberField/ClassNumber.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/NumberField/ClassNumber.lean#L73)
-- [Mathlib overview: General algebra › Algebraic Number Theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L157)
+- [Source of `NumberField.RingOfIntegers.instFintypeClassGroup` in Mathlib/NumberTheory/NumberField/ClassNumber.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/NumberField/ClassNumber.lean#L75)
+- [Mathlib overview: General algebra › Algebraic Number Theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L157)

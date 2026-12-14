@@ -154,5 +154,5 @@ additive groups; the results specific to finite groups do not.
 ## Sources
 
 - [Mathlib documentation: `Group.IsNilpotent`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Nilpotent.html#Group.IsNilpotent)
-- [Source of `Group.IsNilpotent` in Mathlib/GroupTheory/Nilpotent.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/GroupTheory/Nilpotent.lean#L227)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L52)
+- [Source of `Group.IsNilpotent` in Mathlib/GroupTheory/Nilpotent.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/Nilpotent.lean#L230)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L52)

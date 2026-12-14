@@ -121,5 +121,5 @@ own group structure.
 ## Sources
 
 - [Mathlib documentation: `Prod.instGroup`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Prod.html#Prod.instGroup)
-- [Source of `Prod.instGroup` in Mathlib/Algebra/Group/Prod.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/Group/Prod.lean#L134)
-- [Mathlib undergraduate list: Group Theory › Basic definitions](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L81)
+- [Source of `Prod.instGroup` in Mathlib/Algebra/Group/Prod.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Group/Prod.lean#L137)
+- [Mathlib undergraduate list: Group Theory › Basic definitions](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L81)

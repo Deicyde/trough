@@ -20,8 +20,8 @@ Nat.Partrec.Code.fixed_point₂ {f : Nat.Partrec.Code → ℕ →. ℕ} (hf : Pa
 ## Sources
 
 - [Mathlib documentation: `Nat.Partrec.Code.fixed_point₂`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/PartrecCode.html#Nat.Partrec.Code.fixed_point%E2%82%82)
-- [Source of `Nat.Partrec.Code.fixed_point₂` in Mathlib/Computability/PartrecCode.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Computability/PartrecCode.lean#L1038)
-- [1000+ theorems list: Q1933521](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1947)
+- [Source of `Nat.Partrec.Code.fixed_point₂` in Mathlib/Computability/PartrecCode.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Computability/PartrecCode.lean#L1038)
+- [1000+ theorems list: Q1933521](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1947)
 - [1000+ theorems project: Q1933521](https://1000-plus.github.io/all.html?length=-1#Q1933521)
 - [Wikipedia: Kleene's recursion theorem](https://en.wikipedia.org/wiki/Kleene's_recursion_theorem)
 - [Wikidata: Q1933521](https://www.wikidata.org/wiki/Q1933521)

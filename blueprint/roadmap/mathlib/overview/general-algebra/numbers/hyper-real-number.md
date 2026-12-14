@@ -134,5 +134,5 @@ ultraproducts of first-order structures.
 ## Sources
 
 - [Mathlib documentation: `Hyperreal`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Real/Hyperreal.html#Hyperreal)
-- [Source of `Hyperreal` in Mathlib/Analysis/Real/Hyperreal.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Real/Hyperreal.lean#L44)
-- [Mathlib overview: General algebra › Numbers](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L30)
+- [Source of `Hyperreal` in Mathlib/Analysis/Real/Hyperreal.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Real/Hyperreal.lean#L47)
+- [Mathlib overview: General algebra › Numbers](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L30)

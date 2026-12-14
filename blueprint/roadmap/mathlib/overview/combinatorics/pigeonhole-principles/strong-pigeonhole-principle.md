@@ -3,7 +3,7 @@
 The strong pigeonhole principle for finitely many pigeons and pigeonholes.
 There is a pigeonhole with at least as many pigeons as
 the ceiling of the average number of pigeons across all pigeonholes.
-("The maximum is at least the mean" specialized to integers.)
+\("The maximum is at least the mean" specialized to integers.\)
 
 More formally, given a function `f` between finite types `α` and `β` and a number `n` such that
 `card β * n < card α`, there exists an element `y : β` such that its preimage has more than `n`
@@ -23,5 +23,5 @@ Fintype.exists_lt_card_fiber_of_mul_lt_card.{u, v} {α : Type u} {β : Type v} [
 ## Sources
 
 - [Mathlib documentation: `Fintype.exists_lt_card_fiber_of_mul_lt_card`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Pigeonhole.html#Fintype.exists_lt_card_fiber_of_mul_lt_card)
-- [Source of `Fintype.exists_lt_card_fiber_of_mul_lt_card` in Mathlib/Combinatorics/Pigeonhole.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Combinatorics/Pigeonhole.lean#L378)
-- [Mathlib overview: Combinatorics › Pigeonhole principles](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L500)
+- [Source of `Fintype.exists_lt_card_fiber_of_mul_lt_card` in Mathlib/Combinatorics/Pigeonhole.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/Pigeonhole.lean#L386)
+- [Mathlib overview: Combinatorics › Pigeonhole principles](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L500)

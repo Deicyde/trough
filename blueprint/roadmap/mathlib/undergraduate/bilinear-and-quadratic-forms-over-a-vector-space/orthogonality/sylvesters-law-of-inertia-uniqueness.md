@@ -1,6 +1,6 @@
 # Sylvester's law of inertia (uniqueness)
 
-Uniqueness part of **Sylvester's law of inertia** (positive part):
+Uniqueness part of **Sylvester's law of inertia** \(positive part\):
 for any weighted sum of squares equivalent to `Q`,
 the number of strictly positive weights is equal to `sigPos Q`.
 
@@ -32,5 +32,5 @@ QuadraticForm.sigPos_of_equiv_weightedSumSquares.{u_2, u_4, u_5} {M : Type u_2} 
 ## Sources
 
 - [Mathlib documentation: `QuadraticForm.sigPos_of_equiv_weightedSumSquares`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/QuadraticForm/Signature.html#QuadraticForm.sigPos_of_equiv_weightedSumSquares)
-- [Source of `QuadraticForm.sigPos_of_equiv_weightedSumSquares` in Mathlib/LinearAlgebra/QuadraticForm/Signature.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/QuadraticForm/Signature.lean#L239)
-- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L210)
+- [Source of `QuadraticForm.sigPos_of_equiv_weightedSumSquares` in Mathlib/LinearAlgebra/QuadraticForm/Signature.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/LinearAlgebra/QuadraticForm/Signature.lean#L242)
+- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L210)

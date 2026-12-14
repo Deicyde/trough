@@ -3,7 +3,9 @@
 The determinant of a matrix given by the Leibniz formula.
 
 This is available in bundled forms as:
+
 * `Matrix.detMonoidHom`
+
 * `Matrix.detRowAlternating`
 
 ```lean
@@ -23,6 +25,6 @@ Matrix.det.{v, u_2} {n : Type u_2} [DecidableEq n] [Fintype n] {R : Type v} [Com
 ## Sources
 
 - [Mathlib documentation: `Matrix.det`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.html#Matrix.det)
-- [Source of `Matrix.det` in Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean#L54)
-- [Mathlib overview: Linear algebra › Matrices](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L192)
-- [Mathlib undergraduate list: Linear algebra › Matrices](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L47)
+- [Source of `Matrix.det` in Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean#L57)
+- [Mathlib overview: Linear algebra › Matrices](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L192)
+- [Mathlib undergraduate list: Linear algebra › Matrices](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L47)

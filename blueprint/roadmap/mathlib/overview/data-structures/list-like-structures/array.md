@@ -26,4 +26,4 @@ Array.{u} (α : Type u) : Type u
 ## Sources
 
 - [Mathlib documentation: `Array`](https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Array)
-- [Mathlib overview: Data structures › List-like structures](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L570)
+- [Mathlib overview: Data structures › List-like structures](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L570)

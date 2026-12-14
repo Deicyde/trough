@@ -20,5 +20,5 @@ FormalMultilinearSeries.radius.{u_1, u_3, u_4} {𝕜 : Type u_1} {E : Type u_3} 
 ## Sources
 
 - [Mathlib documentation: `FormalMultilinearSeries.radius`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Analytic/ConvergenceRadius.html#FormalMultilinearSeries.radius)
-- [Source of `FormalMultilinearSeries.radius` in Mathlib/Analysis/Analytic/ConvergenceRadius.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Analytic/ConvergenceRadius.lean#L106)
-- [Mathlib undergraduate list: Single Variable Complex Analysis › Complex-valued series](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L369)
+- [Source of `FormalMultilinearSeries.radius` in Mathlib/Analysis/Analytic/ConvergenceRadius.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Analytic/ConvergenceRadius.lean#L109)
+- [Mathlib undergraduate list: Single Variable Complex Analysis › Complex-valued series](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L369)
