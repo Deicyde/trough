@@ -25,4 +25,4 @@ Formalized as [`Hurwitz.quot_rem`](https://ImperialCollegeLondon.github.io/FLT/d
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch05automorphicformexample.tex, line 679](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/ch05automorphicformexample.tex#L679)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch05automorphicformexample.tex, line 679](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/ch05automorphicformexample.tex#L679)

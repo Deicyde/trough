@@ -28,4 +28,4 @@ Formalized as [`IsDedekindDomain.M2.localFullLevel.isCompact`](https://ImperialC
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/HeckeOperatorProject.tex, line 389](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/HeckeOperatorProject.tex#L389)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/HeckeOperatorProject.tex, line 389](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/HeckeOperatorProject.tex#L389)

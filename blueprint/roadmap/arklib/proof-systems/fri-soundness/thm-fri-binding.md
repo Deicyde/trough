@@ -24,4 +24,4 @@ Formalized as [`Fri.FoldTrace.exists_codeword_of_query_probability`](https://ver
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/fri.tex, line 77](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/fri.tex#L77)
+- [ArkLib blueprint: proof_systems/fri.tex, line 77](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/fri.tex#L77)

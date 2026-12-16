@@ -19,4 +19,4 @@ Formalized as [`ArkLib.Lattices.Ajtai.InnerOuter.hachiNonrecursive`](https://ver
 
 ## Sources
 
-- [ArkLib blueprint: commitments/hachi.tex, line 26](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/commitments/hachi.tex#L26)
+- [ArkLib blueprint: commitments/hachi.tex, line 26](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/commitments/hachi.tex#L26)

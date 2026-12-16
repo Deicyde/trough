@@ -28,4 +28,4 @@ Formalized as [`ProbabilityTheory.entropy_pair_eq_add`](https://teorth.github.io
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy.tex, line 263](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/entropy.tex#L263)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy.tex, line 263](https://github.com/teorth/pfr/blob/f494b1178185ae80757f60a08276e1b2fbdbc66f/blueprint/src/chapter/entropy.tex#L263)

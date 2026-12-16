@@ -19,4 +19,4 @@ Stated as [`KZG.evalBindingExperiment`](https://verified-zkevm.github.io/ArkLib/
 
 ## Sources
 
-- [ArkLib blueprint: commitments/kzg.tex, line 70](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/commitments/kzg.tex#L70)
+- [ArkLib blueprint: commitments/kzg.tex, line 70](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/commitments/kzg.tex#L70)

@@ -28,4 +28,4 @@ Formalized as [`cover_by_cubes`](https://fpvandoorn.github.io/carleson/docs/find
 
 ## Sources
 
-- [Carleson's theorem blueprint: chapter/main.tex, line 1472](https://github.com/fpvandoorn/carleson/blob/cda88b755539ed32a86b5af7de69cd04f80750e0/blueprint/src/chapter/main.tex#L1472)
+- [Carleson's theorem blueprint: chapter/main.tex, line 1472](https://github.com/fpvandoorn/carleson/blob/68ccba226f2feb7650426d19b363358700c0ed0d/blueprint/src/chapter/main.tex#L1472)

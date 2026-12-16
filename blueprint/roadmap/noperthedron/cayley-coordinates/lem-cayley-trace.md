@@ -24,4 +24,4 @@ Formalized as [`Cayley.trace_cayleyMatrix`](https://jcreedcmu.github.io/Noperthe
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/cayley.tex, line 67](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/cayley.tex#L67)
+- [Noperthedron blueprint: chapters/cayley.tex, line 67](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/cayley.tex#L67)

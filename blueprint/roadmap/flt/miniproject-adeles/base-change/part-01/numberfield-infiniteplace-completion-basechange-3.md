@@ -15,7 +15,7 @@ Its statement uses no other node that has an article here.
 
 ## Proof
 
-The $L$-algebra map $L\otimes_K K_v \to\prod_{w\mid v}L_w$ can equivalently be thought of as $K_v$-linear, which is injective, because it is surjective by Theorem [NumberField.InfinitePlace.Completion.baseChange_surjective](numberfield-infiniteplace-completion-basechange-2.md), and both side have the same $K_v$-dimension by Theorem [NumberField.InfinitePlace.Completion.finrank_pi_eq_finrank_tensorProduct](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/AdeleMiniproject.tex#L726).
+The $L$-algebra map $L\otimes_K K_v \to\prod_{w\mid v}L_w$ can equivalently be thought of as $K_v$-linear, which is injective, because it is surjective by Theorem [NumberField.InfinitePlace.Completion.baseChange_surjective](numberfield-infiniteplace-completion-basechange-2.md), and both side have the same $K_v$-dimension by Theorem [NumberField.InfinitePlace.Completion.finrank_pi_eq_finrank_tensorProduct](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/AdeleMiniproject.tex#L726).
 
 ## Lean
 
@@ -23,4 +23,4 @@ Stated as [`NumberField.InfinitePlace.Completion.baseChange_injective`](https://
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/AdeleMiniproject.tex, line 778](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/AdeleMiniproject.tex#L778)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/AdeleMiniproject.tex, line 778](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/AdeleMiniproject.tex#L778)

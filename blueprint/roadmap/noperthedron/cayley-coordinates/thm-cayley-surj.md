@@ -1,14 +1,14 @@
 ---
 declaration: theorem
 origin: cited
-lean: Cayley.exists_cayleyMatrix_of_trace_nonneg
+lean: Cayley.exists_cayleyMatrix_of_trace
 statement: formalized
 proof: formalized
 ---
 
 # cayley_surj
 
-Every $A \in SO(3)$ with $\operatorname{\mathrm{tr}} A \ge 0$ is $\mathrm{Cay}(r)$ for some $r$ with $|r|^2 \le 3$.
+Every $A \in SO(3)$ with $1+\operatorname{\mathrm{tr}} A>0$ is $\mathrm{Cay}(r)$ for some $r$.
 
 ## Depends on
 
@@ -23,12 +23,12 @@ r_0^2 = \frac{1 + A_{00} - A_{11} - A_{22}}{d}, \qquad
 r_0 r_1 = \frac{A_{01} + A_{10}}{d},
 $$
 
-and the four similar identities for the other squares and products. Hence $|r|^2 = (3 - \operatorname{\mathrm{tr}} A)/d \le 3$ and $D(r) = 4/d$, and substituting the six identities into the entries of $N(r)/D(r)$ gives $A$.
+and the four similar identities for the other squares and products. Hence $|r|^2 = (3 - \operatorname{\mathrm{tr}} A)/d$ and $D(r) = 4/d$, and substituting the six identities into the entries of $N(r)/D(r)$ gives $A$.
 
 ## Lean
 
-Formalized as [`Cayley.exists_cayleyMatrix_of_trace_nonneg`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.exists_cayleyMatrix_of_trace_nonneg).
+Formalized as [`Cayley.exists_cayleyMatrix_of_trace`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.exists_cayleyMatrix_of_trace).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/cayley.tex, line 79](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/cayley.tex#L79)
+- [Noperthedron blueprint: chapters/cayley.tex, line 79](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/cayley.tex#L79)

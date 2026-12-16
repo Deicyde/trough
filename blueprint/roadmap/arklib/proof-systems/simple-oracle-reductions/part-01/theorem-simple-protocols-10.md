@@ -1,13 +1,13 @@
 ---
 declaration: theorem
 origin: cited
-lean: QuotientZeroTest.oracleReduction_perfectCompleteness, QuotientZeroTest.oracleVerifier_rbrKnowledgeSoundness, QuotientZeroTest.oracleVerifier_knowledgeSoundnessWith
+lean: VanishingCheck.Univariate.zeroTest_perfectlyComplete, VanishingCheck.Univariate.zeroTest_rbrKnowledgeSoundness, VanishingCheck.Univariate.zeroTest_nonAdaptiveKnowledgeSoundnessWith
 statement: formalized
 ---
 
 # Quotient Zero Test Security
 
-The quotient zero test is perfectly complete. If $|H| \leq d$, its verifier is fixed-prefix round-by-round knowledge sound with error $\frac{d}{|\mathbb{F}|}$ at its single challenge, and knowledge sound with the same total error.
+The quotient zero test is perfectly complete, for a domain of any size. If $|H| \leq d$ and $z$ is uniform, its verifier is nodewise round-by-round knowledge sound with error $\frac{d}{|\mathbb{F}|}$ at its single challenge, and knowledge sound with the same total error and the straight-line extractor that returns the unit witness.
 
 ## Depends on
 
@@ -15,8 +15,8 @@ The quotient zero test is perfectly complete. If $|H| \leq d$, its verifier is f
 
 ## Lean
 
-Stated as [`QuotientZeroTest.oracleReduction_perfectCompleteness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/QuotientZeroTest.oracleReduction_perfectCompleteness), [`QuotientZeroTest.oracleVerifier_rbrKnowledgeSoundness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/QuotientZeroTest.oracleVerifier_rbrKnowledgeSoundness), [`QuotientZeroTest.oracleVerifier_knowledgeSoundnessWith`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/QuotientZeroTest.oracleVerifier_knowledgeSoundnessWith); the blueprint marks no proof of it as formalized.
+Stated as [`VanishingCheck.Univariate.zeroTest_perfectlyComplete`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/VanishingCheck.Univariate.zeroTest_perfectlyComplete), [`VanishingCheck.Univariate.zeroTest_rbrKnowledgeSoundness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/VanishingCheck.Univariate.zeroTest_rbrKnowledgeSoundness), [`VanishingCheck.Univariate.zeroTest_nonAdaptiveKnowledgeSoundnessWith`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/VanishingCheck.Univariate.zeroTest_nonAdaptiveKnowledgeSoundnessWith); the blueprint marks no proof of it as formalized.
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/simple_protocols.tex, line 221](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/simple_protocols.tex#L221)
+- [ArkLib blueprint: proof_systems/simple_protocols.tex, line 222](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/simple_protocols.tex#L222)

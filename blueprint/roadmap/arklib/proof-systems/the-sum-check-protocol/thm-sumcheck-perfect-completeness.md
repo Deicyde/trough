@@ -19,4 +19,4 @@ Stated as [`Sumcheck.Spec.reduction_perfectCompleteness`](https://verified-zkevm
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/sumcheck.tex, line 58](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/sumcheck.tex#L58)
+- [ArkLib blueprint: proof_systems/sumcheck.tex, line 58](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/sumcheck.tex#L58)

@@ -104,7 +104,7 @@ $$
 
 ([OEIS A000110](https://oeis.org/A000110)).
 
-The sequence in [Counting laws up to relabeling](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/intro.tex#L153) is
+The sequence in [Counting laws up to relabeling](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/intro.tex#L153) is
 
 $$
 2, 10, 75, 728, 8526, 115764, \dots
@@ -120,7 +120,7 @@ $$
 1, 1, 2, 4, 11, 32, 117, \dots
 $$
 
-([OEIS A103293](https://oeis.org/A103293)), and the sequence in [Counting laws up to relabeling and symmetry](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/intro.tex#L171) is
+([OEIS A103293](https://oeis.org/A103293)), and the sequence in [Counting laws up to relabeling and symmetry](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/intro.tex#L171) is
 
 $$
 2, 5, 41, 364, 4294, 57882, 888440, \dots

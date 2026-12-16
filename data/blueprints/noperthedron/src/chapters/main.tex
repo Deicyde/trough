@@ -8,28 +8,24 @@
 \lean{Cayley.Checker.rootBox}
 \leanok
 \uses{def:box}
-There are 15 root boxes, all with $(u, v) \in [0, 1] \times [0, \frac12]$:
-\begin{itemize}
-\item charts $1, 2, 3$ with $r \in [-1, 1]^3$;
-\item chart $0$, one box for each face $f$, with $(s_0, s_1) \in [-1,1]^2$ and
-  $\rho \in [0, 1]$;
-\item chart $4$, one box for each face $f$, with $(s_0, s_1) \in [-1,1]^2$ and
-  $\rho \in [0, 2]$.
-\end{itemize}
+Each of the two charts has six root boxes, one per face.
+Each has $(u,v)\in[0,1]^2$ and $(s_0,s_1)\in[-1,1]^2$.
+The radial intervals are $[0,17/16]$ in chart zero and $[0,1]$ in chart one.
 \end{definition}
 
 \begin{lemma}[Coverage]
 \label{lem:cover}
-\lean{Cayley.cover, Cayley.rootBox_inv}
+\lean{Cayley.Projective.mem_root, Cayley.Projective.root_inv, Cayley.Projective.sufficient}
 \leanok
 \uses{def:root_boxes, def:reduced, def:bad, lem:exists_face}
 Every reduced $(u, v, j, r)$ is an admissible point of one of the root boxes of chart $j$.
 \end{lemma}
 \begin{proof}
 \leanok
-The wedge and disk conditions give $0 \le u \le 1$ and $0 \le v \le \frac{57}{128}u \le \frac12$.
-In charts 1--3, $|r_i| \le 1$. In charts 0 and 4, Lemma~\ref{lem:exists_face} writes
-$r = \rho\, c_f(s_0, s_1)$ with $0 \le \rho \le 1$ or $0 \le \rho \le 2$.
+The view already lies in the unit square.
+Apply Lemma~\ref{lem:exists_face} to $(r_0,r_1,2r_2)$ with the bound
+$R_j$ of Lemma~\ref{lem:step_chart}. Scaling the last component back by
+one half gives the required coordinates.
 \end{proof}
 
 \section{The tree walk}
@@ -38,9 +34,9 @@ $r = \rho\, c_f(s_0, s_1)$ with $0 \le \rho \le 1$ or $0 \le \rho \le 2$.
 \label{def:kcheck}
 \lean{Cayley.Checker.Tree, Cayley.Checker.Box.split, Cayley.Checker.checkTree}
 \leanok
-\uses{def:gap_leaf, def:blend_leaf, def:dom_leaf}
+\uses{def:gap_leaf, def:dom_leaf}
 A certificate tree has internal nodes that split a box in half along one coordinate,
-and leaves that are gap leaves, blended gap leaves or domain leaves. A tree is \emph{accepted} on a box if
+and leaves that are witness leaves or domain leaves. A tree is \emph{accepted} on a box if
 every leaf passes on its sub-box.
 \end{definition}
 
@@ -63,71 +59,86 @@ other coordinates are unchanged (or all doubled, when the scale is increased).
 
 \begin{theorem}
 \label{thm:walk}
-\lean{Cayley.walk, Cayley.covered_of_check}
+\lean{Cayley.Projective.tree_sound}
 \leanok
-\uses{lem:split_cover, thm:gap_leaf_sound, thm:blend_leaf_sound, thm:dom_leaf_sound, def:bad}
+\uses{lem:split_cover, thm:gap_leaf_sound, thm:dom_leaf_sound, def:bad}
 If a tree is accepted on a box, then the box is covered.
 \end{theorem}
 \begin{proof}
 \leanok
 Induction on the tree, using Lemma~\ref{lem:split_cover} at the internal nodes and
-Theorems~\ref{thm:gap_leaf_sound}, \ref{thm:blend_leaf_sound} and~\ref{thm:dom_leaf_sound}
+Theorems~\ref{thm:gap_leaf_sound} and~\ref{thm:dom_leaf_sound}
 at the leaves.
 \end{proof}
 
-For the kernel check the tree of each root box is cut into a \emph{skeleton} whose
-leaves include \emph{holes}, and a list of subtrees, one for each hole, each checked by a
-separate theorem.
+\section{Checking small subtrees}
+
+\begin{definition}
+\label{def:certified}
+\lean{Cayley.Checker.Certified, Cayley.Checker.certified_chunk}
+\leanok
+\uses{def:kcheck}
+A box is \emph{certified} if there exists a tree accepted on that box.
+\end{definition}
 
 \begin{lemma}
-\label{lem:root_covered}
-\lean{Cayley.root_covered, Cayley.Checker.holes}
+\label{lem:certified_split}
+\lean{Cayley.Checker.certified_split}
 \leanok
-\uses{thm:walk}
-If the skeleton is accepted on a root box when holes count as passing, its holes are
-exactly the boxes of the listed subtrees, and every listed subtree is accepted on its
-box, then the root box is covered.
+\uses{def:certified}
+If both halves of a split are certified then the parent box is certified.
 \end{lemma}
 \begin{proof}
 \leanok
-A bad point of the root box lies in a hole, by the same induction as
-Theorem~\ref{thm:walk}, and the hole's box is covered.
+Choose an accepted tree for each half. Join them under a single split along
+the chosen coordinate. The checker accepts the resulting tree because it
+accepts both subtrees.
 \end{proof}
+
+Each root box is split four times along every branch, giving 16 pieces that
+can be processed in parallel. For each piece a floating-point search in Lean
+finds a tree. To propose a normal the search evaluates the polarized
+numerator from Chapter~\ref{chap:polybounds} on each unordered pair of
+corners. When the polarized denominator $d$ is positive, dividing the
+numerator by $d$ gives a point whose support comparison is linear in
+the normal. The search clips a polygon of candidate normals using
+these inequalities. A nonpositive $d$ leads to further subdivision.
+
+The search is untrusted. The elaborator submits small subtrees
+of at most 16 leaves to the Lean kernel. For each such subtree the proposed
+proof of acceptance is \texttt{Eq.refl true}, so the kernel must reduce the
+integer checker to \texttt{true}. Lemma~\ref{lem:certified_split} then
+combines these results into certificates for the root boxes without repeating
+the leaf checks.
 
 \section{The main theorem}
 
 \begin{theorem}[Soundness]
 \label{thm:kernel_sound}
-\lean{Cayley.RootOK, Cayley.kernel_sound}
+\lean{Cayley.kernel_sound}
 \leanok
-\uses{thm:reduction, lem:cover, lem:root_covered}
-If each of the 15 root boxes carries an accepted skeleton with accepted subtrees for its
-holes, then $\PPP$ is not Rupert.
+\uses{thm:reduction, lem:cover, thm:walk, thm:two_normals, def:certified}
+If each of the 12 root boxes is certified, then $\PPP$ is not Rupert.
 \end{theorem}
 \begin{proof}
 \leanok
 If $\PPP$ were Rupert, Theorem~\ref{thm:reduction} would give a reduced
 $(u, v, j, r)$ with a Rupert pair. By Lemma~\ref{lem:cover} it is a point of a root box,
-where it would be a bad point. Lemma~\ref{lem:root_covered} says there is none.
+where Theorem~\ref{thm:walk} supplies two separating normals. This contradicts
+Theorem~\ref{thm:two_normals}.
 \end{proof}
-
-The certificate has $212{,}601$ leaves. It is generated by a floating-point search
-(\texttt{search/}) and cut into $24{,}509$ chunks of at most 16 leaves. For each
-chunk, the statement that the checker accepts it is proved by \texttt{Eq.refl true}, so
-the Lean kernel evaluates the checker on that chunk. The kernel-checked theorems live in
-\texttt{CayleyKernel/Main.lean}; they are not part of the default build, since they
-need the generated data.
 
 \begin{theorem}
 \label{thm:main}
 \leanok
-\uses{thm:kernel_sound, lemma:nopert_interior, def:exists_non_rupert}
-The Noperthedron is not Rupert (\texttt{Cayley.Kernel.noperthedron\_not\_rupert}). Hence
-there is a convex polyhedron with nonempty interior that is not Rupert
-(\texttt{Cayley.Kernel.exists\_not\_rupert}).
+\uses{thm:kernel_sound, lem:certified_split, lemma:nopert_interior, def:exists_non_rupert}
+The Noperthedron is not Rupert. Hence there is a convex polyhedron with
+nonempty interior that is not Rupert.
 \end{theorem}
 \begin{proof}
 \leanok
-Theorem~\ref{thm:kernel_sound}, with the 15 hypotheses supplied by the kernel-checked
-chunk theorems, and Lemma~\ref{lemma:nopert_interior}.
+Apply Theorem~\ref{thm:kernel_sound} to the 12 certificates assembled using
+Lemma~\ref{lem:certified_split}, then use Lemma~\ref{lemma:nopert_interior}.
+The final Lean proofs are in
+\href{https://github.com/jcreedcmu/Noperthedron/blob/main/CayleyKernel/Main.lean}{\texttt{CayleyKernel/Main.lean}}.
 \end{proof}

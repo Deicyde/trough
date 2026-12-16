@@ -25,4 +25,4 @@ Formalized as [`InfModel.Finite.Equation5093_implies_Equation2`](https://teorth.
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/infinite_models.tex, line 72](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/infinite_models.tex#L72)
+- [Equational Theories blueprint: chapter/infinite_models.tex, line 72](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/infinite_models.tex#L72)

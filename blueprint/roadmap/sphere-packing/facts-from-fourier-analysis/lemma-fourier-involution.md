@@ -29,4 +29,4 @@ Formalized as [`MagicFunction.a.Fourier.fourier_involution`](https://thefundamen
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/fourier-analysis.tex, line 53](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/fourier-analysis.tex#L53)
+- [Sphere packing in dimension 8 blueprint: subsections/fourier-analysis.tex, line 53](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/fourier-analysis.tex#L53)

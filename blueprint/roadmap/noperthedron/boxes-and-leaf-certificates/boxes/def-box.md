@@ -7,11 +7,11 @@ statement: formalized
 
 # box
 
-A *box* consists of a chart $j \in \{0, \dots, 4\}$, a face $f \in \{0, \dots, 5\}$ (used only in charts 0 and 4), a scale $K \in \operatorname{\mathbb{N}}$, and integer centres $c_i$ and radii $h_i \ge 0$ for $i = 0, \dots, 4$, with $|c_i| + |h_i| \le 2 \cdot 2^K$. Its *points* are the $X \in \operatorname{\mathbb{R}}^5$ with $|2^K X_i - c_i| \le h_i$ for all $i$. Every point is $X(t)$ for some normalized coordinates $t \in [-1,1]^5$, where $X_i(t) = (c_i + h_i t_i) / 2^K$.
+A *box* consists of a chart $j \in \{0,1\}$, a face $f \in \{0, \dots, 5\}$, a scale $K \in \operatorname{\mathbb{N}}$, and integer centres $c_i$ and radii $h_i \ge 0$ for $i = 0, \dots, 4$, with $|c_i| + |h_i| \le 2 \cdot 2^K$. Its *points* are the $X \in \operatorname{\mathbb{R}}^5$ with $|2^K X_i - c_i| \le h_i$ for all $i$. Every point is $X(t)$ for some normalized coordinates $t \in [-1,1]^5$, where $X_i(t) = (c_i + h_i t_i) / 2^K$.
 
 ## Depends on
 
-- [faces](../../the-reduction/blowing-up-charts-0-and-4/def-faces.md)
+- [faces](../../the-reduction/blowing-up-the-alignments/def-faces.md)
 
 ## Lean
 
@@ -19,4 +19,4 @@ Formalized as [`Cayley.Checker.Box`](https://jcreedcmu.github.io/Noperthedron/do
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 6](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/certificates.tex#L6)
+- [Noperthedron blueprint: chapters/certificates.tex, line 6](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/certificates.tex#L6)

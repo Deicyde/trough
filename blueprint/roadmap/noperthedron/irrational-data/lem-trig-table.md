@@ -24,4 +24,4 @@ Formalized as [`Cayley.trig_err`](https://jcreedcmu.github.io/Noperthedron/docs/
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/data.tex, line 33](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/data.tex#L33)
+- [Noperthedron blueprint: chapters/data.tex, line 33](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/data.tex#L33)

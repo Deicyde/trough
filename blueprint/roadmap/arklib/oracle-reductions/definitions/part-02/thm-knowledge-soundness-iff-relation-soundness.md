@@ -19,4 +19,4 @@ Stated as [`Verifier.knowledgeSoundness_iff_relationSoundness`](https://verified
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 720](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/oracle_reductions/defs.tex#L720)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 720](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/defs.tex#L720)

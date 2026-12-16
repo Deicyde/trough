@@ -34,4 +34,4 @@ Formalized as [`KummerCriterion.hMinus_formula_bernoulli_mod_p`](https://riccard
 
 ## Sources
 
-- [Kummer's criterion blueprint: subsections/hminus-formula.tex, line 256](https://github.com/riccardobrasca/KummerCriterion/blob/d6f2d56131fb9a992bcfc97e46aa1dec7d8c7018/blueprint/src/subsections/hminus-formula.tex#L256)
+- [Kummer's criterion blueprint: subsections/hminus-formula.tex, line 256](https://github.com/riccardobrasca/KummerCriterion/blob/1b8b231563de4adf7eba0321a22fc424f65843a8/blueprint/src/subsections/hminus-formula.tex#L256)

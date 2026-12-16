@@ -163,6 +163,6 @@ Seen in this light, the simpler protocol satisfies round-by-round knowledge soun
 
 ## Sum-Check in the Interaction Layer
 
-ArkLib also formalizes sum-check in its interaction layer (`ArkLib/Interactive`), which is meant to replace the legacy layer used above, as a protocol tree whose prover strategies may keep arbitrary memory and perform effects after each challenge. The execution outputs an evaluation claim about the original oracle.
+ArkLib also formalizes sum-check in its interaction layer (`ArkLib/Interactive`), which is meant to replace the legacy layer used above, as the sum-check (`ArkLib/ProofSystem/Sumcheck`). Its $k$-round protocol runs one round per variable over a summand that the verifier sees through public statements and oracles, and it outputs a claim with no variables left about virtual oracles over the input oracles.
 
 - [Interaction-layer sum-check security](thm-sumcheck-interaction.md)

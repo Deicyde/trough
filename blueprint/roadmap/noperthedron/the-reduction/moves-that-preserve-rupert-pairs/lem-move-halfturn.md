@@ -25,4 +25,4 @@ Formalized as [`Cayley.rupPair_inner_ZR`](https://jcreedcmu.github.io/Noperthedr
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/reduction.tex, line 72](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/reduction.tex#L72)
+- [Noperthedron blueprint: chapters/reduction.tex, line 57](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/reduction.tex#L57)

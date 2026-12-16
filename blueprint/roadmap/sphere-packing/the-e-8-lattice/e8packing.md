@@ -20,4 +20,4 @@ Formalized as [`E8Packing`](https://thefundamentaltheor3m.github.io/Sphere-Packi
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/E8-defs.tex, line 99](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/E8-defs.tex#L99)
+- [Sphere packing in dimension 8 blueprint: subsections/E8-defs.tex, line 99](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/E8-defs.tex#L99)

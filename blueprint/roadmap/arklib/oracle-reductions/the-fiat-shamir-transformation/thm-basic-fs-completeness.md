@@ -27,4 +27,4 @@ Formalized as [`InteractiveProtocol.compileFiatShamirBytes_perfectCompleteness`]
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/fiat_shamir_basic.tex, line 68](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/oracle_reductions/fiat_shamir_basic.tex#L68)
+- [ArkLib blueprint: oracle_reductions/fiat_shamir_basic.tex, line 68](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/fiat_shamir_basic.tex#L68)

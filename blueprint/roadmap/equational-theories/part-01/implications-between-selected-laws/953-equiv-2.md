@@ -37,4 +37,4 @@ Formalized as [`Subgraph.Equation953_implies_Equation2`](https://teorth.github.i
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/implications.tex, line 158](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/implications.tex#L158)
+- [Equational Theories blueprint: chapter/implications.tex, line 158](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/implications.tex#L158)

@@ -24,4 +24,4 @@ Formalized as [`Eq1729.R'_axiom_iia`](https://teorth.github.io/equational_theori
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/1729.tex, line 96](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/1729.tex#L96)
+- [Equational Theories blueprint: chapter/1729.tex, line 96](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/1729.tex#L96)

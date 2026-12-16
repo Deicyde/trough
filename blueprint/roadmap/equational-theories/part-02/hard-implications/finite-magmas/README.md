@@ -21,8 +21,3 @@ There are also some tricky negative implications:
 - [1518](https://teorth.github.io/equational_theories/implications/?1518) does not imply 47, 817.
 - [3352](https://teorth.github.io/equational_theories/implications/?3352) does not imply 4065.
 - [3475](https://teorth.github.io/equational_theories/implications/?3475) does not imply 3659.
-
-Finally, we have some open questions:
-
-- Does [677](https://teorth.github.io/equational_theories/implications/?677) imply 255?
-- Does [13102](https://teorth.github.io/equational_theories/implications/?13102) have a non-trivial finite model?

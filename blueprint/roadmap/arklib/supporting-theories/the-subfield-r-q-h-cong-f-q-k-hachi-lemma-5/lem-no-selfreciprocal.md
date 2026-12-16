@@ -20,4 +20,4 @@ Stated as [`ArkLib.Lattices.CyclotomicModulus.no_selfReciprocal_factor`](https:/
 
 ## Sources
 
-- [ArkLib blueprint: lattices/hachi_subfield.tex, line 176](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/lattices/hachi_subfield.tex#L176)
+- [ArkLib blueprint: lattices/hachi_subfield.tex, line 176](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/lattices/hachi_subfield.tex#L176)

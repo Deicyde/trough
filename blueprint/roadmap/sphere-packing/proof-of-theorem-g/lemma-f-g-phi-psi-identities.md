@@ -23,7 +23,7 @@ $$
 
 ## Proof
 
-(7) is clear from the definitions. (8) is already shown in Lemma [psi-new](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/construct-a-b.tex#L555).
+(7) is clear from the definitions. (8) is already shown in Lemma [psi-new](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/construct-a-b.tex#L555).
 
 ## Lean
 
@@ -31,4 +31,4 @@ Formalized as [`φ₀_eq_F_div_disc`](https://thefundamentaltheor3m.github.io/Sp
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modform-ineq.tex, line 38](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/modform-ineq.tex#L38)
+- [Sphere packing in dimension 8 blueprint: subsections/modform-ineq.tex, line 38](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/modform-ineq.tex#L38)

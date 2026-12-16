@@ -7,7 +7,7 @@ statement: formalized
 
 # Generator Batching
 
-Fix $d > 0$ and a generator $G : S \to \mathbb{F}^k$. The input is a family of $k$ polynomial oracles $f_1, \ldots, f_k$ of natural degree strictly less than $d$, with no witness.
+Fix a degree bound $d$ and a generator $G : S \to \mathbb{F}^k$. The input is a family of $k$ polynomial oracles $f_1, \ldots, f_k$ of degree strictly less than $d$, with no witness.
 
 - **Input relation**: every $f_i$ vanishes on $H$
 - **Protocol specification**: The verifier sends a uniformly random seed $s \in S$; there are no prover messages
@@ -27,4 +27,4 @@ Formalized as [`GeneratorBatch.oracleReduction`](https://verified-zkevm.github.i
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/simple_protocols.tex, line 232](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/simple_protocols.tex#L232)
+- [ArkLib blueprint: proof_systems/simple_protocols.tex, line 233](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/simple_protocols.tex#L233)

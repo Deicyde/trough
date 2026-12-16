@@ -23,4 +23,4 @@ Stated as [`Eq1323.ϕ`](https://teorth.github.io/equational_theories/docs/find/#
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/1323.tex, line 27](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/1323.tex#L27)
+- [Equational Theories blueprint: chapter/1323.tex, line 27](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/1323.tex#L27)

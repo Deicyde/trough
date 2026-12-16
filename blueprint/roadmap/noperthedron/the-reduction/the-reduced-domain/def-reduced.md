@@ -1,29 +1,23 @@
 ---
 declaration: definition
 origin: cited
-lean: Cayley.Reduced
+lean: Cayley.Projective.Wins, Cayley.Projective.Cover
 statement: formalized
 ---
 
 # reduced
 
-A tuple $(u, v, j, r)$ with $j \in \{0, \dots, 4\}$ is *reduced* if
-
-1. (wedge and disk) $u \ge 0$, $0 \le v \le \frac{57}{128} u$, $u^2 + v^2 \le 1$;
-2. (chart) $\operatorname{\mathrm{tr}}(B_k^T Q_j(r)) \le \operatorname{\mathrm{tr}}(B_j^T Q_j(r))$ for all $k \le 4$;
-3. (orbit) $F(H^e Q_j(r) g_k) \le F(Q_j(r))$ for all $e \in \{0,1\}$ and $k$, where $H = s(u,v)^T R_z(\pi) s(u,v)$;
-4. (bounds) $|r_i| \le 1$ if $j \le 3$ and $|r_i| \le 2$ if $j = 4$.
+A tuple $(u,v,j,r)$ is *reduced* if $(u,v)\in[0,1]^2$, $j\in\{0,1\}$, and $r$ satisfies the orbit inequalities of Lemma [quat_score](../two-alignment-charts/lem-quat-score.md) and the bounds of Lemma [step_chart](../two-alignment-charts/lem-step-chart.md).
 
 ## Depends on
 
-- [charts](../step-c-the-chart/def-charts.md)
-- [orbit_score](../step-b-the-relative-rotation/def-orbit-score.md)
-- [outer_rot](../../cayley-coordinates/outer-views/def-outer-rot.md)
+- [quat_score](../two-alignment-charts/lem-quat-score.md)
+- [step_chart](../two-alignment-charts/lem-step-chart.md)
 
 ## Lean
 
-Formalized as [`Cayley.Reduced`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Reduced).
+Formalized as [`Cayley.Projective.Wins`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Projective.Wins), [`Cayley.Projective.Cover`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Projective.Cover).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/reduction.tex, line 238](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/reduction.tex#L238)
+- [Noperthedron blueprint: chapters/reduction.tex, line 263](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/reduction.tex#L263)

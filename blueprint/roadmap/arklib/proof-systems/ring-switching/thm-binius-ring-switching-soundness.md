@@ -27,4 +27,4 @@ Stated as [`Binius.FRIBinius.RingSwitch.fullReduction_perfectCompleteness_and_rb
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/ring_switching.tex, line 252](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/ring_switching.tex#L252)
+- [ArkLib blueprint: proof_systems/ring_switching.tex, line 252](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/ring_switching.tex#L252)

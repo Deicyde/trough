@@ -38,4 +38,4 @@ Stated as [`Eq1076.Greedy.lift`](https://teorth.github.io/equational_theories/do
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/infinite_magma_constructions.tex, line 538](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/infinite_magma_constructions.tex#L538)
+- [Equational Theories blueprint: chapter/infinite_magma_constructions.tex, line 538](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/infinite_magma_constructions.tex#L538)

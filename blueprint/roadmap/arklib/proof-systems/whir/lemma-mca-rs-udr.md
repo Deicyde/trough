@@ -24,4 +24,4 @@ Stated as [`ProximityGap.rs_mcaError_le_of_le_relUDR`](https://verified-zkevm.gi
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/whir.tex, line 88](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/whir.tex#L88)
+- [ArkLib blueprint: proof_systems/whir.tex, line 88](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/whir.tex#L88)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Separation criterion
 
-Let $S$ be a vertex of $\operatorname{\mathbf{P}}$ and $w \ne 0$. If
+Let $S \in \operatorname{\mathbf{P}}$ and $w \ne 0$. If
 
 $$
 \langle w, R_o T \rangle \le \langle w, R_i S \rangle
@@ -30,4 +30,4 @@ Formalized as [`Cayley.not_rupPair_of_sep`](https://jcreedcmu.github.io/Noperthe
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/prelims.tex, line 75](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/prelims.tex#L75)
+- [Noperthedron blueprint: chapters/prelims.tex, line 75](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/prelims.tex#L75)

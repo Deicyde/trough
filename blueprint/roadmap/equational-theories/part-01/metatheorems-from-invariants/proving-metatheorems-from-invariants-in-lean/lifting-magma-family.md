@@ -22,4 +22,4 @@ Formalized as [`LiftingMagmaFamily`](https://teorth.github.io/equational_theorie
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/metatheorems_from_invariants.tex, line 114](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/metatheorems_from_invariants.tex#L114)
+- [Equational Theories blueprint: chapter/metatheorems_from_invariants.tex, line 114](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/metatheorems_from_invariants.tex#L114)

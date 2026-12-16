@@ -23,4 +23,4 @@ Formalized as [`ProtocolSpec.seqCompose`](https://verified-zkevm.github.io/ArkLi
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/composition.tex, line 84](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/oracle_reductions/composition.tex#L84)
+- [ArkLib blueprint: oracle_reductions/composition.tex, line 84](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/composition.tex#L84)

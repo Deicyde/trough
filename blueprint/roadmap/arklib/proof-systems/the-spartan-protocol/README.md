@@ -27,13 +27,13 @@ After stripping away the polynomial commitment scheme, the protocol has the foll
     3. Let $T_1 = 0$, $\mu_1 = \log m$, $\ell_1 = 3$. These are parameters for the first sum-check protocol.
     4. $\mathcal{V}$: Samples a random challenge $r_x \in \mathbb{F}^{\mu_1}$.
     5. **Sum-check\#1.** A sum-check protocol is executed. The verifier receives the claimed evaluation $e_x$. The prover of the sum-check has oracle access to a polynomial $G_{io, \tau}$, and the verifier has oracle access to $r_x$. The parameters for this sub-protocol are $(\mu_1, \ell_1, T_1)$.
-    6. $\mathcal{P}$: Computes evaluations $v_A = \tilde{A}(r_x)$, $v_B = \tilde{B}(r_x)$, $v_C = \tilde{C}(r_x)$ and sends them to $\mathcal{V}$. $\tilde{A}, \tilde{B}, \tilde{C}$ are multilinear extensions of the matrices $A, B, C$.
+    6. $\mathcal{P}$: Computes $v_A = \widetilde{Az}(r_x)$, $v_B = \widetilde{Bz}(r_x)$, $v_C = \widetilde{Cz}(r_x)$ and sends them to $\mathcal{V}$. Here $z$ is the assignment built from $\text{io}$ and the witness, and $\widetilde{Az}, \widetilde{Bz}, \widetilde{Cz}$ are the multilinear extensions of the matrix-vector products $Az, Bz, Cz$, evaluated at the row point $r_x$.
     7. $\mathcal{V}$: Aborts if $e_x \neq (v_A \cdot v_B - v_C) \cdot \tilde{\text{eq}}(r_x, \tau)$. This is the verifier's check for the first sum-check.
     8. $\mathcal{V}$: Samples random challenges $r_A, r_B, r_C \in \mathbb{F}$ and sends them to $\mathcal{P}$.
     9. Let $T_2 = r_A \cdot v_A + r_B \cdot v_B + r_C \cdot v_C$, $\mu_2 = \log n$, $\ell_2 = 2$. These are parameters for the second sum-check protocol. Note: The image states $\mu_2 = \log m$, which is likely a typo and should be $\log n$.
     10. $\mathcal{V}$: Samples a random challenge $r_y \in \mathbb{F}^{\mu_2}$.
     11. **Sum-check\#2.** Another sum-check protocol is executed. The verifier receives the claimed evaluation $e_y$.
-    12. $\mathcal{P}$: Computes $v \leftarrow \tilde{w}(r_y[1..])$ and sends $v$ to $\mathcal{V}$.
+    12. $\mathcal{P}$: Computes $v \leftarrow \tilde{w}(r_y[1..])$ and sends $v$ to $\mathcal{V}$. This step belongs to the paper's protocol. In ArkLib the prover sends no such value, and the verifier queries the witness oracle at the witness coordinates of $r_y$.
     13. This step involves a polynomial commitment evaluation proof. In our PIOP formalization, this check is not needed as the verifier has direct oracle access to $\tilde{w}$.
     14. $\mathcal{V}$: This step is part of the evaluation proof check, so it is omitted.
     15. $\mathcal{V}$: Computes $v_Z \leftarrow (1 - r_y[0]) \cdot \tilde{w}(r_y[1..]) + r_y[0] \cdot \widetilde{(\text{io}, 1)}(r_y[1..])$. This reconstructs the evaluation of the combined input-witness vector polynomial $\tilde{z}$.
@@ -41,17 +41,19 @@ After stripping away the polynomial commitment scheme, the protocol has the foll
     17. $\mathcal{V}$: Aborts if $e_y \neq (r_A \cdot v_1 + r_B \cdot v_2 + r_C \cdot v_3) \cdot v_Z$. This is the final check.
     18. $\mathcal{V}$: Outputs 1.
 
-## Formalization using IOR Composition
+## Formalization in the Interaction Layer
 
-We fix an R1CS size with $m$ constraints, $n_x$ public inputs and $n_w$ witness variables, and set
+ArkLib defines the Spartan PIOP in the interaction layer (`ArkLib/ProofSystem/Spartan`). It fixes public parameters $\ell_m$, $\ell_n$ and $\ell_w \le \ell_n$ and an R1CS instance with $2^{\ell_m}$ constraints and an assignment $z = (x, w)$ of length $2^{\ell_n}$, whose last $2^{\ell_w}$ entries form the witness. For arbitrary dimensions $m$, $n_x$ and $n_w$, the parameters
 
 $$
-s = \lceil \log_2 m \rceil, \qquad t = \lceil \log_2 \max(n_x, n_w) \rceil + 1.
+\ell_m = \lceil \log_2 m \rceil, \qquad \ell_n = \lceil \log_2 \max(n_x, n_w) \rceil + 1, \qquad
+\ell_w = \ell_n - 1
 $$
 
-The formalized PIOP pads the instance to $2^s$ constraints and to public-input and witness vectors of length $2^{t-1}$, so that $z = (x, w)$ is indexed by $\{0,1\}^t$. It is the sequential composition of seven oracle reductions; the bound in brackets is the round-by-round knowledge error charged to each challenge of that stage, where $q = |\mathbb{F}|$.
+are large enough. The protocol takes these power-of-two sizes, and no theorem yet connects it to an instance of arbitrary size. The input of the protocol is the public input $x$ and an index oracle that presents the three matrices as tables of multilinear extensions. The prover's witness is $w$. The protocol is one `protocol` block with seven lines. The bound in brackets is the round-by-round error charged to each challenge of that line, where $q = |\mathbb{F}|$.
 
 - [Spartan PIOP](def-spartan-reduction.md)
 - [Perfect completeness](thm-spartan-completeness.md)
-- [Round-by-round knowledge soundness](thm-spartan-rbr.md)
+- [Round-by-round soundness and knowledge soundness](thm-spartan-rbr.md)
+- [Soundness](thm-spartan-nonadaptivesoundness.md)
 - [Knowledge soundness](thm-spartan-knowledge-soundness.md)

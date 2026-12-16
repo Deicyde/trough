@@ -27,4 +27,4 @@ Formalized as [`Homeomorph.restrictedProductProd`](https://ImperialCollegeLondon
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/HeckeOperatorProject.tex, line 160](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/HeckeOperatorProject.tex#L160)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/HeckeOperatorProject.tex, line 160](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/HeckeOperatorProject.tex#L160)

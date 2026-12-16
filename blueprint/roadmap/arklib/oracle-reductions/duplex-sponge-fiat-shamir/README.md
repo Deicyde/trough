@@ -1,6 +1,6 @@
 # Duplex-Sponge Fiat–Shamir
 
-We formalize the duplex-sponge Fiat–Shamir construction of ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Construction 4.3) and prove its perfect completeness under the assumptions stated below. Our citations follow the numbered headings in the March 27, 2026 ePrint revision. Some cross-references in that revision refer to Definition 4.2 and Construction 4.3 as theorems.
+We formalize the duplex-sponge Fiat–Shamir construction of ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Construction 4.3) and prove perfect and quantitative completeness under the assumptions stated below. Our citations follow the numbered headings in the March 27, 2026 ePrint revision. Some cross-references in that revision refer to Definition 4.2 and Construction 4.3 as theorems.
 
 w
 
@@ -57,13 +57,21 @@ contains the permutation state $s=(s_{\mathrm R},s_{\mathrm C})\in\Sigma^{r}\tim
 
 - [Codec (Chiesa and Orrù 2025, adapted from Definition 4.1)](def-dsfs-codec.md)
 
-[Surjective decoders] Lean additionally requires decoder surjectivity so every verifier message has an encoded preimage. The paper also imposes a quantitative decoder bias bound in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Definition 4.1). The preimage-sampling argument in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Section 5.8) uses the surjectivity hypothesis in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Lemma 3.2).
+[Surjective decoders] Lean additionally requires decoder surjectivity so every verifier message has an encoded preimage. The paper also imposes a quantitative decoder bias bound in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Definition 4.1); Lean states it separately in [Decoder bias (Chiesa and Orrù 2025, Definition 4.1)](def-dsfs-decoder-bias.md). The preimage-sampling argument in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Section 5.8) uses the surjectivity hypothesis in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Lemma 3.2).
 
+- [Decoder bias (Chiesa and Orrù 2025, Definition 4.1)](def-dsfs-decoder-bias.md)
+- [Nondegenerate rounds](def-dsfs-nondegenerate-rounds.md)
 - [Ideal permutation oracle distribution (Chiesa and Orrù 2025, Definition 4.2)](def-dsfs-oracle-distribution.md)
-- [Duplex-Sponge Fiat–Shamir (Chiesa and Orrù 2025, Construction 4.3)](constr-dsfs-transformation.md)
+- [Duplex-Sponge Fiat–Shamir (Chiesa and Orrù 2025, adapted from Construction 4.3)](constr-dsfs-transformation.md)
+
+[Optimized prover]
+
+The prover in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Construction 4.3) omits the final absorb and squeeze, since no later prover message depends on them. The optimized prover follows this rule for general schedules: it stops after its last prover message and absorbs a message only if a later verifier message precedes another prover message. CO25's prover has no ambient oracle. In ArkLib the prover also runs a handler for each verifier message, and the optimized prover skips the handlers of the verifier messages it omits. With a stateful ambient oracle, this can change the state seen by the verifier: a skipped handler could set a flag required for acceptance. The optimized completeness results therefore require every omitted verifier message handler to preserve the ambient state. The condition is automatic if the final round is a prover message or the ambient state type is `Unit`. Under that condition, the optimized prover's messages and final ambient state have the same distribution as the full walk's, so the optimized argument inherits the perfect and quantitative completeness guarantees of the default full-walk prover.
 
 Perfect completeness
 
 - [Perfect completeness of salted DSFS](thm-dsfs-perfect-completeness.md)
 
-[Byte-facing execution] For the protocol-facing DSFS compiler, the serialization law of [NARG byte serialization](../the-fiat-shamir-transformation/def-narg-serializer.md) preserves honest execution of the argument in [Duplex-Sponge Fiat–Shamir (Chiesa and Orrù 2025, Construction 4.3)](constr-dsfs-transformation.md).
+[Byte-facing execution] For the protocol-facing DSFS compiler, the serialization law of [NARG byte serialization](../the-fiat-shamir-transformation/def-narg-serializer.md) preserves honest execution of the argument in [Duplex-Sponge Fiat–Shamir (Chiesa and Orrù 2025, adapted from Construction 4.3)](constr-dsfs-transformation.md).
+
+- [Quantitative completeness of salted DSFS](thm-dsfs-quantitative-completeness.md)

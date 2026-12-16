@@ -28,7 +28,7 @@ Geometrically, if $a$ is a unit vector and $-\pi < \theta < \pi$, then
 $r = \tan(\theta/2)\,a$ gives the rotation through angle $\theta$ about $a$.
 In particular, $r = 0$ gives the identity, and small $r$ describes a small rotation.
 A single Cayley chart misses rotations through angle $\pi$; the chart bases in
-Definition~\ref{def:charts} allow the reduction to cover all relative rotations
+Definition~\ref{def:charts} allow the reduction to cover each symmetry orbit
 using bounded Cayley coordinates.
 
 \begin{lemma}
@@ -60,9 +60,9 @@ Expand $N(r) S = (1 - |r|^2) S + 2 r (r \cdot S) + 2 r \times S$ and use
 $r \times (r \times S) = r (r \cdot S) - |r|^2 S$.
 \end{proof}
 
-The Rodrigues form is the source of the blow-up identity
-(Lemma~\ref{lem:blowup_identity}): the difference $\mathrm{Cay}(r) S - S$ is divisible
-by $r$.
+Substitute $r=\rho c$ in the Rodrigues formula. Both terms of
+$D(r)(\mathrm{Cay}(r) S - S)$ contain a factor $\rho$.
+This gives the contact identity in Lemma~\ref{lem:paired}.
 
 \begin{lemma}
 \label{lem:cayley_trace}
@@ -78,11 +78,10 @@ Direct computation.
 
 \begin{theorem}
 \label{thm:cayley_surj}
-\lean{Cayley.exists_cayleyMatrix_of_trace_nonneg}
+\lean{Cayley.exists_cayleyMatrix_of_trace}
 \leanok
 \uses{lem:cayley_so3}
-Every $A \in SO(3)$ with $\tr A \ge 0$ is $\mathrm{Cay}(r)$ for some $r$ with
-$|r|^2 \le 3$.
+Every $A \in SO(3)$ with $1+\tr A>0$ is $\mathrm{Cay}(r)$ for some $r$.
 \end{theorem}
 \begin{proof}
 \leanok
@@ -95,38 +94,35 @@ cofactor matrix. These quadratic relations give, by linear combination,
   r_0 r_1 = \frac{A_{01} + A_{10}}{d},
 \]
 and the four similar identities for the other squares and products. Hence
-$|r|^2 = (3 - \tr A)/d \le 3$ and $D(r) = 4/d$, and substituting the six identities into
+$|r|^2 = (3 - \tr A)/d$ and $D(r) = 4/d$, and substituting the six identities into
 the entries of $N(r)/D(r)$ gives $A$.
 \end{proof}
 
-\section{Outer views}
+\section{Projective views}
 
 \begin{definition}
-\label{def:outer_rot}
-\lean{Cayley.outerRot}
+\label{def:view}
+\lean{Cayley.Projective.view}
 \leanok
-\uses{def:cayley}
-For $(u, v) \in \R^2$ let $s(u, v) = \mathrm{Cay}(v, -u, 0)$.
+For $(u,v)\in [0,1]^2$ put
+\[
+ n(u,v)=(u,\tfrac{57}{128}uv,1-u).
+\]
+The screen in object coordinates is the plane perpendicular to $n(u,v)$.
 \end{definition}
 
 \begin{lemma}
 \label{lem:outer_view}
-\lean{Cayley.outerRot_row2}
+\lean{Cayley.Projective.view_square}
 \leanok
-\uses{def:outer_rot}
-The third row of $s(u, v)$, the \emph{view} $s(u,v)^T e_z$, is the inverse
-stereographic image
-\[
-  \frac{(2u,\ 2v,\ 1 - u^2 - v^2)}{1 + u^2 + v^2}.
-\]
+\uses{def:view}
+Every unit vector $(x,y,z)$ with $x,z\ge 0$ and $0\le y\le 57x/128$
+is a positive multiple of $n(u,v)$ for some $(u,v)\in [0,1]^2$.
 \end{lemma}
 \begin{proof}
 \leanok
-Direct computation.
+If $x+z=0$ then all three coordinates vanish. Thus $x+z>0$.
+Intersect the ray with the plane $x+z=1$ by setting $u=x/(x+z)$.
+For $x>0$ take $v=128y/(57x)$. At the pole $x=0$ any $v$ works.
+Then $(x,y,z)=(x+z)n(u,v)$.
 \end{proof}
-
-Thus $(u,v)$ records the direction from which the outer polyhedron is viewed:
-$(0,0)$ gives the positive $z$-axis, and $u^2+v^2=1$ gives horizontal views.
-The rotation $s(u,v)$ chooses a particular orientation of the shadow in the screen;
-any other rotation with the same view differs only by a rotation of the screen
-(Lemma~\ref{lem:outer_unique}).

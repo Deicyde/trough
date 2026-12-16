@@ -26,4 +26,4 @@ Formalized as [`ψI`](https://thefundamentaltheor3m.github.io/Sphere-Packing-Lea
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 506](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/construct-a-b.tex#L506)
+- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 506](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/construct-a-b.tex#L506)

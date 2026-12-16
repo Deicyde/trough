@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: Cayley.cover, Cayley.rootBox_inv
+lean: Cayley.Projective.mem_root, Cayley.Projective.root_inv, Cayley.Projective.sufficient
 statement: formalized
 proof: formalized
 ---
@@ -15,16 +15,16 @@ Every reduced $(u, v, j, r)$ is an admissible point of one of the root boxes of 
 - [root_boxes](def-root-boxes.md)
 - [reduced](../../the-reduction/the-reduced-domain/def-reduced.md)
 - [bad](../../boxes-and-leaf-certificates/boxes/def-bad.md)
-- [exists_face](../../the-reduction/blowing-up-charts-0-and-4/lem-exists-face.md)
+- [exists_face](../../the-reduction/blowing-up-the-alignments/lem-exists-face.md)
 
 ## Proof
 
-The wedge and disk conditions give $0 \le u \le 1$ and $0 \le v \le \frac{57}{128}u \le \frac12$. In charts 1–3, $|r_i| \le 1$. In charts 0 and 4, Lemma [exists_face](../../the-reduction/blowing-up-charts-0-and-4/lem-exists-face.md) writes $r = \rho\, c_f(s_0, s_1)$ with $0 \le \rho \le 1$ or $0 \le \rho \le 2$.
+The view already lies in the unit square. Apply Lemma [exists_face](../../the-reduction/blowing-up-the-alignments/lem-exists-face.md) to $(r_0,r_1,2r_2)$ with the bound $R_j$ of Lemma [step_chart](../../the-reduction/two-alignment-charts/lem-step-chart.md). Scaling the last component back by one half gives the required coordinates.
 
 ## Lean
 
-Formalized as [`Cayley.cover`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.cover), [`Cayley.rootBox_inv`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.rootBox_inv).
+Formalized as [`Cayley.Projective.mem_root`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Projective.mem_root), [`Cayley.Projective.root_inv`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Projective.root_inv), [`Cayley.Projective.sufficient`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Projective.sufficient).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/main.tex, line 21](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/main.tex#L21)
+- [Noperthedron blueprint: chapters/main.tex, line 16](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/main.tex#L16)

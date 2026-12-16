@@ -29,4 +29,4 @@ Formalized as [`better_PFR_conjecture`](https://teorth.github.io/pfr/docs/find/#
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/further_improvement.tex, line 376](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/further_improvement.tex#L376)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/further_improvement.tex, line 376](https://github.com/teorth/pfr/blob/f494b1178185ae80757f60a08276e1b2fbdbc66f/blueprint/src/chapter/further_improvement.tex#L376)

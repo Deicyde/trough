@@ -24,4 +24,4 @@ Formalized as [`Noperthedron.c1_norm_one`](https://jcreedcmu.github.io/Noperthed
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/noperthedron.tex, line 27](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/noperthedron.tex#L27)
+- [Noperthedron blueprint: chapters/noperthedron.tex, line 27](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/noperthedron.tex#L27)

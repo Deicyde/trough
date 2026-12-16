@@ -20,4 +20,4 @@ Stated as [`GaloisRepresentation.IsHardlyRamified.three_adic`](https://ImperialC
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch03freyreduction.tex, line 232](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/ch03freyreduction.tex#L232)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch03freyreduction.tex, line 232](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/ch03freyreduction.tex#L232)

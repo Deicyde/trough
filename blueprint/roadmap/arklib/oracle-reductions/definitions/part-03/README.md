@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# RBR Knowledge Soundness Implies… to State-restoration prover…
+# RBR Knowledge Soundness Implies… to Adaptive NARG knowledge…
 
 - [RBR Knowledge Soundness Implies RBR Soundness](thm-rbr-knowledge-soundness-implies-rbr-soundnes.md)
 - [RBR Soundness and RBR Knowledge Soundness Coincide](thm-rbr-soundness-iff-rbr-knowledge-soundness.md)
@@ -34,14 +34,15 @@ For oracle reductions, the security definitions are analogous to those for stand
 
 ### State-Restoration Security
 
-State-restoration security is developed in the interaction layer (`ArkLib/Interactive`), which is meant to replace the legacy oracle-reduction layer used in the rest of this chapter. It covers a fixed-round public-coin oracle protocol: $k$ rounds, in each of which the prover sends an oracle message from a finite type and the verifier replies with a uniform challenge from a finite nonempty type. In the state-restoration setting the adversary may query challenges for any transcript prefix it likes, in any order and repeatedly, before it commits to one transcript.
+State-restoration security is developed in the interaction layer (`ArkLib/Interactive`), which is meant to replace the legacy oracle-reduction layer used in the rest of this chapter. It covers a plain protocol given by an arbitrary protocol tree: each node is a prover message or a verifier challenge, and a prover message may choose the rest of the tree, including the number of rounds. A challenge never changes the rest of the tree. Each challenge type comes with a uniform sampler. The verifier may also query a stateful world oracle. In the state-restoration setting the adversary may query the challenge for any input statement and any sequence of prover messages that reaches a challenge, in any order and repeatedly, before it selects one input and one path of prover messages. A query holds no earlier challenge values: the oracle supplies them, and the adversary cannot choose them as part of a prefix.
 
 - [State-Restoration Experiment](def-sr-experiment.md)
+- [State-Restoration Soundness and Knowledge Soundness](def-interaction-sr-notions.md)
 - [Round-by-Round Knowledge Certificate in the Interaction Layer](def-interaction-knowledge-certificate.md)
+- [Round-by-Round Soundness Implies State-Restoration Soundness](thm-sr-soundness.md)
 - [State-Restoration Knowledge Soundness](thm-sr-knowledge-soundness.md)
-- [State-Restoration Knowledge Soundness with Per-Round Errors](thm-sr-knowledge-soundness-nonuniform.md)
 
-The interaction layer states state-restoration security only in this knowledge form. The bound concerns the interaction-layer verifier; its transfer to the Fiat–Shamir transform is discussed in [Completeness and Security](../../the-fiat-shamir-transformation/README.md). `docs/design/00-current-status.md` records the status of the interaction layer.
+An oracle verifier enters the game through its plain form, which reads oracle messages as values and whose accepted output is the output statement together with the data of the output oracles. For an oracle protocol with uniform challenges and no world oracle, `Choreo.srKnowledgeSoundness_of_rbrKnowledgeSoundness` states the $(Q + k) \cdot e$ bound of [State-Restoration Knowledge Soundness](thm-sr-knowledge-soundness.md) for that plain verifier. The interaction layer has one state-restoration game, the unsalted tree variant of [State-Restoration Experiment](def-sr-experiment.md). The former game with a separate prover-chosen salt field per round has no dedicated theorem now. For a fixed number of rounds, the bounds of [Round-by-Round Soundness Implies State-Restoration Soundness](thm-sr-soundness.md) and [State-Restoration Knowledge Soundness](thm-sr-knowledge-soundness.md) have the form of those of ([Chiesa and Yogev 2024](https://snargsbook.org/), Theorems 31.2.1 and 31.3.1) with $t = Q$. The bounds correspond, but no theorem derives the cited theorems from them. No interaction-layer state-restoration theorem carries a measured extractor. The bound concerns the interaction-layer verifier. In the interaction layer, `Verifier.fiatShamir_knowledgeSoundness_of_rbrKnowledgeSoundness` transfers the uniform bound to the Fiat–Shamir transform. It states that one extractor works at every budget, and builds that extractor inside its proof from the completed-view extractor. That transform is separate from the legacy transform with one salt string of [Completeness and Security](../../the-fiat-shamir-transformation/README.md), and the BCS transform has no such result yet. `docs/design/00-current-status.md` records the status of the interaction layer.
 
 ### Query bounds
 
@@ -57,9 +58,3 @@ Write $\boldsymbol{f}$ for the public oracles specified by the NARG's model. For
 
 - [Adaptive NARG soundness (Chiesa and Orrù 2025, Definition 3.5) (Chiesa and Yogev 2024, Definition 7.1.4)](def-narg-adaptive-soundness.md)
 - [Adaptive NARG knowledge soundness (Chiesa and Yogev 2024, Definition 7.1.5), adapted from (Chiesa and Orrù 2025, Definition 3.6)](def-adaptive-narg-knowledge-soundness.md)
-
-### State-restoration security
-
-State-restoration (SR) security allows a prover to explore several continuations of an interactive execution. We consider an ordinary public-coin IP: the prover is probabilistic, every verifier message is sampled independently and uniformly, and the final verifier decision is deterministic given the statement and full transcript. The single-salt game below includes a salt from $\mathsf{Salt}$ separately in every query, while the original IP statement and verifier remain unchanged. The challenge functions below implement the restoration game. They are not an additional oracle available to the underlying IP. The family of verifier message function distributions $\mathcal{D}_{\mathrm{sr}}(s,n)$, indexed by salt-size parameter $s$ and instance-size bound $n$, is fixed for each SR security notion. The basic FS and DSFS reductions sample these functions independently and uniformly. In the probability displays below, the left column states the event and the right column specifies the experiment; the separator does not denote conditioning. The salt parameter indexes the specified carrier: for bit strings one takes $\mathsf{Salt}(s,n)=\{0,1\}^{s}$. In the DSFS specialization, $s=\delta$ measures alphabet symbols and the encoding embeds $\Sigma^{\delta}$ into the chosen salt carrier; an injective bit-string encoding requires at least $\lceil\delta\log_2|\Sigma|\rceil$ bits.
-
-- [State-restoration prover (Chiesa and Yogev 2024, Definition 13.2.1)](def-sr-prover.md)

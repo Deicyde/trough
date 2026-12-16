@@ -25,4 +25,4 @@ Stated as [`ArkLib.Lattices.CyclotomicModulus.mk_reverse_eq_galoisAutₛ_mul`](h
 
 ## Sources
 
-- [ArkLib blueprint: lattices/hachi_subfield.tex, line 164](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/lattices/hachi_subfield.tex#L164)
+- [ArkLib blueprint: lattices/hachi_subfield.tex, line 164](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/lattices/hachi_subfield.tex#L164)

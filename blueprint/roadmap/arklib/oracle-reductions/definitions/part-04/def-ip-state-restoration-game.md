@@ -7,7 +7,7 @@ statement: formalized
 
 # IP state-restoration game (Chiesa and Orrù 2025, Definition 3.12) (Chiesa and Yogev 2024, Definition 13.2.1)
 
-Fix $\mathrm{IP}$ with $\mathsf{k}$ rounds as in [State-restoration prover (Chiesa and Yogev 2024, Definition 13.2.1)](../part-03/def-sr-prover.md). The IP state-restoration game takes as input a salt-size parameter $s\in\mathbb N$ with associated salt space $\mathsf{Salt}$, verifier-message functions $\boldsymbol{f}=(f_{i})_{i\in[\mathsf{k}]}$ and an SR prover $\widetilde{\mathbf P}^{\mathrm{sr}}$, and returns a statement $\mathbb{x}$, a chosen salt $\tau\in\mathsf{Salt}$, prover messages $\boldsymbol{\alpha}=(\alpha_1,\ldots,\alpha_{\mathsf{k}})$, and verifier messages $\boldsymbol{\rho}=(\rho_1,\ldots,\rho_{\mathsf{k}})$:
+Fix $\mathrm{IP}$ with $\mathsf{k}$ rounds as in [State-restoration prover (Chiesa and Yogev 2024, Definition 13.2.1)](def-sr-prover.md). The IP state-restoration game takes as input a salt-size parameter $s\in\mathbb N$ with associated salt space $\mathsf{Salt}$, verifier-message functions $\boldsymbol{f}=(f_{i})_{i\in[\mathsf{k}]}$ and an SR prover $\widetilde{\mathbf P}^{\mathrm{sr}}$, and returns a statement $\mathbb{x}$, a chosen salt $\tau\in\mathsf{Salt}$, prover messages $\boldsymbol{\alpha}=(\alpha_1,\ldots,\alpha_{\mathsf{k}})$, and verifier messages $\boldsymbol{\rho}=(\rho_1,\ldots,\rho_{\mathsf{k}})$:
 
 $$
 \begin{gathered}
@@ -31,7 +31,7 @@ The vectors $\boldsymbol{\alpha}$ and $\boldsymbol{\rho}$ specify the full trans
 
 ## Depends on
 
-- [State-restoration prover (Chiesa and Yogev 2024, Definition 13.2.1)](../part-03/def-sr-prover.md)
+- [State-restoration prover (Chiesa and Yogev 2024, Definition 13.2.1)](def-sr-prover.md)
 - [Protocol Transcript](../part-01/def-transcript.md)
 - [Counted prover queries](../part-03/def-counted-queries.md)
 
@@ -41,4 +41,4 @@ Formalized as [`IP.srGame`](https://verified-zkevm.github.io/ArkLib/docs/find/#d
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/security/state-restoration.tex, line 20](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/oracle_reductions/security/state-restoration.tex#L20)
+- [ArkLib blueprint: oracle_reductions/security/state-restoration.tex, line 20](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/security/state-restoration.tex#L20)

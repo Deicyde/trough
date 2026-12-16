@@ -33,4 +33,4 @@ Formalized as [`Reduction.honestVerifierView`](https://verified-zkevm.github.io/
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/security/zero-knowledge.tex, line 3](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/oracle_reductions/security/zero-knowledge.tex#L3)
+- [ArkLib blueprint: oracle_reductions/security/zero-knowledge.tex, line 3](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/security/zero-knowledge.tex#L3)

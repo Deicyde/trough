@@ -1,29 +1,22 @@
 ---
 declaration: theorem
 origin: cited
-lean: Spartan.totalError, Spartan.error_ledger, Spartan.sum_challengeError, Spartan.knowledgeSoundnessWith, Spartan.straightlineExtractor, Spartan.foldExtractor_eq_straightlineExtractor, Spartan.knowledgeSoundnessWith_straightlineExtractor, Spartan.knowledgeSoundness, Spartan.knowledgeSoundness_clipped
+lean: Spartan.spartanStraightLineExtractor, Spartan.spartan_nonAdaptiveKnowledgeSoundness, Interactive.OracleVerifier.nonAdaptiveKnowledgeSoundnessWith_of_rbrKnowledgeSoundnessUsing
 statement: formalized
 ---
 
 # Knowledge soundness
 
-The per-challenge errors sum to
-
-$$
-\frac{s}{q} + s \cdot \frac{3}{q} + \frac{1}{q} + t \cdot \frac{2}{q} = \frac{4s + 2t + 1}{q}.
-$$
-
-The Spartan verifier is knowledge sound for the original R1CS relation with error $(4s + 2t + 1)/q$, and also with error $\min(1, (4s + 2t + 1)/q)$. The extractor obtained by folding the round-by-round extractors equals an executable straight-line extractor, which restricts the first message (the padded witness table) to the original witness coordinates.
+Under the assumptions of Theorem [Round-by-round soundness and knowledge soundness](thm-spartan-rbr.md), the Spartan verifier is knowledge sound for the R1CS relation with error $(4\ell_m + 2\ell_n + 1)/q$. The knowledge-soundness game draws a fresh uniform challenge at every challenge node. After the verifier accepts, an output decoder reads an output witness from the prover's output. The game calls the extractor only when the decoder returns one. The straight-line extractor draws no coins and, whenever the game calls it, returns the witness table that the prover sends in the first message. The output relation relates every output to every output witness, and the statement holds for every output decoder: for every prover, the runs in which the verifier accepts, the decoder returns an output witness and the first-message table does not satisfy the R1CS instance have probability at most the error. A decoder that returns an output witness on every accepted run gives the bound on every accepting run whose first-message table does not satisfy the instance. The proof applies the interaction-layer theorem `Interactive.OracleVerifier.nonAdaptiveKnowledgeSoundnessWith_of_rbrKnowledgeSoundnessUsing` to the knowledge state function of Theorem [Round-by-round soundness and knowledge soundness](thm-spartan-rbr.md), whose extractor returns this witness table, and bounds the path sums as in Theorem [Soundness](thm-spartan-nonadaptivesoundness.md).
 
 ## Depends on
 
-- [Round-by-round knowledge soundness](thm-spartan-rbr.md)
-- [RBR Knowledge Soundness Implies Knowledge Soundness](../../oracle-reductions/definitions/part-03/thm-rbr-knowledge-soundness-implies-knowledge-so.md)
+- [Round-by-round soundness and knowledge soundness](thm-spartan-rbr.md)
 
 ## Lean
 
-Stated as [`Spartan.totalError`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.totalError), [`Spartan.error_ledger`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.error_ledger), [`Spartan.sum_challengeError`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.sum_challengeError), [`Spartan.knowledgeSoundnessWith`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.knowledgeSoundnessWith), [`Spartan.straightlineExtractor`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.straightlineExtractor), [`Spartan.foldExtractor_eq_straightlineExtractor`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.foldExtractor_eq_straightlineExtractor), [`Spartan.knowledgeSoundnessWith_straightlineExtractor`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.knowledgeSoundnessWith_straightlineExtractor), [`Spartan.knowledgeSoundness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.knowledgeSoundness), [`Spartan.knowledgeSoundness_clipped`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.knowledgeSoundness_clipped); the blueprint marks no proof of it as formalized.
+Stated as [`Spartan.spartanStraightLineExtractor`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.spartanStraightLineExtractor), [`Spartan.spartan_nonAdaptiveKnowledgeSoundness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Spartan.spartan_nonAdaptiveKnowledgeSoundness), [`Interactive.OracleVerifier.nonAdaptiveKnowledgeSoundnessWith_of_rbrKnowledgeSoundnessUsing`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interactive.OracleVerifier.nonAdaptiveKnowledgeSoundnessWith_of_rbrKnowledgeSoundnessUsing); the blueprint marks no proof of it as formalized.
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/spartan.tex, line 113](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/spartan.tex#L113)
+- [ArkLib blueprint: proof_systems/spartan.tex, line 144](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/spartan.tex#L144)

@@ -23,4 +23,4 @@ Formalized as [`OracleInterface.distanceLE`](https://verified-zkevm.github.io/Ar
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/simple_protocols.tex, line 162](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/simple_protocols.tex#L162)
+- [ArkLib blueprint: proof_systems/simple_protocols.tex, line 162](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/simple_protocols.tex#L162)

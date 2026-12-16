@@ -19,7 +19,7 @@ A fundamental building block in many proof systems is the ability for the prover
 - [SendSingleWitness Oracle Reduction](def-sendsinglewitness-oracle-reduction.md)
 - [SendSingleWitness Security](theorem-simple-protocols-4.md)
 
-SendSingleWitness is the identity instance of a more general one-message stage. Spartan's witness attachment instantiates the same stage.
+SendSingleWitness is the identity instance of a more general one-message stage.
 
 - [Single-message adapter](def-sendsinglewitness-adapter.md)
 - [Single-message adapter security](theorem-simple-protocols-5.md)

@@ -24,4 +24,4 @@ Formalized as [`OracleSpec.emptySpec`](https://verified-zkevm.github.io/ArkLib/d
 
 ## Sources
 
-- [ArkLib blueprint: vcv/defs.tex, line 23](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/vcv/defs.tex#L23)
+- [ArkLib blueprint: vcv/defs.tex, line 23](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/vcv/defs.tex#L23)

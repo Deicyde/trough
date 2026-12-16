@@ -58,7 +58,7 @@ The query and answer types and their probability laws are fixed before an oracle
 - [Guarded Verifier](part-02/def-guarded-verifier.md)
 - [RBR Soundness Implies Soundness](part-02/thm-rbr-soundness-implies-soundness.md)
 
-## [RBR Knowledge Soundness Implies… to State-restoration prover…](part-03/README.md)
+## [RBR Knowledge Soundness Implies… to Adaptive NARG knowledge…](part-03/README.md)
 
 - [RBR Knowledge Soundness Implies RBR Soundness](part-03/thm-rbr-knowledge-soundness-implies-rbr-soundnes.md)
 - [RBR Soundness and RBR Knowledge Soundness Coincide](part-03/thm-rbr-soundness-iff-rbr-knowledge-soundness.md)
@@ -73,16 +73,17 @@ The query and answer types and their probability laws are fixed before an oracle
 - [Oracle Verifier RBR Soundness](part-03/def-oracle-verifier-rbr-soundness.md)
 - [Oracle Verifier RBR Knowledge Soundness](part-03/def-oracle-verifier-rbr-knowledge-soundness.md)
 - [State-Restoration Experiment](part-03/def-sr-experiment.md)
+- [State-Restoration Soundness and Knowledge Soundness](part-03/def-interaction-sr-notions.md)
 - [Round-by-Round Knowledge Certificate in the Interaction Layer](part-03/def-interaction-knowledge-certificate.md)
+- [Round-by-Round Soundness Implies State-Restoration Soundness](part-03/thm-sr-soundness.md)
 - [State-Restoration Knowledge Soundness](part-03/thm-sr-knowledge-soundness.md)
-- [State-Restoration Knowledge Soundness with Per-Round Errors](part-03/thm-sr-knowledge-soundness-nonuniform.md)
 - [Counted prover queries](part-03/def-counted-queries.md)
 - [Adaptive NARG soundness (Chiesa and Orrù 2025, Definition 3.5) (Chiesa and Yogev 2024, Definition 7.1.4)](part-03/def-narg-adaptive-soundness.md)
 - [Adaptive NARG knowledge soundness (Chiesa and Yogev 2024, Definition 7.1.5), adapted from (Chiesa and Orrù 2025, Definition 3.6)](part-03/def-adaptive-narg-knowledge-soundness.md)
-- [State-restoration prover (Chiesa and Yogev 2024, Definition 13.2.1)](part-03/def-sr-prover.md)
 
-## [IP state-restoration game… to State-restoration knowledge…](part-04/README.md)
+## [State-restoration prover… to State-restoration knowledge…](part-04/README.md)
 
+- [State-restoration prover (Chiesa and Yogev 2024, Definition 13.2.1)](part-04/def-sr-prover.md)
 - [IP state-restoration game (Chiesa and Orrù 2025, Definition 3.12) (Chiesa and Yogev 2024, Definition 13.2.1)](part-04/def-ip-state-restoration-game.md)
 - [State-restoration soundness (Chiesa and Orrù 2025, Definition 3.13) (Chiesa and Yogev 2024, Definition 13.2.2)](part-04/def-ip-state-restoration-soundness.md)
 - [State-restoration knowledge soundness (Chiesa and Yogev 2024, Definition 13.2.3), adapted from (Chiesa and Orrù 2025, Definition 3.14)](part-04/def-sr-knowledge-soundness.md)

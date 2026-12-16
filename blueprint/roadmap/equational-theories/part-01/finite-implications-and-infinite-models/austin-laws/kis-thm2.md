@@ -63,4 +63,4 @@ Formalized as [`InfModel.Equation28770_not_implies_Equation2`](https://teorth.gi
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/infinite_models.tex, line 46](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/infinite_models.tex#L46)
+- [Equational Theories blueprint: chapter/infinite_models.tex, line 46](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/infinite_models.tex#L46)

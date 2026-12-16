@@ -19,4 +19,4 @@ Formalized as [`AutomorphicForm.GLn.IsSlowlyIncreasing`](https://ImperialCollege
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch07exampleGLn.tex, line 58](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/ch07exampleGLn.tex#L58)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch07exampleGLn.tex, line 58](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/ch07exampleGLn.tex#L58)

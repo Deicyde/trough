@@ -6,7 +6,3 @@ Splitting halves one radius $h_i$; if $h_i$ is odd, the scale $K$ is first incre
 
 - [split_cover](lem-split-cover.md)
 - [walk](thm-walk.md)
-
-For the kernel check the tree of each root box is cut into a *skeleton* whose leaves include *holes*, and a list of subtrees, one for each hole, each checked by a separate theorem.
-
-- [root_covered](lem-root-covered.md)

@@ -36,4 +36,4 @@ Formalized as [`Eq1729.enlarge_L₀'`](https://teorth.github.io/equational_theor
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/1729.tex, line 198](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/1729.tex#L198)
+- [Equational Theories blueprint: chapter/1729.tex, line 198](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/1729.tex#L198)

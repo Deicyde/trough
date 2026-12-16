@@ -24,4 +24,4 @@ Formalized as [`Cayley.rupPair_left`](https://jcreedcmu.github.io/Noperthedron/d
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/reduction.tex, line 29](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/reduction.tex#L29)
+- [Noperthedron blueprint: chapters/reduction.tex, line 28](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/reduction.tex#L28)

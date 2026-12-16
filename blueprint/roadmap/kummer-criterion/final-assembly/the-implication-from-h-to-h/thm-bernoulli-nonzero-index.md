@@ -37,4 +37,4 @@ Formalized as [`KummerCriterion.not_dvd_cyclotomicUnitIndex_of_bernoulli_nonzero
 
 ## Sources
 
-- [Kummer's criterion blueprint: subsections/final.tex, line 13](https://github.com/riccardobrasca/KummerCriterion/blob/d6f2d56131fb9a992bcfc97e46aa1dec7d8c7018/blueprint/src/subsections/final.tex#L13)
+- [Kummer's criterion blueprint: subsections/final.tex, line 13](https://github.com/riccardobrasca/KummerCriterion/blob/1b8b231563de4adf7eba0321a22fc424f65843a8/blueprint/src/subsections/final.tex#L13)

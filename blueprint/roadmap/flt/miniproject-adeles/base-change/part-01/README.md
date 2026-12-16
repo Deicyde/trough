@@ -77,7 +77,7 @@ We still need to talk about topologies though, so let's finish by doing this. Le
 
 We now allow a slight change of index set. Unfortunately I don't think that we can deduce the results just stated above from this one, in Lean, because the product of $Y_w$ over a set of size 1 is not definitionally equal to $Y_w$.
 
-Recall definition [RestrictedProduct.relabelIso](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/AdeleMiniproject.tex#L556), giving us a bijection between two restricted products.
+Recall definition [RestrictedProduct.relabelIso](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/AdeleMiniproject.tex#L556), giving us a bijection between two restricted products.
 
 Recall that if
 

@@ -28,4 +28,4 @@ Formalized as [`Hurwitz.left_ideal_princ`](https://ImperialCollegeLondon.github.
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch05automorphicformexample.tex, line 693](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/ch05automorphicformexample.tex#L693)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch05automorphicformexample.tex, line 693](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/ch05automorphicformexample.tex#L693)

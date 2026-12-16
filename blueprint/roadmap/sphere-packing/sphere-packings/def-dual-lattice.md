@@ -23,4 +23,4 @@ Formalized as [`LinearMap.BilinForm.dualSubmodule`](https://thefundamentaltheor3
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/lattice-periodic-packings.tex, line 11](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/lattice-periodic-packings.tex#L11)
+- [Sphere packing in dimension 8 blueprint: subsections/lattice-periodic-packings.tex, line 11](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/lattice-periodic-packings.tex#L11)

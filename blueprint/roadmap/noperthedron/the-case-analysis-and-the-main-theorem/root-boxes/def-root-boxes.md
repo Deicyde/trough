@@ -7,11 +7,7 @@ statement: formalized
 
 # root_boxes
 
-There are 15 root boxes, all with $(u, v) \in [0, 1] \times [0, \frac12]$:
-
-- charts $1, 2, 3$ with $r \in [-1, 1]^3$;
-- chart $0$, one box for each face $f$, with $(s_0, s_1) \in [-1,1]^2$ and $\rho \in [0, 1]$;
-- chart $4$, one box for each face $f$, with $(s_0, s_1) \in [-1,1]^2$ and $\rho \in [0, 2]$.
+Each of the two charts has six root boxes, one per face. Each has $(u,v)\in[0,1]^2$ and $(s_0,s_1)\in[-1,1]^2$. The radial intervals are $[0,17/16]$ in chart zero and $[0,1]$ in chart one.
 
 ## Depends on
 
@@ -23,4 +19,4 @@ Formalized as [`Cayley.Checker.rootBox`](https://jcreedcmu.github.io/Noperthedro
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/main.tex, line 6](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/main.tex#L6)
+- [Noperthedron blueprint: chapters/main.tex, line 6](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/main.tex#L6)

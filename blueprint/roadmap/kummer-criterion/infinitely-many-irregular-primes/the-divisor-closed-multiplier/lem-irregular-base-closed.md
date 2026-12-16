@@ -24,4 +24,4 @@ Formalized as [`KummerCriterion.sub_one_dvd_m_of_prime_dvd_m`](https://riccardob
 
 ## Sources
 
-- [Kummer's criterion blueprint: subsections/irregular-primes-carlitz.tex, line 177](https://github.com/riccardobrasca/KummerCriterion/blob/d6f2d56131fb9a992bcfc97e46aa1dec7d8c7018/blueprint/src/subsections/irregular-primes-carlitz.tex#L177)
+- [Kummer's criterion blueprint: subsections/irregular-primes-carlitz.tex, line 177](https://github.com/riccardobrasca/KummerCriterion/blob/1b8b231563de4adf7eba0321a22fc424f65843a8/blueprint/src/subsections/irregular-primes-carlitz.tex#L177)

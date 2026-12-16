@@ -16,7 +16,7 @@ Its statement uses no other node of the blueprint.
 
 ## Proof
 
-Immediate from [Description of equivalence](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/854.tex#L38).
+Immediate from [Description of equivalence](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/854.tex#L38).
 
 ## Lean
 
@@ -24,4 +24,4 @@ Formalized as [`Refutation_854.unique_factorization`](https://teorth.github.io/e
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/854.tex, line 67](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/854.tex#L67)
+- [Equational Theories blueprint: chapter/854.tex, line 67](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/854.tex#L67)
