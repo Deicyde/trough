@@ -1,8 +1,8 @@
 # FLRW
 
-The folder [Physlib/Cosmology/FLRW/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW): 13 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/Cosmology/FLRW/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Cosmology/FLRW): 13 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *FLRW cosmology* ([Physlib/Cosmology/FLRW/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *FLRW cosmology* ([Physlib/Cosmology/FLRW/API-map.md](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Cosmology/FLRW/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -32,7 +32,7 @@ The repository's API map for this folder, *FLRW cosmology* ([Physlib/Cosmology/F
 >
 > The critical density of an FLRW model is ρ\_cr = 3 H² / (8πG), and the density parameters are Ω = ρ / ρ\_cr for a cosmic fluid in the model, Ω\_K = −k c² / (H² a²), k being the curvature parameter of its spatial geometry, and Ω\_Λ = Λ c² / (3 H²), the density parameter of the cosmological constant as a fluid; folding the cosmological constant into the fluid adds Ω\_Λ to its density parameter. [\[14\]](densityparameters.md) For a solution of the Friedmann equations, the first-order equation is the closure relation Ω + Ω\_Λ + Ω\_K = 1 at the times of its interval at which H ≠ 0. \[6\]
 >
-> The standard cosmological model has reduced Hubble function E(x)² = Ω\_Λ + Ω\_m x⁻³ + Ω\_r x⁻⁴ + Ω\_K x⁻², with H = H₀ E(a / a₀) for a solution of the Friedmann equations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two times of its interval, and with radiation–matter and matter–Λ equality scale factors. A further fluid, such as dark energy, whose density has diluted by a factor g between the two times adds the term Ω\_x g to E(x)². [\[15\]](reducedhubble.md) The age of the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)). [\[16\]](age.md)
+> The standard cosmological model has reduced Hubble function E(x)² = Ω\_Λ + Ω\_m x⁻³ + Ω\_r x⁻⁴ + Ω\_K x⁻², or Ω\_Λ + Ω\_m (1 + z)³ + Ω\_r (1 + z)⁴ + Ω\_K (1 + z)² in the redshift z with x = 1 / (1 + z), with H = H₀ E(a / a₀) for a solution of the Friedmann equations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two times of its interval, and with radiation–matter and matter–Λ equality scale factors. A further fluid, such as dark energy, whose density has diluted by a factor g between the two times adds the term Ω\_x g to E(x)². [\[15\]](reducedhubble.md) The age of the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)); it is 2 / (3 H₀) for matter alone and 1 / (2 H₀) for radiation alone. [\[16\]](age.md)
 >
 > ### Energy conditions and acceleration
 >
@@ -64,7 +64,7 @@ Its references:
 - [The reduced Hubble function of the standard cosmological model](reducedhubble.md)
 - [Exact solutions of the Friedmann equations](solutions.md)
 
-Modules in [SpecificCases/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/SpecificCases):
+Modules in [SpecificCases/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Cosmology/FLRW/SpecificCases):
 
 - [The Einstein-de Sitter model](specificcases-einsteindesitter.md)
 - [The flat power-law models](specificcases-powerlaw.md)

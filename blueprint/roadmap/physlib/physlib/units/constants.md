@@ -8,7 +8,7 @@ proof: formalized
 
 # Physical constants
 
-The module `Physlib.Units.Constants`, [Physlib/Units/Constants.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Units/Constants.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.Units.Constants`, [Physlib/Units/Constants.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Units/Constants.lean): 1 declaration, 1 with a docstring.
 
 > An index of the physical constants in Physlib, and the format of their files.
 
@@ -65,7 +65,7 @@ The module `Physlib.Units.Constants`, [Physlib/Units/Constants.lean](https://git
 > with dependent dimensions can only if their dimensionless ratios are `1`. So the lemma does not
 > extend to every constant: `h` cannot join `ℏ`, and the electron mass cannot join `c`, `ℏ` and `G`.
 
-**`exists_units_constants_eq_one`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Units/Constants.lean#L100).
+**`exists_units_constants_eq_one`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Units/Constants.lean#L100).
 
 > There are units in which the speed of light and the Boltzmann constant are `1`.
 
@@ -81,4 +81,4 @@ lemma exists_units_constants_eq_one : ∃ u : LTMCTUnitChoices,
 
 ## Sources
 
-- [Physlib/Units/Constants.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Units/Constants.lean)
+- [Physlib/Units/Constants.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Units/Constants.lean)

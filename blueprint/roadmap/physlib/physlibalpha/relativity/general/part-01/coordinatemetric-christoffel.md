@@ -8,7 +8,7 @@ proof: formalized
 
 # Coordinate Christoffel symbols
 
-The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel`, [PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean): 13 declarations, 13 with a docstring.
+The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel`, [PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean): 15 declarations, 15 with a docstring; 3 private, not shown.
 
 > Levi-Civita Christoffel symbols of a spacetime coordinate metric field and metric compatibility.
 
@@ -31,6 +31,12 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel`, [Phys
 > - `CoordinateMetric.christoffel_symm` : torsion-free symmetry `Γ^k_{ij} = Γ^k_{ji}`.
 > - `CoordinateMetric.metric_compatibility` : metric compatibility `∇_l g_{kj} = 0` on the regular
 >   domain.
+> - `CoordinateMetric.sum_ginvComp_mul_deriv_gComp` : the trace identity
+>   `∑_{μν} g^{μν} ∂_ρ g_{μν} = 2 ∑_a Γ^a_{ρa}`, the coordinate form of
+>   `∂_ρ log |det g| = 2 Γ^ν_{ρν}`.
+> - `CoordinateMetric.sum_ginvComp_mul_christoffel` : the contraction
+>   `∑_{σν} g^{σν} Γ^a_{σν} = -∑_σ ∂_σ g^{aσ} - ∑_{λb} g^{aλ} Γ^b_{λb}` of the connection against
+>   the inverse metric, the divergence of the inverse metric corrected by the connection trace.
 > - `CoordinateMetric.christoffel_const` : vanishing symbols at a locally constant metric point.
 > - `CoordinateMetric.christoffel_differentiableAt` : differentiability of `Γ^k_{ij}` for a `C²`
 >   metric in the interior of its regular domain.
@@ -52,7 +58,7 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel`, [Phys
 > At any spacetime point, contracting the inverse metric `g^{kl}` against the spacetime partial
 > derivatives `∂_μ g_{ij}` yields the Levi-Civita connection coefficients.
 
-**`GeneralRelativity.CoordinateMetric.christoffel`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L77).
+**`GeneralRelativity.CoordinateMetric.christoffel`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L83).
 
 > Levi-Civita Christoffel symbols of the second kind for a coordinate metric on `SpaceTime d`:
 > `Γ^k_{ij} = (1/2) g^{kl} (∂_i g_{jl} + ∂_j g_{il} - ∂_l g_{ij})`.
@@ -62,7 +68,7 @@ noncomputable def christoffel {d : ℕ} (C : CoordinateMetric d)
     (x : SpaceTime d) (k i j : Fin 1 ⊕ Fin d) : ℝ
 ```
 
-**`GeneralRelativity.CoordinateMetric.christoffel_formula`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L85).
+**`GeneralRelativity.CoordinateMetric.christoffel_formula`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L91).
 
 > Explicit formula for the Christoffel symbols of a coordinate metric:
 > `Γ^k_{ij} = (1/2) g^{kl} (∂_i g_{jl} + ∂_j g_{il} - ∂_l g_{ij})`.
@@ -76,7 +82,7 @@ lemma christoffel_formula {d : ℕ} (C : CoordinateMetric d)
           - ∂_ l (fun y => C.gComp y i j) x)
 ```
 
-**`GeneralRelativity.CoordinateMetric.christoffel_symm`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L95).
+**`GeneralRelativity.CoordinateMetric.christoffel_symm`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L101).
 
 > Symmetry of the Christoffel symbols in the lower indices (`Γ^k_{ij} = Γ^k_{ji}`), following
 > from metric symmetry `g_{ij} = g_{ji}`.
@@ -87,7 +93,7 @@ lemma christoffel_symm {d : ℕ} (C : CoordinateMetric d)
     C.christoffel x k i j = C.christoffel x k j i
 ```
 
-**`GeneralRelativity.CoordinateMetric.christoffel_diag`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L108).
+**`GeneralRelativity.CoordinateMetric.christoffel_diag`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L114).
 
 > When the `k`-th row of the inverse metric has only a diagonal entry at a spacetime point,
 > the contraction sum reduces to the single term `l = k`.
@@ -101,7 +107,7 @@ lemma christoffel_diag {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
           - ∂_ k (fun y => C.gComp y i j) x))
 ```
 
-**`GeneralRelativity.CoordinateMetric.christoffel_differentiableAt`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L119).
+**`GeneralRelativity.CoordinateMetric.christoffel_differentiableAt`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L125).
 
 > The Christoffel symbols of a `C²` coordinate metric are differentiable at every interior point
 > of its regular domain.
@@ -114,7 +120,7 @@ lemma christoffel_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : Space
     DifferentiableAt ℝ (fun y => C.christoffel y k i j) x
 ```
 
-**`GeneralRelativity.CoordinateMetric.christoffel_congr_nhds`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L135).
+**`GeneralRelativity.CoordinateMetric.christoffel_congr_nhds`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L141).
 
 > Christoffel symbols at a spacetime point depend only on the covariant metric in a neighborhood
 > of that point and the inverse metric there.
@@ -126,7 +132,7 @@ lemma christoffel_congr_nhds {d : ℕ} {C₁ C₂ : CoordinateMetric d} (x : Spa
     C₁.christoffel x k i j = C₂.christoffel x k i j
 ```
 
-**`GeneralRelativity.CoordinateMetric.christoffel_const`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L153).
+**`GeneralRelativity.CoordinateMetric.christoffel_const`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L159).
 
 > If the metric is constant in a neighborhood of a spacetime point, its Christoffel symbols
 > vanish there.
@@ -137,7 +143,7 @@ lemma christoffel_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
     C.christoffel x k i j = 0
 ```
 
-**`GeneralRelativity.CoordinateMetric.christoffel_eventuallyEq_zero_of_const`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L168).
+**`GeneralRelativity.CoordinateMetric.christoffel_eventuallyEq_zero_of_const`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L174).
 
 > If the metric is constant in a neighborhood of a spacetime point, its Christoffel symbols
 > vanish identically in a neighborhood of that point.
@@ -148,7 +154,7 @@ lemma christoffel_eventuallyEq_zero_of_const {d : ℕ} (C : CoordinateMetric d) 
     (fun y => C.christoffel y k i j) =ᶠ[nhds x] fun _ => 0
 ```
 
-**`GeneralRelativity.CoordinateMetric.sum_christoffel_mul_g`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L176).
+**`GeneralRelativity.CoordinateMetric.sum_christoffel_mul_g`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L182).
 
 > Contraction of a Christoffel symbol with the covariant metric on the regular domain:
 > `∑ a, Γ^a_{lp} g_{aq} = (1/2) (∂_l g_{pq} + ∂_p g_{lq} - ∂_q g_{lp})`.
@@ -161,7 +167,7 @@ lemma sum_christoffel_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}
         ∂_ p (fun y => C.gComp y l q) x - ∂_ q (fun y => C.gComp y l p) x)
 ```
 
-**`GeneralRelativity.CoordinateMetric.metric_compatibility`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L199).
+**`GeneralRelativity.CoordinateMetric.metric_compatibility`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L205).
 
 > Metric compatibility (`∇_l g_{kj} = 0`) in component form on the regular domain:
 > `∂_l g_{kj} = ∑ a, Γ^a_{lk} g_{aj} + ∑ a, Γ^a_{lj} g_{ka}`.
@@ -174,7 +180,35 @@ lemma metric_compatibility {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} 
         ∑ a, C.christoffel x a l j * C.gComp x k a
 ```
 
-**`GeneralRelativity.CoordinateMetric.metric_compatibility_nhds`**, a lemma, [line 215](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L215).
+**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_deriv_gComp`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L223).
+
+> Trace of the metric derivative: on the regular domain,
+> `∑_{μν} g^{μν} ∂_ρ g_{μν} = 2 ∑_a Γ^a_{ρa}`, the coordinate expression of
+> `∂_ρ log |det g| = 2 Γ^ν_{ρν}`.
+
+```lean
+lemma sum_ginvComp_mul_deriv_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}
+    (hx : x ∈ C.domain) (ρ : Fin 1 ⊕ Fin d) :
+    (∑ μ, ∑ ν, C.ginvComp x μ ν * ∂_ ρ (fun y => C.gComp y μ ν) x) =
+      2 * (∑ a, C.christoffel x a ρ a)
+```
+
+**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_christoffel`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L306).
+
+> Contraction of the Christoffel symbols against the inverse metric on the regular domain:
+> `∑_{σν} g^{σν} Γ^a_{σν} = -∑_σ ∂_σ g^{aσ} - ∑_{λb} g^{aλ} Γ^b_{λb}`, the divergence of the
+> inverse metric corrected by the trace of the connection.
+
+```lean
+lemma sum_ginvComp_mul_christoffel {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}
+    (hdom : C.domain ∈ nhds x)
+    (hgD : ∀ a b, DifferentiableAt ℝ (fun y => C.gComp y a b) x) (a : Fin 1 ⊕ Fin d) :
+    (∑ σ, ∑ ν, C.ginvComp x σ ν * C.christoffel x a σ ν) =
+      -(∑ σ, ∂_ σ (fun y => C.ginvComp y a σ) x)
+        - ∑ l, ∑ b, C.ginvComp x a l * C.christoffel x b l b
+```
+
+**`GeneralRelativity.CoordinateMetric.metric_compatibility_nhds`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L344).
 
 > Metric compatibility holds in a neighborhood of any interior point of the regular domain.
 
@@ -186,7 +220,7 @@ lemma metric_compatibility_nhds {d : ℕ} (C : CoordinateMetric d) {x : SpaceTim
         ∑ β, C.christoffel y β c b * C.gComp y a β
 ```
 
-**`GeneralRelativity.CoordinateMetric.deriv_christoffel_mul_g`**, a lemma, [line 224](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L224).
+**`GeneralRelativity.CoordinateMetric.deriv_christoffel_mul_g`**, a lemma, [line 353](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L353).
 
 > Spacetime partial derivative of a Christoffel-metric product `Γ^β_{qa} g_{bc}` expanded
 > via metric compatibility at an interior point of the regular domain.
@@ -202,7 +236,7 @@ lemma deriv_christoffel_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime 
           ∑ γ, C.christoffel x γ p c * C.gComp x b γ)
 ```
 
-**`GeneralRelativity.CoordinateMetric.deriv_deriv_g`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L240).
+**`GeneralRelativity.CoordinateMetric.deriv_deriv_g`**, a lemma, [line 369](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L369).
 
 > Second spacetime partial derivative of a regular `C²` metric expanded via metric
 > compatibility in terms of Christoffel derivatives and quadratic Christoffel products; subtracting
@@ -224,13 +258,8 @@ lemma deriv_deriv_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}
 
 ## Depends on
 
-- [Derivatives on SpaceTime](../../../../physlib/spaceandtime/spacetime/derivatives.md)
 - [Coordinate metric fields](coordinatemetric-basic.md)
-
-## Proof depends on
-
-- [Local spacetime partial derivatives](../../../spaceandtime/spacetime/derivatives.md)
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean)
+- [PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean)

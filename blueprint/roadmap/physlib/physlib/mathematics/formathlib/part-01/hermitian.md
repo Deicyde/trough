@@ -8,7 +8,7 @@ proof: formalized
 
 # Eigenvalue bounds for Hermitian matrices
 
-The module `Physlib.Mathematics.ForMathlib.Hermitian`, [Physlib/Mathematics/ForMathlib/Hermitian.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Hermitian.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.Hermitian`, [Physlib/Mathematics/ForMathlib/Hermitian.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/Hermitian.lean): 1 declaration, 1 with a docstring.
 
 > The matrix order bounds the eigenvalues of a Hermitian matrix.
 
@@ -24,7 +24,7 @@ The module `Physlib.Mathematics.ForMathlib.Hermitian`, [Physlib/Mathematics/ForM
 
 ## A. Eigenvalues of a matrix between `-1` and `1`
 
-**`Matrix.IsHermitian.abs_eigenvalues_le_one`**, a lemma, [line 42](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Hermitian.lean#L42).
+**`Matrix.IsHermitian.abs_eigenvalues_le_one`**, a lemma, [line 42](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/Hermitian.lean#L42).
 
 > The eigenvalues of a Hermitian `K` with `-1 ≤ K ≤ 1` lie in `[-1, 1]`.
 
@@ -39,4 +39,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/Hermitian.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Hermitian.lean)
+- [Physlib/Mathematics/ForMathlib/Hermitian.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/Hermitian.lean)

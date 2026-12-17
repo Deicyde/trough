@@ -1,6 +1,6 @@
 # ClassicalMechanics
 
-The folder [Physlib/ClassicalMechanics/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics): 2 modules, an article each, in path order; then 13 folders below it, a page each, 61 modules in all.
+The folder [Physlib/ClassicalMechanics/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics): 2 modules, an article each, in path order; then 13 folders below it, a page each, 61 modules in all.
 
 - [A. Euler–Lagrange equations](eulerlagrange.md)
 - [Forces](force.md)

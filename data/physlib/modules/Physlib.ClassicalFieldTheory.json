@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
@@ -10,11 +10,11 @@
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 55,
+     "line": 54,
      "text": "## A. Global gauge groups"
     },
     {
-     "line": 69,
+     "line": 68,
      "text": "## B. Global gauge groups from closed submonoids of matrices\n\nGroups such as `SU(2)` are specified by matrix equations. When their solutions form a closed\nsubmonoid, its units form a global gauge group."
     }
    ],
@@ -22,7 +22,7 @@
     {
      "name": "GlobalGaugeGroup",
      "kind": "abbrev",
-     "line": 62,
+     "line": 61,
      "doc": "A global gauge group, a closed subgroup of the general linear group `GL(κ, ℂ)`.",
      "statement": "abbrev GlobalGaugeGroup (κ : Type) [Fintype κ] [DecidableEq κ] : Type",
      "sorry": false
@@ -30,7 +30,7 @@
     {
      "name": "GlobalGaugeGroup.ofSubmonoid",
      "kind": "def",
-     "line": 80,
+     "line": 79,
      "doc": "The global gauge group of invertible matrices `g` with `g` and `g⁻¹` in a closed\nsubmonoid `S`.",
      "statement": "def ofSubmonoid (S : Submonoid (Matrix κ κ ℂ)) (hS : IsClosed (S : Set (Matrix κ κ ℂ))) :\n    GlobalGaugeGroup κ",
      "sorry": false
@@ -38,7 +38,7 @@
     {
      "name": "GlobalGaugeGroup.mem_ofSubmonoid_iff",
      "kind": "lemma",
-     "line": 85,
+     "line": 84,
      "doc": "",
      "statement": "lemma mem_ofSubmonoid_iff {S : Submonoid (Matrix κ κ ℂ)} {hS : IsClosed (S : Set (Matrix κ κ ℂ))}\n    {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSubgroup ↔ (g : Matrix κ κ ℂ) ∈ S ∧ (↑g⁻¹ : Matrix κ κ ℂ) ∈ S",
      "sorry": false
@@ -46,9 +46,95 @@
     {
      "name": "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem",
      "kind": "lemma",
-     "line": 91,
+     "line": 90,
      "doc": "For unitary `S` stable under `†`, `g` lies in the group exactly when `g ∈ S`.",
      "statement": "lemma mem_ofSubmonoid_iff_of_star_mem {S : Submonoid (Matrix κ κ ℂ)}\n    {hS : IsClosed (S : Set (Matrix κ κ ℂ))} (hU : S ≤ unitaryGroup κ ℂ)\n    (hstar : ∀ A ∈ S, star A ∈ S) {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSubgroup ↔ (g : Matrix κ κ ℂ) ∈ S",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Prod.lean",
+   "module": "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
+   "title": "The product of global gauge groups",
+   "doc": "The product of two global gauge groups as a group of block-diagonal matrices.\n\n## i. Overview\n\nWhen two fields transform independently under gauge groups `G₁` and `G₂`, a pair of\ntransformations acts on their direct sum by the block-diagonal matrix `diag(g₁, g₂)`. These\nmatrices form the product gauge group.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.prod` : the product of two global gauge groups.\n- `GlobalGaugeGroup.mem_prod_iff` : an invertible matrix lies in the product exactly when it\n  is `diag(g₁, g₂)` with `g₁ ∈ G₁` and `g₂ ∈ G₂`.\n- `GlobalGaugeGroup.prodGroupEquiv` : the isomorphism with the group of pairs of elements of\n  the two groups.\n\n## iii. Table of contents\n\n- A. The product of two groups\n- B. Elements as pairs\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Joseph Tooby-Smith",
+   "sections": [
+    {
+     "line": 49,
+     "text": "## A. The product of two groups"
+    },
+    {
+     "line": 89,
+     "text": "## B. Elements as pairs"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "GlobalGaugeGroup.prod",
+     "kind": "def",
+     "line": 57,
+     "doc": "The product of two global gauge groups `G₁` and `G₂`, made of the block-diagonal matrices\n`diag(g₁, g₂)` with `g₁ ∈ G₁` and `g₂ ∈ G₂`.",
+     "statement": "def prod : GlobalGaugeGroup (κ₁ ⊕ κ₂)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.mem_prod_iff",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "An invertible matrix lies in the product exactly when it is `diag(g₁, g₂)` with\n`g₁ ∈ G₁` and `g₂ ∈ G₂`.",
+     "statement": "lemma mem_prod_iff {g : GeneralLinearGroup (κ₁ ⊕ κ₂) ℂ} :\n    g ∈ (G₁.prod G₂).toSubgroup ↔ ∃ g₁ ∈ G₁.toSubgroup, ∃ g₂ ∈ G₂.toSubgroup,\n      fromBlocks (g₁ : Matrix κ₁ κ₁ ℂ) 0 0 (g₂ : Matrix κ₂ κ₂ ℂ) = g",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.prodGroupHom",
+     "kind": "def",
+     "line": 96,
+     "doc": "The pair `(g₁, g₂)` as the element `diag(g₁, g₂)` of the product.",
+     "statement": "def prodGroupHom : G₁.toSubgroup × G₂.toSubgroup →* (G₁.prod G₂).toSubgroup",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.prodGroupHom_val",
+     "kind": "lemma",
+     "line": 101,
+     "doc": "",
+     "statement": "lemma prodGroupHom_val (g : G₁.toSubgroup × G₂.toSubgroup) :\n    (((prodGroupHom G₁ G₂ g : (G₁.prod G₂).toSubgroup) : GeneralLinearGroup (κ₁ ⊕ κ₂) ℂ) :\n      Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ) = fromBlocks ((g.1 : GeneralLinearGroup κ₁ ℂ) :\n        Matrix κ₁ κ₁ ℂ) 0 0 ((g.2 : GeneralLinearGroup κ₂ ℂ) : Matrix κ₂ κ₂ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.prodGroupHom_surjective",
+     "kind": "lemma",
+     "line": 107,
+     "doc": "Every element of the product is a block-diagonal matrix `diag(g₁, g₂)`.",
+     "statement": "lemma prodGroupHom_surjective : Function.Surjective (prodGroupHom G₁ G₂)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.prodGroupHom_injective",
+     "kind": "lemma",
+     "line": 112,
+     "doc": "A block-diagonal matrix determines its two blocks.",
+     "statement": "lemma prodGroupHom_injective : Function.Injective (prodGroupHom G₁ G₂)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.prodGroupEquiv",
+     "kind": "def",
+     "line": 119,
+     "doc": "The isomorphism taking each pair `(g₁, g₂)` to the element `diag(g₁, g₂)` of the\nproduct.",
+     "statement": "noncomputable def prodGroupEquiv : G₁.toSubgroup × G₂.toSubgroup ≃* (G₁.prod G₂).toSubgroup",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.prodGroupEquiv_apply",
+     "kind": "lemma",
+     "line": 124,
+     "doc": "",
+     "statement": "lemma prodGroupEquiv_apply (g : G₁.toSubgroup × G₂.toSubgroup) :\n    prodGroupEquiv G₁ G₂ g = prodGroupHom G₁ G₂ g",
      "sorry": false
     }
    ],
@@ -127,246 +213,58 @@
    "informal": 0
   },
   {
-   "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
-   "module": "Physlib.ClassicalFieldTheory.GaugeTheory.LocalGaugeData.Basic",
-   "title": "Local gauge data",
-   "doc": "The jets of gauge transformations at a point, as the data a local Lagrangian sees.\n\n## i. Overview\n\nThe full gauge group of a theory is some class of functions from spacetime to a global gauge\ngroup `G₀` with Lie algebra `𝔤`; for the Standard Model `G₀ = SU(3) × SU(2) × U(1)`, ignoring\ndiscrete quotients. Physicists are usually agnostic about which class, because a local\nLagrangian only sees how a gauge transformation acts on the fields and finitely many of their\nderivatives at a point `x`, and that depends only on the Taylor series of the gauge transformation\nat `x`. If every smooth function is an allowed gauge transformation — the one assumption made\nabout the class — then by Borel's theorem every Taylor series compatible with the group\narises, convergent or not. These Taylor series, the *jets* at `x`, form the group `GJ`, and\ntheir infinitesimal counterparts the Lie algebra `𝔤J` over `ℝ`.\n\nHow best to present `GJ` depends on `G₀`, so it is taken as input rather than constructed.\nFor a matrix group such as `SU(2)`, the jet of a gauge transformation is a matrix with entries\nin `SpaceTimeAlgebra`, the formal Taylor series at `x`. The Taylor series of a product is the\nproduct of the Taylor series, so the group law is still matrix multiplication, and `GJ` is cut\nout by the same equations `U† U = 1` and `det U = 1` read over `SpaceTimeAlgebra`; likewise\n`𝔤J` is the traceless self-adjoint matrices over `SpaceTimeAlgebra` with the usual bracket\n` ⁅A, B⁆ = i(AB − BA)`.\n\n\n## ii. Key results\n\n- `LocalGaugeData` : the structure.\n- `LocalGaugeData.adjoint_bracket` : the adjoint action of `G₀` on `𝔤` is by Lie algebra\n  automorphisms, from the jet-level law applied to constants.\n- `LocalGaugeData.iteratedDeriv` : the iterated derivative `∂_s` on `𝔤J` along a multiset\n  of directions, with `iteratedDeriv_cons`, `iteratedDeriv_add` and the iterated Leibniz\n  rule `iteratedDeriv_bracket`.\n- `LocalGaugeData.evalLie_iteratedDeriv_mulCoord` : the coordinate multiplication identity\n- `LocalGaugeData.Hom` : a morphism of local gauge data, with `Hom.id` and `Hom.comp`.\n\n## iii. Table of contents\n\n- A. The structure\n- B. Simple derived properties\n- C. The iterated derivative on the jet Lie algebra\n  - C.1. Commutativity of derivatives\n  - C.2. Definition of the iterated derivative\n  - C.3. Properties of the iterated derivative\n- D. Morphisms\n  - D.1. The adjoint action\n  - D.2. Relation to iterated derivatives\n  - D.3. Identity morphisms\n  - D.4. Composition of morphisms\n\n## iv. References",
+   "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1.lean",
+   "module": "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1",
+   "title": "The global gauge group U(1)",
+   "doc": "The group of phases as a closed subgroup of `GL(1, ℂ)`.\n\n## i. Overview\n\nAs a global gauge group, `U(1)` is the group of unitary `1 × 1` complex matrices acting on a\ncharged field by a phase, and its elements are the phases of Mathlib's `unitary ℂ` as scalar\nmatrices.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.U1` : the global gauge group `U(1)`.\n- `GlobalGaugeGroup.U1.groupEquiv` : the isomorphism with the group of phases.\n\n## iii. Table of contents\n\n- A. The group U(1)\n- B. Elements as phases\n\n## iv. References\n\n* None.",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 69,
-     "text": "## A. The structure\n\nWe package this local information of a gauge group into the structure `LocalGaugeData G₀ 𝔤 GJ 𝔤J`.\nAlongside the four carriers, it records the operations that the transformation laws of gauge fields\nand matter fields are built from, and the coordinates that place a jet around the base point.\nIt consists of:\n\n* the inclusion of constants and evaluation at the base point, on the group and on the\n  Lie algebra;\n* the formal spacetime derivatives `deriv μ` on `𝔤J`, commuting, satisfying the Leibniz\n  rule for the bracket, and killing constants;\n* multiplication by the coordinates `mulCoord μ`, vanishing at the base point and central for\n  the bracket, with `∂_μ (x_ν a) = x_ν ∂_μ a + δ_{μν} a`;\n* the adjoint action of `GJ` on `𝔤J`, by Lie algebra automorphisms, evaluating at the base\n  point to the adjoint action of `G₀` on `𝔤`;\n* the Maurer–Cartan form `maurerCartan U μ = i (∂_μ U) U⁻¹`, with its cocycle law, its\n  flatness equation `maurerCartan_structure` and the Leibniz rule `deriv_adjointJ` for the\n  adjoint action."
+     "line": 42,
+     "text": "## A. The group U(1)"
     },
     {
-     "line": 158,
-     "text": "## B. Simple derived properties"
-    },
-    {
-     "line": 190,
-     "text": "## C. The iterated derivative on the jet Lie algebra"
-    },
-    {
-     "line": 196,
-     "text": "### C.1. Commutativity of derivatives"
-    },
-    {
-     "line": 209,
-     "text": "### C.2. Definition of the iterated derivative"
-    },
-    {
-     "line": 219,
-     "text": "### C.3. Properties of the iterated derivative"
-    },
-    {
-     "line": 317,
-     "text": "## D. Morphisms"
-    },
-    {
-     "line": 354,
-     "text": "### D.1. The adjoint action"
-    },
-    {
-     "line": 368,
-     "text": "### D.2. Relation to iterated derivatives"
-    },
-    {
-     "line": 383,
-     "text": "### D.3. Identity morphisms"
-    },
-    {
-     "line": 404,
-     "text": "### D.4. Composition of morphisms"
+     "line": 57,
+     "text": "## B. Elements as phases"
     }
    ],
    "declarations": [
     {
-     "name": "LocalGaugeData",
-     "kind": "structure",
-     "line": 96,
-     "doc": "Local gauge data. A gauge group `G₀` with Lie algebra `𝔤`, its group of jets `GJ` with\nLie algebra of jets `𝔤J`, evaluation at the base point, formal derivatives, the adjoint\naction and the Maurer–Cartan form, subject to the identities used by the transformation\nlaws of gauge and matter fields.",
-     "statement": "structure LocalGaugeData (G₀ : Type) [Group G₀] (𝔤 : Type) [LieRing 𝔤] [LieAlgebra ℝ 𝔤]\n    (GJ : Type) [Group GJ] (𝔤J : Type) [LieRing 𝔤J] [LieAlgebra ℝ 𝔤J] where\n  /-- Evaluation of a gauge jet at the base point. -/\n  eval : GJ →* G₀\n  /-- A constant gauge transformation as a jet. -/\n  ofConstant : G₀ →* GJ\n  eval_ofConstant : ∀ g, eval (ofConstant g) = g\n  /-- Evaluation of a Lie algebra jet at the base point. -/\n  evalLie : 𝔤J →ₗ⁅ℝ⁆ 𝔤\n  /-- A constant Lie algebra element as a jet. -/\n  ofConstantLie : 𝔤 →ₗ⁅ℝ⁆ 𝔤J\n  evalLie_ofConstantLie : ∀ a, evalLie (ofConstantLie a) = a\n  /-- The formal derivative in the direction `μ`. -/\n  deriv : (Fin 1 ⊕ Fin 3) → 𝔤J →ₗ[ℝ] 𝔤J\n  deriv_comm : ∀ (μ ν : Fin 1 ⊕ Fin 3) (a : 𝔤J), deriv μ (deriv ν a) = deriv ν (deriv μ a)\n  deriv_bracket : ∀ (μ : Fin 1 ⊕ Fin 3) (x y : 𝔤J),\n    deriv μ ⁅x, y⁆ = ⁅deriv μ x, y⁆ + ⁅x, deriv μ y⁆\n  deriv_ofConstantLie : ∀ (μ : Fin 1 ⊕ Fin 3) (a : 𝔤), deriv μ (ofConstantLie a) = 0\n  /-- Multiplication of a jet by the spacetime coordinate `x_μ`. -/\n  mulCoord : (Fin 1 ⊕ Fin 3) → 𝔤J →ₗ[ℝ] 𝔤J\n  /-- The Leibniz rule for a coordinate: `∂_μ (x_ν a) = x_ν ∂_μ a + δ_{μν} a`. -/\n  deriv_mulCoord : ∀ (μ ν : Fin 1 ⊕ Fin 3) (a : 𝔤J),\n    deriv μ (mulCoord ν a) = mulCoord ν (deriv μ a) + if μ = ν then a else 0\n  /-- A multiple of a coordinate vanishes at the base point. -/\n  evalLie_mulCoord : ∀ (μ : Fin 1 ⊕ Fin 3) (a : 𝔤J), evalLie (mulCoord μ a) = 0\n  /-- Multiplication by a coordinate commutes with the bracket. -/\n  mulCoord_bracket : ∀ (μ : Fin 1 ⊕ Fin 3) (a b : 𝔤J), ⁅mulCoord μ a, b⁆ = mulCoord μ ⁅a, b⁆\n  /-- The adjoint action of the jet group on the jet Lie algebra. -/\n  adjointJ : Representation ℝ GJ 𝔤J\n  adjointJ_bracket : ∀ (U : GJ) (x y : 𝔤J), adjointJ U ⁅x, y⁆ = ⁅adjointJ U x, adjointJ U y⁆\n  /-- The adjoint representation of the value group on its Lie algebra. -/\n  adjoint : Representation ℝ G₀ 𝔤\n  /-- At the base point the adjoint action of a jet is the adjoint action of its value. -/\n  evalLie_adjointJ : ∀ (U : GJ) (x : 𝔤J), evalLie (adjointJ U x) = adjoint (eval U) (evalLie x)\n  /-- The Maurer–Cartan form `i (∂_μ U) U⁻¹` of a gauge jet. -/\n  maurerCartan : GJ → (Fin 1 ⊕ Fin 3) → 𝔤J\n  /-- A constant gauge transformation has vanishing Maurer–Cartan form: it has no\n    spacetime dependence to differentiate. -/\n  maurerCartan_ofConstant : ∀ (g : G₀) (μ : Fin 1 ⊕ Fin 3), maurerCartan (ofConstant g) μ = 0\n  /-- The Maurer–Cartan form is a cocycle for the adjoint action. -/\n  maurerCartan_cocycle : ∀ (U V : GJ) (μ : Fin 1 ⊕ Fin 3),\n    maurerCartan (U * V) μ = maurerCartan U μ + adjointJ U (maurerCartan V μ)\n  /-- The Maurer–Cartan form is flat. -/\n  maurerCartan_structure : ∀ (U : GJ) (μ ν : Fin 1 ⊕ Fin 3),\n    deriv μ (maurerCartan U ν) - deriv ν (maurerCartan U μ)\n      + ⁅maurerCartan U μ, maurerCartan U ν⁆ = 0\n  /-- The Leibniz rule for the adjoint action. -/\n  deriv_adjointJ : ∀ (U : GJ) (μ : Fin 1 ⊕ Fin 3) (x : 𝔤J),\n    deriv μ (adjointJ U x) = adjointJ U (deriv μ x) - ⁅maurerCartan U μ, adjointJ U x⁆",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.eval_surjective",
-     "kind": "lemma",
-     "line": 165,
-     "doc": "Every global gauge transformation is the value of a jet, namely its constant jet.",
-     "statement": "lemma eval_surjective : Function.Surjective jets.eval",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.ofConstant_injective",
-     "kind": "lemma",
-     "line": 168,
-     "doc": "",
-     "statement": "lemma ofConstant_injective : Function.Injective jets.ofConstant",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.evalLie_surjective",
-     "kind": "lemma",
-     "line": 171,
-     "doc": "",
-     "statement": "lemma evalLie_surjective : Function.Surjective jets.evalLie",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.ofConstantLie_injective",
-     "kind": "lemma",
-     "line": 174,
-     "doc": "",
-     "statement": "lemma ofConstantLie_injective : Function.Injective jets.ofConstantLie",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.adjoint_bracket",
-     "kind": "lemma",
-     "line": 177,
-     "doc": "",
-     "statement": "lemma adjoint_bracket (g : G₀) (a b : 𝔤) :\n    jets.adjoint g ⁅a, b⁆ = ⁅jets.adjoint g a, jets.adjoint g b⁆",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.deriv_adjointJ_ofConstant",
-     "kind": "lemma",
-     "line": 185,
-     "doc": "",
-     "statement": "lemma deriv_adjointJ_ofConstant (g : G₀) (μ : Fin 1 ⊕ Fin 3) (x : 𝔤J) :\n    jets.deriv μ (jets.adjointJ (jets.ofConstant g) x) =\n      jets.adjointJ (jets.ofConstant g) (jets.deriv μ x)",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.instRightCommutativeCompDeriv",
-     "kind": "instance",
-     "line": 203,
-     "doc": "Post-composition with `deriv` is right-commutative.",
-     "statement": "instance instRightCommutativeCompDeriv : RightCommutative\n    (fun (D : 𝔤J →ₗ[ℝ] 𝔤J) (μ : Fin 1 ⊕ Fin 3) => D.comp (jets.deriv μ))",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.iteratedDeriv",
+     "name": "GlobalGaugeGroup.U1",
      "kind": "def",
-     "line": 216,
-     "doc": "The iterated formal derivative on the jet Lie algebra.",
-     "statement": "noncomputable def iteratedDeriv (μs : Multiset (Fin 1 ⊕ Fin 3)) : 𝔤J →ₗ[ℝ] 𝔤J",
+     "line": 49,
+     "doc": "The global gauge group `U(1)`, the unitary `1 × 1` complex matrices.",
+     "statement": "def U1 : GlobalGaugeGroup (Fin 1)",
      "sorry": false
     },
     {
-     "name": "LocalGaugeData.iteratedDeriv_zero",
+     "name": "GlobalGaugeGroup.mem_U1_iff_mem_unitaryGroup",
      "kind": "lemma",
-     "line": 226,
-     "doc": "",
-     "statement": "lemma iteratedDeriv_zero : jets.iteratedDeriv (0 : Multiset (Fin 1 ⊕ Fin 3)) = LinearMap.id",
+     "line": 53,
+     "doc": "An invertible `1 × 1` complex matrix lies in `U(1)` exactly when it is unitary.",
+     "statement": "lemma mem_U1_iff_mem_unitaryGroup {g : GeneralLinearGroup (Fin 1) ℂ} :\n    g ∈ U1.toSubgroup ↔ (g : Matrix (Fin 1) (Fin 1) ℂ) ∈ unitaryGroup (Fin 1) ℂ",
      "sorry": false
     },
     {
-     "name": "LocalGaugeData.iteratedDeriv_cons",
-     "kind": "lemma",
-     "line": 229,
-     "doc": "",
-     "statement": "lemma iteratedDeriv_cons (μ : Fin 1 ⊕ Fin 3) (μs : Multiset (Fin 1 ⊕ Fin 3)) :\n    jets.iteratedDeriv (μ ::ₘ μs) = (jets.deriv μ).comp (jets.iteratedDeriv μs)",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.iteratedDeriv_add",
-     "kind": "lemma",
-     "line": 244,
-     "doc": "The iterated derivative is additive in the multiset.",
-     "statement": "lemma iteratedDeriv_add (s t : Multiset (Fin 1 ⊕ Fin 3)) :\n    jets.iteratedDeriv (s + t) = (jets.iteratedDeriv s).comp (jets.iteratedDeriv t)",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.iteratedDeriv_singleton",
-     "kind": "lemma",
-     "line": 253,
-     "doc": "",
-     "statement": "lemma iteratedDeriv_singleton (μ : Fin 1 ⊕ Fin 3) :\n    jets.iteratedDeriv ({μ} : Multiset (Fin 1 ⊕ Fin 3)) = jets.deriv μ",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.iteratedDeriv_cons_eq_comp_deriv",
-     "kind": "lemma",
-     "line": 258,
-     "doc": "",
-     "statement": "lemma iteratedDeriv_cons_eq_comp_deriv (μ : Fin 1 ⊕ Fin 3) (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    jets.iteratedDeriv (μ ::ₘ s) = (jets.iteratedDeriv s).comp (jets.deriv μ)",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.iteratedDeriv_bracket",
-     "kind": "lemma",
-     "line": 265,
-     "doc": "The iterated Leibniz rule for the bracket.",
-     "statement": "lemma iteratedDeriv_bracket (s : Multiset (Fin 1 ⊕ Fin 3)) (a b : 𝔤J) :\n    jets.iteratedDeriv s ⁅a, b⁆ =\n      (s.antidiagonal.map fun p =>\n        ⁅jets.iteratedDeriv p.1 a, jets.iteratedDeriv p.2 b⁆).sum",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.iteratedDeriv_ofConstantLie_of_ne_zero",
-     "kind": "lemma",
-     "line": 287,
-     "doc": "",
-     "statement": "lemma iteratedDeriv_ofConstantLie_of_ne_zero {p : Multiset (Fin 1 ⊕ Fin 3)} (hp : p ≠ 0)\n    (a : 𝔤) : jets.iteratedDeriv p (jets.ofConstantLie a) = 0",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.iteratedDeriv_adjointJ_ofConstant",
-     "kind": "lemma",
-     "line": 297,
-     "doc": "",
-     "statement": "lemma iteratedDeriv_adjointJ_ofConstant (g : G₀) (s : Multiset (Fin 1 ⊕ Fin 3)) (x : 𝔤J) :\n    jets.iteratedDeriv s (jets.adjointJ (jets.ofConstant g) x) =\n      jets.adjointJ (jets.ofConstant g) (jets.iteratedDeriv s x)",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.evalLie_iteratedDeriv_mulCoord",
-     "kind": "lemma",
-     "line": 304,
-     "doc": "",
-     "statement": "lemma evalLie_iteratedDeriv_mulCoord (μ : Fin 1 ⊕ Fin 3) (s : Multiset (Fin 1 ⊕ Fin 3)) (a : 𝔤J) :\n    jets.evalLie (jets.iteratedDeriv s (jets.mulCoord μ a)) =\n      s.count μ • jets.evalLie (jets.iteratedDeriv (s.erase μ) a)",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.Hom",
-     "kind": "structure",
-     "line": 329,
-     "doc": "A morphism of local gauge data.\n\n`Hom` is the standard name for a morphism in Lean.",
-     "statement": "structure Hom (jets : LocalGaugeData G₀ 𝔤 GJ 𝔤J) (jets' : LocalGaugeData G₀' 𝔤' GJ' 𝔤J') where\n  /-- The map of gauge groups. -/\n  group : G₀ →* G₀'\n  /-- The map of jet groups. -/\n  groupJ : GJ →* GJ'\n  eval_groupJ : ∀ U, jets'.eval (groupJ U) = group (jets.eval U)\n  groupJ_ofConstant : ∀ g, groupJ (jets.ofConstant g) = jets'.ofConstant (group g)\n  /-- The map of Lie algebras. -/\n  lie : 𝔤 →ₗ⁅ℝ⁆ 𝔤'\n  /-- The map of Lie algebras of jets. -/\n  lieJ : 𝔤J →ₗ⁅ℝ⁆ 𝔤J'\n  lieJ_ofConstantLie : ∀ c, lieJ (jets.ofConstantLie c) = jets'.ofConstantLie (lie c)\n  evalLie_lieJ : ∀ a, jets'.evalLie (lieJ a) = lie (jets.evalLie a)\n  lieJ_deriv : ∀ μ a, lieJ (jets.deriv μ a) = jets'.deriv μ (lieJ a)\n  lieJ_mulCoord : ∀ μ a, lieJ (jets.mulCoord μ a) = jets'.mulCoord μ (lieJ a)\n  lieJ_adjointJ : ∀ U a, lieJ (jets.adjointJ U a) = jets'.adjointJ (groupJ U) (lieJ a)\n  lieJ_maurerCartan : ∀ U μ, lieJ (jets.maurerCartan U μ) = jets'.maurerCartan (groupJ U) μ",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.Hom.lie_adjoint",
-     "kind": "lemma",
-     "line": 361,
-     "doc": "A morphism intertwines the adjoint actions of the gauge groups.",
-     "statement": "lemma lie_adjoint (g : G₀) (x : 𝔤) :\n    f.lie (jets.adjoint g x) = jets'.adjoint (f.group g) (f.lie x)",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.Hom.lieJ_iteratedDeriv",
-     "kind": "lemma",
-     "line": 375,
-     "doc": "A morphism commutes with iterated derivatives.",
-     "statement": "lemma lieJ_iteratedDeriv (s : Multiset (Fin 1 ⊕ Fin 3)) (a : 𝔤J) :\n    f.lieJ (jets.iteratedDeriv s a) = jets'.iteratedDeriv s (f.lieJ a)",
-     "sorry": false
-    },
-    {
-     "name": "LocalGaugeData.Hom.id",
+     "name": "GlobalGaugeGroup.U1.groupEquiv",
      "kind": "def",
-     "line": 390,
-     "doc": "The identity morphism of local gauge data.",
-     "statement": "protected def id (jets : LocalGaugeData G₀ 𝔤 GJ 𝔤J) : Hom jets jets",
+     "line": 65,
+     "doc": "The phases are the elements of the global gauge group `U(1)`, as scalar `1 × 1`\nmatrices.",
+     "statement": "noncomputable def U1.groupEquiv : unitary ℂ ≃* U1.toSubgroup",
      "sorry": false
     },
     {
-     "name": "LocalGaugeData.Hom.comp",
-     "kind": "def",
-     "line": 415,
-     "doc": "The composite `g ∘ f` of morphisms of local gauge data.",
-     "statement": "def comp (g : Hom jets' jets'') : Hom jets jets''",
+     "name": "GlobalGaugeGroup.U1.groupEquiv_val",
+     "kind": "lemma",
+     "line": 82,
+     "doc": "",
+     "statement": "lemma U1.groupEquiv_val (u : unitary ℂ) :\n    (((U1.groupEquiv u : U1.toSubgroup) : GeneralLinearGroup (Fin 1) ℂ) :\n      Matrix (Fin 1) (Fin 1) ℂ) = scalar (Fin 1) (u : ℂ)",
      "sorry": false
     }
    ],
    "private": 0,
    "aliases": 0,
-   "informal": 3
+   "informal": 0
   },
   {
    "file": "Physlib/ClassicalFieldTheory/Local/Variation.lean",

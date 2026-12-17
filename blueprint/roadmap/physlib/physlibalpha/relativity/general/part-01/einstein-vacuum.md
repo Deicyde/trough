@@ -8,7 +8,7 @@ proof: formalized
 
 # Vacuum and Einstein-space equations
 
-The module `PhyslibAlpha.Relativity.General.Einstein.Vacuum`, [PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean): 3 declarations, 3 with a docstring.
+The module `PhyslibAlpha.Relativity.General.Einstein.Vacuum`, [PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean): 3 declarations, 3 with a docstring.
 
 > The four-dimensional consequences of the trace of the Einstein tensor.
 
@@ -44,7 +44,7 @@ The module `PhyslibAlpha.Relativity.General.Einstein.Vacuum`, [PhyslibAlpha/Rela
 > turns the trace identity of `Einstein/Trace.lean` into the vacuum and Einstein-space
 > equivalences.
 
-**`GeneralRelativity.CoordinateMetric.ricciScalar_eq_zero_of_einsteinComp_eq_zero`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean#L67).
+**`GeneralRelativity.CoordinateMetric.ricciScalar_eq_zero_of_einsteinComp_eq_zero`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean#L67).
 
 > In four dimensions, `G = 0` forces the scalar curvature to vanish.
 
@@ -54,7 +54,7 @@ lemma ricciScalar_eq_zero_of_einsteinComp_eq_zero (C : CoordinateMetric 3) {x : 
     C.ricciScalar x = 0
 ```
 
-**`GeneralRelativity.CoordinateMetric.einsteinComp_eq_zero_iff_ricciComp_eq_zero`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean#L79).
+**`GeneralRelativity.CoordinateMetric.einsteinComp_eq_zero_iff_ricciComp_eq_zero`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean#L79).
 
 > In four dimensions the vacuum Einstein equation `G = 0` is equivalent to Ricci flatness.
 
@@ -64,7 +64,7 @@ lemma einsteinComp_eq_zero_iff_ricciComp_eq_zero (C : CoordinateMetric 3) {x : S
     (∀ σ ν, C.einsteinComp x σ ν = 0) ↔ (∀ σ ν, C.ricciComp x σ ν = 0)
 ```
 
-**`GeneralRelativity.CoordinateMetric.einsteinComp_add_lambda_gComp_eq_zero_iff`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean#L95).
+**`GeneralRelativity.CoordinateMetric.einsteinComp_add_lambda_gComp_eq_zero_iff`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean#L95).
 
 > In four dimensions, the Einstein equation with cosmological constant `G + Λ g = 0` is
 > equivalent to the Einstein-space condition `Ric = Λ g` (with scalar curvature `R = 4 Λ`).
@@ -86,4 +86,4 @@ lemma einsteinComp_add_lambda_gComp_eq_zero_iff (C : CoordinateMetric 3) {x : Sp
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean)
+- [PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean)

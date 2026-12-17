@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/FluidDynamics/Basic.lean",

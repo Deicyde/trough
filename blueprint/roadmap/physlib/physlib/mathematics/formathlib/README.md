@@ -1,6 +1,6 @@
 # ForMathlib
 
-The folder [Physlib/Mathematics/ForMathlib/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib): 41 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/Mathematics/ForMathlib/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib): 46 modules, an article each, in path order with Basic.lean first in its folder.
 
 ## [Analyticity and dense… to A determinant bound for…](part-01/README.md)
 
@@ -25,29 +25,34 @@ The folder [Physlib/Mathematics/ForMathlib/](https://github.com/leanprover-commu
 - [Pairings with dual bases](part-01/perfectpairing.md)
 - [A determinant bound for positive semidefinite matrices](part-01/possemidef.md)
 
-## [Constructions on representations to Strict bounds on the square of…](part-02/README.md)
+## [Constructions on representations to Basic integration results](part-02/README.md)
 
 - [Constructions on representations](part-02/representation.md)
 - [Schur triangulation](part-02/schurtriangulation.md)
 - [Positive-definite sesquilinear forms](part-02/sesquilinearform.md)
 - [Real simple approximations](part-02/simplefunc.md)
+- [The special orthogonal group is path connected](part-02/specialorthogonal.md)
 - [TestFunction](part-02/testfunction.md)
+- [Complete positivity and commutative C⋆-algebras](part-02/cstaralgebra-commutativecompletelypositive.md)
 - [Lie's Trace Formula](part-02/datastructures-matrix-lietrace.md)
 - [Fin involutions](part-02/fin-involutions.md)
+- [Regularity of sphere-valued maps](part-02/geometry-manifold-sphere.md)
 - [Parseval's identity](part-02/hilbertspace-parseval.md)
 - [Polar decomposition](part-02/hilbertspace-polardecomposition.md)
 - [Trace-class operators (Physlib)](part-02/hilbertspace-traceclass-basic.md)
 - [The absolute value of a trace-class operator](part-02/hilbertspace-traceclass-absolutevalue.md)
+- [Completeness of the trace class](part-02/hilbertspace-traceclass-complete.md)
 - [The functional of a trace-class operator](part-02/hilbertspace-traceclass-functional.md)
 - [The ideal of trace-class operators](part-02/hilbertspace-traceclass-ideal.md)
+- [The trace norm](part-02/hilbertspace-traceclass-norm.md)
 - [The trace of a trace-class operator](part-02/hilbertspace-traceclass-trace.md)
 - [Basic integration results](part-02/integration-basic.md)
-- [List lemmas (InsertIdx)](part-02/list-insertidx.md)
-- [List lemmas (InsertionSort)](part-02/list-insertionsort.md)
-- [One-parameter subgroups of real Banach algebras](part-02/oneparametersubgroups-basic.md)
-- [Unitary one-parameter groups](part-02/oneparametersubgroups-unitary.md)
-- [Strict bounds on the square of the sine](part-02/trigonometry-sinsq.md)
 
-## [Properties of Tanh](part-03/README.md)
+## [List lemmas (InsertIdx) to Properties of Tanh](part-03/README.md)
 
+- [List lemmas (InsertIdx)](part-03/list-insertidx.md)
+- [List lemmas (InsertionSort)](part-03/list-insertionsort.md)
+- [One-parameter subgroups of real Banach algebras](part-03/oneparametersubgroups-basic.md)
+- [Unitary one-parameter groups](part-03/oneparametersubgroups-unitary.md)
+- [Strict bounds on the square of the sine](part-03/trigonometry-sinsq.md)
 - [Properties of Tanh](part-03/trigonometry-tanh.md)

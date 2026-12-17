@@ -1,6 +1,6 @@
 # CStarAlgebra
 
-The folder [PhyslibAlpha/ProbabilisticTheory/CStarAlgebra/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/CStarAlgebra): 16 modules, an article each, in path order.
+The folder [PhyslibAlpha/ProbabilisticTheory/CStarAlgebra/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ProbabilisticTheory/CStarAlgebra): 16 modules, an article each, in path order.
 
 - [⋆-automorphisms and reversible dynamics](automorphism.md)
 - [Commutative C⋆-algebras are classical](commutative.md)
@@ -17,7 +17,7 @@ The folder [PhyslibAlpha/ProbabilisticTheory/CStarAlgebra/](https://github.com/l
 - [The distribution of an observable](spectralmeasure.md)
 - [Uncertainty relations (PhyslibAlpha)](uncertainty.md)
 
-Modules in [Stinespring/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/CStarAlgebra/Stinespring):
+Modules in [Stinespring/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ProbabilisticTheory/CStarAlgebra/Stinespring):
 
 - [Stinespring's dilation theorem](stinespring-dilation.md)
 - [Completely positive maps as positive kernels](stinespring-kernel.md)

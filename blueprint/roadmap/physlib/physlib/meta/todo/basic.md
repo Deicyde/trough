@@ -8,9 +8,9 @@ proof: formalized
 
 # Basic underlying structure for TODOs.
 
-The module `Physlib.Meta.TODO.Basic`, [Physlib/Meta/TODO/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/TODO/Basic.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.Meta.TODO.Basic`, [Physlib/Meta/TODO/Basic.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Meta/TODO/Basic.lean): 2 declarations, 2 with a docstring.
 
-**`Physlib.todoInfo`**, a structure, [line 22](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/TODO/Basic.lean#L22).
+**`Physlib.todoInfo`**, a structure, [line 22](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Meta/TODO/Basic.lean#L22).
 
 > The information from a `TODO ...` command.
 
@@ -26,7 +26,7 @@ structure todoInfo where
   tag : String
 ```
 
-**`Physlib.elabTODO`**, a def, [line 45](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/TODO/Basic.lean#L45).
+**`Physlib.elabTODO`**, a def, [line 45](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Meta/TODO/Basic.lean#L45).
 
 > Elaborator for the `TODO ...` command
 
@@ -40,4 +40,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Meta/TODO/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/TODO/Basic.lean)
+- [Physlib/Meta/TODO/Basic.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Meta/TODO/Basic.lean)

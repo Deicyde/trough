@@ -1,7 +1,7 @@
 {
  "repo": "leanprover-community/physlib",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
- "date": "2026-12-10T09:59:50Z",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
+ "date": "2026-12-17T10:39:42Z",
  "toolchain": "v4.36.0",
  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
  "mathlib_version": "v4.36.0",
@@ -79,6 +79,7 @@
    "lorentzAlgebra.exp_isOrthochronous",
    "lorentzAlgebra.exp_mem_restricted_lorentzGroup",
    "LorentzGroup.exists_boost_mul_rotation",
+   "LorentzGroup.mem_connectedComponent_iff",
    "LorentzGroup.restricted_monoidHom_unitaryGroup_eq_one",
    "CanonicalEnsemble.thermodynamicEntropy_eq_shannonEntropy",
    "CanonicalEnsemble.fluctuation_dissipation_theorem_finite",
@@ -527,20 +528,20 @@
   ]
  },
  "counts": {
-  "declarations_Physlib": 11633,
-  "declarations_PhyslibAlpha": 14474,
+  "declarations_Physlib": 11884,
+  "declarations_PhyslibAlpha": 15246,
   "declarations_QuantumInfo": 2117,
-  "documented_Physlib": 6118,
-  "documented_PhyslibAlpha": 10961,
+  "documented_Physlib": 6345,
+  "documented_PhyslibAlpha": 11649,
   "documented_QuantumInfo": 903,
-  "files_Physlib": 767,
-  "files_PhyslibAlpha": 896,
+  "files_Physlib": 789,
+  "files_PhyslibAlpha": 957,
   "files_QuantumInfo": 81,
-  "instances_Physlib": 504,
-  "instances_PhyslibAlpha": 281,
+  "instances_Physlib": 514,
+  "instances_PhyslibAlpha": 291,
   "instances_QuantumInfo": 94,
-  "private_Physlib": 129,
-  "private_PhyslibAlpha": 237,
+  "private_Physlib": 141,
+  "private_PhyslibAlpha": 291,
   "private_QuantumInfo": 354
  }
 }

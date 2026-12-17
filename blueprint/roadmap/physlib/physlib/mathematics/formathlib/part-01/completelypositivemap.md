@@ -8,7 +8,7 @@ proof: formalized
 
 # Complete positivity of linear maps
 
-The module `Physlib.Mathematics.ForMathlib.CompletelyPositiveMap`, [Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean): 3 declarations, 3 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.CompletelyPositiveMap`, [Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean): 3 declarations, 3 with a docstring.
 
 > The complete positivity test for a linear map between C⋆-algebras.
 
@@ -27,7 +27,7 @@ The module `Physlib.Mathematics.ForMathlib.CompletelyPositiveMap`, [Physlib/Math
 
 ## A. Complete positivity
 
-**`LinearMap.IsCompletelyPositive`**, a def, [line 45](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean#L45).
+**`LinearMap.IsCompletelyPositive`**, a def, [line 45](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean#L45).
 
 > A linear map is completely positive if its entrywise action preserves positive matrices.
 
@@ -35,7 +35,7 @@ The module `Physlib.Mathematics.ForMathlib.CompletelyPositiveMap`, [Physlib/Math
 def LinearMap.IsCompletelyPositive (f : A →ₗ[ℂ] B) : Prop
 ```
 
-**`LinearMap.IsCompletelyPositive.toCompletelyPositiveMap`**, a def, [line 49](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean#L49).
+**`LinearMap.IsCompletelyPositive.toCompletelyPositiveMap`**, a def, [line 49](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean#L49).
 
 > Bundle a completely positive linear map as a Mathlib completely positive map.
 
@@ -44,7 +44,7 @@ def LinearMap.IsCompletelyPositive.toCompletelyPositiveMap {f : A →ₗ[ℂ] B}
     (hf : f.IsCompletelyPositive) : A →CP B
 ```
 
-**`LinearMap.IsCompletelyPositive.comp`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean#L54).
+**`LinearMap.IsCompletelyPositive.comp`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean#L54).
 
 > The composite of two completely positive maps is completely positive.
 
@@ -59,4 +59,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean)
+- [Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean)

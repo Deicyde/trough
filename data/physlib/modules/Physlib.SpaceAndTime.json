@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/SpaceAndTime/GalileanGroup/Basic.lean",
@@ -456,15 +456,15 @@
    "copyright": "2026 Raunak Chhatwal",
    "sections": [
     {
-     "line": 44,
+     "line": 45,
      "text": "## A. Reference frames\n\nA reference frame can be pictured as a coordinate grid carried through time. It is part of how\nmotion is described, not an additional physical object moving with the particles."
     },
     {
-     "line": 82,
+     "line": 83,
      "text": "## B. Inertial reference frames\n\nIn Newtonian mechanics, an inertial coordinate grid does not rotate or change scale, and its origin\nmoves in a straight line at constant velocity. These conditions restrict the frame, not the\nparticles described in that frame."
     },
     {
-     "line": 136,
+     "line": 137,
      "text": "## C. Vectors in a reference frame\n\n`frame.Vector` is the common coordinate carrier for vector quantities expressed relative to\n`frame`. It intentionally records the coordinate frame but not the physical dimension, so relative\nposition, velocity, acceleration, force, momentum, and similar quantities can use the same\ncomponentwise calculations. Their different physical roles, units, and transformation laws must be\nsupplied by the surrounding definitions. When a vector represents a displacement, `dispEquiv`\nconverts its coordinates into the corresponding geometric displacement at a given time."
     }
    ],
@@ -472,7 +472,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame",
      "kind": "structure",
-     "line": 52,
+     "line": 53,
      "doc": "A time origin and a time-indexed spatial origin and basis in `d`-dimensional space.",
      "statement": "structure ReferenceFrame (d : ℕ) where\n  /-- The instant assigned time coordinate zero. -/\n  timeOrigin : Time\n  /-- The point assigned coordinate zero at each time. -/\n  origin : Time → Space d\n  /-- The spatial origin is smooth. -/\n  origin_smooth : ContMDiff 𝓘(ℝ) (𝓡 d) ∞ origin\n  /-- The basis used to turn displacement vectors into coordinate components at each time. -/\n  basis : Time → Module.Basis (Fin d) ℝ (EuclideanSpace ℝ (Fin d))\n  /-- Each basis vector is smooth. -/\n  basis_smooth : ∀ i, ContMDiff 𝓘(ℝ) (𝓡 d) ∞ (basis · i)\n  /-- The pairwise inner products of the basis vectors are constant in time. -/\n  gram_matrix_constant : (Matrix.gram ℝ <| basis ·).IsConst",
      "sorry": false
@@ -480,7 +480,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.timeEquiv",
      "kind": "def",
-     "line": 71,
+     "line": 72,
      "doc": "Convert a frame's real-valued time coordinate into an instant in affine time.",
      "statement": "def timeEquiv : ℝ ≃ᵃ[ℝ] Time",
      "sorry": false
@@ -488,7 +488,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Orthonormal",
      "kind": "def",
-     "line": 75,
+     "line": 76,
      "doc": "Whether the frame's coordinate basis is orthonormal at every time.",
      "statement": "def Orthonormal : Prop",
      "sorry": false
@@ -496,7 +496,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.velocity",
      "kind": "def",
-     "line": 79,
+     "line": 80,
      "doc": "The geometric velocity of the frame's origin at time coordinate `t`.",
      "statement": "def velocity (t : ℝ) : EuclideanSpace ℝ (Fin d)",
      "sorry": false
@@ -504,7 +504,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.IsInertial",
      "kind": "structure",
-     "line": 91,
+     "line": 92,
      "doc": "Whether a reference frame is related to its initial grid by uniform translation alone.",
      "statement": "structure IsInertial (frame : ReferenceFrame d) : Prop where\n  /-- The spatial origin has constant velocity. -/\n  velocity_constant : frame.velocity.IsConst\n  /-- The coordinate axes neither rotate nor change scale with time. -/\n  basis_constant : frame.basis.IsConst",
      "sorry": false
@@ -512,7 +512,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.IsInertial.velocity",
      "kind": "def",
-     "line": 102,
+     "line": 103,
      "doc": "The time-independent velocity of an inertial frame's coordinate origin.",
      "statement": "def velocity : EuclideanSpace ℝ (Fin d)",
      "sorry": false
@@ -520,7 +520,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.IsInertial.origin_vsub_eq",
      "kind": "lemma",
-     "line": 106,
+     "line": 107,
      "doc": "The origin of an inertial frame moves by elapsed time times its constant velocity.",
      "statement": "lemma origin_vsub_eq (t₁ t₂ : Time) :\n    frame.origin t₂ -ᵥ frame.origin t₁ = (t₂ -ᵥ t₁) • h.velocity",
      "sorry": false
@@ -528,7 +528,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.IsInertial.of_relative_motion",
      "kind": "lemma",
-     "line": 118,
+     "line": 119,
      "doc": "A frame with fixed axes moving uniformly relative to an inertial frame is inertial,\nwith velocity given by addition of the ambient velocities.",
      "statement": "lemma of_relative_motion {other : ReferenceFrame d} {u : EuclideanSpace ℝ (Fin d)}\n    (hrel : ∀ t₁ t₂, (other.origin t₂ -ᵥ frame.origin t₂) -\n      (other.origin t₁ -ᵥ frame.origin t₁) = (t₂ -ᵥ t₁) • u)\n    (hbasis : ∀ t₁ t₂, other.basis t₁ = other.basis t₂) :\n    ∃ h' : other.IsInertial, h'.velocity = h.velocity + u",
      "sorry": false
@@ -536,7 +536,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Vector",
      "kind": "structure",
-     "line": 148,
+     "line": 149,
      "doc": "The `d` real components used to express a vector quantity relative to `frame`.",
      "statement": "structure Vector (frame : ReferenceFrame d) where\n  /-- One scalar coefficient for each axis of the frame. -/\n  components : Fin d → ℝ",
      "sorry": false
@@ -544,7 +544,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Vector.componentEquiv",
      "kind": "def",
-     "line": 157,
+     "line": 158,
      "doc": "Equivalence between frame vectors and coordinate components",
      "statement": "def componentEquiv : frame.Vector ≃ (Fin d → ℝ)",
      "sorry": false
@@ -552,7 +552,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 160,
+     "line": 161,
      "doc": "",
      "statement": "instance : AddCommGroup frame.Vector",
      "sorry": false
@@ -560,7 +560,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 162,
+     "line": 163,
      "doc": "",
      "statement": "instance : Module ℝ frame.Vector",
      "sorry": false
@@ -568,15 +568,15 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 166,
+     "line": 167,
      "doc": "Scalar multiplication by a positive real.",
-     "statement": "instance : SMul {x : ℝ // 0 < x} frame.Vector",
+     "statement": "instance : SMul ℝ+ frame.Vector",
      "sorry": false
     },
     {
      "name": "ClassicalMechanics.ReferenceFrame.Vector.componentLinearEquiv",
      "kind": "def",
-     "line": 170,
+     "line": 171,
      "doc": "Linear equivalence between frame vectors and coordinate components.",
      "statement": "def componentLinearEquiv : frame.Vector ≃ₗ[ℝ] (Fin d → ℝ)",
      "sorry": false
@@ -584,7 +584,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 173,
+     "line": 174,
      "doc": "",
      "statement": "instance : FiniteDimensional ℝ frame.Vector",
      "sorry": false
@@ -592,7 +592,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Vector.dispEquiv",
      "kind": "def",
-     "line": 178,
+     "line": 179,
      "doc": "Equivalence between frame vectors and geometric displacements in space,\ndefined by the frame's basis at time coordinate `t`.",
      "statement": "def dispEquiv (t : ℝ) : frame.Vector ≃ₗ[ℝ] EuclideanSpace ℝ (Fin d)",
      "sorry": false
@@ -600,7 +600,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Vector.inducedInnerProduct",
      "kind": "def",
-     "line": 182,
+     "line": 183,
      "doc": "The geometric inner product pulled back to frame vectors at time coordinate `t`.",
      "statement": "def inducedInnerProduct (t : ℝ) : InnerProductSpace.Core ℝ frame.Vector",
      "sorry": false
@@ -608,7 +608,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Vector.inner_product_conserved",
      "kind": "lemma",
-     "line": 191,
+     "line": 192,
      "doc": "The frame's constant Gram matrix makes the induced inner product independent of time.",
      "statement": "lemma inner_product_conserved : inducedInnerProduct (frame := frame) |>.IsConst",
      "sorry": false
@@ -616,7 +616,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 197,
+     "line": 198,
      "doc": "",
      "statement": "instance : NormedAddCommGroup frame.Vector",
      "sorry": false
@@ -624,7 +624,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 200,
+     "line": 201,
      "doc": "",
      "statement": "instance : InnerProductSpace ℝ frame.Vector",
      "sorry": false
@@ -632,7 +632,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Vector.dispIsometry",
      "kind": "def",
-     "line": 204,
+     "line": 205,
      "doc": "The linear isometry from frame vectors to geometric displacements at time `t`.",
      "statement": "def dispIsometry (t : ℝ) : frame.Vector ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin d)",
      "sorry": false
@@ -640,7 +640,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Vector.inner_euclidean_if_orthonormal",
      "kind": "lemma",
-     "line": 208,
+     "line": 209,
      "doc": "In an orthonormal frame, the inner product is the sum of component products.",
      "statement": "lemma inner_euclidean_if_orthonormal : frame.Orthonormal →\n    ∀ v w : frame.Vector, ⟪v, w⟫ = ∑ i, v.components i * w.components i",
      "sorry": false
@@ -648,7 +648,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Vector.norm_euclidean_if_orthonormal",
      "kind": "lemma",
-     "line": 218,
+     "line": 219,
      "doc": "In an orthonormal frame, the squared norm is the sum of squared components.",
      "statement": "lemma norm_euclidean_if_orthonormal : frame.Orthonormal →\n    ∀ v : frame.Vector, ‖v‖^2 = ∑ i, (v.components i)^2",
      "sorry": false
@@ -1220,95 +1220,103 @@
    "file": "Physlib/SpaceAndTime/Space/Derivatives/Basic.lean",
    "module": "Physlib.SpaceAndTime.Space.Derivatives.Basic",
    "title": "Derivatives on Space",
-   "doc": "## i. Overview\n\nIn this module we define derivatives of functions and distributions on space `Space d`,\nin the standard directions.\n\n## ii. Key results\n\n- `deriv` : The derivative of a function on space in a given direction.\n- `distDeriv` : The derivative of a distribution on space in a given direction.\n- `schwartzMap_fderivCLM_comm` : Mixed coordinate derivatives of a real-valued Schwartz map\n  on `Space d` commute as Schwartz maps.\n\n## iii. Table of contents\n\n- A. Derivatives of functions on `Space d`\n  - A.1. Basic equalities\n  - A.2. Derivative of the constant function\n  - A.3. Derivative distributes over addition\n  - A.4. Derivative distributes over scalar multiplication\n  - A.5. Two spatial derivatives commute\n  - A.6. Derivative of a component\n  - A.7. Derivative of a component squared\n  - A.8. Derivivatives of components\n  - A.9. Derivative of a norm squared\n    - A.9.1. Differentiability of the norm squared function\n    - A.9.2. Derivative of the norm squared function\n  - A.10. Derivative of the inner product\n    - A.10.1. Differentiability of the inner product function\n    - A.10.2. Derivative of the inner product function\n    - A.10.3. Derivative of the inner product on one side\n  - A.11. Differentiability of derivatives\n- B. Derivatives of distributions on `Space d`\n  - B.1. The definition\n  - B.2. Basic equality\n  - B.3. Commutation of derivatives\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nIn this module we define derivatives of functions and distributions on space `Space d`,\nin the standard directions.\n\n## ii. Key results\n\n- `deriv` : The derivative of a function on space in a given direction.\n- `distDeriv` : The derivative of a distribution on space in a given direction.\n- `schwartzMap_fderivCLM_comm` : Mixed coordinate derivatives of a real-valued Schwartz map\n  on `Space d` commute as Schwartz maps.\n\n## iii. Table of contents\n\n- A. Derivatives of functions on `Space d`\n  - A.1. Basic equalities\n  - A.2. Derivative of the constant function\n  - A.3. Derivative distributes over addition\n  - A.4. Derivative distributes over scalar multiplication\n  - A.5. Two spatial derivatives commute\n  - A.6. Derivative of a component\n  - A.7. Derivative of a component squared\n  - A.8. Derivivatives of components\n  - A.9. Derivative of a norm squared\n    - A.9.1. Differentiability of the norm squared function\n    - A.9.2. Derivative of the norm squared function\n  - A.10. Derivative of the inner product\n    - A.10.1. Differentiability of the inner product function\n    - A.10.2. Derivative of the inner product function\n    - A.10.3. Derivative of the inner product on one side\n  - A.11. Differentiability of derivatives\n  - A.12. Derivatives of complex-valued functions\n  - A.13. Temperate growth and Schwartz maps\n- B. Derivatives of distributions on `Space d`\n  - B.1. The definition\n  - B.2. Basic equality\n  - B.3. Commutation of derivatives\n\n## iv. References\n\n* None.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 64,
+     "line": 67,
      "text": "## A. Derivatives of functions on `Space d`"
     },
     {
-     "line": 78,
+     "line": 81,
      "text": "### A.1. Basic equalities"
     },
     {
-     "line": 146,
+     "line": 149,
      "text": "### A.2. Derivative of the constant function"
     },
     {
-     "line": 157,
+     "line": 160,
      "text": "### A.3. Derivative distributes over addition and subtraction"
     },
     {
-     "line": 186,
+     "line": 189,
      "text": "### A.4. Derivative distributes over scalar multiplication"
     },
     {
-     "line": 212,
+     "line": 215,
      "text": "### A.5. Two spatial derivatives commute"
     },
     {
-     "line": 229,
+     "line": 232,
      "text": "### A.6. Derivative of a component"
     },
     {
-     "line": 254,
+     "line": 257,
      "text": "### A.7. Derivative of a component squared"
     },
     {
-     "line": 265,
+     "line": 268,
      "text": "### A.8. Derivative of a product of functions of single coordinates"
     },
     {
-     "line": 295,
+     "line": 298,
      "text": "### A.8. Derivivatives of components"
     },
     {
-     "line": 317,
+     "line": 320,
      "text": "### A.9. Derivative of a norm squared"
     },
     {
-     "line": 323,
+     "line": 326,
      "text": "#### A.9.1. Differentiability of the norm squared function"
     },
     {
-     "line": 332,
+     "line": 335,
      "text": "#### A.9.2. Derivative of the norm squared function"
     },
     {
-     "line": 342,
+     "line": 345,
      "text": "### A.10. Derivative of the inner product"
     },
     {
-     "line": 350,
+     "line": 353,
      "text": "#### A.10.1. Differentiability of the inner product function"
     },
     {
-     "line": 394,
+     "line": 397,
      "text": "#### A.10.2. Derivative of the inner product function"
     },
     {
-     "line": 404,
+     "line": 407,
      "text": "#### A.10.3. Derivative of the inner product on one side"
     },
     {
-     "line": 419,
+     "line": 422,
      "text": "### A.11. Differentiability of derivatives"
     },
     {
-     "line": 440,
+     "line": 443,
+     "text": "### A.12. Derivatives of complex-valued functions"
+    },
+    {
+     "line": 464,
+     "text": "### A.13. Temperate growth and Schwartz maps"
+    },
+    {
+     "line": 477,
      "text": "## B. Derivatives of distributions on `Space d`"
     },
     {
-     "line": 448,
+     "line": 485,
      "text": "### B.1. The definition"
     },
     {
-     "line": 473,
+     "line": 510,
      "text": "### B.2. Basic equality"
     },
     {
-     "line": 484,
+     "line": 521,
      "text": "### B.3. Commutation of derivatives"
     }
    ],
@@ -1316,7 +1324,7 @@
     {
      "name": "Space.deriv",
      "kind": "def",
-     "line": 71,
+     "line": 74,
      "doc": "Given a function `f : Space d → M` the derivative of `f` in direction `μ`.",
      "statement": "noncomputable def deriv {M d} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    (μ : Fin d) (f : Space d → M) : Space d → M",
      "sorry": false
@@ -1324,7 +1332,7 @@
     {
      "name": "Space.deriv_eq",
      "kind": "lemma",
-     "line": 84,
+     "line": 87,
      "doc": "",
      "statement": "lemma deriv_eq [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    (μ : Fin d) (f : Space d → M) (x : Space d) :\n    deriv μ f x = fderiv ℝ f x (basis μ)",
      "sorry": false
@@ -1332,7 +1340,7 @@
     {
      "name": "Space.deriv_eq_fderiv_fun",
      "kind": "lemma",
-     "line": 88,
+     "line": 91,
      "doc": "",
      "statement": "lemma deriv_eq_fderiv_fun [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    (μ : Fin d) (f : Space d → M) :\n    deriv μ f = fun x => fderiv ℝ (fun x => f x) x (basis μ)",
      "sorry": false
@@ -1340,7 +1348,7 @@
     {
      "name": "Space.deriv_eq_fderiv_basis",
      "kind": "lemma",
-     "line": 92,
+     "line": 95,
      "doc": "",
      "statement": "lemma deriv_eq_fderiv_basis [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    (μ : Fin d) (f : Space d → M) (x : Space d) :\n    deriv μ f x = fderiv ℝ f x (basis μ)",
      "sorry": false
@@ -1348,7 +1356,7 @@
     {
      "name": "Space.fderiv_eq_sum_deriv",
      "kind": "lemma",
-     "line": 96,
+     "line": 99,
      "doc": "",
      "statement": "lemma fderiv_eq_sum_deriv {M d} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    (f : Space d → M) (x y : Space d) :\n    fderiv ℝ f x y = ∑ i : Fin d, y i • ∂[i] f x",
      "sorry": false
@@ -1356,7 +1364,7 @@
     {
      "name": "Space.deriv_eq_mfderiv",
      "kind": "lemma",
-     "line": 105,
+     "line": 108,
      "doc": "The spatial-derivative in terms of the derivative of functions between\nmanifolds.",
      "statement": "lemma deriv_eq_mfderiv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin d) (f : Space d → M) (x : Space d) :\n    deriv μ f x = mfderiv 𝓘(ℝ, Space d) 𝓘(ℝ, M) f x (basis μ)",
      "sorry": false
@@ -1364,7 +1372,7 @@
     {
      "name": "Space.mdifferentiable_manifoldStructure_iff_differentiable",
      "kind": "lemma",
-     "line": 112,
+     "line": 115,
      "doc": "",
      "statement": "lemma mdifferentiable_manifoldStructure_iff_differentiable {M d} [NormedAddCommGroup M]\n    [NormedSpace ℝ M] {f : Space d → M} {x : Space d} :\n    MDifferentiableAt (𝓡 d) 𝓘(ℝ, M) f x ↔ DifferentiableAt ℝ f x",
      "sorry": false
@@ -1372,7 +1380,7 @@
     {
      "name": "Space.deriv_eq_mfderiv_manifoldStructure",
      "kind": "lemma",
-     "line": 128,
+     "line": 131,
      "doc": "The spatial-derivative in terms of the derivative of functions between\nmanifolds with the manifold structure `Space.manifoldStructure d`.",
      "statement": "lemma deriv_eq_mfderiv_manifoldStructure {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin d) (f : Space d → M) (x : Space d) :\n    deriv μ f x = mfderiv (𝓡 d) 𝓘(ℝ, M) f x (EuclideanSpace.single μ 1)",
      "sorry": false
@@ -1380,7 +1388,7 @@
     {
      "name": "Space.deriv_const",
      "kind": "lemma",
-     "line": 153,
+     "line": 156,
      "doc": "",
      "statement": "lemma deriv_const [NormedAddCommGroup M] [NormedSpace ℝ M] (m : M) (μ : Fin d) :\n    deriv μ (fun _ => m) t = 0",
      "sorry": false
@@ -1388,7 +1396,7 @@
     {
      "name": "Space.deriv_add",
      "kind": "lemma",
-     "line": 165,
+     "line": 168,
      "doc": "Derivatives on space distribute over addition.",
      "statement": "lemma deriv_add [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (f1 f2 : Space d → M) (hf1 : Differentiable ℝ f1) (hf2 : Differentiable ℝ f2) :\n    ∂[u] (f1 + f2) = ∂[u] f1 + ∂[u] f2",
      "sorry": false
@@ -1396,7 +1404,7 @@
     {
      "name": "Space.deriv_coord_add",
      "kind": "lemma",
-     "line": 172,
+     "line": 175,
      "doc": "Derivatives on space distribute coordinate-wise over addition.",
      "statement": "lemma deriv_coord_add (f1 f2 : Space d → EuclideanSpace ℝ (Fin d))\n    (hf1 : Differentiable ℝ f1) (hf2 : Differentiable ℝ f2) :\n    (∂[u] (fun x => f1 x i + f2 x i)) =\n      (∂[u] (fun x => f1 x i)) + (∂[u] (fun x => f2 x i))",
      "sorry": false
@@ -1404,7 +1412,7 @@
     {
      "name": "Space.deriv_sub",
      "kind": "lemma",
-     "line": 180,
+     "line": 183,
      "doc": "Derivatives on space distribute over subtraction.",
      "statement": "lemma deriv_sub [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (f1 f2 : Space d → M) (hf1 : Differentiable ℝ f1) (hf2 : Differentiable ℝ f2) :\n    ∂[u] (f1 - f2) = ∂[u] f1 - ∂[u] f2",
      "sorry": false
@@ -1412,7 +1420,7 @@
     {
      "name": "Space.deriv_smul",
      "kind": "lemma",
-     "line": 193,
+     "line": 196,
      "doc": "Space derivatives on scalar product of functions.",
      "statement": "lemma deriv_smul [NormedAddCommGroup M] [NormedSpace ℝ M] [NontriviallyNormedField 𝕜]\n    [NormedAlgebra ℝ 𝕜] [NormedSpace 𝕜 M] {c : Space d → 𝕜} {f : Space d → M}\n    (hc : DifferentiableAt ℝ c x) (hf : DifferentiableAt ℝ f x) :\n    ∂[u] (c • f) x = c x • ∂[u] f x + ∂[u] c x • f x",
      "sorry": false
@@ -1420,7 +1428,7 @@
     {
      "name": "Space.deriv_const_smul",
      "kind": "lemma",
-     "line": 200,
+     "line": 203,
      "doc": "Space derivatives on scalar times function.",
      "statement": "lemma deriv_const_smul [NormedAddCommGroup M] [NormedSpace ℝ M] [Semiring R]\n    [Module R M] [SMulCommClass ℝ R M] [ContinuousConstSMul R M] {f : Space d → M} (c : R)\n    (h : Differentiable ℝ f) : ∂[u] (c • f) = c • ∂[u] f",
      "sorry": false
@@ -1428,7 +1436,7 @@
     {
      "name": "Space.deriv_coord_smul",
      "kind": "lemma",
-     "line": 207,
+     "line": 210,
      "doc": "Coordinate-wise scalar multiplication on space derivatives.",
      "statement": "lemma deriv_coord_smul (f : Space d → EuclideanSpace ℝ (Fin d)) (k : ℝ)\n    (hf : Differentiable ℝ f) :\n    ∂[u] (fun x => k * f x i) x = k * ∂[u] (fun x => f x i) x",
      "sorry": false
@@ -1436,7 +1444,7 @@
     {
      "name": "Space.deriv_commute",
      "kind": "lemma",
-     "line": 219,
+     "line": 222,
      "doc": "Derivatives on space commute with one another.",
      "statement": "lemma deriv_commute [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (f : Space d → M) (hf : ContDiff ℝ 2 f) : ∂[u] (∂[v] f) = ∂[v] (∂[u] f)",
      "sorry": false
@@ -1444,7 +1452,7 @@
     {
      "name": "Space.deriv_component_same",
      "kind": "lemma",
-     "line": 236,
+     "line": 239,
      "doc": "",
      "statement": "lemma deriv_component_same (μ : Fin d) (x : Space d) :\n    ∂[μ] (fun x => x μ) x = 1",
      "sorry": false
@@ -1452,7 +1460,7 @@
     {
      "name": "Space.deriv_component_diff",
      "kind": "lemma",
-     "line": 242,
+     "line": 245,
      "doc": "",
      "statement": "lemma deriv_component_diff (μ ν : Fin d) (x : Space d) (h : μ ≠ ν) :\n    (deriv μ (fun x => x ν) x) = 0",
      "sorry": false
@@ -1460,7 +1468,7 @@
     {
      "name": "Space.deriv_component",
      "kind": "lemma",
-     "line": 248,
+     "line": 251,
      "doc": "",
      "statement": "lemma deriv_component (μ ν : Fin d) (x : Space d) :\n    (deriv ν (fun x => x μ) x) = if ν = μ then 1 else 0",
      "sorry": false
@@ -1468,7 +1476,7 @@
     {
      "name": "Space.deriv_component_sq",
      "kind": "lemma",
-     "line": 260,
+     "line": 263,
      "doc": "",
      "statement": "lemma deriv_component_sq {d : ℕ} {ν μ : Fin d} (x : Space d) :\n    (deriv ν (fun x => (x μ) ^ 2) x) = if ν = μ then 2 * x μ else 0",
      "sorry": false
@@ -1476,7 +1484,7 @@
     {
      "name": "Space.deriv_prod_coord",
      "kind": "lemma",
-     "line": 273,
+     "line": 276,
      "doc": "The derivative in direction `μ` of `x ↦ ∏ⱼ gⱼ (xⱼ)`, a product of differentiable functions\nof one coordinate each, is `gμ' (xμ)` times the product of the other factors.",
      "statement": "lemma deriv_prod_coord {d : ℕ} (g : Fin d → ℝ → ℂ) (hg : ∀ j, Differentiable ℝ (g j))\n    (μ : Fin d) (x : Space d) :\n    ∂[μ] (fun x : Space d => ∏ j, g j (x j)) x =\n      _root_.deriv (g μ) (x μ) * ∏ j ∈ Finset.univ.erase μ, g j (x j)",
      "sorry": false
@@ -1484,7 +1492,7 @@
     {
      "name": "Space.deriv_euclid",
      "kind": "lemma",
-     "line": 301,
+     "line": 304,
      "doc": "",
      "statement": "lemma deriv_euclid {d ν μ} {f : Space d → EuclideanSpace ℝ (Fin n)}\n    (hf : Differentiable ℝ f) (x : Space d) :\n    deriv ν (fun x => f x μ) x = deriv ν (fun x => f x) x μ",
      "sorry": false
@@ -1492,7 +1500,7 @@
     {
      "name": "Space.deriv_lorentz_vector",
      "kind": "lemma",
-     "line": 309,
+     "line": 312,
      "doc": "",
      "statement": "lemma deriv_lorentz_vector {d ν μ} {f : Space d → Lorentz.Vector d}\n    (hf : Differentiable ℝ f) (x : Space d) :\n    deriv ν (fun x => f x μ) x = deriv ν (fun x => f x) x μ",
      "sorry": false
@@ -1500,7 +1508,7 @@
     {
      "name": "Space.norm_sq_differentiable",
      "kind": "lemma",
-     "line": 329,
+     "line": 332,
      "doc": "",
      "statement": "lemma norm_sq_differentiable : Differentiable ℝ (fun x : Space d => ‖x‖ ^ 2)",
      "sorry": false
@@ -1508,7 +1516,7 @@
     {
      "name": "Space.deriv_norm_sq",
      "kind": "lemma",
-     "line": 338,
+     "line": 341,
      "doc": "",
      "statement": "lemma deriv_norm_sq (x : Space d) (i : Fin d) :\n    deriv i (fun x => ‖x‖ ^ 2) x = 2 * x i",
      "sorry": false
@@ -1516,7 +1524,7 @@
     {
      "name": "Space.inner_differentiable",
      "kind": "lemma",
-     "line": 358,
+     "line": 361,
      "doc": "The inner product is differentiable.",
      "statement": "lemma inner_differentiable {d : ℕ} :\n    Differentiable ℝ (fun y : Space d => ⟪y, y⟫_ℝ)",
      "sorry": false
@@ -1524,7 +1532,7 @@
     {
      "name": "Space.inner_differentiableAt",
      "kind": "lemma",
-     "line": 363,
+     "line": 366,
      "doc": "",
      "statement": "lemma inner_differentiableAt {d : ℕ} (x : Space d) :\n    DifferentiableAt ℝ (fun y : Space d => ⟪y, y⟫_ℝ) x",
      "sorry": false
@@ -1532,7 +1540,7 @@
     {
      "name": "Space.inner_apply_differentiableAt",
      "kind": "lemma",
-     "line": 368,
+     "line": 371,
      "doc": "",
      "statement": "lemma inner_apply_differentiableAt {d : ℕ} [NormedAddCommGroup M]\n    [NormedSpace ℝ M]\n    {f : M → Space d} {g : M → Space d} (x : M)\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    DifferentiableAt ℝ (fun y : M => ⟪f y, g y⟫_ℝ) x",
      "sorry": false
@@ -1540,7 +1548,7 @@
     {
      "name": "Space.inner_apply_differentiable",
      "kind": "lemma",
-     "line": 376,
+     "line": 379,
      "doc": "",
      "statement": "lemma inner_apply_differentiable {d : ℕ} [NormedAddCommGroup M]\n    [NormedSpace ℝ M]\n    {f : M → Space d} {g : M → Space d}\n    (hf : Differentiable ℝ f) (hg : Differentiable ℝ g) :\n    Differentiable ℝ (fun y : M => ⟪f y, g y⟫_ℝ)",
      "sorry": false
@@ -1548,7 +1556,7 @@
     {
      "name": "Space.inner_contDiff",
      "kind": "lemma",
-     "line": 383,
+     "line": 386,
      "doc": "",
      "statement": "lemma inner_contDiff {n : WithTop ℕ∞} {d : ℕ} :\n    ContDiff ℝ n (fun y : Space d => ⟪y, y⟫_ℝ)",
      "sorry": false
@@ -1556,7 +1564,7 @@
     {
      "name": "Space.inner_apply_contDiff",
      "kind": "lemma",
-     "line": 388,
+     "line": 391,
      "doc": "",
      "statement": "lemma inner_apply_contDiff {n : WithTop ℕ∞} {d : ℕ} [NormedAddCommGroup M]\n    [NormedSpace ℝ M]\n    {f : M → Space d} {g : M → Space d}\n    (hf : ContDiff ℝ n f) (hg : ContDiff ℝ n g) :\n    ContDiff ℝ n (fun y : M => ⟪f y, g y⟫_ℝ)",
      "sorry": false
@@ -1564,7 +1572,7 @@
     {
      "name": "Space.deriv_eq_inner_self",
      "kind": "lemma",
-     "line": 400,
+     "line": 403,
      "doc": "",
      "statement": "lemma deriv_eq_inner_self (x : Space d) (i : Fin d) :\n    deriv i (fun x => ⟪x, x⟫_ℝ) x = 2 * x i",
      "sorry": false
@@ -1572,7 +1580,7 @@
     {
      "name": "Space.deriv_inner_left",
      "kind": "lemma",
-     "line": 411,
+     "line": 414,
      "doc": "",
      "statement": "lemma deriv_inner_left {d} (x1 x2 : Space d) (i : Fin d) :\n    deriv i (fun x => ⟪x, x2⟫_ℝ) x1 = x2 i",
      "sorry": false
@@ -1580,7 +1588,7 @@
     {
      "name": "Space.deriv_inner_right",
      "kind": "lemma",
-     "line": 416,
+     "line": 419,
      "doc": "",
      "statement": "lemma deriv_inner_right {d} (x1 x2 : Space d) (i : Fin d) :\n    deriv i (fun x => ⟪x1, x⟫_ℝ) x2 = x1 i",
      "sorry": false
@@ -1588,7 +1596,7 @@
     {
      "name": "Space.deriv_differentiable",
      "kind": "lemma",
-     "line": 426,
+     "line": 429,
      "doc": "",
      "statement": "lemma deriv_differentiable {M} [NormedAddCommGroup M]\n    [NormedSpace ℝ M] {d : ℕ} {f : Space d → M}\n    (hf : ContDiff ℝ 2 f) (i : Fin d) :\n    Differentiable ℝ (deriv i f)",
      "sorry": false
@@ -1596,15 +1604,39 @@
     {
      "name": "Space.deriv_contDiff",
      "kind": "lemma",
-     "line": 435,
+     "line": 438,
      "doc": "",
      "statement": "lemma deriv_contDiff {d} {f : Space d → ℝ} (hf : ContDiff ℝ (n + 1) f) :\n    ContDiff ℝ n fun x i => deriv i f x",
      "sorry": false
     },
     {
+     "name": "Space.deriv_ofReal",
+     "kind": "lemma",
+     "line": 450,
+     "doc": "Space derivatives commute with the inclusion `ℝ → ℂ`.",
+     "statement": "lemma deriv_ofReal {d : ℕ} {u : Fin d} {f : Space d → ℝ} {x : Space d}\n    (hf : DifferentiableAt ℝ f x) :\n    ∂[u] (fun x => (f x : ℂ)) x = ((∂[u] f x : ℝ) : ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Space.deriv_conj",
+     "kind": "lemma",
+     "line": 457,
+     "doc": "Space derivatives commute with complex conjugation.",
+     "statement": "lemma deriv_conj {d : ℕ} {u : Fin d} {f : Space d → ℂ} {x : Space d}\n    (hf : DifferentiableAt ℝ f x) :\n    ∂[u] (fun x => (starRingEnd ℂ) (f x)) x = (starRingEnd ℂ) (∂[u] f x)",
+     "sorry": false
+    },
+    {
+     "name": "Space.deriv_hasTemperateGrowth",
+     "kind": "lemma",
+     "line": 472,
+     "doc": "The space derivative of a function of temperate growth has temperate growth.",
+     "statement": "lemma deriv_hasTemperateGrowth {M} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    {f : Space d → M} (u : Fin d) (hf : f.HasTemperateGrowth) :\n    (∂[u] f).HasTemperateGrowth",
+     "sorry": false
+    },
+    {
      "name": "Space.distDeriv",
      "kind": "def",
-     "line": 455,
+     "line": 492,
      "doc": "Given a distribution (function) `f : Space d →d[ℝ] M` the derivative\nof `f` in direction `μ`.",
      "statement": "noncomputable def distDeriv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin d) : ((Space d) →d[ℝ] M) →ₗ[ℝ] (Space d) →d[ℝ] M",
      "sorry": false
@@ -1612,7 +1644,7 @@
     {
      "name": "Space.distDeriv_apply",
      "kind": "lemma",
-     "line": 479,
+     "line": 516,
      "doc": "",
      "statement": "lemma distDeriv_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin d) (f : (Space d) →d[ℝ] M) (ε : 𝓢(Space d, ℝ)) :\n    (∂ᵈ[μ] f) ε = fderivD ℝ f ε (basis μ)",
      "sorry": false
@@ -1620,7 +1652,7 @@
     {
      "name": "Space.schwartMap_fderiv_comm",
      "kind": "lemma",
-     "line": 490,
+     "line": 527,
      "doc": "",
      "statement": "lemma schwartMap_fderiv_comm {d}\n    (μ ν : Fin d) (x : Space d) (η : 𝓢(Space d, ℝ)) :\n    ((SchwartzMap.evalCLM ℝ (Space d) ℝ (basis μ))\n      ((fderivCLM ℝ (Space d) ℝ) ((SchwartzMap.evalCLM ℝ (Space d) ℝ (basis ν))\n      ((fderivCLM ℝ (Space d) ℝ) η)))) x =\n    ((SchwartzMap.evalCLM ℝ (Space d) ℝ (basis ν))\n      ((fderivCLM ℝ (Space d) ℝ) ((SchwartzMap.evalCLM ℝ (Space d) ℝ (basis μ))\n      ((fderivCLM ℝ (Space d) ℝ) η)))) x",
      "sorry": false
@@ -1628,7 +1660,7 @@
     {
      "name": "Space.schwartzMap_fderivCLM_comm",
      "kind": "lemma",
-     "line": 502,
+     "line": 539,
      "doc": "The two mixed coordinate derivatives of a real-valued Schwartz map agree as Schwartz maps.",
      "statement": "lemma schwartzMap_fderivCLM_comm {d} (μ ν : Fin d) (η : 𝓢(Space d, ℝ)) :\n    SchwartzMap.evalCLM ℝ (Space d) ℝ (basis μ) (fderivCLM ℝ (Space d) ℝ\n      (SchwartzMap.evalCLM ℝ (Space d) ℝ (basis ν) (fderivCLM ℝ (Space d) ℝ η))) =\n    SchwartzMap.evalCLM ℝ (Space d) ℝ (basis ν) (fderivCLM ℝ (Space d) ℝ\n      (SchwartzMap.evalCLM ℝ (Space d) ℝ (basis μ) (fderivCLM ℝ (Space d) ℝ η)))",
      "sorry": false
@@ -1636,7 +1668,7 @@
     {
      "name": "Space.distDeriv_commute",
      "kind": "lemma",
-     "line": 509,
+     "line": 546,
      "doc": "",
      "statement": "lemma distDeriv_commute {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ ν : Fin d) (f : (Space d) →d[ℝ] M) :\n    (∂ᵈ[ν] (∂ᵈ[μ] f)) = (∂ᵈ[μ] (∂ᵈ[ν] f))",
      "sorry": false
@@ -1654,79 +1686,79 @@
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 88,
+     "line": 86,
      "text": "## A. The curl on functions"
     },
     {
-     "line": 106,
+     "line": 104,
      "text": "### A.1. The curl on the zero function"
     },
     {
-     "line": 119,
+     "line": 117,
      "text": "### A.2. The curl on a constant function"
     },
     {
-     "line": 132,
+     "line": 130,
      "text": "### A.3. Basic operations on curl"
     },
     {
-     "line": 173,
+     "line": 171,
      "text": "### A.4. The curl of a linear map is a linear map"
     },
     {
-     "line": 193,
+     "line": 191,
      "text": "### A.5. Preliminary lemmas about second derivatives"
     },
     {
-     "line": 222,
+     "line": 220,
      "text": "### A.6. The div of a curl is zero"
     },
     {
-     "line": 244,
+     "line": 242,
      "text": "### A.7. The curl of a grad is zero"
     },
     {
-     "line": 258,
+     "line": 256,
      "text": "### A.8. The curl of a curl"
     },
     {
-     "line": 281,
+     "line": 279,
      "text": "### A.9. A divergence-free field is a curl\n\nWe now prove that if the divergence of a function is zero,\nthen it is equal to the curl of some function.\n\nThis proof is involved, thus we have split it up into private definitions and lemmas.\nThe proof is by explicit construction. If `f` has divergence zero,\nthen we construct\n```\n∫ t in 0..1, (t • x) ⨯ f (t • x)\n```\nand show that the negative curl of this is equal to `f`.\n\nWe call the integrand of this function the `homotopyOperatorIntegrand`.\nWe build API around this to help in our proof.\n\nWe extend this result to time-dependent vector fields, preserving joint\ncontinuous differentiability in time and space for any finite or infinite\ndifferentiability order `n ≥ 1`."
     },
     {
-     "line": 604,
+     "line": 602,
      "text": "### A.10. A curl-free field is a gradient\n\nWe show that if the curl of a function is zero, then it is equal to the gradient of some function.\nThe key lemma here is\n`Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric`, which is\na more general version of this result in Mathlib. We turn this here into something\nmore familiar, to the physicists via `deriv_comm_of_curl_zero`.\n\nFor any finite or infinite order `n ≥ 1`, a time-dependent vector field that is jointly `Cⁿ`\nin time and space and curl-free at each time admits a jointly `Cⁿ` scalar potential.\nIntegrating from the spatial origin gives a potential with `φ t 0 = 0` at every time.\nTo see why this normalisation makes the potential unique, observe that two differentiable\npotentials with the same spatial gradient differ by a constant on each time slice. This constant\nvanishes if both potentials are zero at the origin."
     },
     {
-     "line": 776,
+     "line": 774,
      "text": "### A.11. The curl in terms of the Levi-Civita symbol"
     },
     {
-     "line": 797,
+     "line": 795,
      "text": "### A.12. Divergence of a cross product"
     },
     {
-     "line": 831,
+     "line": 829,
      "text": "## B. The curl on distributions"
     },
     {
-     "line": 868,
+     "line": 866,
      "text": "### B.1. The components of the curl"
     },
     {
-     "line": 890,
+     "line": 888,
      "text": "### B.2. Basic equalities"
     },
     {
-     "line": 903,
+     "line": 901,
      "text": "### B.3. The curl of a grad is zero"
     },
     {
-     "line": 921,
+     "line": 919,
      "text": "### B.4. The div of a curl is zero"
     },
     {
-     "line": 937,
+     "line": 935,
      "text": "### B.5. Symmetry of derivatives of a curl-free field"
     }
    ],
@@ -1734,7 +1766,7 @@
     {
      "name": "Space.curl",
      "kind": "def",
-     "line": 95,
+     "line": 93,
      "doc": "The vector calculus operator `curl`.",
      "statement": "noncomputable def curl (f : Space → EuclideanSpace ℝ (Fin 3)) :\n    Space → EuclideanSpace ℝ (Fin 3)",
      "sorry": false
@@ -1742,7 +1774,7 @@
     {
      "name": "Space.curl_zero",
      "kind": "lemma",
-     "line": 113,
+     "line": 111,
      "doc": "",
      "statement": "lemma curl_zero : ∇ ⨯ (0 : Space → EuclideanSpace ℝ (Fin 3)) = 0",
      "sorry": false
@@ -1750,7 +1782,7 @@
     {
      "name": "Space.curl_const",
      "kind": "lemma",
-     "line": 126,
+     "line": 124,
      "doc": "",
      "statement": "lemma curl_const : ∇ ⨯ (fun _ : Space => v₃) = 0",
      "sorry": false
@@ -1758,7 +1790,7 @@
     {
      "name": "Space.curl_add",
      "kind": "lemma",
-     "line": 139,
+     "line": 137,
      "doc": "",
      "statement": "lemma curl_add (f1 f2 : Space → EuclideanSpace ℝ (Fin 3))\n    (hf1 : Differentiable ℝ f1) (hf2 : Differentiable ℝ f2) :\n    ∇ ⨯ (f1 + f2) = ∇ ⨯ f1 + ∇ ⨯ f2",
      "sorry": false
@@ -1766,7 +1798,7 @@
     {
      "name": "Space.curl_smul",
      "kind": "lemma",
-     "line": 152,
+     "line": 150,
      "doc": "",
      "statement": "lemma curl_smul (f : Space → EuclideanSpace ℝ (Fin 3)) (k : ℝ)\n    (hf : Differentiable ℝ f) :\n    ∇ ⨯ (k • f) = k • ∇ ⨯ f",
      "sorry": false
@@ -1774,7 +1806,7 @@
     {
      "name": "Space.curl_neg",
      "kind": "lemma",
-     "line": 162,
+     "line": 160,
      "doc": "",
      "statement": "lemma curl_neg (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : Differentiable ℝ f) :\n    ∇ ⨯ (-f) = -∇ ⨯ f",
      "sorry": false
@@ -1782,7 +1814,7 @@
     {
      "name": "Space.curl_sub",
      "kind": "lemma",
-     "line": 167,
+     "line": 165,
      "doc": "",
      "statement": "lemma curl_sub (f1 f2 : Space → EuclideanSpace ℝ (Fin 3))\n    (hf1 : Differentiable ℝ f1) (hf2 : Differentiable ℝ f2) :\n    ∇ ⨯ (f1 - f2) = ∇ ⨯ f1 - ∇ ⨯ f2",
      "sorry": false
@@ -1790,7 +1822,7 @@
     {
      "name": "Space.curl_linear_map",
      "kind": "lemma",
-     "line": 181,
+     "line": 179,
      "doc": "",
      "statement": "lemma curl_linear_map (f : W → Space 3 → EuclideanSpace ℝ (Fin 3))\n    (hf : ∀ w, Differentiable ℝ (f w))\n    (hf' : IsLinearMap ℝ f) :\n    IsLinearMap ℝ (fun w => ∇ ⨯ (f w))",
      "sorry": false
@@ -1798,7 +1830,7 @@
     {
      "name": "Space.deriv_coord_2nd_add",
      "kind": "lemma",
-     "line": 200,
+     "line": 198,
      "doc": "Second derivatives distribute coordinate-wise over addition (all three components for div).",
      "statement": "lemma deriv_coord_2nd_add (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 2 f) :\n    ∂[i] (fun x => ∂[u] (fun x => f x u) x + (∂[v] (fun x => f x v) x + ∂[w] (fun x => f x w) x)) =\n    (∂[i] (∂[u] (fun x => f x u))) + (∂[i] (∂[v] (fun x => f x v))) +\n    (∂[i] (∂[w] (fun x => f x w)))",
      "sorry": false
@@ -1806,7 +1838,7 @@
     {
      "name": "Space.deriv_coord_2nd_sub",
      "kind": "lemma",
-     "line": 212,
+     "line": 210,
      "doc": "Second derivatives distribute coordinate-wise over subtraction (two components for curl).",
      "statement": "lemma deriv_coord_2nd_sub (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 2 f) :\n    ∂[u] (fun x => ∂[v] (fun x => f x w) x - ∂[w] (fun x => f x v) x) =\n    (∂[u] (∂[v] (fun x => f x w))) - (∂[u] (∂[w] (fun x => f x v)))",
      "sorry": false
@@ -1814,7 +1846,7 @@
     {
      "name": "Space.div_of_curl_eq_zero",
      "kind": "lemma",
-     "line": 228,
+     "line": 226,
      "doc": "",
      "statement": "lemma div_of_curl_eq_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 2 f) :\n    ∇ ⬝ (∇ ⨯ f) = 0",
      "sorry": false
@@ -1822,7 +1854,7 @@
     {
      "name": "Space.curl_of_grad_eq_zero",
      "kind": "lemma",
-     "line": 250,
+     "line": 248,
      "doc": "",
      "statement": "lemma curl_of_grad_eq_zero (f : Space → ℝ) (hf : ContDiff ℝ 2 f) :\n    ∇ ⨯ (∇ f) = 0",
      "sorry": false
@@ -1830,7 +1862,7 @@
     {
      "name": "Space.curl_of_curl",
      "kind": "lemma",
-     "line": 264,
+     "line": 262,
      "doc": "",
      "statement": "lemma curl_of_curl (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 2 f) :\n    ∇ ⨯ (∇ ⨯ f) = ∇ (∇ ⬝ f) - Δᵥ f",
      "sorry": false
@@ -1838,7 +1870,7 @@
     {
      "name": "Space.eq_neg_curl_of_div_zero",
      "kind": "lemma",
-     "line": 511,
+     "line": 509,
      "doc": "",
      "statement": "lemma eq_neg_curl_of_div_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 1 f)\n    (hdiv : ∇ ⬝ f = 0) :\n    f = - curl (fun x => ∫ (t : ℝ) in 0..1, (t • basis.repr x) ⨯ₑ₃ f (t • x) ∂(volume))",
      "sorry": false
@@ -1846,7 +1878,7 @@
     {
      "name": "Space.exists_curl_of_div_zero_time_dependent",
      "kind": "lemma",
-     "line": 563,
+     "line": 561,
      "doc": "For any finite or infinite differentiability order `n ≥ 1`, a time-dependent\nvector field that is jointly `Cⁿ` in time and space and divergence-free at each\ntime admits a jointly `Cⁿ` vector potential whose spatial curl equals the field\nat each time.",
      "statement": "lemma exists_curl_of_div_zero_time_dependent {n : ENat} (hn : 1 ≤ n)\n    (f : Time → Space → EuclideanSpace ℝ (Fin 3))\n    (hf : ContDiff ℝ n ↿f)\n    (hdiv : ∀ t : Time, ∇ ⬝ (f t) = 0) :\n    ∃ g : Time → Space → EuclideanSpace ℝ (Fin 3),\n      (∀ t : Time, f t = curl (g t)) ∧ ContDiff ℝ n ↿g",
      "sorry": false
@@ -1854,7 +1886,7 @@
     {
      "name": "Space.exists_curl_of_div_zero_contDiff",
      "kind": "lemma",
-     "line": 591,
+     "line": 589,
      "doc": "A divergence-free spatial field of finite or infinite order `n ≥ 1` admits a\n`Cⁿ` vector potential.",
      "statement": "lemma exists_curl_of_div_zero_contDiff {n : ENat} (hn : 1 ≤ n)\n    (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ n f) (hdiv : div f = 0) :\n    ∃ A : Space → EuclideanSpace ℝ (Fin 3), f = curl A ∧ ContDiff ℝ n A",
      "sorry": false
@@ -1862,7 +1894,7 @@
     {
      "name": "Space.exists_curl_of_div_zero",
      "kind": "lemma",
-     "line": 598,
+     "line": 596,
      "doc": "",
      "statement": "lemma exists_curl_of_div_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 1 f)\n    (hdiv : ∇ ⬝ f = 0) :\n    ∃ g : Space → EuclideanSpace ℝ (Fin 3), f = curl g ∧ Differentiable ℝ g",
      "sorry": false
@@ -1870,7 +1902,7 @@
     {
      "name": "Space.deriv_comm_of_curl_zero",
      "kind": "lemma",
-     "line": 623,
+     "line": 621,
      "doc": "",
      "statement": "lemma deriv_comm_of_curl_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : Differentiable ℝ f)\n    (hcurl : curl f = 0) (x : Space) (i j : Fin 3) :\n    ∂[i] f x j = ∂[j] f x i",
      "sorry": false
@@ -1878,7 +1910,7 @@
     {
      "name": "Space.exists_grad_of_curl_zero",
      "kind": "lemma",
-     "line": 652,
+     "line": 650,
      "doc": "",
      "statement": "lemma exists_grad_of_curl_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : Differentiable ℝ f)\n    (hcurl : curl f = 0) : ∃ g : Space → ℝ, f = grad g ∧ Differentiable ℝ g",
      "sorry": false
@@ -1886,7 +1918,7 @@
     {
      "name": "Space.eq_grad_integral_of_curl_zero",
      "kind": "lemma",
-     "line": 706,
+     "line": 704,
      "doc": "A constructive form of the statement that if the curl of a function is zero,\nthen it is equal to the grad of another function.\n\nIn the context of e.g. electromagnetism the potential given by this lemma corresponds\nto that defined by the work done to move a unit charge from the origin to the\npoint `x` along a straight line.",
      "statement": "lemma eq_grad_integral_of_curl_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 1 f)\n    (hcurl : curl f = 0) :\n    f = grad (fun x => ∫ t in (0 : ℝ)..1, ⟪f (t • x), basis.repr x⟫_ℝ ∂(volume))",
      "sorry": false
@@ -1894,7 +1926,7 @@
     {
      "name": "Space.exists_grad_of_curl_zero_time_dependent",
      "kind": "lemma",
-     "line": 722,
+     "line": 720,
      "doc": "For any finite or infinite differentiability order `n ≥ 1`, a time-dependent vector field\nthat is jointly `Cⁿ` in time and space and curl-free at each time admits a jointly `Cⁿ` scalar\npotential whose spatial gradient equals the field and whose value at the origin is zero\nat each time.",
      "statement": "lemma exists_grad_of_curl_zero_time_dependent {n : ENat} (hn : 1 ≤ n)\n    (f : Time → Space → EuclideanSpace ℝ (Fin 3))\n    (hf : ContDiff ℝ n ↿f)\n    (hcurl : ∀ t : Time, curl (f t) = 0) :\n    ∃ φ : Time → Space → ℝ,\n      (∀ t : Time, f t = grad (φ t)) ∧ ContDiff ℝ n ↿φ ∧ ∀ t, φ t 0 = 0",
      "sorry": false
@@ -1902,7 +1934,7 @@
     {
      "name": "Space.exists_grad_of_curl_zero_contDiff",
      "kind": "lemma",
-     "line": 747,
+     "line": 745,
      "doc": "A curl-free spatial field of finite or infinite order `n ≥ 1` admits a scalar potential\nof order `n + 1` that vanishes at the origin.",
      "statement": "lemma exists_grad_of_curl_zero_contDiff {n : ENat} (hn : 1 ≤ n)\n    (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ n f) (hcurl : curl f = 0) :\n    ∃ φ : Space → ℝ, f = grad φ ∧ ContDiff ℝ (n + 1) φ ∧ φ 0 = 0",
      "sorry": false
@@ -1910,7 +1942,7 @@
     {
      "name": "Space.eq_of_grad_eq_time_dependent",
      "kind": "lemma",
-     "line": 767,
+     "line": 765,
      "doc": "Two time-dependent scalar potentials that are spatially differentiable at each time are\nequal if their spatial gradients agree and they agree at the origin at each time.",
      "statement": "lemma eq_of_grad_eq_time_dependent {d : ℕ} {φ ψ : Time → Space d → ℝ}\n    (hφ : ∀ t, Differentiable ℝ (φ t)) (hψ : ∀ t, Differentiable ℝ (ψ t))\n    (hgrad : ∀ t, grad (φ t) = grad (ψ t)) (hzero : ∀ t, φ t 0 = ψ t 0) : φ = ψ",
      "sorry": false
@@ -1918,7 +1950,7 @@
     {
      "name": "Space.curl_eq_sum_leviCivitaSymbol",
      "kind": "lemma",
-     "line": 786,
+     "line": 784,
      "doc": "The components of the curl as a contraction with the Levi-Civita symbol,\n`(∇ ⨯ f) x i = ∑ j k, ε_{ijk} ∂[j] fₖ x`.",
      "statement": "lemma curl_eq_sum_leviCivitaSymbol (f : Space → EuclideanSpace ℝ (Fin 3))\n    (x : Space) (i : Fin 3) :\n    (∇ ⨯ f) x i = ∑ j, ∑ k, (leviCivitaSymbol ![i, j, k] : ℝ) * ∂[j] (fun y => f y k) x",
      "sorry": false
@@ -1926,7 +1958,7 @@
     {
      "name": "Space.div_cross",
      "kind": "lemma",
-     "line": 804,
+     "line": 802,
      "doc": "Vector calculus identity `∇ ⬝ (f × g) = ⟪g, ∇ ⨯ f⟫ - ⟪f, ∇ ⨯ g⟫` on `Space 3`.",
      "statement": "lemma div_cross (f g : Space 3 → EuclideanSpace ℝ (Fin 3))\n    (hf : Differentiable ℝ f) (hg : Differentiable ℝ g) (x : Space 3) :\n    (∇ ⬝ (fun y => f y ⨯ₑ₃ g y)) x =\n      inner ℝ (g x) ((∇ ⨯ f) x) - inner ℝ (f x) ((∇ ⨯ g) x)",
      "sorry": false
@@ -1934,7 +1966,7 @@
     {
      "name": "Space.distCurl",
      "kind": "def",
-     "line": 841,
+     "line": 839,
      "doc": "The curl of a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))` as a distribution\n`Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))`.",
      "statement": "noncomputable def distCurl : (Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) →ₗ[ℝ]\n    (Space) →d[ℝ] (EuclideanSpace ℝ (Fin 3))",
      "sorry": false
@@ -1942,7 +1974,7 @@
     {
      "name": "Space.distCurl_coord_apply",
      "kind": "lemma",
-     "line": 874,
+     "line": 872,
      "doc": "",
      "statement": "lemma distCurl_coord_apply {i : Fin 3}\n    (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :\n    (∇ᵈ ⨯ f) η i = - f (SchwartzMap.evalCLM ℝ Space ℝ (basis (i+2)) (fderivCLM ℝ Space ℝ η)) (i+1)\n    + f (SchwartzMap.evalCLM ℝ Space ℝ (basis (i+1)) (fderivCLM ℝ Space ℝ η)) (i+2)",
      "sorry": false
@@ -1950,7 +1982,7 @@
     {
      "name": "Space.distCurl_apply_one",
      "kind": "lemma",
-     "line": 880,
+     "line": 878,
      "doc": "",
      "statement": "lemma distCurl_apply_one (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :\n    (∇ᵈ ⨯ f) η 1 = - f (SchwartzMap.evalCLM ℝ Space ℝ (basis 0) (fderivCLM ℝ Space ℝ η)) 2\n    + f (SchwartzMap.evalCLM ℝ Space ℝ (basis 2) (fderivCLM ℝ Space ℝ η)) 0",
      "sorry": false
@@ -1958,7 +1990,7 @@
     {
      "name": "Space.distCurl_apply_two",
      "kind": "lemma",
-     "line": 885,
+     "line": 883,
      "doc": "",
      "statement": "lemma distCurl_apply_two (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :\n    (∇ᵈ ⨯ f) η 2 = - f (SchwartzMap.evalCLM ℝ Space ℝ (basis 1) (fderivCLM ℝ Space ℝ η)) 0\n    + f (SchwartzMap.evalCLM ℝ Space ℝ (basis 0) (fderivCLM ℝ Space ℝ η)) 1",
      "sorry": false
@@ -1966,7 +1998,7 @@
     {
      "name": "Space.distCurl_apply",
      "kind": "lemma",
-     "line": 896,
+     "line": 894,
      "doc": "",
      "statement": "lemma distCurl_apply (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :\n    (∇ᵈ ⨯ f) η = WithLp.toLp 2 fun i =>\n      - f (SchwartzMap.evalCLM ℝ Space ℝ (basis (i+2)) (fderivCLM ℝ Space ℝ η)) (i+1)\n      + f (SchwartzMap.evalCLM ℝ Space ℝ (basis (i+1)) (fderivCLM ℝ Space ℝ η)) (i+2)",
      "sorry": false
@@ -1974,7 +2006,7 @@
     {
      "name": "Space.distCurl_distGrad_eq_zero",
      "kind": "lemma",
-     "line": 911,
+     "line": 909,
      "doc": "The curl of a grad is equal to zero.",
      "statement": "lemma distCurl_distGrad_eq_zero (f : (Space) →d[ℝ] ℝ) :\n    ∇ᵈ ⨯ (∇ᵈ f) = 0",
      "sorry": false
@@ -1982,7 +2014,7 @@
     {
      "name": "Space.distDiv_distCurl_eq_zero",
      "kind": "lemma",
-     "line": 929,
+     "line": 927,
      "doc": "The distributional divergence of the curl of a vector-valued tempered distribution is zero.",
      "statement": "lemma distDiv_distCurl_eq_zero (f : Space →d[ℝ] EuclideanSpace ℝ (Fin 3)) :\n    ∇ᵈ ⬝ (∇ᵈ ⨯ f) = 0",
      "sorry": false
@@ -1990,7 +2022,7 @@
     {
      "name": "Space.distDeriv_comm_of_distCurl_zero",
      "kind": "lemma",
-     "line": 944,
+     "line": 942,
      "doc": "The coordinate derivatives of a curl-free tempered vector field are symmetric.",
      "statement": "lemma distDeriv_comm_of_distCurl_zero (f : Space →d[ℝ] EuclideanSpace ℝ (Fin 3))\n    (hf : distCurl f = 0) (η : 𝓢(Space, ℝ)) (i j : Fin 3) :\n    distDeriv i f η j = distDeriv j f η i",
      "sorry": false
@@ -4003,6 +4035,138 @@
      "line": 248,
      "doc": "",
      "statement": "lemma lintegral_volume_eq_spherical_mul (d : ℕ) [NeZero d]\n    (f : Space d → ENNReal) (hf : Measurable f) :\n    ∫⁻ x, f x ∂volume = ∫⁻ x, f (x.2.1 • x.1.1) * .ofReal (x.2.1 ^ (d - 1))\n      ∂(volume (α := Space d).toSphere.prod (Measure.volumeIoiPow 0))",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/SpaceAndTime/Space/Integrals/Hardy.lean",
+   "module": "Physlib.SpaceAndTime.Space.Integrals.Hardy",
+   "title": "The Hardy inequality",
+   "doc": "## i. Overview\n\nFor `d ≥ 3` and a Schwartz map `ψ` on `Space d`, the function `|ψ|²/‖x‖²` is integrable and\n`∫ |ψ|²/‖x‖² ≤ (2/(d-2))² ∑ᵢ ∫ |∂ᵢψ|²`.\n\nIn quantum mechanics this bounds the Coulomb potential `1/‖x‖` by the kinetic energy, which is\nthe analytic input for the essential self-adjointness of the hydrogen Hamiltonian.\n\nThe proof uses the vector field `x/(‖x‖² + ε²)`, which is smooth of temperate growth. Integration\nby parts against `ψ̄ ψ` relates its divergence `d/s - 2‖x‖²/s²` (with `s = ‖x‖² + ε²`) to the\nderivatives of `ψ`, and a pointwise estimate `2ab ≤ ta² + b²/t` gives the inequality with\n`‖x‖² + ε²` in place of `‖x‖²`. The limit `ε → 0` follows from Fatou's lemma.\n\n## ii. Key results\n\n- `Space.add_conj_integral_mul_deriv` : for real `g` of temperate growth,\n  `z + conj z = -∫ (∂ᵢ g) |ψ|²` with `z = ∫ g ψ̄ ∂ᵢψ`.\n- `Space.hardy_inequality_regularized` : the inequality with `‖x‖² + ε²`.\n- `Space.integrable_inv_norm_sq_mul_norm_sq` : `|ψ|²/‖x‖²` is integrable for `d ≥ 3`.\n- `Space.hardy_inequality` : the Hardy inequality for `d ≥ 3`.\n\n## iii. Table of contents\n\n- A. The basic identity\n- B. The regularized vector field\n- C. The Hardy inequality\n\n## iv. References\n\n- M. Reed, B. Simon, *Methods of Modern Mathematical Physics II*, Section X.2.\n- E. H. Lieb, M. Loss, *Analysis*, Section 2.20 (sharp Hardy constant).",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 58,
+     "text": "## A. The basic identity"
+    },
+    {
+     "line": 84,
+     "text": "## B. The regularized vector field"
+    },
+    {
+     "line": 111,
+     "text": "## C. The Hardy inequality"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Space.add_conj_integral_mul_deriv",
+     "kind": "lemma",
+     "line": 66,
+     "doc": "Identity behind the Hardy inequality: for real `g` of temperate growth,\n`z + conj z = -∫ (∂ᵢ g) |ψ|²` with `z = ∫ g ψ̄ ∂ᵢψ`.",
+     "statement": "lemma add_conj_integral_mul_deriv (i : Fin d) {g : Space d → ℂ}\n    (hg : g.HasTemperateGrowth) (hreal : ∀ x, (starRingEnd ℂ) (g x) = g x)\n    (ψ : 𝓢(Space d, ℂ)) :\n    (∫ x, g x * (starRingEnd ℂ) (ψ x) * ∂[i] ψ x) +\n      (starRingEnd ℂ) (∫ x, g x * (starRingEnd ℂ) (ψ x) * ∂[i] ψ x) =\n      -∫ x, ∂[i] g x * ((‖ψ x‖ ^ 2 : ℝ) : ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Space.deriv_hardyField",
+     "kind": "lemma",
+     "line": 90,
+     "doc": "",
+     "statement": "lemma deriv_hardyField (ε : ℝˣ) (i : Fin d) (x : Space d) :\n    ∂[i] (fun x : Space d => x i * (‖x‖ ^ 2 + (ε : ℝ) ^ 2)⁻¹) x =\n      (‖x‖ ^ 2 + (ε : ℝ) ^ 2)⁻¹ - 2 * x i ^ 2 * ((‖x‖ ^ 2 + (ε : ℝ) ^ 2) ^ 2)⁻¹",
+     "sorry": false
+    },
+    {
+     "name": "Space.sum_deriv_hardyField",
+     "kind": "lemma",
+     "line": 102,
+     "doc": "",
+     "statement": "lemma sum_deriv_hardyField (ε : ℝˣ) (x : Space d) :\n    ∑ i, ∂[i] (fun x : Space d => x i * (‖x‖ ^ 2 + (ε : ℝ) ^ 2)⁻¹) x =\n      d * (‖x‖ ^ 2 + (ε : ℝ) ^ 2)⁻¹ - 2 * ‖x‖ ^ 2 * ((‖x‖ ^ 2 + (ε : ℝ) ^ 2) ^ 2)⁻¹",
+     "sorry": false
+    },
+    {
+     "name": "Space.sum_sq_hardyField",
+     "kind": "lemma",
+     "line": 107,
+     "doc": "",
+     "statement": "lemma sum_sq_hardyField (ε : ℝ) (x : Space d) :\n    ∑ i, (x i * (‖x‖ ^ 2 + ε ^ 2)⁻¹) ^ 2 = ‖x‖ ^ 2 * ((‖x‖ ^ 2 + ε ^ 2)⁻¹) ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "Space.hardy_component_le",
+     "kind": "lemma",
+     "line": 118,
+     "doc": "Bound for a single component of the regularized Hardy field.",
+     "statement": "lemma hardy_component_le (ε : ℝˣ) (i : Fin d) (ψ : 𝓢(Space d, ℂ)) {t : ℝ} (ht : 0 < t) :\n    ∫ x, ∂[i] (fun x : Space d => x i * (‖x‖ ^ 2 + (ε : ℝ) ^ 2)⁻¹) x * ‖ψ x‖ ^ 2 ≤\n      t * (∫ x, (x i * (‖x‖ ^ 2 + (ε : ℝ) ^ 2)⁻¹) ^ 2 * ‖ψ x‖ ^ 2) +\n        t⁻¹ * ∫ x, ‖∂[i] ψ x‖ ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "Space.hardy_inequality_regularized",
+     "kind": "lemma",
+     "line": 152,
+     "doc": "**Regularized Hardy inequality** for `d ≥ 3`: for `ε ≠ 0`,\n`∫ |ψ|²/(‖x‖² + ε²) ≤ (2/(d-2))² ∑ᵢ ∫ |∂ᵢψ|²`.",
+     "statement": "lemma hardy_inequality_regularized (ε : ℝˣ) (hd : 3 ≤ d) (ψ : 𝓢(Space d, ℂ)) :\n    ∫ x, (‖x‖ ^ 2 + (ε : ℝ) ^ 2)⁻¹ * ‖ψ x‖ ^ 2 ≤\n      4 / ((d : ℝ) - 2) ^ 2 * ∑ i, ∫ x, ‖∂[i] ψ x‖ ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "Space.lintegral_inv_norm_sq_mul_norm_sq_le",
+     "kind": "lemma",
+     "line": 188,
+     "doc": "Fatou's lemma applied to the regularized Hardy inequality as `ε → 0`.",
+     "statement": "lemma lintegral_inv_norm_sq_mul_norm_sq_le (hd : 3 ≤ d) (ψ : 𝓢(Space d, ℂ)) :\n    ∫⁻ x, ENNReal.ofReal ((‖x‖ ^ 2)⁻¹ * ‖ψ x‖ ^ 2) ≤\n      ENNReal.ofReal (4 / ((d : ℝ) - 2) ^ 2 * ∑ i, ∫ x, ‖∂[i] ψ x‖ ^ 2)",
+     "sorry": false
+    },
+    {
+     "name": "Space.integrable_inv_norm_sq_mul_norm_sq",
+     "kind": "lemma",
+     "line": 211,
+     "doc": "For `d ≥ 3` the function `|ψ|²/‖x‖²` is integrable.",
+     "statement": "lemma integrable_inv_norm_sq_mul_norm_sq (hd : 3 ≤ d) (ψ : 𝓢(Space d, ℂ)) :\n    Integrable (fun x => (‖x‖ ^ 2)⁻¹ * ‖ψ x‖ ^ 2) volume",
+     "sorry": false
+    },
+    {
+     "name": "Space.hardy_inequality",
+     "kind": "lemma",
+     "line": 217,
+     "doc": "**Hardy inequality** for `d ≥ 3`: `∫ |ψ|²/‖x‖² ≤ (2/(d-2))² ∑ᵢ ∫ |∂ᵢψ|²`.",
+     "statement": "lemma hardy_inequality (hd : 3 ≤ d) (ψ : 𝓢(Space d, ℂ)) :\n    ∫ x, (‖x‖ ^ 2)⁻¹ * ‖ψ x‖ ^ 2 ≤ 4 / ((d : ℝ) - 2) ^ 2 * ∑ i, ∫ x, ‖∂[i] ψ x‖ ^ 2",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/SpaceAndTime/Space/Integrals/IntegrationByParts.lean",
+   "module": "Physlib.SpaceAndTime.Space.Integrals.IntegrationByParts",
+   "title": "Integration by parts on space",
+   "doc": "## i. Overview\n\nFor a function `g` of temperate growth and a Schwartz map `ψ` on `Space d`, the integral of\n`g ∂ᵢψ` equals minus the integral of `(∂ᵢ g) ψ`. There are no boundary terms since `g ψ` decays\nat infinity.\n\n## ii. Key results\n\n- `integral_mul_deriv_schwartzMap` : `∫ g ∂ᵢψ = -∫ (∂ᵢ g) ψ`.\n- `integrable_norm_sq_deriv_schwartzMap` : `‖∂ᵢψ‖²` is integrable.\n\n## iii. Table of contents\n\n- A. Integration by parts against a Schwartz map\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 41,
+     "text": "## A. Integration by parts against a Schwartz map"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Space.integral_mul_deriv_schwartzMap",
+     "kind": "lemma",
+     "line": 49,
+     "doc": "Integration by parts for a space derivative of a Schwartz map against a function of\ntemperate growth: `∫ g ∂ᵢψ = -∫ (∂ᵢ g) ψ`.",
+     "statement": "lemma integral_mul_deriv_schwartzMap {d : ℕ} (i : Fin d) {g : Space d → ℂ}\n    (hg : g.HasTemperateGrowth) (ψ : SchwartzMap (Space d) ℂ) :\n    ∫ x, g x * ∂[i] ψ x = -∫ x, ∂[i] g x * ψ x",
+     "sorry": false
+    },
+    {
+     "name": "Space.integrable_norm_sq_deriv_schwartzMap",
+     "kind": "lemma",
+     "line": 62,
+     "doc": "The square of the norm of a space derivative of a Schwartz map is integrable.",
+     "statement": "lemma integrable_norm_sq_deriv_schwartzMap {d : ℕ} (i : Fin d) (ψ : SchwartzMap (Space d) ℂ) :\n    Integrable (fun x => ‖∂[i] ψ x‖ ^ 2)",
      "sorry": false
     }
    ],
@@ -6439,11 +6603,11 @@
    "file": "Physlib/SpaceAndTime/Space/Norm/Regularized.lean",
    "module": "Physlib.SpaceAndTime.Space.Norm.Regularized",
    "title": "Regularized powers of the norm on space",
-   "doc": "## i. Overview\n\nThis file contains basic API for regularized powers of the norm on `Space d`, namely\n`x ↦ (‖x‖ ^ 2 + ε ^ 2) ^ (s / 2)`.\n\n## ii. Key results\n\n- `normRegularizedPow` : The regularized norm power `x ↦ (‖x‖ ^ 2 + ε ^ 2) ^ (s / 2)`.\n- `normRegularizedPow_pos` : Positivity for nonzero regularization parameter.\n- `normRegularizedPow_hasTemperateGrowth` : Temperate growth of regularized norm powers.\n- `normRegularizedPow_measurable` : Measurability of regularized norm powers.\n\n## iii. Table of contents\n\n- A. Regularized powers of the norm\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nThis file contains basic API for regularized powers of the norm on `Space d`, namely\n`x ↦ (‖x‖ ^ 2 + ε ^ 2) ^ (s / 2)`.\n\n## ii. Key results\n\n- `normRegularizedPow` : The regularized norm power `x ↦ (‖x‖ ^ 2 + ε ^ 2) ^ (s / 2)`.\n- `normRegularizedPow_pos` : Positivity for nonzero regularization parameter.\n- `normRegularizedPow_hasTemperateGrowth` : Temperate growth of regularized norm powers.\n- `normRegularizedPow_measurable` : Measurability of regularized norm powers.\n- `normRegularizedPow_neg_two` : For `s = -2` it is `(‖x‖ ^ 2 + ε ^ 2)⁻¹`.\n- `inv_norm_sq_add_sq_hasTemperateGrowth` : `(‖x‖ ^ 2 + ε ^ 2)⁻¹` has temperate growth.\n- `deriv_normRegularizedPow` : Its derivative in the direction of a basis vector.\n\n## iii. Table of contents\n\n- A. Regularized powers of the norm\n\n## iv. References\n\n* None.",
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
-     "line": 42,
+     "line": 45,
      "text": "## A. Regularized powers of the norm"
     }
    ],
@@ -6451,7 +6615,7 @@
     {
      "name": "Space.normRegularizedPow",
      "kind": "def",
-     "line": 49,
+     "line": 52,
      "doc": "Power of regularized norm, `(‖x‖² + ε²)^(s/2)`.",
      "statement": "def normRegularizedPow (d : ℕ) (ε s : ℝ) : Space d → ℝ",
      "sorry": false
@@ -6459,7 +6623,7 @@
     {
      "name": "Space.normRegularizedPow_eq",
      "kind": "lemma",
-     "line": 52,
+     "line": 55,
      "doc": "",
      "statement": "lemma normRegularizedPow_eq (d : ℕ) (ε s : ℝ) :\n    normRegularizedPow d ε s = fun x ↦ (‖x‖ ^ 2 + ε ^ 2) ^ (s / 2)",
      "sorry": false
@@ -6467,7 +6631,7 @@
     {
      "name": "Space.norm_sq_add_unit_sq_pos",
      "kind": "lemma",
-     "line": 56,
+     "line": 59,
      "doc": "For a nonzero regularization parameter, `‖x‖² + ε²` is positive.",
      "statement": "lemma norm_sq_add_unit_sq_pos {d : ℕ} (ε : ℝˣ) (x : Space d) : 0 < ‖x‖ ^ 2 + ε ^ 2",
      "sorry": false
@@ -6475,7 +6639,7 @@
     {
      "name": "Space.normRegularizedPow_pos",
      "kind": "lemma",
-     "line": 60,
+     "line": 63,
      "doc": "The regularized norm power is positive for nonzero regularization parameter.",
      "statement": "lemma normRegularizedPow_pos (d : ℕ) (ε : ℝˣ) (s : ℝ) (x : Space d) :\n    0 < normRegularizedPow d ε s x",
      "sorry": false
@@ -6483,7 +6647,7 @@
     {
      "name": "Space.normRegularizedPow_hasTemperateGrowth",
      "kind": "lemma",
-     "line": 65,
+     "line": 68,
      "doc": "The regularized norm power has temperate growth.",
      "statement": "lemma normRegularizedPow_hasTemperateGrowth (d : ℕ) (ε : ℝˣ) (s : ℝ) :\n    HasTemperateGrowth (normRegularizedPow d ε s)",
      "sorry": false
@@ -6491,9 +6655,33 @@
     {
      "name": "Space.normRegularizedPow_measurable",
      "kind": "lemma",
-     "line": 79,
+     "line": 82,
      "doc": "",
      "statement": "lemma normRegularizedPow_measurable (d : ℕ) (ε s : ℝ) :\n    Measurable (normRegularizedPow d ε s)",
+     "sorry": false
+    },
+    {
+     "name": "Space.normRegularizedPow_neg_two",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "For `s = -2` the regularized norm power is the inverse of `‖x‖ ^ 2 + ε ^ 2`.",
+     "statement": "lemma normRegularizedPow_neg_two (d : ℕ) (ε : ℝ) :\n    normRegularizedPow d ε (-2) = fun x ↦ (‖x‖ ^ 2 + ε ^ 2)⁻¹",
+     "sorry": false
+    },
+    {
+     "name": "Space.inv_norm_sq_add_sq_hasTemperateGrowth",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "The function `(‖x‖ ^ 2 + ε ^ 2)⁻¹` has temperate growth.",
+     "statement": "lemma inv_norm_sq_add_sq_hasTemperateGrowth {d : ℕ} (ε : ℝˣ) :\n    (fun x : Space d => (‖x‖ ^ 2 + (ε : ℝ) ^ 2)⁻¹).HasTemperateGrowth",
+     "sorry": false
+    },
+    {
+     "name": "Space.deriv_normRegularizedPow",
+     "kind": "lemma",
+     "line": 99,
+     "doc": "The derivative of the regularized norm power in the direction of the basis vector `i`.",
+     "statement": "lemma deriv_normRegularizedPow (d : ℕ) (ε : ℝˣ) (s : ℝ) (i : Fin d) (x : Space d) :\n    ∂[i] (normRegularizedPow d ε s) x = s * x i * normRegularizedPow d ε (s - 2) x",
      "sorry": false
     }
    ],
@@ -7327,63 +7515,71 @@
    "file": "Physlib/SpaceAndTime/SpaceTime/Derivatives.lean",
    "module": "Physlib.SpaceAndTime.SpaceTime.Derivatives",
    "title": "Derivatives on SpaceTime",
-   "doc": "## i. Overview\n\nIn this module we define and prove basic lemmas about derivatives of functions and\ndistributions on `SpaceTime d`.\n\n## ii. Key results\n\n- `deriv` : The derivative of a function `SpaceTime d → M` along the `μ` coordinate.\n- `derivOfManifold` : The derivative of a function from `SpaceTime d` to a manifold along\n  the `μ` coordinate.\n- `contDiff_deriv` : If `f` is `C^{n+1}` then `∂_ μ f` is `C^n`.\n- `differentiable_deriv` : If `f` is `C^2` then `∂_ μ f` is differentiable.\n- `deriv_commute` : Derivatives on `SpaceTime d` commute (Clairaut's theorem).\n- `deriv_sum_inr` : The derivative along a spatial coordinate in terms of the\n  derivative on `Space d`.\n- `deriv_sum_inl` : The derivative along the temporal coordinate in terms of the\n  derivative on `Time`.\n- `iteratedDeriv` : Iterated derivatives along a multiset of coordinates.\n- `derivOfTempDist` : The derivative of a tempered distribution on `SpaceTime d` along the\n  `μ` coordinate.\n- `derivOfTempDist_commute` : Derivatives of tempered distributions on `SpaceTime d` commute.\n\n## iii. Table of contents\n\n- A. Derivatives of functions on `SpaceTime d`\n  - A.1. The definition of the derivative\n  - A.2. Basic equality lemmas\n  - A.3. Linearity of the derivative\n  - A.4. Smoothness and differentiability of the derivative\n  - A.5. Derivatives commute\n  - A.6. The derivative of a function composed with a Lorentz transformation\n  - A.7. Spacetime derivatives in terms of time and space derivatives\n  - A.8. Iterated derivatives\n- B. Derivatives of distributions\n  - B.1. Commutation of derivatives of distributions\n  - B.2. Lorentz group action on derivatives of distributions\n- C. Derivatives of tensors\n  - C.1. Derivatives of tensors for distributions\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nIn this module we define and prove basic lemmas about derivatives of functions and\ndistributions on `SpaceTime d`.\n\n## ii. Key results\n\n- `deriv` : The derivative of a function `SpaceTime d → M` along the `μ` coordinate.\n- `derivOfManifold` : The derivative of a function from `SpaceTime d` to a manifold along\n  the `μ` coordinate.\n- `contDiff_deriv` : If `f` is `C^{n+1}` then `∂_ μ f` is `C^n`.\n- `differentiable_deriv` : If `f` is `C^2` then `∂_ μ f` is differentiable.\n- `deriv_commute` : Derivatives on `SpaceTime d` commute (Clairaut's theorem).\n- `deriv_sum_inr` : The derivative along a spatial coordinate in terms of the\n  derivative on `Space d`.\n- `deriv_sum_inl` : The derivative along the temporal coordinate in terms of the\n  derivative on `Time`.\n- `iteratedDeriv` : Iterated derivatives along a multiset of coordinates.\n- `iteratedDeriv_mul` : The all-orders Leibniz rule for iterated derivatives.\n- `derivOfTempDist` : The derivative of a tempered distribution on `SpaceTime d` along the\n  `μ` coordinate.\n- `derivOfTempDist_commute` : Derivatives of tempered distributions on `SpaceTime d` commute.\n\n## iii. Table of contents\n\n- A. Derivatives of functions on `SpaceTime d`\n  - A.1. The definition of the derivative\n  - A.2. Basic equality lemmas\n  - A.3. Linearity of the derivative\n  - A.4. Smoothness and differentiability of the derivative\n  - A.5. Derivatives commute\n  - A.6. The derivative of a function composed with a Lorentz transformation\n  - A.7. Spacetime derivatives in terms of time and space derivatives\n  - A.8. Iterated derivatives\n  - A.9. The product rule\n  - A.10. Derivatives of maps into closed subspaces\n- B. Derivatives of distributions\n  - B.1. Commutation of derivatives of distributions\n  - B.2. Lorentz group action on derivatives of distributions\n- C. Derivatives of tensors\n  - C.1. Derivatives of tensors for distributions\n\n## iv. References\n\n* None.",
    "copyright": "2024 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 72,
+     "line": 75,
      "text": "## A. Derivatives of functions on `SpaceTime d`"
     },
     {
-     "line": 78,
+     "line": 81,
      "text": "### A.1. The definition of the derivative"
     },
     {
-     "line": 137,
+     "line": 140,
      "text": "### A.2. Basic equality lemmas"
     },
     {
-     "line": 183,
+     "line": 186,
      "text": "### A.3. Linearity of the derivative"
     },
     {
-     "line": 213,
+     "line": 231,
      "text": "### A.4. Smoothness and differentiability of the derivative"
     },
     {
-     "line": 235,
+     "line": 253,
      "text": "### A.5. Derivatives commute"
     },
     {
-     "line": 271,
+     "line": 289,
      "text": "### A.6. The derivative of a function composed with a Lorentz transformation"
     },
     {
-     "line": 312,
+     "line": 330,
      "text": "### A.7. Spacetime derivatives in terms of time and space derivatives"
     },
     {
-     "line": 373,
+     "line": 391,
      "text": "### A.8. Iterated derivatives\n\nDerivatives along different directions commute for smooth functions, so an iterated derivative of\na smooth function depends only on how many times each direction occurs. We therefore index iterated\nderivatives by a multiset `s` of directions and write `iteratedDeriv s f`. For an arbitrary function\nthe derivatives are taken in the order of the list `s.toList`, and the lemmas that reorder\ndirections assume that `f` is smooth."
     },
     {
-     "line": 446,
+     "line": 476,
+     "text": "### A.9. The product rule\n\nFor functions valued in a normed algebra, `∂_μ (f g) = (∂_μ f) g + f (∂_μ g)`, keeping the order\nof the factors. Iterating, each direction in `s` acts on either `f` or `g`, so `∂^s (f g)` is the\nsum of `(∂^t₁ f) (∂^t₂ g)` over the splits `t₁ + t₂ = s` in `Multiset.antidiagonal s`, the analogue\nof `SpaceTimeAlgebra.iteratedPDeriv_mul` for smooth functions."
+    },
+    {
+     "line": 520,
+     "text": "### A.10. Derivatives of maps into closed subspaces\n\nIf `f` takes values in a closed real subspace, so do its difference quotients and their limits.\nAt points where `f` is not differentiable, its Fréchet derivative is zero, also in the subspace."
+    },
+    {
+     "line": 551,
      "text": "## B. Derivatives of distributions"
     },
     {
-     "line": 490,
+     "line": 595,
      "text": "### B.1. Commutation of derivatives of distributions"
     },
     {
-     "line": 506,
+     "line": 611,
      "text": "### B.2. Lorentz group action on derivatives of distributions\n\nWe now show how the Lorentz group action on distributions interacts with derivatives."
     },
     {
-     "line": 555,
+     "line": 660,
      "text": "## C. Derivatives of tensors\n\nGiven a function `f : SpaceTime d → M` where `M` is a tensor space, we can define the\nderivative of `f` as a tensor. In particular this is `∂_μ f` viewed as a tensor in\n`Lorentz.CoVector d ⊗[ℝ] M`."
     },
     {
-     "line": 635,
+     "line": 740,
      "text": "### C.1. Derivatives of tensors for distributions"
     }
    ],
@@ -7391,7 +7587,7 @@
     {
      "name": "SpaceTime.deriv",
      "kind": "def",
-     "line": 85,
+     "line": 88,
      "doc": "The derivative of a function `SpaceTime d → ℝ` along the `μ` coordinate.",
      "statement": "noncomputable def deriv {M : Type} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) : SpaceTime d → M",
      "sorry": false
@@ -7399,7 +7595,7 @@
     {
      "name": "SpaceTime.deriv_eq",
      "kind": "lemma",
-     "line": 92,
+     "line": 95,
      "doc": "",
      "statement": "lemma deriv_eq {M : Type} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) (y : SpaceTime d) :\n    ∂_ μ f y =\n    fderiv ℝ f y (Lorentz.Vector.basis μ)",
      "sorry": false
@@ -7407,7 +7603,7 @@
     {
      "name": "SpaceTime.derivOfManifold",
      "kind": "def",
-     "line": 100,
+     "line": 103,
      "doc": "The derivative of a function from `SpaceTime d` to a manifold along the `μ`\ncoordinate, as a tangent vector at the value of the function.",
      "statement": "noncomputable def derivOfManifold {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → N) :\n    (y : SpaceTime d) → TangentSpace I (f y)",
      "sorry": false
@@ -7415,7 +7611,7 @@
     {
      "name": "SpaceTime.derivOfManifold_eq",
      "kind": "lemma",
-     "line": 107,
+     "line": 110,
      "doc": "",
      "statement": "lemma derivOfManifold_eq {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → N)\n    (y : SpaceTime d) :\n    derivOfManifold I μ f y =\n      mfderiv 𝓘(ℝ, SpaceTime d) I f y\n        ((Lorentz.Vector.basis μ : SpaceTime d) : TangentSpace 𝓘(ℝ, SpaceTime d) y)",
      "sorry": false
@@ -7423,7 +7619,7 @@
     {
      "name": "SpaceTime.deriv_eq_mfderiv",
      "kind": "lemma",
-     "line": 116,
+     "line": 119,
      "doc": "The spacetime derivative is the manifold derivative for functions into normed spaces.",
      "statement": "lemma deriv_eq_mfderiv {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) (y : SpaceTime d) :\n    deriv μ f y =\n      mfderiv 𝓘(ℝ, SpaceTime d) 𝓘(ℝ, M) f y\n        ((Lorentz.Vector.basis μ : SpaceTime d) : TangentSpace 𝓘(ℝ, SpaceTime d) y)",
      "sorry": false
@@ -7431,7 +7627,7 @@
     {
      "name": "SpaceTime.deriv_eq_derivOfManifold",
      "kind": "lemma",
-     "line": 124,
+     "line": 127,
      "doc": "",
      "statement": "lemma deriv_eq_derivOfManifold {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) (y : SpaceTime d) :\n    deriv μ f y = derivOfManifold 𝓘(ℝ, M) μ f y",
      "sorry": false
@@ -7439,7 +7635,7 @@
     {
      "name": "SpaceTime.derivOfManifold_const",
      "kind": "lemma",
-     "line": 131,
+     "line": 134,
      "doc": "",
      "statement": "lemma derivOfManifold_const {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (n : N) (y : SpaceTime d) :\n    derivOfManifold I μ (fun _ : SpaceTime d => n) y = 0",
      "sorry": false
@@ -7447,7 +7643,7 @@
     {
      "name": "SpaceTime.differentiable_vector",
      "kind": "lemma",
-     "line": 145,
+     "line": 148,
      "doc": "",
      "statement": "lemma differentiable_vector {d : ℕ} (f : SpaceTime d → Lorentz.Vector d) :\n    (∀ ν, Differentiable ℝ (fun x => f x ν)) ↔ Differentiable ℝ f",
      "sorry": false
@@ -7455,7 +7651,7 @@
     {
      "name": "SpaceTime.contDiff_vector",
      "kind": "lemma",
-     "line": 152,
+     "line": 155,
      "doc": "",
      "statement": "lemma contDiff_vector {d : ℕ} (f : SpaceTime d → Lorentz.Vector d) :\n    (∀ ν, ContDiff ℝ n (fun x => f x ν)) ↔ ContDiff ℝ n f",
      "sorry": false
@@ -7463,7 +7659,7 @@
     {
      "name": "SpaceTime.fderiv_vector",
      "kind": "lemma",
-     "line": 159,
+     "line": 162,
      "doc": "",
      "statement": "lemma fderiv_vector {d : ℕ} (f : SpaceTime d → Lorentz.Vector d)\n    (hf : Differentiable ℝ f) (y dt : SpaceTime d) (ν : Fin 1 ⊕ Fin d) :\n    fderiv ℝ f y dt ν = fderiv ℝ (fun x => f x ν) y dt",
      "sorry": false
@@ -7471,7 +7667,7 @@
     {
      "name": "SpaceTime.deriv_apply_eq",
      "kind": "lemma",
-     "line": 167,
+     "line": 170,
      "doc": "",
      "statement": "lemma deriv_apply_eq {d : ℕ} (μ ν : Fin 1 ⊕ Fin d) (f : SpaceTime d → Lorentz.Vector d)\n    (hf : Differentiable ℝ f)\n    (y : SpaceTime d) :\n    ∂_ μ f y ν = fderiv ℝ (fun x => f x ν) y (Lorentz.Vector.basis μ)",
      "sorry": false
@@ -7479,15 +7675,23 @@
     {
      "name": "SpaceTime.deriv_coord",
      "kind": "lemma",
-     "line": 174,
+     "line": 177,
      "doc": "",
      "statement": "lemma deriv_coord {d : ℕ} (μ ν : Fin 1 ⊕ Fin d) :\n    ∂_ μ (fun x => x ν) = if μ = ν then 1 else 0",
      "sorry": false
     },
     {
+     "name": "SpaceTime.deriv_const",
+     "kind": "lemma",
+     "line": 194,
+     "doc": "The derivative of a constant function on spacetime vanishes.",
+     "statement": "lemma deriv_const {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    (μ : Fin 1 ⊕ Fin d) (m : M) :\n    ∂_ μ (fun _ => m) = 0",
+     "sorry": false
+    },
+    {
      "name": "SpaceTime.deriv_zero",
      "kind": "lemma",
-     "line": 190,
+     "line": 200,
      "doc": "",
      "statement": "lemma deriv_zero {d : ℕ} (μ : Fin 1 ⊕ Fin d) : SpaceTime.deriv μ (fun _ => (0 : ℝ)) = 0",
      "sorry": false
@@ -7495,7 +7699,7 @@
     {
      "name": "SpaceTime.deriv_add",
      "kind": "lemma",
-     "line": 196,
+     "line": 205,
      "doc": "Derivatives on spacetime distribute over addition.",
      "statement": "lemma deriv_add {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    (μ : Fin 1 ⊕ Fin d) (f g : SpaceTime d → M) (hf : Differentiable ℝ f)\n    (hg : Differentiable ℝ g) :\n    ∂_ μ (f + g) = ∂_ μ f + ∂_ μ g",
      "sorry": false
@@ -7503,15 +7707,23 @@
     {
      "name": "SpaceTime.deriv_const_smul",
      "kind": "lemma",
-     "line": 204,
+     "line": 213,
      "doc": "Derivatives on spacetime commute with multiplication by a constant.",
      "statement": "lemma deriv_const_smul {M R : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] [Semiring R]\n    [Module R M] [SMulCommClass ℝ R M] [ContinuousConstSMul R M] {d : ℕ}\n    (μ : Fin 1 ⊕ Fin d) (c : R) {f : SpaceTime d → M} (hf : Differentiable ℝ f) :\n    ∂_ μ (c • f) = c • ∂_ μ f",
      "sorry": false
     },
     {
-     "name": "SpaceTime.contDiff_deriv",
+     "name": "SpaceTime.deriv_clm_comp",
      "kind": "lemma",
      "line": 221,
+     "doc": "Derivatives on spacetime commute with continuous linear maps.",
+     "statement": "lemma deriv_clm_comp {M N : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    [NormedAddCommGroup N] [NormedSpace ℝ N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (L : M →L[ℝ] N)\n    {f : SpaceTime d → M} (hf : Differentiable ℝ f) :\n    ∂_ μ (L ∘ f) = L ∘ ∂_ μ f",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.contDiff_deriv",
+     "kind": "lemma",
+     "line": 239,
      "doc": "If `f` is `C^{n+1}` then `∂_ μ f` is `C^n`.",
      "statement": "lemma contDiff_deriv {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    {n : WithTop ℕ∞} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) (hf : ContDiff ℝ (n + 1) f) :\n    ContDiff ℝ n (∂_ μ f)",
      "sorry": false
@@ -7519,7 +7731,7 @@
     {
      "name": "SpaceTime.differentiable_deriv",
      "kind": "lemma",
-     "line": 230,
+     "line": 248,
      "doc": "If `f` is `C^2` then `∂_ μ f` is differentiable.",
      "statement": "lemma differentiable_deriv {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) (hf : ContDiff ℝ 2 f) :\n    Differentiable ℝ (∂_ μ f)",
      "sorry": false
@@ -7527,7 +7739,7 @@
     {
      "name": "SpaceTime.deriv_commute",
      "kind": "lemma",
-     "line": 242,
+     "line": 260,
      "doc": "Derivatives on spacetime commute with one another (Clairaut's theorem).",
      "statement": "lemma deriv_commute {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    (μ ν : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) (hf : ContDiff ℝ 2 f) :\n    ∂_ μ (∂_ ν f) = ∂_ ν (∂_ μ f)",
      "sorry": false
@@ -7535,7 +7747,7 @@
     {
      "name": "SpaceTime.foldl_deriv_perm",
      "kind": "lemma",
-     "line": 259,
+     "line": 277,
      "doc": "For a smooth function, iterated derivatives along a list of directions do not depend on the\norder of the list.",
      "statement": "lemma foldl_deriv_perm {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    {l₁ l₂ : List (Fin 1 ⊕ Fin d)} (h : l₁.Perm l₂) {f : SpaceTime d → M}\n    (hf : ContDiff ℝ ∞ f) :\n    l₁.foldl (fun g μ => ∂_ μ g) f = l₂.foldl (fun g μ => ∂_ μ g) f",
      "sorry": false
@@ -7543,7 +7755,7 @@
     {
      "name": "SpaceTime.deriv_comp_lorentz_action",
      "kind": "lemma",
-     "line": 277,
+     "line": 295,
      "doc": "",
      "statement": "lemma deriv_comp_lorentz_action {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    (μ : Fin 1 ⊕ Fin d)\n    (f : SpaceTime d → M) (hf : Differentiable ℝ f) (Λ : LorentzGroup d)\n    (x : SpaceTime d) :\n    ∂_ μ (fun x => f (Λ • x)) x = ∑ ν, Λ.1 ν μ • ∂_ ν f (Λ • x)",
      "sorry": false
@@ -7551,7 +7763,7 @@
     {
      "name": "SpaceTime.deriv_equivariant",
      "kind": "lemma",
-     "line": 295,
+     "line": 313,
      "doc": "",
      "statement": "lemma deriv_equivariant (f : SpaceTime d → M) (Λ : LorentzGroup d) (x : SpaceTime d)\n    (hf : Differentiable ℝ f) (μ : Fin 1 ⊕ Fin d) :\n    ∂_ μ (fun x => Λ • f (Λ⁻¹ • x)) x =\n    ∑ ν, Λ⁻¹.1 ν μ • Λ • ∂_ ν f (Λ⁻¹ • x)",
      "sorry": false
@@ -7559,7 +7771,7 @@
     {
      "name": "SpaceTime.deriv_sum_inr",
      "kind": "lemma",
-     "line": 318,
+     "line": 336,
      "doc": "",
      "statement": "lemma deriv_sum_inr {d : ℕ} {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (c : SpeedOfLight) (f : SpaceTime d → M)\n    (hf : Differentiable ℝ f) (x : SpaceTime d) (i : Fin d) :\n    ∂_ (Sum.inr i) f x\n    = Space.deriv i (fun y => f ((toTimeAndSpace c).symm ((toTimeAndSpace c x).1, y)))\n      (toTimeAndSpace c x).2",
      "sorry": false
@@ -7567,7 +7779,7 @@
     {
      "name": "SpaceTime.deriv_sum_inl",
      "kind": "lemma",
-     "line": 343,
+     "line": 361,
      "doc": "",
      "statement": "lemma deriv_sum_inl {d : ℕ} {M : Type} [NormedAddCommGroup M]\n    [NormedSpace ℝ M] (c : SpeedOfLight) (f : SpaceTime d → M)\n    (hf : Differentiable ℝ f) (x : SpaceTime d) :\n    ∂_ (Sum.inl 0) f x\n    = (1/(c : ℝ)) • Time.deriv (fun t => f ((toTimeAndSpace c).symm (t, (toTimeAndSpace c x).2)))\n      (toTimeAndSpace c x).1",
      "sorry": false
@@ -7575,7 +7787,7 @@
     {
      "name": "SpaceTime.iteratedDeriv",
      "kind": "def",
-     "line": 386,
+     "line": 404,
      "doc": "The iterated derivative of `f`, differentiating once along each element of `s`.",
      "statement": "noncomputable def iteratedDeriv {M : Type} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    {d : ℕ} (s : Multiset (Fin 1 ⊕ Fin d)) (f : SpaceTime d → M) : SpaceTime d → M",
      "sorry": false
@@ -7583,7 +7795,7 @@
     {
      "name": "SpaceTime.iteratedDeriv_zero",
      "kind": "lemma",
-     "line": 391,
+     "line": 409,
      "doc": "",
      "statement": "lemma iteratedDeriv_zero {M : Type} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M] {d : ℕ}\n    (f : SpaceTime d → M) :\n    iteratedDeriv 0 f = f",
      "sorry": false
@@ -7591,7 +7803,7 @@
     {
      "name": "SpaceTime.iteratedDeriv_singleton",
      "kind": "lemma",
-     "line": 397,
+     "line": 415,
      "doc": "",
      "statement": "lemma iteratedDeriv_singleton {M : Type} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) :\n    iteratedDeriv {μ} f = ∂_ μ f",
      "sorry": false
@@ -7599,7 +7811,7 @@
     {
      "name": "SpaceTime.contDiff_iteratedDeriv",
      "kind": "lemma",
-     "line": 403,
+     "line": 421,
      "doc": "Iterated derivatives of a smooth function are smooth.",
      "statement": "lemma contDiff_iteratedDeriv {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    (s : Multiset (Fin 1 ⊕ Fin d)) {f : SpaceTime d → M} (hf : ContDiff ℝ ∞ f) :\n    ContDiff ℝ ∞ (iteratedDeriv s f)",
      "sorry": false
@@ -7607,7 +7819,7 @@
     {
      "name": "SpaceTime.iteratedDeriv_cons",
      "kind": "lemma",
-     "line": 412,
+     "line": 430,
      "doc": "An iterated derivative of a smooth function may begin with any of its directions.",
      "statement": "lemma iteratedDeriv_cons {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    (μ : Fin 1 ⊕ Fin d) (s : Multiset (Fin 1 ⊕ Fin d)) {f : SpaceTime d → M}\n    (hf : ContDiff ℝ ∞ f) :\n    iteratedDeriv (μ ::ₘ s) f = iteratedDeriv s (∂_ μ f)",
      "sorry": false
@@ -7615,7 +7827,7 @@
     {
      "name": "SpaceTime.iteratedDeriv_add",
      "kind": "lemma",
-     "line": 421,
+     "line": 439,
      "doc": "Iterated derivatives of smooth functions distribute over addition.",
      "statement": "lemma iteratedDeriv_add {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    (s : Multiset (Fin 1 ⊕ Fin d)) {f g : SpaceTime d → M} (hf : ContDiff ℝ ∞ f)\n    (hg : ContDiff ℝ ∞ g) :\n    iteratedDeriv s (f + g) = iteratedDeriv s f + iteratedDeriv s g",
      "sorry": false
@@ -7623,15 +7835,55 @@
     {
      "name": "SpaceTime.iteratedDeriv_const_smul",
      "kind": "lemma",
-     "line": 434,
+     "line": 452,
      "doc": "Iterated derivatives of smooth functions commute with multiplication by a constant.",
      "statement": "lemma iteratedDeriv_const_smul {M R : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] [Semiring R]\n    [Module R M] [SMulCommClass ℝ R M] [ContinuousConstSMul R M] {d : ℕ}\n    (s : Multiset (Fin 1 ⊕ Fin d)) (c : R) {f : SpaceTime d → M} (hf : ContDiff ℝ ∞ f) :\n    iteratedDeriv s (c • f) = c • iteratedDeriv s f",
      "sorry": false
     },
     {
+     "name": "SpaceTime.iteratedDeriv_clm_comp",
+     "kind": "lemma",
+     "line": 465,
+     "doc": "Iterated derivatives of smooth functions commute with continuous linear maps.",
+     "statement": "lemma iteratedDeriv_clm_comp {M N : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    [NormedAddCommGroup N] [NormedSpace ℝ N] {d : ℕ} (s : Multiset (Fin 1 ⊕ Fin d))\n    (L : M →L[ℝ] N) {f : SpaceTime d → M} (hf : ContDiff ℝ ∞ f) :\n    iteratedDeriv s (L ∘ f) = L ∘ iteratedDeriv s f",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_mul",
+     "kind": "lemma",
+     "line": 489,
+     "doc": "The product rule for derivatives on spacetime.",
+     "statement": "lemma deriv_mul {𝔸 : Type} [NormedRing 𝔸] [NormedAlgebra ℝ 𝔸] {d : ℕ} (μ : Fin 1 ⊕ Fin d)\n    {f g : SpaceTime d → 𝔸} (hf : Differentiable ℝ f) (hg : Differentiable ℝ g) :\n    ∂_ μ (f * g) = ∂_ μ f * g + f * ∂_ μ g",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.iteratedDeriv_mul",
+     "kind": "lemma",
+     "line": 497,
+     "doc": "The all-orders Leibniz rule for iterated derivatives of smooth functions on spacetime.",
+     "statement": "lemma iteratedDeriv_mul {𝔸 : Type} [NormedRing 𝔸] [NormedAlgebra ℝ 𝔸] {d : ℕ}\n    (s : Multiset (Fin 1 ⊕ Fin d)) {f g : SpaceTime d → 𝔸} (hf : ContDiff ℝ ∞ f)\n    (hg : ContDiff ℝ ∞ g) :\n    iteratedDeriv s (f * g) =\n      (s.antidiagonal.map fun p => iteratedDeriv p.1 f * iteratedDeriv p.2 g).sum",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_mem_of_isClosed",
+     "kind": "lemma",
+     "line": 530,
+     "doc": "Each spacetime derivative of a map valued in a closed real subspace remains in that subspace.",
+     "statement": "lemma deriv_mem_of_isClosed {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    {S : Submodule ℝ M} (hS : IsClosed (S : Set M)) (μ : Fin 1 ⊕ Fin d)\n    {f : SpaceTime d → M} (hmem : ∀ x, f x ∈ S) (x : SpaceTime d) :\n    ∂_ μ f x ∈ S",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.iteratedDeriv_mem_of_isClosed",
+     "kind": "lemma",
+     "line": 542,
+     "doc": "All iterated derivatives of a map valued in a closed real subspace remain in that\nsubspace.",
+     "statement": "lemma iteratedDeriv_mem_of_isClosed {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    {S : Submodule ℝ M} (hS : IsClosed (S : Set M)) (s : Multiset (Fin 1 ⊕ Fin d))\n    {f : SpaceTime d → M} (hmem : ∀ x, f x ∈ S) (x : SpaceTime d) :\n    iteratedDeriv s f x ∈ S",
+     "sorry": false
+    },
+    {
      "name": "SpaceTime.derivOfTempDist",
      "kind": "def",
-     "line": 456,
+     "line": 561,
      "doc": "Given a tempered distribution (function) `f : SpaceTime d →d[ℝ] M` the derivative\nof `f` in direction `μ`.",
      "statement": "noncomputable def derivOfTempDist {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin 1 ⊕ Fin d) : ((SpaceTime d) →d[ℝ] M) →ₗ[ℝ] (SpaceTime d) →d[ℝ] M",
      "sorry": false
@@ -7639,7 +7891,7 @@
     {
      "name": "SpaceTime.derivOfTempDist_apply",
      "kind": "lemma",
-     "line": 471,
+     "line": 576,
      "doc": "",
      "statement": "lemma derivOfTempDist_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin 1 ⊕ Fin d) (f : (SpaceTime d) →d[ℝ] M) (ε : 𝓢(SpaceTime d, ℝ)) :\n    derivOfTempDist μ f ε = fderivD ℝ f ε (Lorentz.Vector.basis μ)",
      "sorry": false
@@ -7647,7 +7899,7 @@
     {
      "name": "SpaceTime.derivOfTempDist_apply'",
      "kind": "lemma",
-     "line": 476,
+     "line": 581,
      "doc": "",
      "statement": "lemma derivOfTempDist_apply' {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin 1 ⊕ Fin d) (f : (SpaceTime d) →d[ℝ] M) (ε : 𝓢(SpaceTime d, ℝ)) :\n    derivOfTempDist μ f ε =\n    - f ((SchwartzMap.evalCLM ℝ (SpaceTime d) ℝ (Lorentz.Vector.basis μ))\n    ((fderivCLM ℝ (SpaceTime d) ℝ) ε))",
      "sorry": false
@@ -7655,7 +7907,7 @@
     {
      "name": "SpaceTime.apply_fderiv_eq_derivOfTempDist",
      "kind": "lemma",
-     "line": 483,
+     "line": 588,
      "doc": "",
      "statement": "lemma apply_fderiv_eq_derivOfTempDist {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin 1 ⊕ Fin d) (f : (SpaceTime d) →d[ℝ] M) (ε : 𝓢(SpaceTime d, ℝ)) :\n    f ((SchwartzMap.evalCLM ℝ (SpaceTime d) ℝ (Lorentz.Vector.basis μ))\n    ((fderivCLM ℝ (SpaceTime d) ℝ) ε)) =\n    - derivOfTempDist μ f ε",
      "sorry": false
@@ -7663,7 +7915,7 @@
     {
      "name": "SpaceTime.derivOfTempDist_commute",
      "kind": "lemma",
-     "line": 497,
+     "line": 602,
      "doc": "",
      "statement": "lemma derivOfTempDist_commute {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ ν : Fin 1 ⊕ Fin d) (f : (SpaceTime d) →d[ℝ] M) :\n    derivOfTempDist μ (derivOfTempDist ν f) = derivOfTempDist ν (derivOfTempDist μ f)",
      "sorry": false
@@ -7671,7 +7923,7 @@
     {
      "name": "SpaceTime.derivOfTempDist_comp_lorentz_action",
      "kind": "lemma",
-     "line": 514,
+     "line": 619,
      "doc": "",
      "statement": "lemma derivOfTempDist_comp_lorentz_action {μ : Fin 1 ⊕ Fin d} (Λ : LorentzGroup d)\n    (f : (SpaceTime d) →d[ℝ] M) :\n    derivOfTempDist μ (Λ • f) = ∑ ν, Λ⁻¹.1 ν μ • (Λ • derivOfTempDist ν f)",
      "sorry": false
@@ -7679,7 +7931,7 @@
     {
      "name": "SpaceTime.derivOfTensor",
      "kind": "def",
-     "line": 567,
+     "line": 672,
      "doc": "The derivative of a tensor, as a tensor.",
      "statement": "def derivOfTensor (f : SpaceTime d → M) :\n    SpaceTime d → Lorentz.CoVector d ⊗[ℝ] M",
      "sorry": false
@@ -7687,7 +7939,7 @@
     {
      "name": "SpaceTime.derivOfTensor_equivariant",
      "kind": "lemma",
-     "line": 571,
+     "line": 676,
      "doc": "",
      "statement": "lemma derivOfTensor_equivariant (f : SpaceTime d → M) (Λ : LorentzGroup d) (x : SpaceTime d)\n    (hf : Differentiable ℝ f) :\n    derivOfTensor (fun x => Λ • f (Λ⁻¹ • x)) x =\n    Λ • derivOfTensor f (Λ⁻¹ • x)",
      "sorry": false
@@ -7695,7 +7947,7 @@
     {
      "name": "SpaceTime.derivOfTensor_toTensor_basis_repr",
      "kind": "lemma",
-     "line": 590,
+     "line": 695,
      "doc": "",
      "statement": "lemma derivOfTensor_toTensor_basis_repr\n    {f : SpaceTime d → M}\n    (hf : Differentiable ℝ f) (x : SpaceTime d)\n    (b : Tensor.ComponentIdx (Fin.append ![realLorentzTensor.Color.down] c)) :\n    (Tensor.basis _).repr (Tensorial.toTensor (derivOfTensor f x)) b =\n    ∂_ (Lorentz.CoVector.indexEquiv (ComponentIdx.prod b).1)\n      (fun x => (Tensor.basis _).repr (Tensorial.toTensor (f x))\n        (ComponentIdx.prod b).2) x",
      "sorry": false
@@ -7703,7 +7955,7 @@
     {
      "name": "SpaceTime.derivOfTensor_eq_sum_tensor_basis",
      "kind": "lemma",
-     "line": 625,
+     "line": 730,
      "doc": "The expansion of `tensorDeriv` in terms of the tensor basis vector.",
      "statement": "lemma derivOfTensor_eq_sum_tensor_basis\n    {f : SpaceTime d → M} (hf : Differentiable ℝ f) (x : SpaceTime d) :\n    derivOfTensor f x = ∑ b, ∂_ (CoVector.indexEquiv (ComponentIdx.prod b).1)\n      (fun x => (Tensor.basis _).repr (toTensor (f x)) (ComponentIdx.prod b).2) x •\n    toTensor.symm (Tensor.basis _ b)",
      "sorry": false
@@ -7711,7 +7963,7 @@
     {
      "name": "SpaceTime.derivOfDistTensor",
      "kind": "def",
-     "line": 642,
+     "line": 747,
      "doc": "The derivative of a tensor, as a tensor for distributions.",
      "statement": "def derivOfDistTensor {M d} [NormedAddCommGroup M]\n    [InnerProductSpace ℝ M] [FiniteDimensional ℝ M] :\n    ((SpaceTime d) →d[ℝ] M) →ₗ[ℝ] ((SpaceTime d) →d[ℝ] Lorentz.CoVector d ⊗[ℝ] M)",
      "sorry": false
@@ -7719,7 +7971,7 @@
     {
      "name": "SpaceTime.derivOfDistTensor_apply",
      "kind": "lemma",
-     "line": 672,
+     "line": 777,
      "doc": "",
      "statement": "lemma derivOfDistTensor_apply {M d} [NormedAddCommGroup M]\n    [InnerProductSpace ℝ M] [FiniteDimensional ℝ M] (f : (SpaceTime d) →d[ℝ] M)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    derivOfDistTensor f ε = ∑ μ, (Lorentz.CoVector.basis μ) ⊗ₜ derivOfTempDist μ f ε",
      "sorry": false
@@ -7727,7 +7979,7 @@
     {
      "name": "SpaceTime.derivOfDistTensor_equivariant",
      "kind": "lemma",
-     "line": 678,
+     "line": 783,
      "doc": "",
      "statement": "lemma derivOfDistTensor_equivariant {M : Type} [NormedAddCommGroup M]\n    [InnerProductSpace ℝ M] [FiniteDimensional ℝ M] [(realLorentzTensor d).Tensorial c M]\n    (f : (SpaceTime d) →d[ℝ] M) (Λ : LorentzGroup d) :\n    derivOfDistTensor (Λ • f) = Λ • derivOfDistTensor f",
      "sorry": false
@@ -7735,7 +7987,7 @@
     {
      "name": "SpaceTime.derivOfDistTensor_toTensor_basis_repr",
      "kind": "lemma",
-     "line": 702,
+     "line": 807,
      "doc": "",
      "statement": "lemma derivOfDistTensor_toTensor_basis_repr {M : Type} [NormedAddCommGroup M]\n    [InnerProductSpace ℝ M] [FiniteDimensional ℝ M] [(realLorentzTensor d).Tensorial c M]\n    {f : (SpaceTime d) →d[ℝ] M}\n    (ε : 𝓢(SpaceTime d, ℝ))\n    (b : Tensor.ComponentIdx (Fin.append ![realLorentzTensor.Color.down] c)) :\n    (Tensor.basis _).repr (Tensorial.toTensor (derivOfDistTensor f ε)) b =\n    (Tensor.basis _).repr (Tensorial.toTensor\n    (derivOfTempDist (Lorentz.CoVector.indexEquiv (ComponentIdx.prod b).1) f ε))\n    (ComponentIdx.prod b).2",
      "sorry": false
@@ -7895,23 +8147,23 @@
      "text": "## B. Iterated formal partial derivatives\n\n### B.1. Commutation of formal partial derivatives\n\n`pderiv μ` differentiates a series term by term with the power rule in `x^μ`, treating the other\nvariables as constants. Formal partial derivatives in different directions commute, so an iterated\nderivative depends only on how many times each direction occurs. We therefore index iterated\nderivatives by a multiset `s` of directions (an unordered list in which repetition is allowed) and\nwrite `∂^s f` for `iteratedPDeriv s f`. For example, the multiset containing `μ` twice and `ν` once\ngives `∂_μ ∂_μ ∂_ν f`."
     },
     {
-     "line": 141,
+     "line": 156,
      "text": "### B.2. Base-point values of iterated derivatives\n\nFor a power series in one variable, the `n`-th derivative at `0` is `n!` times the coefficient of\n`xⁿ`. This section proves the analogue in several variables, on which the rest of the file is\nbuilt. We write `(∂^s f)(0)` for the constant coefficient of `∂^s f`, which is its value at the base\npoint where every `x^μ` is zero, and call the family `s ↦ (∂^s f)(0)` the base-point derivative\nvalues of `f`. A multiset `s` determines the monomial `x^s`, containing each `x^μ` as often as `μ`\noccurs in `s`, and the number `s!`, the product of the factorials of these multiplicities. Applying\n`∂^s` turns `x^s` into the constant `s!`, while every other monomial ends up either zero or without\na constant term, so `(∂^s f)(0)` is `s!` times the coefficient of `x^s` in `f`."
     },
     {
-     "line": 176,
+     "line": 191,
      "text": "### B.3. The Leibniz rule\n\nTo apply `∂^s` to `f g`, each direction in `s` acts on either `f` or `g`, so `∂^s (f g)` is a sum\nof `(∂^t₁ f) (∂^t₂ g)` over the splits `t₁ + t₂ = s` in `Multiset.antidiagonal s`. Each split\nappears once for every assignment of the elements of `s` that produces it, so repeated directions\ngive multiplicities: `∂_μ² (f g) = (∂_μ² f) g + 2 (∂_μ f) (∂_μ g) + f (∂_μ² g)`. The same formula\nholds for base-point derivative values, but not for the Taylor coefficients, which are divided by\n`s!`."
     },
     {
-     "line": 207,
+     "line": 222,
      "text": "## C. Series with equal derivative values\n\nSince `s!` is nonzero, the coefficient of `x^s` in `f` is `(∂^s f)(0)` divided by `s!`. Two series\nwith the same base-point derivative values therefore have the same coefficients, and so are\nequal. Similarly, a series whose first derivatives all vanish is the constant series given by its\nbase-point value."
     },
     {
-     "line": 235,
+     "line": 250,
      "text": "## D. Series from derivative values\n\n### D.1. Series with prescribed derivative values\n\nA family `F` of complex numbers indexed by multisets defines the series `ofDerivValues F`, whose\ncoefficient of `x^s` is `F s` divided by `s!`. By B.2, its base-point derivative values are the\nvalues of `F`. Applied to the base-point derivative values of a series `f`, this construction\nreturns `f`, which is Taylor's formula `f = Σ_s (∂^s f)(0) / s! · x^s` (Haukkanen, Theorem 4.1)."
     },
     {
-     "line": 271,
+     "line": 286,
      "text": "### D.2. The linear equivalence\n\nThe two constructions are mutually inverse and `ℂ`-linear, so together they form the linear\nequivalence `derivValuesEquiv` between the spacetime algebra and `Multiset (Fin 1 ⊕ Fin 3) → ℂ`."
     }
    ],
@@ -7981,9 +8233,25 @@
      "sorry": false
     },
     {
+     "name": "SpaceTimeAlgebra.iteratedPDeriv_smul",
+     "kind": "lemma",
+     "line": 142,
+     "doc": "Iterated formal derivatives preserve complex scalar multiplication.",
+     "statement": "lemma iteratedPDeriv_smul (s : Multiset (Fin 1 ⊕ Fin 3)) (c : ℂ) (f : SpaceTimeAlgebra) :\n    iteratedPDeriv s (c • f) = c • iteratedPDeriv s f",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.iteratedPDeriv_zero_apply",
+     "kind": "lemma",
+     "line": 150,
+     "doc": "The iterated formal derivative of the zero series vanishes.",
+     "statement": "lemma iteratedPDeriv_zero_apply (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    iteratedPDeriv s (0 : SpaceTimeAlgebra) = 0",
+     "sorry": false
+    },
+    {
      "name": "SpaceTimeAlgebra.constantCoeff_iteratedPDeriv",
      "kind": "lemma",
-     "line": 157,
+     "line": 172,
      "doc": "The base-point value of `∂^s f` is `s!` times the coefficient of `x^s` in `f`.",
      "statement": "lemma constantCoeff_iteratedPDeriv (s : Multiset (Fin 1 ⊕ Fin 3)) (f : SpaceTimeAlgebra) :\n    constantCoeff (iteratedPDeriv s f) =\n      ((∏ ν, (s.count ν).factorial : ℕ) : ℂ) * coeff (Multiset.toFinsupp s) f",
      "sorry": false
@@ -7991,7 +8259,7 @@
     {
      "name": "SpaceTimeAlgebra.iteratedPDeriv_mul",
      "kind": "lemma",
-     "line": 190,
+     "line": 205,
      "doc": "The all-orders Leibniz rule for iterated formal partial derivatives.",
      "statement": "lemma iteratedPDeriv_mul (s : Multiset (Fin 1 ⊕ Fin 3)) (f g : SpaceTimeAlgebra) :\n    iteratedPDeriv s (f * g) =\n      (s.antidiagonal.map fun p => iteratedPDeriv p.1 f * iteratedPDeriv p.2 g).sum",
      "sorry": false
@@ -7999,7 +8267,7 @@
     {
      "name": "SpaceTimeAlgebra.constantCoeff_iteratedPDeriv_mul",
      "kind": "lemma",
-     "line": 201,
+     "line": 216,
      "doc": "The Leibniz rule for the base-point derivative values of a product.",
      "statement": "lemma constantCoeff_iteratedPDeriv_mul (s : Multiset (Fin 1 ⊕ Fin 3)) (f g : SpaceTimeAlgebra) :\n    constantCoeff (iteratedPDeriv s (f * g)) =\n      (s.antidiagonal.map fun p =>\n        constantCoeff (iteratedPDeriv p.1 f) * constantCoeff (iteratedPDeriv p.2 g)).sum",
      "sorry": false
@@ -8007,7 +8275,7 @@
     {
      "name": "SpaceTimeAlgebra.ext_of_constantCoeff_iteratedPDeriv",
      "kind": "lemma",
-     "line": 219,
+     "line": 234,
      "doc": "Series whose iterated derivatives have the same base-point values are equal.",
      "statement": "lemma ext_of_constantCoeff_iteratedPDeriv {f g : SpaceTimeAlgebra}\n    (h : ∀ s, constantCoeff (iteratedPDeriv s f) = constantCoeff (iteratedPDeriv s g)) :\n    f = g",
      "sorry": false
@@ -8015,7 +8283,7 @@
     {
      "name": "SpaceTimeAlgebra.eq_C_of_pderiv_eq_zero",
      "kind": "lemma",
-     "line": 231,
+     "line": 246,
      "doc": "A series with vanishing first derivatives is constant.",
      "statement": "lemma eq_C_of_pderiv_eq_zero {f : SpaceTimeAlgebra} (hf : ∀ μ, pderiv μ f = 0) :\n    f = C (constantCoeff f)",
      "sorry": false
@@ -8023,7 +8291,7 @@
     {
      "name": "SpaceTimeAlgebra.ofDerivValues",
      "kind": "def",
-     "line": 249,
+     "line": 264,
      "doc": "The series whose base-point derivative values are `F`.",
      "statement": "noncomputable def ofDerivValues (F : Multiset (Fin 1 ⊕ Fin 3) → ℂ) : SpaceTimeAlgebra",
      "sorry": false
@@ -8031,7 +8299,7 @@
     {
      "name": "SpaceTimeAlgebra.coeff_ofDerivValues",
      "kind": "lemma",
-     "line": 252,
+     "line": 267,
      "doc": "",
      "statement": "lemma coeff_ofDerivValues (F : Multiset (Fin 1 ⊕ Fin 3) → ℂ) (m : (Fin 1 ⊕ Fin 3) →₀ ℕ) :\n    coeff m (ofDerivValues F) =\n      ((∏ ν, (m ν).factorial : ℕ) : ℂ)⁻¹ * F (Finsupp.toMultiset m)",
      "sorry": false
@@ -8039,7 +8307,7 @@
     {
      "name": "SpaceTimeAlgebra.constantCoeff_iteratedPDeriv_ofDerivValues",
      "kind": "lemma",
-     "line": 258,
+     "line": 273,
      "doc": "The base-point derivative values of `ofDerivValues F` are `F`.",
      "statement": "lemma constantCoeff_iteratedPDeriv_ofDerivValues (F : Multiset (Fin 1 ⊕ Fin 3) → ℂ)\n    (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    constantCoeff (iteratedPDeriv s (ofDerivValues F)) = F s",
      "sorry": false
@@ -8047,7 +8315,7 @@
     {
      "name": "SpaceTimeAlgebra.ofDerivValues_constantCoeff_iteratedPDeriv",
      "kind": "lemma",
-     "line": 267,
+     "line": 282,
      "doc": "A series is recovered from its base-point derivative values by `ofDerivValues`.",
      "statement": "lemma ofDerivValues_constantCoeff_iteratedPDeriv (f : SpaceTimeAlgebra) :\n    ofDerivValues (fun s => constantCoeff (iteratedPDeriv s f)) = f",
      "sorry": false
@@ -8055,7 +8323,7 @@
     {
      "name": "SpaceTimeAlgebra.derivValuesEquiv",
      "kind": "def",
-     "line": 281,
+     "line": 296,
      "doc": "The linear equivalence between series and their base-point derivative values.",
      "statement": "noncomputable def derivValuesEquiv : SpaceTimeAlgebra ≃ₗ[ℂ] (Multiset (Fin 1 ⊕ Fin 3) → ℂ)",
      "sorry": false
@@ -8063,7 +8331,7 @@
     {
      "name": "SpaceTimeAlgebra.derivValuesEquiv_apply",
      "kind": "lemma",
-     "line": 291,
+     "line": 306,
      "doc": "",
      "statement": "lemma derivValuesEquiv_apply (f : SpaceTimeAlgebra) (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    derivValuesEquiv f s = constantCoeff (iteratedPDeriv s f)",
      "sorry": false
@@ -8071,9 +8339,229 @@
     {
      "name": "SpaceTimeAlgebra.derivValuesEquiv_symm_apply",
      "kind": "lemma",
-     "line": 295,
+     "line": 310,
      "doc": "",
      "statement": "lemma derivValuesEquiv_symm_apply (F : Multiset (Fin 1 ⊕ Fin 3) → ℂ) :\n    derivValuesEquiv.symm F = ofDerivValues F",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean",
+   "module": "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix",
+   "title": "Matrices over the spacetime algebra",
+   "doc": "Matrices of jets are determined by, and can be built from, their base-point Taylor data.\n\n## i. Overview\n\nA jet is determined by the base-point values of its iterated derivatives, and every family of\nsuch values is realized by a jet, `SpaceTimeAlgebra.ofDerivValues`. This file\ncarries these two facts, Taylor determinacy and Taylor completeness, over to matrices of jets\nentrywise. `taylorMatrix` builds the matrix of jets with prescribed base-point Taylor data, and\n`derivValueMatrix` reads the base-point Taylor data off a matrix of jets. They are what make a\nLie algebra jet of a matrix gauge group determined by, and freely prescribed through, its\nbase-point Taylor data.\n\n## ii. Key results\n\n- `SpaceTimeAlgebra.taylorMatrix` : the matrix of jets with prescribed base-point Taylor data.\n- `SpaceTimeAlgebra.map_constantCoeff_iteratedPDeriv_taylorMatrix` : Taylor completeness for\n  matrices of jets.\n- `SpaceTimeAlgebra.derivValueMatrix` : the base-point Taylor data of a matrix of jets.\n- `SpaceTimeAlgebra.derivValueMatrix_eq_smul_map_coeff` : the base-point derivative along\n  `s` is `s!` times the matrix of Taylor coefficients of `x^s`.\n- `SpaceTimeAlgebra.matrix_ext_of_derivValueMatrix` : Taylor determinacy for matrices of jets.\n\n## iii. Table of contents\n\n- A. Taylor completeness\n- B. Base-point derivatives of matrices of jets\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Jinzheng Li",
+   "sections": [
+    {
+     "line": 52,
+     "text": "## A. Taylor completeness"
+    },
+    {
+     "line": 75,
+     "text": "## B. Base-point derivatives of matrices of jets"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "SpaceTimeAlgebra.taylorMatrix",
+     "kind": "def",
+     "line": 59,
+     "doc": "The matrix of jets with prescribed base-point Taylor data `M`, entrywise.",
+     "statement": "noncomputable def taylorMatrix {κ : Type} (M : Multiset (Fin 1 ⊕ Fin 3) → Matrix κ κ ℂ) :\n    Matrix κ κ SpaceTimeAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorMatrix_apply",
+     "kind": "lemma",
+     "line": 64,
+     "doc": "An entry of `taylorMatrix M` is the jet with the Taylor data of that entry.",
+     "statement": "lemma taylorMatrix_apply {κ : Type} (M : Multiset (Fin 1 ⊕ Fin 3) → Matrix κ κ ℂ) (i j : κ) :\n    taylorMatrix M i j = ofDerivValues fun s => M s i j",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.map_constantCoeff_iteratedPDeriv_taylorMatrix",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "The base-point Taylor data of `taylorMatrix M` are `M`, entrywise.",
+     "statement": "lemma map_constantCoeff_iteratedPDeriv_taylorMatrix {κ : Type}\n    (M : Multiset (Fin 1 ⊕ Fin 3) → Matrix κ κ ℂ) (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    (taylorMatrix M).map (fun f => constantCoeff (iteratedPDeriv s f)) = M s",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.derivValueMatrix",
+     "kind": "def",
+     "line": 88,
+     "doc": "The base-point values of the iterated derivatives of a matrix of jets along a multiset\nof directions, taken entrywise. These are the Taylor coefficients up to the factorial\nfactor, matching `SpaceTimeAlgebra.ofDerivValues`.",
+     "statement": "noncomputable def derivValueMatrix (s : Multiset (Fin 1 ⊕ Fin 3))\n    (A : Matrix κ κ SpaceTimeAlgebra) : Matrix κ κ ℂ",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.derivValueMatrix_cons",
+     "kind": "lemma",
+     "line": 93,
+     "doc": "One more direction in `s` differentiates the matrix entrywise first.",
+     "statement": "lemma derivValueMatrix_cons (μ : Fin 1 ⊕ Fin 3) (s : Multiset (Fin 1 ⊕ Fin 3))\n    (A : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix (μ ::ₘ s) A = derivValueMatrix s (A.map (pderiv μ))",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.derivValueMatrix_add",
+     "kind": "lemma",
+     "line": 100,
+     "doc": "The base-point Taylor data of a matrix of jets are additive.",
+     "statement": "lemma derivValueMatrix_add (s : Multiset (Fin 1 ⊕ Fin 3)) (A B : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix s (A + B) = derivValueMatrix s A + derivValueMatrix s B",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.derivValueMatrix_real_smul",
+     "kind": "lemma",
+     "line": 106,
+     "doc": "The base-point Taylor data of a matrix of jets commute with real scaling.",
+     "statement": "lemma derivValueMatrix_real_smul (s : Multiset (Fin 1 ⊕ Fin 3)) (r : ℝ)\n    (A : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix s (r • A) = r • derivValueMatrix s A",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.derivValueMatrix_zero_right",
+     "kind": "lemma",
+     "line": 115,
+     "doc": "",
+     "statement": "lemma derivValueMatrix_zero_right (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    derivValueMatrix s (0 : Matrix κ κ SpaceTimeAlgebra) = 0",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.derivValueMatrix_zero",
+     "kind": "lemma",
+     "line": 123,
+     "doc": "",
+     "statement": "lemma derivValueMatrix_zero (A : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix 0 A = (constantCoeff : SpaceTimeAlgebra →+* ℂ).mapMatrix A",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.derivValueMatrix_eq_smul_map_coeff",
+     "kind": "lemma",
+     "line": 130,
+     "doc": "The base-point derivative of a matrix of jets along `s` is `s!` times its matrix of\nTaylor coefficients of `x^s`, with `s!` the product of the factorials of the\nmultiplicities in `s`.",
+     "statement": "lemma derivValueMatrix_eq_smul_map_coeff (s : Multiset (Fin 1 ⊕ Fin 3))\n    (A : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix s A = ((∏ ν, (s.count ν).factorial : ℕ) : ℝ) •\n      A.map (coeff (Multiset.toFinsupp s))",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.matrix_ext_of_derivValueMatrix",
+     "kind": "lemma",
+     "line": 140,
+     "doc": "A matrix of jets is determined by its base-point derivatives.",
+     "statement": "lemma matrix_ext_of_derivValueMatrix {A B : Matrix κ κ SpaceTimeAlgebra}\n    (h : ∀ s, derivValueMatrix s A = derivValueMatrix s B) : A = B",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/MatrixTaylorSeries.lean",
+   "module": "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.MatrixTaylorSeries",
+   "title": "Taylor series of matrix-valued functions on spacetime",
+   "doc": "Taking Taylor series entrywise sends a smooth matrix-valued function to a matrix of jets.\n\n## i. Overview\n\nEach entry of a matrix-valued function on spacetime has a scalar Taylor series at `x₀`.\nTaking a matrix entry is a continuous linear map, so it commutes with iterated derivatives\nof smooth functions. The Taylor data of the resulting matrix of jets are therefore the\niterated derivatives of the original function at `x₀`.\n\nFor smooth functions this construction preserves matrix multiplication, since each entry\nof a product is a finite sum of products of entries. It also turns spacetime derivatives\ninto entrywise formal partial derivatives.\n\n## ii. Key results\n\n- `SpaceTimeAlgebra.taylorSeriesMatrix` : the entrywise Taylor series at a spacetime point.\n- `SpaceTimeAlgebra.taylorSeriesMatrix_eq_taylorMatrix` : reconstruction from the iterated\n  derivatives of a smooth matrix-valued function at the base point.\n- `SpaceTimeAlgebra.taylorSeriesMatrix_mul` : Taylor series preserve matrix multiplication.\n- `SpaceTimeAlgebra.taylorSeriesMatrix_deriv` : derivatives become formal partial derivatives.\n\n## iii. Table of contents\n\n- A. Definition and Taylor data\n- B. Algebraic and differential properties\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Andrea Palessandro",
+   "sections": [
+    {
+     "line": 54,
+     "text": "## A. Definition and Taylor data"
+    },
+    {
+     "line": 98,
+     "text": "## B. Algebraic and differential properties"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "SpaceTimeAlgebra.taylorSeriesMatrix",
+     "kind": "def",
+     "line": 61,
+     "doc": "The entrywise Taylor series at `x₀` of a matrix-valued function on spacetime.",
+     "statement": "noncomputable def taylorSeriesMatrix (x₀ : SpaceTime) (f : SpaceTime → Matrix κ κ ℂ) :\n    Matrix κ κ SpaceTimeAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeriesMatrix_apply",
+     "kind": "lemma",
+     "line": 66,
+     "doc": "",
+     "statement": "lemma taylorSeriesMatrix_apply (x₀ : SpaceTime) (f : SpaceTime → Matrix κ κ ℂ) (i j : κ) :\n    taylorSeriesMatrix x₀ f i j = taylorSeries x₀ fun x => f x i j",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.mapMatrix_constantCoeff_taylorSeriesMatrix",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "Evaluating the entrywise Taylor series at the base point recovers the original matrix.",
+     "statement": "lemma mapMatrix_constantCoeff_taylorSeriesMatrix [Fintype κ] [DecidableEq κ] (x₀ : SpaceTime)\n    (f : SpaceTime → Matrix κ κ ℂ) :\n    (constantCoeff : SpaceTimeAlgebra →+* ℂ).mapMatrix (taylorSeriesMatrix x₀ f) = f x₀",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.derivValueMatrix_taylorSeriesMatrix",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "The Taylor data of a smooth matrix-valued function are its iterated derivatives at `x₀`.",
+     "statement": "lemma derivValueMatrix_taylorSeriesMatrix (x₀ : SpaceTime) (s : Multiset (Fin 1 ⊕ Fin 3))\n    {f : SpaceTime → Matrix κ κ ℂ} (hf : ContDiff ℝ ∞ f) :\n    derivValueMatrix s (taylorSeriesMatrix x₀ f) = iteratedDeriv s f x₀",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeriesMatrix_eq_taylorMatrix",
+     "kind": "lemma",
+     "line": 91,
+     "doc": "The entrywise Taylor series of a smooth matrix-valued function is the matrix of jets whose\nTaylor data are the iterated derivatives of the function at the base point.",
+     "statement": "lemma taylorSeriesMatrix_eq_taylorMatrix (x₀ : SpaceTime) {f : SpaceTime → Matrix κ κ ℂ}\n    (hf : ContDiff ℝ ∞ f) :\n    taylorSeriesMatrix x₀ f = taylorMatrix fun s => iteratedDeriv s f x₀",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeriesMatrix_const",
+     "kind": "lemma",
+     "line": 106,
+     "doc": "The Taylor series of a constant matrix-valued function is a matrix of constant series.",
+     "statement": "lemma taylorSeriesMatrix_const [DecidableEq κ] (x₀ : SpaceTime) (M : Matrix κ κ ℂ) :\n    taylorSeriesMatrix x₀ (fun _ => M) = (C : ℂ →+* SpaceTimeAlgebra).mapMatrix M",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeriesMatrix_one",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "The Taylor series of the constant identity matrix is the identity matrix.",
+     "statement": "lemma taylorSeriesMatrix_one [DecidableEq κ] (x₀ : SpaceTime) :\n    taylorSeriesMatrix x₀ (1 : SpaceTime → Matrix κ κ ℂ) = 1",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeriesMatrix_add",
+     "kind": "lemma",
+     "line": 119,
+     "doc": "Taking Taylor series entrywise preserves sums of smooth matrix-valued functions.",
+     "statement": "lemma taylorSeriesMatrix_add (x₀ : SpaceTime) {f g : SpaceTime → Matrix κ κ ℂ}\n    (hf : ContDiff ℝ ∞ f) (hg : ContDiff ℝ ∞ g) :\n    taylorSeriesMatrix x₀ (f + g) = taylorSeriesMatrix x₀ f + taylorSeriesMatrix x₀ g",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeriesMatrix_sub",
+     "kind": "lemma",
+     "line": 129,
+     "doc": "Taking Taylor series entrywise preserves differences of smooth matrix-valued functions.",
+     "statement": "lemma taylorSeriesMatrix_sub (x₀ : SpaceTime) {f g : SpaceTime → Matrix κ κ ℂ}\n    (hf : ContDiff ℝ ∞ f) (hg : ContDiff ℝ ∞ g) :\n    taylorSeriesMatrix x₀ (f - g) = taylorSeriesMatrix x₀ f - taylorSeriesMatrix x₀ g",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeriesMatrix_mul",
+     "kind": "lemma",
+     "line": 139,
+     "doc": "Taking Taylor series entrywise preserves products of smooth matrix-valued functions.",
+     "statement": "lemma taylorSeriesMatrix_mul (x₀ : SpaceTime) {f g : SpaceTime → Matrix κ κ ℂ}\n    (hf : ContDiff ℝ ∞ f) (hg : ContDiff ℝ ∞ g) :\n    taylorSeriesMatrix x₀ (f * g) = taylorSeriesMatrix x₀ f * taylorSeriesMatrix x₀ g",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeriesMatrix_deriv",
+     "kind": "lemma",
+     "line": 153,
+     "doc": "A spacetime derivative becomes an entrywise formal partial derivative.",
+     "statement": "lemma taylorSeriesMatrix_deriv (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3)\n    {f : SpaceTime → Matrix κ κ ℂ} (hf : ContDiff ℝ ∞ f) :\n    taylorSeriesMatrix x₀ (∂_ μ f) = (taylorSeriesMatrix x₀ f).map (pderiv μ)",
      "sorry": false
     }
    ],
@@ -8199,23 +8687,27 @@
    "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/TaylorSeries.lean",
    "module": "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.TaylorSeries",
    "title": "Taylor series of functions on spacetime",
-   "doc": "## i. Overview\n\nThe Taylor series of a complex-valued function `f` on spacetime at a point `x₀` is the element of\nthe spacetime algebra whose base-point derivative values are the iterated derivatives of `f` at\n`x₀`. For smooth `f` it is additive and `ℂ`-homogeneous in `f`, and it takes the derivative of `f`\nalong a direction to the formal partial derivative of the series along the same direction.\n\n## ii. Key results\n\n- `SpaceTimeAlgebra.taylorSeries` : the Taylor series of a function at a point.\n- `SpaceTimeAlgebra.constantCoeff_iteratedPDeriv_taylorSeries` : derivative values of `f` at `x₀`.\n- `SpaceTimeAlgebra.taylorSeries_deriv` : derivatives become formal partial derivatives.\n\n## iii. Table of contents\n\n- A. The Taylor series of a function\n- B. Taylor series of derivatives\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nThe Taylor series of a complex-valued function `f` on spacetime at a point `x₀` is the element of\nthe spacetime algebra whose base-point derivative values are the iterated derivatives of `f` at\n`x₀`. For smooth `f` it is additive and `ℂ`-homogeneous in `f`, and it takes the derivative of `f`\nalong a direction to the formal partial derivative of the series along the same direction. It\nalso sends constant functions to constant series and products of smooth functions to products of\nseries.\n\n## ii. Key results\n\n- `SpaceTimeAlgebra.taylorSeries` : the Taylor series of a function at a point.\n- `SpaceTimeAlgebra.constantCoeff_iteratedPDeriv_taylorSeries` : derivative values of `f` at `x₀`.\n- `SpaceTimeAlgebra.taylorSeries_deriv` : derivatives become formal partial derivatives.\n- `SpaceTimeAlgebra.taylorSeries_mul` : the Taylor series of a product is the product of the\n  Taylor series.\n\n## iii. Table of contents\n\n- A. The Taylor series of a function\n- B. Taylor series of derivatives\n- C. Taylor series of constants and products\n\n## iv. References\n\n* None.",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 45,
+     "line": 50,
      "text": "## A. The Taylor series of a function\n\nThe iterated derivatives `iteratedDeriv s f` of a function are indexed by multisets of directions,\nlike the iterated formal partial derivatives of a series. The Taylor series of `f` at `x₀` is the\nseries `ofDerivValues` built from their values at `x₀`, so that its coefficient of `x^s` is\n`(∂^s f)(x₀)` divided by `s!` and the base point of the spacetime algebra is identified with `x₀`.\nFor smooth functions, iterated derivatives distribute over sums and scalar multiples, and so does\nthe Taylor series."
     },
     {
-     "line": 90,
+     "line": 134,
      "text": "## B. Taylor series of derivatives\n\nApplying `∂^s` after `∂_μ` is the same as applying `∂^(μ ::ₘ s)`, both for smooth functions and\nfor series. Hence the Taylor series of `∂_μ f` and the formal partial derivative `pderiv μ` of the\nTaylor series of `f` have the same base-point derivative values, namely `(∂^(μ ::ₘ s) f)(x₀)` at\neach `s`. A series is determined by its base-point derivative values, so the two are equal."
+    },
+    {
+     "line": 153,
+     "text": "## C. Taylor series of constants and products\n\nA constant function has vanishing derivatives, so its Taylor series has vanishing formal partial\nderivatives and is the constant series with the same base-point value. For a product of smooth\nfunctions, the Leibniz rule `SpaceTime.iteratedDeriv_mul` for iterated derivatives matches the\nLeibniz rule `iteratedPDeriv_mul` for series, so the Taylor series of `f g` and the product of the\nTaylor series have the same base-point derivative values. Together with additivity, this makes the\nTaylor series a ring homomorphism on smooth functions."
     }
    ],
    "declarations": [
     {
      "name": "SpaceTimeAlgebra.taylorSeries",
      "kind": "def",
-     "line": 59,
+     "line": 64,
      "doc": "The Taylor series at `x₀` of a complex-valued function on spacetime.",
      "statement": "noncomputable def taylorSeries (x₀ : SpaceTime) (f : SpaceTime → ℂ) : SpaceTimeAlgebra",
      "sorry": false
@@ -8223,7 +8715,7 @@
     {
      "name": "SpaceTimeAlgebra.coeff_taylorSeries",
      "kind": "lemma",
-     "line": 62,
+     "line": 67,
      "doc": "",
      "statement": "lemma coeff_taylorSeries (x₀ : SpaceTime) (f : SpaceTime → ℂ) (m : (Fin 1 ⊕ Fin 3) →₀ ℕ) :\n    coeff m (taylorSeries x₀ f) =\n      ((∏ ν, (m ν).factorial : ℕ) : ℂ)⁻¹ * iteratedDeriv (Finsupp.toMultiset m) f x₀",
      "sorry": false
@@ -8231,7 +8723,7 @@
     {
      "name": "SpaceTimeAlgebra.constantCoeff_iteratedPDeriv_taylorSeries",
      "kind": "lemma",
-     "line": 68,
+     "line": 73,
      "doc": "The base-point derivative values of `taylorSeries x₀ f` are the derivatives of `f` at `x₀`.",
      "statement": "lemma constantCoeff_iteratedPDeriv_taylorSeries (x₀ : SpaceTime) (f : SpaceTime → ℂ)\n    (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    constantCoeff (iteratedPDeriv s (taylorSeries x₀ f)) = iteratedDeriv s f x₀",
      "sorry": false
@@ -8239,7 +8731,7 @@
     {
      "name": "SpaceTimeAlgebra.taylorSeries_add",
      "kind": "lemma",
-     "line": 76,
+     "line": 81,
      "doc": "",
      "statement": "lemma taylorSeries_add (x₀ : SpaceTime) {f g : SpaceTime → ℂ} (hf : ContDiff ℝ ∞ f)\n    (hg : ContDiff ℝ ∞ g) :\n    taylorSeries x₀ (f + g) = taylorSeries x₀ f + taylorSeries x₀ g",
      "sorry": false
@@ -8247,17 +8739,73 @@
     {
      "name": "SpaceTimeAlgebra.taylorSeries_const_smul",
      "kind": "lemma",
-     "line": 83,
+     "line": 88,
      "doc": "",
      "statement": "lemma taylorSeries_const_smul (x₀ : SpaceTime) (c : ℂ) {f : SpaceTime → ℂ}\n    (hf : ContDiff ℝ ∞ f) :\n    taylorSeries x₀ (c • f) = c • taylorSeries x₀ f",
      "sorry": false
     },
     {
+     "name": "SpaceTimeAlgebra.taylorSeries_zero",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "The Taylor series of the zero function is zero.",
+     "statement": "lemma taylorSeries_zero (x₀ : SpaceTime) :\n    taylorSeries x₀ (0 : SpaceTime → ℂ) = 0",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeries_neg",
+     "kind": "lemma",
+     "line": 104,
+     "doc": "The Taylor series of the negation of a smooth function is the negation of its Taylor\nseries.",
+     "statement": "lemma taylorSeries_neg (x₀ : SpaceTime) {f : SpaceTime → ℂ} (hf : ContDiff ℝ ∞ f) :\n    taylorSeries x₀ (-f) = -taylorSeries x₀ f",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeries_sub",
+     "kind": "lemma",
+     "line": 111,
+     "doc": "The Taylor series of a difference of smooth functions is the difference of their Taylor\nseries.",
+     "statement": "lemma taylorSeries_sub (x₀ : SpaceTime) {f g : SpaceTime → ℂ} (hf : ContDiff ℝ ∞ f)\n    (hg : ContDiff ℝ ∞ g) :\n    taylorSeries x₀ (f - g) = taylorSeries x₀ f - taylorSeries x₀ g",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeries_sum",
+     "kind": "lemma",
+     "line": 119,
+     "doc": "The Taylor series of a finite sum of smooth functions is the sum of their Taylor series.",
+     "statement": "lemma taylorSeries_sum {ι : Type*} (x₀ : SpaceTime) (t : Finset ι) {f : ι → SpaceTime → ℂ}\n    (hf : ∀ i ∈ t, ContDiff ℝ ∞ (f i)) :\n    taylorSeries x₀ (∑ i ∈ t, f i) = ∑ i ∈ t, taylorSeries x₀ (f i)",
+     "sorry": false
+    },
+    {
      "name": "SpaceTimeAlgebra.taylorSeries_deriv",
      "kind": "lemma",
-     "line": 102,
+     "line": 146,
      "doc": "The Taylor series of a derivative is the formal partial derivative of the Taylor series.",
      "statement": "lemma taylorSeries_deriv (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) {f : SpaceTime → ℂ}\n    (hf : ContDiff ℝ ∞ f) :\n    taylorSeries x₀ (∂_ μ f) = pderiv μ (taylorSeries x₀ f)",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeries_const",
+     "kind": "lemma",
+     "line": 168,
+     "doc": "The Taylor series of a constant function is the constant series.",
+     "statement": "lemma taylorSeries_const (x₀ : SpaceTime) (c : ℂ) :\n    taylorSeries x₀ (fun _ => c) = C c",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeries_one",
+     "kind": "lemma",
+     "line": 176,
+     "doc": "The Taylor series of the constant function `1` is `1`.",
+     "statement": "lemma taylorSeries_one (x₀ : SpaceTime) :\n    taylorSeries x₀ (1 : SpaceTime → ℂ) = 1",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTimeAlgebra.taylorSeries_mul",
+     "kind": "lemma",
+     "line": 182,
+     "doc": "The Taylor series of a product of smooth functions is the product of their Taylor series.",
+     "statement": "lemma taylorSeries_mul (x₀ : SpaceTime) {f g : SpaceTime → ℂ} (hf : ContDiff ℝ ∞ f)\n    (hg : ContDiff ℝ ∞ g) :\n    taylorSeries x₀ (f * g) = taylorSeries x₀ f * taylorSeries x₀ g",
      "sorry": false
     }
    ],
@@ -8277,15 +8825,15 @@
      "text": "## A. The action of a series\n\n### A.1. The action on monomials\n\nThe action of `χ` sends each monomial `∂^s` to its Leibniz expansion with `χ`, a finite sum of\nsymbols, which pairs with `f` as `∂^s` pairs with `χ f` by `pairing_constr_leibniz`."
     },
     {
-     "line": 86,
+     "line": 88,
      "text": "### A.2. Multiplication before differentiation\n\nPairing a symbol with a series applies it and takes the value at `x₀`, so\n`pairing (seriesAction χ P) f = pairing P (χ * f)` says that `seriesAction χ P` applies `P` after\nmultiplying by `χ`. In particular the constant series `C c` acts as multiplication by `c`."
     },
     {
-     "line": 108,
+     "line": 110,
      "text": "## B. Low-order symbols and derivatives\n\n### B.1. The unit and first-order symbols\n\nA series `χ` acts on the unit symbol by `χ(x₀)`, and sends `∂_μ` to `χ(x₀) ∂_μ + (∂_μ χ)(x₀)`,\nwhich is the product rule at the base point."
     },
     {
-     "line": 133,
+     "line": 135,
      "text": "### B.2. Multiplication by a derivative symbol\n\nAppending `∂_μ` to a symbol amounts to differentiating the series it pairs with, by\n`pairing_mul_basis_singleton`, so the product rule for `∂_μ (χ f)` relates the action of `χ` to\nmultiplication by `∂_μ`."
     }
    ],
@@ -8301,7 +8849,7 @@
     {
      "name": "SpaceTimeDerivAlgebraℂ.seriesAction_basis",
      "kind": "lemma",
-     "line": 81,
+     "line": 83,
      "doc": "The action of `χ` on a monomial `∂^s` is its Leibniz expansion.",
      "statement": "lemma seriesAction_basis (χ : SpaceTimeAlgebra) (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    seriesAction χ ∂^[s] =\n      (s.antidiagonal.map fun t => constantCoeff (iteratedPDeriv t.1 χ) • ∂^[t.2]).sum",
      "sorry": false
@@ -8309,7 +8857,7 @@
     {
      "name": "SpaceTimeDerivAlgebraℂ.pairing_seriesAction",
      "kind": "lemma",
-     "line": 97,
+     "line": 99,
      "doc": "The action of `χ` multiplies by `χ` before applying the symbol.",
      "statement": "lemma pairing_seriesAction (χ : SpaceTimeAlgebra) (p : SpaceTimeDerivAlgebraℂ)\n    (f : SpaceTimeAlgebra) :\n    pairing (seriesAction χ p) f = pairing p (χ * f)",
      "sorry": false
@@ -8317,7 +8865,7 @@
     {
      "name": "SpaceTimeDerivAlgebraℂ.seriesAction_C",
      "kind": "lemma",
-     "line": 104,
+     "line": 106,
      "doc": "The constant series `C c` acts as scalar multiplication by `c`.",
      "statement": "lemma seriesAction_C (c : ℂ) : seriesAction (C c) = c • LinearMap.id",
      "sorry": false
@@ -8325,7 +8873,7 @@
     {
      "name": "SpaceTimeDerivAlgebraℂ.seriesAction_apply_one",
      "kind": "lemma",
-     "line": 121,
+     "line": 123,
      "doc": "A series acts on the unit symbol by its base-point value.",
      "statement": "lemma seriesAction_apply_one (χ : SpaceTimeAlgebra) :\n    seriesAction χ 1 = constantCoeff χ • 1",
      "sorry": false
@@ -8333,7 +8881,7 @@
     {
      "name": "SpaceTimeDerivAlgebraℂ.seriesAction_basis_singleton",
      "kind": "lemma",
-     "line": 127,
+     "line": 129,
      "doc": "A series `χ` sends `∂_μ` to `χ(x₀) ∂_μ + (∂_μ χ)(x₀)`, the product rule.",
      "statement": "lemma seriesAction_basis_singleton (χ : SpaceTimeAlgebra) (μ : Fin 1 ⊕ Fin 3) :\n    seriesAction χ ∂[μ] = constantCoeff χ • ∂[μ] + constantCoeff (pderiv μ χ) • 1",
      "sorry": false
@@ -8341,7 +8889,7 @@
     {
      "name": "SpaceTimeDerivAlgebraℂ.seriesAction_mul_basis_singleton",
      "kind": "lemma",
-     "line": 144,
+     "line": 146,
      "doc": "The action commutes with multiplication by `∂_μ` up to the action of `pderiv μ χ`.",
      "statement": "lemma seriesAction_mul_basis_singleton (χ : SpaceTimeAlgebra) (p : SpaceTimeDerivAlgebraℂ)\n    (μ : Fin 1 ⊕ Fin 3) :\n    seriesAction χ (p * ∂[μ]) = seriesAction χ p * ∂[μ] + seriesAction (pderiv μ χ) p",
      "sorry": false
@@ -8521,11 +9069,11 @@
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 112,
+     "line": 111,
      "text": "## B. Time slices of distributions"
     },
     {
-     "line": 182,
+     "line": 181,
      "text": "### B.1. Time slices and derivatives"
     }
    ],
@@ -8533,7 +9081,7 @@
     {
      "name": "SpaceTime.timeSlice",
      "kind": "def",
-     "line": 36,
+     "line": 35,
      "doc": "The timeslice of a function `SpaceTime d → M` forming a function\n`Time → Space d → M`.",
      "statement": "def timeSlice {d : ℕ} {M : Type} (c : SpeedOfLight := 1) :\n    (SpaceTime d → M) ≃ (Time → Space d → M)",
      "sorry": false
@@ -8541,7 +9089,7 @@
     {
      "name": "SpaceTime.timeSlice_contDiff",
      "kind": "lemma",
-     "line": 48,
+     "line": 47,
      "doc": "",
      "statement": "lemma timeSlice_contDiff {d : ℕ} {M : Type} [NormedAddCommGroup M]\n    [NormedSpace ℝ M]\n    {n} (c : SpeedOfLight) (f : SpaceTime d → M) (h : ContDiff ℝ n f) :\n    ContDiff ℝ n ↿(timeSlice c f)",
      "sorry": false
@@ -8549,7 +9097,7 @@
     {
      "name": "SpaceTime.timeSlice_differentiable",
      "kind": "lemma",
-     "line": 58,
+     "line": 57,
      "doc": "",
      "statement": "lemma timeSlice_differentiable {d : ℕ} {M : Type} [NormedAddCommGroup M]\n    [NormedSpace ℝ M] (c : SpeedOfLight)\n    (f : SpaceTime d → M) (h : Differentiable ℝ f) :\n    Differentiable ℝ ↿(timeSlice c f)",
      "sorry": false
@@ -8557,7 +9105,7 @@
     {
      "name": "SpaceTime.timeSlice_symm_contDiff",
      "kind": "lemma",
-     "line": 68,
+     "line": 67,
      "doc": "",
      "statement": "lemma timeSlice_symm_contDiff {d : ℕ} {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    {n} (c : SpeedOfLight) (f : Time → Space d → M) (h : ContDiff ℝ n ↿f) :\n    ContDiff ℝ n ((timeSlice c).symm f)",
      "sorry": false
@@ -8565,7 +9113,7 @@
     {
      "name": "SpaceTime.timeSlice_symm_differentiable",
      "kind": "lemma",
-     "line": 77,
+     "line": 76,
      "doc": "",
      "statement": "lemma timeSlice_symm_differentiable {d : ℕ} {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (c : SpeedOfLight)\n    (f : Time → Space d → M) (h : Differentiable ℝ ↿f) :\n    Differentiable ℝ ↿((timeSlice c).symm f)",
      "sorry": false
@@ -8573,7 +9121,7 @@
     {
      "name": "SpaceTime.timeSliceLinearEquiv",
      "kind": "def",
-     "line": 88,
+     "line": 87,
      "doc": "The timeslice of a function `SpaceTime d → M` forming a function\n`Time → Space d → M`, as a linear equivalence.",
      "statement": "def timeSliceLinearEquiv {d : ℕ} {M : Type} [AddCommGroup M] [Module ℝ M]\n    (c : SpeedOfLight := 1) :\n    (SpaceTime d → M) ≃ₗ[ℝ] (Time → Space d → M)",
      "sorry": false
@@ -8581,7 +9129,7 @@
     {
      "name": "SpaceTime.timeSliceLinearEquiv_apply",
      "kind": "lemma",
-     "line": 103,
+     "line": 102,
      "doc": "",
      "statement": "lemma timeSliceLinearEquiv_apply {d : ℕ} {M : Type} [AddCommGroup M] [Module ℝ M]\n    (c : SpeedOfLight) (f : SpaceTime d → M) : timeSliceLinearEquiv c f = timeSlice c f",
      "sorry": false
@@ -8589,7 +9137,7 @@
     {
      "name": "SpaceTime.timeSliceLinearEquiv_symm_apply",
      "kind": "lemma",
-     "line": 107,
+     "line": 106,
      "doc": "",
      "statement": "lemma timeSliceLinearEquiv_symm_apply {d : ℕ} {M : Type} [AddCommGroup M] [Module ℝ M]\n    (c : SpeedOfLight) (f : Time → Space d → M) :\n    (timeSliceLinearEquiv c).symm f = (timeSlice c).symm f",
      "sorry": false
@@ -8597,7 +9145,7 @@
     {
      "name": "SpaceTime.timeSliceOfDist",
      "kind": "def",
-     "line": 122,
+     "line": 121,
      "doc": "The time slice of a distribution on `SpaceTime d` to form a distribution\non `Time × Space d`.",
      "statement": "noncomputable def timeSliceOfDist {F} [NormedAddCommGroup F] [NormedSpace ℝ F]\n    (c : SpeedOfLight := 1) :\n    Distribution (⟨Set.univ (α := SpaceTime d), isOpen_univ⟩) F ⊤ ≃L[ℝ]\n    Distribution (⟨Set.univ (α := Time × Space d), isOpen_univ⟩) F ⊤",
      "sorry": false
@@ -8605,7 +9153,7 @@
     {
      "name": "SpaceTime.timeSliceOfTempDist",
      "kind": "def",
-     "line": 146,
+     "line": 145,
      "doc": "The time slice of a tempered distribution on `SpaceTime d` to form a distribution\non `Time × Space d`.",
      "statement": "noncomputable def timeSliceOfTempDist {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (c : SpeedOfLight := 1) :\n    ((SpaceTime d) →d[ℝ] M) ≃L[ℝ] ((Time × Space d) →d[ℝ] M)",
      "sorry": false
@@ -8613,7 +9161,7 @@
     {
      "name": "SpaceTime.timeSliceOfTempDist_apply",
      "kind": "lemma",
-     "line": 172,
+     "line": 171,
      "doc": "",
      "statement": "lemma timeSliceOfTempDist_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (c : SpeedOfLight) (f : (SpaceTime d) →d[ℝ] M)\n    (κ : 𝓢(Time × Space d, ℝ)) : timeSliceOfTempDist c f κ =\n    f (compCLMOfContinuousLinearEquiv ℝ (toTimeAndSpace c) κ)",
      "sorry": false
@@ -8621,7 +9169,7 @@
     {
      "name": "SpaceTime.timeSliceOfTempDist_symm_apply",
      "kind": "lemma",
-     "line": 177,
+     "line": 176,
      "doc": "",
      "statement": "lemma timeSliceOfTempDist_symm_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (c : SpeedOfLight) (f : (Time × (Space d)) →d[ℝ] M)\n    (κ : 𝓢(SpaceTime d, ℝ)) : (timeSliceOfTempDist c).symm f κ =\n    f (compCLMOfContinuousLinearEquiv ℝ (toTimeAndSpace c).symm κ)",
      "sorry": false
@@ -8629,7 +9177,7 @@
     {
      "name": "SpaceTime.timeSliceOfTempDist_derivOfTempDist_inl",
      "kind": "lemma",
-     "line": 188,
+     "line": 187,
      "doc": "",
      "statement": "lemma timeSliceOfTempDist_derivOfTempDist_inl {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    {c : SpeedOfLight}\n    (f : (SpaceTime d) →d[ℝ] M) :\n    timeSliceOfTempDist c (derivOfTempDist (Sum.inl 0) f) =\n    (1/c.val) • Space.distTimeDeriv (timeSliceOfTempDist c f)",
      "sorry": false
@@ -8637,7 +9185,7 @@
     {
      "name": "SpaceTime.derivOfTempDist_inl_timeSliceOfTempDist_symm",
      "kind": "lemma",
-     "line": 213,
+     "line": 212,
      "doc": "",
      "statement": "lemma derivOfTempDist_inl_timeSliceOfTempDist_symm {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    {c : SpeedOfLight}\n    (f : (Time × Space d) →d[ℝ] M) :\n    derivOfTempDist (Sum.inl 0) ((timeSliceOfTempDist c).symm f) =\n    (1/c.val) • (timeSliceOfTempDist c).symm (Space.distTimeDeriv f)",
      "sorry": false
@@ -8645,7 +9193,7 @@
     {
      "name": "SpaceTime.timeSliceOfTempDist_symm_timeDerivOfTempDist_eq",
      "kind": "lemma",
-     "line": 225,
+     "line": 224,
      "doc": "",
      "statement": "lemma timeSliceOfTempDist_symm_timeDerivOfTempDist_eq {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    {c : SpeedOfLight}\n    (f : (Time × Space d) →d[ℝ] M) :\n    (timeSliceOfTempDist c).symm (Space.distTimeDeriv f) =\n    c.val • derivOfTempDist (Sum.inl 0) ((timeSliceOfTempDist c).symm f)",
      "sorry": false
@@ -8653,7 +9201,7 @@
     {
      "name": "SpaceTime.timeSliceOfTempDist_derivOfTempDist_inr",
      "kind": "lemma",
-     "line": 233,
+     "line": 232,
      "doc": "",
      "statement": "lemma timeSliceOfTempDist_derivOfTempDist_inr {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    {c : SpeedOfLight}\n    (i : Fin d) (f : (SpaceTime d) →d[ℝ] M) :\n    timeSliceOfTempDist c (derivOfTempDist (Sum.inr i) f) =\n    Space.distSpaceDeriv i (timeSliceOfTempDist c f)",
      "sorry": false
@@ -8661,7 +9209,7 @@
     {
      "name": "SpaceTime.derivOfTempDist_inr_timeSliceOfTempDist_symm",
      "kind": "lemma",
-     "line": 254,
+     "line": 253,
      "doc": "",
      "statement": "lemma derivOfTempDist_inr_timeSliceOfTempDist_symm {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    {c : SpeedOfLight}\n    (i : Fin d) (f : (Time × Space d) →d[ℝ] M) :\n    derivOfTempDist (Sum.inr i) ((timeSliceOfTempDist c).symm f) =\n    (timeSliceOfTempDist c).symm (Space.distSpaceDeriv i f)",
      "sorry": false
@@ -10658,95 +11206,95 @@
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 75,
+     "line": 74,
      "text": "## A. Properties of time integrals of Schwartz maps"
     },
     {
-     "line": 81,
+     "line": 80,
      "text": "### A.1. Continuity as a function of space"
     },
     {
-     "line": 138,
+     "line": 137,
      "text": "### A.2. Derivative a function of space"
     },
     {
-     "line": 279,
+     "line": 278,
      "text": "### A.3. Differentiability as a function of space"
     },
     {
-     "line": 289,
+     "line": 288,
      "text": "### A.4. Integrability of the derivative as a function of space"
     },
     {
-     "line": 395,
+     "line": 394,
      "text": "### A.5. Smoothness as a function of space"
     },
     {
-     "line": 443,
+     "line": 442,
      "text": "## B. Properties of schwartz maps at a constant space point"
     },
     {
-     "line": 449,
+     "line": 448,
      "text": "### B.1. Integrability"
     },
     {
-     "line": 487,
+     "line": 486,
      "text": "### B.2. Integrability of powers times norm of iterated derivatives"
     },
     {
-     "line": 493,
+     "line": 492,
      "text": "#### B.2.1. Bounds on powers times norm of iterated derivatives"
     },
     {
-     "line": 561,
+     "line": 560,
      "text": "#### B.2.2. Integrability of powers times norm of iterated derivatives"
     },
     {
-     "line": 592,
+     "line": 591,
      "text": "### B.3. Integrability of iterated derivatives"
     },
     {
-     "line": 622,
+     "line": 621,
      "text": "## C. Decay results for derivatives of the time integral"
     },
     {
-     "line": 628,
+     "line": 627,
      "text": "### C.1. Moving the iterated derivative inside the time integral"
     },
     {
-     "line": 735,
+     "line": 734,
      "text": "### C.2. Bound on the norm of iterated derivative"
     },
     {
-     "line": 753,
+     "line": 752,
      "text": "### C.3. Bound on the norm of iterated derivative mul a power"
     },
     {
-     "line": 810,
+     "line": 809,
      "text": "## D. The time integral as a schwartz map"
     },
     {
-     "line": 852,
+     "line": 851,
      "text": "## E. Constant time distributions"
     },
     {
-     "line": 875,
+     "line": 874,
      "text": "### E.1. Space derivatives of constant time distributions"
     },
     {
-     "line": 912,
+     "line": 911,
      "text": "### E.2. Space gradient of constant time distributions"
     },
     {
-     "line": 925,
+     "line": 924,
      "text": "### E.3. Space divergence of constant time distributions"
     },
     {
-     "line": 941,
+     "line": 940,
      "text": "### E.4. Space curl of constant time distributions"
     },
     {
-     "line": 956,
+     "line": 955,
      "text": "### E.5. Time derivative of constant time distributions"
     }
    ],
@@ -10754,7 +11302,7 @@
     {
      "name": "Space.continuous_time_integral",
      "kind": "lemma",
-     "line": 87,
+     "line": 86,
      "doc": "",
      "statement": "lemma continuous_time_integral {d} (η : 𝓢(Time × Space d, ℝ)) :\n    Continuous (fun x : Space d => ∫ t : Time, η (t, x))",
      "sorry": false
@@ -10762,7 +11310,7 @@
     {
      "name": "Space.time_integral_hasFDerivAt",
      "kind": "lemma",
-     "line": 144,
+     "line": 143,
      "doc": "",
      "statement": "lemma time_integral_hasFDerivAt {d : ℕ} (η : 𝓢(Time × Space d, ℝ)) (x₀ : Space d) :\n    HasFDerivAt (fun x => ∫ (t : Time), η (t, x))\n      (∫ (t : Time), fderiv ℝ (fun x : Space d => η (t, x)) x₀) x₀",
      "sorry": false
@@ -10770,7 +11318,7 @@
     {
      "name": "Space.time_integral_differentiable",
      "kind": "lemma",
-     "line": 285,
+     "line": 284,
      "doc": "",
      "statement": "lemma time_integral_differentiable {d : ℕ} (η : 𝓢(Time × Space d, ℝ)) :\n    Differentiable ℝ (fun x => ∫ (t : Time), η (t, x))",
      "sorry": false
@@ -10778,7 +11326,7 @@
     {
      "name": "Space.integrable_fderiv_space",
      "kind": "lemma",
-     "line": 296,
+     "line": 295,
      "doc": "",
      "statement": "lemma integrable_fderiv_space {d : ℕ} (η : 𝓢(Time × Space d, ℝ)) (x : Space d) :\n    Integrable (fun t => fderiv ℝ (fun x => η (t, x)) x) volume",
      "sorry": false
@@ -10786,7 +11334,7 @@
     {
      "name": "Space.time_integral_contDiff",
      "kind": "lemma",
-     "line": 401,
+     "line": 400,
      "doc": "",
      "statement": "lemma time_integral_contDiff {d : ℕ} (n : ℕ) (η : 𝓢(Time × Space d, ℝ)) :\n    ContDiff ℝ n (fun x => ∫ (t : Time), η (t, x))",
      "sorry": false
@@ -10794,7 +11342,7 @@
     {
      "name": "Space.integrable_time_integral",
      "kind": "lemma",
-     "line": 456,
+     "line": 455,
      "doc": "",
      "statement": "lemma integrable_time_integral {d : ℕ} (η : 𝓢(Time × Space d, ℝ)) (x : Space d) :\n    Integrable (fun t => η (t, x)) volume",
      "sorry": false
@@ -10802,7 +11350,7 @@
     {
      "name": "Space.pow_mul_iteratedFDeriv_norm_le",
      "kind": "lemma",
-     "line": 498,
+     "line": 497,
      "doc": "",
      "statement": "lemma pow_mul_iteratedFDeriv_norm_le {n m} {d : ℕ} :\n    ∃ rt, ∀ (η : 𝓢(Time × Space d, ℝ)), ∀ (x : Space d),\n    Integrable (fun x : Time => ‖((1 + ‖x‖) ^ rt)⁻¹‖) volume ∧\n    ∀ t, ‖(t, x)‖ ^m * ‖iteratedFDeriv ℝ n ⇑η (t, x)‖ ≤\n        (2 ^ (rt + m, n).1 *\n        ((Finset.Iic (rt + m, n)).sup fun m => SchwartzMap.seminorm ℝ m.1 m.2) η) *\n        ‖(1 + ‖t‖) ^ (rt)‖⁻¹",
      "sorry": false
@@ -10810,7 +11358,7 @@
     {
      "name": "Space.iteratedFDeriv_norm_mul_pow_integrable",
      "kind": "lemma",
-     "line": 568,
+     "line": 567,
      "doc": "",
      "statement": "lemma iteratedFDeriv_norm_mul_pow_integrable {d : ℕ} (n m : ℕ) (η : 𝓢(Time × Space d, ℝ))\n    (x : Space d) :\n    Integrable (fun t => ‖(t, x)‖ ^ m * ‖iteratedFDeriv ℝ n ⇑η (t, x)‖) volume",
      "sorry": false
@@ -10818,7 +11366,7 @@
     {
      "name": "Space.iteratedFDeriv_norm_integrable",
      "kind": "lemma",
-     "line": 599,
+     "line": 598,
      "doc": "",
      "statement": "lemma iteratedFDeriv_norm_integrable {n} {d : ℕ} (η : 𝓢(Time × Space d, ℝ))\n    (x : Space d) :\n    Integrable (fun t => ‖iteratedFDeriv ℝ n ⇑η (t, x)‖) volume",
      "sorry": false
@@ -10826,7 +11374,7 @@
     {
      "name": "Space.iteratedFDeriv_integrable",
      "kind": "lemma",
-     "line": 605,
+     "line": 604,
      "doc": "",
      "statement": "lemma iteratedFDeriv_integrable {n} {d : ℕ} (η : 𝓢(Time × Space d, ℝ)) (x : Space d) :\n    Integrable (fun t => iteratedFDeriv ℝ n ⇑η (t, x)) volume",
      "sorry": false
@@ -10834,7 +11382,7 @@
     {
      "name": "Space.time_integral_iteratedFDeriv_apply",
      "kind": "lemma",
-     "line": 633,
+     "line": 632,
      "doc": "",
      "statement": "lemma time_integral_iteratedFDeriv_apply {d : ℕ} (n : ℕ) (η : 𝓢(Time × Space d, ℝ)) :\n    ∀ x, ∀ y, iteratedFDeriv ℝ n (fun x => ∫ (t : Time), η (t, x)) x y =\n      ∫ (t : Time), (iteratedFDeriv ℝ n η (t, x)) (fun i => (0, y i))",
      "sorry": false
@@ -10842,7 +11390,7 @@
     {
      "name": "Space.time_integral_iteratedFDeriv_eq",
      "kind": "lemma",
-     "line": 723,
+     "line": 722,
      "doc": "",
      "statement": "lemma time_integral_iteratedFDeriv_eq {d : ℕ} (n : ℕ) (η : 𝓢(Time × Space d, ℝ))\n    (x : Space d) :\n    iteratedFDeriv ℝ n (fun x => ∫ (t : Time), η (t, x)) x =\n      ((∫ (t : Time), iteratedFDeriv ℝ n η (t, x)).compContinuousLinearMap\n      (fun _ => ContinuousLinearMap.prod (0 : Space d →L[ℝ] Time)\n      (ContinuousLinearMap.id ℝ (Space d))))",
      "sorry": false
@@ -10850,7 +11398,7 @@
     {
      "name": "Space.time_integral_iteratedFDeriv_norm_le",
      "kind": "lemma",
-     "line": 741,
+     "line": 740,
      "doc": "",
      "statement": "lemma time_integral_iteratedFDeriv_norm_le {d : ℕ} (n : ℕ) (η : 𝓢(Time × Space d, ℝ))\n    (x : Space d) :\n    ‖iteratedFDeriv ℝ n (fun x => ∫ (t : Time), η (t, x)) x‖ ≤\n        (∫ (t : Time), ‖iteratedFDeriv ℝ n η (t, x)‖) *\n        ‖(ContinuousLinearMap.prod (0 : Space d →L[ℝ] Time)\n        (ContinuousLinearMap.id ℝ (Space d)))‖ ^ n",
      "sorry": false
@@ -10858,7 +11406,7 @@
     {
      "name": "Space.time_integral_mul_pow_iteratedFDeriv_norm_le",
      "kind": "lemma",
-     "line": 758,
+     "line": 757,
      "doc": "",
      "statement": "lemma time_integral_mul_pow_iteratedFDeriv_norm_le {d : ℕ} (n m : ℕ) :\n    ∃ rt, ∀ (η : 𝓢(Time × Space d, ℝ)),∀ (x : Space d),\n    Integrable (fun x : Time => ‖((1 + ‖x‖) ^ rt)⁻¹‖) volume ∧\n    ‖x‖ ^ m * ‖iteratedFDeriv ℝ n (fun x => ∫ (t : Time), η (t, x)) x‖ ≤\n        ((∫ (t : Time), ‖((1 + ‖t‖) ^ rt)⁻¹‖) *\n        ‖((0 : Space d →L[ℝ] Time).prod (.id ℝ (Space d)))‖ ^ n)\n        * (2 ^ (rt + m, n).1 * ((Finset.Iic (rt + m, n)).sup\n          fun m => SchwartzMap.seminorm ℝ m.1 m.2) η)",
      "sorry": false
@@ -10866,7 +11414,7 @@
     {
      "name": "Space.timeIntegralSchwartz",
      "kind": "def",
-     "line": 818,
+     "line": 817,
      "doc": "The continuous linear map taking Schwartz maps on `Time × Space d` to\n`space d` by integrating over time.",
      "statement": "def timeIntegralSchwartz {d : ℕ} :\n    𝓢(Time × Space d, ℝ) →L[ℝ] 𝓢(Space d, ℝ)",
      "sorry": false
@@ -10874,7 +11422,7 @@
     {
      "name": "Space.timeIntegralSchwartz_apply",
      "kind": "lemma",
-     "line": 849,
+     "line": 848,
      "doc": "",
      "statement": "lemma timeIntegralSchwartz_apply {d : ℕ} (η : 𝓢(Time × Space d, ℝ)) (x : Space d) :\n    timeIntegralSchwartz η x = ∫ (t : Time), η (t, x)",
      "sorry": false
@@ -10882,7 +11430,7 @@
     {
      "name": "Space.constantTime",
      "kind": "def",
-     "line": 860,
+     "line": 859,
      "doc": "Distributions on `Time × Space d` from distributions on `Space d`.\nThese distributions are constant in time.",
      "statement": "def constantTime {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ} :\n    ((Space d) →d[ℝ] M) →ₗ[ℝ] (Time × Space d) →d[ℝ] M",
      "sorry": false
@@ -10890,7 +11438,7 @@
     {
      "name": "Space.constantTime_apply",
      "kind": "lemma",
-     "line": 870,
+     "line": 869,
      "doc": "",
      "statement": "lemma constantTime_apply {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    {d : ℕ} (f : (Space d) →d[ℝ] M)\n    (η : 𝓢(Time × Space d, ℝ)) :\n    constantTime f η = f (timeIntegralSchwartz η)",
      "sorry": false
@@ -10898,7 +11446,7 @@
     {
      "name": "Space.constantTime_distSpaceDeriv",
      "kind": "lemma",
-     "line": 880,
+     "line": 879,
      "doc": "",
      "statement": "lemma constantTime_distSpaceDeriv {M : Type} {d : ℕ} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (i : Fin d) (f : (Space d) →d[ℝ] M) :\n    Space.distSpaceDeriv i (constantTime f) = constantTime (Space.distDeriv i f)",
      "sorry": false
@@ -10906,7 +11454,7 @@
     {
      "name": "Space.constantTime_distSpaceGrad",
      "kind": "lemma",
-     "line": 918,
+     "line": 917,
      "doc": "",
      "statement": "lemma constantTime_distSpaceGrad {d : ℕ} (f : (Space d) →d[ℝ] ℝ) :\n    Space.distSpaceGrad (constantTime f) = constantTime (Space.distGrad f)",
      "sorry": false
@@ -10914,7 +11462,7 @@
     {
      "name": "Space.constantTime_distSpaceDiv",
      "kind": "lemma",
-     "line": 931,
+     "line": 930,
      "doc": "",
      "statement": "lemma constantTime_distSpaceDiv {d : ℕ} (f : (Space d) →d[ℝ] EuclideanSpace ℝ (Fin d)) :\n    Space.distSpaceDiv (constantTime f) = constantTime (Space.distDiv f)",
      "sorry": false
@@ -10922,7 +11470,7 @@
     {
      "name": "Space.constantTime_spaceCurlD",
      "kind": "lemma",
-     "line": 947,
+     "line": 946,
      "doc": "",
      "statement": "lemma constantTime_spaceCurlD (f : (Space 3) →d[ℝ] EuclideanSpace ℝ (Fin 3)) :\n    Space.distSpaceCurl (constantTime f) = constantTime (Space.distCurl f)",
      "sorry": false
@@ -10930,7 +11478,7 @@
     {
      "name": "Space.constantTime_distTimeDeriv",
      "kind": "lemma",
-     "line": 963,
+     "line": 962,
      "doc": "",
      "statement": "lemma constantTime_distTimeDeriv {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M] {d : ℕ}\n    (f : (Space d) →d[ℝ] M) :\n    Space.distTimeDeriv (constantTime f) = 0",
      "sorry": false
@@ -11148,11 +11696,11 @@
    "copyright": "",
    "sections": [
     {
-     "line": 60,
+     "line": 59,
      "text": "## A. Euclidean symmetries and positive time"
     },
     {
-     "line": 119,
+     "line": 118,
      "text": "## B. Bumps and translations"
     }
    ],
@@ -11160,7 +11708,7 @@
     {
      "name": "TimeAndSpace.schwartzSpacetimeEuclideanAction",
      "kind": "def",
-     "line": 63,
+     "line": 62,
      "doc": "Pullback by a full Euclidean transformation, including rotations mixing time and space.",
      "statement": "def schwartzSpacetimeEuclideanAction (g : EuclideanGroup (d + 1)) :\n    𝓢(TimeAndSpace d, ℂ) →L[ℂ] 𝓢(TimeAndSpace d, ℂ)",
      "sorry": false
@@ -11168,7 +11716,7 @@
     {
      "name": "TimeAndSpace.schwartzSpacetimeEuclideanAction_apply",
      "kind": "lemma",
-     "line": 81,
+     "line": 80,
      "doc": "The full Euclidean pullback expressed in time-first coordinates.",
      "statement": "lemma schwartzSpacetimeEuclideanAction_apply (g : EuclideanGroup (d + 1))\n    (f : 𝓢(TimeAndSpace d, ℂ)) (x : TimeAndSpace d) :\n    schwartzSpacetimeEuclideanAction g f x = f (TimeAndSpace.euclideanCoordinates.symm\n      (EuclideanGroup.toAffineIsometryHom g⁻¹ (TimeAndSpace.euclideanCoordinates x)))",
      "sorry": false
@@ -11176,7 +11724,7 @@
     {
      "name": "TimeAndSpace.reflectedConjugate",
      "kind": "def",
-     "line": 94,
+     "line": 93,
      "doc": "Complex conjugation after time reflection, `f ↦ (x ↦ conj (f (Θ x)))`,\nin any spatial dimension.",
      "statement": "def reflectedConjugate (f : 𝓢(TimeAndSpace d, ℂ)) :\n    𝓢(TimeAndSpace d, ℂ)",
      "sorry": false
@@ -11184,7 +11732,7 @@
     {
      "name": "TimeAndSpace.reflectedConjugate_apply",
      "kind": "lemma",
-     "line": 101,
+     "line": 100,
      "doc": "The reflected conjugate includes both time reflection and complex conjugation.",
      "statement": "lemma reflectedConjugate_apply (f : 𝓢(TimeAndSpace d, ℂ))\n    (x : TimeAndSpace d) :\n    reflectedConjugate f x = starRingEnd ℂ (f (TimeAndSpace.timeReflection x))",
      "sorry": false
@@ -11192,7 +11740,7 @@
     {
      "name": "TimeAndSpace.reflectedConjugate_involutive",
      "kind": "lemma",
-     "line": 107,
+     "line": 106,
      "doc": "Applying the reflected conjugation twice recovers the original test.",
      "statement": "lemma reflectedConjugate_involutive (f : 𝓢(TimeAndSpace d, ℂ)) :\n    reflectedConjugate (reflectedConjugate f) = f",
      "sorry": false
@@ -11200,7 +11748,7 @@
     {
      "name": "TimeAndSpace.PositiveTimeTestFunction",
      "kind": "abbrev",
-     "line": 116,
+     "line": 115,
      "doc": "Complex Schwartz functions whose topological support lies strictly at positive time.\nThis uses the support convention of `OSforGFF` in any spatial dimension.",
      "statement": "abbrev PositiveTimeTestFunction (d : ℕ)",
      "sorry": false
@@ -11208,7 +11756,7 @@
     {
      "name": "TimeAndSpace.bumpToSchwartz",
      "kind": "def",
-     "line": 122,
+     "line": 121,
      "doc": "Convert a smooth bump centered at zero to a real Schwartz test with integral one.",
      "statement": "def bumpToSchwartz (φ : ContDiffBump (0 : EuclideanSpace ℝ (Fin (d + 1)))) :\n    𝓢(TimeAndSpace d, ℝ)",
      "sorry": false
@@ -11216,7 +11764,7 @@
     {
      "name": "TimeAndSpace.integral_bumpToSchwartz",
      "kind": "lemma",
-     "line": 129,
+     "line": 128,
      "doc": "The Euclidean bump retains integral one after transport to time and space coordinates.",
      "statement": "lemma integral_bumpToSchwartz (φ : ContDiffBump (0 : EuclideanSpace ℝ (Fin (d + 1)))) :\n    ∫ x, bumpToSchwartz φ x = 1",
      "sorry": false
@@ -11224,7 +11772,7 @@
     {
      "name": "TimeAndSpace.translateSchwartz",
      "kind": "def",
-     "line": 137,
+     "line": 136,
      "doc": "Translate a complex Schwartz test by `a`, with value `f (x - a)` at `x`.",
      "statement": "def translateSchwartz (f : 𝓢(TimeAndSpace d, ℂ))\n    (a : TimeAndSpace d) : 𝓢(TimeAndSpace d, ℂ)",
      "sorry": false
@@ -11238,55 +11786,59 @@
    "file": "Physlib/SpaceAndTime/WaveVectorSpace/Basic.lean",
    "module": "Physlib.SpaceAndTime.WaveVectorSpace.Basic",
    "title": "Wave Vector Space",
-   "doc": "## i. Overview\n\nIn this module we define the type `WaveVectorSpace d` corresponding to the `d`-dimensional\nspace of (angular) wave vectors in `Space d`.\n\nIn contrast to `Space d`, `WaveVectorSpace d` has a distinguished zero;\nthe purpose of this file is to define this zero, the structure of a `Module`\non `WaveVectorSpace d`, and the structure of a real `InnerProductSpace` on `WaveVectorSpace d`,\nnone of which requires any non-canonical choices.\n\n`WaveVectorSpace d` is implemented as a structure with a field `val : Fin d → ℝ`\nrather than as an `abbrev` of `EuclideanSpace ℝ (Fin d)` or a `def` of a type with value\n`EuclideanSpace ℝ (Fin d)` for the same reasons as for `Space d`;\nsee `Physlib.SpaceAndTime.Space.Basic` for a discussion of the (dis)advantages of each.\n\n## ii. Key results\n\n- `WaveVectorSpace d` : the space of wave vectors in `Space d`\n- `instModuleReal` : `WaveVectorSpace d` is a module over `ℝ`\n- `instInnerProductSpaceReal` : `WaveVectorSpace d` is a real inner product space\n- `equivEuclideanSpace` : the linear isometric equivalence between `WaveVectorSpace d` and `ℝᵈ`\n\n## iii. Table of contents\n\n- A. The `WaveVectorSpace` type\n- B. Instances on `WaveVectorSpace`\n  - B.1. Coercion to functions\n  - B.2. Subsingleton for `d = 0`\n  - B.3. Zero\n  - B.4. Additive commutative group\n  - B.5. Module over `ℝ`\n  - B.6. Inner product space\n  - B.7. Measurable space\n- C. Linear isometric equivalence with `ℝᵈ`\n  - C.1. Standard basis\n  - C.2. Coordinate functions\n\n## iv. References",
+   "doc": "## i. Overview\n\nIn this module we define the type `WaveVectorSpace d` corresponding to the `d`-dimensional\nspace of (angular) wave vectors in `Space d`.\n\nIn contrast to `Space d`, `WaveVectorSpace d` has a distinguished zero;\nthe purpose of this file is to define this zero, the structure of a `Module`\non `WaveVectorSpace d`, and the structure of a real `InnerProductSpace` on `WaveVectorSpace d`,\nnone of which requires any non-canonical choices.\n\n`WaveVectorSpace d` is implemented as a structure with a field `val : Fin d → ℝ`\nrather than as an `abbrev` of `EuclideanSpace ℝ (Fin d)` or a `def` of a type with value\n`EuclideanSpace ℝ (Fin d)` for the same reasons as for `Space d`;\nsee `Physlib.SpaceAndTime.Space.Basic` for a discussion of the (dis)advantages of each.\n\n## ii. Key results\n\n- `WaveVectorSpace d` : the space of wave vectors in `Space d`\n- `instModuleReal` : `WaveVectorSpace d` is a module over `ℝ`\n- `instCarriesDimension` : wavevectors have units of inverse-length\n- `instInnerProductSpaceReal` : `WaveVectorSpace d` is a real inner product space\n- `equivEuclideanSpace` : the linear isometric equivalence between `WaveVectorSpace d` and `ℝᵈ`\n\n## iii. Table of contents\n\n- A. The `WaveVectorSpace` type\n- B. Instances on `WaveVectorSpace`\n  - B.1. Coercion to functions\n  - B.2. Subsingleton for `d = 0`\n  - B.3. Zero\n  - B.4. Additive commutative group\n  - B.5. Module over `ℝ`\n  - B.6. CarriesDimension\n  - B.7. Inner product space\n  - B.8. Measurable space\n- C. Linear isometric equivalence with `ℝᵈ`\n  - C.1. Standard basis\n  - C.2. Coordinate functions\n\n## iv. References",
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
-     "line": 59,
+     "line": 62,
      "text": "## A. The `WaveVectorSpace` type"
     },
     {
-     "line": 83,
+     "line": 86,
      "text": "## B. Instances on `WaveVectorSpace`"
     },
     {
-     "line": 87,
+     "line": 90,
      "text": "### B.1. Coercion to functions"
     },
     {
-     "line": 100,
+     "line": 103,
      "text": "### B.2. Subsingleton for `d = 0`"
     },
     {
-     "line": 107,
+     "line": 110,
      "text": "### B.3. Zero"
     },
     {
-     "line": 117,
+     "line": 120,
      "text": "### B.4. Additive commutative group"
     },
     {
-     "line": 154,
+     "line": 157,
      "text": "### B.5. Module over `ℝ`"
     },
     {
-     "line": 172,
-     "text": "### B.6. Inner product space"
+     "line": 175,
+     "text": "### B.6. CarriesDimension"
     },
     {
-     "line": 212,
-     "text": "### B.7. Measurable space"
+     "line": 183,
+     "text": "### B.7. Inner product space"
     },
     {
-     "line": 220,
+     "line": 223,
+     "text": "### B.8. Measurable space"
+    },
+    {
+     "line": 231,
      "text": "## C. Linear isometric equivalence with `ℝᵈ`"
     },
     {
-     "line": 246,
+     "line": 257,
      "text": "### C.1. Standard basis"
     },
     {
-     "line": 279,
+     "line": 290,
      "text": "### C.2. Coordinate functions"
     }
    ],
@@ -11294,7 +11846,7 @@
     {
      "name": "WaveVectorSpace",
      "kind": "structure",
-     "line": 67,
+     "line": 70,
      "doc": "The type `WaveVectorSpace d` is the real vector space which corresponds to `d`-dimensional\n(angular) wave vectors in `Space d` with a given (but arbitrary) choice of inverse length unit.\n\nThe default value of `d` is `3`. Thus `WaveVectorSpace = WaveVectorSpace 3`",
      "statement": "structure WaveVectorSpace (d : ℕ := 3) where\n  /-- The underlying map `Fin d → ℝ` associated with a vector in `WaveVectorSpace`. -/\n  val : Fin d → ℝ",
      "sorry": false
@@ -11302,7 +11854,7 @@
     {
      "name": "WaveVectorSpace.eq_of_val",
      "kind": "lemma",
-     "line": 75,
+     "line": 78,
      "doc": "",
      "statement": "lemma eq_of_val {k₁ k₂ : WaveVectorSpace d} (h : k₁.val = k₂.val) : k₁ = k₂",
      "sorry": false
@@ -11310,7 +11862,7 @@
     {
      "name": "WaveVectorSpace.val_eq_iff",
      "kind": "lemma",
-     "line": 80,
+     "line": 83,
      "doc": "",
      "statement": "lemma val_eq_iff {k₁ k₂ : WaveVectorSpace d} : k₁.val = k₂.val ↔ k₁ = k₂",
      "sorry": false
@@ -11318,7 +11870,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 91,
+     "line": 94,
      "doc": "",
      "statement": "instance : CoeFun (WaveVectorSpace d) (fun _ ↦ Fin d → ℝ)",
      "sorry": false
@@ -11326,7 +11878,7 @@
     {
      "name": "WaveVectorSpace.eq_of_apply",
      "kind": "lemma",
-     "line": 95,
+     "line": 98,
      "doc": "",
      "statement": "lemma eq_of_apply {k₁ k₂ : WaveVectorSpace d} (h : ∀ i, k₁ i = k₂ i) : k₁ = k₂",
      "sorry": false
@@ -11334,7 +11886,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 104,
+     "line": 107,
      "doc": "",
      "statement": "instance : Subsingleton (WaveVectorSpace 0)",
      "sorry": false
@@ -11342,7 +11894,7 @@
     {
      "name": "WaveVectorSpace.instZero",
      "kind": "instance",
-     "line": 111,
+     "line": 114,
      "doc": "",
      "statement": "instance instZero : Zero (WaveVectorSpace d)",
      "sorry": false
@@ -11350,7 +11902,7 @@
     {
      "name": "WaveVectorSpace.zero_val",
      "kind": "lemma",
-     "line": 115,
+     "line": 118,
      "doc": "",
      "statement": "lemma zero_val : (0 : WaveVectorSpace d).val = 0",
      "sorry": false
@@ -11358,7 +11910,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 125,
+     "line": 128,
      "doc": "",
      "statement": "instance : Add (WaveVectorSpace d)",
      "sorry": false
@@ -11366,7 +11918,7 @@
     {
      "name": "WaveVectorSpace.add_val",
      "kind": "lemma",
-     "line": 129,
+     "line": 132,
      "doc": "",
      "statement": "lemma add_val : (k₁ + k₂).val = k₁.val + k₂.val",
      "sorry": false
@@ -11374,7 +11926,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 131,
+     "line": 134,
      "doc": "",
      "statement": "instance : Sub (WaveVectorSpace d)",
      "sorry": false
@@ -11382,7 +11934,7 @@
     {
      "name": "WaveVectorSpace.sub_val",
      "kind": "lemma",
-     "line": 135,
+     "line": 138,
      "doc": "",
      "statement": "lemma sub_val : (k₁ - k₂).val = k₁.val - k₂.val",
      "sorry": false
@@ -11390,7 +11942,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 137,
+     "line": 140,
      "doc": "",
      "statement": "instance : Neg (WaveVectorSpace d)",
      "sorry": false
@@ -11398,7 +11950,7 @@
     {
      "name": "WaveVectorSpace.neg_val",
      "kind": "lemma",
-     "line": 141,
+     "line": 144,
      "doc": "",
      "statement": "lemma neg_val : (-k).val = -k.val",
      "sorry": false
@@ -11406,7 +11958,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 143,
+     "line": 146,
      "doc": "",
      "statement": "instance : AddCommGroup (WaveVectorSpace d)",
      "sorry": false
@@ -11414,7 +11966,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 158,
+     "line": 161,
      "doc": "",
      "statement": "instance : SMul ℝ (WaveVectorSpace d)",
      "sorry": false
@@ -11422,7 +11974,7 @@
     {
      "name": "WaveVectorSpace.smul_val",
      "kind": "lemma",
-     "line": 162,
+     "line": 165,
      "doc": "",
      "statement": "lemma smul_val (c : ℝ) (k : WaveVectorSpace d) : (c • k).val = c • k.val",
      "sorry": false
@@ -11430,15 +11982,23 @@
     {
      "name": "WaveVectorSpace.instModuleReal",
      "kind": "instance",
-     "line": 164,
+     "line": 167,
      "doc": "",
      "statement": "instance instModuleReal : Module ℝ (WaveVectorSpace d)",
      "sorry": false
     },
     {
-     "name": "",
+     "name": "WaveVectorSpace.instCarriesDimension",
      "kind": "instance",
      "line": 180,
+     "doc": "Wavevectors are dimensionful with units of inverse-length.",
+     "statement": "instance instCarriesDimension : CarriesDimension (WaveVectorSpace d)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 191,
      "doc": "",
      "statement": "instance : Inner ℝ (WaveVectorSpace d)",
      "sorry": false
@@ -11446,7 +12006,7 @@
     {
      "name": "WaveVectorSpace.inner_apply",
      "kind": "lemma",
-     "line": 183,
+     "line": 194,
      "doc": "",
      "statement": "lemma inner_apply (k₁ k₂ : WaveVectorSpace d) : ⟪k₁, k₂⟫ = ∑ i, k₁ i * k₂ i",
      "sorry": false
@@ -11454,7 +12014,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 185,
+     "line": 196,
      "doc": "",
      "statement": "instance : InnerProductSpace.Core ℝ (WaveVectorSpace d)",
      "sorry": false
@@ -11462,7 +12022,7 @@
     {
      "name": "WaveVectorSpace.instNormedAddCommGroup",
      "kind": "instance",
-     "line": 195,
+     "line": 206,
      "doc": "",
      "statement": "noncomputable instance instNormedAddCommGroup : NormedAddCommGroup (WaveVectorSpace d)",
      "sorry": false
@@ -11470,7 +12030,7 @@
     {
      "name": "WaveVectorSpace.instNormedSpace",
      "kind": "instance",
-     "line": 198,
+     "line": 209,
      "doc": "",
      "statement": "noncomputable instance instNormedSpace : NormedSpace ℝ (WaveVectorSpace d)",
      "sorry": false
@@ -11478,7 +12038,7 @@
     {
      "name": "WaveVectorSpace.instInnerProductSpaceReal",
      "kind": "instance",
-     "line": 201,
+     "line": 212,
      "doc": "",
      "statement": "noncomputable instance instInnerProductSpaceReal : InnerProductSpace ℝ (WaveVectorSpace d)",
      "sorry": false
@@ -11486,7 +12046,7 @@
     {
      "name": "WaveVectorSpace.norm_eq",
      "kind": "lemma",
-     "line": 204,
+     "line": 215,
      "doc": "",
      "statement": "lemma norm_eq (k : WaveVectorSpace d) : ‖k‖ = √(∑ i, k i ^ 2)",
      "sorry": false
@@ -11494,7 +12054,7 @@
     {
      "name": "WaveVectorSpace.norm_sq_eq",
      "kind": "lemma",
-     "line": 207,
+     "line": 218,
      "doc": "",
      "statement": "lemma norm_sq_eq (k : WaveVectorSpace d) : ‖k‖ ^ 2 = ∑ i, k i ^ 2",
      "sorry": false
@@ -11502,7 +12062,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 216,
+     "line": 227,
      "doc": "",
      "statement": "noncomputable instance : MeasurableSpace (WaveVectorSpace d)",
      "sorry": false
@@ -11510,7 +12070,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 218,
+     "line": 229,
      "doc": "",
      "statement": "instance : BorelSpace (WaveVectorSpace d)",
      "sorry": false
@@ -11518,7 +12078,7 @@
     {
      "name": "WaveVectorSpace.equivEuclideanSpace",
      "kind": "def",
-     "line": 225,
+     "line": 236,
      "doc": "The linear isometric equivalence between `WaveVectorSpace d` and `ℝᵈ`.",
      "statement": "def equivEuclideanSpace : WaveVectorSpace d ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin d)",
      "sorry": false
@@ -11526,7 +12086,7 @@
     {
      "name": "WaveVectorSpace.equivEuclideanSpace_apply",
      "kind": "lemma",
-     "line": 233,
+     "line": 244,
      "doc": "",
      "statement": "lemma equivEuclideanSpace_apply (k : WaveVectorSpace d) (i : Fin d) :\n    equivEuclideanSpace k i = k i",
      "sorry": false
@@ -11534,7 +12094,7 @@
     {
      "name": "WaveVectorSpace.equivEuclideanSpace_symm_apply",
      "kind": "lemma",
-     "line": 238,
+     "line": 249,
      "doc": "",
      "statement": "lemma equivEuclideanSpace_symm_apply (v : EuclideanSpace ℝ (Fin d)) (i : Fin d) :\n    equivEuclideanSpace.symm v i = v i",
      "sorry": false
@@ -11542,7 +12102,7 @@
     {
      "name": "WaveVectorSpace.finrank_waveVectorSpace",
      "kind": "lemma",
-     "line": 243,
+     "line": 254,
      "doc": "",
      "statement": "lemma finrank_waveVectorSpace : Module.finrank ℝ (WaveVectorSpace d) = d",
      "sorry": false
@@ -11550,7 +12110,7 @@
     {
      "name": "WaveVectorSpace.basis",
      "kind": "def",
-     "line": 255,
+     "line": 266,
      "doc": "The standard basis of `WaveVectorSpace d`.",
      "statement": "def basis : OrthonormalBasis (Fin d) ℝ (WaveVectorSpace d)",
      "sorry": false
@@ -11558,7 +12118,7 @@
     {
      "name": "WaveVectorSpace.basis_repr_apply",
      "kind": "lemma",
-     "line": 259,
+     "line": 270,
      "doc": "",
      "statement": "lemma basis_repr_apply : basis.repr k i = k i",
      "sorry": false
@@ -11566,7 +12126,7 @@
     {
      "name": "WaveVectorSpace.basis_repr_symm_apply",
      "kind": "lemma",
-     "line": 262,
+     "line": 273,
      "doc": "",
      "statement": "lemma basis_repr_symm_apply : basis.repr.symm v i = v i",
      "sorry": false
@@ -11574,7 +12134,7 @@
     {
      "name": "WaveVectorSpace.basis_apply",
      "kind": "lemma",
-     "line": 265,
+     "line": 276,
      "doc": "",
      "statement": "lemma basis_apply : basis i j = δ[i,j]",
      "sorry": false
@@ -11582,7 +12142,7 @@
     {
      "name": "WaveVectorSpace.inner_basis",
      "kind": "lemma",
-     "line": 268,
+     "line": 279,
      "doc": "",
      "statement": "lemma inner_basis : inner ℝ k (basis i) = k i",
      "sorry": false
@@ -11590,7 +12150,7 @@
     {
      "name": "WaveVectorSpace.basis_inner",
      "kind": "lemma",
-     "line": 272,
+     "line": 283,
      "doc": "",
      "statement": "lemma basis_inner : inner ℝ (basis i) k = k i",
      "sorry": false
@@ -11598,7 +12158,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 275,
+     "line": 286,
      "doc": "",
      "statement": "instance : FiniteDimensional ℝ (WaveVectorSpace d)",
      "sorry": false
@@ -11606,7 +12166,7 @@
     {
      "name": "WaveVectorSpace.coord",
      "kind": "def",
-     "line": 290,
+     "line": 301,
      "doc": "The standard coordinate functions of `WaveVectorSpace` based on `Fin d`.",
      "statement": "def coord : ℝ",
      "sorry": false
@@ -11614,7 +12174,7 @@
     {
      "name": "WaveVectorSpace.coord_apply",
      "kind": "lemma",
-     "line": 292,
+     "line": 303,
      "doc": "",
      "statement": "lemma coord_apply : k.coord i = k i",
      "sorry": false
@@ -11622,7 +12182,7 @@
     {
      "name": "WaveVectorSpace.coordCLM",
      "kind": "def",
-     "line": 296,
+     "line": 307,
      "doc": "The standard coordinate functions of `WaveVectorSpace` based on `Fin d`,\nas a continuous linear map.",
      "statement": "def coordCLM : WaveVectorSpace d →L[ℝ] ℝ",
      "sorry": false
@@ -11630,7 +12190,7 @@
     {
      "name": "WaveVectorSpace.coordCLM_apply",
      "kind": "lemma",
-     "line": 304,
+     "line": 315,
      "doc": "",
      "statement": "lemma coordCLM_apply : coordCLM i k = k.coord i",
      "sorry": false
@@ -11638,7 +12198,7 @@
     {
      "name": "WaveVectorSpace.coord_contDiff",
      "kind": "lemma",
-     "line": 307,
+     "line": 318,
      "doc": "",
      "statement": "lemma coord_contDiff : ContDiff ℝ n (coord i)",
      "sorry": false
@@ -11646,7 +12206,7 @@
     {
      "name": "WaveVectorSpace.val_contDiff",
      "kind": "lemma",
-     "line": 310,
+     "line": 321,
      "doc": "",
      "statement": "lemma val_contDiff : ContDiff ℝ n (val · i)",
      "sorry": false
@@ -12510,7 +13070,7 @@
    "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean",
    "module": "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.L2Space",
    "title": "Fourier transforms between `L²(Space d, E)` and `L²(WaveVectorSpace d, E)`",
-   "doc": "## i. Overview\n\nIn this module are defined two versions of the Fourier transform between the $L^2$ spaces\n`Space d →₂[volume] E` and `WaveVectorSpace d →₂[volume] E`. The first is the continuous linear\nequivalence `fourierL2` (depending on two parameters `a : ℝ` and `b : ℝˣ`) obtained\nby extending the Fourier transform between the corresponding Schwartz spaces along `toLpCLM`.\nThe norm of an $L^2$ function and of its Fourier transform are related by a multiplicative\nconstant depending on `a`. For `a = 0` the constant is one and the Fourier transform is upgraded\nto the linear isometry equivalence `fourierL2ₗᵢ`, depending only on the parameter `b : ℝˣ`.\n\n## ii. Key results\n\n- `fourierL2` : The Fourier transform between $L^2$ spaces as a continuous linear equivalence,\n  depending on two parameters `a : ℝ` and `b : ℝˣ`.\n- `norm_fourierL2_map`/`norm_fourierL2_symm_map` : The norms of an $L^2$ function and its\n  (inverse) Fourier transform are equal up to a multiplicative constant depending on `a`.\n- `fourierL2ₗᵢ` : The Fourier transform between $L^2$ spaces as a linear isometry equivalence,\n  depending on the parameter `b : ℝˣ`.\n\n## iii. Table of contents\n\n- A. As a continuous linear equivalence\n  - A.1. a.e.-equality with Fourier integrals\n  - A.2. Norms\n- B. As a linear isometry equivalence\n\n## iv. References",
+   "doc": "## i. Overview\n\nIn this module are defined two versions of the Fourier transform between the $L^2$ spaces\n`Space d →₂[volume] E` and `WaveVectorSpace d →₂[volume] E`. The first is the continuous linear\nequivalence `fourierL2` (depending on two parameters `a : ℝ` and `b : ℝˣ`) obtained\nby extending the Fourier transform between the corresponding Schwartz spaces along `toLpCLM`.\nThe norm of an $L^2$ function and of its Fourier transform are related by a multiplicative\nconstant depending on `a`. For `a = 0` the constant is one and the Fourier transform is upgraded\nto the linear isometry equivalence `fourierL2ₗᵢ`, depending only on the parameter `b : ℝˣ`.\n\n## ii. Key results\n\n- `fourierL2` : The Fourier transform between $L^2$ spaces as a continuous linear equivalence,\n  depending on two parameters `a : ℝ` and `b : ℝˣ`.\n- `norm_fourierL2_map`/`norm_fourierL2_symm_map` : The norms of an $L^2$ function and its\n  (inverse) Fourier transform are equal up to a multiplicative constant depending on `a`.\n- `fourierL2ₗᵢ` : The Fourier transform between $L^2$ spaces as a linear isometry equivalence,\n  depending on the parameter `b : ℝˣ`.\n\n## iii. Table of contents\n\n- A. As a continuous linear equivalence\n  - A.1. a.e.-equality with Fourier integrals\n  - A.2. Inner products & norms\n- B. As a linear isometry equivalence\n\n## iv. References",
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
@@ -12523,10 +13083,10 @@
     },
     {
      "line": 95,
-     "text": "### A.2. Norms"
+     "text": "### A.2. Inner products & norms"
     },
     {
-     "line": 115,
+     "line": 137,
      "text": "## B. As a linear isometry equivalence"
     }
    ],
@@ -12556,9 +13116,25 @@
      "sorry": false
     },
     {
+     "name": "WaveVectorSpace.inner_fourierL2_fourierL2",
+     "kind": "lemma",
+     "line": 103,
+     "doc": "",
+     "statement": "lemma inner_fourierL2_fourierL2 (f₁ f₂ : Space d →₂[volume] E) :\n    ⟪fourierL2 a b f₁, fourierL2 a b f₂⟫_ℂ = (2 * π) ^ (a * d) • ⟪f₁, f₂⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.inner_fourierL2_symm_fourierL2_symm",
+     "kind": "lemma",
+     "line": 112,
+     "doc": "",
+     "statement": "lemma inner_fourierL2_symm_fourierL2_symm (g₁ g₂ : WaveVectorSpace d →₂[volume] E) :\n    ⟪(fourierL2 a b).symm g₁, (fourierL2 a b).symm g₂⟫_ℂ = (2 * π) ^ (-a * d) • ⟪g₁, g₂⟫_ℂ",
+     "sorry": false
+    },
+    {
      "name": "WaveVectorSpace.norm_fourierL2_map",
      "kind": "lemma",
-     "line": 100,
+     "line": 122,
      "doc": "",
      "statement": "lemma norm_fourierL2_map (f : Space d →₂[volume] E) :\n    ‖fourierL2 a b f‖ = (2 * π) ^ (a * d / 2) * ‖f‖",
      "sorry": false
@@ -12566,7 +13142,7 @@
     {
      "name": "WaveVectorSpace.norm_fourierL2_symm_map",
      "kind": "lemma",
-     "line": 108,
+     "line": 129,
      "doc": "",
      "statement": "lemma norm_fourierL2_symm_map (g : WaveVectorSpace d →₂[volume] E) :\n    ‖(fourierL2 a b).symm g‖ = (2 * π) ^ (-a * d / 2) * ‖g‖",
      "sorry": false
@@ -12574,7 +13150,7 @@
     {
      "name": "WaveVectorSpace.fourierL2ₗᵢ",
      "kind": "def",
-     "line": 120,
+     "line": 142,
      "doc": "The Fourier transform between L2 spaces as a linear isometry equivalence.",
      "statement": "def fourierL2ₗᵢ : (Space d →₂[volume] E) ≃ₗᵢ[ℂ] WaveVectorSpace d →₂[volume] E",
      "sorry": false
@@ -12582,7 +13158,7 @@
     {
      "name": "WaveVectorSpace.fourierL2ₗᵢ_toL2_eq",
      "kind": "lemma",
-     "line": 128,
+     "line": 150,
      "doc": "",
      "statement": "lemma fourierL2ₗᵢ_toL2_eq (f : 𝓢(Space d, E)) :\n    fourierL2ₗᵢ b (f.toLp 2) = (fourierSchwartzEquiv 0 b ℂ f).toLp 2",
      "sorry": false
@@ -12590,7 +13166,7 @@
     {
      "name": "WaveVectorSpace.fourierL2ₗᵢ_symm_toL2_eq",
      "kind": "lemma",
-     "line": 133,
+     "line": 155,
      "doc": "",
      "statement": "lemma fourierL2ₗᵢ_symm_toL2_eq (g : 𝓢(WaveVectorSpace d, E)):\n    (fourierL2ₗᵢ b).symm (g.toLp 2) = (fourierSchwartzEquiv 0 b ℂ |>.symm g).toLp 2",
      "sorry": false
@@ -12598,7 +13174,7 @@
     {
      "name": "WaveVectorSpace.toContinuousLinearEquiv_fourierL2ₗᵢ",
      "kind": "lemma",
-     "line": 138,
+     "line": 160,
      "doc": "",
      "statement": "lemma toContinuousLinearEquiv_fourierL2ₗᵢ :\n    (fourierL2ₗᵢ (d := d) b (E := E)).toContinuousLinearEquiv = fourierL2 0 b",
      "sorry": false

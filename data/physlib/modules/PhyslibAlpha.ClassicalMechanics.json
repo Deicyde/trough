@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "PhyslibAlpha/ClassicalMechanics/CentralForce/AngularMomentum.lean",
@@ -459,6 +459,434 @@
      "line": 202,
      "doc": "The Hamiltonian system associated with a central force is Liouville integrable on the\ncoordinate domain of integrability.",
      "statement": "lemma toHamiltonianSystem_isLiouvilleIntegrableOn :\n    S.toHamiltonianSystem.IsLiouvilleIntegrableOn integrabilityDomain",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/Basic.lean",
+   "module": "PhyslibAlpha.ClassicalMechanics.ChargedParticle.Basic",
+   "title": "Charged particles",
+   "doc": "The mass and the charge of a charged particle.\n\n## i. Overview\n\nA charged particle is specified here by its mass and its charge. The charge carries its sign, so\nthat an electron has negative charge. A vanishing charge is allowed, since a neutral particle in\nelectric and magnetic fields is then the special case of free motion. Free motion in one dimension\nis treated separately in `ClassicalMechanics.FreeParticle`.\n\nThe structure contains neither a position nor a velocity. The motion of the particle is a path in\nspace that satisfies the equation of motion in\n`PhyslibAlpha.ClassicalMechanics.ChargedParticle.EquationOfMotion`. The same particle can\ntherefore be considered on different trajectories and in different fields. This differs from\n`ClassicalMechanics.ReferenceFrame.Particle`, which has a mass and a position as a function of\ntime, but no charge.\n\nMass and charge are real numbers in a coherent system of units.\n\n## ii. Key results\n\n- `ChargedParticle` : A particle, given by its mass and its charge.\n- `ChargedParticle.chargeConjugate` : The particle with the same mass and the opposite charge.\n\n## iii. Table of contents\n\n- A. The input data\n- B. Reversal of the charge\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Bastiaan J. Braams",
+   "sections": [
+    {
+     "line": 50,
+     "text": "## A. The input data"
+    },
+    {
+     "line": 79,
+     "text": "## B. Reversal of the charge"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.ChargedParticle",
+     "kind": "structure",
+     "line": 59,
+     "doc": "A charged particle, given by its mass and its signed charge in a coherent system of units. The\ncharge may be zero.",
+     "statement": "structure ChargedParticle where\n  /-- The mass of the particle, which is the rest mass if the motion is relativistic. -/\n  mass : ℝ\n  /-- The charge of the particle, including its sign. -/\n  charge : ℝ\n  /-- The mass of the particle is positive. -/\n  mass_pos : 0 < mass",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.mass_ne_zero",
+     "kind": "lemma",
+     "line": 73,
+     "doc": "The mass of the particle is not zero.",
+     "statement": "lemma mass_ne_zero : S.mass ≠ 0",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.mass_nonneg",
+     "kind": "lemma",
+     "line": 77,
+     "doc": "The mass of the particle is not negative.",
+     "statement": "lemma mass_nonneg : 0 ≤ S.mass",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.chargeConjugate",
+     "kind": "def",
+     "line": 87,
+     "doc": "The charge conjugate, the particle with the same mass and the opposite charge. For the electron\nthis has the mass and the charge of the positron.",
+     "statement": "def chargeConjugate : ChargedParticle",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.chargeConjugate_mass",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "Reversal of the charge does not change the mass.",
+     "statement": "lemma chargeConjugate_mass : S.chargeConjugate.mass = S.mass",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.chargeConjugate_charge",
+     "kind": "lemma",
+     "line": 98,
+     "doc": "Reversal of the charge changes the sign of the charge.",
+     "statement": "lemma chargeConjugate_charge : S.chargeConjugate.charge = -S.charge",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.chargeConjugate_chargeConjugate",
+     "kind": "lemma",
+     "line": 102,
+     "doc": "Reversal of the charge twice gives the original particle.",
+     "statement": "lemma chargeConjugate_chargeConjugate : S.chargeConjugate.chargeConjugate = S",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/Energy.lean",
+   "module": "PhyslibAlpha.ClassicalMechanics.ChargedParticle.Energy",
+   "title": "The energy of a charged particle",
+   "doc": "The nonrelativistic energy and its conservation in a magnetic field and a static electric potential.\n\n## i. Overview\n\nThe nonrelativistic energy of a particle of mass `m` and charge `q` at the position `x` with the\nvelocity `v` in a static electric potential `φ` is `m ‖v‖² / 2 + q φ(x)`. Two conservation laws hold\nalong a solution of the nonrelativistic equation of motion.\n\n- Without an electric field the kinetic energy and the speed are constant.\n- If the electric field is `-∇ φ` with a potential `φ` that does not depend on time, the energy is\n  constant. The potential has to be differentiable only at the points of the path. The Coulomb\n  potential of a fixed point charge is therefore included, for a path that does not meet the\n  charge.\n\nBoth laws hold for any given magnetic field, also if it depends on time, because the magnetic force\ndoes no work. Fields that satisfy Faraday's law are more special. The electric field has no curl in\nboth cases, and the magnetic field is then static. The fields of static potentials in\n`Electromagnetism.ElectromagneticPotential.ofStaticPotentials` are of this kind.\n\n## ii. Key results\n\n- `ChargedParticle.potentialEnergy` : The potential energy `q φ(x)` in a static electric potential.\n- `ChargedParticle.energy` : The sum of the nonrelativistic kinetic energy and the potential energy.\n- `ChargedParticle.IsSolution.norm_velocity_conserved` : The speed is constant in a magnetic field\n  without an electric field.\n- `ChargedParticle.IsSolution.energy_conserved` : The energy is constant in a magnetic field and a\n  static electric potential.\n- `ChargedParticle.IsSolution.energy_conserved_ofStaticPotentials` : The energy is constant in the\n  fields of a static scalar potential and a static vector potential.\n\n## iii. Table of contents\n\n- A. The potential energy\n- B. The energy\n- C. Motion in a magnetic field\n- D. Motion in a magnetic field and a static electric potential\n\n## iv. References\n\n* D. A. Gurnett and A. Bhattacharjee, Introduction to Plasma Physics, second edition, section 3.1,\n  equation (3.1.2) on page 23, for the kinetic energy in a magnetic field, and section 3.9.1,\n  equation (3.9.6) on page 66, for the energy in static fields. [ref: gurnett_bhattacharjee_2017]",
+   "copyright": "2026 Bastiaan J. Braams",
+   "sections": [
+    {
+     "line": 68,
+     "text": "## A. The potential energy"
+    },
+    {
+     "line": 97,
+     "text": "## B. The energy"
+    },
+    {
+     "line": 121,
+     "text": "## C. Motion in a magnetic field"
+    },
+    {
+     "line": 140,
+     "text": "## D. Motion in a magnetic field and a static electric potential"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.ChargedParticle.potentialEnergy",
+     "kind": "def",
+     "line": 76,
+     "doc": "The potential energy `q φ(x)` of a particle of charge `q` at the position `x` in the static\nelectric potential `φ`.",
+     "statement": "def potentialEnergy (φ : Space → ℝ) (x : Space) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.differentiable_potentialEnergy",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "The potential energy is a differentiable function of time along a differentiable path, if the\npotential is differentiable at the points of the path.",
+     "statement": "lemma differentiable_potentialEnergy {φ : Space → ℝ} {x : Time → Space}\n    (hφ : ∀ t, DifferentiableAt ℝ φ (x t)) (hx : Differentiable ℝ x) :\n    Differentiable ℝ fun t => S.potentialEnergy φ (x t)",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.deriv_potentialEnergy",
+     "kind": "lemma",
+     "line": 87,
+     "doc": "The potential energy in the static electric potential `φ` changes at the rate `q ⟪∇ φ, v⟫` along\na path with the velocity `v`, for a particle of charge `q`.",
+     "statement": "lemma deriv_potentialEnergy {φ : Space → ℝ} {x : Time → Space} {t : Time}\n    (hφ : DifferentiableAt ℝ φ (x t)) (hx : Differentiable ℝ x) :\n    ∂ₜ (fun t => S.potentialEnergy φ (x t)) t = S.charge * ⟪∇ φ (x t), ∂ₜᵥ x t⟫_ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.energy",
+     "kind": "def",
+     "line": 105,
+     "doc": "The nonrelativistic energy `m ‖v‖² / 2 + q φ(x)` of a particle of mass `m` and charge `q` at the\nposition `x` with the velocity `v` in the static electric potential `φ`.",
+     "statement": "noncomputable def energy (φ : Space → ℝ) (x : Space) (v : EuclideanSpace ℝ (Fin 3)) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.IsSolution.kineticEnergy_conserved",
+     "kind": "lemma",
+     "line": 129,
+     "doc": "The kinetic energy is constant along a solution of the equation of motion in a magnetic field\nwithout an electric field.",
+     "statement": "lemma kineticEnergy_conserved (h : S.IsSolution 0 B x) (t t' : Time) :\n    S.kineticEnergy (∂ₜᵥ x t) = S.kineticEnergy (∂ₜᵥ x t')",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.IsSolution.norm_velocity_conserved",
+     "kind": "lemma",
+     "line": 136,
+     "doc": "The speed is constant along a solution of the equation of motion in a magnetic field without an\nelectric field.",
+     "statement": "lemma norm_velocity_conserved (h : S.IsSolution 0 B x) (t t' : Time) :\n    ‖∂ₜᵥ x t‖ = ‖∂ₜᵥ x t'‖",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.IsSolution.differentiable_energy",
+     "kind": "lemma",
+     "line": 149,
+     "doc": "The energy in a static electric potential is a differentiable function of time along a solution\nof the equation of motion, if the potential is differentiable at the points of the path. The\npotential need not be that of the electric field.",
+     "statement": "lemma differentiable_energy (hφ : ∀ t, DifferentiableAt ℝ φ (x t)) (h : S.IsSolution E B x) :\n    Differentiable ℝ fun t => S.energy φ (x t) (∂ₜᵥ x t)",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.IsSolution.deriv_energy_eq_zero",
+     "kind": "lemma",
+     "line": 155,
+     "doc": "The energy in the static electric potential `φ` has zero rate of change along a solution of the\nequation of motion in the electric field `-∇ φ` and any given magnetic field.",
+     "statement": "lemma deriv_energy_eq_zero (hφ : ∀ t, DifferentiableAt ℝ φ (x t))\n    (h : S.IsSolution (fun _ => -∇ φ) B x) (t : Time) :\n    ∂ₜ (fun t => S.energy φ (x t) (∂ₜᵥ x t)) t = 0",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.IsSolution.energy_conserved",
+     "kind": "lemma",
+     "line": 167,
+     "doc": "The energy in the static electric potential `φ` is constant along a solution of the equation of\nmotion in the electric field `-∇ φ` and any given magnetic field.",
+     "statement": "lemma energy_conserved (hφ : ∀ t, DifferentiableAt ℝ φ (x t))\n    (h : S.IsSolution (fun _ => -∇ φ) B x) (t t' : Time) :\n    S.energy φ (x t) (∂ₜᵥ x t) = S.energy φ (x t') (∂ₜᵥ x t')",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.IsSolution.energy_conserved_ofStaticPotentials",
+     "kind": "lemma",
+     "line": 175,
+     "doc": "The energy in the static electric potential `φ` is constant along a solution of the equation of\nmotion in the electric and magnetic fields of the static scalar potential `φ` and the static vector\npotential `A`.",
+     "statement": "lemma energy_conserved_ofStaticPotentials {c : SpeedOfLight} {A : Space → EuclideanSpace ℝ (Fin 3)}\n    (hφ : ∀ t, DifferentiableAt ℝ φ (x t))\n    (h : S.IsSolution ((ElectromagneticPotential.ofStaticPotentials c φ A).electricField c)\n      ((ElectromagneticPotential.ofStaticPotentials c φ A).magneticField c) x) (t t' : Time) :\n    S.energy φ (x t) (∂ₜᵥ x t) = S.energy φ (x t') (∂ₜᵥ x t')",
+     "sorry": false
+    }
+   ],
+   "private": 1,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/EquationOfMotion.lean",
+   "module": "PhyslibAlpha.ClassicalMechanics.ChargedParticle.EquationOfMotion",
+   "title": "The equation of motion of a charged particle",
+   "doc": "Newton's second law for a charged particle in given electric and magnetic fields.\n\n## i. Overview\n\nA particle of mass `m` and charge `q` moves in an electric field `E` and a magnetic field `B`\naccording to Newton's second law with the Lorentz force,\n`dp/dt = q (E(t, x) + v ⨯ B(t, x))`, in SI units, where `x` is the position, `v = dx/dt` the\nvelocity and `p = m v` the momentum. The motion is taken to be nonrelativistic, and the loss of\nenergy by radiation is neglected. For relativistic motion the law has the same form with another\nmomentum.\n\nThe fields may depend on time and position. The equation of motion is a condition on a path in\nspace. A solution is a path that satisfies it and whose position and velocity are differentiable.\nThe existence of solutions is not part of this module.\n\nIn `ClassicalMechanics.PointParticle.NewtonianSystem` the forces are recorded by their values along\nthe motion, as functions of time in the coordinates of a reference frame. Here the force is given\nas a law, a function of the time, the position and the velocity, and the motion is a path in\n`Space`. A solution of the equation of motion determines a Newtonian system with one particle and\none external force. That relation is not formalized here.\n\nReversal of the charge has the same effect as reversal of both fields. A particle and its charge\nconjugate therefore have the same trajectories in opposite fields.\n\n## ii. Key results\n\n- `ChargedParticle.EquationOfMotion` : Newton's second law with the Lorentz force.\n- `ChargedParticle.IsSolution` : A solution of the equation of motion.\n- `ChargedParticle.IsSolution.acceleration_eq` : The acceleration of the particle.\n- `ChargedParticle.isSolution_chargeConjugate_iff` : Reversal of the charge and the fields.\n\n## iii. Table of contents\n\n- A. The equation of motion\n- B. Solutions\n- C. Reversal of the charge\n\n## iv. References\n\n* D. A. Gurnett and A. Bhattacharjee, Introduction to Plasma Physics, second edition, section 3.6,\n  equation (3.6.1) on page 47. [ref: gurnett_bhattacharjee_2017]",
+   "copyright": "2026 Bastiaan J. Braams",
+   "sections": [
+    {
+     "line": 65,
+     "text": "## A. The equation of motion"
+    },
+    {
+     "line": 79,
+     "text": "## B. Solutions"
+    },
+    {
+     "line": 107,
+     "text": "## C. Reversal of the charge"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.ChargedParticle.EquationOfMotion",
+     "kind": "def",
+     "line": 75,
+     "doc": "The path `x` satisfies the nonrelativistic equation of motion\n`dp/dt = q (E(t, x) + v ⨯ B(t, x))`, in SI units, of a particle of mass `m` and charge `q` in the\nelectric field `E` and the magnetic field `B`, where `v = dx/dt` is the velocity and `p = m v` the\nmomentum. The velocity is the derivative `∂ₜᵥ x` of a path of points, which is a vector.",
+     "statement": "def EquationOfMotion (S : ChargedParticle) (E : ElectricField) (B : MagneticField)\n    (x : Time → Space) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.IsSolution",
+     "kind": "structure",
+     "line": 90,
+     "doc": "The path `x` is a solution of the equation of motion of a charged particle in the electric field\n`E` and the magnetic field `B`. The position and the velocity are required to be differentiable.\nWithout this condition a path that is not differentiable could satisfy the equation, because Mathlib\ngives its derivative the value zero.",
+     "statement": "structure IsSolution (S : ChargedParticle) (E : ElectricField) (B : MagneticField)\n    (x : Time → Space) : Prop where\n  /-- The position is a differentiable function of time. -/\n  differentiable_position : Differentiable ℝ x\n  /-- The velocity is a differentiable function of time. -/\n  differentiable_velocity : Differentiable ℝ (∂ₜᵥ x)\n  /-- The path satisfies the equation of motion. -/\n  equationOfMotion : S.EquationOfMotion E B x",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.IsSolution.acceleration_eq",
+     "kind": "lemma",
+     "line": 101,
+     "doc": "Along a solution of the equation of motion the acceleration is the Lorentz force divided by the\nmass.",
+     "statement": "lemma IsSolution.acceleration_eq {S : ChargedParticle} {E : ElectricField} {B : MagneticField}\n    {x : Time → Space} (h : S.IsSolution E B x) (t : Time) :\n    ∂ₜ (∂ₜᵥ x) t = S.mass⁻¹ • S.lorentzForce E B t (x t) (∂ₜᵥ x t)",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.equationOfMotion_chargeConjugate_iff",
+     "kind": "lemma",
+     "line": 115,
+     "doc": "A path satisfies the equation of motion of the charge conjugate in the opposite electric and\nmagnetic fields if and only if it satisfies that of the particle in the original fields.",
+     "statement": "lemma equationOfMotion_chargeConjugate_iff {S : ChargedParticle} {E : ElectricField}\n    {B : MagneticField} {x : Time → Space} :\n    S.chargeConjugate.EquationOfMotion (-E) (-B) x ↔ S.EquationOfMotion E B x",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.isSolution_chargeConjugate_iff",
+     "kind": "lemma",
+     "line": 122,
+     "doc": "The charge conjugate has the same trajectories in the opposite electric and magnetic fields as\nthe particle in the original fields.",
+     "statement": "lemma isSolution_chargeConjugate_iff {S : ChargedParticle} {E : ElectricField}\n    {B : MagneticField} {x : Time → Space} :\n    S.chargeConjugate.IsSolution (-E) (-B) x ↔ S.IsSolution E B x",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/KineticEnergy.lean",
+   "module": "PhyslibAlpha.ClassicalMechanics.ChargedParticle.KineticEnergy",
+   "title": "The kinetic energy of a charged particle",
+   "doc": "The nonrelativistic kinetic energy and its rate of change in electric and magnetic fields.\n\n## i. Overview\n\nThe nonrelativistic kinetic energy of a particle of mass `m` with velocity `v` is `m ‖v‖² / 2`. It\nchanges at the rate `⟪dp/dt, v⟫`, where `p = m v` is the momentum. Newton's second law\n`dp/dt = q (E + v ⨯ B)` then gives the rate `q ⟪E, v⟫`, the power of the electric force, because the\nmagnetic force does no work.\n\nRelativistic mechanics has another momentum and another kinetic energy as functions of the\nvelocity. The rate of change is again `⟪dp/dt, v⟫`, and the argument is then the same. Only the\nnonrelativistic case is treated here.\n\n## ii. Key results\n\n- `ChargedParticle.kineticEnergy` : The kinetic energy.\n- `ChargedParticle.deriv_kineticEnergy` : The rate of change of the kinetic energy is the scalar\n  product `⟪dp/dt, v⟫`.\n- `ChargedParticle.IsSolution.deriv_kineticEnergy` : Along a solution the rate of change is the\n  power of the electric force.\n\n## iii. Table of contents\n\n- A. The kinetic energy\n- B. The rate of change of the kinetic energy\n- C. The rate of change along a solution\n\n## iv. References\n\n* D. A. Gurnett and A. Bhattacharjee, Introduction to Plasma Physics, second edition, section 3.1,\n  equation (3.1.2) on page 23, for the scalar product of the equation of motion with the velocity.\n  [ref: gurnett_bhattacharjee_2017]",
+   "copyright": "2026 Bastiaan J. Braams",
+   "sections": [
+    {
+     "line": 57,
+     "text": "## A. The kinetic energy"
+    },
+    {
+     "line": 76,
+     "text": "## B. The rate of change of the kinetic energy"
+    },
+    {
+     "line": 93,
+     "text": "## C. The rate of change along a solution"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.ChargedParticle.kineticEnergy",
+     "kind": "def",
+     "line": 65,
+     "doc": "The nonrelativistic kinetic energy `m ‖v‖² / 2` of a particle of mass `m` with the velocity\n`v`.",
+     "statement": "noncomputable def kineticEnergy (v : EuclideanSpace ℝ (Fin 3)) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.kineticEnergy_nonneg",
+     "kind": "lemma",
+     "line": 68,
+     "doc": "The kinetic energy is not negative.",
+     "statement": "lemma kineticEnergy_nonneg (v : EuclideanSpace ℝ (Fin 3)) : 0 ≤ S.kineticEnergy v",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.kineticEnergy_eq_iff",
+     "kind": "lemma",
+     "line": 72,
+     "doc": "Two velocities give the same kinetic energy if and only if the speeds are equal.",
+     "statement": "lemma kineticEnergy_eq_iff (v w : EuclideanSpace ℝ (Fin 3)) :\n    S.kineticEnergy v = S.kineticEnergy w ↔ ‖v‖ = ‖w‖",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.deriv_kineticEnergy",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "The rate of change of the kinetic energy of a particle with the velocity `v(t)` is the scalar\nproduct of the rate of change of the momentum with the velocity.",
+     "statement": "lemma deriv_kineticEnergy {v : Time → EuclideanSpace ℝ (Fin 3)} (hv : Differentiable ℝ v)\n    (t : Time) : ∂ₜ (fun t => S.kineticEnergy (v t)) t =\n      ⟪∂ₜ (fun t => S.momentum (v t)) t, v t⟫_ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.IsSolution.differentiable_kineticEnergy",
+     "kind": "lemma",
+     "line": 103,
+     "doc": "The kinetic energy is a differentiable function of time along a solution of the equation of\nmotion.",
+     "statement": "lemma IsSolution.differentiable_kineticEnergy (h : S.IsSolution E B x) :\n    Differentiable ℝ fun t => S.kineticEnergy (∂ₜᵥ x t)",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.IsSolution.deriv_kineticEnergy",
+     "kind": "lemma",
+     "line": 110,
+     "doc": "Along a solution of the equation of motion in the electric field `E` and a magnetic field the\nkinetic energy changes at the rate `q ⟪E, v⟫`, the power of the electric force on a particle of\ncharge `q` with the velocity `v`.",
+     "statement": "lemma IsSolution.deriv_kineticEnergy (h : S.IsSolution E B x) (t : Time) :\n    ∂ₜ (fun t => S.kineticEnergy (∂ₜᵥ x t)) t = S.charge * ⟪E t (x t), ∂ₜᵥ x t⟫_ℝ",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/LorentzForce.lean",
+   "module": "PhyslibAlpha.ClassicalMechanics.ChargedParticle.LorentzForce",
+   "title": "The Lorentz force on a charged particle",
+   "doc": "The force of given electric and magnetic fields on a charged particle and its power.\n\n## i. Overview\n\nA particle of charge `q` at the position `x` with the velocity `v` experiences the force\n`q (E(t, x) + v ⨯ B(t, x))` in an electric field `E` and a magnetic field `B`, in SI units. The\nfields are prescribed. They need not satisfy Maxwell's equations, and the field that the particle\nitself produces is not included.\n\nThe magnetic force is perpendicular to the velocity and does no work. The power delivered to the\nparticle is therefore the power `q ⟪E, v⟫` of the electric force, whatever the magnetic field is.\n\n## ii. Key results\n\n- `ChargedParticle.lorentzForce` : The Lorentz force.\n- `ChargedParticle.inner_lorentzForce_velocity` : The power of the Lorentz force is that of the\n  electric force.\n\n## iii. Table of contents\n\n- A. The Lorentz force\n- B. The power of the Lorentz force\n\n## iv. References\n\n* A. Beresnyak, NRL Plasma Formulary, Naval Research Laboratory, 2023,\n  [page 19](https://www.nrl.navy.mil/Portals/38/PDF%20Files/NRL_Plasma_Formulary_2023.pdf#page=20),\n  which is page 20 of the PDF, for the Lorentz force in SI units. [ref: beresnyak_2023]",
+   "copyright": "2026 Bastiaan J. Braams",
+   "sections": [
+    {
+     "line": 56,
+     "text": "## A. The Lorentz force"
+    },
+    {
+     "line": 81,
+     "text": "## B. The power of the Lorentz force"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.ChargedParticle.lorentzForce",
+     "kind": "def",
+     "line": 65,
+     "doc": "The Lorentz force `q (E(t, x) + v ⨯ B(t, x))`, in SI units, of the electric field `E` and the\nmagnetic field `B` at the time `t` on a particle of charge `q` at the position `x` with the\nvelocity `v`.",
+     "statement": "noncomputable def lorentzForce : EuclideanSpace ℝ (Fin 3)",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.lorentzForce_chargeConjugate",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "Reversal of the charge reverses the Lorentz force.",
+     "statement": "lemma lorentzForce_chargeConjugate :\n    S.chargeConjugate.lorentzForce E B t x v = -S.lorentzForce E B t x v",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.lorentzForce_neg_neg",
+     "kind": "lemma",
+     "line": 75,
+     "doc": "Reversal of both fields reverses the Lorentz force.",
+     "statement": "lemma lorentzForce_neg_neg : S.lorentzForce (-E) (-B) t x v = -S.lorentzForce E B t x v",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.inner_lorentzForce_velocity",
+     "kind": "lemma",
+     "line": 90,
+     "doc": "The power of the Lorentz force on a particle of charge `q` with the velocity `v` is the power\n`q ⟪E, v⟫` of the force of the electric field `E`, because the magnetic force is perpendicular to\nthe velocity.",
+     "statement": "lemma inner_lorentzForce_velocity :\n    ⟪S.lorentzForce E B t x v, v⟫_ℝ = S.charge * ⟪E t x, v⟫_ℝ",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/Momentum.lean",
+   "module": "PhyslibAlpha.ClassicalMechanics.ChargedParticle.Momentum",
+   "title": "The momentum of a charged particle",
+   "doc": "The nonrelativistic momentum and its rate of change.\n\n## i. Overview\n\nThe nonrelativistic momentum of a particle of mass `m` with velocity `v` is `m v`. Newton's second\nlaw equates its rate of change to the force. In this form the law also holds for relativistic\nmotion, with another relation between momentum and velocity.\n\nThis is the kinetic momentum. The canonical momentum of a charged particle contains in addition, in\nSI units, the charge times the vector potential.\n\n## ii. Key results\n\n- `ChargedParticle.momentum` : The momentum `m v`.\n- `ChargedParticle.deriv_momentum` : The rate of change is the mass times the acceleration.\n\n## iii. Table of contents\n\n- A. The momentum\n- B. The rate of change of the momentum\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Bastiaan J. Braams",
+   "sections": [
+    {
+     "line": 50,
+     "text": "## A. The momentum"
+    },
+    {
+     "line": 64,
+     "text": "## B. The rate of change of the momentum"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.ChargedParticle.momentum",
+     "kind": "def",
+     "line": 57,
+     "doc": "The nonrelativistic kinetic momentum `m v` of a particle of mass `m` with the velocity `v`.",
+     "statement": "noncomputable def momentum (v : EuclideanSpace ℝ (Fin 3)) : EuclideanSpace ℝ (Fin 3)",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.momentum_chargeConjugate",
+     "kind": "lemma",
+     "line": 61,
+     "doc": "Reversal of the charge does not change the momentum.",
+     "statement": "lemma momentum_chargeConjugate (v : EuclideanSpace ℝ (Fin 3)) :\n    S.chargeConjugate.momentum v = S.momentum v",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.ChargedParticle.deriv_momentum",
+     "kind": "lemma",
+     "line": 72,
+     "doc": "The rate of change of the momentum of a particle with the velocity `v(t)` is the mass times the\nacceleration.",
+     "statement": "lemma deriv_momentum {v : Time → EuclideanSpace ℝ (Fin 3)} (hv : Differentiable ℝ v) (t : Time) :\n    ∂ₜ (fun t => S.momentum (v t)) t = S.mass • ∂ₜ v t",
      "sorry": false
     }
    ],

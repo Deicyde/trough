@@ -8,7 +8,7 @@ proof: formalized
 
 # Reindexing inverse helpers for tensor permutations
 
-The module `PhyslibAlpha.Relativity.Tensors.Reindexing`, [PhyslibAlpha/Relativity/Tensors/Reindexing.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/Reindexing.lean): 3 declarations, 3 with a docstring.
+The module `PhyslibAlpha.Relativity.Tensors.Reindexing`, [PhyslibAlpha/Relativity/Tensors/Reindexing.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/Tensors/Reindexing.lean): 3 declarations, 3 with a docstring.
 
 > Explicit evaluation lemmas for `TensorSpecies.IsReindexing.inv` on concrete index permutations.
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.Relativity.Tensors.Reindexing`, [PhyslibAlpha/Relativit
 > Given an explicit right inverse of a finite index permutation, `IsReindexing.inv` evaluates
 > pointwise to that inverse.
 
-**`TensorSpecies.Tensor.IsReindexing.inv_eq_of_rightInverse`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L56).
+**`TensorSpecies.Tensor.IsReindexing.inv_eq_of_rightInverse`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L56).
 
 > Evaluate `IsReindexing.inv` from an explicit injective permutation and its right inverse.
 
@@ -49,7 +49,7 @@ lemma inv_eq_of_rightInverse {C : Type} {n : ℕ} {c₁ c₂ : Fin n → C} (f g
     IsReindexing.inv f hf i = g i
 ```
 
-**`TensorSpecies.Tensor.IsReindexing.inv_swap`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L63).
+**`TensorSpecies.Tensor.IsReindexing.inv_swap`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L63).
 
 > The inverse of the rank-two swap `![1, 0]` is the swap itself.
 
@@ -58,7 +58,7 @@ lemma inv_swap {C : Type} {c₁ c₂ : Fin 2 → C} {hf : IsReindexing c₁ c₂
     IsReindexing.inv ![1, 0] hf i = ![1, 0] i
 ```
 
-**`TensorSpecies.Tensor.IsReindexing.inv_cycle3`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L68).
+**`TensorSpecies.Tensor.IsReindexing.inv_cycle3`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L68).
 
 > The inverse of the cyclic last-three-slot permutation `![0, 3, 1, 2]` is `![0, 2, 3, 1]`.
 
@@ -73,4 +73,4 @@ lemma inv_cycle3 {C : Type} {c₁ c₂ : Fin 4 → C} {hf : IsReindexing c₁ c�
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Tensors/Reindexing.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/Reindexing.lean)
+- [PhyslibAlpha/Relativity/Tensors/Reindexing.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/Tensors/Reindexing.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Covariant Riemann tensor of a coordinate metric
 
-The module `PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor`, [PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean): 10 declarations, 10 with a docstring.
+The module `PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor`, [PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean): 10 declarations, 10 with a docstring.
 
 > The covariant curvature of a regular `C²` coordinate metric satisfies all algebraic symmetries of
 > the Riemann tensor and vanishes for constant and Minkowski metrics. This file sits in the
@@ -57,7 +57,7 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor`, [
 > symmetry and the first Bianchi identity hold—in particular for any `C²` metric in the interior of
 > its regular domain, or any locally constant metric.
 
-**`GeneralRelativity.CoordinateMetric.toRiemannTensor`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L82).
+**`GeneralRelativity.CoordinateMetric.toRiemannTensor`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L82).
 
 > Covariant `RiemannTensor` of a coordinate metric at a spacetime point when pair symmetry and
 > the first Bianchi identity hold.
@@ -69,7 +69,7 @@ noncomputable def toRiemannTensor {d : ℕ} (C : CoordinateMetric d) (x : SpaceT
       C.covariantRiemann x | ρ ν σ μ}ᵀ = 0) : RiemannTensor d
 ```
 
-**`GeneralRelativity.CoordinateMetric.toRiemannTensor_tensor`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L93).
+**`GeneralRelativity.CoordinateMetric.toRiemannTensor_tensor`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L93).
 
 > The underlying tensor of `toRiemannTensor` equals the covariant coordinate curvature.
 
@@ -81,7 +81,7 @@ lemma toRiemannTensor_tensor {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d
     (C.toRiemannTensor x hpair hbianchi).tensor = C.covariantRiemann x
 ```
 
-**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfC2`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L102).
+**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfC2`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L102).
 
 > Covariant `RiemannTensor` of a `C²` coordinate metric in the interior of its regular domain,
 > with pair symmetry established from Schwarz mixed-derivative symmetry.
@@ -93,7 +93,7 @@ noncomputable def toRiemannTensorOfC2 {d : ℕ} (C : CoordinateMetric d) {x : Sp
     RiemannTensor d
 ```
 
-**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfC2_tensor`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L112).
+**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfC2_tensor`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L112).
 
 > The underlying tensor of `toRiemannTensorOfC2` equals the covariant coordinate curvature.
 
@@ -104,7 +104,7 @@ lemma toRiemannTensorOfC2_tensor {d : ℕ} (C : CoordinateMetric d) {x : SpaceTi
     (C.toRiemannTensorOfC2 hdom hgC2).tensor = C.covariantRiemann x
 ```
 
-**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfC2_eq_flat_of_const`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L120).
+**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfC2_eq_flat_of_const`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L120).
 
 > The covariant Riemann tensor of a locally constant `C²` metric reduces to
 > `RiemannTensor.flat`.
@@ -117,7 +117,7 @@ lemma toRiemannTensorOfC2_eq_flat_of_const {d : ℕ} (C : CoordinateMetric d) {x
     C.toRiemannTensorOfC2 hdom hgC2 = RiemannTensor.flat d
 ```
 
-**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfLocallyConst`**, a def, [line 130](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L130).
+**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfLocallyConst`**, a def, [line 130](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L130).
 
 > Covariant `RiemannTensor` of a locally constant metric, whose vanishing curvature agrees with
 > `RiemannTensor.flat`.
@@ -127,7 +127,7 @@ noncomputable def toRiemannTensorOfLocallyConst {d : ℕ} (C : CoordinateMetric 
     (hg : ∀ᶠ y in nhds x, C.g y = C.g x) : RiemannTensor d
 ```
 
-**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfLocallyConst_tensor`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L139).
+**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfLocallyConst_tensor`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L139).
 
 > The underlying tensor of `toRiemannTensorOfLocallyConst` equals the covariant coordinate
 > curvature.
@@ -138,7 +138,7 @@ lemma toRiemannTensorOfLocallyConst_tensor {d : ℕ} (C : CoordinateMetric d) (x
     (C.toRiemannTensorOfLocallyConst x hg).tensor = C.covariantRiemann x
 ```
 
-**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfLocallyConst_eq_flat`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L145).
+**`GeneralRelativity.CoordinateMetric.toRiemannTensorOfLocallyConst_eq_flat`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L145).
 
 > The covariant Riemann tensor of a locally constant metric reduces to `RiemannTensor.flat`.
 
@@ -153,7 +153,7 @@ lemma toRiemannTensorOfLocallyConst_eq_flat {d : ℕ} (C : CoordinateMetric d) (
 > Constant symmetric invertible metrics and the `(1 + d)`-dimensional Minkowski spacetime metric
 > both have identically flat covariant Riemann curvature.
 
-**`GeneralRelativity.CoordinateMetric.const_toRiemannTensorOfLocallyConst_eq_flat`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L162).
+**`GeneralRelativity.CoordinateMetric.const_toRiemannTensorOfLocallyConst_eq_flat`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L162).
 
 > Any constant symmetric invertible coordinate metric has flat covariant Riemann curvature.
 
@@ -169,7 +169,7 @@ lemma const_toRiemannTensorOfLocallyConst_eq_flat {d : ℕ}
       RiemannTensor.flat d
 ```
 
-**`GeneralRelativity.CoordinateMetric.minkowski_toRiemannTensorOfC2_eq_flat`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L174).
+**`GeneralRelativity.CoordinateMetric.minkowski_toRiemannTensorOfC2_eq_flat`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L174).
 
 > The `(1 + d)`-dimensional Minkowski coordinate metric has flat covariant Riemann curvature.
 
@@ -183,8 +183,8 @@ lemma minkowski_toRiemannTensorOfC2_eq_flat (d : ℕ) (x : SpaceTime d) :
 ## Depends on
 
 - [Covariant coordinate Riemann curvature](coordinatemetric-covariantriemann.md)
-- [Covariant Riemann curvature tensor](../part-02/riemann-basic.md)
+- [Covariant Riemann curvature tensor](../part-03/riemann-basic.md)
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean)
+- [PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean)

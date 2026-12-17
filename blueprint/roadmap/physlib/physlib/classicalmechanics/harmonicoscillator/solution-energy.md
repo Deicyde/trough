@@ -8,7 +8,7 @@ proof: formalized
 
 # The energy of the trajectories
 
-The module `Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Energy`, [Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean): 1 declaration, none with a docstring.
+The module `Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Energy`, [Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean): 1 declaration, none with a docstring.
 
 ## i. Overview
 
@@ -29,7 +29,7 @@ The module `Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Energy`, [Phy
 > For a given set of initial conditions, the energy of the trajectory is constant,
 > due to the conservation of energy. Here we show it's value.
 
-**`ClassicalMechanics.HarmonicOscillator.trajectory_energy`**, a lemma, [line 50](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean#L50).
+**`ClassicalMechanics.HarmonicOscillator.trajectory_energy`**, a lemma, [line 50](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean#L50).
 
 ```lean
 lemma trajectory_energy (IC : InitialConditions) : S.energy (IC.trajectory S) =
@@ -42,4 +42,4 @@ lemma trajectory_energy (IC : InitialConditions) : S.energy (IC.trajectory S) =
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean)
+- [Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean)

@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "PhyslibAlpha/SpaceAndTime/Space/Surfaces/HalfPlane.lean",
@@ -996,19 +996,23 @@
    "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean",
    "module": "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives",
    "title": "Local spacetime partial derivatives",
-   "doc": "Pointwise and neighborhood calculus rules for `SpaceTime.deriv` (`∂_ μ`) on `SpaceTime d`,\nincluding local Schwarz symmetry of mixed second partial derivatives for `C²` scalar fields.\n\n## i. Overview\n\nOn curved spacetime charts, metric fields are often regular only on an open coordinate domain\nrather than globally across all of `SpaceTime d`. This module supplies pointwise and neighborhood\nrules for `SpaceTime.deriv` (`∂_ μ`): local congruence on a neighborhood, vanishing on constants,\nlinearity over addition and finite sums, the product rule, differentiability of first partial\nderivatives of `C²` fields, and local Schwarz symmetry `∂_ μ (∂_ ν f) = ∂_ ν (∂_ μ f)`.\n\n## ii. Key results\n\n- `SpaceTime.deriv_congr_nhds` : agreement of partial derivatives for locally equal scalar fields.\n- `SpaceTime.deriv_const_at` : vanishing partial derivative of a constant scalar field.\n- `SpaceTime.deriv_add_at`, `SpaceTime.deriv_mul_at`, `SpaceTime.deriv_neg_at`,\n  `SpaceTime.deriv_sum_at` : pointwise sum, product, negation and finite-sum rules for\n  `SpaceTime.deriv`.\n- `SpaceTime.deriv_comp_coord`, `SpaceTime.deriv_apply_self` : the chain rule along a single\n  coordinate, and the Kronecker delta of a coordinate function.\n- `SpaceTime.deriv_differentiableAt` : differentiability of `∂_ μ f` for a locally `C²` field.\n- `SpaceTime.deriv_comm_at` : local Schwarz symmetry of mixed second partial derivatives.\n\n## iii. Table of contents\n\n- A. Pointwise and neighborhood rules for spacetime derivatives\n\n## iv. References\n\n* R. M. Wald, *General Relativity* (1984), Ch. 2, Sec. 2.2. [ref: wald_1984_general_relativity]\n* S. M. Carroll, *Lecture Notes on General Relativity* (1997), Ch. 2, Manifolds\n  (https://arxiv.org/pdf/gr-qc/9712019#page=30). [ref: Carroll1997]",
+   "doc": "Pointwise and neighborhood calculus rules for `SpaceTime.deriv` (`∂_ μ`) on `SpaceTime d`,\nincluding local Schwarz symmetry of mixed second partial derivatives for `C²` scalar fields.\n\n## i. Overview\n\nOn curved spacetime charts, metric fields are often regular only on an open coordinate domain\nrather than globally across all of `SpaceTime d`. This module supplies pointwise and neighborhood\nrules for `SpaceTime.deriv` (`∂_ μ`): local congruence on a neighborhood, vanishing on constants,\nlinearity over addition and finite sums, the product rule, differentiability of first partial\nderivatives of `C²` fields, and local Schwarz symmetry `∂_ μ (∂_ ν f) = ∂_ ν (∂_ μ f)`. Section B\nrecords the same facts for the coordinate functions themselves, which are the evaluation\nfunctionals of `SpaceTime d` and so carry their own smoothness.\n\n## ii. Key results\n\n- `SpaceTime.deriv_congr_nhds` : agreement of partial derivatives for locally equal scalar fields.\n- `SpaceTime.deriv_const_at` : vanishing partial derivative of a constant scalar field.\n- `SpaceTime.deriv_add_at`, `SpaceTime.deriv_mul_at`, `SpaceTime.deriv_const_mul_at`,\n  `SpaceTime.deriv_neg_at`, `SpaceTime.deriv_sum_at` : pointwise sum, product, constant-multiple,\n  negation and finite-sum rules for `SpaceTime.deriv`.\n- `SpaceTime.deriv_deriv_add_at` : the same sum rule one derivative higher, for `C²` fields.\n- `SpaceTime.deriv_comp_coord`, `SpaceTime.deriv_apply_self` : the chain rule along a single\n  coordinate, and the Kronecker delta of a coordinate function.\n- `SpaceTime.deriv_comp_coord_pair` : the two-coordinate chain rule.\n- `SpaceTime.deriv_sub_at`, `SpaceTime.deriv_const_mul_at` : the pointwise difference rule and\n  scaling by a constant.\n- `SpaceTime.deriv_inv_at`, `SpaceTime.deriv_div_at` : the pointwise inverse and quotient rules.\n- `SpaceTime.deriv_differentiableAt` : differentiability of `∂_ μ f` for a locally `C²` field.\n- `SpaceTime.deriv_comm_at` : local Schwarz symmetry of mixed second partial derivatives.\n- `SpaceTime.differentiableAt_coord`, `SpaceTime.contDiff_coord`, `SpaceTime.contDiffAt_coord` :\n  every coordinate of a spacetime is differentiable everywhere and smooth to every order.\n\n## iii. Table of contents\n\n- A. Pointwise and neighborhood rules for spacetime derivatives\n- B. The coordinates of a spacetime as smooth functions\n\n## iv. References\n\n* R. M. Wald, *General Relativity* (1984), Ch. 2, Sec. 2.2. [ref: wald_1984_general_relativity]\n* S. M. Carroll, *Lecture Notes on General Relativity* (1997), Ch. 2, Manifolds\n  (https://arxiv.org/pdf/gr-qc/9712019#page=30). [ref: Carroll1997]",
    "copyright": "2026 Alex Vergara Gil",
    "sections": [
     {
-     "line": 54,
+     "line": 64,
      "text": "## A. Pointwise and neighborhood rules for spacetime derivatives\n\nLocal algebraic, regularity, and symmetry properties of `SpaceTime.deriv` (`∂_ μ`) at a spacetime\npoint."
+    },
+    {
+     "line": 302,
+     "text": "## B. The coordinates of a spacetime as smooth functions\n\nA coordinate is the evaluation functional of the module `SpaceTime d`, which is a continuous linear\nmap, so its differentiability and its smoothness need no chart and no hypothesis. A chart that\nreads its profile and its scales through a coordinate obtains these statements by unfolding its own\ncoordinate definition, which is such an evaluation by definition."
     }
    ],
    "declarations": [
     {
      "name": "SpaceTime.deriv_congr_nhds",
      "kind": "lemma",
-     "line": 65,
+     "line": 75,
      "doc": "Two scalar fields that agree in a neighborhood of a spacetime point have equal partial\nderivatives there.",
      "statement": "lemma deriv_congr_nhds {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hfg : f =ᶠ[nhds x] g) :\n    ∂_ μ f x = ∂_ μ g x",
      "sorry": false
@@ -1016,7 +1020,7 @@
     {
      "name": "SpaceTime.deriv_const_at",
      "kind": "lemma",
-     "line": 71,
+     "line": 81,
      "doc": "The spacetime partial derivative of a constant scalar field vanishes at every point.",
      "statement": "lemma deriv_const_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) (c : ℝ) (x : SpaceTime d) :\n    ∂_ μ (fun _ : SpaceTime d => c) x = 0",
      "sorry": false
@@ -1024,7 +1028,7 @@
     {
      "name": "SpaceTime.deriv_add_at",
      "kind": "lemma",
-     "line": 76,
+     "line": 86,
      "doc": "Pointwise additivity of `SpaceTime.deriv` for differentiable scalar fields.",
      "statement": "lemma deriv_add_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y + g y) x = ∂_ μ f x + ∂_ μ g x",
      "sorry": false
@@ -1032,15 +1036,23 @@
     {
      "name": "SpaceTime.deriv_mul_at",
      "kind": "lemma",
-     "line": 82,
+     "line": 92,
      "doc": "Pointwise Leibniz product rule for `SpaceTime.deriv` on differentiable scalar fields.",
      "statement": "lemma deriv_mul_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y * g y) x = ∂_ μ f x * g x + f x * ∂_ μ g x",
      "sorry": false
     },
     {
+     "name": "SpaceTime.deriv_const_mul_at",
+     "kind": "lemma",
+     "line": 99,
+     "doc": "Pointwise constant-multiple rule for `SpaceTime.deriv` on scalar fields.",
+     "statement": "lemma deriv_const_mul_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) (c : ℝ) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : DifferentiableAt ℝ f x) :\n    ∂_ μ (fun y => c * f y) x = c * ∂_ μ f x",
+     "sorry": false
+    },
+    {
      "name": "SpaceTime.deriv_neg_at",
      "kind": "lemma",
-     "line": 89,
+     "line": 108,
      "doc": "Pointwise negation rule for `SpaceTime.deriv` on scalar fields.",
      "statement": "lemma deriv_neg_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → ℝ) (x : SpaceTime d) :\n    ∂_ μ (fun y => -f y) x = -∂_ μ f x",
      "sorry": false
@@ -1048,7 +1060,7 @@
     {
      "name": "SpaceTime.deriv_sum_at",
      "kind": "lemma",
-     "line": 97,
+     "line": 116,
      "doc": "Pointwise linearity of `SpaceTime.deriv` over finite sums of differentiable scalar fields.",
      "statement": "lemma deriv_sum_at {d : ℕ} {ι : Type*} [Fintype ι] (μ : Fin 1 ⊕ Fin d)\n    (F : ι → SpaceTime d → ℝ) {x : SpaceTime d}\n    (hF : ∀ i, DifferentiableAt ℝ (F i) x) :\n    ∂_ μ (fun y => ∑ i, F i y) x = ∑ i, ∂_ μ (F i) x",
      "sorry": false
@@ -1056,7 +1068,7 @@
     {
      "name": "SpaceTime.deriv_comp_coord",
      "kind": "lemma",
-     "line": 105,
+     "line": 124,
      "doc": "Chain rule along a single coordinate: if `φ` has derivative `φ'` at `x ν`, then\n`∂_μ (φ ∘ x_ν)` is `φ'` for `μ = ν` and vanishes otherwise.",
      "statement": "lemma deriv_comp_coord {d : ℕ} (φ : ℝ → ℝ) (φ' : ℝ) (ν : Fin 1 ⊕ Fin d) (x : SpaceTime d)\n    (hφ : HasDerivAt φ φ' (x ν)) (μ : Fin 1 ⊕ Fin d) :\n    ∂_ μ (fun y : SpaceTime d => φ (y ν)) x = φ' * (if μ = ν then 1 else 0)",
      "sorry": false
@@ -1064,25 +1076,89 @@
     {
      "name": "SpaceTime.deriv_apply_self",
      "kind": "lemma",
-     "line": 121,
+     "line": 140,
      "doc": "A coordinate function differentiates to the Kronecker delta in its own slot.",
      "statement": "lemma deriv_apply_self {d : ℕ} (ν μ : Fin 1 ⊕ Fin d) (x : SpaceTime d) :\n    ∂_ μ (fun y : SpaceTime d => y ν) x = if μ = ν then 1 else 0",
      "sorry": false
     },
     {
+     "name": "SpaceTime.deriv_comp_coord_pair",
+     "kind": "lemma",
+     "line": 148,
+     "doc": "Two-coordinate chain rule: a scalar field that depends on two chart coordinates has partial\nderivative the sum of its two one-variable partial derivatives, each supported on the direction of\nthe coordinate it differentiates.",
+     "statement": "lemma deriv_comp_coord_pair {d : ℕ} (F : ℝ → ℝ → ℝ) (ν ν' : Fin 1 ⊕ Fin d) (x : SpaceTime d)\n    (hνν' : ν ≠ ν')\n    (hf : DifferentiableAt ℝ (fun y : SpaceTime d => F (y ν) (y ν')) x)\n    (μ : Fin 1 ⊕ Fin d) :\n    ∂_ μ (fun y : SpaceTime d => F (y ν) (y ν')) x =\n      (if μ = ν then _root_.deriv (fun s : ℝ => F s (x ν')) (x ν) else 0) +\n        (if μ = ν' then _root_.deriv (fun t : ℝ => F (x ν) t) (x ν') else 0)",
+     "sorry": false
+    },
+    {
      "name": "SpaceTime.deriv_differentiableAt",
      "kind": "lemma",
-     "line": 128,
+     "line": 225,
      "doc": "A scalar field that is `C²` at a spacetime point has differentiable first partial derivatives\nthere.",
      "statement": "lemma deriv_differentiableAt {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    DifferentiableAt ℝ (∂_ μ f) x",
      "sorry": false
     },
     {
+     "name": "SpaceTime.deriv_deriv_add_at",
+     "kind": "lemma",
+     "line": 233,
+     "doc": "Adding two `C²` scalar fields commutes with a repeated partial derivative, `∂_μ ∂_μ (f + g)`,\nwhere the inner sum only holds on a neighbourhood of the point.",
+     "statement": "lemma deriv_deriv_add_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : ContDiffAt ℝ 2 f x) (hg : ContDiffAt ℝ 2 g x) :\n    ∂_ μ (∂_ μ (fun y => f y + g y)) x = ∂_ μ (∂_ μ f) x + ∂_ μ (∂_ μ g) x",
+     "sorry": false
+    },
+    {
      "name": "SpaceTime.deriv_comm_at",
      "kind": "lemma",
-     "line": 136,
+     "line": 246,
      "doc": "Local Schwarz symmetry of mixed second spacetime partial derivatives for a locally `C²` scalar\nfield: `∂_μ ∂_ν f = ∂_ν ∂_μ f`.",
      "statement": "lemma deriv_comm_at {d : ℕ} (μ ν : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    ∂_ μ (∂_ ν f) x = ∂_ ν (∂_ μ f) x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_sub_at",
+     "kind": "lemma",
+     "line": 261,
+     "doc": "Pointwise difference rule for `SpaceTime.deriv` on differentiable scalar fields.",
+     "statement": "lemma deriv_sub_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y - g y) x = ∂_ μ f x - ∂_ μ g x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_inv_at",
+     "kind": "lemma",
+     "line": 272,
+     "doc": "Pointwise inverse rule for `SpaceTime.deriv`: the derivative of `φ⁻¹` is `-∂φ · (φ⁻¹)²`,\nobtained by differentiating the identity `φ · φ⁻¹ = 1`.",
+     "statement": "lemma deriv_inv_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {φ : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hφD : DifferentiableAt ℝ φ x) (hφ : φ x ≠ 0) :\n    ∂_ μ (fun y => (φ y)⁻¹) x = -∂_ μ φ x * (φ x)⁻¹ * (φ x)⁻¹",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_div_at",
+     "kind": "lemma",
+     "line": 288,
+     "doc": "Pointwise quotient rule for `SpaceTime.deriv`:\n`∂_ μ (f / g) = (∂_ μ f · g - f · ∂_ μ g) / g²` for a nonvanishing denominator.",
+     "statement": "lemma deriv_div_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) (hgx : g x ≠ 0) :\n    ∂_ μ (fun y => f y / g y) x = (∂_ μ f x * g x - f x * ∂_ μ g x) / g x ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.differentiableAt_coord",
+     "kind": "lemma",
+     "line": 314,
+     "doc": "Every coordinate of a spacetime is differentiable everywhere.",
+     "statement": "lemma differentiableAt_coord {d : ℕ} (ν : Fin 1 ⊕ Fin d) (x : SpaceTime d) :\n    DifferentiableAt ℝ (fun y : SpaceTime d => y ν) x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.contDiff_coord",
+     "kind": "lemma",
+     "line": 319,
+     "doc": "Every coordinate of a spacetime is smooth to every order.",
+     "statement": "lemma contDiff_coord {d : ℕ} (ν : Fin 1 ⊕ Fin d) (n : ℕ) :\n    ContDiff ℝ n (fun y : SpaceTime d => y ν)",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.contDiffAt_coord",
+     "kind": "lemma",
+     "line": 324,
+     "doc": "Every coordinate of a spacetime is smooth to every order at every point.",
+     "statement": "lemma contDiffAt_coord {d : ℕ} (ν : Fin 1 ⊕ Fin d) (n : ℕ) (x : SpaceTime d) :\n    ContDiffAt ℝ n (fun y : SpaceTime d => y ν) x",
      "sorry": false
     }
    ],
@@ -1200,6 +1276,72 @@
    "informal": 0
   },
   {
+   "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/MinkowskiDalembertian.lean",
+   "module": "PhyslibAlpha.SpaceAndTime.SpaceTime.MinkowskiDalembertian",
+   "title": "The Minkowski d'Alembertian",
+   "doc": "The flat-space wave operator `□Φ = -∂ₜ²Φ + ∇²Φ` on scalar fields of Minkowski spacetime.\n\n## i. Overview\n\nIn `(-, +, +, +)` signature the flat-space wave operator is minus the second time derivative plus\nthe spatial Laplacian, `□Φ = -∂ₜ²Φ + ∇²Φ`. It is the operator of the scalar wave equation, and of\nthe linearized Einstein equations in Lorenz gauge, where each component of the trace-reversed\nperturbation satisfies `□h̄_{ij} ∝ T_{ij}`. It is linear, and on a static field (`∂ₜΦ = 0`) it\nreduces to the spatial Laplacian, which is the operator of the Newtonian limit.\n\n## ii. Key results\n\n- `minkowskiDalembertian` : the wave operator `□Φ = -∂ₜ²Φ + ∇²Φ`.\n- `minkowskiDalembertian_zero`, `minkowskiDalembertian_const_mul`, `minkowskiDalembertian_neg`,\n  `minkowskiDalembertian_add` : vanishing on zero and linearity.\n- `minkowskiDalembertian_eq_spatialLaplacian_of_static` : the static reduction `□Φ = ∇²Φ`.\n\n## iii. Table of contents\n\n- A. The Minkowski d'Alembertian\n\n## iv. References\n\n* R. M. Wald, *General Relativity* (1984), Ch. 4 (Sec. 4.4). [ref: wald_1984_general_relativity]\n* C. W. Misner, K. S. Thorne, and J. A. Wheeler, *Gravitation* (1973), Ch. 18 & Ch. 35.\n  [ref: mtw_1973_gravitation]\n* S. M. Carroll, *Lecture Notes on General Relativity* (1997), Ch. 6\n  (https://arxiv.org/pdf/gr-qc/9712019#page=150). [ref: Carroll1997]",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 50,
+     "text": "## A. The Minkowski d'Alembertian\n\nThe hyperbolic operator `-∂ₜ² + ∇²` of a scalar field on flat spacetime, obtained by contracting the\nsecond chart derivatives with the Minkowski metric."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "SpaceTime.minkowskiDalembertian",
+     "kind": "def",
+     "line": 60,
+     "doc": "The Minkowski d'Alembertian (wave operator) `□Φ = -∂ₜ²Φ + ∇²Φ`.",
+     "statement": "noncomputable def minkowskiDalembertian (Φ : SpaceTime 3 → ℝ) (x : SpaceTime 3) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.minkowskiDalembertian_zero",
+     "kind": "lemma",
+     "line": 64,
+     "doc": "The wave operator applied to the identically zero field vanishes.",
+     "statement": "lemma minkowskiDalembertian_zero (x : SpaceTime 3) :\n    minkowskiDalembertian (fun _ : SpaceTime 3 => (0 : ℝ)) x = 0",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.minkowskiDalembertian_const_mul",
+     "kind": "lemma",
+     "line": 71,
+     "doc": "Scaling linearity of the wave operator: `□(cΦ) = c□Φ`.",
+     "statement": "lemma minkowskiDalembertian_const_mul (c : ℝ) {Φ : SpaceTime 3 → ℝ} {x : SpaceTime 3}\n    (hΦ : ContDiffAt ℝ 2 Φ x) :\n    minkowskiDalembertian (fun y => c * Φ y) x = c * minkowskiDalembertian Φ x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.minkowskiDalembertian_neg",
+     "kind": "lemma",
+     "line": 85,
+     "doc": "Sign linearity of the wave operator: `□(-Φ) = -□Φ`.",
+     "statement": "lemma minkowskiDalembertian_neg (Φ : SpaceTime 3 → ℝ) (x : SpaceTime 3) :\n    minkowskiDalembertian (fun y => -Φ y) x = -minkowskiDalembertian Φ x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.minkowskiDalembertian_add",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "Additivity of the wave operator on `C²` scalar fields.",
+     "statement": "lemma minkowskiDalembertian_add {Φ Ψ : SpaceTime 3 → ℝ} {x : SpaceTime 3}\n    (hΦ : ContDiffAt ℝ 2 Φ x) (hΨ : ContDiffAt ℝ 2 Ψ x) :\n    minkowskiDalembertian (fun y => Φ y + Ψ y) x =\n      minkowskiDalembertian Φ x + minkowskiDalembertian Ψ x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.minkowskiDalembertian_eq_spatialLaplacian_of_static",
+     "kind": "lemma",
+     "line": 103,
+     "doc": "On a static field (`∂ₜΦ = 0`), the wave operator reduces to the spatial Laplacian.",
+     "statement": "lemma minkowskiDalembertian_eq_spatialLaplacian_of_static (Φ : SpaceTime 3 → ℝ)\n    (x : SpaceTime 3) (hstat : ∀ y, ∂_ (Sum.inl 0) Φ y = 0) :\n    minkowskiDalembertian Φ x = spatialLaplacian Φ x",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean",
    "module": "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
    "title": "Star, derivatives, truncation and the Euler operator on the jet ring",
@@ -1215,15 +1357,15 @@
      "text": "## B. The formal partial derivative"
     },
     {
-     "line": 185,
+     "line": 168,
      "text": "## C. Truncation of jets"
     },
     {
-     "line": 245,
+     "line": 228,
      "text": "## D. The Euler operator"
     },
     {
-     "line": 297,
+     "line": 280,
      "text": "### D.1. The Euler vanishing principle by degree\n\nThe graded form of `eq_zero_of_sum_X_smul_pderiv_eq_zero`: control of the first\nderivatives below degree `n` controls the coefficients up to degree `n`."
     }
    ],
@@ -1285,33 +1427,17 @@
      "sorry": false
     },
     {
-     "name": "SpaceTimeAlgebra.iteratedPDeriv_smul",
-     "kind": "lemma",
-     "line": 144,
-     "doc": "Iterated formal derivatives preserve complex scalar multiplication.",
-     "statement": "lemma iteratedPDeriv_smul (s : Multiset (Fin 1 ⊕ Fin 3)) (c : ℂ)\n    (f : SpaceTimeAlgebra) :\n    iteratedPDeriv s (c • f) = c • iteratedPDeriv s f",
-     "sorry": false
-    },
-    {
      "name": "SpaceTimeAlgebra.iteratedPDeriv_neg",
      "kind": "lemma",
-     "line": 152,
+     "line": 143,
      "doc": "Iterated formal derivatives commute with negation.",
      "statement": "lemma iteratedPDeriv_neg (s : Multiset (Fin 1 ⊕ Fin 3)) (f : SpaceTimeAlgebra) :\n    iteratedPDeriv s (-f) = -iteratedPDeriv s f",
      "sorry": false
     },
     {
-     "name": "SpaceTimeAlgebra.iteratedPDeriv_zero_apply",
-     "kind": "lemma",
-     "line": 160,
-     "doc": "The iterated formal derivative of the zero jet vanishes.",
-     "statement": "lemma iteratedPDeriv_zero_apply (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    iteratedPDeriv s (0 : SpaceTimeAlgebra) = 0",
-     "sorry": false
-    },
-    {
      "name": "SpaceTimeAlgebra.iteratedPDeriv_sum",
      "kind": "lemma",
-     "line": 167,
+     "line": 150,
      "doc": "The iterated formal derivative of a finite sum.",
      "statement": "lemma iteratedPDeriv_sum {κ : Type*} (s : Multiset (Fin 1 ⊕ Fin 3)) (t : Finset κ)\n    (f : κ → SpaceTimeAlgebra) :\n    iteratedPDeriv s (∑ k ∈ t, f k)\n      = ∑ k ∈ t, iteratedPDeriv s (f k)",
      "sorry": false
@@ -1319,7 +1445,7 @@
     {
      "name": "SpaceTimeAlgebra.iteratedPDeriv_C_of_ne_zero",
      "kind": "lemma",
-     "line": 179,
+     "line": 162,
      "doc": "The iterated derivative of a constant jet vanishes for a nonempty multiset of\ndirections.",
      "statement": "lemma iteratedPDeriv_C_of_ne_zero {s : Multiset (Fin 1 ⊕ Fin 3)} (hs : s ≠ 0) (c : ℂ) :\n    iteratedPDeriv s (C c : SpaceTimeAlgebra) = 0",
      "sorry": false
@@ -1327,7 +1453,7 @@
     {
      "name": "SpaceTimeAlgebra.truncation",
      "kind": "def",
-     "line": 192,
+     "line": 175,
      "doc": "The `n`-th truncation of a jet: the Taylor coefficients of total degree\ngreater than `n` are set to zero.",
      "statement": "noncomputable def truncation (n : ℕ) (f : SpaceTimeAlgebra) : SpaceTimeAlgebra",
      "sorry": false
@@ -1335,7 +1461,7 @@
     {
      "name": "SpaceTimeAlgebra.coeff_truncation_of_le",
      "kind": "lemma",
-     "line": 196,
+     "line": 179,
      "doc": "",
      "statement": "lemma coeff_truncation_of_le {n : ℕ} {m : (Fin 1 ⊕ Fin 3) →₀ ℕ}\n    (h : Finsupp.degree m ≤ n) (f : SpaceTimeAlgebra) :\n    coeff m (truncation n f) = coeff m f",
      "sorry": false
@@ -1343,7 +1469,7 @@
     {
      "name": "SpaceTimeAlgebra.coeff_truncation_of_gt",
      "kind": "lemma",
-     "line": 201,
+     "line": 184,
      "doc": "",
      "statement": "lemma coeff_truncation_of_gt {n : ℕ} {m : (Fin 1 ⊕ Fin 3) →₀ ℕ}\n    (h : n < Finsupp.degree m) (f : SpaceTimeAlgebra) :\n    coeff m (truncation n f) = 0",
      "sorry": false
@@ -1351,7 +1477,7 @@
     {
      "name": "SpaceTimeAlgebra.truncation_add",
      "kind": "lemma",
-     "line": 205,
+     "line": 188,
      "doc": "",
      "statement": "lemma truncation_add (n : ℕ) (f g : SpaceTimeAlgebra) :\n    truncation n (f + g) = truncation n f + truncation n g",
      "sorry": false
@@ -1359,7 +1485,7 @@
     {
      "name": "SpaceTimeAlgebra.truncation_zero",
      "kind": "lemma",
-     "line": 215,
+     "line": 198,
      "doc": "",
      "statement": "lemma truncation_zero (n : ℕ) : truncation n (0 : SpaceTimeAlgebra) = 0",
      "sorry": false
@@ -1367,7 +1493,7 @@
     {
      "name": "SpaceTimeAlgebra.truncation_one",
      "kind": "lemma",
-     "line": 224,
+     "line": 207,
      "doc": "Truncation fixes the identity: a constant series has its only nonzero Taylor\ncoefficient in degree zero, which every truncation keeps.",
      "statement": "lemma truncation_one (n : ℕ) : truncation n (1 : SpaceTimeAlgebra) = 1",
      "sorry": false
@@ -1375,7 +1501,7 @@
     {
      "name": "SpaceTimeAlgebra.truncation_eq_one_of_coeff",
      "kind": "lemma",
-     "line": 233,
+     "line": 216,
      "doc": "A power series with value `1` and no coefficients in nonzero degree up to `n`\ntruncates to `1`.",
      "statement": "lemma truncation_eq_one_of_coeff {n : ℕ} {f : SpaceTimeAlgebra} (h0 : constantCoeff f = 1)\n    (hf : ∀ p : (Fin 1 ⊕ Fin 3) →₀ ℕ, p ≠ 0 → Finsupp.degree p ≤ n → coeff p f = 0) :\n    SpaceTimeAlgebra.truncation n f = SpaceTimeAlgebra.truncation n (1 : SpaceTimeAlgebra)",
      "sorry": false
@@ -1383,7 +1509,7 @@
     {
      "name": "SpaceTimeAlgebra.coeff_X_smul",
      "kind": "lemma",
-     "line": 253,
+     "line": 236,
      "doc": "The Taylor coefficients of a jet multiplied by a formal coordinate: the\ncoefficient shifts down by one in that direction.",
      "statement": "lemma coeff_X_smul (ρ : Fin 1 ⊕ Fin 3) (f : SpaceTimeAlgebra) (p : (Fin 1 ⊕ Fin 3) →₀ ℕ) :\n    coeff p ((X ρ : SpaceTimeAlgebra) • f) =\n      if Finsupp.single ρ 1 ≤ p then coeff (p - Finsupp.single ρ 1) f else 0",
      "sorry": false
@@ -1391,7 +1517,7 @@
     {
      "name": "SpaceTimeAlgebra.coeff_sum_X_smul_pderiv",
      "kind": "lemma",
-     "line": 262,
+     "line": 245,
      "doc": "The Euler (radial) operator acts on Taylor coefficients as multiplication by the\ntotal degree.",
      "statement": "lemma coeff_sum_X_smul_pderiv (f : SpaceTimeAlgebra) (p : (Fin 1 ⊕ Fin 3) →₀ ℕ) :\n    coeff p (∑ ρ, (X ρ : SpaceTimeAlgebra) • pderiv ρ f) =\n      ((Finsupp.degree p : ℕ) : ℂ) * coeff p f",
      "sorry": false
@@ -1399,7 +1525,7 @@
     {
      "name": "SpaceTimeAlgebra.eq_zero_of_sum_X_smul_pderiv_eq_zero",
      "kind": "lemma",
-     "line": 286,
+     "line": 269,
      "doc": "The scalar vanishing principle for the Euler operator: a jet vanishing at the base\npoint that is killed by the Euler operator is zero.",
      "statement": "lemma eq_zero_of_sum_X_smul_pderiv_eq_zero {f : SpaceTimeAlgebra} (h0 : constantCoeff f = 0)\n    (hf : ∑ ρ, (X ρ : SpaceTimeAlgebra) • pderiv ρ f = 0) : f = 0",
      "sorry": false
@@ -1407,7 +1533,7 @@
     {
      "name": "SpaceTimeAlgebra.coeff_mul_eq_zero_of_lt",
      "kind": "lemma",
-     "line": 308,
+     "line": 291,
      "doc": "A product with a factor whose coefficients vanish below degree `n` has coefficients\nvanishing below degree `n`.",
      "statement": "lemma coeff_mul_eq_zero_of_lt {n : ℕ} {w : SpaceTimeAlgebra}\n    (hw : ∀ q : (Fin 1 ⊕ Fin 3) →₀ ℕ, Finsupp.degree q < n → coeff q w = 0) (v : SpaceTimeAlgebra)\n    {q : (Fin 1 ⊕ Fin 3) →₀ ℕ} (hq : Finsupp.degree q < n) : coeff q (w * v) = 0",
      "sorry": false
@@ -1415,7 +1541,7 @@
     {
      "name": "SpaceTimeAlgebra.coeff_eq_zero_of_coeff_pderiv_eq_zero",
      "kind": "lemma",
-     "line": 323,
+     "line": 306,
      "doc": "The Euler vanishing principle: a power series all of whose first derivatives have\ncoefficients vanishing below degree `n` has vanishing coefficients in every nonzero degree\nup to `n`, since `∑_ρ x_ρ ∂_ρ f` has the coefficient of `f` at `p` scaled by the degree\nof `p`.",
      "statement": "lemma coeff_eq_zero_of_coeff_pderiv_eq_zero {n : ℕ} {f : SpaceTimeAlgebra}\n    (hf : ∀ (ρ : Fin 1 ⊕ Fin 3) (q : (Fin 1 ⊕ Fin 3) →₀ ℕ), Finsupp.degree q < n →\n      coeff q (pderiv ρ f) = 0)\n    {p : (Fin 1 ⊕ Fin 3) →₀ ℕ} (hp : p ≠ 0) (hpn : Finsupp.degree p ≤ n) : coeff p f = 0",
      "sorry": false
@@ -1423,7 +1549,7 @@
     {
      "name": "SpaceTimeAlgebra.coeff_eq_zero_of_pderiv_eq_mul",
      "kind": "lemma",
-     "line": 345,
+     "line": 328,
      "doc": "A power series satisfying a radial relation `∂_ρ f = x_ρ f`, with the `x_ρ` vanishing\nbelow degree `n`, has no coefficients in nonzero degree up to `n`.",
      "statement": "lemma coeff_eq_zero_of_pderiv_eq_mul {n : ℕ} {f : SpaceTimeAlgebra}\n    {x : (Fin 1 ⊕ Fin 3) → SpaceTimeAlgebra}\n    (hd : ∀ ρ, pderiv ρ f = x ρ * f)\n    (hx : ∀ (ρ : Fin 1 ⊕ Fin 3) (q : (Fin 1 ⊕ Fin 3) →₀ ℕ), Finsupp.degree q < n →\n      coeff q (x ρ) = 0)\n    {p : (Fin 1 ⊕ Fin 3) →₀ ℕ} (hp : p ≠ 0) (hpn : Finsupp.degree p ≤ n) : coeff p f = 0",
      "sorry": false
@@ -1431,7 +1557,7 @@
     {
      "name": "SpaceTimeAlgebra.C_real_smul",
      "kind": "lemma",
-     "line": 354,
+     "line": 337,
      "doc": "",
      "statement": "lemma C_real_smul (r : ℝ) (x : ℂ) :\n    (MvPowerSeries.C (r • x) : SpaceTimeAlgebra) = r • MvPowerSeries.C x",
      "sorry": false
@@ -1439,7 +1565,7 @@
     {
      "name": "SpaceTimeAlgebra.constantCoeff_real_smul",
      "kind": "lemma",
-     "line": 359,
+     "line": 342,
      "doc": "The constant coefficient commutes with real scalars.",
      "statement": "lemma constantCoeff_real_smul (r : ℝ) (f : SpaceTimeAlgebra) :\n    MvPowerSeries.constantCoeff (r • f) = r • MvPowerSeries.constantCoeff f",
      "sorry": false
@@ -1447,7 +1573,7 @@
     {
      "name": "SpaceTimeAlgebra.pderiv_real_smul",
      "kind": "lemma",
-     "line": 364,
+     "line": 347,
      "doc": "The formal derivatives commute with real scalars.",
      "statement": "lemma pderiv_real_smul (μ : Fin 1 ⊕ Fin 3) (r : ℝ) (f : SpaceTimeAlgebra) :\n    MvPowerSeries.pderiv μ (r • f) = r • MvPowerSeries.pderiv μ f",
      "sorry": false
@@ -1830,116 +1956,6 @@
      "line": 635,
      "doc": "A constant invertible matrix of jets evaluates to itself at the base point.",
      "statement": "lemma unitsEval_unitsOfConstant (g : (Matrix κ κ ℂ)ˣ) : unitsEval (unitsOfConstant g) = g",
-     "sorry": false
-    }
-   ],
-   "private": 0,
-   "aliases": 0,
-   "informal": 0
-  },
-  {
-   "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Taylor.lean",
-   "module": "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor",
-   "title": "Taylor data of matrices of jets",
-   "doc": "Matrices of jets are determined by, and can be built from, their base-point Taylor data.\n\n## i. Overview\n\nA jet is determined by the base-point values of its iterated derivatives, and every family of\nsuch values is realized by a jet, `SpaceTimeAlgebra.ofDerivValues` (both in Physlib). This file\ncarries these two facts, Taylor determinacy and Taylor completeness, over to matrices of jets\nentrywise. `taylorMatrix` builds the matrix of jets with prescribed base-point Taylor data, and\n`derivValueMatrix` reads the base-point Taylor data off a matrix of jets. They are what make a\nLie algebra jet of a matrix gauge group determined by, and freely prescribed through, its\nbase-point Taylor data.\n\n## ii. Key results\n\n- `SpaceTimeAlgebra.taylorMatrix` : the matrix of jets with prescribed base-point Taylor data.\n- `SpaceTimeAlgebra.map_constantCoeff_iteratedPDeriv_taylorMatrix` : Taylor completeness for\n  matrices of jets.\n- `SpaceTimeAlgebra.derivValueMatrix` : the base-point Taylor data of a matrix of jets.\n- `SpaceTimeAlgebra.derivValueMatrix_eq_smul_map_coeff` : the base-point derivative along\n  `s` is `s!` times the matrix of Taylor coefficients of `x^s`.\n- `SpaceTimeAlgebra.matrix_ext_of_derivValueMatrix` : Taylor determinacy for matrices of jets.\n\n## iii. Table of contents\n\n- A. Taylor completeness\n- B. Base-point derivatives of matrices of jets\n\n## iv. References\n\n* None.",
-   "copyright": "2026 Jinzheng Li",
-   "sections": [
-    {
-     "line": 52,
-     "text": "## A. Taylor completeness"
-    },
-    {
-     "line": 75,
-     "text": "## B. Base-point derivatives of matrices of jets"
-    }
-   ],
-   "declarations": [
-    {
-     "name": "SpaceTimeAlgebra.taylorMatrix",
-     "kind": "def",
-     "line": 59,
-     "doc": "The matrix of jets with prescribed base-point Taylor data `M`, entrywise.",
-     "statement": "noncomputable def taylorMatrix {κ : Type} (M : Multiset (Fin 1 ⊕ Fin 3) → Matrix κ κ ℂ) :\n    Matrix κ κ SpaceTimeAlgebra",
-     "sorry": false
-    },
-    {
-     "name": "SpaceTimeAlgebra.taylorMatrix_apply",
-     "kind": "lemma",
-     "line": 64,
-     "doc": "An entry of `taylorMatrix M` is the jet with the Taylor data of that entry.",
-     "statement": "lemma taylorMatrix_apply {κ : Type} (M : Multiset (Fin 1 ⊕ Fin 3) → Matrix κ κ ℂ) (i j : κ) :\n    taylorMatrix M i j = ofDerivValues fun s => M s i j",
-     "sorry": false
-    },
-    {
-     "name": "SpaceTimeAlgebra.map_constantCoeff_iteratedPDeriv_taylorMatrix",
-     "kind": "lemma",
-     "line": 69,
-     "doc": "The base-point Taylor data of `taylorMatrix M` are `M`, entrywise.",
-     "statement": "lemma map_constantCoeff_iteratedPDeriv_taylorMatrix {κ : Type}\n    (M : Multiset (Fin 1 ⊕ Fin 3) → Matrix κ κ ℂ) (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    (taylorMatrix M).map (fun f => constantCoeff (iteratedPDeriv s f)) = M s",
-     "sorry": false
-    },
-    {
-     "name": "SpaceTimeAlgebra.derivValueMatrix",
-     "kind": "def",
-     "line": 88,
-     "doc": "The base-point values of the iterated derivatives of a matrix of jets along a multiset\nof directions, taken entrywise. These are the Taylor coefficients up to the factorial\nfactor, matching `SpaceTimeAlgebra.ofDerivValues`.",
-     "statement": "noncomputable def derivValueMatrix (s : Multiset (Fin 1 ⊕ Fin 3))\n    (A : Matrix κ κ SpaceTimeAlgebra) : Matrix κ κ ℂ",
-     "sorry": false
-    },
-    {
-     "name": "SpaceTimeAlgebra.derivValueMatrix_cons",
-     "kind": "lemma",
-     "line": 93,
-     "doc": "One more direction in `s` differentiates the matrix entrywise first.",
-     "statement": "lemma derivValueMatrix_cons (μ : Fin 1 ⊕ Fin 3) (s : Multiset (Fin 1 ⊕ Fin 3))\n    (A : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix (μ ::ₘ s) A = derivValueMatrix s (A.map (pderiv μ))",
-     "sorry": false
-    },
-    {
-     "name": "SpaceTimeAlgebra.derivValueMatrix_add",
-     "kind": "lemma",
-     "line": 100,
-     "doc": "The base-point Taylor data of a matrix of jets are additive.",
-     "statement": "lemma derivValueMatrix_add (s : Multiset (Fin 1 ⊕ Fin 3)) (A B : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix s (A + B) = derivValueMatrix s A + derivValueMatrix s B",
-     "sorry": false
-    },
-    {
-     "name": "SpaceTimeAlgebra.derivValueMatrix_real_smul",
-     "kind": "lemma",
-     "line": 106,
-     "doc": "The base-point Taylor data of a matrix of jets commute with real scaling.",
-     "statement": "lemma derivValueMatrix_real_smul (s : Multiset (Fin 1 ⊕ Fin 3)) (r : ℝ)\n    (A : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix s (r • A) = r • derivValueMatrix s A",
-     "sorry": false
-    },
-    {
-     "name": "SpaceTimeAlgebra.derivValueMatrix_zero_right",
-     "kind": "lemma",
-     "line": 115,
-     "doc": "",
-     "statement": "lemma derivValueMatrix_zero_right (s : Multiset (Fin 1 ⊕ Fin 3)) :\n    derivValueMatrix s (0 : Matrix κ κ SpaceTimeAlgebra) = 0",
-     "sorry": false
-    },
-    {
-     "name": "SpaceTimeAlgebra.derivValueMatrix_zero",
-     "kind": "lemma",
-     "line": 123,
-     "doc": "",
-     "statement": "lemma derivValueMatrix_zero (A : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix 0 A = (constantCoeff : SpaceTimeAlgebra →+* ℂ).mapMatrix A",
-     "sorry": false
-    },
-    {
-     "name": "SpaceTimeAlgebra.derivValueMatrix_eq_smul_map_coeff",
-     "kind": "lemma",
-     "line": 130,
-     "doc": "The base-point derivative of a matrix of jets along `s` is `s!` times its matrix of\nTaylor coefficients of `x^s`, with `s!` the product of the factorials of the\nmultiplicities in `s`.",
-     "statement": "lemma derivValueMatrix_eq_smul_map_coeff (s : Multiset (Fin 1 ⊕ Fin 3))\n    (A : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix s A = ((∏ ν, (s.count ν).factorial : ℕ) : ℝ) •\n      A.map (coeff (Multiset.toFinsupp s))",
-     "sorry": false
-    },
-    {
-     "name": "SpaceTimeAlgebra.matrix_ext_of_derivValueMatrix",
-     "kind": "lemma",
-     "line": 140,
-     "doc": "A matrix of jets is determined by its base-point derivatives.",
-     "statement": "lemma matrix_ext_of_derivValueMatrix {A B : Matrix κ κ SpaceTimeAlgebra}\n    (h : ∀ s, derivValueMatrix s A = derivValueMatrix s B) : A = B",
      "sorry": false
     }
    ],
@@ -2462,6 +2478,156 @@
      "line": 806,
      "doc": "Setting the formal variable to one recovers the original element of the real\nderivative algebra.",
      "statement": "lemma gradePoly_eval_one (a : SpaceTimeDerivAlgebraℝ) : (gradePoly a).eval 1 = a",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean",
+   "module": "PhyslibAlpha.SpaceAndTime.SpaceTime.SpatialLaplacian",
+   "title": "The spatial Laplacian on spacetime",
+   "doc": "The Laplacian `∇²Φ = ∂₁²Φ + ∂₂²Φ + ∂₃²Φ` of a scalar field on spacetime, and its agreement with\nPhyslib's Laplacian on space.\n\n## i. Overview\n\nFor a field on spacetime the sum of the second spatial chart derivatives, `∂₁² + ∂₂² + ∂₃²`, is the\nflat-space Laplacian applied on each constant-time slice. This is the operator that appears in the\nNewtonian limit of the linearized field equations and in the spatial part of the wave operator. The\nmodule proves `spatialLaplacian_eq_space_laplacian`: on the slice at the time of `x`, the chart sum\nof second spatial derivatives is Physlib's `Space.laplacian`, so the operator on spacetime and the\noperator on space agree.\n\n## ii. Key results\n\n- `spatialLaplacian` : the spatial Laplacian `∂₁²Φ + ∂₂²Φ + ∂₃²Φ` of a scalar field on spacetime.\n- `spatialLaplacian_const`, `spatialLaplacian_add`, `spatialLaplacian_const_mul`,\n  `spatialLaplacian_neg` : vanishing on constants and linearity.\n- `spatialLaplacian_eq_space_laplacian` : agreement with `Space.laplacian` on a constant-time slice.\n\n## iii. Table of contents\n\n- A. The spatial Laplacian and its agreement with `Space.laplacian`\n\n## iv. References\n\n* R. M. Wald, *General Relativity* (1984), Ch. 4 (Sec. 4.4). [ref: wald_1984_general_relativity]\n* C. W. Misner, K. S. Thorne, and J. A. Wheeler, *Gravitation* (1973), Ch. 18.\n  [ref: mtw_1973_gravitation]\n* S. M. Carroll, *Lecture Notes on General Relativity* (1997), Ch. 6\n  (https://arxiv.org/pdf/gr-qc/9712019#page=144). [ref: Carroll1997]",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 53,
+     "text": "## A. The spatial Laplacian and its agreement with `Space.laplacian`\n\nThe chart expression `∂₁²Φ + ∂₂²Φ + ∂₃²Φ` and the Laplacian of the restriction of `Φ` to a\nconstant-time slice compute the same number, so results about one apply to the other."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "SpaceTime.spatialLaplacian",
+     "kind": "def",
+     "line": 63,
+     "doc": "The spatial Laplacian `∇²Φ = ∂₁²Φ + ∂₂²Φ + ∂₃²Φ` of a scalar field on spacetime.",
+     "statement": "noncomputable def spatialLaplacian (Φ : SpaceTime 3 → ℝ) (x : SpaceTime 3) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.spatialLaplacian_const",
+     "kind": "lemma",
+     "line": 67,
+     "doc": "The spatial Laplacian of a constant field vanishes.",
+     "statement": "lemma spatialLaplacian_const (c : ℝ) (x : SpaceTime 3) :\n    spatialLaplacian (fun _ : SpaceTime 3 => c) x = 0",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.spatialLaplacian_add",
+     "kind": "lemma",
+     "line": 77,
+     "doc": "Additivity of the spatial Laplacian on `C²` scalar fields.",
+     "statement": "lemma spatialLaplacian_add {Φ Ψ : SpaceTime 3 → ℝ} {x : SpaceTime 3}\n    (hΦ : ContDiffAt ℝ 2 Φ x) (hΨ : ContDiffAt ℝ 2 Ψ x) :\n    spatialLaplacian (fun y => Φ y + Ψ y) x = spatialLaplacian Φ x + spatialLaplacian Ψ x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.spatialLaplacian_const_mul",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "Scaling linearity of the spatial Laplacian: `∇²(cΦ) = c∇²Φ`.",
+     "statement": "lemma spatialLaplacian_const_mul (c : ℝ) {Φ : SpaceTime 3 → ℝ} {x : SpaceTime 3}\n    (hΦ : ContDiffAt ℝ 2 Φ x) :\n    spatialLaplacian (fun y => c * Φ y) x = c * spatialLaplacian Φ x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.spatialLaplacian_neg",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "Sign linearity of the spatial Laplacian: `∇²(-Φ) = -∇²Φ`.",
+     "statement": "lemma spatialLaplacian_neg (Φ : SpaceTime 3 → ℝ) (x : SpaceTime 3) :\n    spatialLaplacian (fun y => -Φ y) x = -spatialLaplacian Φ x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.spatialLaplacian_eq_space_laplacian",
+     "kind": "lemma",
+     "line": 107,
+     "doc": "On the constant-time slice through `x`, the spatial Laplacian of a `C²` field on spacetime is\nPhyslib's Laplacian of its restriction to the slice.",
+     "statement": "lemma spatialLaplacian_eq_space_laplacian (c : SpeedOfLight) (Φ : SpaceTime 3 → ℝ)\n    (x : SpaceTime 3) (hΦ : ContDiffAt ℝ 2 Φ x) :\n    spatialLaplacian Φ x =\n      Space.laplacian\n        (fun s : Space 3 => Φ (spatialSliceEmbedding c (SpaceTime.time c x) s))\n        (SpaceTime.space x)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSlice.lean",
+   "module": "PhyslibAlpha.SpaceAndTime.SpaceTime.SpatialSlice",
+   "title": "Constant-time slices of spacetime",
+   "doc": "The event at a given time and place, and the chain rule relating the spatial derivative of a field\non `Space 3` to its chart derivative `∂_` on spacetime.\n\n## i. Overview\n\nA static field on spacetime is a function of space alone, and its spatial derivatives are the\nspatial coordinates on a constant-time slice. This module records the map taking a point of space to\nthe event at a fixed time and place, `spatialSliceEmbedding c t`, shows that it is its origin plus\nthe linear part of the slice from `SpatialSliceLinearMap`, and proves that differentiating a field\non spacetime along that slice is its chart derivative `∂_ (Sum.inr k)`, the chain rule\n`spaceDeriv_comp_spatialSliceEmbedding`. The slice map is used to compare the chart Laplacian with\nPhyslib's `Space.laplacian`, and to state the weak-field limit in terms of fields on spacetime.\n\n## ii. Key results\n\n- `spatialSliceEmbedding` : the event at time `t` at a point of space.\n- `spatialSliceEmbedding_eq_add` : the slice map is its origin plus the linear part of the slice.\n- `spatialSliceEmbedding_time_space` : the slice through the coordinates of an event is that\n  event.\n- `spaceDeriv_comp_spatialSliceEmbedding` : the chain rule along a constant-time slice.\n\n## iii. Table of contents\n\n- A. The constant-time slice\n\n## iv. References\n\n* R. M. Wald, *General Relativity* (1984), Ch. 4 (Sec. 4.4). [ref: wald_1984_general_relativity]\n* C. W. Misner, K. S. Thorne, and J. A. Wheeler, *Gravitation* (1973), Ch. 18.\n  [ref: mtw_1973_gravitation]",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 54,
+     "text": "## A. The constant-time slice\n\nThe time-and-space coordinates of an event split spacetime into a time and a point of space; fixing\nthe time leaves a copy of space inside spacetime, and derivatives along it are the spatial\nderivatives of a static field."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "SpaceTime.spatialSliceEmbedding",
+     "kind": "def",
+     "line": 65,
+     "doc": "The event at time `t` at the point `s` of space.",
+     "statement": "noncomputable def spatialSliceEmbedding (c : SpeedOfLight) (t : Time) :\n    Space 3 → SpaceTime 3",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.spatialSliceEmbedding_eq_add",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "The slice map is its origin plus its linear part.",
+     "statement": "lemma spatialSliceEmbedding_eq_add (c : SpeedOfLight) (t : Time) (s : Space 3) :\n    spatialSliceEmbedding c t s =\n      (SpaceTime.toTimeAndSpace c).symm (t, 0) + spatialSliceLinearMap c s",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.spatialSliceEmbedding_time_space",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "The slice through the time and space coordinates of an event passes through that event.",
+     "statement": "lemma spatialSliceEmbedding_time_space (c : SpeedOfLight) (x : SpaceTime 3) :\n    spatialSliceEmbedding c (SpaceTime.time c x) (SpaceTime.space x) = x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.spaceDeriv_comp_spatialSliceEmbedding",
+     "kind": "lemma",
+     "line": 89,
+     "doc": "Differentiating a field on spacetime along a constant-time slice is its chart derivative in\nthe corresponding spatial direction.",
+     "statement": "lemma spaceDeriv_comp_spatialSliceEmbedding (c : SpeedOfLight) (Φ : SpaceTime 3 → ℝ)\n    (t : Time) (s : Space 3) (k : Fin 3)\n    (hΦ : DifferentiableAt ℝ Φ (spatialSliceEmbedding c t s)) :\n    Space.deriv k (fun u => Φ (spatialSliceEmbedding c t u)) s =\n      ∂_ (Sum.inr k) Φ (spatialSliceEmbedding c t s)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean",
+   "module": "PhyslibAlpha.SpaceAndTime.SpaceTime.SpatialSliceLinearMap",
+   "title": "The linear part of a constant-time slice",
+   "doc": "The displacement of a point of space inside its constant-time slice of spacetime.\n\n## i. Overview\n\nThe event at time `t` and place `s` is the origin `(t, 0)` of its slice plus a displacement that\ndepends on `s` alone, `spatialSliceLinearMap c s`. That displacement is the linear part of the\nslice: a continuous linear map, whose value on the basis of space is the matching spatial basis of\nspacetime. This is what makes differentiating along a slice a chart derivative in a spatial\ndirection, in `spaceDeriv_comp_spatialSliceEmbedding`.\n\n## ii. Key results\n\n- `spatialSliceLinearMap` : the linear part of the constant-time slice.\n- `spatialSliceLinearMap_basis` : on the spatial basis it is the spatial basis of spacetime.\n\n## iii. Table of contents\n\n- A. The linear part of the slice\n\n## iv. References\n\n* R. M. Wald, *General Relativity* (1984), Ch. 4 (Sec. 4.4). [ref: wald_1984_general_relativity]\n* C. W. Misner, K. S. Thorne, and J. A. Wheeler, *Gravitation* (1973), Ch. 18.\n  [ref: mtw_1973_gravitation]",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 47,
+     "text": "## A. The linear part of the slice\n\nFixing the time leaves a copy of space inside spacetime, and moving within that copy is an affine\nmap from space to spacetime. Its linear part is continuous and linear, and that linear part is the\nobject of this module."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "SpaceTime.spatialSliceLinearMap",
+     "kind": "def",
+     "line": 59,
+     "doc": "The linear part of the slice map: the displacement of the event from the origin `(t, 0)` of the\nslice.",
+     "statement": "noncomputable def spatialSliceLinearMap (c : SpeedOfLight) : Space 3 →L[ℝ] SpaceTime 3",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.spatialSliceLinearMap_basis",
+     "kind": "lemma",
+     "line": 64,
+     "doc": "On the spatial basis, the linear part of the slice is the spatial basis of spacetime.",
+     "statement": "lemma spatialSliceLinearMap_basis (c : SpeedOfLight) (k : Fin 3) :\n    spatialSliceLinearMap c (Space.basis k) = Lorentz.Vector.basis (Sum.inr k)",
      "sorry": false
     }
    ],

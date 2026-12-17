@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/StatisticalMechanics/BoltzmannConstant.lean",
@@ -1344,15 +1344,15 @@
    "copyright": "2025 Matteo Cipollina",
    "sections": [
     {
-     "line": 164,
+     "line": 199,
      "text": "## The Fundamental Thermodynamic Identity"
     },
     {
-     "line": 384,
+     "line": 419,
      "text": "## Fluctuations: variance identity"
     },
     {
-     "line": 405,
+     "line": 440,
      "text": "## Heat capacity and parametric FDT"
     }
    ],
@@ -1422,9 +1422,33 @@
      "sorry": false
     },
     {
+     "name": "CanonicalEnsemble.thermodynamicEntropy_eq_kB_beta_meanEnergy_add_kB_log_partitionFunction",
+     "kind": "lemma",
+     "line": 161,
+     "doc": "The thermodynamic entropy in terms of the mean energy `U` and the partition function `Z`:\n`S = kB β U + kB log Z`, where `β` is the inverse temperature.",
+     "statement": "lemma thermodynamicEntropy_eq_kB_beta_meanEnergy_add_kB_log_partitionFunction\n    (T : Temperature) [IsFiniteMeasure (𝓒.μBolt kB T)] [NeZero 𝓒.μ]\n    (hE : Integrable 𝓒.energy (𝓒.μProd kB T)) :\n    𝓒.thermodynamicEntropy kB T = (kB : ℝ) * (T.β kB : ℝ) * 𝓒.meanEnergy kB T +\n      (kB : ℝ) * Real.log (𝓒.partitionFunction kB T)",
+     "sorry": false
+    },
+    {
+     "name": "CanonicalEnsemble.thermodynamicEntropy_add",
+     "kind": "lemma",
+     "line": 172,
+     "doc": "The thermodynamic entropy is additive: the entropy of two independent systems is the sum of\ntheir entropies.",
+     "statement": "lemma thermodynamicEntropy_add (T : Temperature)\n    [IsFiniteMeasure (𝓒.μBolt kB T)] [IsFiniteMeasure (𝓒1.μBolt kB T)]\n    [NeZero 𝓒.μ] [NeZero 𝓒1.μ]\n    (h : 𝓒.phaseSpaceunit = 𝓒1.phaseSpaceunit)\n    (hE : Integrable 𝓒.energy (𝓒.μProd kB T)) (hE1 : Integrable 𝓒1.energy (𝓒1.μProd kB T)) :\n    (𝓒 + 𝓒1).thermodynamicEntropy kB T\n      = 𝓒.thermodynamicEntropy kB T + 𝓒1.thermodynamicEntropy kB T",
+     "sorry": false
+    },
+    {
+     "name": "CanonicalEnsemble.thermodynamicEntropy_nsmul",
+     "kind": "lemma",
+     "line": 186,
+     "doc": "The thermodynamic entropy of `n` independent copies of a system is `n` times the entropy\nof one copy.",
+     "statement": "lemma thermodynamicEntropy_nsmul (n : ℕ) (T : Temperature)\n    [IsFiniteMeasure (𝓒.μBolt kB T)] [NeZero 𝓒.μ]\n    (hE : Integrable 𝓒.energy (𝓒.μProd kB T)) :\n    (nsmul n 𝓒).thermodynamicEntropy kB T = n * 𝓒.thermodynamicEntropy kB T",
+     "sorry": false
+    },
+    {
      "name": "CanonicalEnsemble.helmholtzFreeEnergy_eq_meanEnergy_sub_temp_mul_thermodynamicEntropy",
      "kind": "theorem",
-     "line": 174,
+     "line": 209,
      "doc": "The Helmholtz free energy `F` is related to the mean energy `U` and the absolute\nthermodynamic entropy `S` by the identity `F = U - TS`. This theorem shows that the\nstatistically-defined quantities in this framework correctly satisfy this principle of\nthermodynamics.",
      "statement": "theorem helmholtzFreeEnergy_eq_meanEnergy_sub_temp_mul_thermodynamicEntropy\n    (T : Temperature) (hT : 0 < T.val)\n    [IsFiniteMeasure (𝓒.μBolt kB T)] [NeZero 𝓒.μ]\n    (hE : Integrable 𝓒.energy (𝓒.μProd kB T)) :\n    𝓒.helmholtzFreeEnergy kB T\n      = 𝓒.meanEnergy kB T - T.val * 𝓒.thermodynamicEntropy kB T",
      "sorry": false
@@ -1432,7 +1456,7 @@
     {
      "name": "CanonicalEnsemble.differentialEntropy_eq_meanEnergy_sub_helmholtz_div_temp_add_correction",
      "kind": "theorem",
-     "line": 198,
+     "line": 233,
      "doc": "**Theorem: Helmholtz identity with semi–classical correction term**.\nPhysical identity (always true for `T > 0`) :\n  (U - F)/T = S_thermo\nand:\n  S_thermo = S_diff - kB * dof * log h.\nHence:\n  S_diff = (U - F)/T + kB * dof * log h.\nThis theorem gives the correct relation for the (mathematical / differential) entropy.\n(Removing the correction is only valid in normalized discrete cases\nwith `dof = 0` (or `phaseSpaceUnit = 1`).)",
      "statement": "theorem differentialEntropy_eq_meanEnergy_sub_helmholtz_div_temp_add_correction\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature)\n    [IsFiniteMeasure (𝓒.μBolt kB T)] [NeZero 𝓒.μ]\n    (hT : 0 < T.val)\n    (hE : Integrable 𝓒.energy (𝓒.μProd kB T)) :\n    𝓒.differentialEntropy kB T\n      = (𝓒.meanEnergy kB T - 𝓒.helmholtzFreeEnergy kB T) / T.val\n        + (kB : ℝ) * 𝓒.dof * Real.log 𝓒.phaseSpaceunit",
      "sorry": false
@@ -1440,7 +1464,7 @@
     {
      "name": "CanonicalEnsemble.differentialEntropy_eq_meanEnergy_sub_helmholtz_div_temp",
      "kind": "lemma",
-     "line": 216,
+     "line": 251,
      "doc": "Discrete / normalized specialization of the previous theorem.\nIf either `dof = 0` (no semiclassical correction) or `phaseSpaceUnit = 1`\n(so `log h = 0`), the correction term vanishes and we recover the bare Helmholtz identity\nfor the (differential) entropy.",
      "statement": "lemma differentialEntropy_eq_meanEnergy_sub_helmholtz_div_temp\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature)\n    [IsFiniteMeasure (𝓒.μBolt kB T)] [NeZero 𝓒.μ]\n    (hT : 0 < T.val)\n    (hE : Integrable 𝓒.energy (𝓒.μProd kB T))\n    (hNorm : 𝓒.dof = 0 ∨ 𝓒.phaseSpaceunit = 1) :\n    𝓒.differentialEntropy kB T\n      = (𝓒.meanEnergy kB T - 𝓒.helmholtzFreeEnergy kB T) / T.val",
      "sorry": false
@@ -1448,7 +1472,7 @@
     {
      "name": "CanonicalEnsemble.hasDerivWithinAt_log_comp",
      "kind": "lemma",
-     "line": 230,
+     "line": 265,
      "doc": "Chain rule convenience lemma for `log ∘ f` on a set.",
      "statement": "lemma hasDerivWithinAt_log_comp\n    {f : ℝ → ℝ} {f' : ℝ} {s : Set ℝ} {x : ℝ}\n    (hf : HasDerivWithinAt f f' s x) (hx : f x ≠ 0) :\n    HasDerivWithinAt (fun t => Real.log (f t)) ((f x)⁻¹ * f') s x",
      "sorry": false
@@ -1456,7 +1480,7 @@
     {
      "name": "CanonicalEnsemble.hasDerivWithinAt_log_comp'",
      "kind": "lemma",
-     "line": 237,
+     "line": 272,
      "doc": "A version rewriting the derivative value with `1 / f x`.",
      "statement": "lemma hasDerivWithinAt_log_comp'\n    {f : ℝ → ℝ} {f' : ℝ} {s : Set ℝ} {x : ℝ}\n    (hf : HasDerivWithinAt f f' s x) (hx : f x ≠ 0) :\n    HasDerivWithinAt (fun t => Real.log (f t))\n      ((1 / f x) * f') s x",
      "sorry": false
@@ -1464,7 +1488,7 @@
     {
      "name": "CanonicalEnsemble.integral_bolt_eq_integral_mul_exp",
      "kind": "lemma",
-     "line": 244,
+     "line": 279,
      "doc": "",
      "statement": "lemma integral_bolt_eq_integral_mul_exp\n    {ι} [MeasurableSpace ι] (𝓒 : CanonicalEnsemble ι) (T : Temperature)\n    (φ : ι → ℝ) :\n    ∫ x, φ x ∂ 𝓒.μBolt kB T\n      = ∫ x, φ x * Real.exp (-T.β kB * 𝓒.energy x) ∂ 𝓒.μ",
      "sorry": false
@@ -1472,7 +1496,7 @@
     {
      "name": "CanonicalEnsemble.integral_energy_bolt",
      "kind": "lemma",
-     "line": 259,
+     "line": 294,
      "doc": "A specialization of `integral_bolt_eq_integral_mul_exp`\nto the energy observable.",
      "statement": "lemma integral_energy_bolt\n    {ι} [MeasurableSpace ι] (𝓒 : CanonicalEnsemble ι) (T : Temperature) :\n    ∫ x, 𝓒.energy x ∂ 𝓒.μBolt kB T\n      = ∫ x, 𝓒.energy x * Real.exp (-T.β kB * 𝓒.energy x) ∂ 𝓒.μ",
      "sorry": false
@@ -1480,7 +1504,7 @@
     {
      "name": "CanonicalEnsemble.meanEnergy_eq_ratio_of_integrals",
      "kind": "lemma",
-     "line": 266,
+     "line": 301,
      "doc": "The mean energy can be expressed as a ratio of integrals.",
      "statement": "lemma meanEnergy_eq_ratio_of_integrals\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature) :\n    𝓒.meanEnergy kB T =\n      (∫ i, 𝓒.energy i * Real.exp (- T.β kB * 𝓒.energy i) ∂ 𝓒.μ) /\n        (∫ i, Real.exp (- T.β kB * 𝓒.energy i) ∂ 𝓒.μ)",
      "sorry": false
@@ -1488,7 +1512,7 @@
     {
      "name": "CanonicalEnsemble.meanEnergy_eq_neg_deriv_log_mathZ_of_beta",
      "kind": "lemma",
-     "line": 282,
+     "line": 317,
      "doc": "The mean energy is the negative derivative of the logarithm of the\n(mathematical) partition function with respect to β = 1/(kB T).\nsee: Tong (§1.3.2, §1.3.3), L&L (§31, implicitly, and §36)\nHere the derivative is a `derivWithin` over `Set.Ioi 0`\nsince `β > 0`.",
      "statement": "lemma meanEnergy_eq_neg_deriv_log_mathZ_of_beta\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature)\n    (hT_pos : 0 < T.val) [IsFiniteMeasure (𝓒.μBolt kB T)] [NeZero 𝓒.μ]\n    (h_deriv :\n        HasDerivWithinAt\n          (fun β : ℝ => ∫ i, Real.exp (-β * 𝓒.energy i) ∂ 𝓒.μ)\n          (- ∫ i, 𝓒.energy i * Real.exp (-(T.β kB : ℝ) * 𝓒.energy i) ∂𝓒.μ)\n          (Set.Ioi 0) (T.β kB : ℝ)) :\n    𝓒.meanEnergy kB T =\n      - (derivWithin\n          (fun β : ℝ => Real.log (∫ i, Real.exp (-β * 𝓒.energy i) ∂𝓒.μ))\n          (Set.Ioi 0) (T.β kB : ℝ))",
      "sorry": false
@@ -1496,7 +1520,7 @@
     {
      "name": "CanonicalEnsemble.log_phys_eq_log_math_sub_const_on_Ioi",
      "kind": "lemma",
-     "line": 321,
+     "line": 356,
      "doc": "Helper: equality (on `Set.Ioi 0`) between the β–parametrized logarithm of the\nphysical partition function and the β–parametrized logarithm of the *mathematical*\npartition function up to the (β–independent) semiclassical correction. This is used only\nto identify derivatives (the correction drops).\nWe add the hypothesis `h_fin` giving finiteness of the Boltzmann measure for every β > 0\n(as needed to ensure the mathematical partition function is strictly positive).",
      "statement": "lemma log_phys_eq_log_math_sub_const_on_Ioi\n    (𝓒 : CanonicalEnsemble ι) [NeZero 𝓒.μ]\n    (h_fin :\n      ∀ β > 0,\n        IsFiniteMeasure (𝓒.μBolt kB (Temperature.ofβ kB (Real.toNNReal β)))) :\n    Set.EqOn\n      (fun β : ℝ =>\n        Real.log (𝓒.partitionFunction kB (Temperature.ofβ kB (Real.toNNReal β))))\n      (fun β : ℝ =>\n        Real.log (∫ i, Real.exp (-β * 𝓒.energy i) ∂ 𝓒.μ)\n          - (𝓒.dof : ℝ) * Real.log 𝓒.phaseSpaceunit)\n      (Set.Ioi (0 : ℝ))",
      "sorry": false
@@ -1504,7 +1528,7 @@
     {
      "name": "CanonicalEnsemble.derivWithin_log_phys_eq_derivWithin_log_math",
      "kind": "lemma",
-     "line": 342,
+     "line": 377,
      "doc": "Derivative equality needed in `meanEnergy_eq_neg_deriv_log_Z_of_beta`.\nAdds `h_fin` (finiteness of the Boltzmann measure for every β > 0).",
      "statement": "lemma derivWithin_log_phys_eq_derivWithin_log_math\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature)\n    (hT_pos : 0 < T.val) [NeZero 𝓒.μ]\n    (h_fin :\n        ∀ β > 0,\n          IsFiniteMeasure (𝓒.μBolt kB (Temperature.ofβ kB (Real.toNNReal β)))) :\n    derivWithin\n      (fun β : ℝ => Real.log (𝓒.partitionFunction kB (ofβ kB (Real.toNNReal β))))\n      (Set.Ioi 0) (T.β kB : ℝ)\n    =\n    derivWithin\n      (fun β : ℝ => Real.log (∫ i, Real.exp (-β * 𝓒.energy i) ∂ 𝓒.μ))\n      (Set.Ioi 0) (T.β kB : ℝ)",
      "sorry": false
@@ -1512,7 +1536,7 @@
     {
      "name": "CanonicalEnsemble.meanEnergy_eq_neg_deriv_log_Z_of_beta",
      "kind": "theorem",
-     "line": 362,
+     "line": 397,
      "doc": "The mean energy can also be expressed as the negative derivative of the logarithm of the\n*physical* partition function with respect to β. This follows from the fact that the physical and\nmathematical partition functions differ only by a constant factor, which vanishes upon\ndifferentiation.",
      "statement": "theorem meanEnergy_eq_neg_deriv_log_Z_of_beta\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature)\n    (hT_pos : 0 < T.val) [IsFiniteMeasure (𝓒.μBolt kB T)] [NeZero 𝓒.μ]\n    (h_fin :\n        ∀ β > 0,\n          IsFiniteMeasure (𝓒.μBolt kB (Temperature.ofβ kB (Real.toNNReal β))))\n    (h_deriv :\n        HasDerivWithinAt\n          (fun β : ℝ => ∫ i, Real.exp (-β * 𝓒.energy i) ∂ 𝓒.μ)\n          (- ∫ i, 𝓒.energy i * Real.exp (-(T.β kB : ℝ) * 𝓒.energy i) ∂𝓒.μ)\n          (Set.Ioi 0) (T.β kB : ℝ)) :\n    𝓒.meanEnergy kB T =\n      - (derivWithin\n          (fun β : ℝ => Real.log (𝓒.partitionFunction kB (ofβ kB (Real.toNNReal β))))\n          (Set.Ioi 0) (T.β kB : ℝ))",
      "sorry": false
@@ -1520,7 +1544,7 @@
     {
      "name": "CanonicalEnsemble.energyVariance_eq_meanSquareEnergy_sub_meanEnergy_sq",
      "kind": "theorem",
-     "line": 387,
+     "line": 422,
      "doc": "The identity Var(E) = ⟨E²⟩ - ⟨E⟩².",
      "statement": "theorem energyVariance_eq_meanSquareEnergy_sub_meanEnergy_sq\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature) [IsProbabilityMeasure (𝓒.μProd kB T)]\n    (hE_int : Integrable 𝓒.energy (𝓒.μProd kB T))\n    (hE2_int : Integrable (fun i => (𝓒.energy i)^2) (𝓒.μProd kB T)) :\n    𝓒.energyVariance kB T = 𝓒.meanSquareEnergy kB T - (𝓒.meanEnergy kB T)^2",
      "sorry": false
@@ -1528,7 +1552,7 @@
     {
      "name": "CanonicalEnsemble.meanEnergyT",
      "kind": "def",
-     "line": 410,
+     "line": 445,
      "doc": "The mean energy as a function of the real-valued temperature t.",
      "statement": "noncomputable def meanEnergyT (𝓒 : CanonicalEnsemble ι) (t : ℝ) : ℝ",
      "sorry": false
@@ -1536,7 +1560,7 @@
     {
      "name": "CanonicalEnsemble.meanEnergyBeta",
      "kind": "def",
-     "line": 414,
+     "line": 449,
      "doc": "The mean energy as a function of the real-valued inverse temperature b.",
      "statement": "noncomputable def meanEnergyBeta (𝓒 : CanonicalEnsemble ι) (b : ℝ) : ℝ",
      "sorry": false
@@ -1544,7 +1568,7 @@
     {
      "name": "CanonicalEnsemble.heatCapacity",
      "kind": "def",
-     "line": 418,
+     "line": 453,
      "doc": "The heat capacity (at constant volume) C_V = ∂U/∂T (as a derivWithin on T > 0).",
      "statement": "noncomputable def heatCapacity (𝓒 : CanonicalEnsemble ι) (T : Temperature) : ℝ",
      "sorry": false
@@ -1552,7 +1576,7 @@
     {
      "name": "CanonicalEnsemble.heatCapacity_eq_deriv_meanEnergyBeta",
      "kind": "lemma",
-     "line": 422,
+     "line": 457,
      "doc": "Relates C_V = dU/dT to dU/dβ. C_V = dU/dβ * (-1/(kB T²)).",
      "statement": "lemma heatCapacity_eq_deriv_meanEnergyBeta\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature) (hT_pos : 0 < T.val)\n    (hU_deriv :\n      HasDerivWithinAt (𝓒.meanEnergyBeta kB)\n        (derivWithin (𝓒.meanEnergyBeta kB) (Set.Ioi 0) (T.β kB : ℝ))\n        (Set.Ioi 0) (T.β kB : ℝ)) :\n    𝓒.heatCapacity kB T\n      = (derivWithin (𝓒.meanEnergyBeta kB) (Set.Ioi 0) (T.β kB : ℝ))\n        * (-1 / ((kB : ℝ) * (T.val : ℝ)^2))",
      "sorry": false
@@ -1560,7 +1584,7 @@
     {
      "name": "CanonicalEnsemble.fluctuation_dissipation_energy_parametric",
      "kind": "theorem",
-     "line": 442,
+     "line": 477,
      "doc": "Parametric FDT: C_V = Var(E)/(kB T²), assuming Var(E) = - dU/dβ.",
      "statement": "theorem fluctuation_dissipation_energy_parametric\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature) (hT_pos : 0 < T.val)\n    (h_Var_eq_neg_dUdβ :\n      𝓒.energyVariance kB T = - derivWithin (𝓒.meanEnergyBeta kB) (Set.Ioi 0) (T.β kB : ℝ))\n    (hU_deriv :\n      DifferentiableWithinAt ℝ (𝓒.meanEnergyBeta kB) (Set.Ioi 0) (T.β kB : ℝ)) :\n    𝓒.heatCapacity kB T = 𝓒.energyVariance kB T / ((kB : ℝ) * (T.val : ℝ)^2)",
      "sorry": false
@@ -1659,9 +1683,17 @@
      "sorry": false
     },
     {
+     "name": "CanonicalEnsemble.twoState_heatCapacity_eq",
+     "kind": "lemma",
+     "line": 132,
+     "doc": "The heat capacity of the two-state canonical ensemble in closed form: `k_B x² / cosh² x`,\nwhere `x` is half the energy gap divided by the thermal energy `k_B T`. As a function of\ntemperature it has a peak, known as the Schottky anomaly.\n\nThe temperature is taken positive, as required by the fluctuation-dissipation theorem, from\nwhich the result follows.",
+     "statement": "lemma twoState_heatCapacity_eq (E₀ E₁ : ℝ) (T : Temperature) (hT : 0 < T.val) :\n    (twoState E₀ E₁).heatCapacity kB T =\n    (kB : ℝ) * (β kB T * (E₁ - E₀) / 2) ^ 2 / Real.cosh (β kB T * (E₁ - E₀) / 2) ^ 2",
+     "sorry": false
+    },
+    {
      "name": "CanonicalEnsemble.twoState_entropy_eq",
      "kind": "lemma",
-     "line": 130,
+     "line": 145,
      "doc": "A simplification of the `entropy` of the two-state canonical ensemble.\n\nSince `β kB 0 = 0`, at `T = 0` the right-hand side evaluates to `kB * Real.log 2`.\nSee `twoState_entropy_eq_T_neq_zero` for the same statement carrying `T ≠ 0`.",
      "statement": "lemma twoState_entropy_eq (E₀ E₁ : ℝ) (T : Temperature) :\n    (twoState E₀ E₁).thermodynamicEntropy kB T =\n      (kB : ℝ) * (Real.log (2 * Real.cosh (β kB T * (E₁ - E₀) / 2))\n        - β kB T * (E₁ - E₀) / 2 * Real.tanh (β kB T * (E₁ - E₀) / 2))",
      "sorry": false
@@ -1669,7 +1701,7 @@
     {
      "name": "CanonicalEnsemble.twoState_entropy_eq_T_neq_zero",
      "kind": "lemma",
-     "line": 152,
+     "line": 167,
      "doc": "An instance of `twoState_entropy_eq` assuming T ≠ 0",
      "statement": "lemma twoState_entropy_eq_T_neq_zero (E₀ E₁ : ℝ) (T : Temperature) (_ : T ≠ 0) :\n    (twoState E₀ E₁).thermodynamicEntropy kB T =\n      (kB : ℝ) * (Real.log (2 * Real.cosh (β kB T * (E₁ - E₀) / 2))\n        - β kB T * (E₁ - E₀) / 2 * Real.tanh (β kB T * (E₁ - E₀) / 2))",
      "sorry": false
@@ -1677,7 +1709,7 @@
     {
      "name": "CanonicalEnsemble.twoState_helmholtzFreeEnergy_eq",
      "kind": "lemma",
-     "line": 159,
+     "line": 174,
      "doc": "A simplification of the `helmholtzFreeEnergy` of the two-state canonical ensemble.",
      "statement": "lemma twoState_helmholtzFreeEnergy_eq (E₀ E₁ : ℝ) (T : Temperature) :\n    (twoState E₀ E₁).helmholtzFreeEnergy kB T =\n      (β kB T  * (E₀ + E₁) / 2 - Real.log\n          (2 * Real.cosh (β kB T * (E₁ - E₀) / 2))) / β kB T",
      "sorry": false
@@ -1685,7 +1717,7 @@
     {
      "name": "CanonicalEnsemble.twoState_helmholtzFreeEnergy_eq_T_neq_zero",
      "kind": "lemma",
-     "line": 184,
+     "line": 199,
      "doc": "An instance of `twoState_helmholtzFreeEnergy_eq` assuming T ≠ 0",
      "statement": "lemma twoState_helmholtzFreeEnergy_eq_T_neq_zero (E₀ E₁ : ℝ) (T : Temperature) (Th : T ≠ 0) :\n    (twoState E₀ E₁).helmholtzFreeEnergy kB T =\n      (E₀ + E₁) / 2 - Real.log (2 * Real.cosh (β kB T * (E₁ - E₀) / 2)) / β kB T",
      "sorry": false
@@ -1773,17 +1805,33 @@
      "sorry": false
     },
     {
+     "name": "IdealGas.internalU_eq",
+     "kind": "lemma",
+     "line": 180,
+     "doc": "The internal energy of an ideal gas, `U = 3 n / (2 β)`, which is `(3/2) n T` at `β = 1 / T`.\nEach of the `3 n` momentum components contributes `1 / (2 β)`, as expected from equipartition,\nand `U` does not depend on the volume.",
+     "statement": "lemma internalU_eq (hV : 0 < V) (hβ : 0 < β) :\n    IdealGas.internalU (n,V) β = 3 * n / (2 * β)",
+     "sorry": false
+    },
+    {
      "name": "IdealGas.helmholtzA_eq",
      "kind": "lemma",
-     "line": 178,
+     "line": 193,
      "doc": "The Helmholtz Free Energy A for an ideal gas.",
      "statement": "lemma helmholtzA_eq (hV : 0 < V) (hT : 0 < T) : IdealGas.helmholtzA (n,V) T =\n    -n * T * (Real.log V + (3/2) * Real.log (2 * Real.pi * T))",
      "sorry": false
     },
     {
+     "name": "IdealGas.entropyS_eq",
+     "kind": "lemma",
+     "line": 205,
+     "doc": "The entropy of an ideal gas, `S = n (log V + (3/2) log (2 π T) + 3/2)`.\n\nThis differs from the Sackur-Tetrode entropy in two ways. The particles are distinguishable, so\nthe partition function has no factor `1 / n!`, and `S` is not extensive. The phase-space volume\nis not divided by a power of Planck's constant, which shifts `S` by a constant per particle.",
+     "statement": "lemma entropyS_eq (hV : 0 < V) (hT : 0 < T) : IdealGas.entropyS (n,V) T =\n    n * (Real.log V + (3/2) * Real.log (2 * Real.pi * T) + 3/2)",
+     "sorry": false
+    },
+    {
      "name": "IdealGas.ZIntegrable",
      "kind": "lemma",
-     "line": 185,
+     "line": 216,
      "doc": "",
      "statement": "lemma ZIntegrable (hV : 0 < V) (hβ : 0 < β) : IdealGas.ZIntegrable (n,V) β",
      "sorry": false
@@ -1791,7 +1839,7 @@
     {
      "name": "IdealGas.ideal_gas_law",
      "kind": "theorem",
-     "line": 196,
+     "line": 227,
      "doc": "The ideal gas law: PV = nRT. In our unitsless system, R = 1.",
      "statement": "theorem ideal_gas_law (hV : 0 < V) (hT : 0 < T) :\n    let P := IdealGas.pressure (n,V) T;\n    let R := 1;\n    P * V = n * R * T",
      "sorry": false

@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/Electromagnetism/Basic.lean",
@@ -1468,35 +1468,35 @@
    "file": "Physlib/Electromagnetism/Kinematics/ElectricField.lean",
    "module": "Physlib.Electromagnetism.Kinematics.ElectricField",
    "title": "The Electric Field",
-   "doc": "## i. Overview\n\nThe electric field is defined in terms of the electromagnetic potential `A` as\n`E = - ∇ φ - ∂ₜ \\vec A`.\n\nIn this module we define the electric field, and prove lemmas about it.\n\n## ii. Key results\n\n- `electricField` : The electric field from the electromagnetic potential.\n- `electricField_eq_toFieldStrength_eval` : The electric field expressed in terms of the\n  components of the field strength tensor.\n\n## iii. Table of contents\n\n- A. Definition of the Electric Field\n- B. Relation to the field strength tensor\n- C. Smoothness of the electric field\n- D. Differentiability of the electric field\n- E. Time derivative of the vector potential in terms of the electric field\n- F. Derivatives of the electric field in terms of field strength tensor\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nThe electric field is defined in terms of the electromagnetic potential `A` as\n`E = - ∇ φ - ∂ₜ \\vec A`.\n\nIn this module we define the electric field, and prove lemmas about it.\n\n## ii. Key results\n\n- `electricField` : The electric field from the electromagnetic potential.\n- `ofPotentials_electricField` : The potentials `φ` and `A` give the electric field\n  `E = - ∇ φ - ∂ₜ A`.\n- `electricField_eq_toFieldStrength_eval` : The electric field expressed in terms of the\n  components of the field strength tensor.\n\n## iii. Table of contents\n\n- A. Definition of the Electric Field\n  - A.1. Relation to constructors\n- B. Relation to the field strength tensor\n- C. Smoothness of the electric field\n- D. Differentiability of the electric field\n- E. Time derivative of the vector potential in terms of the electric field\n- F. Derivatives of the electric field in terms of field strength tensor\n\n## iv. References\n\n* None.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 60,
+     "line": 63,
      "text": "## A. Definition of the Electric Field"
     },
     {
-     "line": 75,
-     "text": "## B. Relation to constructors"
+     "line": 78,
+     "text": "### A.1. Relation to constructors"
     },
     {
-     "line": 132,
+     "line": 174,
      "text": "## B. Relation to the field strength tensor\n\nThe electric field can be expressed in terms of the field strength tensor as\n`E_i = - c * F_0^i`."
     },
     {
-     "line": 196,
+     "line": 238,
      "text": "## C. Smoothness of the electric field"
     },
     {
-     "line": 223,
+     "line": 265,
      "text": "## D. Differentiability of the electric field"
     },
     {
-     "line": 234,
+     "line": 276,
      "text": "## E. Time derivative of the vector potential in terms of the electric field"
     },
     {
-     "line": 259,
+     "line": 301,
      "text": "## F. Derivatives of the electric field in terms of field strength tensor"
     }
    ],
@@ -1504,7 +1504,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.electricField",
      "kind": "def",
-     "line": 67,
+     "line": 70,
      "doc": "The electric field from the electromagnetic potential.",
      "statement": "noncomputable def electricField {d} (c : SpeedOfLight := 1)\n    (A : ElectromagneticPotential d) : ElectricField d",
      "sorry": false
@@ -1512,7 +1512,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.electricField_eq",
      "kind": "lemma",
-     "line": 71,
+     "line": 74,
      "doc": "",
      "statement": "lemma electricField_eq {c : SpeedOfLight} (A : ElectromagneticPotential d) :\n    A.electricField c = fun t x =>\n      - ∇ (A.scalarPotential c t) x - ∂ₜ (fun t => A.vectorPotential c t x) t",
      "sorry": false
@@ -1520,15 +1520,55 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofScalarPotential_electricField",
      "kind": "lemma",
-     "line": 83,
+     "line": 86,
      "doc": "A scalar-only potential produces the negative spatial gradient as its electric field.",
      "statement": "lemma ofScalarPotential_electricField {d} (c : SpeedOfLight)\n    (φ : Time → Space d → ℝ) :\n    (ofScalarPotential c φ).electricField c = fun t x => - ∇ (φ t) x",
      "sorry": false
     },
     {
+     "name": "Electromagnetism.ElectromagneticPotential.ofStaticScalarPotential_electricField",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "A static scalar potential produces the static electric field `E = -∇φ`.",
+     "statement": "lemma ofStaticScalarPotential_electricField {d} (c : SpeedOfLight) (φ : Space d → ℝ) :\n    (ofStaticScalarPotential c φ).electricField c = fun _ x => - ∇ φ x",
+     "sorry": false
+    },
+    {
+     "name": "Electromagnetism.ElectromagneticPotential.ofVectorPotential_electricField",
+     "kind": "lemma",
+     "line": 100,
+     "doc": "A vector-only potential produces the electric field `E = -∂ₜA`.",
+     "statement": "lemma ofVectorPotential_electricField {d} (c : SpeedOfLight)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) :\n    (ofVectorPotential c A).electricField c = fun t x => - ∂ₜ (fun t => A t x) t",
+     "sorry": false
+    },
+    {
+     "name": "Electromagnetism.ElectromagneticPotential.ofStaticVectorPotential_electricField",
+     "kind": "lemma",
+     "line": 108,
+     "doc": "A static vector potential produces no electric field.",
+     "statement": "lemma ofStaticVectorPotential_electricField {d} (c : SpeedOfLight)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) :\n    (ofStaticVectorPotential c A).electricField c = 0",
+     "sorry": false
+    },
+    {
+     "name": "Electromagnetism.ElectromagneticPotential.ofPotentials_electricField",
+     "kind": "lemma",
+     "line": 116,
+     "doc": "The potentials `φ` and `A` produce the electric field `E = -∇φ - ∂ₜA`.",
+     "statement": "lemma ofPotentials_electricField {d} (c : SpeedOfLight) (φ : Time → Space d → ℝ)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) :\n    (ofPotentials c φ A).electricField c =\n      fun t x => - ∇ (φ t) x - ∂ₜ (fun t => A t x) t",
+     "sorry": false
+    },
+    {
+     "name": "Electromagnetism.ElectromagneticPotential.ofStaticPotentials_electricField",
+     "kind": "lemma",
+     "line": 125,
+     "doc": "Static potentials `φ` and `A` produce the static electric field `E = -∇φ`.",
+     "statement": "lemma ofStaticPotentials_electricField {d} (c : SpeedOfLight) (φ : Space d → ℝ)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) :\n    (ofStaticPotentials c φ A).electricField c = fun _ x => - ∇ φ x",
+     "sorry": false
+    },
+    {
      "name": "Electromagnetism.ElectromagneticPotential.ofElectromagneticField_electricField",
      "kind": "lemma",
-     "line": 93,
+     "line": 135,
      "doc": "The electric field of the electromagnetic potential created from the electric field\n`E` and the magnetic field `B` is `E`, as long as Gauss's law for magnetism and\nFaraday's law are satisfied.",
      "statement": "lemma ofElectromagneticField_electricField {c : SpeedOfLight}\n    (E : Time → Space 3 → EuclideanSpace ℝ (Fin 3)) (B : Time → Space 3 → EuclideanSpace ℝ (Fin 3))\n    (E_contDiff : ContDiff ℝ 1 ↿E) (B_contDiff : ContDiff ℝ 2 ↿B)\n    (B_grad : ∀ t, ∇ ⬝ (B t) = 0) (faraday : ∀ t x, curl (E t) x = - ∂ₜ (B · x) t) :\n    (ofElectromagneticField c E B).electricField c = E",
      "sorry": false
@@ -1536,7 +1576,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.electricField_eq_toFieldStrength_eval",
      "kind": "lemma",
-     "line": 140,
+     "line": 182,
      "doc": "",
      "statement": "lemma electricField_eq_toFieldStrength_eval {c : SpeedOfLight}\n    (A : ElectromagneticPotential d) (t : Time)\n    (x : Space d) (i : Fin d) (hA : Differentiable ℝ A) :\n    A.electricField c t x i = - c *\n    toScalar {A.toFieldStrength ((toTimeAndSpace c).symm (t, x)) | [Sum.inl 0] [Sum.inr i]}ᵀ",
      "sorry": false
@@ -1544,7 +1584,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_eval_inl_inr_eq_electricField",
      "kind": "lemma",
-     "line": 180,
+     "line": 222,
      "doc": "",
      "statement": "lemma toFieldStrength_eval_inl_inr_eq_electricField {c : SpeedOfLight}\n    (A : ElectromagneticPotential d)\n    (x : SpaceTime d) (i : Fin d) (hA : Differentiable ℝ A) :\n    toScalar {A.toFieldStrength x | [Sum.inl 0] [Sum.inr i]}ᵀ =\n    - (1 /c) * A.electricField c (x.time c) x.space i",
      "sorry": false
@@ -1552,7 +1592,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_eval_inr_inl_eq_electricField",
      "kind": "lemma",
-     "line": 188,
+     "line": 230,
      "doc": "",
      "statement": "lemma toFieldStrength_eval_inr_inl_eq_electricField {c : SpeedOfLight}\n    (A : ElectromagneticPotential d)\n    (x : SpaceTime d) (i : Fin d) (hA : Differentiable ℝ A) :\n    toScalar {A.toFieldStrength x | [Sum.inr i] [Sum.inl 0]}ᵀ =\n    (1 /c) * A.electricField c (x.time c) x.space i",
      "sorry": false
@@ -1560,7 +1600,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.electricField_contDiff",
      "kind": "lemma",
-     "line": 203,
+     "line": 245,
      "doc": "",
      "statement": "lemma electricField_contDiff {n} {c : SpeedOfLight} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ (n + 1) A) : ContDiff ℝ n ↿(A.electricField c)",
      "sorry": false
@@ -1568,7 +1608,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.electricField_apply_contDiff_space",
      "kind": "lemma",
-     "line": 217,
+     "line": 259,
      "doc": "",
      "statement": "lemma electricField_apply_contDiff_space {n} {A : ElectromagneticPotential d}\n    {c : SpeedOfLight}\n    (hA : ContDiff ℝ (n + 1) A) (t : Time) :\n    ContDiff ℝ n (fun x => A.electricField c t x i)",
      "sorry": false
@@ -1576,7 +1616,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.electricField_differentiable_time",
      "kind": "lemma",
-     "line": 230,
+     "line": 272,
      "doc": "",
      "statement": "lemma electricField_differentiable_time {A : ElectromagneticPotential d} {c : SpeedOfLight}\n    (hA : ContDiff ℝ 2 A) (x : Space d) : Differentiable ℝ (A.electricField c · x)",
      "sorry": false
@@ -1584,7 +1624,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.time_deriv_vectorPotential_eq_electricField",
      "kind": "lemma",
-     "line": 240,
+     "line": 282,
      "doc": "",
      "statement": "lemma time_deriv_vectorPotential_eq_electricField {d} {c : SpeedOfLight}\n    (A : ElectromagneticPotential d)\n    (t : Time) (x : Space d) :\n    ∂ₜ (fun t => A.vectorPotential c t x) t =\n    - A.electricField c t x - ∇ (A.scalarPotential c t) x",
      "sorry": false
@@ -1592,7 +1632,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.time_deriv_comp_vectorPotential_eq_electricField",
      "kind": "lemma",
-     "line": 248,
+     "line": 290,
      "doc": "",
      "statement": "lemma time_deriv_comp_vectorPotential_eq_electricField {d} {A : ElectromagneticPotential d}\n    {c : SpeedOfLight}\n    (hA : Differentiable ℝ A)\n    (t : Time) (x : Space d) (i : Fin d) :\n    ∂ₜ (fun t => A.vectorPotential c t x i) t =\n    - A.electricField c t x i - ∂[i] (A.scalarPotential c t) x",
      "sorry": false
@@ -1600,7 +1640,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.time_deriv_electricField_eq_toFieldStrength_eval",
      "kind": "lemma",
-     "line": 267,
+     "line": 309,
      "doc": "",
      "statement": "lemma time_deriv_electricField_eq_toFieldStrength_eval {d} {A : ElectromagneticPotential d}\n    {c : SpeedOfLight} (hA : ContDiff ℝ 2 A) (t : Time) (x : Space d) (i : Fin d) :\n    ∂ₜ (fun t => A.electricField c t x) t i =\n    - c ^ 2 * ∂_ (Sum.inl 0) (fun x => toScalar {A.toFieldStrength x | [Sum.inl 0] [Sum.inr i]}ᵀ)\n    ((toTimeAndSpace c).symm (t, x))",
      "sorry": false
@@ -1608,7 +1648,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.div_electricField_eq_toFieldStrength_eval",
      "kind": "lemma",
-     "line": 283,
+     "line": 325,
      "doc": "",
      "statement": "lemma div_electricField_eq_toFieldStrength_eval {d} {A : ElectromagneticPotential d}\n    {c : SpeedOfLight} (hA : ContDiff ℝ 2 A) (t : Time) (x : Space d) :\n    (∇ ⬝ A.electricField c t) x = c * ∑ (μ : (Fin 1 ⊕ Fin d)),\n      (∂_ μ (fun x => toScalar {A.toFieldStrength x | [μ] [Sum.inl 0]}ᵀ)\n        ((toTimeAndSpace c).symm (t, x)))",
      "sorry": false
@@ -1626,59 +1666,59 @@
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 63,
+     "line": 62,
      "text": "## A. The electromagnetic potential\n\nWe define the electromagnetic potential as a function from spacetime to\ncontravariant Lorentz vectors, and prove some simple results about it."
     },
     {
-     "line": 91,
+     "line": 90,
      "text": "## A.1. Basic instances on the type of electromagnetic potentials"
     },
     {
-     "line": 173,
+     "line": 172,
      "text": "## A.2. Basic constructors of the electromagnetic potential"
     },
     {
-     "line": 250,
+     "line": 246,
      "text": "## A.3. The group action on the ElectromagneticPotential"
     },
     {
-     "line": 284,
+     "line": 280,
      "text": "### A.4. Differentiability\n\nWe show that the potential and its derivatives are differentiable (or smooth) if the potential\nis, in the forms `fun_prop` cannot derive on its own. Differentiability of a component\n`fun x => A x μ` of a differentiable potential is found by `fun_prop` directly."
     },
     {
-     "line": 322,
+     "line": 318,
      "text": "#### A.4.1. Differentiability of the derivative of the potential\n\nThe derivatives `∂_ μ A x ν` of the potential are `C^n` if the potential is `C^{n+2}`.\nThis is what is needed to make sense of second derivatives of the potential, as appear for\nexample in Maxwell's equations. Differentiability for a `C^3` potential follows by `fun_prop`\nfrom these lemmas and `SpaceTime.differentiable_deriv`, so is not stated separately.\n\nA second derivative of a component can be written in two ways: as `∂_ μ (fun x => ∂_ ν A x ρ) x`,\nthe derivative of the real-valued component `∂_ ν A x ρ` (the `_component` lemmas), or as\n`∂_ μ (∂_ ν A) x ρ`, the component of the derivative of the vector-valued `∂_ ν A`\n(the `_apply` lemmas). The two agree for a `C^2` potential by `SpaceTime.deriv_apply_eq`.\n\nThe differentiability of the first-derivative components `∂_ μ A x ν` for a `C^2` (or\n`C^{n+1}`) potential is found by `fun_prop` directly, so only the smooth variants are stated."
     },
     {
-     "line": 367,
+     "line": 363,
      "text": "### A.5. Differentiability in terms of constructors"
     },
     {
-     "line": 463,
+     "line": 459,
      "text": "### A.6. The action on the space-time derivatives\n\nGiven a ElectromagneticPotential `A^μ`, we can consider its derivative `∂_μ A^ν`.\nUnder a Lorentz transformation `Λ`, this transforms as\n`∂_ μ (Λ • A)`, we write an expression for this in terms of the tensor.\n`∂_ ρ A (Λ⁻¹ • x) κ`."
     },
     {
-     "line": 484,
+     "line": 480,
      "text": "### A.7. Variational adjoint derivative of component\n\nWe find the variational adjoint derivative of the components of the potential.\nThis will be used to find e.g. the variational derivative of the kinetic term,\nand derive the equations of motion."
     },
     {
-     "line": 514,
+     "line": 510,
      "text": "### A.8. Variational adjoint derivative of derivatives of the potential\n\nWe find the variational adjoint derivative of the derivatives of the components of the potential.\nThis will again be used to find the variational derivative of the kinetic term,\nand derive the equations of motion (Maxwell's equations)."
     },
     {
-     "line": 537,
+     "line": 533,
      "text": "## B. The derivative tensor of the electromagnetic potential\n\nWe define the derivative as a tensor in `Lorentz.CoVector ⊗[ℝ] Lorentz.Vector` for the\nelectromagnetic potential `A^μ`. We then prove that this tensor transforms correctly\nunder Lorentz transformations."
     },
     {
-     "line": 576,
+     "line": 572,
      "text": "### B.1. Equivariance of the derivative tensor\n\nWe show that the derivative tensor is equivariant under the action of the Lorentz group.\nThat is, `∂_μ (fun x => Λ • A (Λ⁻¹ • x)) = Λ • (∂_μ A (Λ⁻¹ • x))`, or in words:\napplying the Lorentz transformation to the potential and then taking the derivative is the same\nas taking the derivative and then applying the Lorentz transformation to the resulting tensor."
     },
     {
-     "line": 592,
+     "line": 588,
      "text": "### B.2. The elements of the derivative tensor in terms of the basis\n\nWe show that in the standard basis, the elements of the derivative tensor\nare just equal to `∂_ μ A x ν`."
     },
     {
-     "line": 660,
+     "line": 656,
      "text": "### B.3. Differentiability of the derivative tensor\n\nWe show that the derivative tensor `∂_μ A^ν`, as a function on spacetime, is differentiable\n(or `C^n`) if the potential is `C^2` (or `C^{n+1}`)."
     }
    ],
@@ -1686,7 +1726,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential",
      "kind": "structure",
-     "line": 72,
+     "line": 71,
      "doc": "The electromagnetic potential is a tensor `A^μ`.",
      "statement": "structure ElectromagneticPotential (d : ℕ := 3) where\n  /-- The underlying map from `SpaceTime d` to `Lorentz.Vector d` associated\n    with an electromagnetic potential. -/\n  val : SpaceTime d → Lorentz.Vector d",
      "sorry": false
@@ -1694,7 +1734,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.eq_of_val_eq",
      "kind": "lemma",
-     "line": 88,
+     "line": 87,
      "doc": "",
      "statement": "lemma eq_of_val_eq (A B : ElectromagneticPotential d) (h : A.val = B.val) : A = B",
      "sorry": false
@@ -1702,7 +1742,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 97,
+     "line": 96,
      "doc": "",
      "statement": "instance {d} : CoeFun (ElectromagneticPotential d)\n    (fun _ => SpaceTime d → Lorentz.Vector d)",
      "sorry": false
@@ -1710,7 +1750,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 101,
+     "line": 100,
      "doc": "",
      "statement": "instance {d} : Zero (ElectromagneticPotential d)",
      "sorry": false
@@ -1718,7 +1758,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.zero_val",
      "kind": "lemma",
-     "line": 105,
+     "line": 104,
      "doc": "",
      "statement": "lemma zero_val {d} : (0 : ElectromagneticPotential d).val = 0",
      "sorry": false
@@ -1726,7 +1766,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.zero_apply",
      "kind": "lemma",
-     "line": 108,
+     "line": 107,
      "doc": "",
      "statement": "lemma zero_apply {d} (x : SpaceTime d) : (0 : ElectromagneticPotential d) x = 0",
      "sorry": false
@@ -1734,7 +1774,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 110,
+     "line": 109,
      "doc": "",
      "statement": "instance {d} : Add (ElectromagneticPotential d)",
      "sorry": false
@@ -1742,7 +1782,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.add_val",
      "kind": "lemma",
-     "line": 114,
+     "line": 113,
      "doc": "",
      "statement": "lemma add_val {d} (A B : ElectromagneticPotential d) :\n    (A + B).val = A.val + B.val",
      "sorry": false
@@ -1750,7 +1790,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.add_apply",
      "kind": "lemma",
-     "line": 118,
+     "line": 117,
      "doc": "",
      "statement": "lemma add_apply {d} (A B : ElectromagneticPotential d) (x : SpaceTime d) :\n    (A + B) x = A x + B x",
      "sorry": false
@@ -1758,7 +1798,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 121,
+     "line": 120,
      "doc": "",
      "statement": "instance {d} : Neg (ElectromagneticPotential d)",
      "sorry": false
@@ -1766,7 +1806,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.neg_val",
      "kind": "lemma",
-     "line": 125,
+     "line": 124,
      "doc": "",
      "statement": "lemma neg_val {d} (A : ElectromagneticPotential d) :\n    (- A).val = - A.val",
      "sorry": false
@@ -1774,7 +1814,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.neg_apply",
      "kind": "lemma",
-     "line": 129,
+     "line": 128,
      "doc": "",
      "statement": "lemma neg_apply {d} (A : ElectromagneticPotential d) (x : SpaceTime d) :\n    (- A) x = - A x",
      "sorry": false
@@ -1782,7 +1822,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 132,
+     "line": 131,
      "doc": "",
      "statement": "instance {d} : Sub (ElectromagneticPotential d)",
      "sorry": false
@@ -1790,7 +1830,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.sub_val",
      "kind": "lemma",
-     "line": 136,
+     "line": 135,
      "doc": "",
      "statement": "lemma sub_val {d} (A B : ElectromagneticPotential d) :\n    (A - B).val = A.val - B.val",
      "sorry": false
@@ -1798,7 +1838,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.sub_apply",
      "kind": "lemma",
-     "line": 140,
+     "line": 139,
      "doc": "",
      "statement": "lemma sub_apply {d} (A B : ElectromagneticPotential d) (x : SpaceTime d) :\n    (A - B) x = A x - B x",
      "sorry": false
@@ -1806,7 +1846,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 143,
+     "line": 142,
      "doc": "",
      "statement": "instance {d} : AddCommGroup (ElectromagneticPotential d)",
      "sorry": false
@@ -1814,7 +1854,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 162,
+     "line": 161,
      "doc": "",
      "statement": "noncomputable instance {d} : SMul ℝ (ElectromagneticPotential d)",
      "sorry": false
@@ -1822,7 +1862,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.smul_val",
      "kind": "lemma",
-     "line": 166,
+     "line": 165,
      "doc": "",
      "statement": "lemma smul_val {d} (r : ℝ) (A : ElectromagneticPotential d) :\n    (r • A).val = r • A.val",
      "sorry": false
@@ -1830,7 +1870,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.smul_apply",
      "kind": "lemma",
-     "line": 170,
+     "line": 169,
      "doc": "",
      "statement": "lemma smul_apply {d} (r : ℝ) (A : ElectromagneticPotential d) (x : SpaceTime d) :\n    (r • A) x = r • A x",
      "sorry": false
@@ -1838,7 +1878,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofScalarPotential",
      "kind": "def",
-     "line": 181,
+     "line": 180,
      "doc": "The electromagnetic potential from a scalar potential, where\nthe vector potential is set to zero.",
      "statement": "noncomputable def ofScalarPotential {d} (c : SpeedOfLight)\n    (ϕ : Time → Space d → ℝ) : ElectromagneticPotential d",
      "sorry": false
@@ -1846,7 +1886,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofStaticScalarPotential",
      "kind": "def",
-     "line": 189,
+     "line": 188,
      "doc": "The creation of an electromagnetic potential from a static scalar potential.",
      "statement": "noncomputable def ofStaticScalarPotential {d} (c : SpeedOfLight)\n    (ϕ : Space d → ℝ) : ElectromagneticPotential d",
      "sorry": false
@@ -1854,7 +1894,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofVectorPotential",
      "kind": "def",
-     "line": 195,
+     "line": 194,
      "doc": "The electromagnetic potential from a vector potential, where\nthe scalar potential is set equal to zero.",
      "statement": "noncomputable def ofVectorPotential {d} (c : SpeedOfLight)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) :\n    ElectromagneticPotential d",
      "sorry": false
@@ -1862,7 +1902,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofStaticVectorPotential",
      "kind": "def",
-     "line": 204,
+     "line": 203,
      "doc": "The creation of an electromagnetic potential from a static vector potential.",
      "statement": "noncomputable def ofStaticVectorPotential {d} (c : SpeedOfLight)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) : ElectromagneticPotential d",
      "sorry": false
@@ -1870,7 +1910,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofPotentials",
      "kind": "def",
-     "line": 209,
+     "line": 208,
      "doc": "The creation of an electromagnetic potential from the non-relativistic potentials.",
      "statement": "noncomputable def ofPotentials {d} (c : SpeedOfLight) (ϕ : Time → Space d → ℝ)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) :\n    ElectromagneticPotential d",
      "sorry": false
@@ -1878,7 +1918,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofPotentials_eq_add",
      "kind": "lemma",
-     "line": 217,
+     "line": 216,
      "doc": "",
      "statement": "lemma ofPotentials_eq_add {d} (c : SpeedOfLight) (ϕ : Time → Space d → ℝ)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) :\n    ofPotentials c ϕ A = ofScalarPotential c ϕ + ofVectorPotential c A",
      "sorry": false
@@ -1886,7 +1926,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofStaticPotentials",
      "kind": "def",
-     "line": 227,
+     "line": 226,
      "doc": "The creation of of an electromagnetic potential from static potentials.",
      "statement": "noncomputable def ofStaticPotentials {d} (c : SpeedOfLight) (ϕ : Space d → ℝ)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) : ElectromagneticPotential d",
      "sorry": false
@@ -1894,7 +1934,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofStaticPotentials_eq_ofPotentials",
      "kind": "lemma",
-     "line": 231,
+     "line": 230,
      "doc": "",
      "statement": "lemma ofStaticPotentials_eq_ofPotentials {d} (c : SpeedOfLight) (ϕ : Space d → ℝ)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) :\n    ofStaticPotentials c ϕ A = ofPotentials c (fun _ => ϕ) (fun _ => A)",
      "sorry": false
@@ -1902,7 +1942,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofElectromagneticField",
      "kind": "def",
-     "line": 239,
+     "line": 238,
      "doc": "The electromagnetic potential from an electric and a magnetic field.\nThis defines the electromagnetic potential in the Poincare gauge.",
      "statement": "noncomputable def ofElectromagneticField (c : SpeedOfLight)\n    (E : Time → Space 3 → EuclideanSpace ℝ (Fin 3))\n    (B : Time → Space 3 → EuclideanSpace ℝ (Fin 3)) :\n    ElectromagneticPotential 3",
      "sorry": false
@@ -1910,7 +1950,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 256,
+     "line": 252,
      "doc": "",
      "statement": "noncomputable instance {d} : SMul (LorentzGroup d) (ElectromagneticPotential d)",
      "sorry": false
@@ -1918,7 +1958,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.action_val",
      "kind": "lemma",
-     "line": 259,
+     "line": 255,
      "doc": "",
      "statement": "lemma action_val {d} (Λ : LorentzGroup d) (A : ElectromagneticPotential d) :\n    (Λ • A).val = fun x => Λ • A (Λ⁻¹ • x)",
      "sorry": false
@@ -1926,7 +1966,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.action_apply",
      "kind": "lemma",
-     "line": 263,
+     "line": 259,
      "doc": "",
      "statement": "lemma action_apply {d} (Λ : LorentzGroup d) (A : ElectromagneticPotential d)\n    (x : SpaceTime d) :\n    (Λ • A) x = Λ • A (Λ⁻¹ • x)",
      "sorry": false
@@ -1934,7 +1974,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 267,
+     "line": 263,
      "doc": "",
      "statement": "noncomputable instance {d} : MulAction (LorentzGroup d) (ElectromagneticPotential d)",
      "sorry": false
@@ -1942,7 +1982,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 275,
+     "line": 271,
      "doc": "",
      "statement": "noncomputable instance {d} :\n    DistribMulAction (LorentzGroup d) (ElectromagneticPotential d)",
      "sorry": false
@@ -1950,7 +1990,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.differentiable_action",
      "kind": "lemma",
-     "line": 296,
+     "line": 292,
      "doc": "",
      "statement": "lemma differentiable_action {d} (Λ : LorentzGroup d) (A : ElectromagneticPotential d)\n    (hA : Differentiable ℝ A) : Differentiable ℝ (Λ • A).val",
      "sorry": false
@@ -1958,7 +1998,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.contDiff_action",
      "kind": "lemma",
-     "line": 303,
+     "line": 299,
      "doc": "",
      "statement": "lemma contDiff_action {d} (Λ : LorentzGroup d) (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ n A) : ContDiff ℝ n (fun x => Λ • A (Λ⁻¹ • x))",
      "sorry": false
@@ -1966,7 +2006,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.differentiable_spaceTimeDeriv_of_smooth",
      "kind": "lemma",
-     "line": 310,
+     "line": 306,
      "doc": "The derivative `∂_ μ A` of a smooth potential is differentiable.",
      "statement": "lemma differentiable_spaceTimeDeriv_of_smooth {d} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ ∞ A) (μ : Fin 1 ⊕ Fin d) : Differentiable ℝ (∂_ μ A)",
      "sorry": false
@@ -1974,7 +2014,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.contDiff_spaceTimeDeriv_of_smooth",
      "kind": "lemma",
-     "line": 317,
+     "line": 313,
      "doc": "The derivative `∂_ μ A` of a smooth potential is `C^n`.",
      "statement": "lemma contDiff_spaceTimeDeriv_of_smooth {n : ℕ} {d} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ ∞ A) (μ : Fin 1 ⊕ Fin d) : ContDiff ℝ n (∂_ μ A)",
      "sorry": false
@@ -1982,7 +2022,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.contDiff_deriv_deriv_component",
      "kind": "lemma",
-     "line": 343,
+     "line": 339,
      "doc": "The second derivatives `∂_ μ ∂_ ν A^ρ` of a `C^{n+2}` potential are `C^n`.",
      "statement": "lemma contDiff_deriv_deriv_component {n} {d} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ (n + 2) A) (μ ν ρ : Fin 1 ⊕ Fin d) :\n    ContDiff ℝ n (fun x => ∂_ μ (fun x => ∂_ ν A x ρ) x)",
      "sorry": false
@@ -1990,7 +2030,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.contDiff_deriv_deriv_apply",
      "kind": "lemma",
-     "line": 351,
+     "line": 347,
      "doc": "The `ρ` component of `∂_ μ (∂_ ν A)` is `C^n` for a `C^{n+2}` potential.",
      "statement": "lemma contDiff_deriv_deriv_apply {n} {d} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ (n + 2) A) (μ ν ρ : Fin 1 ⊕ Fin d) :\n    ContDiff ℝ n (fun x => ∂_ μ (∂_ ν A) x ρ)",
      "sorry": false
@@ -1998,7 +2038,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.differentiable_deriv_deriv_apply_of_smooth",
      "kind": "lemma",
-     "line": 361,
+     "line": 357,
      "doc": "",
      "statement": "lemma differentiable_deriv_deriv_apply_of_smooth {d} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ ∞ A) (μ ν ρ : Fin 1 ⊕ Fin d) :\n    Differentiable ℝ (fun x => ∂_ μ (∂_ ν A) x ρ)",
      "sorry": false
@@ -2006,7 +2046,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.differentiable_ofScalarPotential",
      "kind": "lemma",
-     "line": 373,
+     "line": 369,
      "doc": "",
      "statement": "lemma differentiable_ofScalarPotential {d} (c : SpeedOfLight) (φ : Time → Space d → ℝ)\n    (hϕ : Differentiable ℝ ↿φ) : Differentiable ℝ (ofScalarPotential c φ)",
      "sorry": false
@@ -2014,7 +2054,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.contDiff_ofScalarPotential",
      "kind": "lemma",
-     "line": 381,
+     "line": 377,
      "doc": "",
      "statement": "lemma contDiff_ofScalarPotential {n} {d} (c : SpeedOfLight) (φ : Time → Space d → ℝ)\n    (hϕ : ContDiff ℝ n ↿φ) : ContDiff ℝ n (ofScalarPotential c φ)",
      "sorry": false
@@ -2022,7 +2062,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.differentiable_ofVectorPotential",
      "kind": "lemma",
-     "line": 389,
+     "line": 385,
      "doc": "",
      "statement": "lemma differentiable_ofVectorPotential {d} (c : SpeedOfLight)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d))\n    (hA : Differentiable ℝ ↿A) : Differentiable ℝ (ofVectorPotential c A)",
      "sorry": false
@@ -2030,7 +2070,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.contDiff_ofVectorPotential",
      "kind": "lemma",
-     "line": 398,
+     "line": 394,
      "doc": "",
      "statement": "lemma contDiff_ofVectorPotential {n} {d} (c : SpeedOfLight)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d))\n    (hA : ContDiff ℝ n ↿A) : ContDiff ℝ n (ofVectorPotential c A)",
      "sorry": false
@@ -2038,7 +2078,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.differentiable_ofPotentials",
      "kind": "lemma",
-     "line": 407,
+     "line": 403,
      "doc": "",
      "statement": "lemma differentiable_ofPotentials {d} (c : SpeedOfLight) (φ : Time → Space d → ℝ)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) (hϕ : Differentiable ℝ ↿φ)\n    (hA : Differentiable ℝ ↿A) : Differentiable ℝ (ofPotentials c φ A)",
      "sorry": false
@@ -2046,7 +2086,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.contDiff_ofPotentials",
      "kind": "lemma",
-     "line": 416,
+     "line": 412,
      "doc": "",
      "statement": "lemma contDiff_ofPotentials {n} {d} (c : SpeedOfLight) (φ : Time → Space d → ℝ)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) (hϕ : ContDiff ℝ n ↿φ)\n    (hA : ContDiff ℝ n ↿A) : ContDiff ℝ n (ofPotentials c φ A)",
      "sorry": false
@@ -2054,7 +2094,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.contDiff_ofElectromagneticField",
      "kind": "lemma",
-     "line": 426,
+     "line": 422,
      "doc": "",
      "statement": "lemma contDiff_ofElectromagneticField {n : ℕ} (c : SpeedOfLight)\n    (E : Time → Space 3 → EuclideanSpace ℝ (Fin 3))\n    (B : Time → Space 3 → EuclideanSpace ℝ (Fin 3)) (hE : ContDiff ℝ n ↿E)\n    (hB : ContDiff ℝ n ↿B) : ContDiff ℝ n (ofElectromagneticField c E B)",
      "sorry": false
@@ -2062,7 +2102,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.spaceTime_deriv_action_eq_sum",
      "kind": "lemma",
-     "line": 474,
+     "line": 470,
      "doc": "",
      "statement": "lemma spaceTime_deriv_action_eq_sum {d} {μ ν : Fin 1 ⊕ Fin d} {x : SpaceTime d}\n    (Λ : LorentzGroup d) (A : ElectromagneticPotential d) (hA : Differentiable ℝ A) :\n    ∂_ μ (Λ • A) x ν = ∑ κ, ∑ ρ, (Λ.1 ν κ * Λ⁻¹.1 ρ μ) * ∂_ ρ A (Λ⁻¹ • x) κ",
      "sorry": false
@@ -2070,7 +2110,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.hasVarAdjDerivAt_component",
      "kind": "lemma",
-     "line": 495,
+     "line": 491,
      "doc": "",
      "statement": "lemma hasVarAdjDerivAt_component {d : ℕ} (μ : Fin 1 ⊕ Fin d) (A : SpaceTime d → Lorentz.Vector d)\n    (hA : ContDiff ℝ ∞ A) :\n        HasVarAdjDerivAt (fun (A' : SpaceTime d → Lorentz.Vector d) x => A' x μ)\n          (fun (A' : SpaceTime d → ℝ) x => A' x • Lorentz.Vector.basis μ) A",
      "sorry": false
@@ -2078,7 +2118,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.deriv_hasVarAdjDerivAt",
      "kind": "lemma",
-     "line": 524,
+     "line": 520,
      "doc": "",
      "statement": "lemma deriv_hasVarAdjDerivAt {d} (μ ν : Fin 1 ⊕ Fin d) (A : SpaceTime d → Lorentz.Vector d)\n    (hA : ContDiff ℝ ∞ A) :\n    HasVarAdjDerivAt (fun (A : SpaceTime d → Lorentz.Vector d) x => ∂_ μ A x ν)\n      (fun ψ x => - (fderiv ℝ ψ x) (Lorentz.Vector.basis μ) • Lorentz.Vector.basis ν) A",
      "sorry": false
@@ -2086,7 +2126,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.deriv",
      "kind": "def",
-     "line": 548,
+     "line": 544,
      "doc": "The derivative of the electric potential, `∂_μ A^ν`.",
      "statement": "noncomputable def deriv {d} (A : ElectromagneticPotential d) :\n    SpaceTime d → Lorentz.CoVector d ⊗[ℝ] Lorentz.Vector d",
      "sorry": false
@@ -2094,7 +2134,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.deriv_eq_tensorDeriv",
      "kind": "lemma",
-     "line": 552,
+     "line": 548,
      "doc": "",
      "statement": "lemma deriv_eq_tensorDeriv {d} (A : ElectromagneticPotential d)\n    (hA : Differentiable ℝ A) (x : SpaceTime d) :\n    A.deriv x = derivOfTensor A.val x",
      "sorry": false
@@ -2102,7 +2142,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.deriv_equivariant",
      "kind": "lemma",
-     "line": 586,
+     "line": 582,
      "doc": "",
      "statement": "lemma deriv_equivariant {d} {x : SpaceTime d} (A : ElectromagneticPotential d)\n    (Λ : LorentzGroup d)\n    (hf : Differentiable ℝ A) : deriv (Λ • A) x = Λ • (deriv A (Λ⁻¹ • x))",
      "sorry": false
@@ -2110,7 +2150,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.tensorDeriv_eval_eq",
      "kind": "lemma",
-     "line": 603,
+     "line": 599,
      "doc": "Evaluation of the tensor components of `∂_ μ A x ν`.",
      "statement": "lemma tensorDeriv_eval_eq {d} {A : ElectromagneticPotential d} (hA : Differentiable ℝ A)\n    (x : SpaceTime d) (μ ν : Fin 1 ⊕ Fin d) :\n    toScalar {derivOfTensor A.val x | [μ] [ν]}ᵀ = ∂_ μ A x ν",
      "sorry": false
@@ -2118,7 +2158,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.deriv_basis_repr_apply",
      "kind": "lemma",
-     "line": 633,
+     "line": 629,
      "doc": "",
      "statement": "lemma deriv_basis_repr_apply {d} {μν : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d)}\n    (A : ElectromagneticPotential d)\n    (x : SpaceTime d) :\n    (Lorentz.CoVector.basis.tensorProduct Lorentz.Vector.basis).repr (deriv A x) μν =\n    ∂_ μν.1 A x μν.2",
      "sorry": false
@@ -2126,7 +2166,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.toTensor_deriv_basis_repr_apply",
      "kind": "lemma",
-     "line": 641,
+     "line": 637,
      "doc": "",
      "statement": "lemma toTensor_deriv_basis_repr_apply {d} (A : ElectromagneticPotential d)\n    (x : SpaceTime d) (b : ComponentIdx (S := realLorentzTensor d)\n      (Fin.append ![Color.down] ![Color.up])) :\n    (Tensor.basis _).repr (Tensorial.toTensor (deriv A x)) b =\n    ∂_ (b 0) A x (b 1)",
      "sorry": false
@@ -2134,7 +2174,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.differentiable_deriv",
      "kind": "lemma",
-     "line": 671,
+     "line": 667,
      "doc": "The derivative tensor of a `C^2` potential is differentiable.",
      "statement": "lemma differentiable_deriv {d} {A : ElectromagneticPotential d} (hA : ContDiff ℝ 2 A) :\n    Differentiable ℝ A.deriv",
      "sorry": false
@@ -2142,7 +2182,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.differentiable_deriv_of_smooth",
      "kind": "lemma",
-     "line": 677,
+     "line": 673,
      "doc": "",
      "statement": "lemma differentiable_deriv_of_smooth {d} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ ∞ A) : Differentiable ℝ A.deriv",
      "sorry": false
@@ -2150,7 +2190,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.contDiff_deriv",
      "kind": "lemma",
-     "line": 683,
+     "line": 679,
      "doc": "The derivative tensor of a `C^{n+1}` potential is `C^n`.",
      "statement": "lemma contDiff_deriv {n} {d} {A : ElectromagneticPotential d} (hA : ContDiff ℝ (n + 1) A) :\n    ContDiff ℝ n A.deriv",
      "sorry": false
@@ -2158,7 +2198,7 @@
    ],
    "private": 0,
    "aliases": 0,
-   "informal": 1
+   "informal": 0
   },
   {
    "file": "Physlib/Electromagnetism/Kinematics/FieldStrength.lean",
@@ -2660,63 +2700,63 @@
    "file": "Physlib/Electromagnetism/Kinematics/MagneticField.lean",
    "module": "Physlib.Electromagnetism.Kinematics.MagneticField",
    "title": "The Magnetic Field",
-   "doc": "## i. Overview\n\nIn 3-spatial dimensions from the electromagnetic potential we can define the magnetic field\n` \\vec B` as `(∇ ⨯ (A.vectorPotential t)) x`.\nIn this module we define this magnetic field from the electromagnetic potential.\n\nIn general dimensions we define the magnetic field matrix from the spatial components of the\nfield strength matrix. This is an antisymmetric matrix.\n\n## ii. Key results\n\n- `ElectromagneticPotential.magneticField` : The magnetic field from the electromagnetic potential\n  in 3 spatial dimensions.\n- `ElectromagneticPotential.magneticFieldMatrix` : The magnetic field matrix from the\n  electromagnetic potential in general spatial dimensions.\n- `ElectromagneticPotential.time_deriv_magneticFieldMatrix` : The time derivative of the magnetic\n  field matrix in terms of the vector potential. (Aka Faraday's law).\n\n## iii. Table of contents\n\n- A. The magnetic field\n  - A.1. Relation between the magnetic field and the field strength matrix\n  - A.2. Divergence of the magnetic field\n- B. The field strength matrix in terms of the electric and magnetic fields\n- C. Magnetic field matrix\n  - C.1. Antisymmetry of the magnetic field matrix\n  - C.2. Magnetic field in terms of the magnetic field matrix\n  - C.3. Magnetic field matrix in terms of vector potentials\n  - C.4. Smoothness of the magnetic field matrix\n  - C.5. Differentiablity of the magnetic field matrix\n  - C.6. Spatial derivative of the magnetic field matrix\n  - C.7. Temporal derivative of the magnetic field matrix\n  - C.8. `curl` of the magnetic field matrix\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nIn 3-spatial dimensions from the electromagnetic potential we can define the magnetic field\n` \\vec B` as `(∇ ⨯ (A.vectorPotential t)) x`.\nIn this module we define this magnetic field from the electromagnetic potential.\n\nIn general dimensions we define the magnetic field matrix from the spatial components of the\nfield strength matrix. This is an antisymmetric matrix.\n\n## ii. Key results\n\n- `ElectromagneticPotential.magneticField` : The magnetic field from the electromagnetic potential\n  in 3 spatial dimensions.\n- `ElectromagneticPotential.ofPotentials_magneticField` : The potentials `φ` and `A` give the\n  magnetic field `B = ∇ × A`.\n- `ElectromagneticPotential.magneticFieldMatrix` : The magnetic field matrix from the\n  electromagnetic potential in general spatial dimensions.\n- `ElectromagneticPotential.time_deriv_magneticFieldMatrix` : The time derivative of the magnetic\n  field matrix in terms of the vector potential. (Aka Faraday's law).\n\n## iii. Table of contents\n\n- A. The magnetic field\n  - A.1. Relation between the magnetic field and the field strength matrix\n  - A.2. Divergence of the magnetic field\n  - A.3. The magnetic field on constructors\n- B. The field strength matrix in terms of the electric and magnetic fields\n- C. Magnetic field matrix\n  - C.1. Antisymmetry of the magnetic field matrix\n  - C.2. Magnetic field in terms of the magnetic field matrix\n  - C.3. Magnetic field matrix in terms of vector potentials\n  - C.4. Smoothness of the magnetic field matrix\n  - C.5. Differentiablity of the magnetic field matrix\n  - C.6. Spatial derivative of the magnetic field matrix\n  - C.7. Temporal derivative of the magnetic field matrix\n  - C.8. `curl` of the magnetic field matrix\n\n## iv. References\n\n* None.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 72,
+     "line": 75,
      "text": "## A. The magnetic field"
     },
     {
-     "line": 86,
+     "line": 89,
      "text": "### A.1. Relation between the magnetic field and the field strength tensor"
     },
     {
-     "line": 110,
+     "line": 113,
      "text": "### A.2. Divergence of the magnetic field"
     },
     {
-     "line": 122,
-     "text": "### A.4. The magnetic field on constructors"
+     "line": 125,
+     "text": "### A.3. The magnetic field on constructors"
     },
     {
-     "line": 153,
+     "line": 190,
      "text": "## B. The components of the field strength tensor in terms of the electric and magnetic fields"
     },
     {
-     "line": 214,
+     "line": 251,
      "text": "## C. Magnetic field matrix"
     },
     {
-     "line": 238,
+     "line": 275,
      "text": "### C.1. Antisymmetry of the magnetic field matrix"
     },
     {
-     "line": 257,
+     "line": 294,
      "text": "### C.2. Magnetic field in terms of the magnetic field matrix"
     },
     {
-     "line": 285,
+     "line": 322,
      "text": "### C.3. Magnetic field matrix in terms of vector potentials"
     },
     {
-     "line": 307,
+     "line": 344,
      "text": "### C.4. Smoothness of the magnetic field matrix"
     },
     {
-     "line": 325,
+     "line": 362,
      "text": "### C.5. Differentiablity of the magnetic field matrix"
     },
     {
-     "line": 336,
+     "line": 373,
      "text": "### C.6. Spatial derivative of the magnetic field matrix"
     },
     {
-     "line": 363,
+     "line": 400,
      "text": "### C.7. Temporal derivative of the magnetic field matrix"
     },
     {
-     "line": 426,
+     "line": 463,
      "text": "### C.8. `curl` of the magnetic field matrix"
     }
    ],
@@ -2724,7 +2764,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticField",
      "kind": "def",
-     "line": 79,
+     "line": 82,
      "doc": "The magnetic field from the electromagnetic potential.",
      "statement": "noncomputable def magneticField (c : SpeedOfLight := 1) (A : ElectromagneticPotential) :\n    MagneticField",
      "sorry": false
@@ -2732,7 +2772,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticField_eq",
      "kind": "lemma",
-     "line": 83,
+     "line": 86,
      "doc": "",
      "statement": "lemma magneticField_eq {c : SpeedOfLight} (A : ElectromagneticPotential) :\n    A.magneticField c = fun t x => (∇ ⨯ (A.vectorPotential c t)) x",
      "sorry": false
@@ -2740,7 +2780,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticField_coord_eq_toFieldStrength_eval",
      "kind": "lemma",
-     "line": 92,
+     "line": 95,
      "doc": "",
      "statement": "lemma magneticField_coord_eq_toFieldStrength_eval {i : Fin 3} {c : SpeedOfLight}\n    (A : ElectromagneticPotential) (t : Time)\n    (x : Space) (hA : Differentiable ℝ A) :\n    A.magneticField c t x i = - toScalar {A.toFieldStrength ((toTimeAndSpace c).symm (t, x)) |\n      [Sum.inr (i+1)] [Sum.inr (i+2)]}ᵀ",
      "sorry": false
@@ -2748,7 +2788,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticField_div_eq_zero",
      "kind": "lemma",
-     "line": 116,
+     "line": 119,
      "doc": "",
      "statement": "lemma magneticField_div_eq_zero (A : ElectromagneticPotential)\n    (hA : ContDiff ℝ 2 A) (t : Time) : Space.div (A.magneticField c t) = 0",
      "sorry": false
@@ -2756,15 +2796,55 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.ofScalarPotential_magneticField",
      "kind": "lemma",
-     "line": 130,
+     "line": 133,
      "doc": "A scalar-only potential produces no magnetic field.",
      "statement": "lemma ofScalarPotential_magneticField (c : SpeedOfLight)\n    (φ : Time → Space 3 → ℝ) :\n    (ofScalarPotential c φ).magneticField c = 0",
      "sorry": false
     },
     {
+     "name": "Electromagnetism.ElectromagneticPotential.ofStaticScalarPotential_magneticField",
+     "kind": "lemma",
+     "line": 141,
+     "doc": "A static scalar potential produces no magnetic field.",
+     "statement": "lemma ofStaticScalarPotential_magneticField (c : SpeedOfLight) (φ : Space 3 → ℝ) :\n    (ofStaticScalarPotential c φ).magneticField c = 0",
+     "sorry": false
+    },
+    {
+     "name": "Electromagnetism.ElectromagneticPotential.ofVectorPotential_magneticField",
+     "kind": "lemma",
+     "line": 147,
+     "doc": "A vector potential `A` produces the magnetic field `B = ∇ × A`.",
+     "statement": "lemma ofVectorPotential_magneticField (c : SpeedOfLight)\n    (A : Time → Space 3 → EuclideanSpace ℝ (Fin 3)) :\n    (ofVectorPotential c A).magneticField c = fun t x => (∇ ⨯ (A t)) x",
+     "sorry": false
+    },
+    {
+     "name": "Electromagnetism.ElectromagneticPotential.ofStaticVectorPotential_magneticField",
+     "kind": "lemma",
+     "line": 154,
+     "doc": "A static vector potential `A` produces the static magnetic field `B = ∇ × A`.",
+     "statement": "lemma ofStaticVectorPotential_magneticField (c : SpeedOfLight)\n    (A : Space 3 → EuclideanSpace ℝ (Fin 3)) :\n    (ofStaticVectorPotential c A).magneticField c = fun _ x => (∇ ⨯ A) x",
+     "sorry": false
+    },
+    {
+     "name": "Electromagnetism.ElectromagneticPotential.ofPotentials_magneticField",
+     "kind": "lemma",
+     "line": 161,
+     "doc": "The potentials `φ` and `A` produce the magnetic field `B = ∇ × A`.",
+     "statement": "lemma ofPotentials_magneticField (c : SpeedOfLight) (φ : Time → Space 3 → ℝ)\n    (A : Time → Space 3 → EuclideanSpace ℝ (Fin 3)) :\n    (ofPotentials c φ A).magneticField c = fun t x => (∇ ⨯ (A t)) x",
+     "sorry": false
+    },
+    {
+     "name": "Electromagnetism.ElectromagneticPotential.ofStaticPotentials_magneticField",
+     "kind": "lemma",
+     "line": 168,
+     "doc": "Static potentials `φ` and `A` produce the static magnetic field `B = ∇ × A`.",
+     "statement": "lemma ofStaticPotentials_magneticField (c : SpeedOfLight) (φ : Space 3 → ℝ)\n    (A : Space 3 → EuclideanSpace ℝ (Fin 3)) :\n    (ofStaticPotentials c φ A).magneticField c = fun _ x => (∇ ⨯ A) x",
+     "sorry": false
+    },
+    {
      "name": "Electromagnetism.ElectromagneticPotential.ofElectromagneticField_magneticField",
      "kind": "lemma",
-     "line": 139,
+     "line": 176,
      "doc": "The magnetic field of the electromagnetic potential created from the electric field\n`E` and the magnetic field `B` is `B`, as long as Gauss's law is satisfied.",
      "statement": "lemma ofElectromagneticField_magneticField {c : SpeedOfLight}\n    (E : ElectricField) (B : MagneticField) (B_contDiff : ∀ t, ContDiff ℝ 1 (B t))\n    (B_grad : ∀ t, ∇ ⬝ (B t) = 0) :\n    (ofElectromagneticField c E B).magneticField c = B",
      "sorry": false
@@ -2772,7 +2852,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_eval_eq_electric_magnetic",
      "kind": "lemma",
-     "line": 159,
+     "line": 196,
      "doc": "",
      "statement": "lemma toFieldStrength_eval_eq_electric_magnetic {c} (A : ElectromagneticPotential) (t : Time)\n    (x : Space) (hA : Differentiable ℝ A) (μ ν : Fin 1 ⊕ Fin 3) :\n    toScalar {A.toFieldStrength ((toTimeAndSpace c).symm (t, x)) | [μ] [ν]}ᵀ =\n    match μ, ν with\n    | Sum.inl 0, Sum.inl 0 => 0\n    | Sum.inl 0, Sum.inr i => - A.electricField c t x i / c\n    | Sum.inr i, Sum.inl 0 => A.electricField c t x i / c\n    | Sum.inr i, Sum.inr j =>\n    match i, j with\n    | 0, 0 => 0\n    | 0, 1 => - A.magneticField c t x 2\n    | 0, 2 => A.magneticField c t x 1\n    | 1, 0 => A.magneticField c t x 2\n    | 1, 1 => 0\n    | 1, 2 => - A.magneticField c t x 0\n    | 2, 0 => - A.magneticField c t x 1\n    | 2, 1 => A.magneticField c t x 0\n    | 2, 2 => 0",
      "sorry": false
@@ -2780,7 +2860,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_eval_eq_electric_magnetic_of_spaceTime",
      "kind": "lemma",
-     "line": 189,
+     "line": 226,
      "doc": "",
      "statement": "lemma toFieldStrength_eval_eq_electric_magnetic_of_spaceTime (c : SpeedOfLight)\n    (A : ElectromagneticPotential)\n    (x : SpaceTime) (hA : Differentiable ℝ A) (μ ν : Fin 1 ⊕ Fin 3) :\n    let tx := SpaceTime.toTimeAndSpace c x\n    toScalar {A.toFieldStrength x | [μ] [ν]}ᵀ =\n    match μ, ν with\n    | Sum.inl 0, Sum.inl 0 => 0\n    | Sum.inl 0, Sum.inr i => - A.electricField c tx.1 tx.2 i / c\n    | Sum.inr i, Sum.inl 0 => A.electricField c tx.1 tx.2 i / c\n    | Sum.inr i, Sum.inr j =>\n    match i, j with\n    | 0, 0 => 0\n    | 0, 1 => - A.magneticField c tx.1 tx.2 2\n    | 0, 2 => A.magneticField c tx.1 tx.2 1\n    | 1, 0 => A.magneticField c tx.1 tx.2 2\n    | 1, 1 => 0\n    | 1, 2 => - A.magneticField c tx.1 tx.2 0\n    | 2, 0 => - A.magneticField c tx.1 tx.2 1\n    | 2, 1 => A.magneticField c tx.1 tx.2 0\n    | 2, 2 => 0",
      "sorry": false
@@ -2788,7 +2868,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix",
      "kind": "def",
-     "line": 222,
+     "line": 259,
      "doc": "The matrix corresponding to the magnetic field in general dimensions.\nIn `3` space-dimensions this reduces to a vector.",
      "statement": "noncomputable def magneticFieldMatrix (c : SpeedOfLight := 1) (A : ElectromagneticPotential d) :\n    Time → Space d → (Fin d × Fin d) → ℝ",
      "sorry": false
@@ -2796,7 +2876,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_eq",
      "kind": "lemma",
-     "line": 226,
+     "line": 263,
      "doc": "",
      "statement": "lemma magneticFieldMatrix_eq {c : SpeedOfLight} (A : ElectromagneticPotential d) :\n    A.magneticFieldMatrix c = fun t x ij =>\n      toScalar {A.toFieldStrength ((toTimeAndSpace c).symm (t, x)) |\n        [Sum.inr ij.1] [Sum.inr ij.2]}ᵀ",
      "sorry": false
@@ -2804,7 +2884,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_eval_inr_inr_eq_magneticFieldMatrix",
      "kind": "lemma",
-     "line": 231,
+     "line": 268,
      "doc": "",
      "statement": "lemma toFieldStrength_eval_inr_inr_eq_magneticFieldMatrix {c : SpeedOfLight}\n    (A : ElectromagneticPotential d)\n    (x : SpaceTime d) (i j : Fin d) :\n    toScalar {A.toFieldStrength x | [Sum.inr i] [Sum.inr j]}ᵀ =\n    A.magneticFieldMatrix c (x.time c) x.space (i, j)",
      "sorry": false
@@ -2812,7 +2892,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_antisymm",
      "kind": "lemma",
-     "line": 244,
+     "line": 281,
      "doc": "",
      "statement": "lemma magneticFieldMatrix_antisymm {c : SpeedOfLight}\n    (A : ElectromagneticPotential d) (t : Time)\n    (x : Space d) (i j : Fin d) :\n    A.magneticFieldMatrix c t x (i, j) = - A.magneticFieldMatrix c t x (j, i)",
      "sorry": false
@@ -2820,7 +2900,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_diag_eq_zero",
      "kind": "lemma",
-     "line": 251,
+     "line": 288,
      "doc": "",
      "statement": "lemma magneticFieldMatrix_diag_eq_zero {c : SpeedOfLight}\n    (A : ElectromagneticPotential d) (t : Time)\n    (x : Space d) (i : Fin d) :\n    A.magneticFieldMatrix c t x (i, i) = 0",
      "sorry": false
@@ -2828,7 +2908,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticField_eq_magneticFieldMatrix",
      "kind": "lemma",
-     "line": 263,
+     "line": 300,
      "doc": "",
      "statement": "lemma magneticField_eq_magneticFieldMatrix {c : SpeedOfLight} (A : ElectromagneticPotential)\n    (hA : Differentiable ℝ A) :\n    A.magneticField c = fun t x => WithLp.toLp 2 fun i =>\n      - A.magneticFieldMatrix c t x ((i+1), (i+2))",
      "sorry": false
@@ -2836,7 +2916,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticField_curl_eq_magneticFieldMatrix",
      "kind": "lemma",
-     "line": 270,
+     "line": 307,
      "doc": "",
      "statement": "lemma magneticField_curl_eq_magneticFieldMatrix{c : SpeedOfLight} (A : ElectromagneticPotential)\n    (hA : ContDiff ℝ 2 A) (t : Time) :\n    (∇ ⨯ A.magneticField c t) x i = ∑ j, Space.deriv j (A.magneticFieldMatrix c t · (j, i)) x",
      "sorry": false
@@ -2844,7 +2924,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_eq_vectorPotential",
      "kind": "lemma",
-     "line": 291,
+     "line": 328,
      "doc": "",
      "statement": "lemma magneticFieldMatrix_eq_vectorPotential {c : SpeedOfLight} (A : ElectromagneticPotential d)\n    (hA : Differentiable ℝ A) (t : Time) (x : Space d) (i j : Fin d) :\n    A.magneticFieldMatrix c t x (i, j) = Space.deriv j (A.vectorPotential c t · i) x -\n    Space.deriv i (A.vectorPotential c t · j) x",
      "sorry": false
@@ -2852,7 +2932,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_contDiff",
      "kind": "lemma",
-     "line": 314,
+     "line": 351,
      "doc": "",
      "statement": "lemma magneticFieldMatrix_contDiff {n} {c : SpeedOfLight} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ (n + 1) A) (ij) :\n    ContDiff ℝ n ↿(fun t x => A.magneticFieldMatrix c t x ij)",
      "sorry": false
@@ -2860,7 +2940,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_space_contDiff",
      "kind": "lemma",
-     "line": 320,
+     "line": 357,
      "doc": "",
      "statement": "lemma magneticFieldMatrix_space_contDiff {n} {c : SpeedOfLight} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ (n + 1) A) (t : Time) (ij) :\n    ContDiff ℝ n (fun x => A.magneticFieldMatrix c t x ij)",
      "sorry": false
@@ -2868,7 +2948,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_differentiable",
      "kind": "lemma",
-     "line": 332,
+     "line": 369,
      "doc": "",
      "statement": "lemma magneticFieldMatrix_differentiable {c : SpeedOfLight} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ 2 A) (ij) : Differentiable ℝ ↿(fun t x => A.magneticFieldMatrix c t x ij)",
      "sorry": false
@@ -2876,7 +2956,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_space_deriv_eq",
      "kind": "lemma",
-     "line": 342,
+     "line": 379,
      "doc": "",
      "statement": "lemma magneticFieldMatrix_space_deriv_eq {c : SpeedOfLight} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ 2 A) (t : Time) (x : Space d) (i j k : Fin d) :\n    ∂[k] (A.magneticFieldMatrix c t · (i, j)) x =\n    ∂[i] (A.magneticFieldMatrix c t · (k, j)) x\n    - ∂[j] (A.magneticFieldMatrix c t · (k, i)) x",
      "sorry": false
@@ -2884,7 +2964,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.time_deriv_magneticFieldMatrix",
      "kind": "lemma",
-     "line": 369,
+     "line": 406,
      "doc": "",
      "statement": "lemma time_deriv_magneticFieldMatrix {d : ℕ} {c : SpeedOfLight} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ 2 A) (t : Time) (x : Space d) (i j : Fin d) :\n    ∂ₜ (A.magneticFieldMatrix c · x (i, j)) t =\n    ∂[i] (A.electricField c t · j) x - ∂[j] (A.electricField c t · i) x",
      "sorry": false
@@ -2892,7 +2972,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.time_deriv_time_deriv_magneticFieldMatrix",
      "kind": "lemma",
-     "line": 405,
+     "line": 442,
      "doc": "",
      "statement": "lemma time_deriv_time_deriv_magneticFieldMatrix {d : ℕ} {c : SpeedOfLight}\n    (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ 3 A) (t : Time) (x : Space d) (i j : Fin d) :\n    ∂ₜ (∂ₜ (A.magneticFieldMatrix c · x (i, j))) t =\n    ∂[i] (fun x => ∂ₜ (fun t => A.electricField c t x) t j) x -\n    ∂[j] (fun x => ∂ₜ (fun t => A.electricField c t x) t i) x",
      "sorry": false
@@ -2900,7 +2980,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.curl_magneticFieldMatrix_eq_electricField_toFieldStrength_eval",
      "kind": "lemma",
-     "line": 432,
+     "line": 469,
      "doc": "",
      "statement": "lemma curl_magneticFieldMatrix_eq_electricField_toFieldStrength_eval {d : ℕ} {c : SpeedOfLight}\n    (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ 2 A) (t : Time) (x : Space d) (i : Fin d) :\n    ∑ j, Space.deriv j (A.magneticFieldMatrix c t · (j, i)) x =\n    (1/c^2) * ∂ₜ (fun t => A.electricField c t x) t i +\n    (∑ (μ : (Fin 1 ⊕ Fin d)), (∂_ μ (fun x => toScalar {A.toFieldStrength x | [μ] [Sum.inr i]}ᵀ)\n    ((toTimeAndSpace c).symm (t, x))))",
      "sorry": false
@@ -2964,7 +3044,7 @@
      "kind": "lemma",
      "line": 87,
      "doc": "",
-     "statement": "lemma ofVectorPotential_scalarPotential {d} (c : SpeedOfLight)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) :\n    (ofVectorPotential c A).scalarPotential = 0",
+     "statement": "lemma ofVectorPotential_scalarPotential {d} (c : SpeedOfLight)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) :\n    (ofVectorPotential c A).scalarPotential c = 0",
      "sorry": false
     },
     {
@@ -2972,7 +3052,7 @@
      "kind": "lemma",
      "line": 94,
      "doc": "",
-     "statement": "lemma ofStaticVectorPotential_scalarPotential {d} (c : SpeedOfLight)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) :\n    (ofStaticVectorPotential c A).scalarPotential = 0",
+     "statement": "lemma ofStaticVectorPotential_scalarPotential {d} (c : SpeedOfLight)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) :\n    (ofStaticVectorPotential c A).scalarPotential c = 0",
      "sorry": false
     },
     {

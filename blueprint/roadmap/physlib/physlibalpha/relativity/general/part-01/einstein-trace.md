@@ -8,7 +8,7 @@ proof: formalized
 
 # Trace of the Einstein tensor
 
-The module `PhyslibAlpha.Relativity.General.Einstein.Trace`, [PhyslibAlpha/Relativity/General/Einstein/Trace.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/Trace.lean): 3 declarations, 3 with a docstring.
+The module `PhyslibAlpha.Relativity.General.Einstein.Trace`, [PhyslibAlpha/Relativity/General/Einstein/Trace.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/Trace.lean): 3 declarations, 3 with a docstring.
 
 > The contraction of the Einstein tensor against the inverse metric.
 
@@ -40,7 +40,7 @@ The module `PhyslibAlpha.Relativity.General.Einstein.Trace`, [PhyslibAlpha/Relat
 > The trace uses `ricciScalar` for the Ricci term and the metric-inverse contraction identity
 > `g^{σν} g_{σν} = 1 + d` for the metric term.
 
-**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_einsteinComp`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/Trace.lean#L63).
+**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_einsteinComp`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/Trace.lean#L63).
 
 > The inverse-metric contraction of the Einstein components of a coordinate metric is
 > `(1 - (1 + d)/2)` times its Ricci scalar: `∑ σ ν, g^{σν} G_{σν} = (1 - (1 + d)/2) R`.
@@ -53,7 +53,7 @@ lemma sum_ginvComp_mul_einsteinComp {d : ℕ} (C : CoordinateMetric d) {x : Spac
       (1 - ((d : ℝ) + 1) / 2) * C.ricciScalar x
 ```
 
-**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_einsteinComp_add`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/Trace.lean#L93).
+**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_einsteinComp_add`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/Trace.lean#L93).
 
 > The inverse-metric contraction of `G_{σν} + Λ g_{σν}`:
 > `∑ σ ν, g^{σν} (G_{σν} + Λ g_{σν}) = (1 - (1 + d)/2) R + Λ (1 + d)`.
@@ -66,7 +66,7 @@ lemma sum_ginvComp_mul_einsteinComp_add {d : ℕ} (C : CoordinateMetric d) {x : 
       (1 - ((d : ℝ) + 1) / 2) * C.ricciScalar x + Λ * ((d : ℝ) + 1)
 ```
 
-**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_einsteinComp_three`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/Trace.lean#L117).
+**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_einsteinComp_three`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/Trace.lean#L117).
 
 > In four dimensions the inverse-metric contraction of the Einstein components is minus the
 > Ricci scalar: `∑ σ ν, g^{σν} G_{σν} = -R`.
@@ -84,4 +84,4 @@ lemma sum_ginvComp_mul_einsteinComp_three (C : CoordinateMetric 3) {x : SpaceTim
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/General/Einstein/Trace.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/Trace.lean)
+- [PhyslibAlpha/Relativity/General/Einstein/Trace.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/Trace.lean)

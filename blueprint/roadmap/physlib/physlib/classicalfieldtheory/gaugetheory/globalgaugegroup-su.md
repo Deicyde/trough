@@ -8,7 +8,7 @@ proof: formalized
 
 # The global gauge group SU(n)
 
-The module `Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU`, [Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean): 6 declarations, 5 with a docstring.
+The module `Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU`, [Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean): 6 declarations, 5 with a docstring.
 
 > The special unitary group as a closed subgroup of `GL(n, ℂ)`.
 
@@ -32,7 +32,7 @@ The module `Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU`, [Phys
 
 ## A. The group SU(n)
 
-**`GlobalGaugeGroup.isClosed_specialUnitaryGroup`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L52).
+**`GlobalGaugeGroup.isClosed_specialUnitaryGroup`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L52).
 
 > A limit of special unitary matrices is special unitary.
 
@@ -41,7 +41,7 @@ lemma isClosed_specialUnitaryGroup (n : ℕ) :
     IsClosed (specialUnitaryGroup (Fin n) ℂ : Set (Matrix (Fin n) (Fin n) ℂ))
 ```
 
-**`GlobalGaugeGroup.SU`**, a def, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L59).
+**`GlobalGaugeGroup.SU`**, a def, [line 59](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L59).
 
 > The global gauge group `SU(n)`, the unitary `n × n` complex matrices of determinant
 > one.
@@ -50,7 +50,7 @@ lemma isClosed_specialUnitaryGroup (n : ℕ) :
 def SU (n : ℕ) : GlobalGaugeGroup (Fin n)
 ```
 
-**`GlobalGaugeGroup.mem_SU_iff`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L63).
+**`GlobalGaugeGroup.mem_SU_iff`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L63).
 
 > An invertible matrix lies in `SU(n)` exactly when it is unitary of determinant one.
 
@@ -59,7 +59,7 @@ lemma mem_SU_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :
     g ∈ (SU n).toSubgroup ↔ (g : Matrix (Fin n) (Fin n) ℂ) ∈ specialUnitaryGroup (Fin n) ℂ
 ```
 
-**`GlobalGaugeGroup.SU.star_mul_self_val`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L69).
+**`GlobalGaugeGroup.SU.star_mul_self_val`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L69).
 
 > The elements of `SU(n)` are unitary, `g† g = 1`.
 
@@ -70,7 +70,7 @@ lemma SU.star_mul_self_val {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ}
 
 ## B. Elements as special unitary matrices
 
-**`GlobalGaugeGroup.SU.groupEquiv`**, a def, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L80).
+**`GlobalGaugeGroup.SU.groupEquiv`**, a def, [line 80](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L80).
 
 > The isomorphism taking each special unitary matrix to the same matrix in `SU(n)`.
 
@@ -78,7 +78,7 @@ lemma SU.star_mul_self_val {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ}
 def SU.groupEquiv (n : ℕ) : specialUnitaryGroup (Fin n) ℂ ≃* (SU n).toSubgroup
 ```
 
-**`GlobalGaugeGroup.SU.groupEquiv_val`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L84).
+**`GlobalGaugeGroup.SU.groupEquiv_val`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L84).
 
 ```lean
 lemma SU.groupEquiv_val {n : ℕ} (g : specialUnitaryGroup (Fin n) ℂ) :
@@ -92,4 +92,4 @@ lemma SU.groupEquiv_val {n : ℕ} (g : specialUnitaryGroup (Fin n) ℂ) :
 
 ## Sources
 
-- [Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean)
+- [Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Effects under channels
 
-The module `Physlib.ProbabilisticTheory.Channel.Effect`, [Physlib/ProbabilisticTheory/Channel/Effect.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Effect.lean): 4 declarations, 3 with a docstring.
+The module `Physlib.ProbabilisticTheory.Channel.Effect`, [Physlib/ProbabilisticTheory/Channel/Effect.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Channel/Effect.lean): 4 declarations, 3 with a docstring.
 
 > A channel sends effects to effects and may preserve sharp effects.
 
@@ -32,7 +32,7 @@ The module `Physlib.ProbabilisticTheory.Channel.Effect`, [Physlib/ProbabilisticT
 
 ## A. Effects under channels
 
-**`Channel.mapEffect`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Effect.lean#L51).
+**`Channel.mapEffect`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Channel/Effect.lean#L51).
 
 > The effect `Φ e` of a channel `Φ` and an effect `e`.
 
@@ -40,13 +40,13 @@ The module `Physlib.ProbabilisticTheory.Channel.Effect`, [Physlib/ProbabilisticT
 def mapEffect (Φ : Channel P Q) (e : P.Effect) : Q.Effect
 ```
 
-**`Channel.coe_mapEffect`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Effect.lean#L55).
+**`Channel.coe_mapEffect`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Channel/Effect.lean#L55).
 
 ```lean
 lemma coe_mapEffect (Φ : Channel P Q) (e : P.Effect) : (Φ.mapEffect e : Q.Observables) = Φ e
 ```
 
-**`Channel.PreservesSharp`**, a def, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Effect.lean#L59).
+**`Channel.PreservesSharp`**, a def, [line 59](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Channel/Effect.lean#L59).
 
 > A channel preserves sharp effects when it sends every sharp effect to a sharp effect.
 
@@ -54,7 +54,7 @@ lemma coe_mapEffect (Φ : Channel P Q) (e : P.Effect) : (Φ.mapEffect e : Q.Obse
 def PreservesSharp (Φ : Channel P Q) : Prop
 ```
 
-**`Channel.apply_eq_of_mix`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Effect.lean#L64).
+**`Channel.apply_eq_of_mix`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Channel/Effect.lean#L64).
 
 > If a genuine mixture of two channels sends `e` to a sharp effect then its first component
 > sends `e` to the same effect.
@@ -72,4 +72,4 @@ lemma apply_eq_of_mix {Ψ Χ : Channel P Q} {t : unitInterval} (ht0 : 0 < t) (ht
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/Channel/Effect.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Effect.lean)
+- [Physlib/ProbabilisticTheory/Channel/Effect.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Channel/Effect.lean)

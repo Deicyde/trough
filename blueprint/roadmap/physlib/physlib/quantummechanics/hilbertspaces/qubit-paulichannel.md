@@ -8,7 +8,7 @@ proof: formalized
 
 # Qubit Pauli channels
 
-The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.PauliChannel`, [Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean): 36 declarations, 36 with a docstring.
+The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.PauliChannel`, [Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean): 36 declarations, 36 with a docstring.
 
 > The Fujiwara–Algoet tetrahedron, qubit Pauli maps on `𝓑(Qubit)`, their complete positivity
 > characterization, and the induced `QuantumChannel Qubit Qubit` channels.
@@ -65,7 +65,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.PauliChannel`, [Physlib
 
 ## A. The Fujiwara–Algoet tetrahedron
 
-**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L95).
+**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L95).
 
 > The Fujiwara–Algoet tetrahedron condition on the three real Pauli eigenvalues of a qubit
 > Pauli map.
@@ -74,7 +74,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.PauliChannel`, [Physlib
 def IsFujiwaraAlgoetTetrahedron (lx ly lz : ℝ) : Prop
 ```
 
-**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.one`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L102).
+**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.one`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L102).
 
 > The identity Pauli parameters `(1, 1, 1)` lie in the Fujiwara–Algoet tetrahedron.
 
@@ -82,7 +82,7 @@ def IsFujiwaraAlgoetTetrahedron (lx ly lz : ℝ) : Prop
 lemma one : IsFujiwaraAlgoetTetrahedron 1 1 1
 ```
 
-**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.zero`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L106).
+**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.zero`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L106).
 
 > The completely depolarizing parameters `(0, 0, 0)` lie in the Fujiwara–Algoet tetrahedron.
 
@@ -90,7 +90,7 @@ lemma one : IsFujiwaraAlgoetTetrahedron 1 1 1
 lemma zero : IsFujiwaraAlgoetTetrahedron 0 0 0
 ```
 
-**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.depolarizing`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L111).
+**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.depolarizing`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L111).
 
 > Isotropic depolarizing parameters `(p, p, p)` lie in the Fujiwara–Algoet tetrahedron whenever
 > `-1 / 3 ≤ p ≤ 1`.
@@ -100,7 +100,7 @@ lemma depolarizing {p : ℝ} (hlo : -(1 / 3 : ℝ) ≤ p) (hhi : p ≤ 1) :
     IsFujiwaraAlgoetTetrahedron p p p
 ```
 
-**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.abs_le_one`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L117).
+**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.abs_le_one`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L117).
 
 > Every parameter triple in the Fujiwara–Algoet tetrahedron lies in the closed unit cube
 > `[-1, 1]³`.
@@ -110,7 +110,7 @@ lemma abs_le_one {lx ly lz : ℝ} (h : IsFujiwaraAlgoetTetrahedron lx ly lz) :
     |lx| ≤ 1 ∧ |ly| ≤ 1 ∧ |lz| ≤ 1
 ```
 
-**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.mul`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L124).
+**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.mul`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L124).
 
 > The Fujiwara–Algoet tetrahedron is closed under componentwise multiplication.
 
@@ -121,7 +121,7 @@ lemma mul {lx₁ ly₁ lz₁ lx₂ ly₂ lz₂ : ℝ}
     IsFujiwaraAlgoetTetrahedron (lx₁ * lx₂) (ly₁ * ly₂) (lz₁ * lz₂)
 ```
 
-**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.convex`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L137).
+**`QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.convex`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L137).
 
 > The Fujiwara–Algoet tetrahedron is convex.
 
@@ -138,7 +138,7 @@ lemma convex {lx₁ ly₁ lz₁ lx₂ ly₂ lz₂ t : ℝ}
 
 ## B. Pauli conjugations
 
-**`QuantumMechanics.Qubit.pauliConj`**, a def, [line 163](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L163).
+**`QuantumMechanics.Qubit.pauliConj`**, a def, [line 163](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L163).
 
 > Conjugation by a Pauli gate as a unital star-algebra homomorphism on `𝓑(Qubit)`.
 
@@ -146,7 +146,7 @@ lemma convex {lx₁ ly₁ lz₁ lx₂ ly₂ lz₂ t : ℝ}
 def pauliConj (μ : Fin 4) : 𝓑(Qubit) →⋆ₐ[ℂ] 𝓑(Qubit)
 ```
 
-**`QuantumMechanics.Qubit.pauliConj_apply`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L180).
+**`QuantumMechanics.Qubit.pauliConj_apply`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L180).
 
 > Action of Pauli conjugation on a bounded operator on `Qubit`.
 
@@ -155,7 +155,7 @@ lemma pauliConj_apply (μ : Fin 4) (A : 𝓑(Qubit)) :
     pauliConj μ A = pauli μ * A * pauli μ
 ```
 
-**`QuantumMechanics.Qubit.pauliConj_zero`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L185).
+**`QuantumMechanics.Qubit.pauliConj_zero`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L185).
 
 > Conjugation by the identity Pauli gate `pauli 0` is the identity on `𝓑(Qubit)`.
 
@@ -163,7 +163,7 @@ lemma pauliConj_apply (μ : Fin 4) (A : 𝓑(Qubit)) :
 lemma pauliConj_zero (A : 𝓑(Qubit)) : pauliConj 0 A = A
 ```
 
-**`QuantumMechanics.Qubit.toOperator_symm_pauliConj_one`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L189).
+**`QuantumMechanics.Qubit.toOperator_symm_pauliConj_one`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L189).
 
 > Matrix representation of Pauli conjugation by `pauli 1` under `toOperator.symm`.
 
@@ -173,7 +173,7 @@ lemma toOperator_symm_pauliConj_one (A : 𝓑(Qubit)) :
       !![0, 1; 1, 0] * toOperator.symm A * !![0, 1; 1, 0]
 ```
 
-**`QuantumMechanics.Qubit.toOperator_symm_pauliConj_two`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L196).
+**`QuantumMechanics.Qubit.toOperator_symm_pauliConj_two`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L196).
 
 > Matrix representation of Pauli conjugation by `pauli 2` under `toOperator.symm`.
 
@@ -183,7 +183,7 @@ lemma toOperator_symm_pauliConj_two (A : 𝓑(Qubit)) :
       !![0, -Complex.I; Complex.I, 0] * toOperator.symm A * !![0, -Complex.I; Complex.I, 0]
 ```
 
-**`QuantumMechanics.Qubit.toOperator_symm_pauliConj_three`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L203).
+**`QuantumMechanics.Qubit.toOperator_symm_pauliConj_three`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L203).
 
 > Matrix representation of Pauli conjugation by `pauli 3` under `toOperator.symm`.
 
@@ -193,7 +193,7 @@ lemma toOperator_symm_pauliConj_three (A : 𝓑(Qubit)) :
       !![1, 0; 0, -1] * toOperator.symm A * !![1, 0; 0, -1]
 ```
 
-**`QuantumMechanics.Qubit.pauliConj_trace`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L210).
+**`QuantumMechanics.Qubit.pauliConj_trace`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L210).
 
 > Conjugation by any Pauli gate preserves the operator trace on `Qubit`.
 
@@ -207,7 +207,7 @@ lemma pauliConj_trace (μ : Fin 4) (A : 𝓑(Qubit)) :
 
 ### C.1. Matrix entries and algebraic properties
 
-**`QuantumMechanics.Qubit.pauliMap`**, a def, [line 229](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L229).
+**`QuantumMechanics.Qubit.pauliMap`**, a def, [line 229](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L229).
 
 > The unital, trace-preserving qubit Pauli map on `𝓑(Qubit)` scaling `pauli 1`, `pauli 2`, and
 > `pauli 3` by three real eigenvalues.
@@ -216,7 +216,7 @@ lemma pauliConj_trace (μ : Fin 4) (A : 𝓑(Qubit)) :
 def pauliMap (lx ly lz : ℝ) : 𝓑(Qubit) →ₗ[ℂ] 𝓑(Qubit)
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_apply`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L236).
+**`QuantumMechanics.Qubit.pauliMap_apply`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L236).
 
 > Action of a qubit Pauli map as an affine combination of the four Pauli conjugations.
 
@@ -229,7 +229,7 @@ lemma pauliMap_apply (lx ly lz : ℝ) (A : 𝓑(Qubit)) :
       (((1 - lx - ly + lz) / 4 : ℝ) : ℂ) • pauliConj 3 A
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_matrix_00`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L244).
+**`QuantumMechanics.Qubit.pauliMap_matrix_00`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L244).
 
 > The `(0, 0)` matrix entry of a qubit Pauli map under `toOperator.symm`.
 
@@ -240,7 +240,7 @@ lemma pauliMap_matrix_00 (lx ly lz : ℝ) (A : 𝓑(Qubit)) :
         ((1 - lz : ℝ) : ℂ) / 2 * toOperator.symm A 1 1
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_matrix_01`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L258).
+**`QuantumMechanics.Qubit.pauliMap_matrix_01`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L258).
 
 > The `(0, 1)` matrix entry of a qubit Pauli map under `toOperator.symm`.
 
@@ -251,7 +251,7 @@ lemma pauliMap_matrix_01 (lx ly lz : ℝ) (A : 𝓑(Qubit)) :
         ((lx - ly : ℝ) : ℂ) / 2 * toOperator.symm A 1 0
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_matrix_10`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L272).
+**`QuantumMechanics.Qubit.pauliMap_matrix_10`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L272).
 
 > The `(1, 0)` matrix entry of a qubit Pauli map under `toOperator.symm`.
 
@@ -262,7 +262,7 @@ lemma pauliMap_matrix_10 (lx ly lz : ℝ) (A : 𝓑(Qubit)) :
         ((lx + ly : ℝ) : ℂ) / 2 * toOperator.symm A 1 0
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_matrix_11`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L286).
+**`QuantumMechanics.Qubit.pauliMap_matrix_11`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L286).
 
 > The `(1, 1)` matrix entry of a qubit Pauli map under `toOperator.symm`.
 
@@ -273,7 +273,7 @@ lemma pauliMap_matrix_11 (lx ly lz : ℝ) (A : 𝓑(Qubit)) :
         ((1 + lz : ℝ) : ℂ) / 2 * toOperator.symm A 1 1
 ```
 
-**`QuantumMechanics.Qubit.toOperator_symm_pauliMap_single`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L300).
+**`QuantumMechanics.Qubit.toOperator_symm_pauliMap_single`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L300).
 
 > Matrix entries of a qubit Pauli map applied to a standard matrix unit.
 
@@ -292,7 +292,7 @@ lemma toOperator_symm_pauliMap_single (lx ly lz : ℝ) (p q a b : Fin 2) :
       | _, _, _, _ => 0
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_one`**, a lemma, [line 318](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L318).
+**`QuantumMechanics.Qubit.pauliMap_one`**, a lemma, [line 318](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L318).
 
 > Every qubit Pauli map is unital.
 
@@ -300,7 +300,7 @@ lemma toOperator_symm_pauliMap_single (lx ly lz : ℝ) (p q a b : Fin 2) :
 lemma pauliMap_one (lx ly lz : ℝ) : pauliMap lx ly lz 1 = 1
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_pauli_zero`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L326).
+**`QuantumMechanics.Qubit.pauliMap_pauli_zero`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L326).
 
 > Every qubit Pauli map fixes `pauli 0`.
 
@@ -308,7 +308,7 @@ lemma pauliMap_one (lx ly lz : ℝ) : pauliMap lx ly lz 1 = 1
 lemma pauliMap_pauli_zero (lx ly lz : ℝ) : pauliMap lx ly lz (pauli 0) = pauli 0
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_pauli_one`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L331).
+**`QuantumMechanics.Qubit.pauliMap_pauli_one`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L331).
 
 > A qubit Pauli map scales `pauli 1` by its first real eigenvalue.
 
@@ -317,7 +317,7 @@ lemma pauliMap_pauli_one (lx ly lz : ℝ) :
     pauliMap lx ly lz (pauli 1) = (lx : ℂ) • pauli 1
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_pauli_two`**, a lemma, [line 345](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L345).
+**`QuantumMechanics.Qubit.pauliMap_pauli_two`**, a lemma, [line 345](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L345).
 
 > A qubit Pauli map scales `pauli 2` by its second real eigenvalue.
 
@@ -326,7 +326,7 @@ lemma pauliMap_pauli_two (lx ly lz : ℝ) :
     pauliMap lx ly lz (pauli 2) = (ly : ℂ) • pauli 2
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_pauli_three`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L361).
+**`QuantumMechanics.Qubit.pauliMap_pauli_three`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L361).
 
 > A qubit Pauli map scales `pauli 3` by its third real eigenvalue.
 
@@ -335,7 +335,7 @@ lemma pauliMap_pauli_three (lx ly lz : ℝ) :
     pauliMap lx ly lz (pauli 3) = (lz : ℂ) • pauli 3
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_trace`**, a lemma, [line 378](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L378).
+**`QuantumMechanics.Qubit.pauliMap_trace`**, a lemma, [line 378](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L378).
 
 > Every qubit Pauli map preserves the operator trace on `Qubit`.
 
@@ -345,7 +345,7 @@ lemma pauliMap_trace (lx ly lz : ℝ) (A : 𝓑(Qubit)) :
       LinearMap.trace ℂ Qubit A.toLinearMap
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_id`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L395).
+**`QuantumMechanics.Qubit.pauliMap_id`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L395).
 
 > The qubit Pauli map with eigenvalues `(1, 1, 1)` is the identity map.
 
@@ -353,7 +353,7 @@ lemma pauliMap_trace (lx ly lz : ℝ) (A : 𝓑(Qubit)) :
 lemma pauliMap_id : pauliMap 1 1 1 = LinearMap.id
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_comp`**, a lemma, [line 406](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L406).
+**`QuantumMechanics.Qubit.pauliMap_comp`**, a lemma, [line 406](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L406).
 
 > Composition of two qubit Pauli maps multiplies their Pauli eigenvalues componentwise.
 
@@ -365,7 +365,7 @@ lemma pauliMap_comp (lx₁ ly₁ lz₁ lx₂ ly₂ lz₂ : ℝ) :
 
 ### C.2. Complete positivity
 
-**`QuantumMechanics.Qubit.map_pauliMap_eq_sum`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L426).
+**`QuantumMechanics.Qubit.map_pauliMap_eq_sum`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L426).
 
 > Entrywise application of a qubit Pauli map to a block matrix of qubit operators decomposes as
 > a linear combination of the four Pauli conjugations.
@@ -380,7 +380,7 @@ lemma map_pauliMap_eq_sum {k : ℕ} (lx ly lz : ℝ)
       (((1 - lx - ly + lz) / 4 : ℝ) : ℂ) • M.map (pauliConj 3)
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_isFujiwaraAlgoetTetrahedron_of_choi_nonneg`**, a lemma, [line 439](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L439).
+**`QuantumMechanics.Qubit.pauliMap_isFujiwaraAlgoetTetrahedron_of_choi_nonneg`**, a lemma, [line 439](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L439).
 
 > If the Choi matrix of a qubit Pauli map is positive, then its three Pauli eigenvalues lie in
 > the Fujiwara–Algoet tetrahedron.
@@ -392,7 +392,7 @@ lemma pauliMap_isFujiwaraAlgoetTetrahedron_of_choi_nonneg (lx ly lz : ℝ)
     IsFujiwaraAlgoetTetrahedron lx ly lz
 ```
 
-**`QuantumMechanics.Qubit.pauliMap_isCompletelyPositive_iff`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L477).
+**`QuantumMechanics.Qubit.pauliMap_isCompletelyPositive_iff`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L477).
 
 > A qubit Pauli map is completely positive on `𝓑(Qubit)` if and only if its three real Pauli
 > eigenvalues satisfy `IsFujiwaraAlgoetTetrahedron`.
@@ -406,7 +406,7 @@ lemma pauliMap_isCompletelyPositive_iff (lx ly lz : ℝ) :
 
 ## D. Qubit Pauli quantum channels
 
-**`QuantumMechanics.Qubit.pauliChannel`**, a def, [line 504](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L504).
+**`QuantumMechanics.Qubit.pauliChannel`**, a def, [line 504](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L504).
 
 > The qubit Pauli channel bundled as a `QuantumChannel Qubit Qubit`.
 
@@ -415,7 +415,7 @@ def pauliChannel (lx ly lz : ℝ) (h : IsFujiwaraAlgoetTetrahedron lx ly lz) :
     QuantumChannel Qubit Qubit
 ```
 
-**`QuantumMechanics.Qubit.pauliChannel_extend_apply`**, a lemma, [line 515](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L515).
+**`QuantumMechanics.Qubit.pauliChannel_extend_apply`**, a lemma, [line 515](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L515).
 
 > Extending a qubit Pauli quantum channel back to all bounded operators on `Qubit` recovers its
 > Pauli map.
@@ -426,7 +426,7 @@ lemma pauliChannel_extend_apply (lx ly lz : ℝ) (h : IsFujiwaraAlgoetTetrahedro
     (pauliChannel lx ly lz h).1.extend A = pauliMap lx ly lz A
 ```
 
-**`QuantumMechanics.Qubit.pauliChannel_id`**, a lemma, [line 527](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L527).
+**`QuantumMechanics.Qubit.pauliChannel_id`**, a lemma, [line 527](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L527).
 
 > The qubit Pauli channel with parameters `(1, 1, 1)` is the identity channel on `Qubit`.
 
@@ -436,7 +436,7 @@ lemma pauliChannel_id :
       Channel.id (quantum Qubit)
 ```
 
-**`QuantumMechanics.Qubit.pauliChannel_comp`**, a lemma, [line 537](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L537).
+**`QuantumMechanics.Qubit.pauliChannel_comp`**, a lemma, [line 537](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L537).
 
 > Composing two qubit Pauli quantum channels multiplies their Pauli parameters componentwise.
 
@@ -455,4 +455,4 @@ lemma pauliChannel_comp {lx₁ ly₁ lz₁ lx₂ ly₂ lz₂ : ℝ}
 
 ## Sources
 
-- [Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean)
+- [Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean)

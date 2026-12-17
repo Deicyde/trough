@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/ClassicalMechanics/Basic.lean",
@@ -1526,127 +1526,127 @@
      "text": "### C.2. Simple equalities for the energies"
     },
     {
-     "line": 253,
+     "line": 271,
      "text": "### C.3. Differentiability of the energies\n\nOn smooth trajectories the energies are differentiable."
     },
     {
-     "line": 279,
+     "line": 297,
      "text": "### C.4. Time derivatives of the energies\n\nFor a general smooth trajectory (which may not satisfy the equations of motion) we can compute\nthe time derivatives of the energies."
     },
     {
-     "line": 317,
+     "line": 335,
      "text": "## D. Lagrangian and the equation of motion\n\nWe state the lagrangian, and derive from that the equation of motion for the harmonic oscillator."
     },
     {
-     "line": 325,
+     "line": 343,
      "text": "### D.1. The Lagrangian\n\nWe define the lagrangian of the harmonic oscillator, as a function of phase-space. It is given by\n\n$$L(t, x, v) := \\frac{1}{2} m ‖v‖^2 - \\frac{1}{2} k ‖x‖^2$$\n\nIn theory this definition is the kinetic energy minus the potential energy, however\nto make the lagrangian a function on phase-space we reserve this result for a lemma."
     },
     {
-     "line": 344,
+     "line": 362,
      "text": "#### D.1.1. Equalities for the lagrangian\n\nEqualities for the lagrangian. We prove some simple equalities for the lagrangian,\nin particular that when applied to a trajectory it is the kinetic energy minus the potential energy."
     },
     {
-     "line": 365,
+     "line": 383,
      "text": "#### D.1.2. Smoothness of the lagrangian\n\nThe lagrangian is smooth in all its arguments."
     },
     {
-     "line": 378,
+     "line": 396,
      "text": "#### D.1.3. Gradients of the lagrangian\n\nWe now show results related to the gradients of the lagrangian with respect to the\nposition and velocity."
     },
     {
-     "line": 406,
+     "line": 424,
      "text": "### D.2. The variational derivative of the action\n\nWe now write down the variational derivative for the harmonic oscillator, for\na trajectory $x(t)$ this is equal to\n\n$$t\\mapsto \\left.\\frac{\\partial L(t, \\dot x (t), q)}{\\partial q}\\right|_{q = x(t)} -\n  \\frac{d}{dt} \\left.\\frac{\\partial L(t, v, x(t))}{\\partial v}\\right|_{v = \\dot x (t)}$$\n\nSetting this equal to zero corresponds to the Euler-Lagrange equations, and thereby the\nequation of motion."
     },
     {
-     "line": 426,
+     "line": 444,
      "text": "#### D.2.1. Equality for the variational derivative\n\nBasic equalities for the variational derivative of the action."
     },
     {
-     "line": 439,
+     "line": 457,
      "text": "### D.3. The equation of motion\n\nThe equation of motion for the harmonic oscillator is given by setting the\nvariational derivative of the action equal to zero."
     },
     {
-     "line": 452,
+     "line": 470,
      "text": "#### D.3.1. Equation of motion if and only if variational-gradient of Lagrangian is zero\n\nWe write a simple iff statement for the definition of the equation of motions."
     },
     {
-     "line": 463,
+     "line": 481,
      "text": "## E. Newton's second law\n\nWe define the force of the harmonic oscillator, and show that the equation of\nmotion is equivalent to Newton's second law."
     },
     {
-     "line": 472,
+     "line": 490,
      "text": "### E.1. The force\n\nWe define the force of the harmonic oscillator as the negative gradient of the potential energy,\nand show that this is equal to `- k x`."
     },
     {
-     "line": 487,
+     "line": 505,
      "text": "#### E.1.1. The force is equal to `- k x`\n\nWe now show that the force is equal to `- k x`."
     },
     {
-     "line": 505,
+     "line": 523,
      "text": "### E.2. Variational derivative of lagrangian and force\n\nWe relate the variational derivative of lagrangian to the force, and show the relation\nto Newton's second law."
     },
     {
-     "line": 522,
+     "line": 540,
      "text": "### E.3. Equation of motion if and only if Newton's second law\n\nWe show that the equation of motion is equivalent to Newton's second law."
     },
     {
-     "line": 538,
+     "line": 556,
      "text": "## F. Energy conservation\n\nIn this section we show that any trajectory satisfying the equation of motion\nconserves energy. This result simply follows from the definition of the energies,\nand their derivatives, as well as the statement that the equations of motion are equivalent\nto Newton's second law."
     },
     {
-     "line": 549,
+     "line": 567,
      "text": "### F.1. Energy conservation in terms of time derivatives\n\nWe prove that the time derivative of the energy is zero for any trajectory satisfying\nthe equation of motion."
     },
     {
-     "line": 566,
+     "line": 584,
      "text": "### F.2. Energy conservation in terms of constant energy\n\nWe prove that the energy is constant for any trajectory satisfying the equation of motion."
     },
     {
-     "line": 584,
+     "line": 602,
      "text": "## G. Hamiltonian formulation\n\nWe now turn to the Hamiltonian formulation of the harmonic oscillator.\nWe define the canonical momentum, the Hamiltonian, and show that the equations of\nmotion are equivalent to Hamilton's equations."
     },
     {
-     "line": 594,
+     "line": 612,
      "text": "### G.1. The canonical momentum\n\nWe define the canonical momentum as the gradient of the lagrangian with respect to\nthe velocity."
     },
     {
-     "line": 618,
+     "line": 636,
      "text": "#### G.1.1. Equality for the canonical momentum\n\nAn simple equality for the canonical momentum."
     },
     {
-     "line": 631,
+     "line": 649,
      "text": "### G.2. The Hamiltonian\n\nThe hamiltonian is defined as a function of time, canonical momentum and position, as\n```\nH = ⟪p, v⟫ - L(t, x, v)\n```\nwhere `v` is a function of `p` and `x` through the canonical momentum."
     },
     {
-     "line": 648,
+     "line": 666,
      "text": "#### G.2.1. Equality for the Hamiltonian\n\nWe prove a simple equality for the Hamiltonian, to help in computations."
     },
     {
-     "line": 665,
+     "line": 683,
      "text": "#### G.2.2. Smoothness of the Hamiltonian\n\nWe show that the Hamiltonian is smooth in all its arguments."
     },
     {
-     "line": 678,
+     "line": 696,
      "text": "#### G.2.3. Gradients of the Hamiltonian\n\nWe now write down the gradients of the Hamiltonian with respect to the momentum and position."
     },
     {
-     "line": 711,
+     "line": 729,
      "text": "### G.3. Relation between Hamiltonian and energy\n\nWe show that the Hamiltonian, when evaluated on any trajectory, is equal to the energy.\nThis is independent of whether the trajectory satisfies the equations of motion or not."
     },
     {
-     "line": 728,
+     "line": 746,
      "text": "### G.4. Hamilton equation operator\n\nWe define the operator on momentum-position phase-space whose vanishing is equivalent\nto Hamilton's equations."
     },
     {
-     "line": 743,
+     "line": 761,
      "text": "### G.5. Equation of motion if and only if Hamilton's equations\n\nWe show that the equation of motion is equivalent to Hamilton's equations, that is\nto the vanishing of the Hamilton equation operator."
     },
     {
-     "line": 760,
+     "line": 778,
      "text": "### G.6. The Hamiltonian system\n\nThe Hamiltonian is smooth on the whole phase space, so the harmonic oscillator is a\n`HamiltonianSystem` with domain the whole phase space, through the momentum-vector-position\ncoordinates `HamiltonianSystem.ofInnerProductSpace`."
     },
     {
-     "line": 803,
+     "line": 821,
      "text": "## H. Equivalences between the different formulations of the equations of motion\n\nWe show that the following are equivalent statements for a smooth trajectory `xₜ`:\n- The equation of motion holds. (aka the Euler-Lagrange equations hold.)\n- Newton's second law holds.\n- Hamilton's equations hold.\n- The variational principle for the action holds.\n- The Hamilton variational principle holds."
     }
    ],
@@ -1796,9 +1796,17 @@
      "sorry": false
     },
     {
+     "name": "ClassicalMechanics.HarmonicOscillator.energy_eq_zero_iff",
+     "kind": "lemma",
+     "line": 254,
+     "doc": "The mechanical energy vanishes exactly when both displacement and velocity vanish.",
+     "statement": "lemma energy_eq_zero_iff (x : Time → EuclideanSpace ℝ (Fin 1)) (t : Time) :\n    S.energy x t = 0 ↔ x t = 0 ∧ ∂ₜ x t = 0",
+     "sorry": false
+    },
+    {
      "name": "ClassicalMechanics.HarmonicOscillator.kineticEnergy_differentiable",
      "kind": "lemma",
-     "line": 261,
+     "line": 279,
      "doc": "",
      "statement": "lemma kineticEnergy_differentiable (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    Differentiable ℝ (kineticEnergy S xₜ)",
      "sorry": false
@@ -1806,7 +1814,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.potentialEnergy_differentiable",
      "kind": "lemma",
-     "line": 267,
+     "line": 285,
      "doc": "",
      "statement": "lemma potentialEnergy_differentiable (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    Differentiable ℝ (fun t => potentialEnergy S (xₜ t))",
      "sorry": false
@@ -1814,7 +1822,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.energy_differentiable",
      "kind": "lemma",
-     "line": 274,
+     "line": 292,
      "doc": "",
      "statement": "lemma energy_differentiable (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    Differentiable ℝ (energy S xₜ)",
      "sorry": false
@@ -1822,7 +1830,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.kineticEnergy_deriv",
      "kind": "lemma",
-     "line": 288,
+     "line": 306,
      "doc": "",
      "statement": "lemma kineticEnergy_deriv (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    ∂ₜ (kineticEnergy S xₜ) = fun t => ⟪∂ₜ xₜ t, S.m • ∂ₜ (∂ₜ xₜ) t⟫_ℝ",
      "sorry": false
@@ -1830,7 +1838,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.potentialEnergy_deriv",
      "kind": "lemma",
-     "line": 299,
+     "line": 317,
      "doc": "",
      "statement": "lemma potentialEnergy_deriv (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    ∂ₜ (fun t => potentialEnergy S (xₜ t)) = fun t => ⟪∂ₜ xₜ t, S.k • xₜ t⟫_ℝ",
      "sorry": false
@@ -1838,7 +1846,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.energy_deriv",
      "kind": "lemma",
-     "line": 309,
+     "line": 327,
      "doc": "",
      "statement": "lemma energy_deriv (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    ∂ₜ (energy S xₜ) = fun t => ⟪∂ₜ xₜ t, S.m • ∂ₜ (∂ₜ xₜ) t + S.k • xₜ t⟫_ℝ",
      "sorry": false
@@ -1846,7 +1854,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.lagrangian",
      "kind": "def",
-     "line": 340,
+     "line": 358,
      "doc": "The lagrangian of the harmonic oscillator is the kinetic energy minus the potential energy.",
      "statement": "noncomputable def lagrangian (t : Time) (x : EuclideanSpace ℝ (Fin 1))\n    (v : EuclideanSpace ℝ (Fin 1)) : ℝ",
      "sorry": false
@@ -1854,7 +1862,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.lagrangian_eq",
      "kind": "lemma",
-     "line": 355,
+     "line": 373,
      "doc": "",
      "statement": "lemma lagrangian_eq : lagrangian S = fun t x v =>\n    1 / (2 : ℝ) * S.m * ⟪v, v⟫_ℝ - 1 / (2 : ℝ) * S.k * ⟪x, x⟫_ℝ",
      "sorry": false
@@ -1862,7 +1870,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.lagrangian_eq_kineticEnergy_sub_potentialEnergy",
      "kind": "lemma",
-     "line": 360,
+     "line": 378,
      "doc": "",
      "statement": "lemma lagrangian_eq_kineticEnergy_sub_potentialEnergy (t : Time)\n    (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :\n    lagrangian S t (xₜ t) (∂ₜ xₜ t) = kineticEnergy S xₜ t - potentialEnergy S (xₜ t)",
      "sorry": false
@@ -1870,7 +1878,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.contDiff_lagrangian",
      "kind": "lemma",
-     "line": 374,
+     "line": 392,
      "doc": "",
      "statement": "lemma contDiff_lagrangian (n : WithTop ℕ∞) : ContDiff ℝ n ↿S.lagrangian",
      "sorry": false
@@ -1878,7 +1886,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.gradient_lagrangian_position_eq",
      "kind": "lemma",
-     "line": 387,
+     "line": 405,
      "doc": "",
      "statement": "lemma gradient_lagrangian_position_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))\n    (v : EuclideanSpace ℝ (Fin 1)) :\n    gradient (fun x => lagrangian S t x v) x = - S.k • x",
      "sorry": false
@@ -1886,7 +1894,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.gradient_lagrangian_velocity_eq",
      "kind": "lemma",
-     "line": 396,
+     "line": 414,
      "doc": "",
      "statement": "lemma gradient_lagrangian_velocity_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))\n    (v : EuclideanSpace ℝ (Fin 1)) :\n    gradient (lagrangian S t x) v = S.m • v",
      "sorry": false
@@ -1894,7 +1902,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.gradLagrangian",
      "kind": "def",
-     "line": 422,
+     "line": 440,
      "doc": "The Euler-Lagrange operator for the classical harmonic oscillator.",
      "statement": "noncomputable def gradLagrangian (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :\n    Time → EuclideanSpace ℝ (Fin 1)",
      "sorry": false
@@ -1902,7 +1910,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.gradLagrangian_eq_eulerLagrangeOp",
      "kind": "lemma",
-     "line": 434,
+     "line": 452,
      "doc": "",
      "statement": "lemma gradLagrangian_eq_eulerLagrangeOp (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hq : ContDiff ℝ ∞ xₜ) :\n    gradLagrangian S xₜ = eulerLagrangeOp S.lagrangian xₜ",
      "sorry": false
@@ -1910,7 +1918,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.EquationOfMotion",
      "kind": "def",
-     "line": 449,
+     "line": 467,
      "doc": "The equation of motion for the Harmonic oscillator.",
      "statement": "def EquationOfMotion (xₜ : Time → EuclideanSpace ℝ (Fin 1)) : Prop",
      "sorry": false
@@ -1918,7 +1926,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_gradLagrangian_zero",
      "kind": "lemma",
-     "line": 460,
+     "line": 478,
      "doc": "",
      "statement": "lemma equationOfMotion_iff_gradLagrangian_zero (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :\n    S.EquationOfMotion xₜ ↔ S.gradLagrangian xₜ = 0",
      "sorry": false
@@ -1926,7 +1934,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.force",
      "kind": "def",
-     "line": 483,
+     "line": 501,
      "doc": "The force of the classical harmonic oscillator defined as `- dU(x)/dx` where `U(x)`\nis the potential energy.",
      "statement": "noncomputable def force (S : HarmonicOscillator) (x : EuclideanSpace ℝ (Fin 1)) :\n    EuclideanSpace ℝ (Fin 1)",
      "sorry": false
@@ -1934,7 +1942,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.force_eq_linear",
      "kind": "lemma",
-     "line": 496,
+     "line": 514,
      "doc": "The force on the classical harmonic oscillator is `- k x`.",
      "statement": "lemma force_eq_linear (x : EuclideanSpace ℝ (Fin 1)) : force S x = - S.k • x",
      "sorry": false
@@ -1942,7 +1950,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.gradLagrangian_eq_force",
      "kind": "lemma",
-     "line": 515,
+     "line": 533,
      "doc": "The Euler lagrange operator corresponds to Newton's second law.",
      "statement": "lemma gradLagrangian_eq_force (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    S.gradLagrangian xₜ = fun t => force S (xₜ t) - S.m • ∂ₜ (∂ₜ xₜ) t",
      "sorry": false
@@ -1950,7 +1958,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_newtons_2nd_law",
      "kind": "lemma",
-     "line": 530,
+     "line": 548,
      "doc": "",
      "statement": "lemma equationOfMotion_iff_newtons_2nd_law (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hx : ContDiff ℝ ∞ xₜ) :\n    S.EquationOfMotion xₜ ↔\n    (∀ t, S.m • ∂ₜ (∂ₜ xₜ) t = force S (xₜ t))",
      "sorry": false
@@ -1958,7 +1966,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion",
      "kind": "lemma",
-     "line": 558,
+     "line": 576,
      "doc": "",
      "statement": "lemma energy_conservation_of_equationOfMotion (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hx : ContDiff ℝ ∞ xₜ)\n    (h : S.EquationOfMotion xₜ) : ∂ₜ (S.energy xₜ) = 0",
      "sorry": false
@@ -1966,7 +1974,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion'",
      "kind": "lemma",
-     "line": 574,
+     "line": 592,
      "doc": "",
      "statement": "lemma energy_conservation_of_equationOfMotion' (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hx : ContDiff ℝ ∞ xₜ)\n    (h : S.EquationOfMotion xₜ) (t : Time) : S.energy xₜ t = S.energy xₜ 0",
      "sorry": false
@@ -1974,7 +1982,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.toCanonicalMomentum",
      "kind": "def",
-     "line": 604,
+     "line": 622,
      "doc": "The equivalence between velocity and canonical momentum.",
      "statement": "noncomputable def toCanonicalMomentum (t : Time) (x : EuclideanSpace ℝ (Fin 1)) :\n    EuclideanSpace ℝ (Fin 1) ≃ₗ[ℝ] EuclideanSpace ℝ (Fin 1)",
      "sorry": false
@@ -1982,7 +1990,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.toCanonicalMomentum_eq",
      "kind": "lemma",
-     "line": 626,
+     "line": 644,
      "doc": "",
      "statement": "lemma toCanonicalMomentum_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))\n    (v : EuclideanSpace ℝ (Fin 1)) :\n    toCanonicalMomentum S t x v = S.m • v",
      "sorry": false
@@ -1990,7 +1998,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.hamiltonian",
      "kind": "def",
-     "line": 644,
+     "line": 662,
      "doc": "The hamiltonian as a function of time, momentum and position.",
      "statement": "noncomputable def hamiltonian (t : Time) (p : EuclideanSpace ℝ (Fin 1))\n    (x : EuclideanSpace ℝ (Fin 1)) : ℝ",
      "sorry": false
@@ -1998,7 +2006,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.hamiltonian_eq",
      "kind": "lemma",
-     "line": 656,
+     "line": 674,
      "doc": "",
      "statement": "lemma hamiltonian_eq :\n    hamiltonian S = fun _ p x => (1 / (2 : ℝ)) * (1 / S.m) * ⟪p, p⟫_ℝ +\n      (1 / (2 : ℝ)) * S.k * ⟪x, x⟫_ℝ",
      "sorry": false
@@ -2006,7 +2014,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.hamiltonian_contDiff",
      "kind": "lemma",
-     "line": 674,
+     "line": 692,
      "doc": "",
      "statement": "lemma hamiltonian_contDiff (n : WithTop ℕ∞) : ContDiff ℝ n ↿S.hamiltonian",
      "sorry": false
@@ -2014,7 +2022,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.gradient_hamiltonian_position_eq",
      "kind": "lemma",
-     "line": 686,
+     "line": 704,
      "doc": "",
      "statement": "lemma gradient_hamiltonian_position_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))\n    (p : EuclideanSpace ℝ (Fin 1)) :\n    gradient (hamiltonian S t p) x = S.k • x",
      "sorry": false
@@ -2022,7 +2030,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.gradient_hamiltonian_momentum_eq",
      "kind": "lemma",
-     "line": 699,
+     "line": 717,
      "doc": "",
      "statement": "lemma gradient_hamiltonian_momentum_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))\n    (p : EuclideanSpace ℝ (Fin 1)) :\n    gradient (hamiltonian S t · x) p = (1 / S.m) • p",
      "sorry": false
@@ -2030,7 +2038,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.hamiltonian_eq_energy",
      "kind": "lemma",
-     "line": 720,
+     "line": 738,
      "doc": "",
      "statement": "lemma hamiltonian_eq_energy (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :\n    (fun t => hamiltonian S t (toCanonicalMomentum S t (xₜ t) (∂ₜ xₜ t)) (xₜ t)) = energy S xₜ",
      "sorry": false
@@ -2038,7 +2046,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.hamiltonEqOp",
      "kind": "def",
-     "line": 739,
+     "line": 757,
      "doc": "The operator on the momentum-position phase-space whose vanishing is equivalent to the\nhamilton's equations between the momentum and position.",
      "statement": "noncomputable def hamiltonEqOp (p : Time → EuclideanSpace ℝ (Fin 1))\n    (q : Time → EuclideanSpace ℝ (Fin 1))",
      "sorry": false
@@ -2046,7 +2054,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_hamiltonEqOp_eq_zero",
      "kind": "lemma",
-     "line": 752,
+     "line": 770,
      "doc": "",
      "statement": "lemma equationOfMotion_iff_hamiltonEqOp_eq_zero (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hx : ContDiff ℝ ∞ xₜ) : S.EquationOfMotion xₜ ↔\n    hamiltonEqOp S (fun t => S.toCanonicalMomentum t (xₜ t) (∂ₜ xₜ t)) xₜ = 0",
      "sorry": false
@@ -2054,7 +2062,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.hamiltonian_eq_comp_snd",
      "kind": "lemma",
-     "line": 772,
+     "line": 790,
      "doc": "The Hamiltonian of the harmonic oscillator, as a function of time and the phase-space\ncoordinates, depends only on the momentum and the position.",
      "statement": "lemma hamiltonian_eq_comp_snd : (fun x : Time × EuclideanSpace ℝ (Fin 1) ×\n    EuclideanSpace ℝ (Fin 1) => S.hamiltonian x.1 x.2.1 x.2.2) =\n    (fun y : EuclideanSpace ℝ (Fin 1) × EuclideanSpace ℝ (Fin 1) =>\n      (1 / (2 : ℝ)) * (1 / S.m) * ⟪y.1, y.1⟫_ℝ + (1 / (2 : ℝ)) * S.k * ⟪y.2, y.2⟫_ℝ) ∘\n      Prod.snd",
      "sorry": false
@@ -2062,7 +2070,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.toHamiltonianSystem",
      "kind": "def",
-     "line": 782,
+     "line": 800,
      "doc": "The harmonic oscillator as a Hamiltonian system, defined on the whole phase space.",
      "statement": "noncomputable def toHamiltonianSystem :\n    HamiltonianSystem 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) ⟨EuclideanSpace ℝ (Fin 1)⟩",
      "sorry": false
@@ -2070,7 +2078,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.mem_domain_toHamiltonianSystem",
      "kind": "lemma",
-     "line": 792,
+     "line": 810,
      "doc": "Every coordinate state belongs to the domain of the harmonic oscillator.",
      "statement": "lemma mem_domain_toHamiltonianSystem (p q : EuclideanSpace ℝ (Fin 1)) :\n    PhaseSpace.ofInnerProductSpace p q ∈ S.toHamiltonianSystem.domain",
      "sorry": false
@@ -2078,7 +2086,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.toHamiltonianSystem_hamiltonian",
      "kind": "lemma",
-     "line": 798,
+     "line": 816,
      "doc": "The bundled harmonic oscillator has the harmonic-oscillator Hamiltonian in coordinates.",
      "statement": "lemma toHamiltonianSystem_hamiltonian (t : Time) (p q : EuclideanSpace ℝ (Fin 1)) :\n    S.toHamiltonianSystem.hamiltonian (t, PhaseSpace.ofInnerProductSpace p q) =\n      S.hamiltonian t p q",
      "sorry": false
@@ -2086,7 +2094,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.equationOfMotion_tfae",
      "kind": "lemma",
-     "line": 816,
+     "line": 834,
      "doc": "",
      "statement": "lemma equationOfMotion_tfae (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    List.TFAE [S.EquationOfMotion xₜ,\n      (∀ t, S.m • ∂ₜ (∂ₜ xₜ) t = force S (xₜ t)),\n      hamiltonEqOp S (fun t => S.toCanonicalMomentum t (xₜ t) (∂ₜ xₜ t)) xₜ = 0,\n      (δ (q':=xₜ), ∫ t, lagrangian S t (q' t) (fderiv ℝ q' t 1)) = 0,\n      (δ (pq':= fun t => (S.toCanonicalMomentum t (xₜ t) (∂ₜ xₜ t), xₜ t)),\n        ∫ t, ⟪(pq' t).1, ∂ₜ (Prod.snd ∘ pq') t⟫_ℝ - S.hamiltonian t (pq' t).1 (pq' t).2) = 0]",
      "sorry": false
@@ -2470,7 +2478,7 @@
    "copyright": "2026 Robert Forrest",
    "sections": [
     {
-     "line": 45,
+     "line": 44,
      "text": "## A. Spring potential energy"
     }
    ],
@@ -2478,7 +2486,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy",
      "kind": "def",
-     "line": 51,
+     "line": 50,
      "doc": "The spring potential energy is half the spring constant times the squared distance\nfrom the equilibrium position at the origin.",
      "statement": "noncomputable def geometricPotentialEnergy (S : HarmonicOscillator) (q : ConfigurationSpace) : ℝ",
      "sorry": false
@@ -2486,7 +2494,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy_eq_potentialEnergy",
      "kind": "lemma",
-     "line": 55,
+     "line": 54,
      "doc": "The physical displacement and the global coordinate give the same spring potential energy.",
      "statement": "lemma geometricPotentialEnergy_eq_potentialEnergy\n    (S : HarmonicOscillator) (q : ConfigurationSpace) :\n    S.geometricPotentialEnergy q = S.potentialEnergy q.val",
      "sorry": false
@@ -6683,7 +6691,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Particle",
      "kind": "structure",
-     "line": 43,
+     "line": 40,
      "doc": "A point particle in `frame`.",
      "statement": "structure Particle (frame : ReferenceFrame d) where\n  /-- The particle's mass. -/\n  mass : ℝ+\n  /-- The particle's position in frame coordinates. -/\n  pos : ℝ → frame.Vector\n  pos_twice_differentiable : Differentiable ℝ pos ∧ Differentiable ℝ (deriv pos)",
      "sorry": false
@@ -6691,7 +6699,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Particle.velocity",
      "kind": "def",
-     "line": 55,
+     "line": 52,
      "doc": "The particle's velocity.",
      "statement": "def velocity : ℝ → frame.Vector",
      "sorry": false
@@ -6699,7 +6707,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Particle.acceleration",
      "kind": "def",
-     "line": 59,
+     "line": 56,
      "doc": "The particle's acceleration.",
      "statement": "def acceleration  : ℝ → frame.Vector",
      "sorry": false
@@ -6707,7 +6715,7 @@
     {
      "name": "ClassicalMechanics.ReferenceFrame.Particle.pointInSpace",
      "kind": "def",
-     "line": 63,
+     "line": 60,
      "doc": "The particle's position in affine space at frame time coordinate `t`.",
      "statement": "def pointInSpace (t : ℝ) : Space d",
      "sorry": false
@@ -7115,11 +7123,11 @@
    "copyright": "2026 Qianli Ma",
    "sections": [
     {
-     "line": 47,
+     "line": 46,
      "text": "## A. Particle and system kinetic energy"
     },
     {
-     "line": 77,
+     "line": 76,
      "text": "## B. Kinetic energy decomposition"
     }
    ],
@@ -7127,7 +7135,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.kineticEnergy",
      "kind": "def",
-     "line": 52,
+     "line": 51,
      "doc": "The kinetic energy of a particle at time `t`.",
      "statement": "def Particle.kineticEnergy {system : NewtonianSystem d} (particle : system.Particle) (t : ℝ) : ℝ",
      "sorry": false
@@ -7135,7 +7143,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy",
      "kind": "def",
-     "line": 56,
+     "line": 55,
      "doc": "The total kinetic energy of a Newtonian system at time `t`.",
      "statement": "def kineticEnergy (system : NewtonianSystem d) (t : ℝ) : ℝ",
      "sorry": false
@@ -7143,7 +7151,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.kineticEnergy_eq",
      "kind": "lemma",
-     "line": 60,
+     "line": 59,
      "doc": "The kinetic energy of a particle in terms of its mass and speed.",
      "statement": "lemma Particle.kineticEnergy_eq {system : NewtonianSystem d} (p : system.Particle) (t : ℝ) :\n    p.kineticEnergy t = p.mass.val * ‖p.velocity t‖ ^ 2 / 2",
      "sorry": false
@@ -7151,7 +7159,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_eq_sum",
      "kind": "lemma",
-     "line": 64,
+     "line": 63,
      "doc": "Total kinetic energy is the sum of the kinetic energies of the particles.",
      "statement": "lemma kineticEnergy_eq_sum (system : NewtonianSystem d) (t : ℝ) :\n    system.kineticEnergy t = ∑ p : system.Particle, p.kineticEnergy t",
      "sorry": false
@@ -7159,7 +7167,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_kineticEnergy",
      "kind": "lemma",
-     "line": 69,
+     "line": 68,
      "doc": "The derivative of a particle's kinetic energy is its mass times the inner product of\nvelocity and acceleration.",
      "statement": "lemma Particle.hasDerivAt_kineticEnergy {system : NewtonianSystem d} (p : system.Particle) (t : ℝ) :\n    HasDerivAt p.kineticEnergy (p.mass.val * ⟪p.velocity t, p.acceleration t⟫_ℝ) t",
      "sorry": false
@@ -7167,7 +7175,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_eq_centerOfMass_add_relative",
      "kind": "lemma",
-     "line": 83,
+     "line": 82,
      "doc": "The total kinetic energy is the sum of the translational kinetic energy of the center\nof mass and the kinetic energy of the particles relative to it.",
      "statement": "lemma kineticEnergy_eq_centerOfMass_add_relative (S : NewtonianSystem d) (t : ℝ) :\n    let v := deriv S.centerOfMass t\n    S.kineticEnergy t = S.mass * ‖v‖ ^ 2 / 2 +\n      ∑ p : S.Particle, p.mass.val * ‖p.velocity t - v‖ ^ 2 / 2",
      "sorry": false
@@ -7185,11 +7193,11 @@
    "copyright": "2026 Qianli Ma",
    "sections": [
     {
-     "line": 49,
+     "line": 48,
      "text": "## A. Particle moment of inertia"
     },
     {
-     "line": 68,
+     "line": 67,
      "text": "## B. System moment of inertia"
     }
    ],
@@ -7197,7 +7205,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.momentOfInertia",
      "kind": "def",
-     "line": 54,
+     "line": 53,
      "doc": "The mass-weighted squared distance of a particle from its frame's origin.",
      "statement": "def Particle.momentOfInertia {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) : ℝ",
      "sorry": false
@@ -7205,7 +7213,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_momentOfInertia",
      "kind": "lemma",
-     "line": 58,
+     "line": 57,
      "doc": "The mass-weighted squared distance changes at twice the scalar virial.",
      "statement": "lemma Particle.hasDerivAt_momentOfInertia {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) :\n    HasDerivAt p.momentOfInertia (2 * p.virial t) t",
      "sorry": false
@@ -7213,7 +7221,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.momentOfInertia",
      "kind": "def",
-     "line": 75,
+     "line": 74,
      "doc": "The total mass-weighted squared distance to the inertial frame's origin.",
      "statement": "def momentOfInertia (t : ℝ) : ℝ",
      "sorry": false
@@ -7221,7 +7229,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_momentOfInertia",
      "kind": "lemma",
-     "line": 79,
+     "line": 78,
      "doc": "The total mass-weighted squared radius changes at twice the scalar virial.",
      "statement": "lemma hasDerivAt_momentOfInertia (t : ℝ) :\n    HasDerivAt S.momentOfInertia (2 * S.virial t) t",
      "sorry": false
@@ -7229,7 +7237,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_deriv_momentOfInertia",
      "kind": "lemma",
-     "line": 86,
+     "line": 85,
      "doc": "The derivative of the mass-weighted squared radius has derivative `4 T + 2 W`.",
      "statement": "lemma hasDerivAt_deriv_momentOfInertia (t : ℝ) :\n    HasDerivAt (deriv S.momentOfInertia)\n      (4 * S.kineticEnergy t + 2 * S.forceVirial t) t",
      "sorry": false
@@ -7237,7 +7245,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.deriv_deriv_momentOfInertia",
      "kind": "lemma",
-     "line": 96,
+     "line": 95,
      "doc": "The Lagrange-Jacobi identity for a finite Newtonian particle system.",
      "statement": "lemma deriv_deriv_momentOfInertia (t : ℝ) :\n    deriv (deriv S.momentOfInertia) t = 4 * S.kineticEnergy t + 2 * S.forceVirial t",
      "sorry": false
@@ -7321,11 +7329,11 @@
    "copyright": "2026 Qianli Ma",
    "sections": [
     {
-     "line": 50,
+     "line": 49,
      "text": "## A. Single-particle virial identities"
     },
     {
-     "line": 78,
+     "line": 77,
      "text": "## B. Total virial"
     }
    ],
@@ -7333,7 +7341,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.virial",
      "kind": "def",
-     "line": 55,
+     "line": 54,
      "doc": "The scalar virial of a particle about its frame's origin.",
      "statement": "def Particle.virial {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) : ℝ",
      "sorry": false
@@ -7341,7 +7349,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_virial",
      "kind": "lemma",
-     "line": 59,
+     "line": 58,
      "doc": "The scalar virial changes at twice the kinetic energy plus position paired with net force.",
      "statement": "lemma Particle.hasDerivAt_virial {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) :\n    HasDerivAt p.virial\n      (2 * p.kineticEnergy t + ⟪p.pos t, netForce p S.internalForces S.externalForces t⟫_ℝ) t",
      "sorry": false
@@ -7349,7 +7357,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.virial",
      "kind": "def",
-     "line": 85,
+     "line": 84,
      "doc": "The sum of the scalar virials of the particles.",
      "statement": "def virial (t : ℝ) : ℝ",
      "sorry": false
@@ -7357,7 +7365,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.forceVirial",
      "kind": "def",
-     "line": 89,
+     "line": 88,
      "doc": "The sum of particle positions paired with the net forces acting on them.",
      "statement": "def forceVirial (t : ℝ) : ℝ",
      "sorry": false
@@ -7365,7 +7373,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_virial",
      "kind": "lemma",
-     "line": 93,
+     "line": 92,
      "doc": "The total scalar virial changes at twice the kinetic energy plus the force virial.",
      "statement": "lemma hasDerivAt_virial (t : ℝ) :\n    HasDerivAt S.virial (2 * S.kineticEnergy t + S.forceVirial t) t",
      "sorry": false

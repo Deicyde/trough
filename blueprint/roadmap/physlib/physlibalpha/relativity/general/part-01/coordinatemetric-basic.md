@@ -8,7 +8,7 @@ proof: formalized
 
 # Coordinate metric fields
 
-The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Basic`, [PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean): 36 declarations, 36 with a docstring.
+The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Basic`, [PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean): 39 declarations, 39 with a docstring.
 
 > Spacetime coordinate metric fields `g_{μν}` and inverse metric fields `g^{μν}` on `SpaceTime d`,
 > together with symmetry, differentiability, and Kronecker-delta contraction identities.
@@ -40,6 +40,8 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Basic`, [PhyslibAlp
 >   their standard-basis evaluation lemmas.
 > - `CoordinateMetric.ginv_symm`, `CoordinateMetric.ginvComp_symm` : symmetry of the inverse metric
 >   on the regular domain.
+> - `CoordinateMetric.deriv_ginvComp` : the derivative `∂_μ g^{kl}` of the inverse metric components,
+>   in terms of `∂_μ g_{ρn}`.
 > - `CoordinateMetric.ginvComp_differentiableAt` : differentiability of inverse metric components at
 >   interior points of the regular domain.
 > - `CoordinateMetric.sum_g_mul_ginv`, `CoordinateMetric.sum_ginv_mul_g` : Kronecker-delta
@@ -67,7 +69,7 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Basic`, [PhyslibAlp
 > field `g^{μν}`, symmetry of `g`, and the regular coordinate patch `domain` on which `g` and `ginv`
 > contract to the Kronecker delta.
 
-**`GeneralRelativity.CoordinateMetric`**, a structure, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L100).
+**`GeneralRelativity.CoordinateMetric`**, a structure, [line 104](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L104).
 
 > A spacetime metric tensor field `g_{μν}` and its inverse `g^{μν}` on a coordinate chart
 > `SpaceTime d` that are symmetric and mutual inverses on the regular coordinate patch `domain`.
@@ -100,7 +102,7 @@ structure CoordinateMetric (d : ℕ := 3) where
 > Evaluating the covariant and inverse metric fields in the standard basis gives coordinate
 > components `g_{μν}` and `g^{μν}` and their corresponding `(Fin 1 ⊕ Fin d)`-indexed matrices.
 
-**`GeneralRelativity.CoordinateMetric.gComp`**, a def, [line 130](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L130).
+**`GeneralRelativity.CoordinateMetric.gComp`**, a def, [line 134](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L134).
 
 > Standard-basis covariant metric component `g_{μν}` at a spacetime point.
 
@@ -109,7 +111,7 @@ noncomputable def gComp {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
     (μ ν : Fin 1 ⊕ Fin d) : ℝ
 ```
 
-**`GeneralRelativity.CoordinateMetric.ginvComp`**, a def, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L135).
+**`GeneralRelativity.CoordinateMetric.ginvComp`**, a def, [line 139](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L139).
 
 > Standard-basis contravariant inverse metric component `g^{μν}` at a spacetime point.
 
@@ -118,7 +120,7 @@ noncomputable def ginvComp {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
     (μ ν : Fin 1 ⊕ Fin d) : ℝ
 ```
 
-**`GeneralRelativity.CoordinateMetric.g_basis_repr_apply`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L140).
+**`GeneralRelativity.CoordinateMetric.g_basis_repr_apply`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L144).
 
 > Standard-basis evaluation of the covariant metric matches `gComp`.
 
@@ -128,7 +130,7 @@ lemma g_basis_repr_apply {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
     (Tensor.basis _).repr (C.g x) b = C.gComp x (b 0) (b 1)
 ```
 
-**`GeneralRelativity.CoordinateMetric.ginv_basis_repr_apply`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L147).
+**`GeneralRelativity.CoordinateMetric.ginv_basis_repr_apply`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L151).
 
 > Standard-basis evaluation of the inverse metric matches `ginvComp`.
 
@@ -138,7 +140,7 @@ lemma ginv_basis_repr_apply {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
     (Tensor.basis _).repr (C.ginv x) b = C.ginvComp x (b 0) (b 1)
 ```
 
-**`GeneralRelativity.CoordinateMetric.gMatrix`**, a def, [line 154](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L154).
+**`GeneralRelativity.CoordinateMetric.gMatrix`**, a def, [line 158](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L158).
 
 > Matrix of covariant metric components `g_{μν}` at a spacetime point.
 
@@ -147,7 +149,7 @@ noncomputable def gMatrix {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :
     Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ
 ```
 
-**`GeneralRelativity.CoordinateMetric.ginvMatrix`**, a def, [line 159](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L159).
+**`GeneralRelativity.CoordinateMetric.ginvMatrix`**, a def, [line 163](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L163).
 
 > Matrix of contravariant inverse metric components `g^{μν}` at a spacetime point.
 
@@ -156,7 +158,7 @@ noncomputable def ginvMatrix {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d
     Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ
 ```
 
-**`GeneralRelativity.CoordinateMetric.gComp_symm`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L164).
+**`GeneralRelativity.CoordinateMetric.gComp_symm`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L168).
 
 > Symmetry of covariant metric components: `g_{μν} = g_{νμ}`.
 
@@ -165,7 +167,7 @@ lemma gComp_symm {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) (μ ν : F
     C.gComp x μ ν = C.gComp x ν μ
 ```
 
-**`GeneralRelativity.CoordinateMetric.contr_g_ginv_basis_repr`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L174).
+**`GeneralRelativity.CoordinateMetric.contr_g_ginv_basis_repr`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L178).
 
 > Componentwise expansion of the left contraction `g_{μρ} g^{ρν}`.
 
@@ -179,7 +181,7 @@ lemma contr_g_ginv_basis_repr {d : ℕ} (G : ℝT[d, .down, .down]) (Ginv : ℝT
         (Tensor.basis _).repr G ![b 0, ρ] * (Tensor.basis _).repr Ginv ![ρ, b 1]
 ```
 
-**`GeneralRelativity.CoordinateMetric.contr_ginv_g_basis_repr`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L189).
+**`GeneralRelativity.CoordinateMetric.contr_ginv_g_basis_repr`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L193).
 
 > Componentwise expansion of the right contraction `g^{μρ} g_{ρν}`.
 
@@ -200,7 +202,7 @@ lemma contr_ginv_g_basis_repr {d : ℕ} (G : ℝT[d, .down, .down]) (Ginv : ℝT
 > left-inverse contraction `g_{μρ} g^{ρν} = δ_μ^ν`; constant metrics and the flat Minkowski metric
 > `η` provide globally regular examples on `SpaceTime d`.
 
-**`GeneralRelativity.CoordinateMetric.ofInvLeft`**, a def, [line 217](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L217).
+**`GeneralRelativity.CoordinateMetric.ofInvLeft`**, a def, [line 221](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L221).
 
 > Construct a coordinate metric from the covariant metric, its inverse, symmetry, and the
 > left-inverse contraction `g_{μρ} g^{ρν} = δ_μ^ν` on `domain`, which also determines the
@@ -217,7 +219,7 @@ noncomputable def ofInvLeft {d : ℕ}
         unitTensor (S := realLorentzTensor d) .up) : CoordinateMetric d
 ```
 
-**`GeneralRelativity.CoordinateMetric.const`**, a def, [line 250](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L250).
+**`GeneralRelativity.CoordinateMetric.const`**, a def, [line 254](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L254).
 
 > Constant symmetric invertible metric field defined everywhere on `SpaceTime d`.
 
@@ -228,7 +230,7 @@ noncomputable def const {d : ℕ} (G : ℝT[d, .down, .down]) (Ginv : ℝT[d, .u
       unitTensor (S := realLorentzTensor d) .up) : CoordinateMetric d
 ```
 
-**`GeneralRelativity.CoordinateMetric.minkowski`**, a def, [line 259](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L259).
+**`GeneralRelativity.CoordinateMetric.minkowski`**, a def, [line 263](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L263).
 
 > The `(1 + d)`-dimensional flat Minkowski spacetime metric field built directly from
 > `realLorentzTensor.coMetric d` (`η' d`) and `realLorentzTensor.contrMetric d` (`η d`) on
@@ -238,7 +240,7 @@ noncomputable def const {d : ℕ} (G : ℝT[d, .down, .down]) (Ginv : ℝT[d, .u
 noncomputable def minkowski (d : ℕ := 3) : CoordinateMetric d
 ```
 
-**`GeneralRelativity.CoordinateMetric.minkowski_ginvComp_eq`**, a lemma, [line 279](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L279).
+**`GeneralRelativity.CoordinateMetric.minkowski_ginvComp_eq`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L283).
 
 > The inverse Minkowski metric has the same components at every chart point, `minkowski` being a
 > constant field.
@@ -248,13 +250,30 @@ lemma minkowski_ginvComp_eq {d : ℕ} (x y : SpaceTime d) (μ ν : Fin 1 ⊕ Fin
     (minkowski d).ginvComp y μ ν = (minkowski d).ginvComp x μ ν
 ```
 
+**`GeneralRelativity.CoordinateMetric.minkowski_g_eq`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L289).
+
+> The Minkowski metric field is the same at every chart point, `minkowski` being a constant
+> field.
+
+```lean
+lemma minkowski_g_eq {d : ℕ} (x y : SpaceTime d) : (minkowski d).g y = (minkowski d).g x
+```
+
+**`GeneralRelativity.CoordinateMetric.minkowski_domain`**, a lemma, [line 293](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L293).
+
+> The Minkowski metric is regular on the whole spacetime: its chart domain is everything.
+
+```lean
+lemma minkowski_domain {d : ℕ} : (minkowski d).domain = Set.univ
+```
+
 ### A.3. Inverse metric symmetry, differentiability, and contractions
 
 > On the regular domain of a coordinate metric, the inverse metric matrix equals the matrix inverse
 > of the covariant metric, the inverse metric tensor is symmetric, its components inherit
 > differentiability at interior points, and the Kronecker-delta contraction identities hold.
 
-**`GeneralRelativity.CoordinateMetric.sum_g_mul_ginv`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L295).
+**`GeneralRelativity.CoordinateMetric.sum_g_mul_ginv`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L308).
 
 > Componentwise metric-inverse contraction on the regular domain:
 > `∑ ρ, g_{μρ} g^{ρν} = δ_μ^ν`.
@@ -265,7 +284,7 @@ lemma sum_g_mul_ginv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : 
     (∑ ρ : Fin 1 ⊕ Fin d, C.gComp x μ ρ * C.ginvComp x ρ ν) = if μ = ν then 1 else 0
 ```
 
-**`GeneralRelativity.CoordinateMetric.sum_ginv_mul_g`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L306).
+**`GeneralRelativity.CoordinateMetric.sum_ginv_mul_g`**, a lemma, [line 319](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L319).
 
 > Componentwise inverse-metric contraction on the regular domain:
 > `∑ ρ, g^{μρ} g_{ρν} = δ^μ_ν`.
@@ -276,7 +295,7 @@ lemma sum_ginv_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : 
     (∑ ρ : Fin 1 ⊕ Fin d, C.ginvComp x μ ρ * C.gComp x ρ ν) = if μ = ν then 1 else 0
 ```
 
-**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_gComp`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L317).
+**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_gComp`**, a lemma, [line 330](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L330).
 
 > The inverse-metric contraction of the metric components is the spacetime dimension:
 > `∑ μ ν, g^{μν} g_{μν} = 1 + d`, the trace of the metric.
@@ -288,7 +307,7 @@ lemma sum_ginvComp_mul_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d
         C.ginvComp x μ ν * C.gComp x μ ν) = (d : ℝ) + 1
 ```
 
-**`GeneralRelativity.CoordinateMetric.gMatrix_mul_ginvMatrix`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L341).
+**`GeneralRelativity.CoordinateMetric.gMatrix_mul_ginvMatrix`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L354).
 
 > Matrix product `gMatrix * ginvMatrix = 1` on the regular domain.
 
@@ -297,7 +316,7 @@ lemma gMatrix_mul_ginvMatrix {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d
     (hx : x ∈ C.domain) : C.gMatrix x * C.ginvMatrix x = 1
 ```
 
-**`GeneralRelativity.CoordinateMetric.transpose_ginvMatrix`**, a lemma, [line 347](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L347).
+**`GeneralRelativity.CoordinateMetric.transpose_ginvMatrix`**, a lemma, [line 360](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L360).
 
 > The inverse metric matrix is symmetric on the regular domain.
 
@@ -306,7 +325,7 @@ lemma transpose_ginvMatrix {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}
     (hx : x ∈ C.domain) : Matrix.transpose (C.ginvMatrix x) = C.ginvMatrix x
 ```
 
-**`GeneralRelativity.CoordinateMetric.ginvMatrix_mul_gMatrix`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L364).
+**`GeneralRelativity.CoordinateMetric.ginvMatrix_mul_gMatrix`**, a lemma, [line 377](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L377).
 
 > Multiplying the inverse metric matrix by the metric matrix gives the identity on the regular
 > domain.
@@ -316,7 +335,7 @@ lemma ginvMatrix_mul_gMatrix {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d
     (hx : x ∈ C.domain) : C.ginvMatrix x * C.gMatrix x = 1
 ```
 
-**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_gComp_eq_mulVec`**, a lemma, [line 371](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L371).
+**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_gComp_eq_mulVec`**, a lemma, [line 384](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L384).
 
 > Lowering the index of `v` with the metric and raising it again with the inverse metric,
 > written as a product of matrices and vectors: `∑ l, g^{ρl} (∑ a, g_{la} v^a)`.
@@ -328,7 +347,7 @@ lemma sum_ginvComp_mul_gComp_eq_mulVec {d : ℕ} (C : CoordinateMetric d) (x : S
       Matrix.mulVec (C.ginvMatrix x) (Matrix.mulVec (C.gMatrix x) v) ρ
 ```
 
-**`GeneralRelativity.CoordinateMetric.contract_ginvComp_gComp`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L380).
+**`GeneralRelativity.CoordinateMetric.contract_ginvComp_gComp`**, a lemma, [line 393](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L393).
 
 > Lowering the components of `v` with the metric and raising them again with the inverse metric
 > returns `v`: `∑ l, g^{ρl} (∑ a, g_{la} v^a) = v^ρ`. This is the component form of
@@ -340,7 +359,7 @@ lemma contract_ginvComp_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime 
     (∑ l, C.ginvComp x ρ l * (∑ a, C.gComp x l a * v a)) = v ρ
 ```
 
-**`GeneralRelativity.CoordinateMetric.ginvMatrix_eq_inv`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L387).
+**`GeneralRelativity.CoordinateMetric.ginvMatrix_eq_inv`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L400).
 
 > On the regular domain, the inverse metric matrix equals the matrix inverse of `gMatrix`.
 
@@ -349,7 +368,7 @@ lemma ginvMatrix_eq_inv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx
     C.ginvMatrix x = (C.gMatrix x)⁻¹
 ```
 
-**`GeneralRelativity.CoordinateMetric.ginvComp_symm`**, a lemma, [line 393](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L393).
+**`GeneralRelativity.CoordinateMetric.ginvComp_symm`**, a lemma, [line 406](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L406).
 
 > On the regular domain of a symmetric coordinate metric, the inverse metric components are
 > symmetric: `g^{μν} = g^{νμ}`.
@@ -359,7 +378,7 @@ lemma ginvComp_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x
     (μ ν : Fin 1 ⊕ Fin d) : C.ginvComp x μ ν = C.ginvComp x ν μ
 ```
 
-**`GeneralRelativity.CoordinateMetric.ginv_symm`**, a lemma, [line 398](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L398).
+**`GeneralRelativity.CoordinateMetric.ginv_symm`**, a lemma, [line 411](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L411).
 
 > Symmetry of the inverse metric tensor on the regular domain: `g^{μν} = g^{νμ}`.
 
@@ -368,7 +387,7 @@ lemma ginv_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈
     {C.ginv x | μ ν = C.ginv x | ν μ}ᵀ
 ```
 
-**`GeneralRelativity.CoordinateMetric.ginvComp_differentiableAt`**, a lemma, [line 408](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L408).
+**`GeneralRelativity.CoordinateMetric.ginvComp_differentiableAt`**, a lemma, [line 421](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L421).
 
 > For a coordinate metric whose components are differentiable at an interior point of its regular
 > domain, the inverse metric components are also differentiable at that point.
@@ -381,6 +400,22 @@ lemma ginvComp_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : SpaceTim
     DifferentiableAt ℝ (fun y => C.ginvComp y a b) x
 ```
 
+**`GeneralRelativity.CoordinateMetric.deriv_ginvComp`**, a lemma, [line 436](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L436).
+
+> Derivative of the inverse metric components, the companion of metric compatibility:
+> differentiating the left-inverse contraction `∑ ρ, g^{kρ} g_{ρl} = δ^k_l` and raising the free
+> index gives `∂_μ g^{kl} = -∑ ρ n, g^{kρ} g^{nl} ∂_μ g_{ρn}`.
+
+```lean
+lemma deriv_ginvComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}
+    (hdom : C.domain ∈ nhds x)
+    (hgD : ∀ a b, DifferentiableAt ℝ (fun y => C.gComp y a b) x)
+    (μ k l : Fin 1 ⊕ Fin d) :
+    ∂_ μ (fun y => C.ginvComp y k l) x =
+      -∑ ρ, ∑ n, C.ginvComp x k ρ * C.ginvComp x n l *
+        ∂_ μ (fun y => C.gComp y ρ n) x
+```
+
 ### A.4. Metrics from component functions
 
 > Physical metrics are usually given by their components in a coordinate chart. The constructors below
@@ -388,7 +423,7 @@ lemma ginvComp_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : SpaceTim
 > static spherically symmetric metric is specified by `g_{μν}(x)` and `g^{μν}(x)` alone, and its
 > chart, symmetry and inverse data follow from the component identities.
 
-**`GeneralRelativity.CoordinateMetric.covTensorOfComp`**, a def, [line 431](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L431).
+**`GeneralRelativity.CoordinateMetric.covTensorOfComp`**, a def, [line 509](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L509).
 
 > The covariant `(0, 2)` tensor with the standard-basis components `f`.
 
@@ -397,7 +432,7 @@ noncomputable def covTensorOfComp {d : ℕ} (f : Fin 1 ⊕ Fin d → Fin 1 ⊕ F
     ℝT[d, .down, .down]
 ```
 
-**`GeneralRelativity.CoordinateMetric.covTensorOfComp_basis_repr`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L438).
+**`GeneralRelativity.CoordinateMetric.covTensorOfComp_basis_repr`**, a lemma, [line 516](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L516).
 
 > The standard-basis components of `covTensorOfComp f` are `f`.
 
@@ -408,7 +443,7 @@ lemma covTensorOfComp_basis_repr {d : ℕ} (f : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fi
         (covTensorOfComp f) b = f (b 0) (b 1)
 ```
 
-**`GeneralRelativity.CoordinateMetric.contraTensorOfComp`**, a def, [line 446](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L446).
+**`GeneralRelativity.CoordinateMetric.contraTensorOfComp`**, a def, [line 524](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L524).
 
 > The contravariant `(2, 0)` tensor with the standard-basis components `f`.
 
@@ -417,7 +452,7 @@ noncomputable def contraTensorOfComp {d : ℕ} (f : Fin 1 ⊕ Fin d → Fin 1 �
     ℝT[d, .up, .up]
 ```
 
-**`GeneralRelativity.CoordinateMetric.contraTensorOfComp_basis_repr`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L453).
+**`GeneralRelativity.CoordinateMetric.contraTensorOfComp_basis_repr`**, a lemma, [line 531](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L531).
 
 > The standard-basis components of `contraTensorOfComp f` are `f`.
 
@@ -428,7 +463,7 @@ lemma contraTensorOfComp_basis_repr {d : ℕ} (f : Fin 1 ⊕ Fin d → Fin 1 ⊕
         (contraTensorOfComp f) b = f (b 0) (b 1)
 ```
 
-**`GeneralRelativity.CoordinateMetric.covTensorOfComp_symm`**, a lemma, [line 462](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L462).
+**`GeneralRelativity.CoordinateMetric.covTensorOfComp_symm`**, a lemma, [line 540](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L540).
 
 > Component-symmetric data give a symmetric covariant tensor: `f_{μν} = f_{νμ}` implies
 > `{covTensorOfComp f | μ ν = covTensorOfComp f | ν μ}ᵀ`.
@@ -439,7 +474,7 @@ lemma covTensorOfComp_symm {d : ℕ} (f : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d �
     {covTensorOfComp f | μ ν = covTensorOfComp f | ν μ}ᵀ
 ```
 
-**`GeneralRelativity.CoordinateMetric.ofComponents`**, a def, [line 474](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L474).
+**`GeneralRelativity.CoordinateMetric.ofComponents`**, a def, [line 552](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L552).
 
 > A coordinate metric on a chart `domain` from its component functions: symmetry of the covariant
 > components and the Kronecker-delta contraction `∑ ρ, g_{μρ} g^{ρν} = δ_μ^ν` on `domain`, which
@@ -454,7 +489,7 @@ noncomputable def ofComponents {d : ℕ}
     CoordinateMetric d
 ```
 
-**`GeneralRelativity.CoordinateMetric.ofComponents_g`**, a lemma, [line 492](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L492).
+**`GeneralRelativity.CoordinateMetric.ofComponents_g`**, a lemma, [line 570](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L570).
 
 > The metric field of `ofComponents` has the prescribed covariant components.
 
@@ -466,7 +501,7 @@ lemma ofComponents_g {d : ℕ} {g ginv : SpaceTime d → Fin 1 ⊕ Fin d → Fin
     (ofComponents g ginv domain hg hinv).g x = covTensorOfComp (g x)
 ```
 
-**`GeneralRelativity.CoordinateMetric.ofComponents_ginv`**, a lemma, [line 500](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L500).
+**`GeneralRelativity.CoordinateMetric.ofComponents_ginv`**, a lemma, [line 578](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L578).
 
 > The inverse metric field of `ofComponents` has the prescribed contravariant components.
 
@@ -478,7 +513,7 @@ lemma ofComponents_ginv {d : ℕ} {g ginv : SpaceTime d → Fin 1 ⊕ Fin d → 
     (ofComponents g ginv domain hg hinv).ginv x = contraTensorOfComp (ginv x)
 ```
 
-**`GeneralRelativity.CoordinateMetric.ofComponents_gComp`**, a lemma, [line 508](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L508).
+**`GeneralRelativity.CoordinateMetric.ofComponents_gComp`**, a lemma, [line 586](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L586).
 
 > The covariant components of `ofComponents` are the prescribed `g_{μν}`.
 
@@ -490,7 +525,7 @@ lemma ofComponents_gComp {d : ℕ} {g ginv : SpaceTime d → Fin 1 ⊕ Fin d →
     (ofComponents g ginv domain hg hinv).gComp x μ ν = g x μ ν
 ```
 
-**`GeneralRelativity.CoordinateMetric.ofComponents_ginvComp`**, a lemma, [line 517](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L517).
+**`GeneralRelativity.CoordinateMetric.ofComponents_ginvComp`**, a lemma, [line 595](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L595).
 
 > The contravariant components of `ofComponents` are the prescribed `g^{μν}`.
 
@@ -504,14 +539,15 @@ lemma ofComponents_ginvComp {d : ℕ} {g ginv : SpaceTime d → Fin 1 ⊕ Fin d 
 
 ## Depends on
 
-- [Spacetime](../../../../physlib/spaceandtime/spacetime/basic.md)
+- [Derivatives on SpaceTime](../../../../physlib/spaceandtime/spacetime/derivatives.md)
 
 ## Proof depends on
 
 - [Unit tensors for real Lorentz tensors](../../../../physlib/relativity/tensors/part-03/realtensor-units-basic.md)
 - [Differentiability of matrix determinants, adjugates, and inverses](../../../mathematics/part-02/calculus/matrixderiv.md)
 - [Reindexing inverse helpers for tensor permutations](../../tensors/reindexing.md)
+- [Local spacetime partial derivatives](../../../spaceandtime/spacetime/derivatives.md)
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean)
+- [PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean)

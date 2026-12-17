@@ -1,8 +1,8 @@
 # LorentzGroup
 
-The folder [Physlib/Relativity/LorentzGroup/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup): 12 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/Relativity/LorentzGroup/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity/LorentzGroup): 13 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Lorentz Group* ([Physlib/Relativity/LorentzGroup/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Lorentz Group* ([Physlib/Relativity/LorentzGroup/API-map.md](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity/LorentzGroup/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -36,19 +36,20 @@ Its references:
 - [Rotations](rotations.md)
 - [Vectors from Lorentz group elements](tovector.md)
 
-Modules in [Boosts/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Boosts):
+Modules in [Boosts/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity/LorentzGroup/Boosts):
 
 - [Boosts in the Lorentz group](boosts-basic.md)
 - [Physlib.Relativity.LorentzGroup.Boosts.Apply](boosts-apply.md)
 - [Coordinate-axis boosts in `SL(2,ℂ)` and the Lorentz group](boosts-axis.md)
 - [Generalized Boosts](boosts-generalized.md)
 
-Modules in [Orthochronous/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Orthochronous):
+Modules in [Orthochronous/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity/LorentzGroup/Orthochronous):
 
 - [The Orthochronous Lorentz Group](orthochronous-basic.md)
 
-Modules in [Restricted/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Restricted):
+Modules in [Restricted/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity/LorentzGroup/Restricted):
 
 - [The Restricted Lorentz Group](restricted-basic.md)
+- [The connected components of the Lorentz group](restricted-connected.md)
 - [The construction of an element of the Lorentz group from a boost and a rotation](restricted-fromboostrotation.md)
 - [Finite-dimensional unitary representations of the restricted Lorentz group](restricted-unitaryrepresentation.md)

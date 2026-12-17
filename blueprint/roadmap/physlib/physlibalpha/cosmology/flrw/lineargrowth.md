@@ -8,7 +8,7 @@ proof: formalized
 
 # Linear growth of matter perturbations
 
-The module `PhyslibAlpha.Cosmology.FLRW.LinearGrowth`, [PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean): 19 declarations, 19 with a docstring.
+The module `PhyslibAlpha.Cosmology.FLRW.LinearGrowth`, [PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean): 19 declarations, 19 with a docstring.
 
 ## i. Overview
 
@@ -66,7 +66,7 @@ The module `PhyslibAlpha.Cosmology.FLRW.LinearGrowth`, [PhyslibAlpha/Cosmology/F
 
 ## A. The linear growth equation
 
-**`Cosmology.FLRW.LinearGrowth.GrowthEquation`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L95).
+**`Cosmology.FLRW.LinearGrowth.GrowthEquation`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L95).
 
 > The linear growth equation `δ̈ + 2 H δ̇ = 4 π G ρ δ` at time `t` for the density contrast `δ`
 > of pressureless matter with mean density `ρ`, in an FLRW universe with scale factor `a`. Like
@@ -78,7 +78,7 @@ def GrowthEquation (a δ ρ : Time → ℝ) (G : ℝ) (t : Time) : Prop
 
 ## B. Growth in the Einstein-de Sitter universe
 
-**`Cosmology.FLRW.LinearGrowth.growthEquation_einsteinDeSitter_powerLaw_iff`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L109).
+**`Cosmology.FLRW.LinearGrowth.growthEquation_einsteinDeSitter_powerLaw_iff`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L109).
 
 > In a matter-dominated (Einstein-de Sitter) universe, a density contrast growing as a power of
 > cosmic time, `δ = (t / t₀)^n`, solves the growth equation at `t > 0` only for the exponents of
@@ -93,7 +93,7 @@ lemma growthEquation_einsteinDeSitter_powerLaw_iff {t₀ : Time} {G n : ℝ} (ht
       (fun s => 1 / (6 * π * G * s.val ^ 2)) G t ↔ n = 2 / 3 ∨ n = -1
 ```
 
-**`Cosmology.FLRW.LinearGrowth.growthEquation_einsteinDeSitter_growingMode`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L129).
+**`Cosmology.FLRW.LinearGrowth.growthEquation_einsteinDeSitter_growingMode`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L129).
 
 > The growing mode: in the Einstein-de Sitter universe the density contrast `δ ∝ a` solves the
 > growth equation, so perturbations grow in step with the scale factor.
@@ -105,7 +105,7 @@ lemma growthEquation_einsteinDeSitter_growingMode {t₀ : Time} {G : ℝ} (ht₀
       (fun s => 1 / (6 * π * G * s.val ^ 2)) G t
 ```
 
-**`Cosmology.FLRW.LinearGrowth.growthEquation_einsteinDeSitter_decayingMode`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L137).
+**`Cosmology.FLRW.LinearGrowth.growthEquation_einsteinDeSitter_decayingMode`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L137).
 
 > The decaying mode: in the Einstein-de Sitter universe the density contrast `δ ∝ t⁻¹` solves
 > the growth equation.
@@ -131,7 +131,7 @@ lemma growthEquation_einsteinDeSitter_decayingMode {t₀ : Time} {G : ℝ} (ht�
 > The Mészáros equation follows from `GrowthEquation` by changing variable from `t` to `y`, using
 > `ẏ = H y`, `ÿ = (ä / a) y` and the two Friedmann equations for matter and radiation.
 
-**`Cosmology.FLRW.LinearGrowth.MeszarosEquation`**, a def, [line 163](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L163).
+**`Cosmology.FLRW.LinearGrowth.MeszarosEquation`**, a def, [line 163](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L163).
 
 > The Mészáros equation `δ'' + (2 + 3y) / (2y (1 + y)) δ' - 3 / (2y (1 + y)) δ = 0` at
 > `y = a / a_eq` for the matter density contrast `δ` as a function of `y`.
@@ -140,7 +140,7 @@ lemma growthEquation_einsteinDeSitter_decayingMode {t₀ : Time} {G : ℝ} (ht�
 def MeszarosEquation (δ : ℝ → ℝ) (y : ℝ) : Prop
 ```
 
-**`Cosmology.FLRW.LinearGrowth.meszarosEquation_growingMode`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L168).
+**`Cosmology.FLRW.LinearGrowth.meszarosEquation_growingMode`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L168).
 
 > The growing mode `δ = 1 + 3y/2` solves the Mészáros equation for `y > 0`.
 
@@ -149,7 +149,7 @@ lemma meszarosEquation_growingMode {y : ℝ} (hy : 0 < y) :
     MeszarosEquation (fun y => 1 + 3 * y / 2) y
 ```
 
-**`Cosmology.FLRW.LinearGrowth.deriv_comp_scaleFactor_div`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L181).
+**`Cosmology.FLRW.LinearGrowth.deriv_comp_scaleFactor_div`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L181).
 
 > The chain rule for a function `D` of `y = a / a_eq`: the time derivative of `D(a(t) / a_eq)`
 > is `D'(y) ȧ / a_eq`.
@@ -160,7 +160,7 @@ lemma deriv_comp_scaleFactor_div {U : FLRW} {D : ℝ → ℝ} {aeq : ℝ} (haeq 
     ∂ₜ (fun s => D (U.a s / aeq)) t = deriv D (U.a t / aeq) * (∂ₜ U.a t / aeq)
 ```
 
-**`Cosmology.FLRW.LinearGrowth.deriv_deriv_comp_scaleFactor_div`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L190).
+**`Cosmology.FLRW.LinearGrowth.deriv_deriv_comp_scaleFactor_div`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L190).
 
 > The chain rule for a function `D` of `y = a / a_eq`: the second time derivative of
 > `D(a(t) / a_eq)` is `D''(y) (ȧ / a_eq)² + D'(y) ä / a_eq`.
@@ -173,7 +173,7 @@ lemma deriv_deriv_comp_scaleFactor_div {U : FLRW} {D : ℝ → ℝ} {aeq : ℝ} 
       (∂ₜ U.a t / aeq) ^ 2 + deriv D (U.a t / aeq) * (∂ₜ (∂ₜ U.a) t / aeq)
 ```
 
-**`Cosmology.FLRW.LinearGrowth.growthEquation_iff_meszarosEquation`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L213).
+**`Cosmology.FLRW.LinearGrowth.growthEquation_iff_meszarosEquation`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L213).
 
 > In a flat FLRW universe of matter and radiation, with no cosmological constant, the growth
 > equation for the density contrast `δ(t) = D(a(t) / a_eq)` is equivalent to the Mészáros
@@ -202,7 +202,7 @@ lemma growthEquation_iff_meszarosEquation {U : FLRW} {F : CosmicFluid} {G aeq ρ
 > `k ≤ 0`, `H` decreases, and during matter domination it is the decaying mode `H ∝ t⁻¹` of the
 > Einstein-de Sitter universe. A second solution follows by reduction of order (section E).
 
-**`Cosmology.FLRW.LinearGrowth.deriv_hubbleConstant_of_friedmannSolution`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L271).
+**`Cosmology.FLRW.LinearGrowth.deriv_hubbleConstant_of_friedmannSolution`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L271).
 
 > For an FLRW model that solves the Friedmann equations,
 > `Ḣ = -4 π G (ρ + p / c²) + k c² / a²` on the interval of the model, with `k` the curvature
@@ -215,7 +215,7 @@ lemma deriv_hubbleConstant_of_friedmannSolution {U : FLRW} {F : CosmicFluid} {Λ
       U.geometry.curvature * (c : ℝ) ^ 2 / U.a t ^ 2
 ```
 
-**`Cosmology.FLRW.LinearGrowth.deriv_hubbleConstant_div_sq_lambdaCDM`**, a lemma, [line 292](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L292).
+**`Cosmology.FLRW.LinearGrowth.deriv_hubbleConstant_div_sq_lambdaCDM`**, a lemma, [line 292](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L292).
 
 > In a spatially flat FLRW model filled with dust and a cosmological constant that solves the
 > Friedmann equations, the Hubble parameter obeys `Ḣ / H² = -(3/2) Ω_m`, where `Ω_m` is the
@@ -230,7 +230,7 @@ lemma deriv_hubbleConstant_div_sq_lambdaCDM {U : FLRW} {F : CosmicFluid} {Λ G :
     ∂ₜ (hubbleConstant U.a) t / hubbleConstant U.a t ^ 2 = -(3 / 2 * U.densityParameter F G t)
 ```
 
-**`Cosmology.FLRW.LinearGrowth.growthEquation_hubbleConstant`**, a lemma, [line 304](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L304).
+**`Cosmology.FLRW.LinearGrowth.growthEquation_hubbleConstant`**, a lemma, [line 304](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L304).
 
 > In an FLRW model filled with dust that solves the Friedmann equations with a cosmological
 > constant, the Hubble parameter `H` solves the linear growth equation for the density contrast.
@@ -252,7 +252,7 @@ lemma growthEquation_hubbleConstant {U : FLRW} {F : CosmicFluid} {Λ G : ℝ} {c
 > adding a multiple of `H`. Taking `u = ∫ dt / (a H)²` from the Big Bang gives Heath's closed form
 > for the growing mode in these universes; here only the fact that `H u` is a solution is proved.
 
-**`Cosmology.FLRW.LinearGrowth.growthEquation_reductionOfOrder`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L354).
+**`Cosmology.FLRW.LinearGrowth.growthEquation_reductionOfOrder`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L354).
 
 > Reduction of order: one solution `δ` of the linear growth equation gives a second one `δ u`,
 > where the function of time `u` has `u̇ = 1 / (a² δ²)`. This holds on an open set `S` of times
@@ -266,7 +266,7 @@ lemma growthEquation_reductionOfOrder {a δ ρ u : Time → ℝ} {G : ℝ} {S : 
     (h : GrowthEquation a δ ρ G t) : GrowthEquation a (fun s => δ s * u s) ρ G t
 ```
 
-**`Cosmology.FLRW.LinearGrowth.growthEquation_hubbleConstant_mul`**, a lemma, [line 407](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L407).
+**`Cosmology.FLRW.LinearGrowth.growthEquation_hubbleConstant_mul`**, a lemma, [line 407](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L407).
 
 > The second mode from the Hubble parameter: with dust and a cosmological constant, if the
 > function of time `u` has `u̇ = 1 / (a H)²`, then `H u` solves the linear growth equation, on an
@@ -288,7 +288,7 @@ lemma growthEquation_hubbleConstant_mul {U : FLRW} {F : CosmicFluid} {Λ G : ℝ
 > expansion; it is the quantity that redshift-space distortion surveys measure. The growth
 > equation, second order in `δ`, becomes a first-order equation for `f`.
 
-**`Cosmology.FLRW.LinearGrowth.growthRate`**, a def, [line 441](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L441).
+**`Cosmology.FLRW.LinearGrowth.growthRate`**, a def, [line 441](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L441).
 
 > The growth rate `f = d ln δ / d ln a = δ̇ / (H δ)` of the density contrast `δ`: the rate at
 > which perturbations grow per e-fold of expansion of the scale factor `a`.
@@ -297,7 +297,7 @@ lemma growthEquation_hubbleConstant_mul {U : FLRW} {F : CosmicFluid} {Λ G : ℝ
 noncomputable def growthRate (a δ : Time → ℝ) (t : Time) : ℝ
 ```
 
-**`Cosmology.FLRW.LinearGrowth.growthRate_self`**, a lemma, [line 446](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L446).
+**`Cosmology.FLRW.LinearGrowth.growthRate_self`**, a lemma, [line 446](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L446).
 
 > A density contrast growing in step with the scale factor, `δ ∝ a`, has growth rate `f = 1`.
 > This is the growing mode of the Einstein-de Sitter universe.
@@ -307,7 +307,7 @@ lemma growthRate_self {a : Time → ℝ} {t : Time} (ha : a t ≠ 0) (ha_diff : 
     growthRate a a t = 1
 ```
 
-**`Cosmology.FLRW.LinearGrowth.growthRate_equation`**, a lemma, [line 456](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L456).
+**`Cosmology.FLRW.LinearGrowth.growthRate_equation`**, a lemma, [line 456](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L456).
 
 > The growth-rate equation: if the density contrast `δ` solves the linear growth equation,
 > its growth rate `f` obeys `ḟ / H + f² + (2 + Ḣ / H²) f = 4 π G ρ / H²`. Here `ḟ / H` is
@@ -325,7 +325,7 @@ lemma growthRate_equation {a δ ρ : Time → ℝ} {G : ℝ} {t : Time}
       4 * π * G * ρ t / hubbleConstant a t ^ 2
 ```
 
-**`Cosmology.FLRW.LinearGrowth.growthRate_equation_densityParameter`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L479).
+**`Cosmology.FLRW.LinearGrowth.growthRate_equation_densityParameter`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L479).
 
 > The growth-rate equation in terms of the matter density parameter: if the density contrast
 > `δ` of the matter `F` solves the linear growth equation, its growth rate obeys
@@ -342,7 +342,7 @@ lemma growthRate_equation_densityParameter {U : FLRW} {F : CosmicFluid} {δ : Ti
       3 / 2 * U.densityParameter F G t
 ```
 
-**`Cosmology.FLRW.LinearGrowth.growthRate_equation_lambdaCDM`**, a lemma, [line 494](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L494).
+**`Cosmology.FLRW.LinearGrowth.growthRate_equation_lambdaCDM`**, a lemma, [line 494](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L494).
 
 > The growth-rate equation of the ΛCDM model: in a spatially flat FLRW model filled with dust
 > and a cosmological constant, the growth rate `f` of a solution of the linear growth equation
@@ -371,4 +371,4 @@ lemma growthRate_equation_lambdaCDM {U : FLRW} {F : CosmicFluid} {Λ G : ℝ} {c
 
 ## Sources
 
-- [PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean)
+- [PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean)

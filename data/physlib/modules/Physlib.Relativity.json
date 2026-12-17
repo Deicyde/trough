@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/Relativity/Bispinors/Basic.lean",
@@ -4248,31 +4248,31 @@
    "copyright": "2024 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 76,
+     "line": 75,
      "text": "## A. Generator definitions"
     },
     {
-     "line": 130,
+     "line": 129,
      "text": "## B. Algebraic properties"
     },
     {
-     "line": 174,
+     "line": 173,
      "text": "## C. Rapidity derivatives"
     },
     {
-     "line": 196,
+     "line": 195,
      "text": "## D. Basis and dimension of the Lorentz algebra"
     },
     {
-     "line": 198,
+     "line": 197,
      "text": "### D.1. Bundled generators and trace orthogonality"
     },
     {
-     "line": 258,
+     "line": 257,
      "text": "### D.2. Linear independence, spanning, and the formal basis"
     },
     {
-     "line": 360,
+     "line": 359,
      "text": "## E. Lie bracket commutation relations"
     }
    ],
@@ -4280,7 +4280,7 @@
     {
      "name": "lorentzAlgebra.boostGenerator",
      "kind": "def",
-     "line": 93,
+     "line": 92,
      "doc": "The boost generator K_i in the Lorentz algebra so(1,3).\n\nThis matrix generates infinitesimal Lorentz boosts in the i-th spatial direction.\nThe matrix has non-zero entries only at positions (0, i+1) and (i+1, 0) with value 1,\nwhere we use the index convention 0 = time, 1,2,3 = space.\n\n## Properties\n- Symmetric: K_iᵀ = K_i\n- Traceless: tr(K_i) = 0\n- Satisfies Lorentz algebra condition: K_iᵀ η = -η K_i\n\n## Physical Meaning\nThe native boost curve `LorentzGroup.boost i (Real.tanh r)` has tangent `-K_i` at\nrapidity zero, as proved by `hasDerivAt_boost_tanh_zero`.",
      "statement": "def boostGenerator (i : Fin 3) : Matrix (Fin 1 ⊕ Fin 3) (Fin 1 ⊕ Fin 3) ℝ",
      "sorry": false
@@ -4288,7 +4288,7 @@
     {
      "name": "lorentzAlgebra.rotationGenerator",
      "kind": "def",
-     "line": 117,
+     "line": 116,
      "doc": "The rotation generator J_i in the Lorentz algebra so(1,3).\n\nThis matrix generates infinitesimal rotations about the i-th axis following the right-hand rule.\nThe matrix acts only on spatial indices in the antisymmetric pattern characteristic of\nangular momentum generators.\n\n## Properties\n- Antisymmetric: J_iᵀ = -J_i\n- Traceless: tr(J_i) = 0\n- Satisfies Lorentz algebra condition: J_iᵀ η = -η J_i\n\n## Structure\n- J_0 (rotation about x-axis) : Acts on (y,z) components\n- J_1 (rotation about y-axis) : Acts on (z,x) components\n- J_2 (rotation about z-axis) : Acts on (x,y) components\n\n## Physical Meaning\nExponentiating θ·J_i produces a finite rotation by angle θ about axis i.",
      "statement": "def rotationGenerator (i : Fin 3) : Matrix (Fin 1 ⊕ Fin 3) (Fin 1 ⊕ Fin 3) ℝ",
      "sorry": false
@@ -4296,7 +4296,7 @@
     {
      "name": "lorentzAlgebra.boostGenerator_mem",
      "kind": "lemma",
-     "line": 133,
+     "line": 132,
      "doc": "The boost generator K_i is in the Lorentz algebra.",
      "statement": "lemma boostGenerator_mem (i : Fin 3) : boostGenerator i ∈ lorentzAlgebra",
      "sorry": false
@@ -4304,7 +4304,7 @@
     {
      "name": "lorentzAlgebra.rotationGenerator_mem",
      "kind": "lemma",
-     "line": 140,
+     "line": 139,
      "doc": "The rotation generator J_i is in the Lorentz algebra.",
      "statement": "lemma rotationGenerator_mem (i : Fin 3) : rotationGenerator i ∈ lorentzAlgebra",
      "sorry": false
@@ -4312,7 +4312,7 @@
     {
      "name": "lorentzAlgebra.boostGenerator_transpose",
      "kind": "lemma",
-     "line": 148,
+     "line": 147,
      "doc": "The boost generators are symmetric.",
      "statement": "lemma boostGenerator_transpose (i : Fin 3) :\n    (boostGenerator i)ᵀ = boostGenerator i",
      "sorry": false
@@ -4320,7 +4320,7 @@
     {
      "name": "lorentzAlgebra.boostGenerator_trace",
      "kind": "lemma",
-     "line": 155,
+     "line": 154,
      "doc": "The boost generators are traceless.",
      "statement": "lemma boostGenerator_trace (i : Fin 3) :\n    Matrix.trace (boostGenerator i) = 0",
      "sorry": false
@@ -4328,7 +4328,7 @@
     {
      "name": "lorentzAlgebra.rotationGenerator_transpose",
      "kind": "lemma",
-     "line": 161,
+     "line": 160,
      "doc": "The rotation generators are antisymmetric.",
      "statement": "lemma rotationGenerator_transpose (i : Fin 3) :\n    (rotationGenerator i)ᵀ = -rotationGenerator i",
      "sorry": false
@@ -4336,7 +4336,7 @@
     {
      "name": "lorentzAlgebra.rotationGenerator_trace",
      "kind": "lemma",
-     "line": 168,
+     "line": 167,
      "doc": "The rotation generators are traceless.",
      "statement": "lemma rotationGenerator_trace (i : Fin 3) :\n    Matrix.trace (rotationGenerator i) = 0",
      "sorry": false
@@ -4344,7 +4344,7 @@
     {
      "name": "lorentzAlgebra.hasDerivAt_boost_tanh_zero",
      "kind": "lemma",
-     "line": 178,
+     "line": 177,
      "doc": "The tangent at zero of the finite boost curve parametrized by rapidity\nis the negative of the named boost generator.",
      "statement": "lemma hasDerivAt_boost_tanh_zero (i : Fin 3) :\n    HasDerivAt (fun r : ℝ => (LorentzGroup.boost i (Real.tanh r) (Real.abs_tanh_lt_one r)).1)\n      (-boostGenerator i) 0",
      "sorry": false
@@ -4352,7 +4352,7 @@
     {
      "name": "lorentzAlgebra.boost",
      "kind": "def",
-     "line": 201,
+     "line": 200,
      "doc": "The boost generator `Kᵢ` bundled as an element of `lorentzAlgebra`.",
      "statement": "def boost (i : Fin 3) : lorentzAlgebra",
      "sorry": false
@@ -4360,7 +4360,7 @@
     {
      "name": "lorentzAlgebra.boost_val",
      "kind": "lemma",
-     "line": 206,
+     "line": 205,
      "doc": "The underlying matrix of `boost i` is `boostGenerator i`.",
      "statement": "lemma boost_val (i : Fin 3) : (boost i).1 = boostGenerator i",
      "sorry": false
@@ -4368,7 +4368,7 @@
     {
      "name": "lorentzAlgebra.rotation",
      "kind": "def",
-     "line": 209,
+     "line": 208,
      "doc": "The rotation generator `Jᵢ` bundled as an element of `lorentzAlgebra`.",
      "statement": "def rotation (i : Fin 3) : lorentzAlgebra",
      "sorry": false
@@ -4376,7 +4376,7 @@
     {
      "name": "lorentzAlgebra.rotation_val",
      "kind": "lemma",
-     "line": 214,
+     "line": 213,
      "doc": "The underlying matrix of `rotation i` is `rotationGenerator i`.",
      "statement": "lemma rotation_val (i : Fin 3) : (rotation i).1 = rotationGenerator i",
      "sorry": false
@@ -4384,7 +4384,7 @@
     {
      "name": "lorentzAlgebra.generator",
      "kind": "def",
-     "line": 219,
+     "line": 218,
      "doc": "The six standard generators of `lorentzAlgebra`, indexed by `Fin 2 × Fin 3`:\n`(0, i)` indexes the boost generator `boost i` and `(1, i)` indexes the rotation\ngenerator `rotation i`.",
      "statement": "def generator (p : Fin 2 × Fin 3) : lorentzAlgebra",
      "sorry": false
@@ -4392,7 +4392,7 @@
     {
      "name": "lorentzAlgebra.generator_boost",
      "kind": "lemma",
-     "line": 226,
+     "line": 225,
      "doc": "The `(0, i)` generator is `boost i`.",
      "statement": "lemma generator_boost (i : Fin 3) : generator (0, i) = boost i",
      "sorry": false
@@ -4400,7 +4400,7 @@
     {
      "name": "lorentzAlgebra.generator_rotation",
      "kind": "lemma",
-     "line": 230,
+     "line": 229,
      "doc": "The `(1, i)` generator is `rotation i`.",
      "statement": "lemma generator_rotation (i : Fin 3) : generator (1, i) = rotation i",
      "sorry": false
@@ -4408,7 +4408,7 @@
     {
      "name": "lorentzAlgebra.trace_boostGenerator_mul_boostGenerator",
      "kind": "lemma",
-     "line": 233,
+     "line": 232,
      "doc": "Trace orthogonality of boost generators: `Tr(Kᵢ Kⱼ) = 2 δᵢⱼ`.",
      "statement": "lemma trace_boostGenerator_mul_boostGenerator (i j : Fin 3) :\n    Matrix.trace (boostGenerator i * boostGenerator j) = if i = j then 2 else 0",
      "sorry": false
@@ -4416,7 +4416,7 @@
     {
      "name": "lorentzAlgebra.trace_rotationGenerator_mul_rotationGenerator",
      "kind": "lemma",
-     "line": 240,
+     "line": 239,
      "doc": "Trace orthogonality of rotation generators: `Tr(Jᵢ Jⱼ) = -2 δᵢⱼ`.",
      "statement": "lemma trace_rotationGenerator_mul_rotationGenerator (i j : Fin 3) :\n    Matrix.trace (rotationGenerator i * rotationGenerator j) = if i = j then -2 else 0",
      "sorry": false
@@ -4424,7 +4424,7 @@
     {
      "name": "lorentzAlgebra.trace_boostGenerator_mul_rotationGenerator",
      "kind": "lemma",
-     "line": 247,
+     "line": 246,
      "doc": "Boost and rotation generators are orthogonal under the matrix trace: `Tr(Kᵢ Jⱼ) = 0`.",
      "statement": "lemma trace_boostGenerator_mul_rotationGenerator (i j : Fin 3) :\n    Matrix.trace (boostGenerator i * rotationGenerator j) = 0",
      "sorry": false
@@ -4432,7 +4432,7 @@
     {
      "name": "lorentzAlgebra.trace_rotationGenerator_mul_boostGenerator",
      "kind": "lemma",
-     "line": 254,
+     "line": 253,
      "doc": "Rotation and boost generators are orthogonal under the matrix trace: `Tr(Jᵢ Kⱼ) = 0`.",
      "statement": "lemma trace_rotationGenerator_mul_boostGenerator (i j : Fin 3) :\n    Matrix.trace (rotationGenerator i * boostGenerator j) = 0",
      "sorry": false
@@ -4440,7 +4440,7 @@
     {
      "name": "lorentzAlgebra.eq_sum_generators",
      "kind": "lemma",
-     "line": 263,
+     "line": 262,
      "doc": "Every element of `lorentzAlgebra` expands explicitly in the six boost and rotation\ngenerators, with boost coefficients `A_{0, i}` and rotation coefficients `A_{i+2, i+1}`\n(spatial indices modulo `3`).",
      "statement": "lemma eq_sum_generators (A : lorentzAlgebra) :\n    A = ∑ i : Fin 3, A.1 (Sum.inl 0) (Sum.inr i) • boost i +\n      ∑ i : Fin 3, A.1 (Sum.inr (i + 2)) (Sum.inr (i + 1)) • rotation i",
      "sorry": false
@@ -4448,7 +4448,7 @@
     {
      "name": "lorentzAlgebra.linearIndependent_generator",
      "kind": "lemma",
-     "line": 280,
+     "line": 279,
      "doc": "The six standard generators of `lorentzAlgebra` are linearly independent over `ℝ`.",
      "statement": "lemma linearIndependent_generator : LinearIndependent ℝ generator",
      "sorry": false
@@ -4456,7 +4456,7 @@
     {
      "name": "lorentzAlgebra.span_generator_eq_top",
      "kind": "lemma",
-     "line": 305,
+     "line": 304,
      "doc": "The six standard generators span `lorentzAlgebra`.",
      "statement": "lemma span_generator_eq_top : Submodule.span ℝ (Set.range generator) = ⊤",
      "sorry": false
@@ -4464,7 +4464,7 @@
     {
      "name": "lorentzAlgebra.basis",
      "kind": "def",
-     "line": 316,
+     "line": 315,
      "doc": "The formal basis of `lorentzAlgebra` over `ℝ` formed by the three boost generators\n`boost i` (at index `(0, i)`) and three rotation generators `rotation i` (at index `(1, i)`).",
      "statement": "noncomputable def basis : Module.Basis (Fin 2 × Fin 3) ℝ lorentzAlgebra",
      "sorry": false
@@ -4472,7 +4472,7 @@
     {
      "name": "lorentzAlgebra.basis_apply",
      "kind": "lemma",
-     "line": 321,
+     "line": 320,
      "doc": "Evaluating `basis` at `p` returns `generator p`.",
      "statement": "lemma basis_apply (p : Fin 2 × Fin 3) : basis p = generator p",
      "sorry": false
@@ -4480,7 +4480,7 @@
     {
      "name": "lorentzAlgebra.basis_boost",
      "kind": "lemma",
-     "line": 325,
+     "line": 324,
      "doc": "The `(0, i)` basis vector is the boost generator `boost i`.",
      "statement": "lemma basis_boost (i : Fin 3) : basis (0, i) = boost i",
      "sorry": false
@@ -4488,7 +4488,7 @@
     {
      "name": "lorentzAlgebra.basis_rotation",
      "kind": "lemma",
-     "line": 329,
+     "line": 328,
      "doc": "The `(1, i)` basis vector is the rotation generator `rotation i`.",
      "statement": "lemma basis_rotation (i : Fin 3) : basis (1, i) = rotation i",
      "sorry": false
@@ -4496,7 +4496,7 @@
     {
      "name": "lorentzAlgebra.basis_repr_boost",
      "kind": "lemma",
-     "line": 333,
+     "line": 332,
      "doc": "The boost coordinate of `A : lorentzAlgebra` in `basis` is the matrix entry `A_{0, i}`.",
      "statement": "lemma basis_repr_boost (A : lorentzAlgebra) (i : Fin 3) :\n    basis.repr A (0, i) = A.1 (Sum.inl 0) (Sum.inr i)",
      "sorry": false
@@ -4504,7 +4504,7 @@
     {
      "name": "lorentzAlgebra.basis_repr_rotation",
      "kind": "lemma",
-     "line": 345,
+     "line": 344,
      "doc": "The rotation coordinate of `A : lorentzAlgebra` in `basis` is the matrix entry\n`A_{i+2, i+1}` (spatial indices modulo `3`).",
      "statement": "lemma basis_repr_rotation (A : lorentzAlgebra) (i : Fin 3) :\n    basis.repr A (1, i) = A.1 (Sum.inr (i + 2)) (Sum.inr (i + 1))",
      "sorry": false
@@ -4512,7 +4512,7 @@
     {
      "name": "lorentzAlgebra.finrank_eq",
      "kind": "lemma",
-     "line": 356,
+     "line": 355,
      "doc": "The Lorentz algebra `so(1,3)` has real dimension `6`.",
      "statement": "lemma finrank_eq : Module.finrank ℝ lorentzAlgebra = 6",
      "sorry": false
@@ -4520,7 +4520,7 @@
     {
      "name": "lorentzAlgebra.lie_rotation_rotation",
      "kind": "lemma",
-     "line": 364,
+     "line": 363,
      "doc": "The rotation generators satisfy the `so(3)` commutation relations\n`[Jᵢ, Jᵢ₊₁] = Jᵢ₊₂` (indices modulo `3`).",
      "statement": "lemma lie_rotation_rotation (i : Fin 3) :\n    ⁅rotation i, rotation (i + 1)⁆ = rotation (i + 2)",
      "sorry": false
@@ -4528,7 +4528,7 @@
     {
      "name": "lorentzAlgebra.lie_rotation_boost_self",
      "kind": "lemma",
-     "line": 373,
+     "line": 372,
      "doc": "A rotation generator commutes with the boost generator along the same axis:\n`[Jᵢ, Kᵢ] = 0`.",
      "statement": "lemma lie_rotation_boost_self (i : Fin 3) :\n    ⁅rotation i, boost i⁆ = 0",
      "sorry": false
@@ -4536,7 +4536,7 @@
     {
      "name": "lorentzAlgebra.lie_rotation_boost_succ",
      "kind": "lemma",
-     "line": 383,
+     "line": 382,
      "doc": "Boost generators transform as a spatial vector under rotations:\n`[Jᵢ, Kᵢ₊₁] = Kᵢ₊₂` (indices modulo `3`).",
      "statement": "lemma lie_rotation_boost_succ (i : Fin 3) :\n    ⁅rotation i, boost (i + 1)⁆ = boost (i + 2)",
      "sorry": false
@@ -4544,7 +4544,7 @@
     {
      "name": "lorentzAlgebra.lie_rotation_boost_add_two",
      "kind": "lemma",
-     "line": 393,
+     "line": 392,
      "doc": "Boost generators transform as a spatial vector under rotations:\n`[Jᵢ, Kᵢ₊₂] = -Kᵢ₊₁` (indices modulo `3`).",
      "statement": "lemma lie_rotation_boost_add_two (i : Fin 3) :\n    ⁅rotation i, boost (i + 2)⁆ = -boost (i + 1)",
      "sorry": false
@@ -4552,7 +4552,7 @@
     {
      "name": "lorentzAlgebra.lie_boost_boost",
      "kind": "lemma",
-     "line": 403,
+     "line": 402,
      "doc": "The commutator of two distinct boost generators is a negative rotation generator:\n`[Kᵢ, Kᵢ₊₁] = -Jᵢ₊₂` (indices modulo `3`).",
      "statement": "lemma lie_boost_boost (i : Fin 3) :\n    ⁅boost i, boost (i + 1)⁆ = -rotation (i + 2)",
      "sorry": false
@@ -6277,7 +6277,7 @@
     {
      "name": "LorentzGroup.restricted",
      "kind": "def",
-     "line": 26,
+     "line": 25,
      "doc": "The restricted Lorentz group comprises the proper and orthochronous elements of the\nLorentz group.",
      "statement": "def restricted (d : ℕ) : Subgroup (LorentzGroup d)",
      "sorry": false
@@ -6285,7 +6285,7 @@
     {
      "name": "LorentzGroup.isOrthochronous_of_restricted",
      "kind": "lemma",
-     "line": 47,
+     "line": 46,
      "doc": "",
      "statement": "lemma isOrthochronous_of_restricted {d : ℕ} (Λ : restricted d) :\n    IsOrthochronous Λ.1",
      "sorry": false
@@ -6293,7 +6293,7 @@
     {
      "name": "LorentzGroup.restricted_normal_subgroup",
      "kind": "lemma",
-     "line": 51,
+     "line": 50,
      "doc": "The restricted Lorentz group is a normal subgroup of the Lorentz group.",
      "statement": "lemma restricted_normal_subgroup {d : ℕ} : (restricted d).Normal",
      "sorry": false
@@ -6301,7 +6301,7 @@
     {
      "name": "LorentzGroup.restricted_eq_identity_component_of_isConnected",
      "kind": "lemma",
-     "line": 68,
+     "line": 63,
      "doc": "Given the hypothesis that the restricted Lorentz group is connected,\nthe proof that the restricted lorentz group is equal to the connected component of the\nidentity.",
      "statement": "lemma restricted_eq_identity_component_of_isConnected {d : ℕ}\n    (h1 : IsConnected (restricted d : Set (LorentzGroup d))) :\n    (restricted d) = connectedComponent (1 : LorentzGroup d)",
      "sorry": false
@@ -6309,7 +6309,69 @@
    ],
    "private": 0,
    "aliases": 0,
-   "informal": 1
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Relativity/LorentzGroup/Restricted/Connected.lean",
+   "module": "Physlib.Relativity.LorentzGroup.Restricted.Connected",
+   "title": "The connected components of the Lorentz group",
+   "doc": "The restricted Lorentz group is connected, and is the identity component of the Lorentz group.\n\n## i. Overview\n\nThe restricted Lorentz group `SO⁺(1, d)` consists of the Lorentz transformations which are\nproper and orthochronous. In this file we prove that it is path connected, and deduce that it\nis the connected component of the identity in the Lorentz group `O(1, d)`.\n\nThe proof uses the homeomorphism `toBoostRotation` between the restricted Lorentz group and the\nproduct of the Lorentz velocities with the rotation group `SO(d)`. Physically, every restricted\nLorentz transformation is a rotation followed by a boost. The Lorentz velocities form one sheet\nof a hyperboloid, which is path connected, and `SO(d)` is path connected, so their product is.\n\nAs a consequence, two Lorentz transformations lie in the same connected component if and only\nif they agree on whether they are proper and on whether they are orthochronous. In particular,\na time reversal is never in the connected component of the identity, and the parity\ntransformation is in it exactly when the number of spatial dimensions `d` is even.\n\n## ii. Key results\n\n- `LorentzGroup.restricted_isConnected` states that the restricted Lorentz group is connected.\n- `LorentzGroup.restricted_eq_identity_component` states that the restricted Lorentz group is\n  the connected component of the identity in the Lorentz group.\n- `LorentzGroup.mem_connectedComponent_iff` characterizes the connected components of the\n  Lorentz group in terms of the properties of being proper and orthochronous.\n\n## iii. Table of contents\n\n- A. The restricted Lorentz group is connected\n- B. The connected components of the Lorentz group\n\n## iv. References\n\n* Weinberg, The Quantum Theory of Fields, Vol 1, Section 2.3. [ref: weinberg_qft1]",
+   "copyright": "2026 Robert Sneiderman",
+   "sections": [
+    {
+     "line": 54,
+     "text": "## A. The restricted Lorentz group is connected"
+    },
+    {
+     "line": 82,
+     "text": "## B. The connected components of the Lorentz group"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "LorentzGroup.restricted_pathConnectedSpace",
+     "kind": "instance",
+     "line": 61,
+     "doc": "The restricted Lorentz group is a path connected space.",
+     "statement": "instance restricted_pathConnectedSpace {d : ℕ} : PathConnectedSpace (restricted d)",
+     "sorry": false
+    },
+    {
+     "name": "LorentzGroup.restricted_isPathConnected",
+     "kind": "lemma",
+     "line": 67,
+     "doc": "The restricted Lorentz group is path connected, as a subset of the Lorentz group.",
+     "statement": "lemma restricted_isPathConnected {d : ℕ} :\n    IsPathConnected (restricted d : Set (LorentzGroup d))",
+     "sorry": false
+    },
+    {
+     "name": "LorentzGroup.restricted_isConnected",
+     "kind": "lemma",
+     "line": 72,
+     "doc": "The restricted Lorentz group is connected.",
+     "statement": "lemma restricted_isConnected {d : ℕ} :\n    IsConnected (restricted d : Set (LorentzGroup d))",
+     "sorry": false
+    },
+    {
+     "name": "LorentzGroup.restricted_eq_identity_component",
+     "kind": "lemma",
+     "line": 78,
+     "doc": "The restricted Lorentz group is the connected component of the identity in the\nLorentz group.",
+     "statement": "lemma restricted_eq_identity_component {d : ℕ} :\n    (restricted d) = connectedComponent (1 : LorentzGroup d)",
+     "sorry": false
+    },
+    {
+     "name": "LorentzGroup.mem_connectedComponent_iff",
+     "kind": "theorem",
+     "line": 90,
+     "doc": "Two Lorentz transformations lie in the same connected component of the Lorentz group if and\nonly if they agree on whether they are proper and on whether they are orthochronous.",
+     "statement": "theorem mem_connectedComponent_iff {d : ℕ} {Λ Λ' : LorentzGroup d} :\n    Λ' ∈ connectedComponent Λ ↔\n    (IsProper Λ ↔ IsProper Λ') ∧ (IsOrthochronous Λ ↔ IsOrthochronous Λ')",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
   },
   {
    "file": "Physlib/Relativity/LorentzGroup/Restricted/FromBoostRotation.lean",

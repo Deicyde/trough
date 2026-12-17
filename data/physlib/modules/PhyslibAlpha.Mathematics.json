@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "PhyslibAlpha/Mathematics/AlgebraGeneration.lean",
@@ -4225,6 +4225,92 @@
      "line": 65,
      "doc": "A sum over functions from `Fin 2` is a double sum.",
      "statement": "lemma sum_fin_two_arrow {α M : Type*} [Fintype α] [AddCommMonoid M] (F : (Fin 2 → α) → M) :\n    ∑ ψ : Fin 2 → α, F ψ = ∑ x, ∑ y, F ![x, y]",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/Mathematics/ForMathlib/Finset.lean",
+   "module": "PhyslibAlpha.Mathematics.ForMathlib.Finset",
+   "title": "Permutations and collapses of finite sums",
+   "doc": "Exchanging adjacent sums in a threefold or fourfold iterated sum, and collapsing a sum to its one\nsurviving term.\n\n## i. Overview\n\nA tensor computation contracts over several indices at once, and the order in which the results\nsuggest carrying them out is rarely the order in which the indices appear in the expressions.\n`Finset.sum_comm` exchanges the two innermost sums of a nested sum; the results here record the\nexchanges between the other adjacent pairs, so that each contraction can be rearranged without a\nbespoke chain of rewrites. A contraction with the Kronecker delta produces a sum in which a single\nterm survives, and the results of Section B likewise move the surviving factor out of the sum\nwithout an `if`-laden case split at the call site.\n\n## ii. Key results\n\n- `Finset.sum4_comm12`, `Finset.sum4_comm23`, `Finset.sum4_comm34` : exchange an adjacent pair of\n  the four sums in `∑ a, ∑ b, ∑ c, ∑ d, f a b c d`.\n- `Finset.sum3_comm12`, `Finset.sum3_comm23` : the same for three nested sums.\n- `Finset.sum_ite_mul`, `Finset.sum_mul_ite`, `Finset.sum_ite_mul'` : the sum of a single switched\n  on term, with the factor on either side of the summand, equals that factor times the surviving\n  summand.\n\n## iii. Table of contents\n\n- A. Interchanges of adjacent sums\n- B. Sums with a single surviving term\n\n## iv. References\n\nNone: this file collects elementary reorderings of finite sums.",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 51,
+     "text": "## A. Interchanges of adjacent sums\n\nEach result is one or two applications of `Finset.sum_comm` under the agreed binders."
+    },
+    {
+     "line": 84,
+     "text": "## B. Sums with a single surviving term\n\nAn index equality inside a summand switches all but one term off. The three results below move a\nfactor through such a sum, and differ only in where the factor stands and in the direction the\nequality is written: the unprimed ones read `b = l` as Mathlib's `Finset.sum_ite_eq` does, and the\nprimed one reads `l = b` as `Finset.sum_ite_eq'` does."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Finset.sum4_comm12",
+     "kind": "lemma",
+     "line": 60,
+     "doc": "Exchange the first two of four nested sums.",
+     "statement": "lemma sum4_comm12 {ι M : Type*} [Fintype ι] [AddCommMonoid M] (f : ι → ι → ι → ι → M) :\n    (∑ a, ∑ b, ∑ c, ∑ d, f a b c d) = ∑ b, ∑ a, ∑ c, ∑ d, f a b c d",
+     "sorry": false
+    },
+    {
+     "name": "Finset.sum4_comm23",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "Exchange the second and third of four nested sums.",
+     "statement": "lemma sum4_comm23 {ι M : Type*} [Fintype ι] [AddCommMonoid M] (f : ι → ι → ι → ι → M) :\n    (∑ a, ∑ b, ∑ c, ∑ d, f a b c d) = ∑ a, ∑ c, ∑ b, ∑ d, f a b c d",
+     "sorry": false
+    },
+    {
+     "name": "Finset.sum4_comm34",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "Exchange the third and fourth of four nested sums.",
+     "statement": "lemma sum4_comm34 {ι M : Type*} [Fintype ι] [AddCommMonoid M] (f : ι → ι → ι → ι → M) :\n    (∑ a, ∑ b, ∑ c, ∑ d, f a b c d) = ∑ a, ∑ b, ∑ d, ∑ c, f a b c d",
+     "sorry": false
+    },
+    {
+     "name": "Finset.sum3_comm12",
+     "kind": "lemma",
+     "line": 75,
+     "doc": "Exchange the first two of three nested sums.",
+     "statement": "lemma sum3_comm12 {ι M : Type*} [Fintype ι] [AddCommMonoid M] (f : ι → ι → ι → M) :\n    (∑ a, ∑ b, ∑ c, f a b c) = ∑ b, ∑ a, ∑ c, f a b c",
+     "sorry": false
+    },
+    {
+     "name": "Finset.sum3_comm23",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "Exchange the second and third of three nested sums.",
+     "statement": "lemma sum3_comm23 {ι M : Type*} [Fintype ι] [AddCommMonoid M] (f : ι → ι → ι → M) :\n    (∑ a, ∑ b, ∑ c, f a b c) = ∑ a, ∑ c, ∑ b, f a b c",
+     "sorry": false
+    },
+    {
+     "name": "Finset.sum_ite_mul",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "A sum in which a single term survives, with the factor on the left and the index equality read\n`b = l`: `∑_l (if b = l then a else 0) * Y l = a * Y b`.",
+     "statement": "lemma sum_ite_mul {ι M : Type*} [Fintype ι] [DecidableEq ι] [Semiring M]\n    (b : ι) (a : M) (Y : ι → M) :\n    (∑ l, (if b = l then a else 0) * Y l) = a * Y b",
+     "sorry": false
+    },
+    {
+     "name": "Finset.sum_mul_ite",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "A sum in which a single term survives, with the factor on the right: the mirror image of\n`Finset.sum_ite_mul` under commutativity of multiplication,\n`∑_l Y l * (if l = b then a else 0) = Y b * a`.",
+     "statement": "lemma sum_mul_ite {ι M : Type*} [Fintype ι] [DecidableEq ι] [Semiring M]\n    (b : ι) (a : M) (Y : ι → M) :\n    (∑ l, Y l * (if l = b then a else 0)) = Y b * a",
+     "sorry": false
+    },
+    {
+     "name": "Finset.sum_ite_mul'",
+     "kind": "lemma",
+     "line": 128,
+     "doc": "A sum in which a single term survives, with the factor on the left and the index equality read\n`l = b` as in Mathlib's `Finset.sum_ite_eq'`; the primed version of `Finset.sum_ite_mul`.",
+     "statement": "lemma sum_ite_mul' {ι M : Type*} [Fintype ι] [DecidableEq ι] [Semiring M]\n    (b : ι) (a : M) (Y : ι → M) :\n    (∑ l, (if l = b then a else 0) * Y l) = a * Y b",
      "sorry": false
     }
    ],

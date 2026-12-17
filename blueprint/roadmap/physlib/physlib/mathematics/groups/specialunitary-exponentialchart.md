@@ -8,7 +8,7 @@ proof: formalized
 
 # Local exponential coordinates of the special unitary group
 
-The module `Physlib.Mathematics.Groups.SpecialUnitary.ExponentialChart`, [Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean): 10 declarations, 10 with a docstring; 5 private, not shown.
+The module `Physlib.Mathematics.Groups.SpecialUnitary.ExponentialChart`, [Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean): 10 declarations, 10 with a docstring; 5 private, not shown.
 
 > An exponential chart near the identity with real analytic inverse coordinates.
 
@@ -41,7 +41,7 @@ The module `Physlib.Mathematics.Groups.SpecialUnitary.ExponentialChart`, [Physli
 > determines the unique traceless skew-Hermitian generator `X(x)` in the chart source near zero.
 > In the Hermitian convention, `X(x) = i H(x)` with `H(x)` traceless and Hermitian.
 
-**`Matrix.specialUnitaryGroup.expOpenPartialHomeomorph`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L102).
+**`Matrix.specialUnitaryGroup.expOpenPartialHomeomorph`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L102).
 
 > The exponential chart from traceless skew-Hermitian generators near zero to special unitary
 > matrices near the identity.
@@ -59,7 +59,7 @@ def expOpenPartialHomeomorph (ι : Type*) [Fintype ι] [DecidableEq ι] :
 > already a generator, so projection leaves it unchanged. Outside that target, different projections
 > may give different values, which need not exponentiate back to the input matrix.
 
-**`Matrix.specialUnitaryGroup.matrixLogCoordinates`**, a def, [line 274](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L274).
+**`Matrix.specialUnitaryGroup.matrixLogCoordinates`**, a def, [line 274](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L274).
 
 > An extension of the local inverse coordinates to complex matrices near the identity.
 
@@ -68,7 +68,7 @@ def matrixLogCoordinates (ι : Type*) [Fintype ι] [DecidableEq ι] :
     Mat[ι] → modelSubmodule ι
 ```
 
-**`Matrix.specialUnitaryGroup.zero_mem_expOpenPartialHomeomorph_source`**, a lemma, [line 279](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L279).
+**`Matrix.specialUnitaryGroup.zero_mem_expOpenPartialHomeomorph_source`**, a lemma, [line 279](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L279).
 
 > Zero belongs to the domain of the exponential chart.
 
@@ -77,7 +77,7 @@ lemma zero_mem_expOpenPartialHomeomorph_source (ι : Type*) [Fintype ι] [Decida
     (0 : modelSubmodule ι) ∈ (expOpenPartialHomeomorph ι).source
 ```
 
-**`Matrix.specialUnitaryGroup.one_mem_expOpenPartialHomeomorph_target`**, a lemma, [line 284](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L284).
+**`Matrix.specialUnitaryGroup.one_mem_expOpenPartialHomeomorph_target`**, a lemma, [line 284](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L284).
 
 > The identity belongs to the target of the exponential chart, the domain of its inverse.
 
@@ -86,7 +86,7 @@ lemma one_mem_expOpenPartialHomeomorph_target (ι : Type*) [Fintype ι] [Decidab
     (1 : SU[ι]) ∈ (expOpenPartialHomeomorph ι).target
 ```
 
-**`Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_apply`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L291).
+**`Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_apply`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L291).
 
 > The forward map of the local exponential chart is the global matrix exponential.
 
@@ -95,7 +95,7 @@ lemma expOpenPartialHomeomorph_apply (A : modelSubmodule ι) :
     expOpenPartialHomeomorph ι A = exp A
 ```
 
-**`Matrix.specialUnitaryGroup.coe_expOpenPartialHomeomorph_apply`**, a lemma, [line 297](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L297).
+**`Matrix.specialUnitaryGroup.coe_expOpenPartialHomeomorph_apply`**, a lemma, [line 297](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L297).
 
 > In the exponential chart, the underlying matrix is the matrix exponential.
 
@@ -104,7 +104,7 @@ lemma coe_expOpenPartialHomeomorph_apply (A : modelSubmodule ι) :
     (expOpenPartialHomeomorph ι A).val = NormedSpace.exp A.val
 ```
 
-**`Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_zero`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L302).
+**`Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_zero`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L302).
 
 > The exponential chart sends zero to the identity.
 
@@ -113,7 +113,7 @@ lemma expOpenPartialHomeomorph_zero (ι : Type*) [Fintype ι] [DecidableEq ι] :
     expOpenPartialHomeomorph ι 0 = 1
 ```
 
-**`Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_symm_one`**, a lemma, [line 307](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L307).
+**`Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_symm_one`**, a lemma, [line 307](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L307).
 
 > The local logarithm sends the identity to zero.
 
@@ -122,7 +122,7 @@ lemma expOpenPartialHomeomorph_symm_one (ι : Type*) [Fintype ι] [DecidableEq �
     (expOpenPartialHomeomorph ι).symm 1 = 0
 ```
 
-**`Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_symm_apply`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L314).
+**`Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_symm_apply`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L314).
 
 > The inverse chart applies `matrixLogCoordinates` to the special unitary matrix.
 
@@ -131,7 +131,7 @@ lemma expOpenPartialHomeomorph_symm_apply (U : SU[ι]) :
     (expOpenPartialHomeomorph ι).symm U = matrixLogCoordinates ι U.val
 ```
 
-**`Matrix.specialUnitaryGroup.contDiffAt_matrixLogCoordinates_of_mem_expOpenPartialHomeomorph_target`**, a lemma, [line 320](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L320).
+**`Matrix.specialUnitaryGroup.contDiffAt_matrixLogCoordinates_of_mem_expOpenPartialHomeomorph_target`**, a lemma, [line 320](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean#L320).
 
 > The extended inverse coordinates are real analytic at each matrix in the chart target.
 
@@ -147,4 +147,4 @@ lemma contDiffAt_matrixLogCoordinates_of_mem_expOpenPartialHomeomorph_target {U 
 
 ## Sources
 
-- [Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean)
+- [Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The velocity band of forced uncertainty
 
-The module `PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Basic`, [PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean): 18 declarations, 12 with a docstring.
+The module `PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Basic`, [PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean): 18 declarations, 12 with a docstring.
 
 ## i. Overview
 
@@ -44,7 +44,7 @@ The module `PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Basic`, 
 
 ## A. Uncertainty in a vector
 
-**`CondensedMatter.TightBindingChain.meanOf`**, a def, [line 69](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L69).
+**`CondensedMatter.TightBindingChain.meanOf`**, a def, [line 69](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L69).
 
 > The mean `re ⟨ψ|A|ψ⟩` of an operator in a vector.
 
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Basic`, 
 noncomputable def meanOf (A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace) (ψ : T.HilbertSpace) : ℝ
 ```
 
-**`CondensedMatter.TightBindingChain.flucOf`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L73).
+**`CondensedMatter.TightBindingChain.flucOf`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L73).
 
 > The fluctuation `A ψ - ⟨A⟩ ψ` of an operator in a vector.
 
@@ -61,7 +61,7 @@ noncomputable def flucOf (A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace) (ψ : T
     T.HilbertSpace
 ```
 
-**`CondensedMatter.TightBindingChain.defectOf`**, a def, [line 78](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L78).
+**`CondensedMatter.TightBindingChain.defectOf`**, a def, [line 78](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L78).
 
 > The centered Gram defect `‖u‖² ‖w‖² - |⟪u, w⟫|²` of `H` and `X` in a vector.
 
@@ -69,25 +69,25 @@ noncomputable def flucOf (A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace) (ψ : T
 noncomputable def defectOf (ψ : T.HilbertSpace) : ℝ
 ```
 
-**`CondensedMatter.TightBindingChain.continuous_meanOf`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L82).
+**`CondensedMatter.TightBindingChain.continuous_meanOf`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L82).
 
 ```lean
 lemma continuous_meanOf (A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace) : Continuous (T.meanOf A)
 ```
 
-**`CondensedMatter.TightBindingChain.continuous_defectOf`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L85).
+**`CondensedMatter.TightBindingChain.continuous_defectOf`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L85).
 
 ```lean
 lemma continuous_defectOf : Continuous T.defectOf
 ```
 
-**`CondensedMatter.TightBindingChain.defectOf_nonneg`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L91).
+**`CondensedMatter.TightBindingChain.defectOf_nonneg`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L91).
 
 ```lean
 lemma defectOf_nonneg (ψ : T.HilbertSpace) : 0 ≤ T.defectOf ψ
 ```
 
-**`CondensedMatter.TightBindingChain.expectation_ofVec`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L96).
+**`CondensedMatter.TightBindingChain.expectation_ofVec`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L96).
 
 > In a unit vector, the mean is the expectation of the vector state.
 
@@ -97,7 +97,7 @@ lemma expectation_ofVec {ψ : T.HilbertSpace} (h : ‖ψ‖ = 1)
     (ofVec h)⟨T.toObservable A hA⟩ = T.meanOf A ψ
 ```
 
-**`CondensedMatter.TightBindingChain.centeredGramDefect_ofVec_eq`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L103).
+**`CondensedMatter.TightBindingChain.centeredGramDefect_ofVec_eq`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L103).
 
 > In a unit vector, `defectOf` is the centered Gram defect of the vector state.
 
@@ -109,7 +109,7 @@ lemma centeredGramDefect_ofVec_eq {ψ : T.HilbertSpace} (h : ‖ψ‖ = 1) :
 
 ## B. The threshold
 
-**`CondensedMatter.TightBindingChain.minUncertainty`**, a def, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L119).
+**`CondensedMatter.TightBindingChain.minUncertainty`**, a def, [line 119](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L119).
 
 > The unit vectors of minimum uncertainty.
 
@@ -117,13 +117,13 @@ lemma centeredGramDefect_ofVec_eq {ψ : T.HilbertSpace} (h : ‖ψ‖ = 1) :
 noncomputable def minUncertainty : Set T.HilbertSpace
 ```
 
-**`CondensedMatter.TightBindingChain.isCompact_minUncertainty`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L121).
+**`CondensedMatter.TightBindingChain.isCompact_minUncertainty`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L121).
 
 ```lean
 lemma isCompact_minUncertainty : IsCompact T.minUncertainty
 ```
 
-**`CondensedMatter.TightBindingChain.localizedState_mem_minUncertainty`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L126).
+**`CondensedMatter.TightBindingChain.localizedState_mem_minUncertainty`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L126).
 
 > A localized electron has minimum uncertainty: its position is sharp.
 
@@ -138,7 +138,7 @@ lemma localizedState_mem_minUncertainty (n : Fin T.N) : (|n⟩ : T.HilbertSpace)
   simp [defectOf, hX]
 ```
 
-**`CondensedMatter.TightBindingChain.threshold`**, a def, [line 136](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L136).
+**`CondensedMatter.TightBindingChain.threshold`**, a def, [line 136](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L136).
 
 > The largest speed `|⟨J⟩|` of a vector of minimum uncertainty.
 
@@ -146,7 +146,7 @@ lemma localizedState_mem_minUncertainty (n : Fin T.N) : (|n⟩ : T.HilbertSpace)
 noncomputable def threshold : ℝ
 ```
 
-**`CondensedMatter.TightBindingChain.exists_threshold`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L139).
+**`CondensedMatter.TightBindingChain.exists_threshold`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L139).
 
 > The threshold is attained by a vector of minimum uncertainty.
 
@@ -155,14 +155,14 @@ lemma exists_threshold :
     ∃ ψ ∈ T.minUncertainty, |T.meanOf T.current ψ| = T.threshold
 ```
 
-**`CondensedMatter.TightBindingChain.le_threshold`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L144).
+**`CondensedMatter.TightBindingChain.le_threshold`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L144).
 
 ```lean
 lemma le_threshold {ψ : T.HilbertSpace} (hψ : ψ ∈ T.minUncertainty) :
     |T.meanOf T.current ψ| ≤ T.threshold
 ```
 
-**`CondensedMatter.TightBindingChain.threshold_le_maxCurrent`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L149).
+**`CondensedMatter.TightBindingChain.threshold_le_maxCurrent`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L149).
 
 ```lean
 lemma threshold_le_maxCurrent (ht : T.t ≠ 0) : T.threshold ≤ T.maxCurrent
@@ -170,7 +170,7 @@ lemma threshold_le_maxCurrent (ht : T.t ≠ 0) : T.threshold ≤ T.maxCurrent
 
 ## C. The band
 
-**`CondensedMatter.TightBindingChain.velocityBand`**, a def, [line 162](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L162).
+**`CondensedMatter.TightBindingChain.velocityBand`**, a def, [line 162](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L162).
 
 > The velocity band `(threshold, maxCurrent]` of forced uncertainty.
 
@@ -178,7 +178,7 @@ lemma threshold_le_maxCurrent (ht : T.t ≠ 0) : T.threshold ≤ T.maxCurrent
 noncomputable def velocityBand : Set ℝ
 ```
 
-**`CondensedMatter.TightBindingChain.defectOf_pos_of_mem_velocityBand`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L165).
+**`CondensedMatter.TightBindingChain.defectOf_pos_of_mem_velocityBand`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L165).
 
 > In the velocity band, the uncertainty defect is forced.
 
@@ -187,7 +187,7 @@ lemma defectOf_pos_of_mem_velocityBand {ψ : T.HilbertSpace} (hψ : ‖ψ‖ = 1
     (hv : |T.meanOf T.current ψ| ∈ T.velocityBand) : 0 < T.defectOf ψ
 ```
 
-**`CondensedMatter.TightBindingChain.velocityBand_eq_empty`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L171).
+**`CondensedMatter.TightBindingChain.velocityBand_eq_empty`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean#L171).
 
 > For `N = 2, 3` the maximal current state has minimum uncertainty: the band is empty.
 
@@ -207,4 +207,4 @@ lemma velocityBand_eq_empty (ht : T.t ≠ 0) (hN : T.N = 2 ∨ T.N = 3) :
 
 ## Sources
 
-- [PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean)
+- [PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean)

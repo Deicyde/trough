@@ -8,7 +8,7 @@ proof: formalized
 
 # Standard bump sequence
 
-The module `Physlib.QFT.Euclidean.GlimmJaffe.StandardBump`, [Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.QFT.Euclidean.GlimmJaffe.StandardBump`, [Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean): 1 declaration, 1 with a docstring.
 
 > The mollifier sequence used in the OS1 endpoint condition of the Glimm–Jaffe axioms.
 
@@ -28,7 +28,7 @@ The module `Physlib.QFT.Euclidean.GlimmJaffe.StandardBump`, [Physlib/QFT/Euclide
 
 ## A. The standard bump sequence
 
-**`GlimmJaffe.standardBumpSequence`**, a def, [line 45](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean#L45).
+**`GlimmJaffe.standardBumpSequence`**, a def, [line 45](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean#L45).
 
 > The standard bump sequence from `OSforGFF`, with outer radius `1 / n` for nonzero `n`.
 
@@ -43,4 +43,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean)
+- [Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean)

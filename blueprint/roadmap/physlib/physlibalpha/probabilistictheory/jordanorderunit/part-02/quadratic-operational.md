@@ -8,7 +8,7 @@ proof: formalized
 
 # Composing quadratic operations
 
-The module `PhyslibAlpha.ProbabilisticTheory.JordanOrderUnit.Quadratic.Operational`, [PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.ProbabilisticTheory.JordanOrderUnit.Quadratic.Operational`, [PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean): 2 declarations, 2 with a docstring.
 
 > The fundamental formula as an identity between the positive linear maps `U_a`.
 
@@ -28,7 +28,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.JordanOrderUnit.Quadratic.Operation
 
 ## A. Composition of positive quadratic operations
 
-**`PhyslibAlpha.ProbabilisticTheory.JordanAlgebra.quadRepPositiveLinearMap_mul_self`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean#L52).
+**`PhyslibAlpha.ProbabilisticTheory.JordanAlgebra.quadRepPositiveLinearMap_mul_self`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean#L52).
 
 > Squaring the filtering observable composes its positive quadratic operation with itself.
 > This is the bundled operational form of `U_(a²) = U_a ∘ U_a`.
@@ -39,7 +39,7 @@ lemma quadRepPositiveLinearMap_mul_self (a : E) :
       (quadRepPositiveLinearMap a).comp (quadRepPositiveLinearMap a)
 ```
 
-**`PhyslibAlpha.ProbabilisticTheory.JordanAlgebra.quadRepPositiveLinearMap_fundamental`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean#L63).
+**`PhyslibAlpha.ProbabilisticTheory.JordanAlgebra.quadRepPositiveLinearMap_fundamental`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean#L63).
 
 > The quadratic fundamental formula as an equality of positive operations.  Thus a filter
 > whose observable is `U_a b` is precisely the sequential filter `U_a`, then `U_b`, then `U_a`.
@@ -62,4 +62,4 @@ lemma quadRepPositiveLinearMap_fundamental (a b : E) :
 
 ## Sources
 
-- [PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean)
+- [PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Quadratic/Operational.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The functional of a trace-class operator
 
-The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Functional`, [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean): 3 declarations, 2 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Functional`, [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean): 3 declarations, 2 with a docstring.
 
 > A trace-class operator `T` assigns the value `tr (A T)` to every bounded operator `A`.
 
@@ -25,15 +25,15 @@ The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Functional`, 
 
 ## A. The functional of a trace-class operator
 
-**`ContinuousLinearMap.TraceClass.traceFunctional`**, a def, [line 44](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean#L44).
+**`ContinuousLinearMap.TraceClass.traceFunctional`**, a def, [line 44](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean#L44).
 
-> The linear functional `A ↦ tr (A T)` on the bounded operators.
+> The continuous linear functional `A ↦ tr (A T)` on the bounded operators.
 
 ```lean
-noncomputable def traceFunctional (T : TraceClass H) : (H →L[ℂ] H) →ₗ[ℂ] ℂ
+noncomputable def traceFunctional : TraceClass H →ₗ[ℂ] StrongDual ℂ (H →L[ℂ] H)
 ```
 
-**`ContinuousLinearMap.TraceClass.traceFunctional_apply`**, a lemma, [line 47](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean#L47).
+**`ContinuousLinearMap.TraceClass.traceFunctional_apply`**, a lemma, [line 50](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean#L50).
 
 ```lean
 lemma traceFunctional_apply (T : TraceClass H) (A : H →L[ℂ] H) :
@@ -42,7 +42,7 @@ lemma traceFunctional_apply (T : TraceClass H) (A : H →L[ℂ] H) :
 
 ## B. The functional determines the operator
 
-**`ContinuousLinearMap.TraceClass.traceFunctional_injective`**, a lemma, [line 53](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean#L53).
+**`ContinuousLinearMap.TraceClass.traceFunctional_injective`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean#L56).
 
 > A trace-class operator is determined by its functional.
 
@@ -56,4 +56,4 @@ lemma traceFunctional_injective : Function.Injective (traceFunctional (H := H))
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean)
+- [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean)

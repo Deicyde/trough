@@ -8,7 +8,7 @@ proof: formalized
 
 # Connections on the trivial gauge bundle
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Connection`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean): 22 declarations (4 instances with no name), 14 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Connection`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean): 22 declarations (4 instances with no name), 14 with a docstring.
 
 > Smooth connection forms on the product bundle correspond to smooth gauge potentials on spacetime.
 
@@ -55,7 +55,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Conne
 
 ## A. Smooth potentials and connection forms
 
-**`GlobalGaugeGroup.GaugePotential`**, a structure, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L77).
+**`GlobalGaugeGroup.GaugePotential`**, a structure, [line 77](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L77).
 
 > A Lie-algebra-valued spacetime one-form whose evaluation is smooth in point and velocity.
 
@@ -67,7 +67,7 @@ structure GaugePotential where
   smooth : ContDiff ℝ ∞ fun z : SpaceTime d × SpaceTime d => (form z.1 z.2 : Matrix κ κ ℂ)
 ```
 
-**`GlobalGaugeGroup.TrivialConnection`**, a structure, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L85).
+**`GlobalGaugeGroup.TrivialConnection`**, a structure, [line 85](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L85).
 
 > A smooth principal connection form in left-translated fiber velocity coordinates: at
 > `(x, g)` a velocity is written `(v, X)`, with matrix velocity `g X` in the fiber.
@@ -94,7 +94,7 @@ structure TrivialConnection where
 
 ## B. Restriction and reconstruction
 
-**`GlobalGaugeGroup.TrivialConnection.potential`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L110).
+**`GlobalGaugeGroup.TrivialConnection.potential`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L110).
 
 > Pull a connection back along the identity section `x ↦ (x, 1)`.
 
@@ -102,14 +102,14 @@ structure TrivialConnection where
 noncomputable def TrivialConnection.potential (c : G.TrivialConnection d) : G.GaugePotential d
 ```
 
-**`GlobalGaugeGroup.TrivialConnection.potential_form`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L116).
+**`GlobalGaugeGroup.TrivialConnection.potential_form`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L116).
 
 ```lean
 lemma TrivialConnection.potential_form (c : G.TrivialConnection d) (x v : SpaceTime d) :
     c.potential.form x v = c.form ⟨x, 1⟩ (v, 0)
 ```
 
-**`GlobalGaugeGroup.TrivialConnection.form_eq`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L120).
+**`GlobalGaugeGroup.TrivialConnection.form_eq`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L120).
 
 > Equivariance fixes the spacetime component; vertical reproduction fixes the rest.
 
@@ -119,7 +119,7 @@ lemma TrivialConnection.form_eq (c : G.TrivialConnection d) (x : SpaceTime d)
     c.form ⟨x, g⟩ (v, X) = G.adjoint g⁻¹ (c.potential.form x v) + X
 ```
 
-**`GlobalGaugeGroup.GaugePotential.connection`**, a def, [line 129](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L129).
+**`GlobalGaugeGroup.GaugePotential.connection`**, a def, [line 129](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L129).
 
 > Extend a spacetime potential to the bundle by equivariance and vertical reproduction.
 
@@ -127,7 +127,7 @@ lemma TrivialConnection.form_eq (c : G.TrivialConnection d) (x : SpaceTime d)
 noncomputable def GaugePotential.connection (A : G.GaugePotential d) : G.TrivialConnection d
 ```
 
-**`GlobalGaugeGroup.GaugePotential.connection_form`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L141).
+**`GlobalGaugeGroup.GaugePotential.connection_form`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L141).
 
 ```lean
 lemma GaugePotential.connection_form (A : G.GaugePotential d) (x : SpaceTime d)
@@ -135,7 +135,7 @@ lemma GaugePotential.connection_form (A : G.GaugePotential d) (x : SpaceTime d)
     A.connection.form ⟨x, g⟩ (v, X) = G.adjoint g⁻¹ (A.form x v) + X
 ```
 
-**`GlobalGaugeGroup.GaugePotential.potential_connection`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L147).
+**`GlobalGaugeGroup.GaugePotential.potential_connection`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L147).
 
 > Restricting the reconstructed connection to the identity section returns the potential.
 
@@ -144,7 +144,7 @@ lemma GaugePotential.potential_connection (A : G.GaugePotential d) :
     A.connection.potential = A
 ```
 
-**`GlobalGaugeGroup.TrivialConnection.connection_potential`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L154).
+**`GlobalGaugeGroup.TrivialConnection.connection_potential`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L154).
 
 > A connection is reconstructed from its restriction to the identity section.
 
@@ -153,7 +153,7 @@ lemma TrivialConnection.connection_potential (c : G.TrivialConnection d) :
     c.potential.connection = c
 ```
 
-**`GlobalGaugeGroup.TrivialConnection.potentialEquiv`**, a def, [line 160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L160).
+**`GlobalGaugeGroup.TrivialConnection.potentialEquiv`**, a def, [line 160](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L160).
 
 > Smooth connections on the trivial bundle correspond to smooth spacetime potentials.
 
@@ -162,14 +162,14 @@ noncomputable def TrivialConnection.potentialEquiv :
     G.TrivialConnection d ≃ G.GaugePotential d
 ```
 
-**`GlobalGaugeGroup.TrivialConnection.potentialEquiv_apply`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L168).
+**`GlobalGaugeGroup.TrivialConnection.potentialEquiv_apply`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L168).
 
 ```lean
 lemma TrivialConnection.potentialEquiv_apply (c : G.TrivialConnection d) :
     TrivialConnection.potentialEquiv c = c.potential
 ```
 
-**`GlobalGaugeGroup.TrivialConnection.potentialEquiv_symm_apply`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L172).
+**`GlobalGaugeGroup.TrivialConnection.potentialEquiv_symm_apply`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L172).
 
 ```lean
 lemma TrivialConnection.potentialEquiv_symm_apply (A : G.GaugePotential d) :
@@ -178,7 +178,7 @@ lemma TrivialConnection.potentialEquiv_symm_apply (A : G.GaugePotential d) :
 
 ## C. Gauge transformations
 
-**An instance with no name**, [line 185](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L185).
+**An instance with no name**, [line 185](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L185).
 
 > Pull a connection form back by the inverse of `(x, g) ↦ (x, U x * g)`. Differentiating
 > `U x * g` shows that this map sends the velocity `(v, X)` to
@@ -189,7 +189,7 @@ lemma TrivialConnection.potentialEquiv_symm_apply (A : G.GaugePotential d) :
 noncomputable instance : SMul (G.smoothLocalGaugeTransforms d) (G.TrivialConnection d)
 ```
 
-**`GlobalGaugeGroup.TrivialConnection.smul_form_apply`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L205).
+**`GlobalGaugeGroup.TrivialConnection.smul_form_apply`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L205).
 
 ```lean
 lemma TrivialConnection.smul_form_apply (U : G.smoothLocalGaugeTransforms d)
@@ -199,7 +199,7 @@ lemma TrivialConnection.smul_form_apply (U : G.smoothLocalGaugeTransforms d)
       c.form ⟨x, (U.1 x)⁻¹ * g⟩ (v, X - G.adjoint g⁻¹ (R[U] x v))
 ```
 
-**`GlobalGaugeGroup.TrivialConnection.smul_form`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L213).
+**`GlobalGaugeGroup.TrivialConnection.smul_form`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L213).
 
 > Evaluating the transformed connection on the image velocity recovers the original form.
 > This characterizes inverse pullback on the whole bundle, not only on the identity section.
@@ -212,13 +212,13 @@ lemma TrivialConnection.smul_form (U : G.smoothLocalGaugeTransforms d)
       (v, X + G.adjoint (U.1 z.proj * z.snd)⁻¹ (R[U] z.proj v)) = c.form z (v, X)
 ```
 
-**An instance with no name**, [line 221](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L221).
+**An instance with no name**, [line 221](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L221).
 
 ```lean
 noncomputable instance : SMul (G.smoothLocalGaugeTransforms d) (G.GaugePotential d)
 ```
 
-**`GlobalGaugeGroup.TrivialConnection.potential_smul`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L226).
+**`GlobalGaugeGroup.TrivialConnection.potential_smul`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L226).
 
 > Restriction to the identity section is equivariant with respect to the gauge action.
 
@@ -228,7 +228,7 @@ lemma TrivialConnection.potential_smul (U : G.smoothLocalGaugeTransforms d)
     (U • c).potential = U • c.potential
 ```
 
-**`GlobalGaugeGroup.GaugePotential.smul_form`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L232).
+**`GlobalGaugeGroup.GaugePotential.smul_form`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L232).
 
 > In the canonical section a smooth gauge transformation acts by `Ad(U) A - (dU) U⁻¹`.
 
@@ -238,7 +238,7 @@ lemma GaugePotential.smul_form (U : G.smoothLocalGaugeTransforms d) (A : G.Gauge
     (U • A).form x v = G.adjoint (U.1 x) (A.form x v) - R[U] x v
 ```
 
-**`GlobalGaugeGroup.GaugePotential.neg_I_smul_smul_form`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L243).
+**`GlobalGaugeGroup.GaugePotential.neg_I_smul_smul_form`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L243).
 
 > In the physics convention `a = −i A`, the additive shift is `+i (dU) U⁻¹`. The identity
 > holds in the ambient matrices; `a` is Hermitian when the gauge group is unitary
@@ -252,7 +252,7 @@ lemma GaugePotential.neg_I_smul_smul_form (U : G.smoothLocalGaugeTransforms d)
         (↑(U.1 x).1⁻¹ : Matrix κ κ ℂ) + Complex.I • (R[U] x v : Matrix κ κ ℂ)
 ```
 
-**`GlobalGaugeGroup.GaugePotential.isHermitian_neg_I_smul_form`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L253).
+**`GlobalGaugeGroup.GaugePotential.isHermitian_neg_I_smul_form`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L253).
 
 > For a unitary gauge group the physics potential `a = −i A` is Hermitian, since `A` takes
 > values in the anti-Hermitian generators.
@@ -263,13 +263,13 @@ lemma GaugePotential.isHermitian_neg_I_smul_form
     (x v : SpaceTime d) : ((-Complex.I) • (A.form x v : Matrix κ κ ℂ)).IsHermitian
 ```
 
-**An instance with no name**, [line 260](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L260).
+**An instance with no name**, [line 260](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L260).
 
 ```lean
 noncomputable instance : MulAction (G.smoothLocalGaugeTransforms d) (G.GaugePotential d)
 ```
 
-**An instance with no name**, [line 270](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L270).
+**An instance with no name**, [line 270](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L270).
 
 ```lean
 noncomputable instance : MulAction (G.smoothLocalGaugeTransforms d) (G.TrivialConnection d)
@@ -281,4 +281,4 @@ noncomputable instance : MulAction (G.smoothLocalGaugeTransforms d) (G.TrivialCo
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean)

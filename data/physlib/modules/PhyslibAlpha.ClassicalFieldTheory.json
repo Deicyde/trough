@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Bracket.lean",
@@ -4188,15 +4188,15 @@
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 57,
+     "line": 58,
      "text": "## A. The jet gauge group"
     },
     {
-     "line": 88,
+     "line": 93,
      "text": "## B. Evaluation and constant gauge jets"
     },
     {
-     "line": 129,
+     "line": 134,
      "text": "## C. The adjoint action on the Lie algebra jets"
     }
    ],
@@ -4204,15 +4204,15 @@
     {
      "name": "GlobalGaugeGroup.gaugeJetGroup",
      "kind": "def",
-     "line": 67,
-     "doc": "The jet gauge group, the invertible matrices of jets `U` with value in the group and\n`(∂_μ U) U⁻¹` a Lie algebra jet. These are the Taylor series at a point of smooth maps from\nspacetime into the group, the gauge transformations seen to all orders. This is not the jet\ngroup of diffeomorphisms of differential geometry.",
+     "line": 68,
+     "doc": "The jet gauge group, the invertible matrices of jets `U` with value in the group and\n`(∂_μ U) U⁻¹` a Lie algebra jet. This group models the Taylor data of a smooth gauge\ntransformation at the base point. This is not the jet group of diffeomorphisms of\ndifferential geometry.",
      "statement": "def gaugeJetGroup : Subgroup (GeneralLinearGroup κ SpaceTimeAlgebra)",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.mem_gaugeJetGroup",
      "kind": "lemma",
-     "line": 82,
+     "line": 83,
      "doc": "",
      "statement": "lemma mem_gaugeJetGroup {U : GeneralLinearGroup κ SpaceTimeAlgebra} :\n    U ∈ G.gaugeJetGroup ↔ unitsEval U ∈ G.toSubgroup ∧ ∀ μ,\n      (U : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) * (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra)\n        ∈ G.jetLieAlgebra",
      "sorry": false
@@ -4220,7 +4220,7 @@
     {
      "name": "GlobalGaugeGroup.evalGaugeJet",
      "kind": "def",
-     "line": 95,
+     "line": 100,
      "doc": "The value of a gauge jet at the base point, as a homomorphism to the group.",
      "statement": "noncomputable def evalGaugeJet : G.gaugeJetGroup →* G.toSubgroup",
      "sorry": false
@@ -4228,7 +4228,7 @@
     {
      "name": "GlobalGaugeGroup.evalGaugeJet_val",
      "kind": "lemma",
-     "line": 101,
+     "line": 106,
      "doc": "",
      "statement": "lemma evalGaugeJet_val (U : G.gaugeJetGroup) :\n    ((G.evalGaugeJet U).1 : Matrix κ κ ℂ) =\n      (constantCoeff : SpaceTimeAlgebra →+* ℂ).mapMatrix U.1",
      "sorry": false
@@ -4236,7 +4236,7 @@
     {
      "name": "GlobalGaugeGroup.unitsOfConstant_mem_gaugeJetGroup",
      "kind": "lemma",
-     "line": 106,
+     "line": 111,
      "doc": "The jet of a constant gauge transformation is a gauge jet.",
      "statement": "lemma unitsOfConstant_mem_gaugeJetGroup {g : GeneralLinearGroup κ ℂ} (hg : g ∈ G.toSubgroup) :\n    unitsOfConstant g ∈ G.gaugeJetGroup",
      "sorry": false
@@ -4244,7 +4244,7 @@
     {
      "name": "GlobalGaugeGroup.gaugeJetOfConstant",
      "kind": "def",
-     "line": 113,
+     "line": 118,
      "doc": "The jet of a constant gauge transformation, as a homomorphism from the group.",
      "statement": "noncomputable def gaugeJetOfConstant : G.toSubgroup →* G.gaugeJetGroup",
      "sorry": false
@@ -4252,7 +4252,7 @@
     {
      "name": "GlobalGaugeGroup.gaugeJetOfConstant_val",
      "kind": "lemma",
-     "line": 119,
+     "line": 124,
      "doc": "",
      "statement": "lemma gaugeJetOfConstant_val (g : G.toSubgroup) :\n    ((G.gaugeJetOfConstant g).1 : Matrix κ κ SpaceTimeAlgebra) =\n      (C : ℂ →+* SpaceTimeAlgebra).mapMatrix g.1",
      "sorry": false
@@ -4260,7 +4260,7 @@
     {
      "name": "GlobalGaugeGroup.evalGaugeJet_gaugeJetOfConstant",
      "kind": "lemma",
-     "line": 125,
+     "line": 130,
      "doc": "A constant gauge jet has the constant as its value.",
      "statement": "lemma evalGaugeJet_gaugeJetOfConstant (g : G.toSubgroup) :\n    G.evalGaugeJet (G.gaugeJetOfConstant g) = g",
      "sorry": false
@@ -4268,7 +4268,7 @@
     {
      "name": "GlobalGaugeGroup.adjoint_mem_jetLieAlgebra",
      "kind": "lemma",
-     "line": 136,
+     "line": 141,
      "doc": "Conjugation `A ↦ U A U⁻¹` by a gauge jet preserves the Lie algebra jets.",
      "statement": "lemma adjoint_mem_jetLieAlgebra (U : G.gaugeJetGroup) {A : Matrix κ κ SpaceTimeAlgebra}\n    (hA : A ∈ G.jetLieAlgebra) :\n    (U.1 : Matrix κ κ SpaceTimeAlgebra) * A * (↑U.1⁻¹ : Matrix κ κ SpaceTimeAlgebra)\n      ∈ G.jetLieAlgebra",
      "sorry": false
@@ -4276,7 +4276,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 144,
+     "line": 149,
      "doc": "The group structure of the gauge jets, recorded directly so that instance search does not\npass through the units of the matrices of jets.",
      "statement": "noncomputable instance : Group G.gaugeJetGroup",
      "sorry": false
@@ -4284,7 +4284,7 @@
    ],
    "private": 0,
    "aliases": 0,
-   "informal": 0
+   "informal": 1
   },
   {
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
@@ -4621,6 +4621,156 @@
      "line": 506,
      "doc": "For smooth `U`, the matrix `(∂_v U)(x) U(x)⁻¹` depends smoothly on `(x, v)`.",
      "statement": "lemma contDiff_rightLogDeriv (U : G.smoothLocalGaugeTransforms d) :\n    ContDiff ℝ ∞ fun p : SpaceTime d × SpaceTime d =>\n      (rightLogDeriv (G.toDifferentiableLocalGaugeTransform d U) p.1 p.2 : Matrix κ κ ℂ)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean",
+   "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetMap",
+   "title": "Jets of smooth gauge transformations and connections",
+   "doc": "Taking Taylor series at a point sends smooth gauge transformations to gauge jets and smooth\nconnections to Lie algebra jets.\n\n## i. Overview\n\nJets are formal power series in the four spacetime coordinates, so this file works on\n`SpaceTime 3`, written `SpaceTime`. Throughout, `x₀` is a base point and `J(f)` is the\nentrywise Taylor series at `x₀` of a smooth matrix-valued function `f`.\n\nLet `U : G.smoothLocalGaugeTransforms 3`. Since Taylor series preserve products, `J(U)` is\ninvertible with inverse `J(U⁻¹)`, and its value at the base point is `U x₀ ∈ G`. Its formal\nMaurer–Cartan form `ω_μ(J(U)) = (∂_μ J(U)) J(U)⁻¹` is the Taylor series of the right\nlogarithmic derivative `(∂_μ U) U⁻¹`. That derivative takes values in the closed real subspace\n`G.lieAlgebra`, so all its iterated derivatives at `x₀` do too, and `J(U)` is a gauge jet.\nThis gives a group homomorphism `GlobalGaugeGroup.gaugeJetAt x₀`.\n\nFor a smooth gauge potential `A : G.GaugePotential 3`, write `A_μ` for its value on the\ncoordinate basis vector `e_μ`. The Taylor series `J(A_μ)` is a Lie algebra jet,\n`A.jetAt x₀ μ`. The jet of a trivial-bundle connection is the jet of its potential on the\nidentity section. Taking jets intertwines the two gauge transformation laws: the jet of\n`U A_μ U⁻¹ − (∂_μ U) U⁻¹` is `J(U) J(A_μ) J(U)⁻¹ − ω_μ(J(U))`. In the physics convention\n`a = −i A`, which is Hermitian when `G` is unitary, the law reads\n`J(a_μ) ↦ J(U) J(a_μ) J(U)⁻¹ + i ω_μ(J(U))`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.gaugeJetAt` : the jet at `x₀` of a smooth local gauge transformation,\n  as a group homomorphism into `G.gaugeJetGroup`.\n- `GlobalGaugeGroup.evalGaugeJet_gaugeJetAt` : evaluating the gauge jet at the base point\n  recovers `U x₀`.\n- `GlobalGaugeGroup.maurerCartan_gaugeJetAt` : the Maurer–Cartan form of the gauge jet is the\n  Taylor series of the right logarithmic derivative.\n- `GlobalGaugeGroup.GaugePotential.jetAt` : the Lie algebra jet at `x₀` of a smooth gauge\n  potential in direction `μ`.\n- `GlobalGaugeGroup.GaugePotential.jetAt_smul` : taking jets intertwines the geometric gauge\n  action on potentials with `GlobalGaugeGroup.adjointJ` and `GlobalGaugeGroup.maurerCartan`.\n- `GlobalGaugeGroup.TrivialConnection.jetAt_smul` : the same intertwining law for smooth\n  connections on the trivial bundle.\n\n## iii. Table of contents\n\n- A. Smooth gauge transformations to gauge jets\n- B. Smooth gauge potentials and connections to Lie algebra jets\n\n## iv. References\n\n* D. Bleecker, *Gauge Theory and Variational Principles*, Addison-Wesley, 1981,\n  Chapter 2, §2.2; Chapter 3, §3.2. [ref: bleecker_1981]",
+   "copyright": "2026 Andrea Palessandro",
+   "sections": [
+    {
+     "line": 74,
+     "text": "## A. Smooth gauge transformations to gauge jets"
+    },
+    {
+     "line": 162,
+     "text": "## B. Smooth gauge potentials and connections to Lie algebra jets"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "GlobalGaugeGroup.taylorSeriesMatrix_mem_jetLieAlgebra",
+     "kind": "lemma",
+     "line": 82,
+     "doc": "A smooth matrix-valued map on spacetime taking values in the Lie algebra has its Taylor\nseries at any point in the Lie algebra jets.",
+     "statement": "lemma taylorSeriesMatrix_mem_jetLieAlgebra (x₀ : SpaceTime) {f : SpaceTime → Matrix κ κ ℂ}\n    (hf : ContDiff ℝ ∞ f) (hmem : ∀ x, f x ∈ G.lieAlgebra) :\n    taylorSeriesMatrix x₀ f ∈ G.jetLieAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.taylorSeriesMatrix_rightLogDeriv",
+     "kind": "lemma",
+     "line": 91,
+     "doc": "The Taylor series of the right logarithmic derivative `(∂_μ U) U⁻¹` of a smooth local gauge\ntransformation is the formal Maurer–Cartan form `(∂_μ J(U)) J(U)⁻¹` of its Taylor series.",
+     "statement": "lemma taylorSeriesMatrix_rightLogDeriv (x₀ : SpaceTime) (U : G.smoothLocalGaugeTransforms 3)\n    (μ : Fin 1 ⊕ Fin 3) :\n    taylorSeriesMatrix x₀ (fun x => (rightLogDeriv (G.toDifferentiableLocalGaugeTransform 3 U) x\n        (Lorentz.Vector.basis μ) : Matrix κ κ ℂ)) =\n      (taylorSeriesMatrix x₀ fun x => ((U.1 x).1 : Matrix κ κ ℂ)).map (pderiv μ) *\n        taylorSeriesMatrix x₀ fun x => (↑(U.1 x).1⁻¹ : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.gaugeJetAt",
+     "kind": "def",
+     "line": 105,
+     "doc": "The jet at a spacetime point of a smooth local gauge transformation, as a\nhomomorphism from smooth local gauge transformations to the jet gauge group.",
+     "statement": "noncomputable def gaugeJetAt (x₀ : SpaceTime) :\n    G.smoothLocalGaugeTransforms 3 →* G.gaugeJetGroup",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.gaugeJetAt_val",
+     "kind": "lemma",
+     "line": 127,
+     "doc": "",
+     "statement": "lemma gaugeJetAt_val (x₀ : SpaceTime) (U : G.smoothLocalGaugeTransforms 3) :\n    ((G.gaugeJetAt x₀ U).1 : Matrix κ κ SpaceTimeAlgebra) =\n      taylorSeriesMatrix x₀ fun x => ((U.1 x).1 : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.gaugeJetAt_inv_val",
+     "kind": "lemma",
+     "line": 132,
+     "doc": "",
+     "statement": "lemma gaugeJetAt_inv_val (x₀ : SpaceTime) (U : G.smoothLocalGaugeTransforms 3) :\n    (↑(G.gaugeJetAt x₀ U).1⁻¹ : Matrix κ κ SpaceTimeAlgebra) =\n      taylorSeriesMatrix x₀ fun x => (↑(U.1 x).1⁻¹ : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.evalGaugeJet_gaugeJetAt",
+     "kind": "lemma",
+     "line": 139,
+     "doc": "Evaluating the jet of a smooth local gauge transformation at the base point recovers\nits value at that point.",
+     "statement": "lemma evalGaugeJet_gaugeJetAt (x₀ : SpaceTime) (U : G.smoothLocalGaugeTransforms 3) :\n    G.evalGaugeJet (G.gaugeJetAt x₀ U) = U.1 x₀",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.maurerCartan_gaugeJetAt",
+     "kind": "lemma",
+     "line": 145,
+     "doc": "The Maurer–Cartan form of the jet of a smooth local gauge transformation is the\nTaylor series of its right logarithmic derivative.",
+     "statement": "lemma maurerCartan_gaugeJetAt (x₀ : SpaceTime) (U : G.smoothLocalGaugeTransforms 3)\n    (μ : Fin 1 ⊕ Fin 3) :\n    (G.maurerCartan (G.gaugeJetAt x₀ U) μ : Matrix κ κ SpaceTimeAlgebra) =\n      taylorSeriesMatrix x₀ fun x =>\n        (rightLogDeriv (G.toDifferentiableLocalGaugeTransform 3 U) x\n          (Lorentz.Vector.basis μ) : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.evalLie_maurerCartan_gaugeJetAt",
+     "kind": "lemma",
+     "line": 155,
+     "doc": "Evaluating the Maurer–Cartan form of the jet of a smooth local gauge transformation\nat the base point recovers its right logarithmic derivative at that point.",
+     "statement": "lemma evalLie_maurerCartan_gaugeJetAt (x₀ : SpaceTime) (U : G.smoothLocalGaugeTransforms 3)\n    (μ : Fin 1 ⊕ Fin 3) :\n    (G.evalLie (G.maurerCartan (G.gaugeJetAt x₀ U) μ) : Matrix κ κ ℂ) =\n      (rightLogDeriv (G.toDifferentiableLocalGaugeTransform 3 U) x₀\n        (Lorentz.Vector.basis μ) : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.jetAt",
+     "kind": "def",
+     "line": 172,
+     "doc": "The Lie algebra jet at a spacetime point of a smooth gauge potential in a coordinate\ndirection, obtained by taking the entrywise Taylor series of its component.",
+     "statement": "noncomputable def GaugePotential.jetAt (A : G.GaugePotential 3) (x₀ : SpaceTime)\n    (μ : Fin 1 ⊕ Fin 3) : G.jetLieSubalgebra",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.jetAt_val",
+     "kind": "lemma",
+     "line": 179,
+     "doc": "",
+     "statement": "lemma GaugePotential.jetAt_val (A : G.GaugePotential 3) (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) :\n    (A.jetAt x₀ μ : Matrix κ κ SpaceTimeAlgebra) =\n      taylorSeriesMatrix x₀ fun x => (A.form x (Lorentz.Vector.basis μ) : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.evalLie_jetAt",
+     "kind": "lemma",
+     "line": 185,
+     "doc": "Evaluating the jet of a gauge potential at the base point recovers its component at that\npoint.",
+     "statement": "lemma GaugePotential.evalLie_jetAt (A : G.GaugePotential 3) (x₀ : SpaceTime)\n    (μ : Fin 1 ⊕ Fin 3) :\n    (G.evalLie (A.jetAt x₀ μ) : Matrix κ κ ℂ) =\n      (A.form x₀ (Lorentz.Vector.basis μ) : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.derivJ_jetAt",
+     "kind": "lemma",
+     "line": 193,
+     "doc": "Formal differentiation of the jet of a gauge potential matches taking the Taylor series of\nits spacetime derivative.",
+     "statement": "lemma GaugePotential.derivJ_jetAt (A : G.GaugePotential 3) (x₀ : SpaceTime)\n    (ν μ : Fin 1 ⊕ Fin 3) :\n    (G.derivJ ν (A.jetAt x₀ μ) : Matrix κ κ SpaceTimeAlgebra) =\n      taylorSeriesMatrix x₀ (∂_ ν fun x => (A.form x (Lorentz.Vector.basis μ) : Matrix κ κ ℂ))",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.jetAt_smul",
+     "kind": "lemma",
+     "line": 201,
+     "doc": "Taking the jet at a spacetime point intertwines the geometric gauge action on\npotentials with the adjoint action and Maurer–Cartan shift on Lie algebra jets.",
+     "statement": "lemma GaugePotential.jetAt_smul (U : G.smoothLocalGaugeTransforms 3) (A : G.GaugePotential 3)\n    (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) :\n    (U • A).jetAt x₀ μ =\n      G.adjointJ (G.gaugeJetAt x₀ U) (A.jetAt x₀ μ) -\n        G.maurerCartan (G.gaugeJetAt x₀ U) μ",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.neg_I_smul_jetAt_smul",
+     "kind": "lemma",
+     "line": 223,
+     "doc": "In the physics convention `a = −i A`, taking the jet intertwines the gauge action\nwith `J(U) a_μ J(U)⁻¹ + i ω_μ(J(U))`.",
+     "statement": "lemma GaugePotential.neg_I_smul_jetAt_smul (U : G.smoothLocalGaugeTransforms 3)\n    (A : G.GaugePotential 3) (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) :\n    (-Complex.I) • ((U • A).jetAt x₀ μ : Matrix κ κ SpaceTimeAlgebra) =\n      ((G.gaugeJetAt x₀ U).1 : Matrix κ κ SpaceTimeAlgebra) *\n          ((-Complex.I) • (A.jetAt x₀ μ : Matrix κ κ SpaceTimeAlgebra)) *\n          (↑(G.gaugeJetAt x₀ U).1⁻¹ : Matrix κ κ SpaceTimeAlgebra) +\n        Complex.I • (G.maurerCartan (G.gaugeJetAt x₀ U) μ : Matrix κ κ SpaceTimeAlgebra)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.jetAt",
+     "kind": "def",
+     "line": 235,
+     "doc": "The Lie algebra jet at a spacetime point of a smooth trivial-bundle connection in a\ncoordinate direction, defined via its potential on the identity section.",
+     "statement": "noncomputable def TrivialConnection.jetAt (c : G.TrivialConnection 3) (x₀ : SpaceTime)\n    (μ : Fin 1 ⊕ Fin 3) : G.jetLieSubalgebra",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.jetAt_smul",
+     "kind": "lemma",
+     "line": 241,
+     "doc": "Taking the jet at a spacetime point intertwines the gauge action on trivial-bundle\nconnections with the adjoint action and Maurer–Cartan shift on Lie algebra jets.",
+     "statement": "lemma TrivialConnection.jetAt_smul (U : G.smoothLocalGaugeTransforms 3)\n    (c : G.TrivialConnection 3) (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) :\n    (U • c).jetAt x₀ μ =\n      G.adjointJ (G.gaugeJetAt x₀ U) (c.jetAt x₀ μ) -\n        G.maurerCartan (G.gaugeJetAt x₀ U) μ",
      "sorry": false
     }
    ],
@@ -5647,92 +5797,20 @@
   {
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Prod.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
-   "title": "The product of global gauge groups",
-   "doc": "The product `G₁ × G₂` of two global gauge groups, acting block-diagonally.\n\n## i. Overview\n\nThe gauge group of a theory with several independent gauge interactions is a product of\ngroups, such as `SU(3) × SU(2) × U(1)` for the Standard Model. For global gauge groups\n`G₁ ⊆ GL(κ₁, ℂ)` and `G₂ ⊆ GL(κ₂, ℂ)` the product sits inside `GL(κ₁ ⊕ κ₂, ℂ)` as the\nblock-diagonal matrices `diag(g₁, g₂)` with `g₁ ∈ G₁` and `g₂ ∈ G₂`. Taking the two diagonal\nblocks is a continuous left inverse of `(A₁, A₂) ↦ diag(A₁, A₂)`, so this embedding is\nclosed, and so is the induced embedding of pairs of invertible matrices. The product group is\nthe image of the closed set `G₁ × G₂` under it, and so it is closed.\n\nThe Lie algebra of the product is the direct sum of the Lie algebras. A block-diagonal\nmatrix `diag(X₁, X₂)` of generators is a generator of the product, since the exponential of\na block-diagonal matrix is taken blockwise. Conversely, the one-parameter subgroup of a\ngenerator of the product lies in the closed subspace of block-diagonal matrices, so the\ngenerator, its derivative at `t = 0`, does too, and its diagonal blocks are generators.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.prod` : the product of two global gauge groups.\n- `GlobalGaugeGroup.mem_prod_iff` : the elements of the product are the block-diagonal\n  matrices `diag(g₁, g₂)` with `g₁ ∈ G₁` and `g₂ ∈ G₂`.\n- `GlobalGaugeGroup.prodGroupEquiv` : the elements of the product are the pairs of elements of\n  the factors.\n- `GlobalGaugeGroup.exp_smul_eq_fromBlocks_of_mem_lieAlgebra_prod` : the exponential of a\n  generator of the product is taken blockwise.\n- `GlobalGaugeGroup.mem_lieAlgebra_prod_iff` : the generators of the product are the\n  block-diagonal matrices of generators.\n\n## iii. Table of contents\n\n- A. The product of global gauge groups\n  - A.1. Pairs of elements\n- B. The Lie algebra of the product\n  - B.1. The generators of the product\n\n## iv. References\n\n* None.",
+   "title": "The Lie algebra of a product of global gauge groups",
+   "doc": "The generators of the product of two global gauge groups.\n\n## i. Overview\n\nThe Lie algebra of the product is the direct sum of the Lie algebras. A block-diagonal\nmatrix `diag(X₁, X₂)` of generators is a generator of the product, since the exponential of\na block-diagonal matrix is taken blockwise. Conversely, the one-parameter subgroup of a\ngenerator of the product lies in the closed subspace of block-diagonal matrices, so the\ngenerator, its derivative at `t = 0`, does too, and its diagonal blocks are generators.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.exp_smul_eq_fromBlocks_of_mem_lieAlgebra_prod` : the exponential of a\n  generator of the product is taken blockwise.\n- `GlobalGaugeGroup.mem_lieAlgebra_prod_iff` : the generators of the product are the\n  block-diagonal matrices of generators.\n\n## iii. Table of contents\n\n- A. The generators of the product\n\n## iv. References\n\n* None.",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 66,
-     "text": "## A. The product of global gauge groups"
-    },
-    {
-     "line": 108,
-     "text": "### A.1. Pairs of elements"
-    },
-    {
-     "line": 152,
-     "text": "## B. The Lie algebra of the product\n\n### B.1. The generators of the product"
+     "line": 50,
+     "text": "## A. The generators of the product"
     }
    ],
    "declarations": [
     {
-     "name": "GlobalGaugeGroup.prod",
-     "kind": "def",
-     "line": 76,
-     "doc": "The product of two global gauge groups `G₁` and `G₂`, made of the block-diagonal matrices\n`diag(g₁, g₂)` with `g₁ ∈ G₁` and `g₂ ∈ G₂`. It is the image of `G₁ × G₂` under the\nblock-diagonal embedding of pairs of invertible matrices, which is closed since taking the\ntwo diagonal blocks is a continuous left inverse.",
-     "statement": "def prod : GlobalGaugeGroup (κ₁ ⊕ κ₂)",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.mem_prod_iff",
-     "kind": "lemma",
-     "line": 99,
-     "doc": "The elements of the product are the block-diagonal matrices `diag(g₁, g₂)` with\n`g₁ ∈ G₁` and `g₂ ∈ G₂`.",
-     "statement": "lemma mem_prod_iff {g : GeneralLinearGroup (κ₁ ⊕ κ₂) ℂ} :\n    g ∈ (G₁.prod G₂).toSubgroup ↔ ∃ g₁ ∈ G₁.toSubgroup, ∃ g₂ ∈ G₂.toSubgroup,\n      fromBlocks (g₁ : Matrix κ₁ κ₁ ℂ) 0 0 (g₂ : Matrix κ₂ κ₂ ℂ) = g",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.prodGroupHom",
-     "kind": "def",
-     "line": 115,
-     "doc": "The pair `(g₁, g₂)` as the element `diag(g₁, g₂)` of the product.",
-     "statement": "noncomputable def prodGroupHom : G₁.toSubgroup × G₂.toSubgroup →* (G₁.prod G₂).toSubgroup",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.prodGroupHom_val",
-     "kind": "lemma",
-     "line": 125,
-     "doc": "",
-     "statement": "lemma prodGroupHom_val (g : G₁.toSubgroup × G₂.toSubgroup) :\n    (((prodGroupHom G₁ G₂ g : (G₁.prod G₂).toSubgroup) : GeneralLinearGroup (κ₁ ⊕ κ₂) ℂ) :\n      Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ) = fromBlocks ((g.1 : GeneralLinearGroup κ₁ ℂ) :\n        Matrix κ₁ κ₁ ℂ) 0 0 ((g.2 : GeneralLinearGroup κ₂ ℂ) : Matrix κ₂ κ₂ ℂ)",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.prodGroupHom_surjective",
-     "kind": "lemma",
-     "line": 131,
-     "doc": "Every element of the product is a block-diagonal matrix `diag(g₁, g₂)`.",
-     "statement": "lemma prodGroupHom_surjective : Function.Surjective (prodGroupHom G₁ G₂)",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.prodGroupHom_injective",
-     "kind": "lemma",
-     "line": 137,
-     "doc": "A block-diagonal matrix determines its two blocks.",
-     "statement": "lemma prodGroupHom_injective : Function.Injective (prodGroupHom G₁ G₂)",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.prodGroupEquiv",
-     "kind": "def",
-     "line": 144,
-     "doc": "The elements of the product of two global gauge groups are the pairs of their elements, as\nblock-diagonal matrices.",
-     "statement": "noncomputable def prodGroupEquiv : G₁.toSubgroup × G₂.toSubgroup ≃* (G₁.prod G₂).toSubgroup",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.prodGroupEquiv_apply",
-     "kind": "lemma",
-     "line": 149,
-     "doc": "",
-     "statement": "lemma prodGroupEquiv_apply (g : G₁.toSubgroup × G₂.toSubgroup) :\n    prodGroupEquiv G₁ G₂ g = prodGroupHom G₁ G₂ g",
-     "sorry": false
-    },
-    {
      "name": "GlobalGaugeGroup.fromBlocks_mem_lieAlgebra_prod",
      "kind": "lemma",
-     "line": 162,
+     "line": 58,
      "doc": "A block-diagonal matrix `diag(X₁, X₂)` of generators of `G₁` and `G₂` is a generator of\nthe product, since its exponential is taken blockwise.",
      "statement": "lemma fromBlocks_mem_lieAlgebra_prod {X₁ : Matrix κ₁ κ₁ ℂ} {X₂ : Matrix κ₂ κ₂ ℂ}\n    (hX₁ : X₁ ∈ G₁.lieAlgebra) (hX₂ : X₂ ∈ G₂.lieAlgebra) :\n    fromBlocks X₁ 0 0 X₂ ∈ (G₁.prod G₂).lieAlgebra",
      "sorry": false
@@ -5740,7 +5818,7 @@
     {
      "name": "GlobalGaugeGroup.eq_fromBlocks_of_mem_lieAlgebra_prod",
      "kind": "lemma",
-     "line": 176,
+     "line": 69,
      "doc": "A generator of the product is block-diagonal. Its one-parameter subgroup lies in the\nclosed subspace of block-diagonal matrices, and so does its derivative at `t = 0`.",
      "statement": "lemma eq_fromBlocks_of_mem_lieAlgebra_prod {X : Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ}\n    (hX : X ∈ (G₁.prod G₂).lieAlgebra) : X = fromBlocks X.toBlocks₁₁ 0 0 X.toBlocks₂₂",
      "sorry": false
@@ -5748,7 +5826,7 @@
     {
      "name": "GlobalGaugeGroup.toBlocks_mem_lieAlgebra_of_mem_lieAlgebra_prod",
      "kind": "lemma",
-     "line": 205,
+     "line": 98,
      "doc": "The diagonal blocks of a generator of the product are generators of `G₁` and `G₂`.",
      "statement": "lemma toBlocks_mem_lieAlgebra_of_mem_lieAlgebra_prod {X : Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ}\n    (hX : X ∈ (G₁.prod G₂).lieAlgebra) :\n    X.toBlocks₁₁ ∈ G₁.lieAlgebra ∧ X.toBlocks₂₂ ∈ G₂.lieAlgebra",
      "sorry": false
@@ -5756,7 +5834,7 @@
     {
      "name": "GlobalGaugeGroup.exp_smul_eq_fromBlocks_of_mem_lieAlgebra_prod",
      "kind": "lemma",
-     "line": 231,
+     "line": 124,
      "doc": "The exponential of a generator of the product is the block-diagonal matrix of the\nexponentials of its diagonal blocks.",
      "statement": "lemma exp_smul_eq_fromBlocks_of_mem_lieAlgebra_prod {X : Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ}\n    (hX : X ∈ (G₁.prod G₂).lieAlgebra) (t : ℝ) :\n    exp (t • X) = fromBlocks (exp (t • X.toBlocks₁₁)) 0 0 (exp (t • X.toBlocks₂₂))",
      "sorry": false
@@ -5764,7 +5842,7 @@
     {
      "name": "GlobalGaugeGroup.mem_lieAlgebra_prod_iff",
      "kind": "lemma",
-     "line": 239,
+     "line": 132,
      "doc": "The generators of the product of global gauge groups are the block-diagonal matrices\n`diag(X₁, X₂)` with `X₁` a generator of `G₁` and `X₂` a generator of `G₂`.",
      "statement": "lemma mem_lieAlgebra_prod_iff {X : Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ} :\n    X ∈ (G₁.prod G₂).lieAlgebra ↔\n      ∃ X₁ ∈ G₁.lieAlgebra, ∃ X₂ ∈ G₂.lieAlgebra, X = fromBlocks X₁ 0 0 X₂",
      "sorry": false
@@ -9069,68 +9147,32 @@
   {
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1",
-   "title": "The global gauge group U(1)",
-   "doc": "The group of phases, as a global gauge group.\n\n## i. Overview\n\nThe gauge group of electromagnetism, and of weak hypercharge in the Standard Model, is\n`U(1)`. It is the group of complex numbers of modulus one, the phases `e^{iθ}`, acting on a\ncharged field by multiplication. As a global gauge group it is the group of unitary `1 × 1`\ncomplex matrices, and an invertible `1 × 1` matrix lies in it exactly when its entry has\nmodulus one.\n\nIts generators are the anti-hermitian `1 × 1` matrices, the imaginary numbers `i θ`, whose\nexponentials `e^{i t θ}` are phases. The hermitian generator of physics is the real charge\n`θ`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.U1` : the global gauge group `U(1)`.\n- `GlobalGaugeGroup.mem_U1_iff` : an invertible `1 × 1` matrix lies in `U(1)` exactly when\n  its entry has modulus one.\n- `GlobalGaugeGroup.mem_lieAlgebra_U1` : anti-hermitian `1 × 1` matrices are generators of\n  `U(1)`.\n- `GlobalGaugeGroup.exists_eq_I_smul_scalar_of_mem_lieAlgebra_U1` : generators of `U(1)` are\n  imaginary scalars.\n\n## iii. Table of contents\n\n- A. The group U(1)\n- B. Elements as phases\n- C. The Lie algebra of U(1)\n\n## iv. References\n\n* None.",
+   "title": "The phases and the Lie algebra of U(1)",
+   "doc": "The elements of the global gauge group `U(1)` as phases, and its imaginary generators.\n\n## i. Overview\n\nAn invertible `1 × 1` complex matrix lies in the global gauge group `U(1)` exactly when its\nentry has modulus one.\n\nIts generators are the anti-hermitian `1 × 1` matrices, the imaginary numbers `i θ`, whose\nexponentials `e^{i t θ}` are phases. The hermitian generator of physics is the real charge\n`θ`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.mem_U1_iff` : an invertible `1 × 1` matrix lies in `U(1)` exactly when\n  its entry has modulus one.\n- `GlobalGaugeGroup.mem_lieAlgebra_U1` : anti-hermitian `1 × 1` matrices are generators of\n  `U(1)`.\n- `GlobalGaugeGroup.exists_eq_I_smul_scalar_of_mem_lieAlgebra_U1` : generators of `U(1)` are\n  imaginary scalars.\n\n## iii. Table of contents\n\n- A. Elements as phases\n- B. The Lie algebra of U(1)\n\n## iv. References\n\n* None.",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 56,
-     "text": "## A. The group U(1)"
+     "line": 52,
+     "text": "## A. Elements as phases"
     },
     {
-     "line": 70,
-     "text": "## B. Elements as phases"
-    },
-    {
-     "line": 117,
-     "text": "## C. The Lie algebra of U(1)"
+     "line": 75,
+     "text": "## B. The Lie algebra of U(1)"
     }
    ],
    "declarations": [
     {
-     "name": "GlobalGaugeGroup.U1",
-     "kind": "def",
-     "line": 63,
-     "doc": "The global gauge group `U(1)`, the unitary `1 × 1` complex matrices.",
-     "statement": "def U1 : GlobalGaugeGroup (Fin 1)",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.mem_U1_iff_mem_unitaryGroup",
-     "kind": "lemma",
-     "line": 66,
-     "doc": "",
-     "statement": "lemma mem_U1_iff_mem_unitaryGroup {g : GeneralLinearGroup (Fin 1) ℂ} :\n    g ∈ U1.toSubgroup ↔ (g : Matrix (Fin 1) (Fin 1) ℂ) ∈ unitaryGroup (Fin 1) ℂ",
-     "sorry": false
-    },
-    {
      "name": "GlobalGaugeGroup.mem_U1_iff",
      "kind": "lemma",
-     "line": 78,
+     "line": 60,
      "doc": "An invertible `1 × 1` matrix lies in `U(1)` exactly when its entry is a phase, of\nmodulus one.",
      "statement": "lemma mem_U1_iff {g : GeneralLinearGroup (Fin 1) ℂ} :\n    g ∈ U1.toSubgroup ↔ ‖(g : Matrix (Fin 1) (Fin 1) ℂ) 0 0‖ = 1",
      "sorry": false
     },
     {
-     "name": "GlobalGaugeGroup.U1.groupEquiv",
-     "kind": "def",
-     "line": 95,
-     "doc": "The phases are the elements of the global gauge group `U(1)`, as scalar `1 × 1`\nmatrices.",
-     "statement": "noncomputable def U1.groupEquiv : unitary ℂ ≃* U1.toSubgroup",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.U1.groupEquiv_val",
-     "kind": "lemma",
-     "line": 113,
-     "doc": "",
-     "statement": "lemma U1.groupEquiv_val (u : unitary ℂ) :\n    (((U1.groupEquiv u : U1.toSubgroup) : GeneralLinearGroup (Fin 1) ℂ) :\n      Matrix (Fin 1) (Fin 1) ℂ) = scalar (Fin 1) (u : ℂ)",
-     "sorry": false
-    },
-    {
      "name": "GlobalGaugeGroup.mem_lieAlgebra_U1",
      "kind": "lemma",
-     "line": 125,
+     "line": 83,
      "doc": "An anti-hermitian `1 × 1` matrix is a generator of `U(1)`. Its exponential is unitary,\nwith conjugate transpose the exponential of `−X`.",
      "statement": "lemma mem_lieAlgebra_U1 {X : Matrix (Fin 1) (Fin 1) ℂ} (hX : star X = -X) :\n    X ∈ U1.lieAlgebra",
      "sorry": false
@@ -9138,7 +9180,7 @@
     {
      "name": "GlobalGaugeGroup.exists_eq_I_smul_scalar_of_mem_lieAlgebra_U1",
      "kind": "lemma",
-     "line": 138,
+     "line": 96,
      "doc": "A generator of `U(1)` is an imaginary scalar `i a` with `a` real. The entry of `exp (X)` is\n`exp (x)` and has modulus one, so `x` has vanishing real part.",
      "statement": "lemma exists_eq_I_smul_scalar_of_mem_lieAlgebra_U1 {X : Matrix (Fin 1) (Fin 1) ℂ}\n    (hX : X ∈ U1.lieAlgebra) : ∃ a : ℝ, X = Complex.I • scalar (Fin 1) (a : ℂ)",
      "sorry": false

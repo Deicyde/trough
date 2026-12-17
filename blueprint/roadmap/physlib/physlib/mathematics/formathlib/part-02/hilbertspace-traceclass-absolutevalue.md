@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: ContinuousLinearMap.IsTraceClass.iff_summable_of_nonneg, ContinuousLinearMap.IsTraceClass.abs_iff, ContinuousLinearMap.IsTraceClass.iff_summable_abs
+lean: ContinuousLinearMap.TraceClass.abs, ContinuousLinearMap.TraceClass.toOperator_abs, ContinuousLinearMap.IsTraceClass.iff_summable_of_nonneg, ContinuousLinearMap.IsTraceClass.abs_iff, ContinuousLinearMap.IsTraceClass.iff_summable_abs
 statement: formalized
 proof: formalized
 ---
 
 # The absolute value of a trace-class operator
 
-The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.AbsoluteValue`, [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean): 3 declarations, 3 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.AbsoluteValue`, [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean): 5 declarations, 5 with a docstring.
 
 > An operator `T` is trace class exactly when the diagonal sum of `|T|` is finite.
 
@@ -20,6 +20,7 @@ The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.AbsoluteValue
 
 ## ii. Key results
 
+> - `ContinuousLinearMap.TraceClass.abs` : the absolute value `|T|` as a trace-class operator.
 > - `ContinuousLinearMap.IsTraceClass.iff_summable_of_nonneg` : positive trace-class operators.
 > - `ContinuousLinearMap.IsTraceClass.abs_iff` : `|T|` is trace class exactly when `T` is.
 > - `ContinuousLinearMap.IsTraceClass.iff_summable_abs` : trace-class operators by the diagonal sum
@@ -27,9 +28,28 @@ The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.AbsoluteValue
 
 ## iv. References
 
-## A. Positive operators
+## A. The trace-class absolute value
 
-**`ContinuousLinearMap.IsTraceClass.iff_summable_of_nonneg`**, a lemma, [line 50](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean#L50).
+**`ContinuousLinearMap.TraceClass.abs`**, a def, [line 52](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean#L52).
+
+> The absolute value `|T|` of a trace-class operator `T` as a trace-class operator.
+
+```lean
+noncomputable def TraceClass.abs (T : TraceClass H) : TraceClass H
+```
+
+**`ContinuousLinearMap.TraceClass.toOperator_abs`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean#L56).
+
+> The operator of `|T|` is the absolute value of the operator of `T`.
+
+```lean
+lemma TraceClass.toOperator_abs (T : TraceClass H) :
+    TraceClass.toOperator T.abs = CFC.abs (TraceClass.toOperator T)
+```
+
+## B. Positive operators
+
+**`ContinuousLinearMap.IsTraceClass.iff_summable_of_nonneg`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean#L65).
 
 > A positive operator is trace class exactly when its diagonal sum is finite.
 
@@ -38,9 +58,9 @@ lemma iff_summable_of_nonneg (hT : 0 ≤ T) (b : HilbertBasis ι ℂ H) :
     T.IsTraceClass ↔ Summable fun i ↦ ⟪b i, T (b i)⟫_ℂ
 ```
 
-## B. The absolute value
+## C. The absolute value
 
-**`ContinuousLinearMap.IsTraceClass.abs_iff`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean#L67).
+**`ContinuousLinearMap.IsTraceClass.abs_iff`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean#L82).
 
 > The absolute value of an operator is trace class exactly when the operator is.
 
@@ -48,7 +68,7 @@ lemma iff_summable_of_nonneg (hT : 0 ≤ T) (b : HilbertBasis ι ℂ H) :
 lemma abs_iff : (CFC.abs T).IsTraceClass ↔ T.IsTraceClass
 ```
 
-**`ContinuousLinearMap.IsTraceClass.iff_summable_abs`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean#L75).
+**`ContinuousLinearMap.IsTraceClass.iff_summable_abs`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean#L90).
 
 > An operator is trace class exactly when the diagonal sum of its absolute value is finite.
 
@@ -59,13 +79,9 @@ lemma iff_summable_abs (b : HilbertBasis ι ℂ H) :
 
 ## Depends on
 
-- [Trace-class operators (Physlib)](hilbertspace-traceclass-basic.md)
-
-## Proof depends on
-
 - [Polar decomposition](hilbertspace-polardecomposition.md)
 - [The ideal of trace-class operators](hilbertspace-traceclass-ideal.md)
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean)
+- [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The Lie product formula
 
-The module `PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.LieProductFormula`, [PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean): 6 declarations, 6 with a docstring.
+The module `PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.LieProductFormula`, [PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean): 6 declarations, 6 with a docstring.
 
 > The exponential of a sum as a limit of products of exponentials.
 
@@ -45,7 +45,7 @@ The module `PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.LieProdu
 
 ## A. Norm bounds
 
-**`NormedSpace.norm_exp_le_exp_norm`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L74).
+**`NormedSpace.norm_exp_le_exp_norm`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L74).
 
 > The exponential is bounded by the real exponential of the norm, term by term in the
 > exponential series.
@@ -54,7 +54,7 @@ The module `PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.LieProdu
 lemma norm_exp_le_exp_norm (x : 𝔸) : ‖exp x‖ ≤ Real.exp ‖x‖
 ```
 
-**`NormedSpace.norm_pow_sub_pow_le`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L85).
+**`NormedSpace.norm_pow_sub_pow_le`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L85).
 
 > The difference of two `n`-th powers, by telescoping:
 > `‖a ^ n − b ^ n‖ ≤ n M ^ n ‖a − b‖` when `‖a‖, ‖b‖ ≤ M` and `1 ≤ M`.
@@ -66,7 +66,7 @@ lemma norm_pow_sub_pow_le {a b : 𝔸} {M : ℝ} (hM : 1 ≤ M) (ha : ‖a‖ �
 
 ## B. Powers approximating the exponential
 
-**`NormedSpace.tendsto_pow_of_tendsto_nat_smul_sub_exp`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L113).
+**`NormedSpace.tendsto_pow_of_tendsto_nat_smul_sub_exp`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L113).
 
 > If `a n` agrees with `exp (Z / n)` up to an error small compared with `1 / n`, then
 > `a n ^ n → exp Z`. The powers are compared by telescoping, `norm_pow_sub_pow_le`, with both
@@ -80,7 +80,7 @@ lemma tendsto_pow_of_tendsto_nat_smul_sub_exp {a : ℕ → 𝔸} {Z : 𝔸}
 
 ## C. The Lie product formula
 
-**`NormedSpace.tendsto_nat_smul_exp_mul_exp_sub_exp`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L173).
+**`NormedSpace.tendsto_nat_smul_exp_mul_exp_sub_exp`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L173).
 
 > The curves `t ↦ exp (t X) exp (t Y)` and `t ↦ exp (t (X + Y))` agree to first order at
 > `t = 0`: `n (exp (X / n) exp (Y / n) − exp ((X + Y) / n)) → 0`.
@@ -91,7 +91,7 @@ lemma tendsto_nat_smul_exp_mul_exp_sub_exp (X Y : 𝔸) :
       exp ((n : ℝ)⁻¹ • (X + Y)))) atTop (𝓝 0)
 ```
 
-**`NormedSpace.tendsto_exp_mul_exp_pow`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L190).
+**`NormedSpace.tendsto_exp_mul_exp_pow`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L190).
 
 > **The Lie product formula**: `(exp (X / n) exp (Y / n)) ^ n → exp (X + Y)`.
 
@@ -103,7 +103,7 @@ lemma tendsto_exp_mul_exp_pow (X Y : 𝔸) :
 
 ## D. Powers along a curve
 
-**`NormedSpace.tendsto_pow_of_hasDerivAt`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L203).
+**`NormedSpace.tendsto_pow_of_hasDerivAt`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean#L203).
 
 > For a curve `γ` with `γ 0 = 1` and derivative `X` at `0`, `γ (t / n) ^ n → exp (t X)`.
 > The curves `s ↦ γ (s t)` and `s ↦ exp (s t X)` agree to first order at `s = 0`.
@@ -119,4 +119,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean)
+- [PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean)

@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: ProbabilisticTheory.Effect, ProbabilisticTheory.Effect.mem_iff_mem_posCone_and_one_sub_mem_posCone, ProbabilisticTheory.Effect.instZero, ProbabilisticTheory.Effect.instOne, ProbabilisticTheory.Effect.instNonempty, ProbabilisticTheory.Effect.coe_zero, ProbabilisticTheory.Effect.coe_one, ProbabilisticTheory.Effect.exists_pos_smul_mem
+lean: ProbabilisticTheory.Effect, ProbabilisticTheory.Effect.mem_iff_mem_posCone_and_one_sub_mem_posCone, ProbabilisticTheory.Effect.instZero, ProbabilisticTheory.Effect.instOne, ProbabilisticTheory.Effect.instNonempty, ProbabilisticTheory.Effect.instFunLike, ProbabilisticTheory.Effect.coe_coe, ProbabilisticTheory.Effect.coe_zero
 statement: formalized
 proof: formalized
 ---
 
 # Effects (Physlib)
 
-The module `Physlib.ProbabilisticTheory.Effect.Basic`, [Physlib/ProbabilisticTheory/Effect/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Effect/Basic.lean): 8 declarations, 3 with a docstring.
+The module `Physlib.ProbabilisticTheory.Effect.Basic`, [Physlib/ProbabilisticTheory/Effect/Basic.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean): 10 declarations, 4 with a docstring.
 
 ## i. Overview
 
@@ -33,7 +33,7 @@ The module `Physlib.ProbabilisticTheory.Effect.Basic`, [Physlib/ProbabilisticThe
 
 ## A. Effects
 
-**`ProbabilisticTheory.Effect`**, an abbrev, [line 52](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Effect/Basic.lean#L52).
+**`ProbabilisticTheory.Effect`**, an abbrev, [line 52](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean#L52).
 
 > A bounded measurement outcome.
 
@@ -41,7 +41,7 @@ The module `Physlib.ProbabilisticTheory.Effect.Basic`, [Physlib/ProbabilisticThe
 abbrev ProbabilisticTheory.Effect (P : ProbabilisticTheory)
 ```
 
-**`ProbabilisticTheory.Effect.mem_iff_mem_posCone_and_one_sub_mem_posCone`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Effect/Basic.lean#L59).
+**`ProbabilisticTheory.Effect.mem_iff_mem_posCone_and_one_sub_mem_posCone`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean#L59).
 
 > An effect is a positive element whose complement from the order unit is positive.
 
@@ -50,37 +50,52 @@ lemma mem_iff_mem_posCone_and_one_sub_mem_posCone {A : P.Observables} :
     A ∈ P.Effect ↔ A ∈ PosCone P ∧ 1 - A ∈ PosCone P
 ```
 
-**`ProbabilisticTheory.Effect.instZero`**, an instance, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Effect/Basic.lean#L63).
+**`ProbabilisticTheory.Effect.instZero`**, an instance, [line 63](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean#L63).
 
 ```lean
 instance instZero : Zero P.Effect
 ```
 
-**`ProbabilisticTheory.Effect.instOne`**, an instance, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Effect/Basic.lean#L65).
+**`ProbabilisticTheory.Effect.instOne`**, an instance, [line 65](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean#L65).
 
 ```lean
 instance instOne : One P.Effect
 ```
 
-**`ProbabilisticTheory.Effect.instNonempty`**, an instance, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Effect/Basic.lean#L67).
+**`ProbabilisticTheory.Effect.instNonempty`**, an instance, [line 67](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean#L67).
 
 ```lean
 instance instNonempty : Nonempty P.Effect
 ```
 
-**`ProbabilisticTheory.Effect.coe_zero`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Effect/Basic.lean#L69).
+**`ProbabilisticTheory.Effect.instFunLike`**, an instance, [line 70](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean#L70).
+
+> An effect is evaluated as the observable it is.
+
+```lean
+instance instFunLike {α β : Type*} [FunLike P.Observables α β] : FunLike P.Effect α β
+```
+
+**`ProbabilisticTheory.Effect.coe_coe`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean#L74).
+
+```lean
+lemma coe_coe {α β : Type*} [FunLike P.Observables α β] (e : P.Effect) :
+    ⇑(e : P.Observables) = e
+```
+
+**`ProbabilisticTheory.Effect.coe_zero`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean#L77).
 
 ```lean
 lemma coe_zero : ((0 : P.Effect) : P.Observables) = 0
 ```
 
-**`ProbabilisticTheory.Effect.coe_one`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Effect/Basic.lean#L71).
+**`ProbabilisticTheory.Effect.coe_one`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean#L79).
 
 ```lean
 lemma coe_one : ((1 : P.Effect) : P.Observables) = 1
 ```
 
-**`ProbabilisticTheory.Effect.exists_pos_smul_mem`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Effect/Basic.lean#L75).
+**`ProbabilisticTheory.Effect.exists_pos_smul_mem`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean#L83).
 
 > Every nonnegative observable becomes an effect after scaling it down by a large enough
 > positive real: the effect interval reaches in every direction the positive cone does.
@@ -96,4 +111,4 @@ lemma exists_pos_smul_mem {B : P.Observables} (hB : 0 ≤ B) :
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/Effect/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Effect/Basic.lean)
+- [Physlib/ProbabilisticTheory/Effect/Basic.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Effect/Basic.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Pontryagin characters are positive-definite atoms
 
-The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.PositiveDefinite.AdditiveCharacter`, [PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/AdditiveCharacter.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/AdditiveCharacter.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.PositiveDefinite.AdditiveCharacter`, [PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/AdditiveCharacter.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/AdditiveCharacter.lean): 1 declaration, 1 with a docstring.
 
 > A continuous character of a topological abelian group becomes a continuous function on the additive
 > group after transporting `G` to `Multiplicative G`.
@@ -32,7 +32,7 @@ The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.PositiveDefinite.AdditiveC
 
 ## A. Development
 
-**`PontryaginDual.isPositiveDefiniteSub`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/AdditiveCharacter.lean#L54).
+**`PontryaginDual.isPositiveDefiniteSub`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/AdditiveCharacter.lean#L54).
 
 > Precomposing a Pontryagin character with `Multiplicative.ofAdd` gives a continuous function in
 > subtraction-positive-definite form.
@@ -51,4 +51,4 @@ lemma isPositiveDefiniteSub
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/AdditiveCharacter.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/AdditiveCharacter.lean)
+- [PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/AdditiveCharacter.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/AdditiveCharacter.lean)

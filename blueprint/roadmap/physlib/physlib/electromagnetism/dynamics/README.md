@@ -1,6 +1,6 @@
 # Dynamics
 
-The folder [Physlib/Electromagnetism/Dynamics/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/Dynamics): 6 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/Electromagnetism/Dynamics/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Electromagnetism/Dynamics): 6 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [Free space](basic.md)
 - [The Lorentz Current Density (Electromagnetism/Dynamics/CurrentDensity)](currentdensity.md)

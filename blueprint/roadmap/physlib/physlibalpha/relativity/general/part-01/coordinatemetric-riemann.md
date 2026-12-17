@@ -8,7 +8,7 @@ proof: formalized
 
 # Coordinate Riemann curvature
 
-The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Riemann`, [PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean): 13 declarations, 13 with a docstring.
+The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Riemann`, [PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean): 13 declarations, 13 with a docstring.
 
 > Mixed-index `(1, 3)` Riemann curvature tensor of a spacetime coordinate metric field.
 
@@ -48,7 +48,7 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Riemann`, [PhyslibA
 > Differentiating the Levi-Civita Christoffel symbols gives the mixed-index `(1, 3)` Riemann tensor
 > `R^ρ_{σμν}` in the commutator convention `[∇_μ, ∇_ν] V^ρ = R^ρ_{σμν} V^σ`.
 
-**`GeneralRelativity.CoordinateMetric.riemannComp`**, a def, [line 74](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L74).
+**`GeneralRelativity.CoordinateMetric.riemannComp`**, a def, [line 74](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L74).
 
 > Mixed-index components of the coordinate Riemann curvature tensor of a metric on `SpaceTime d`:
 > `R^ρ_{σμν} = ∂_μ Γ^ρ_{νσ} - ∂_ν Γ^ρ_{μσ} + Γ^ρ_{μλ} Γ^λ_{νσ} - Γ^ρ_{νλ} Γ^λ_{μσ}`.
@@ -58,7 +58,7 @@ noncomputable def riemannComp {d : ℕ} (C : CoordinateMetric d)
     (x : SpaceTime d) (ρ σ μ ν : Fin 1 ⊕ Fin d) : ℝ
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemann`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L82).
+**`GeneralRelativity.CoordinateMetric.riemann`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L82).
 
 > Mixed-index `(1, 3)` Riemann curvature tensor of a coordinate metric on `SpaceTime d`.
 
@@ -67,7 +67,7 @@ noncomputable def riemann {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :
     ℝT[d, .up, .down, .down, .down]
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemannComp_formula`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L88).
+**`GeneralRelativity.CoordinateMetric.riemannComp_formula`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L88).
 
 > Explicit spacetime-derivative formula for `riemannComp`.
 
@@ -81,7 +81,7 @@ lemma riemannComp_formula {d : ℕ} (C : CoordinateMetric d)
               - C.christoffel x ρ ν l * C.christoffel x l μ σ)
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemann_basis_repr_apply`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L99).
+**`GeneralRelativity.CoordinateMetric.riemann_basis_repr_apply`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L99).
 
 > Standard-basis components of `CoordinateMetric.riemann` agree with `riemannComp`.
 
@@ -91,7 +91,7 @@ lemma riemann_basis_repr_apply {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime
     (Tensor.basis _).repr (C.riemann x) b = C.riemannComp x (b 0) (b 1) (b 2) (b 3)
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemann_eq_riemannOfConnection`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L106).
+**`GeneralRelativity.CoordinateMetric.riemann_eq_riemannOfConnection`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L106).
 
 > The coordinate Riemann tensor equals `riemannOfConnection` evaluated at the metric's
 > Christoffel symbols and their spacetime partial derivatives.
@@ -103,7 +103,7 @@ lemma riemann_eq_riemannOfConnection {d : ℕ} (C : CoordinateMetric d) (x : Spa
         (fun α a b c => ∂_ α (fun z => C.christoffel z a b c) x)
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemannComp_skew_last`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L114).
+**`GeneralRelativity.CoordinateMetric.riemannComp_skew_last`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L114).
 
 > Antisymmetry of `riemannComp` in its last two curvature indices,
 > `R^ρ_{σμν} = -R^ρ_{σνμ}`.
@@ -114,7 +114,7 @@ lemma riemannComp_skew_last {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
     C.riemannComp x ρ σ μ ν = -C.riemannComp x ρ σ ν μ
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemann_skew_last`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L122).
+**`GeneralRelativity.CoordinateMetric.riemann_skew_last`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L122).
 
 > Antisymmetry of the coordinate Riemann tensor in its last two curvature indices,
 > `R^ρ_{σμν} = -R^ρ_{σνμ}`.
@@ -124,7 +124,7 @@ lemma riemann_skew_last {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :
     {C.riemann x | ρ σ μ ν = -(C.riemann x | ρ σ ν μ)}ᵀ
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemannComp_first_bianchi`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L128).
+**`GeneralRelativity.CoordinateMetric.riemannComp_first_bianchi`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L128).
 
 > Algebraic first Bianchi identity for the coordinate Riemann components,
 > `R^ρ_{σμν} + R^ρ_{μνσ} + R^ρ_{νσμ} = 0`.
@@ -135,7 +135,7 @@ lemma riemannComp_first_bianchi {d : ℕ} (C : CoordinateMetric d) (x : SpaceTim
     C.riemannComp x ρ σ μ ν + C.riemannComp x ρ μ ν σ + C.riemannComp x ρ ν σ μ = 0
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemann_first_bianchi`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L141).
+**`GeneralRelativity.CoordinateMetric.riemann_first_bianchi`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L141).
 
 > Algebraic first Bianchi identity for the coordinate Riemann tensor,
 > `R^ρ_{σμν} + R^ρ_{μνσ} + R^ρ_{νσμ} = 0`.
@@ -151,7 +151,7 @@ lemma riemann_first_bianchi {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
 > a spacetime point, the coordinate Riemann components can be evaluated directly from
 > `riemannOfConnectionComp` using analytic derivatives rather than re-differentiating `g_{ij}`.
 
-**`GeneralRelativity.CoordinateMetric.riemannComp_eq_riemannOfConnectionComp_of_eq`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L164).
+**`GeneralRelativity.CoordinateMetric.riemannComp_eq_riemannOfConnectionComp_of_eq`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L164).
 
 > The coordinate Riemann components agree with `riemannOfConnectionComp` when the connection
 > coefficients match at the evaluation point and the two partial derivatives `∂_μ Γ^ρ_{νσ}` and
@@ -168,7 +168,7 @@ lemma riemannComp_eq_riemannOfConnectionComp_of_eq {d : ℕ} (C : CoordinateMetr
     C.riemannComp x ρ σ μ ν = riemannOfConnectionComp Γ dΓ ρ σ μ ν
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemannComp_eq_riemannOfConnectionComp_of_eventuallyEq`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L180).
+**`GeneralRelativity.CoordinateMetric.riemannComp_eq_riemannOfConnectionComp_of_eventuallyEq`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L180).
 
 > The coordinate Riemann components agree with `riemannOfConnectionComp` when the connection
 > coefficients match at the evaluation point, the differentiated components agree in a neighborhood of
@@ -192,7 +192,7 @@ lemma riemannComp_eq_riemannOfConnectionComp_of_eventuallyEq {d : ℕ} (C : Coor
 > A locally constant metric has identically zero Christoffel symbols in a neighborhood of the
 > point, so its coordinate Riemann curvature tensor vanishes there.
 
-**`GeneralRelativity.CoordinateMetric.riemannComp_const`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L205).
+**`GeneralRelativity.CoordinateMetric.riemannComp_const`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L205).
 
 > If the metric is constant in a neighborhood of a spacetime point, its coordinate Riemann
 > curvature components vanish there.
@@ -203,7 +203,7 @@ lemma riemannComp_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
     C.riemannComp x ρ σ μ ν = 0
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemann_const`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L216).
+**`GeneralRelativity.CoordinateMetric.riemann_const`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L216).
 
 > If the metric is constant in a neighborhood of a spacetime point, its coordinate Riemann
 > curvature tensor vanishes there.
@@ -217,8 +217,8 @@ lemma riemann_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
 ## Depends on
 
 - [Coordinate Christoffel symbols](coordinatemetric-christoffel.md)
-- [Riemann curvature from connection coefficients](../part-02/riemann-ofconnection.md)
+- [Riemann curvature from connection coefficients](../part-03/riemann-ofconnection.md)
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean)
+- [PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean)

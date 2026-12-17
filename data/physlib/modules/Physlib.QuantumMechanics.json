@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean",
@@ -2090,15 +2090,15 @@
    "file": "Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean",
    "module": "Physlib.QuantumMechanics.HilbertSpaces.DensityOperator",
    "title": "Density operators",
-   "doc": "The positive trace-class operators of trace one on the Hilbert space of a quantum system.\n\n## i. Overview\n\nA density operator of a quantum system is a positive trace-class operator of trace one on its\nHilbert space. The Hilbert space can have any dimension.\n\nThe state of a density operator `ρ` assigns the value `tr (ρ A)` to a bounded operator `A`.\nDifferent density operators give different states.\n\n## ii. Key results\n\n- `QuantumMechanics.DensityOperator` : the density operators.\n- `QuantumMechanics.DensityOperator.ofOperator` : a positive operator whose diagonal entries sum to\n  one is a density operator.\n- `QuantumMechanics.DensityOperator.toState` : the state of a density operator.\n- `QuantumMechanics.DensityOperator.toState_injective` : different density operators give\n  different states.\n\n## iii. Table of contents\n\n- A. Density operators\n- B. The state of a density operator\n\n## iv. References\n\n* Reed and Simon, Methods of Modern Mathematical Physics, Vol. I: Functional Analysis, Section\n  VI.6. [ref: Reed1972]",
+   "doc": "The positive trace-class operators of trace one on the Hilbert space of a quantum system.\n\n## i. Overview\n\nA density operator of a quantum system is a positive trace-class operator of trace one on its\nHilbert space. The Hilbert space can have any dimension.\n\nThe state of a density operator `ρ` assigns the value `tr (ρ A)` to a bounded operator `A`.\nDifferent density operators give different states.\n\n## ii. Key results\n\n- `QuantumMechanics.DensityOperator` : the density operators.\n- `QuantumMechanics.DensityOperator.ofOperator` : a positive operator whose diagonal entries sum to\n  one is a density operator.\n- `QuantumMechanics.DensityOperator.isClosed` : the density operators are closed in the trace\n  class, so they are complete.\n- `QuantumMechanics.DensityOperator.toState` : the state of a density operator.\n- `QuantumMechanics.DensityOperator.toState_injective` : different density operators give\n  different states.\n\n## iii. Table of contents\n\n- A. Density operators\n- B. The state of a density operator\n\n## iv. References\n\n* Reed and Simon, Methods of Modern Mathematical Physics, Vol. I: Functional Analysis, Section\n  VI.6. [ref: Reed1972]",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 58,
+     "line": 60,
      "text": "## A. Density operators"
     },
     {
-     "line": 73,
+     "line": 87,
      "text": "## B. The state of a density operator"
     }
    ],
@@ -2106,23 +2106,47 @@
     {
      "name": "QuantumMechanics.DensityOperator",
      "kind": "abbrev",
-     "line": 62,
+     "line": 64,
      "doc": "A density operator is a positive trace-class operator of trace one.",
      "statement": "abbrev DensityOperator",
      "sorry": false
     },
     {
+     "name": "QuantumMechanics.DensityOperator.isClosed",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "The density operators are a closed subset of the trace class.",
+     "statement": "lemma isClosed : IsClosed {ρ : TraceClass H | 0 ≤ ρ.toOperator ∧ ρ.trace = 1}",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 74,
+     "doc": "The density operators are complete in the trace norm.",
+     "statement": "instance : CompleteSpace (DensityOperator H)",
+     "sorry": false
+    },
+    {
      "name": "QuantumMechanics.DensityOperator.ofOperator",
      "kind": "def",
-     "line": 68,
+     "line": 78,
      "doc": "A positive operator is a density operator if its diagonal entries in a Hilbert basis sum to\none.",
      "statement": "def ofOperator {ρ : 𝓑(H)} (hρ : 0 ≤ ρ) (b : HilbertBasis ι ℂ H)\n    (h : HasSum (fun i ↦ ⟪b i, ρ (b i)⟫_ℂ) 1) : DensityOperator H",
      "sorry": false
     },
     {
+     "name": "QuantumMechanics.DensityOperator.norm_eq_one",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "A density operator has trace norm one.",
+     "statement": "lemma norm_eq_one (ρ : DensityOperator H) : ‖ρ.1‖ = 1",
+     "sorry": false
+    },
+    {
      "name": "QuantumMechanics.DensityOperator.toState",
      "kind": "def",
-     "line": 76,
+     "line": 90,
      "doc": "The state of a density operator `ρ` assigns the value `tr (ρ A)` to the operator `A`.",
      "statement": "noncomputable def toState (ρ : DensityOperator H) : (quantum H).State",
      "sorry": false
@@ -2130,7 +2154,7 @@
     {
      "name": "QuantumMechanics.DensityOperator.extend_toState",
      "kind": "lemma",
-     "line": 84,
+     "line": 98,
      "doc": "The state of `ρ` sends `A` to `tr (ρ A)`.",
      "statement": "lemma extend_toState (ρ : DensityOperator H) (A : 𝓑(H)) :\n    ρ.toState.extend A = (ρ.val.mulRight A).trace",
      "sorry": false
@@ -2138,7 +2162,7 @@
     {
      "name": "QuantumMechanics.DensityOperator.toState_apply",
      "kind": "lemma",
-     "line": 91,
+     "line": 105,
      "doc": "The expectation of `A` in the state of `ρ` is the real part of `tr (ρ A)`.",
      "statement": "lemma toState_apply (ρ : DensityOperator H) (A : (quantum H).Observables) :\n    ρ.toState A = (ρ.val.mulRight A).trace.re",
      "sorry": false
@@ -2146,7 +2170,7 @@
     {
      "name": "QuantumMechanics.DensityOperator.toState_injective",
      "kind": "lemma",
-     "line": 97,
+     "line": 111,
      "doc": "Different density operators give different states.",
      "statement": "lemma toState_injective : Function.Injective (toState (H := H))",
      "sorry": false
@@ -7903,15 +7927,15 @@
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
-     "line": 62,
+     "line": 61,
      "text": "## A. Momentum vector operator"
     },
     {
-     "line": 86,
+     "line": 85,
      "text": "## B. Unbounded momentum vector operator"
     },
     {
-     "line": 175,
+     "line": 174,
      "text": "## C. Integration by parts against functions of temperate growth"
     }
    ],
@@ -7919,7 +7943,7 @@
     {
      "name": "QuantumMechanics.momentumCLM",
      "kind": "def",
-     "line": 70,
+     "line": 69,
      "doc": "Component `i` of the momentum operator is the continuous linear map\nfrom `𝓢(Space d, ℂ)` to itself which maps `ψ` to `-iℏ ∂ᵢψ`.",
      "statement": "def momentumCLM : 𝓢(Space d, ℂ) →L[ℂ] 𝓢(Space d, ℂ)",
      "sorry": false
@@ -7927,7 +7951,7 @@
     {
      "name": "QuantumMechanics.momentumCLM_apply_fun",
      "kind": "lemma",
-     "line": 80,
+     "line": 79,
      "doc": "",
      "statement": "lemma momentumCLM_apply_fun (ψ : 𝓢(Space d, ℂ)) : 𝐩 i ψ = (-I * ℏ) • ∂[i] ψ",
      "sorry": false
@@ -7935,7 +7959,7 @@
     {
      "name": "QuantumMechanics.momentumCLM_apply",
      "kind": "lemma",
-     "line": 83,
+     "line": 82,
      "doc": "",
      "statement": "lemma momentumCLM_apply (ψ : 𝓢(Space d, ℂ)) (x : Space d) : 𝐩 i ψ x = -I * ℏ * ∂[i] ψ x",
      "sorry": false
@@ -7943,7 +7967,7 @@
     {
      "name": "QuantumMechanics.momentumOperator",
      "kind": "def",
-     "line": 98,
+     "line": 97,
      "doc": "The momentum operator as a LinearPMap with domain the Schwartz submodule.",
      "statement": "def momentumOperator : SpaceDHilbertSpace d →ₗ.[ℂ] SpaceDHilbertSpace d",
      "sorry": false
@@ -7951,7 +7975,7 @@
     {
      "name": "QuantumMechanics.momentumOperator_apply",
      "kind": "lemma",
-     "line": 105,
+     "line": 104,
      "doc": "",
      "statement": "lemma momentumOperator_apply (ψ : SchwartzSubmodule d) :\n    𝓟 i ψ = schwartzEquiv volume (𝐩 i ((schwartzEquiv volume).symm ψ))",
      "sorry": false
@@ -7959,7 +7983,7 @@
     {
      "name": "QuantumMechanics.momentumOperator_apply_ae",
      "kind": "lemma",
-     "line": 108,
+     "line": 107,
      "doc": "",
      "statement": "lemma momentumOperator_apply_ae (ψ : SchwartzSubmodule d) :\n    𝓟 i ψ =ᵐ[volume] 𝐩 i ((schwartzEquiv volume).symm ψ)",
      "sorry": false
@@ -7967,7 +7991,7 @@
     {
      "name": "QuantumMechanics.momentumOperator_range",
      "kind": "lemma",
-     "line": 112,
+     "line": 111,
      "doc": "",
      "statement": "lemma momentumOperator_range (ψ : SchwartzSubmodule d) : 𝓟 i ψ ∈ SchwartzSubmodule d",
      "sorry": false
@@ -7975,7 +7999,7 @@
     {
      "name": "QuantumMechanics.momentumOperator_hasDenseDomain",
      "kind": "lemma",
-     "line": 115,
+     "line": 114,
      "doc": "",
      "statement": "lemma momentumOperator_hasDenseDomain : (𝓟 i).HasDenseDomain",
      "sorry": false
@@ -7983,7 +8007,7 @@
     {
      "name": "QuantumMechanics.momentumOperator_isSymmetric",
      "kind": "lemma",
-     "line": 117,
+     "line": 116,
      "doc": "",
      "statement": "lemma momentumOperator_isSymmetric : (𝓟 i).IsSymmetric",
      "sorry": false
@@ -7991,7 +8015,7 @@
     {
      "name": "QuantumMechanics.momentumCLM_inner",
      "kind": "lemma",
-     "line": 148,
+     "line": 147,
      "doc": "The momentum operator is symmetric on Schwartz maps, in terms of `momentumCLM`.",
      "statement": "lemma momentumCLM_inner (f g : 𝓢(Space d, ℂ)) :\n    ⟪(schwartzEquiv volume (𝐩 i f) : SpaceDHilbertSpace d), schwartzEquiv volume g⟫_ℂ\n      = ⟪(schwartzEquiv volume f : SpaceDHilbertSpace d), schwartzEquiv volume (𝐩 i g)⟫_ℂ",
      "sorry": false
@@ -7999,7 +8023,7 @@
     {
      "name": "QuantumMechanics.momentumOperator_isUnbounded",
      "kind": "lemma",
-     "line": 155,
+     "line": 154,
      "doc": "",
      "statement": "lemma momentumOperator_isUnbounded : (𝓟 i).IsUnbounded",
      "sorry": false
@@ -8007,7 +8031,7 @@
     {
      "name": "QuantumMechanics.momentumSqOperator",
      "kind": "def",
-     "line": 161,
+     "line": 160,
      "doc": "The square of the momentum operator.",
      "statement": "def momentumSqOperator : SpaceDHilbertSpace d →ₗ.[ℂ] SpaceDHilbertSpace d",
      "sorry": false
@@ -8015,7 +8039,7 @@
     {
      "name": "QuantumMechanics.momentumSqOperator_eq",
      "kind": "lemma",
-     "line": 164,
+     "line": 163,
      "doc": "",
      "statement": "lemma momentumSqOperator_eq :\n    momentumSqOperator (d := d) = sum fun i ↦ (𝓟 i).comp (𝓟 i) (momentumOperator_range i)",
      "sorry": false
@@ -8023,7 +8047,7 @@
     {
      "name": "QuantumMechanics.momentumSqOperator_domain_eq",
      "kind": "lemma",
-     "line": 167,
+     "line": 166,
      "doc": "",
      "statement": "lemma momentumSqOperator_domain_eq : momentumSqOperator.domain = SchwartzSubmodule d",
      "sorry": false
@@ -8031,7 +8055,7 @@
     {
      "name": "QuantumMechanics.integral_mul_momentumCLM",
      "kind": "lemma",
-     "line": 183,
+     "line": 182,
      "doc": "For a function `g` of temperate growth and a Schwartz map `ψ`,\n`∫ g (𝐩ᵢ ψ) = iℏ ∫ (∂ᵢ g) ψ`.",
      "statement": "lemma integral_mul_momentumCLM {g : Space d → ℂ} (hg : g.HasTemperateGrowth)\n    (ψ : 𝓢(Space d, ℂ)) :\n    ∫ x, g x * 𝐩 i ψ x = I * ℏ * ∫ x, ∂[i] g x * ψ x",
      "sorry": false
@@ -8367,39 +8391,39 @@
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
-     "line": 66,
+     "line": 65,
      "text": "## A. Schwartz operators"
     },
     {
-     "line": 73,
+     "line": 72,
      "text": "### A.1. Position vector"
     },
     {
-     "line": 111,
+     "line": 110,
      "text": "### A.2. Radius powers (regularized)"
     },
     {
-     "line": 155,
+     "line": 154,
      "text": "### A.3. Radius powers"
     },
     {
-     "line": 270,
+     "line": 269,
      "text": "#### A.3.1. As limit of regularized operators"
     },
     {
-     "line": 339,
+     "line": 338,
      "text": "## B. Unbounded operators"
     },
     {
-     "line": 346,
+     "line": 345,
      "text": "### B.1. Position vector"
     },
     {
-     "line": 366,
+     "line": 365,
      "text": "### B.2. Radius powers (regularized)"
     },
     {
-     "line": 390,
+     "line": 389,
      "text": "### B.3. Radius powers"
     }
    ],
@@ -8407,7 +8431,7 @@
     {
      "name": "QuantumMechanics.positionCLM",
      "kind": "def",
-     "line": 79,
+     "line": 78,
      "doc": "Component `i` of the position operator is the continuous linear map\nfrom `𝓢(Space d, ℂ)` to itself which maps `ψ` to `xᵢψ`.",
      "statement": "def positionCLM : 𝓢(Space d, ℂ) →L[ℂ] 𝓢(Space d, ℂ)",
      "sorry": false
@@ -8415,7 +8439,7 @@
     {
      "name": "QuantumMechanics.positionCLM_apply_fun",
      "kind": "lemma",
-     "line": 88,
+     "line": 87,
      "doc": "",
      "statement": "lemma positionCLM_apply_fun (ψ : 𝓢(Space d, ℂ)) : 𝐱 i ψ = (fun x : Space d ↦ x i) • ⇑ψ",
      "sorry": false
@@ -8423,7 +8447,7 @@
     {
      "name": "QuantumMechanics.positionCLM_apply",
      "kind": "lemma",
-     "line": 95,
+     "line": 94,
      "doc": "",
      "statement": "lemma positionCLM_apply (ψ : 𝓢(Space d, ℂ)) (x : Space d) : 𝐱 i ψ x = x i * ψ x",
      "sorry": false
@@ -8431,7 +8455,7 @@
     {
      "name": "QuantumMechanics.positionCLM_inner",
      "kind": "lemma",
-     "line": 100,
+     "line": 99,
      "doc": "The position operator is symmetric on Schwartz maps, in terms of `positionCLM`.",
      "statement": "lemma positionCLM_inner (f g : 𝓢(Space d, ℂ)) :\n    ⟪(SpaceDHilbertSpace.schwartzEquiv volume (𝐱 i f) : SpaceDHilbertSpace d),\n      SpaceDHilbertSpace.schwartzEquiv volume g⟫_ℂ\n      = ⟪(SpaceDHilbertSpace.schwartzEquiv volume f : SpaceDHilbertSpace d),\n        SpaceDHilbertSpace.schwartzEquiv volume (𝐱 i g)⟫_ℂ",
      "sorry": false
@@ -8439,7 +8463,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowCLM",
      "kind": "def",
-     "line": 117,
+     "line": 116,
      "doc": "The radius operator to power `s`, regularized by `ε ≠ 0`, is the continuous linear map\nfrom `𝓢(Space d, ℂ)` to itself which maps `ψ` to `(‖x‖² + ε²)^(s/2) • ψ`.",
      "statement": "def radiusRegPowCLM {d : ℕ} (ε : ℝˣ) (s : ℝ) : 𝓢(Space d, ℂ) →L[ℂ] 𝓢(Space d, ℂ)",
      "sorry": false
@@ -8447,7 +8471,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowCLM_apply_fun",
      "kind": "lemma",
-     "line": 126,
+     "line": 125,
      "doc": "",
      "statement": "lemma radiusRegPowCLM_apply_fun {d : ℕ} (ε : ℝˣ) (s : ℝ) (ψ : 𝓢(Space d, ℂ)) :\n    𝐫₀ ε s ψ = fun x ↦ (‖x‖ ^ 2 + ε ^ 2) ^ (s / 2) • ψ x",
      "sorry": false
@@ -8455,7 +8479,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowCLM_apply",
      "kind": "lemma",
-     "line": 134,
+     "line": 133,
      "doc": "",
      "statement": "lemma radiusRegPowCLM_apply {d : ℕ} (ε : ℝˣ) (s : ℝ) (ψ : 𝓢(Space d, ℂ)) (x : Space d) :\n    𝐫₀ ε s ψ x = (‖x‖ ^ 2 + ε ^ 2) ^ (s / 2) • ψ x",
      "sorry": false
@@ -8463,7 +8487,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowCLM_comp_eq",
      "kind": "lemma",
-     "line": 139,
+     "line": 138,
      "doc": "",
      "statement": "lemma radiusRegPowCLM_comp_eq {d : ℕ} (ε : ℝˣ) (s t : ℝ) :\n    𝐫₀[d] ε s ∘L 𝐫₀ ε t = 𝐫₀ ε (s+t)",
      "sorry": false
@@ -8471,7 +8495,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowCLM_zero",
      "kind": "lemma",
-     "line": 145,
+     "line": 144,
      "doc": "",
      "statement": "lemma radiusRegPowCLM_zero {d : ℕ} (ε : ℝˣ) :\n    𝐫₀ ε 0 = ContinuousLinearMap.id ℂ 𝓢(Space d, ℂ)",
      "sorry": false
@@ -8479,7 +8503,7 @@
     {
      "name": "QuantumMechanics.positionSqCLM_eq",
      "kind": "lemma",
-     "line": 150,
+     "line": 149,
      "doc": "",
      "statement": "lemma positionSqCLM_eq {d : ℕ} (ε : ℝˣ) :\n    ∑ i, 𝐱 i ∘L 𝐱 i = 𝐫₀ ε 2 - ε.1 ^ 2 • ContinuousLinearMap.id ℂ 𝓢(Space d, ℂ)",
      "sorry": false
@@ -8487,7 +8511,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM",
      "kind": "def",
-     "line": 161,
+     "line": 160,
      "doc": "The radius operator to power `s` is the linear map from `𝓢(Space d, ℂ)` to `Space d → ℂ` that\nmaps `ψ` to `x ↦ ‖x‖ˢψ(x)` (which is 'nearly' Schwartz for general `s`).",
      "statement": "def radiusPowLM {d : ℕ} (s : ℝ) : 𝓢(Space d, ℂ) →ₗ[ℂ] Space d → ℂ",
      "sorry": false
@@ -8495,7 +8519,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply_fun",
      "kind": "lemma",
-     "line": 172,
+     "line": 171,
      "doc": "",
      "statement": "lemma radiusPowLM_apply_fun {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) :\n    𝐫 s ψ = fun x ↦ ‖x‖ ^ s • ψ x",
      "sorry": false
@@ -8503,7 +8527,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply",
      "kind": "lemma",
-     "line": 176,
+     "line": 175,
      "doc": "",
      "statement": "lemma radiusPowLM_apply {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) (x : Space d) :\n    𝐫 s ψ x = ‖x‖ ^ s • ψ x",
      "sorry": false
@@ -8511,7 +8535,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply_contDiffAt",
      "kind": "lemma",
-     "line": 182,
+     "line": 181,
      "doc": "`x ↦ ‖x‖ˢψ(x)` is smooth away from `x = 0`.",
      "statement": "lemma radiusPowLM_apply_contDiffAt {d : ℕ} (s : ℝ) (n : ℕ∞) (ψ : 𝓢(Space d, ℂ)) {x : Space d}\n    (hx : x ≠ 0) : ContDiffAt ℝ n (𝐫 s ψ) x",
      "sorry": false
@@ -8519,7 +8543,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply_stronglyMeasurable",
      "kind": "lemma",
-     "line": 192,
+     "line": 191,
      "doc": "`x ↦ ‖x‖ˢψ(x)` is strongly measurable.",
      "statement": "lemma radiusPowLM_apply_stronglyMeasurable {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) :\n    StronglyMeasurable (𝐫 s ψ)",
      "sorry": false
@@ -8527,7 +8551,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply_memHS",
      "kind": "lemma",
-     "line": 199,
+     "line": 198,
      "doc": "`x ↦ ‖x‖ˢψ(x)` is square-integrable provided `s` is not too negative.",
      "statement": "lemma radiusPowLM_apply_memHS {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) (a : ℕ)\n    (hψ : ψ ∈ PolyBddSchwartzMap d a) (h : 0 < d + 2 * (a + s)) :\n    MemHS (𝐫 s ψ)",
      "sorry": false
@@ -8535,7 +8559,7 @@
     {
      "name": "QuantumMechanics.nhdsZeroUnits",
      "kind": "abbrev",
-     "line": 276,
+     "line": 275,
      "doc": "Neighborhoods of \"0\" in the non-zero reals, i.e. those sets containing `(-ε,0) ∪ (0,ε) ⊆ ℝˣ`\nfor some `ε > 0`.",
      "statement": "abbrev nhdsZeroUnits : Filter ℝˣ",
      "sorry": false
@@ -8543,7 +8567,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 278,
+     "line": 277,
      "doc": "",
      "statement": "instance : NeBot nhdsZeroUnits",
      "sorry": false
@@ -8551,7 +8575,7 @@
     {
      "name": "QuantumMechanics.radiusRegPow_tendsto_radiusPow",
      "kind": "lemma",
-     "line": 285,
+     "line": 284,
      "doc": "`𝐫[ε,s] ψ` converges pointwise to `𝐫[s] ψ` as `ε → 0` except perhaps at `x = 0`.",
      "statement": "lemma radiusRegPow_tendsto_radiusPow {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) {x : Space d}\n    (hx : x ≠ 0) : Tendsto (fun ε ↦ 𝐫₀ ε s ψ x) nhdsZeroUnits (nhds (𝐫 s ψ x))",
      "sorry": false
@@ -8559,7 +8583,7 @@
     {
      "name": "QuantumMechanics.radiusRegPow_tendsto_radiusPow'",
      "kind": "lemma",
-     "line": 295,
+     "line": 294,
      "doc": "`𝐫[ε,s] ψ` converges pointwise to `𝐫[s] ψ` as `ε → 0` provided `𝐫[ε,s] ψ 0` is bounded.",
      "statement": "lemma radiusRegPow_tendsto_radiusPow' {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) (h : 0 ≤ s ∨ ψ 0 = 0) :\n    Tendsto (fun ε ↦ ⇑(𝐫₀ ε s ψ)) nhdsZeroUnits (nhds (𝐫 s ψ))",
      "sorry": false
@@ -8567,7 +8591,7 @@
     {
      "name": "QuantumMechanics.radiusRegPow_ae_tendsto_radiusPow",
      "kind": "lemma",
-     "line": 311,
+     "line": 310,
      "doc": "a.e. version of `radiusRegPow_tendsto_radiusPow`",
      "statement": "lemma radiusRegPow_ae_tendsto_radiusPow {d : ℕ} [NeZero d] (s : ℝ) (ψ : 𝓢(Space d, ℂ)) :\n    ∀ᵐ x, Tendsto (fun ε ↦ 𝐫₀ ε s ψ x) nhdsZeroUnits (nhds (𝐫 s ψ x))",
      "sorry": false
@@ -8575,7 +8599,7 @@
     {
      "name": "QuantumMechanics.radiusRegPow_ae_tendsto_iff",
      "kind": "lemma",
-     "line": 320,
+     "line": 319,
      "doc": "",
      "statement": "lemma radiusRegPow_ae_tendsto_iff {d : ℕ} [NeZero d] {s : ℝ} {ψ : 𝓢(Space d, ℂ)}\n    {φ : Space d → ℂ} : (∀ᵐ x, Tendsto (fun ε ↦ 𝐫₀ ε s ψ x) nhdsZeroUnits (nhds (φ x)))\n    ↔ φ =ᵐ[volume] 𝐫 s ψ",
      "sorry": false
@@ -8583,7 +8607,7 @@
     {
      "name": "QuantumMechanics.positionOperator",
      "kind": "def",
-     "line": 351,
+     "line": 350,
      "doc": "The operator on `SpaceDHilbertSpace d` acting by multiplication by `fun x ↦ xᵢ`.",
      "statement": "def positionOperator : SpaceDHilbertSpace d μ →ₗ.[ℂ] SpaceDHilbertSpace d μ",
      "sorry": false
@@ -8591,7 +8615,7 @@
     {
      "name": "QuantumMechanics.positionOperator_hasDenseDomain",
      "kind": "lemma",
-     "line": 357,
+     "line": 356,
      "doc": "",
      "statement": "lemma positionOperator_hasDenseDomain : (𝓧 μ i).HasDenseDomain",
      "sorry": false
@@ -8599,7 +8623,7 @@
     {
      "name": "QuantumMechanics.positionOperator_isSelfAdjoint",
      "kind": "lemma",
-     "line": 360,
+     "line": 359,
      "doc": "",
      "statement": "lemma positionOperator_isSelfAdjoint [IsFiniteMeasureOnCompacts μ] : IsSelfAdjoint (𝓧 μ i)",
      "sorry": false
@@ -8607,7 +8631,7 @@
     {
      "name": "QuantumMechanics.positionOperator_isUnbounded",
      "kind": "lemma",
-     "line": 363,
+     "line": 362,
      "doc": "",
      "statement": "lemma positionOperator_isUnbounded [IsFiniteMeasureOnCompacts μ] : (𝓧 μ i).IsUnbounded",
      "sorry": false
@@ -8615,7 +8639,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowOperator",
      "kind": "def",
-     "line": 372,
+     "line": 371,
      "doc": "The operator on `SpaceDHilbertSpace d` acting by multiplication by\n`fun x ↦ (‖x‖² + ε²)^(s/2)`.",
      "statement": "def radiusRegPowOperator (ε : ℝˣ) (s : ℝ) :\n    SpaceDHilbertSpace d μ →ₗ.[ℂ] SpaceDHilbertSpace d μ",
      "sorry": false
@@ -8623,7 +8647,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowOperator_hasDenseDomain",
      "kind": "lemma",
-     "line": 379,
+     "line": 378,
      "doc": "",
      "statement": "lemma radiusRegPowOperator_hasDenseDomain (ε : ℝˣ) (s : ℝ) : (𝓡₀ μ ε s).HasDenseDomain",
      "sorry": false
@@ -8631,7 +8655,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowOperator_isSelfAdjoint",
      "kind": "lemma",
-     "line": 382,
+     "line": 381,
      "doc": "",
      "statement": "lemma radiusRegPowOperator_isSelfAdjoint [IsFiniteMeasureOnCompacts μ] (ε : ℝˣ) (s : ℝ) :\n    IsSelfAdjoint (𝓡₀ μ ε s)",
      "sorry": false
@@ -8639,7 +8663,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowOperator_isUnbounded",
      "kind": "lemma",
-     "line": 386,
+     "line": 385,
      "doc": "",
      "statement": "lemma radiusRegPowOperator_isUnbounded [IsFiniteMeasureOnCompacts μ] (ε : ℝˣ) (s : ℝ) :\n    (𝓡₀ μ ε s).IsUnbounded",
      "sorry": false
@@ -8647,7 +8671,7 @@
     {
      "name": "QuantumMechanics.radiusPowOperator",
      "kind": "def",
-     "line": 395,
+     "line": 394,
      "doc": "The operator on `SpaceDHilbertSpace d` acting by multiplication by `fun x ↦ ‖x‖ˢ`.",
      "statement": "def radiusPowOperator (s : ℝ) : SpaceDHilbertSpace d μ →ₗ.[ℂ] SpaceDHilbertSpace d μ",
      "sorry": false
@@ -8655,7 +8679,7 @@
     {
      "name": "QuantumMechanics.radiusPowOperator_hasDenseDomain",
      "kind": "lemma",
-     "line": 401,
+     "line": 400,
      "doc": "",
      "statement": "lemma radiusPowOperator_hasDenseDomain (s : ℝ) : (𝓡 μ s).HasDenseDomain",
      "sorry": false
@@ -8663,7 +8687,7 @@
     {
      "name": "QuantumMechanics.radiusPowOperator_isSelfAdjoint",
      "kind": "lemma",
-     "line": 404,
+     "line": 403,
      "doc": "",
      "statement": "lemma radiusPowOperator_isSelfAdjoint [IsFiniteMeasureOnCompacts μ] (s : ℝ) :\n    IsSelfAdjoint (𝓡 μ s)",
      "sorry": false
@@ -8671,7 +8695,7 @@
     {
      "name": "QuantumMechanics.radiusPowOperator_isUnbounded",
      "kind": "lemma",
-     "line": 408,
+     "line": 407,
      "doc": "",
      "statement": "lemma radiusPowOperator_isUnbounded [IsFiniteMeasureOnCompacts μ] (s : ℝ) : (𝓡 μ s).IsUnbounded",
      "sorry": false
@@ -8679,7 +8703,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply_polyBddSchwartz_memHS",
      "kind": "lemma",
-     "line": 420,
+     "line": 419,
      "doc": "",
      "statement": "lemma radiusPowLM_apply_polyBddSchwartz_memHS\n    {d : ℕ} {s : ℝ} (ψ : PolyBddSchwartzSubmodule d ⌊1 - d / 2 - s⌋.toNat) :\n    MemHS (𝐫[d] s ((polyBddSchwartzEquiv volume).symm ψ))",
      "sorry": false
@@ -8687,7 +8711,7 @@
     {
      "name": "QuantumMechanics.radiusPowOperator_domain_ge",
      "kind": "lemma",
-     "line": 426,
+     "line": 425,
      "doc": "",
      "statement": "lemma radiusPowOperator_domain_ge {d : ℕ} (s : ℝ) :\n    PolyBddSchwartzSubmodule d ⌊1 - d / 2 - s⌋.toNat ≤ (radiusPowOperator volume s).domain",
      "sorry": false

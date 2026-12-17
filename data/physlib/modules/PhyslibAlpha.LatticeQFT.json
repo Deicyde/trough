@@ -1,0 +1,164 @@
+{
+ "schema": "trough-physlib/v1",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
+ "modules": [
+  {
+   "file": "PhyslibAlpha/LatticeQFT/WilsonLoop.lean",
+   "module": "PhyslibAlpha.LatticeQFT.WilsonLoop",
+   "title": "Gauge changes on chains and triangle Wilson loops",
+   "doc": "Changing site bases can trivialize an open chain, but a closed loop can obstruct this.\n\n## i. Overview\n\nWe model links with elements of a group. The link from site i to site j transforms\nas `Wᵢ⁻¹ * Uᵢⱼ * Wⱼ`. A based loop is conjugated, so centrality is independent\nof these choices. In the example the links are spin rotations in `SU(2)`.\n\n## ii. Key results\n\n- `LatticeQFT.WilsonLoop.finiteOpenChain`: all nearest-neighbor links of an open chain can\n  be made the identity.\n- `LatticeQFT.WilsonLoop.triangleChangeBasis`: the ordered product is conjugated at its base.\n- `LatticeQFT.WilsonLoop.exampleNoScalarGauge`: an exact triangle with no scalar gauge.\n\n## iii. Table of contents\n\n- A. Gauge changes on chains and triangles\n- B. An exact SU(2) triangle\n\n## iv. References\n\n- Celada et al., *Wilson Loop as a Tool to Investigate Chirality-Induced Spin Selectivity:\n  Role of Vibrations and Multiple Channels*, J. Phys. Chem. Lett. 17, 5629–5638 (2026),\n  Eq. (1) and the Wilson Loop Analysis section. [ref: Celada:2026WilsonLoop]",
+   "copyright": "2026 Nicola Bernini",
+   "sections": [
+    {
+     "line": 55,
+     "text": "## A. Gauge changes on chains and triangles"
+    },
+    {
+     "line": 114,
+     "text": "## B. An exact SU(2) triangle"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "LatticeQFT.WilsonLoop.changeBasis",
+     "kind": "def",
+     "line": 62,
+     "doc": "Express an oriented link in the new source and target bases.",
+     "statement": "def changeBasis (source link target : G) : G",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.openChain",
+     "kind": "lemma",
+     "line": 71,
+     "doc": "Site bases on an open chain with only nearest-neighbor bonds.\nThe statement holds simultaneously at every bond, hence for any finite prefix.",
+     "statement": "lemma openChain (u : ℕ → G) :\n    ∃ w : ℕ → G, w 0 = 1 ∧ ∀ n, changeBasis (w n) (u n) (w (n + 1)) = 1",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.finiteOpenChain",
+     "kind": "lemma",
+     "line": 79,
+     "doc": "The finite-chain form: N bonds connect N + 1 consecutively numbered sites.",
+     "statement": "lemma finiteOpenChain {N : ℕ} (u : Fin N → G) :\n    ∃ w : Fin (N + 1) → G, w 0 = 1 ∧\n      ∀ j : Fin N, changeBasis (w j.castSucc) (u j) (w j.succ) = 1",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.triangleChangeBasis",
+     "kind": "lemma",
+     "line": 89,
+     "doc": "An ordered triangle loop transforms by conjugation at its base vertex.",
+     "statement": "lemma triangleChangeBasis (a b c u v w : G) :\n    changeBasis a u b * changeBasis b v c * changeBasis c w a =\n      a⁻¹ * (u * v * w) * a",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.triangleObstruction",
+     "kind": "lemma",
+     "line": 105,
+     "doc": "A noncentral loop prevents making all three links central by site rotations.\nScalar spin matrices are central, so this also obstructs making every bond spin-independent.",
+     "statement": "lemma triangleObstruction (u v w : G) (h : u * v * w ∉ Subgroup.center G)\n    (a b c : G) :\n    ¬ (changeBasis a u b ∈ Subgroup.center G ∧\n      changeBasis b v c ∈ Subgroup.center G ∧ changeBasis c w a ∈ Subgroup.center G)",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.SU2",
+     "kind": "abbrev",
+     "line": 119,
+     "doc": "Spin rotations in two complex dimensions.",
+     "statement": "abbrev SU2",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.xMatrix",
+     "kind": "def",
+     "line": 122,
+     "doc": "i times Pauli X.",
+     "statement": "noncomputable def xMatrix : Matrix (Fin 2) (Fin 2) ℂ",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.yMatrix",
+     "kind": "def",
+     "line": 126,
+     "doc": "i times Pauli Y.",
+     "statement": "def yMatrix : Matrix (Fin 2) (Fin 2) ℂ",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.loopMatrix",
+     "kind": "def",
+     "line": 130,
+     "doc": "The diagonal loop matrix for the example.",
+     "statement": "noncomputable def loopMatrix : Matrix (Fin 2) (Fin 2) ℂ",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.xMem",
+     "kind": "lemma",
+     "line": 133,
+     "doc": "",
+     "statement": "lemma xMem : xMatrix ∈ Matrix.specialUnitaryGroup (Fin 2) ℂ",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.yMem",
+     "kind": "lemma",
+     "line": 141,
+     "doc": "",
+     "statement": "lemma yMem : yMatrix ∈ Matrix.specialUnitaryGroup (Fin 2) ℂ",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.x",
+     "kind": "def",
+     "line": 150,
+     "doc": "First bond of the triangle.",
+     "statement": "noncomputable def x : SU2",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.y",
+     "kind": "def",
+     "line": 153,
+     "doc": "Second bond of the triangle.",
+     "statement": "noncomputable def y : SU2",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.exampleLoop",
+     "kind": "lemma",
+     "line": 155,
+     "doc": "",
+     "statement": "lemma exampleLoop :\n    ((x * y * (1 : SU2)).val : Matrix (Fin 2) (Fin 2) ℂ) = loopMatrix",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.exampleNoncentral",
+     "kind": "lemma",
+     "line": 163,
+     "doc": "",
+     "statement": "lemma exampleNoncentral : x * y * (1 : SU2) ∉ Subgroup.center SU2",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.exampleObstruction",
+     "kind": "lemma",
+     "line": 175,
+     "doc": "No local spin bases make all three links central in this example.",
+     "statement": "lemma exampleObstruction (a b c : SU2) :\n    ¬ (changeBasis a x b ∈ Subgroup.center SU2 ∧\n      changeBasis b y c ∈ Subgroup.center SU2 ∧ changeBasis c (1 : SU2) a ∈ Subgroup.center SU2)",
+     "sorry": false
+    },
+    {
+     "name": "LatticeQFT.WilsonLoop.exampleNoScalarGauge",
+     "kind": "lemma",
+     "line": 192,
+     "doc": "At least one bond remains nonscalar in any choice of local spin bases.",
+     "statement": "lemma exampleNoScalarGauge (a b c : SU2) :\n    ¬ ((∃ z : ℂ, (changeBasis a x b).val = z • (1 : Matrix (Fin 2) (Fin 2) ℂ)) ∧\n       (∃ z : ℂ, (changeBasis b y c).val = z • (1 : Matrix (Fin 2) (Fin 2) ℂ)) ∧\n       (∃ z : ℂ, (changeBasis c (1 : SU2) a).val = z • (1 : Matrix (Fin 2) (Fin 2) ℂ)))",
+     "sorry": false
+    }
+   ],
+   "private": 3,
+   "aliases": 0,
+   "informal": 0
+  }
+ ]
+}

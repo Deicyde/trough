@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/Basic.lean",
@@ -865,6 +865,2582 @@
      "line": 172,
      "doc": "The chiral spectral zeta function is periodic under integer spectral-flow shifts of the\nboundary twist.",
      "statement": "lemma chiralSpectralZeta_shiftTwist (c : SpeedOfLight) (m : ℤ) (s : ℂ) :\n    (F.shiftTwist m).chiralSpectralZeta c s = F.chiralSpectralZeta c s",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Euclidean/DiracTwoDimension/Basic.lean",
+   "module": "PhyslibAlpha.QFT.Euclidean.DiracTwoDimension.Basic",
+   "title": "Two-dimensional Euclidean Dirac spinors",
+   "doc": "Two-component chiral Dirac spinors in two-dimensional Euclidean spacetime, together with their\nvector and axial U(1) representations.\n\n## i. Overview\n\nIn four-dimensional Minkowski spacetime, `Fermion.Dirac` in `Physlib.Relativity.Fermions.Dirac`\nmodels four-component Dirac spinors built from two Weyl components. In two-dimensional Euclidean\nspacetime, a Dirac spinor has only two complex components, corresponding to positive and negative\nchirality.\n\nThis module defines the spinor space `DiracTwoDimension` and its complex vector-space structure.\nIt constructs the chiral basis `chiralBasis` and the matrix equivalence `endomorphismEquivMatrix`\nidentifying linear operators on spinors with `2 × 2` complex matrices.\n\nWe also record two standard physical structures from Physlib. First, `statistic` marks the spinor\nas `FieldStatistic.fermionic`, giving exchange sign `-1`. Second, using `GlobalGaugeGroup.U1`, we\nconstruct `vectorRepresentation` and `axialRepresentation`. The vector representation multiplies\nboth chiral components by the same phase. The axial representation multiplies positive and\nnegative chiralities by opposite phases, realizing both chiral U(1) transformations and Euclidean\n`Spin(2)` spinor rotations.\n\n## ii. Key results\n\n- `DiracTwoDimension` : two-component Euclidean Dirac spinor with positive and negative chirality\n  components.\n- `DiracTwoDimension.decomposeLinearEquiv`, `DiracTwoDimension.chiralBasis` : identification with\n  `Fin 2 → ℂ` and its chiral basis.\n- `DiracTwoDimension.endomorphismEquivMatrix` : algebra equivalence between\n  `Module.End ℂ DiracTwoDimension` and `Matrix (Fin 2) (Fin 2) ℂ`.\n- `DiracTwoDimension.statistic`, `DiracTwoDimension.statistic_exchangeSign` : fermionic field\n  statistics via `FieldStatistic.fermionic`.\n- `DiracTwoDimension.vectorRepresentation`, `DiracTwoDimension.axialRepresentation` : global\n  vector and axial `GlobalGaugeGroup.U1` representations on `DiracTwoDimension`.\n\n## iii. Table of contents\n\n- A. The two-dimensional Euclidean Dirac spinor\n- B. Vector-space structure and chiral basis\n- C. Fermionic statistics\n- D. Vector and axial U(1) representations\n\n## iv. References\n\n* M. Stone, *Gamma matrices, Majorana fermions, and discrete symmetries in Minkowski and\n  Euclidean signature*, Section 2 (https://arxiv.org/pdf/2009.00518).\n  [ref: stone_2020_gamma_matrices]",
+   "copyright": "2026 Mirco Milletari",
+   "sections": [
+    {
+     "line": 71,
+     "text": "## A. The two-dimensional Euclidean Dirac spinor\n\nA two-dimensional Euclidean Dirac spinor is specified in the chirality basis by its positive- and\nnegative-chirality complex components."
+    },
+    {
+     "line": 91,
+     "text": "## B. Vector-space structure and chiral basis\n\nThe spinor space inherits its complex vector-space structure componentwise from `Fin 2 → ℂ`.\nIndex `0` corresponds to `positiveChirality` and index `1` corresponds to `negativeChirality`."
+    },
+    {
+     "line": 248,
+     "text": "## C. Fermionic statistics\n\nA two-dimensional Euclidean Dirac spinor obeys fermionic exchange statistics."
+    },
+    {
+     "line": 264,
+     "text": "## D. Vector and axial U(1) representations\n\nThe global gauge group `GlobalGaugeGroup.U1` acts on `DiracTwoDimension` in two canonical ways.\nThe vector representation multiplies both chiral components by the same phase `u`. The axial\nrepresentation multiplies `positiveChirality` by `u` and `negativeChirality` by `u⁻¹`, which\nalso describes two-dimensional Euclidean `Spin(2)` spinor rotations."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Euclidean.DiracTwoDimension",
+     "kind": "structure",
+     "line": 83,
+     "doc": "A two-component Dirac spinor in two-dimensional Euclidean spacetime, written in the chirality\nbasis.",
+     "statement": "structure DiracTwoDimension where\n  /-- The positive-chirality spinor component. -/\n  positiveChirality : ℂ\n  /-- The negative-chirality spinor component. -/\n  negativeChirality : ℂ",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.decomposeEquiv",
+     "kind": "def",
+     "line": 102,
+     "doc": "Identification of a two-dimensional Euclidean Dirac spinor with its two chiral coordinates\nin `Fin 2 → ℂ`.",
+     "statement": "def decomposeEquiv : DiracTwoDimension ≃ (Fin 2 → ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.decomposeEquiv_apply_zero",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "",
+     "statement": "lemma decomposeEquiv_apply_zero (ψ : DiracTwoDimension) :\n    decomposeEquiv ψ 0 = ψ.positiveChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.decomposeEquiv_apply_one",
+     "kind": "lemma",
+     "line": 117,
+     "doc": "",
+     "statement": "lemma decomposeEquiv_apply_one (ψ : DiracTwoDimension) :\n    decomposeEquiv ψ 1 = ψ.negativeChirality",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 120,
+     "doc": "",
+     "statement": "instance : Zero DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 122,
+     "doc": "",
+     "statement": "instance : Add DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 126,
+     "doc": "",
+     "statement": "instance : Neg DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 129,
+     "doc": "",
+     "statement": "instance : Sub DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 133,
+     "doc": "",
+     "statement": "instance : AddCommGroup DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 143,
+     "doc": "",
+     "statement": "instance : Module ℂ DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.zero_positiveChirality",
+     "kind": "lemma",
+     "line": 153,
+     "doc": "",
+     "statement": "lemma zero_positiveChirality : (0 : DiracTwoDimension).positiveChirality = 0",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.zero_negativeChirality",
+     "kind": "lemma",
+     "line": 156,
+     "doc": "",
+     "statement": "lemma zero_negativeChirality : (0 : DiracTwoDimension).negativeChirality = 0",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.add_positiveChirality",
+     "kind": "lemma",
+     "line": 159,
+     "doc": "",
+     "statement": "lemma add_positiveChirality (ψ₁ ψ₂ : DiracTwoDimension) :\n    (ψ₁ + ψ₂).positiveChirality = ψ₁.positiveChirality + ψ₂.positiveChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.add_negativeChirality",
+     "kind": "lemma",
+     "line": 163,
+     "doc": "",
+     "statement": "lemma add_negativeChirality (ψ₁ ψ₂ : DiracTwoDimension) :\n    (ψ₁ + ψ₂).negativeChirality = ψ₁.negativeChirality + ψ₂.negativeChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.neg_positiveChirality",
+     "kind": "lemma",
+     "line": 167,
+     "doc": "",
+     "statement": "lemma neg_positiveChirality (ψ : DiracTwoDimension) :\n    (-ψ).positiveChirality = -ψ.positiveChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.neg_negativeChirality",
+     "kind": "lemma",
+     "line": 171,
+     "doc": "",
+     "statement": "lemma neg_negativeChirality (ψ : DiracTwoDimension) :\n    (-ψ).negativeChirality = -ψ.negativeChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.smul_positiveChirality",
+     "kind": "lemma",
+     "line": 175,
+     "doc": "",
+     "statement": "lemma smul_positiveChirality (a : ℂ) (ψ : DiracTwoDimension) :\n    (a • ψ).positiveChirality = a * ψ.positiveChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.smul_negativeChirality",
+     "kind": "lemma",
+     "line": 179,
+     "doc": "",
+     "statement": "lemma smul_negativeChirality (a : ℂ) (ψ : DiracTwoDimension) :\n    (a • ψ).negativeChirality = a * ψ.negativeChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.decomposeLinearEquiv",
+     "kind": "def",
+     "line": 184,
+     "doc": "The complex linear equivalence between `DiracTwoDimension` and its chiral coordinates\n`Fin 2 → ℂ`.",
+     "statement": "def decomposeLinearEquiv : DiracTwoDimension ≃ₗ[ℂ] (Fin 2 → ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.decomposeLinearEquiv_apply_zero",
+     "kind": "lemma",
+     "line": 194,
+     "doc": "",
+     "statement": "lemma decomposeLinearEquiv_apply_zero (ψ : DiracTwoDimension) :\n    decomposeLinearEquiv ψ 0 = ψ.positiveChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.decomposeLinearEquiv_apply_one",
+     "kind": "lemma",
+     "line": 198,
+     "doc": "",
+     "statement": "lemma decomposeLinearEquiv_apply_one (ψ : DiracTwoDimension) :\n    decomposeLinearEquiv ψ 1 = ψ.negativeChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.decomposeLinearEquiv_symm_positiveChirality",
+     "kind": "lemma",
+     "line": 202,
+     "doc": "",
+     "statement": "lemma decomposeLinearEquiv_symm_positiveChirality (v : Fin 2 → ℂ) :\n    (decomposeLinearEquiv.symm v).positiveChirality = v 0",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.decomposeLinearEquiv_symm_negativeChirality",
+     "kind": "lemma",
+     "line": 206,
+     "doc": "",
+     "statement": "lemma decomposeLinearEquiv_symm_negativeChirality (v : Fin 2 → ℂ) :\n    (decomposeLinearEquiv.symm v).negativeChirality = v 1",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.chiralBasis",
+     "kind": "def",
+     "line": 211,
+     "doc": "The chiral basis of `DiracTwoDimension`. Basis vector `0` is `⟨1, 0⟩` (positive chirality)\nand basis vector `1` is `⟨0, 1⟩` (negative chirality).",
+     "statement": "def chiralBasis : Module.Basis (Fin 2) ℂ DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.chiralBasis_zero",
+     "kind": "lemma",
+     "line": 215,
+     "doc": "",
+     "statement": "lemma chiralBasis_zero : chiralBasis 0 = ⟨1, 0⟩",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.chiralBasis_one",
+     "kind": "lemma",
+     "line": 219,
+     "doc": "",
+     "statement": "lemma chiralBasis_one : chiralBasis 1 = ⟨0, 1⟩",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.chiralBasis_repr_apply_zero",
+     "kind": "lemma",
+     "line": 223,
+     "doc": "",
+     "statement": "lemma chiralBasis_repr_apply_zero (ψ : DiracTwoDimension) :\n    chiralBasis.repr ψ 0 = ψ.positiveChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.chiralBasis_repr_apply_one",
+     "kind": "lemma",
+     "line": 228,
+     "doc": "",
+     "statement": "lemma chiralBasis_repr_apply_one (ψ : DiracTwoDimension) :\n    chiralBasis.repr ψ 1 = ψ.negativeChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.endomorphismEquivMatrix",
+     "kind": "def",
+     "line": 234,
+     "doc": "The algebra equivalence identifying `ℂ`-linear endomorphisms of `DiracTwoDimension` with\n`2 × 2` complex matrices in `chiralBasis`.",
+     "statement": "def endomorphismEquivMatrix : Module.End ℂ DiracTwoDimension ≃ₐ[ℂ] Matrix (Fin 2) (Fin 2) ℂ",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.endomorphismEquivMatrix_apply",
+     "kind": "lemma",
+     "line": 237,
+     "doc": "",
+     "statement": "lemma endomorphismEquivMatrix_apply (f : Module.End ℂ DiracTwoDimension) :\n    endomorphismEquivMatrix f = LinearMap.toMatrix chiralBasis chiralBasis f",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.endomorphismEquivMatrix_mulVec",
+     "kind": "lemma",
+     "line": 242,
+     "doc": "The matrix action of `endomorphismEquivMatrix f` on the chiral coordinates of `ψ` gives the\nchiral coordinates of `f ψ`.",
+     "statement": "lemma endomorphismEquivMatrix_mulVec (f : Module.End ℂ DiracTwoDimension)\n    (ψ : DiracTwoDimension) :\n    endomorphismEquivMatrix f *ᵥ decomposeLinearEquiv ψ = decomposeLinearEquiv (f ψ)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.statistic",
+     "kind": "def",
+     "line": 257,
+     "doc": "The field statistics of a two-dimensional Euclidean Dirac spinor.",
+     "statement": "def statistic : FieldStatistic",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.statistic_exchangeSign",
+     "kind": "lemma",
+     "line": 261,
+     "doc": "Exchanging two identical Dirac spinor fields produces the fermionic exchange sign `-1`.",
+     "statement": "lemma statistic_exchangeSign : FieldStatistic.exchangeSign statistic statistic = -1",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.u1Phase",
+     "kind": "def",
+     "line": 276,
+     "doc": "The complex phase extracted from an element `g` of `GlobalGaugeGroup.U1.toSubgroup`.",
+     "statement": "def u1Phase (g : GlobalGaugeGroup.U1.toSubgroup) : ℂ",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.u1Phase_one",
+     "kind": "lemma",
+     "line": 280,
+     "doc": "",
+     "statement": "lemma u1Phase_one : u1Phase 1 = 1",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.u1Phase_mul",
+     "kind": "lemma",
+     "line": 284,
+     "doc": "",
+     "statement": "lemma u1Phase_mul (g₁ g₂ : GlobalGaugeGroup.U1.toSubgroup) :\n    u1Phase (g₁ * g₂) = u1Phase g₁ * u1Phase g₂",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.u1Phase_inv_mul",
+     "kind": "lemma",
+     "line": 289,
+     "doc": "",
+     "statement": "lemma u1Phase_inv_mul (g : GlobalGaugeGroup.U1.toSubgroup) :\n    u1Phase g⁻¹ * u1Phase g = 1",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.u1Phase_mul_inv",
+     "kind": "lemma",
+     "line": 294,
+     "doc": "",
+     "statement": "lemma u1Phase_mul_inv (g : GlobalGaugeGroup.U1.toSubgroup) :\n    u1Phase g * u1Phase g⁻¹ = 1",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.vectorRepresentation",
+     "kind": "def",
+     "line": 300,
+     "doc": "The vector U(1) representation on `DiracTwoDimension`. An element `g` of\n`GlobalGaugeGroup.U1` multiplies both chiral components by `u1Phase g`.",
+     "statement": "def vectorRepresentation :\n    Representation ℂ GlobalGaugeGroup.U1.toSubgroup DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.vectorRepresentation_positiveChirality",
+     "kind": "lemma",
+     "line": 309,
+     "doc": "",
+     "statement": "lemma vectorRepresentation_positiveChirality (g : GlobalGaugeGroup.U1.toSubgroup)\n    (ψ : DiracTwoDimension) :\n    (vectorRepresentation g ψ).positiveChirality = u1Phase g * ψ.positiveChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.vectorRepresentation_negativeChirality",
+     "kind": "lemma",
+     "line": 314,
+     "doc": "",
+     "statement": "lemma vectorRepresentation_negativeChirality (g : GlobalGaugeGroup.U1.toSubgroup)\n    (ψ : DiracTwoDimension) :\n    (vectorRepresentation g ψ).negativeChirality = u1Phase g * ψ.negativeChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.vectorRepresentation_toMatrix",
+     "kind": "lemma",
+     "line": 320,
+     "doc": "In `chiralBasis`, `vectorRepresentation g` is the scalar matrix `u1Phase g • 1`.",
+     "statement": "lemma vectorRepresentation_toMatrix (g : GlobalGaugeGroup.U1.toSubgroup) :\n    endomorphismEquivMatrix (vectorRepresentation g) =\n      u1Phase g • (1 : Matrix (Fin 2) (Fin 2) ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.axialRepresentation",
+     "kind": "def",
+     "line": 330,
+     "doc": "The axial U(1) representation on `DiracTwoDimension`. An element `g` of\n`GlobalGaugeGroup.U1` multiplies `positiveChirality` by `u1Phase g` and `negativeChirality` by\n`u1Phase g⁻¹`.",
+     "statement": "def axialRepresentation :\n    Representation ℂ GlobalGaugeGroup.U1.toSubgroup DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.axialRepresentation_positiveChirality",
+     "kind": "lemma",
+     "line": 346,
+     "doc": "",
+     "statement": "lemma axialRepresentation_positiveChirality (g : GlobalGaugeGroup.U1.toSubgroup)\n    (ψ : DiracTwoDimension) :\n    (axialRepresentation g ψ).positiveChirality = u1Phase g * ψ.positiveChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.axialRepresentation_negativeChirality",
+     "kind": "lemma",
+     "line": 351,
+     "doc": "",
+     "statement": "lemma axialRepresentation_negativeChirality (g : GlobalGaugeGroup.U1.toSubgroup)\n    (ψ : DiracTwoDimension) :\n    (axialRepresentation g ψ).negativeChirality = u1Phase g⁻¹ * ψ.negativeChirality",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.axialRepresentation_toMatrix",
+     "kind": "lemma",
+     "line": 358,
+     "doc": "In `chiralBasis`, `axialRepresentation g` is the diagonal matrix\n`diagonal ![u1Phase g, u1Phase g⁻¹]`.",
+     "statement": "lemma axialRepresentation_toMatrix (g : GlobalGaugeGroup.U1.toSubgroup) :\n    endomorphismEquivMatrix (axialRepresentation g) =\n      Matrix.diagonal ![u1Phase g, u1Phase g⁻¹]",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Euclidean/DiracTwoDimension/CliffordAlgebra.lean",
+   "module": "PhyslibAlpha.QFT.Euclidean.DiracTwoDimension.CliffordAlgebra",
+   "title": "Clifford algebra of two-dimensional Euclidean gamma matrices",
+   "doc": "Isomorphism between the real Clifford algebra of the two-dimensional Euclidean quadratic form on\n`Space 2` and the real matrix subalgebra generated by the Euclidean gamma matrices.\n\n## i. Overview\n\nThe real algebra `diracAlgebra` generated by the two-dimensional Euclidean gamma matrices\n`endomorphismEquivMatrix (gamma 0)` and `endomorphismEquivMatrix (gamma 1)` is a real subalgebra\nof `Matrix (Fin 2) (Fin 2) ℂ`. Meanwhile, `euclideanQuadraticForm` is the Euclidean squared norm\n`v ↦ ‖v‖ ^ 2` as a quadratic form on `Space 2`.\n\nBy the universal property of Mathlib's `CliffordAlgebra`, Clifford multiplication `gammaMatrix`\ninduces an `ℝ`-algebra homomorphism `ofCliffordAlgebra` from\n`CliffordAlgebra euclideanQuadraticForm` onto `diracAlgebra`. We prove that the four ordered\nproducts `gammaProduct s` (`s : Finset (Fin 2)`) are orthogonal under the trace inner product\n`trace (star A * B)` and hence linearly independent over `ℝ`. Since\n`CliffordAlgebra euclideanQuadraticForm` has real dimension `2 ^ 2 = 4`, `ofCliffordAlgebra` is\nboth surjective and injective, giving the algebra isomorphism `ofCliffordAlgebraEquiv`.\n\nThis mirrors the four-dimensional Minkowski Clifford algebra isomorphism in\n`Physlib.Relativity.CliffordAlgebra`.\n\n## ii. Key results\n\n- `DiracTwoDimension.euclideanQuadraticForm` : the Euclidean squared-norm quadratic form on\n  `Space 2`.\n- `DiracTwoDimension.diracAlgebra` : the real subalgebra of `Matrix (Fin 2) (Fin 2) ℂ` generated\n  by the two Euclidean gamma matrices.\n- `DiracTwoDimension.gammaProduct`, `DiracTwoDimension.linearIndependent_gammaProduct` : the four\n  ordered gamma products and their `ℝ`-linear independence.\n- `DiracTwoDimension.finrank_cliffordAlgebra_euclideanQuadraticForm`,\n  `DiracTwoDimension.finrank_diracAlgebra` : both algebras have real dimension `4`.\n- `DiracTwoDimension.ofCliffordAlgebra`, `DiracTwoDimension.ofCliffordAlgebraEquiv` : the\n  `ℝ`-algebra isomorphism `CliffordAlgebra euclideanQuadraticForm ≃ₐ[ℝ] diracAlgebra`.\n\n## iii. Table of contents\n\n- A. The Euclidean quadratic form on Space 2\n- B. The real algebra generated by the gamma matrices\n- C. The Clifford algebra homomorphism and isomorphism\n\n## iv. References\n\n* M. Stone, *Gamma matrices, Majorana fermions, and discrete symmetries in Minkowski and\n  Euclidean signature*, Section 2 (https://arxiv.org/pdf/2009.00518).\n  [ref: stone_2020_gamma_matrices]",
+   "copyright": "2026 Mirco Milletari",
+   "sections": [
+    {
+     "line": 70,
+     "text": "## A. The Euclidean quadratic form on Space 2\n\nThe Euclidean metric on `Space 2` defines the quadratic form `v ↦ inner ℝ v v = ‖v‖ ^ 2`."
+    },
+    {
+     "line": 108,
+     "text": "## B. The real algebra generated by the gamma matrices\n\nThe two Euclidean gamma matrices generate a four-dimensional real subalgebra `diracAlgebra` of\n`Matrix (Fin 2) (Fin 2) ℂ`. It is spanned by the four ordered products `gammaProduct s` for\n`s : Finset (Fin 2)`."
+    },
+    {
+     "line": 202,
+     "text": "## C. The Clifford algebra homomorphism and isomorphism\n\nLifting `gammaMatrix` through the universal property of `CliffordAlgebra` defines an `ℝ`-algebra\nhomomorphism `ofCliffordAlgebra` onto `diracAlgebra`. Comparing real dimensions shows that it is\nan algebra isomorphism."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Euclidean.DiracTwoDimension.euclideanBilinearForm",
+     "kind": "def",
+     "line": 79,
+     "doc": "The real bilinear inner-product form on `Space 2`.",
+     "statement": "def euclideanBilinearForm : LinearMap.BilinForm ℝ (Space 2)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.euclideanQuadraticForm",
+     "kind": "def",
+     "line": 87,
+     "doc": "The two-dimensional Euclidean quadratic form `v ↦ ‖v‖ ^ 2` on `Space 2`.",
+     "statement": "def euclideanQuadraticForm : QuadraticForm ℝ (Space 2)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.euclideanQuadraticForm_apply",
+     "kind": "lemma",
+     "line": 91,
+     "doc": "",
+     "statement": "lemma euclideanQuadraticForm_apply (v : Space 2) :\n    euclideanQuadraticForm v = ‖v‖ ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.finrank_cliffordAlgebra_euclideanQuadraticForm",
+     "kind": "lemma",
+     "line": 98,
+     "doc": "The Clifford algebra of `euclideanQuadraticForm` has real dimension `4`.",
+     "statement": "lemma finrank_cliffordAlgebra_euclideanQuadraticForm :\n    Module.finrank ℝ (CliffordAlgebra euclideanQuadraticForm) = 4",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 105,
+     "doc": "The Clifford algebra of `euclideanQuadraticForm` is finite-dimensional over `ℝ`.",
+     "statement": "instance : Module.Finite ℝ (CliffordAlgebra euclideanQuadraticForm)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaSet",
+     "kind": "def",
+     "line": 120,
+     "doc": "The generating set `{endomorphismEquivMatrix (gamma μ) | μ : Fin 2}` of Euclidean gamma\nmatrices.",
+     "statement": "def gammaSet : Set (Matrix (Fin 2) (Fin 2) ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma_mem_gammaSet",
+     "kind": "lemma",
+     "line": 123,
+     "doc": "",
+     "statement": "lemma gamma_mem_gammaSet (μ : Fin 2) : endomorphismEquivMatrix (gamma μ) ∈ gammaSet",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.diracAlgebra",
+     "kind": "def",
+     "line": 128,
+     "doc": "The real subalgebra of `Matrix (Fin 2) (Fin 2) ℂ` generated by the two Euclidean gamma\nmatrices.",
+     "statement": "def diracAlgebra : Subalgebra ℝ (Matrix (Fin 2) (Fin 2) ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaSet_subset_diracAlgebra",
+     "kind": "lemma",
+     "line": 131,
+     "doc": "",
+     "statement": "lemma gammaSet_subset_diracAlgebra : gammaSet ⊆ diracAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma_mem_diracAlgebra",
+     "kind": "lemma",
+     "line": 134,
+     "doc": "",
+     "statement": "lemma gamma_mem_diracAlgebra (μ : Fin 2) : endomorphismEquivMatrix (gamma μ) ∈ diracAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaMatrix_mem_diracAlgebra",
+     "kind": "lemma",
+     "line": 138,
+     "doc": "For every `v : Space 2`, `endomorphismEquivMatrix (gammaMatrix v)` lies in `diracAlgebra`.",
+     "statement": "lemma gammaMatrix_mem_diracAlgebra (v : Space 2) :\n    endomorphismEquivMatrix (gammaMatrix v) ∈ diracAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaProduct",
+     "kind": "def",
+     "line": 146,
+     "doc": "The ordered product of the basis gamma matrices whose index lies in `s : Finset (Fin 2)`.",
+     "statement": "def gammaProduct (s : Finset (Fin 2)) : Matrix (Fin 2) (Fin 2) ℂ",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaProduct_mem_diracAlgebra",
+     "kind": "lemma",
+     "line": 151,
+     "doc": "Each ordered product `gammaProduct s` lies in `diracAlgebra`.",
+     "statement": "lemma gammaProduct_mem_diracAlgebra (s : Finset (Fin 2)) : gammaProduct s ∈ diracAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.trace_star_gammaProduct_mul_gammaProduct",
+     "kind": "lemma",
+     "line": 162,
+     "doc": "The four ordered gamma products are orthogonal under `trace (star A * B)`, each with square\nnorm `2`.",
+     "statement": "lemma trace_star_gammaProduct_mul_gammaProduct (t s : Finset (Fin 2)) :\n    (star (gammaProduct t) * gammaProduct s).trace = if t = s then 2 else 0",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.linearIndependent_gammaProduct",
+     "kind": "lemma",
+     "line": 184,
+     "doc": "The four ordered gamma products `gammaProduct s` are linearly independent over `ℝ`.",
+     "statement": "lemma linearIndependent_gammaProduct : LinearIndependent ℝ gammaProduct",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.linearIndependent_gammaProduct_diracAlgebra",
+     "kind": "lemma",
+     "line": 197,
+     "doc": "The four ordered gamma products are linearly independent over `ℝ` inside `diracAlgebra`.",
+     "statement": "lemma linearIndependent_gammaProduct_diracAlgebra :\n    LinearIndependent ℝ fun s =>\n      (⟨gammaProduct s, gammaProduct_mem_diracAlgebra s⟩ : diracAlgebra)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.ofCliffordAlgebra",
+     "kind": "def",
+     "line": 214,
+     "doc": "The `ℝ`-algebra homomorphism from `CliffordAlgebra euclideanQuadraticForm` to `diracAlgebra`\nsending each vector `v : Space 2` to `endomorphismEquivMatrix (gammaMatrix v)`.",
+     "statement": "def ofCliffordAlgebra : CliffordAlgebra euclideanQuadraticForm →ₐ[ℝ] diracAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.ofCliffordAlgebra_ι",
+     "kind": "lemma",
+     "line": 231,
+     "doc": "On a Clifford generator `CliffordAlgebra.ι euclideanQuadraticForm v`, `ofCliffordAlgebra`\nevaluates to `endomorphismEquivMatrix (gammaMatrix v)`.",
+     "statement": "lemma ofCliffordAlgebra_ι (v : Space 2) :\n    (ofCliffordAlgebra (CliffordAlgebra.ι euclideanQuadraticForm v) : Matrix (Fin 2) (Fin 2) ℂ) =\n      endomorphismEquivMatrix (gammaMatrix v)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.ofCliffordAlgebra_ι_basis",
+     "kind": "lemma",
+     "line": 238,
+     "doc": "On a standard basis vector `Space.basis μ`, `ofCliffordAlgebra` produces `gamma μ`.",
+     "statement": "lemma ofCliffordAlgebra_ι_basis (μ : Fin 2) :\n    (ofCliffordAlgebra (CliffordAlgebra.ι euclideanQuadraticForm (Space.basis μ)) :\n        Matrix (Fin 2) (Fin 2) ℂ) =\n      endomorphismEquivMatrix (gamma μ)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.ofCliffordAlgebra_range_eq_top",
+     "kind": "lemma",
+     "line": 245,
+     "doc": "The range of `ofCliffordAlgebra` is all of `diracAlgebra`.",
+     "statement": "lemma ofCliffordAlgebra_range_eq_top : ofCliffordAlgebra.range = ⊤",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.ofCliffordAlgebra_surjective",
+     "kind": "lemma",
+     "line": 272,
+     "doc": "The homomorphism `ofCliffordAlgebra` is surjective.",
+     "statement": "lemma ofCliffordAlgebra_surjective : Function.Surjective ofCliffordAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.finrank_diracAlgebra",
+     "kind": "lemma",
+     "line": 277,
+     "doc": "The real subalgebra `diracAlgebra` has real dimension `4`.",
+     "statement": "lemma finrank_diracAlgebra : Module.finrank ℝ diracAlgebra = 4",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.ofCliffordAlgebra_injective",
+     "kind": "lemma",
+     "line": 288,
+     "doc": "The homomorphism `ofCliffordAlgebra` is injective.",
+     "statement": "lemma ofCliffordAlgebra_injective : Function.Injective ofCliffordAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.ofCliffordAlgebra_bijective",
+     "kind": "lemma",
+     "line": 298,
+     "doc": "The homomorphism `ofCliffordAlgebra` is bijective.",
+     "statement": "lemma ofCliffordAlgebra_bijective : Function.Bijective ofCliffordAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.ofCliffordAlgebraEquiv",
+     "kind": "def",
+     "line": 303,
+     "doc": "The `ℝ`-algebra isomorphism between `CliffordAlgebra euclideanQuadraticForm` and\n`diracAlgebra`.",
+     "statement": "def ofCliffordAlgebraEquiv : CliffordAlgebra euclideanQuadraticForm ≃ₐ[ℝ] diracAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.ofCliffordAlgebraEquiv_apply",
+     "kind": "lemma",
+     "line": 307,
+     "doc": "",
+     "statement": "lemma ofCliffordAlgebraEquiv_apply (x : CliffordAlgebra euclideanQuadraticForm) :\n    ofCliffordAlgebraEquiv x = ofCliffordAlgebra x",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Euclidean/DiracTwoDimension/GammaMatrices.lean",
+   "module": "PhyslibAlpha.QFT.Euclidean.DiracTwoDimension.GammaMatrices",
+   "title": "Two-dimensional Euclidean gamma matrices",
+   "doc": "Clifford multiplication, Euclidean gamma matrices, chirality operator, chiral projectors, trace\nidentities, and the connection to the (1+1)-dimensional chiral Dirac Hamiltonian.\n\n## i. Overview\n\nIn two-dimensional Euclidean spacetime (`Space 2`), Clifford multiplication maps a real Euclidean\nvector `v` to a `ℂ`-linear endomorphism `gammaMatrix v` of `DiracTwoDimension`. In the chiral\nbasis `chiralBasis`, the two basis gamma endomorphisms `gamma 0` and `gamma 1` are represented by\nthe Hermitian Pauli matrices `σ1` and `-σ2` from `Physlib.Relativity.PauliMatrices.Basic`.\n\nWe prove the Euclidean Clifford anticommutation relations\n`gamma μ * gamma ν + gamma ν * gamma μ = (2 * δ[μ,ν]) • 1` (using `KroneckerDelta`) and\n`gammaMatrix v * gammaMatrix w + gammaMatrix w * gammaMatrix v = (2 * inner ℝ v w) • 1`. Each\nbasis gamma matrix is Hermitian, unitary, and traceless. The product of two basis gamma matrices\nobeys `(endomorphismEquivMatrix (gamma μ * gamma ν)).trace = 2 * δ[μ,ν]`.\n\nThe chirality endomorphism `gamma5 = I • (gamma 0 * gamma 1)` has matrix `σ3` in `chiralBasis`.\nIt squares to `1` and anticommutes with every `gammaMatrix v`. It also obeys the two-dimensional\nduality identity `gamma μ * gamma5 = I • ∑ ν, leviCivitaSymbol ![μ, ν] • gamma ν`. We define the\ncomplementary chiral projectors `positiveChiralProjector` and `negativeChiralProjector`. We prove\nthat `vectorRepresentation` commutes with `gammaMatrix` and that `axialRepresentation` commutes\nwith `gamma5`. Finally, we show that `I • endomorphismEquivMatrix (gamma 0 * gamma 1)` reproduces\nthe chirality matrix `σ3` in `ConformalFieldTheory.TwistedFermion.diracHamiltonian`.\n\n## ii. Key results\n\n- `DiracTwoDimension.gammaMatrix` : Clifford multiplication\n  `Space 2 →ₗ[ℝ] Module.End ℂ DiracTwoDimension`.\n- `DiracTwoDimension.gamma` : basis Euclidean gamma endomorphisms (`gamma 0` has matrix `σ1`,\n  `gamma 1` has matrix `-σ2`).\n- `DiracTwoDimension.gamma_anticomm`, `DiracTwoDimension.gammaMatrix_anticomm`,\n  `DiracTwoDimension.gammaMatrix_mul_self` : Euclidean Clifford anticommutation relations.\n- `DiracTwoDimension.gamma5`, `DiracTwoDimension.gamma5_mul_gamma`,\n  `DiracTwoDimension.gamma_mul_gamma5` : chirality operator and 2D Levi-Civita duality identity.\n- `DiracTwoDimension.positiveChiralProjector`, `DiracTwoDimension.negativeChiralProjector` :\n  complementary orthogonal idempotent projectors onto the two chiral components.\n- `DiracTwoDimension.trace_gamma_mul_gamma` : trace identity\n  `(endomorphismEquivMatrix (gamma μ * gamma ν)).trace = 2 * δ[μ,ν]`.\n- `DiracTwoDimension.vectorRepresentation_commute_gammaMatrix`,\n  `DiracTwoDimension.axialRepresentation_commute_gamma5` : U(1) equivariance properties.\n- `DiracTwoDimension.twistedFermion_diracHamiltonian_eq_gamma` : identification of the chirality\n  matrix in `TwistedFermion.diracHamiltonian` with\n  `I • endomorphismEquivMatrix (gamma 0 * gamma 1)`.\n\n## iii. Table of contents\n\n- A. Clifford multiplication and basis gamma matrices\n- B. Euclidean Clifford anticommutation relations\n- C. Chirality and the Levi-Civita duality identity\n- D. Chiral projectors\n- E. Trace identities, U(1) equivariance, and link to TwistedFermion\n\n## iv. References\n\n* M. Stone, *Gamma matrices, Majorana fermions, and discrete symmetries in Minkowski and\n  Euclidean signature*, Section 2 (https://arxiv.org/pdf/2009.00518).\n  [ref: stone_2020_gamma_matrices]",
+   "copyright": "2026 Mirco Milletari",
+   "sections": [
+    {
+     "line": 85,
+     "text": "## A. Clifford multiplication and basis gamma matrices\n\nClifford multiplication assigns to each vector `v : Space 2` the endomorphism of\n`DiracTwoDimension` whose matrix in `chiralBasis` is `v 0 • σ1 + v 1 • (-σ2)`."
+    },
+    {
+     "line": 156,
+     "text": "## B. Euclidean Clifford anticommutation relations\n\nThe basis gamma endomorphisms obey `gamma μ * gamma ν + gamma ν * gamma μ = (2 * δ[μ,ν]) • 1`.\nBy linearity, Clifford multiplication by two Euclidean vectors `v, w : Space 2` anticommutes to\n`(2 * inner ℝ v w) • 1`, and `gammaMatrix v * gammaMatrix v = ‖v‖ ^ 2 • 1`."
+    },
+    {
+     "line": 227,
+     "text": "## C. Chirality and the Levi-Civita duality identity\n\nThe two-dimensional chirality endomorphism `gamma5 = I • (gamma 0 * gamma 1)` has matrix `σ3` in\n`chiralBasis`. It satisfies the uniquely two-dimensional duality relation\n`gamma μ * gamma5 = I • ∑ ν, leviCivitaSymbol ![μ, ν] • gamma ν`."
+    },
+    {
+     "line": 306,
+     "text": "## D. Chiral projectors\n\nThe operators `(1 + gamma5) / 2` and `(1 - gamma5) / 2` project `DiracTwoDimension` onto its\npositive-chirality and negative-chirality subspaces."
+    },
+    {
+     "line": 386,
+     "text": "## E. Trace identities, U(1) equivariance, and link to TwistedFermion\n\nWe prove the standard two-dimensional trace identities, verify that `vectorRepresentation`\ncommutes with Clifford multiplication, and relate `gamma 0 * gamma 1` directly to the chirality\nmatrix `σ3` appearing in `ConformalFieldTheory.TwistedFermion.diracHamiltonian`."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaMatrix",
+     "kind": "def",
+     "line": 96,
+     "doc": "Clifford multiplication by a two-dimensional Euclidean vector `v : Space 2`, represented in\n`chiralBasis` by `v 0 • σ1 + v 1 • (-σ2)`.",
+     "statement": "def gammaMatrix : Space 2 →ₗ[ℝ] Module.End ℂ DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaMatrix_toMatrix",
+     "kind": "lemma",
+     "line": 116,
+     "doc": "In `chiralBasis`, `gammaMatrix v` has matrix `(v 0 : ℂ) • σ1 + (v 1 : ℂ) • (-σ2)`.",
+     "statement": "lemma gammaMatrix_toMatrix (v : Space 2) :\n    endomorphismEquivMatrix (gammaMatrix v) =\n      ((v 0 : ℝ) : ℂ) • σ1 + ((v 1 : ℝ) : ℂ) • (-σ2)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma",
+     "kind": "def",
+     "line": 122,
+     "doc": "The `μ`-th Euclidean gamma endomorphism `gamma μ = gammaMatrix (Space.basis μ)`.",
+     "statement": "def gamma (μ : Fin 2) : Module.End ℂ DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma_toMatrix",
+     "kind": "lemma",
+     "line": 127,
+     "doc": "In `chiralBasis`, `gamma 0` has matrix `σ1` and `gamma 1` has matrix `-σ2`.",
+     "statement": "lemma gamma_toMatrix (μ : Fin 2) :\n    endomorphismEquivMatrix (gamma μ) =\n      match μ with\n      | 0 => σ1\n      | 1 => -σ2",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaMatrix_eq_sum",
+     "kind": "lemma",
+     "line": 137,
+     "doc": "Clifford multiplication expands as `gammaMatrix v = ∑ μ : Fin 2, v μ • gamma μ`.",
+     "statement": "lemma gammaMatrix_eq_sum (v : Space 2) :\n    gammaMatrix v = ∑ μ : Fin 2, v μ • gamma μ",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma_toMatrix_conjTranspose",
+     "kind": "lemma",
+     "line": 144,
+     "doc": "Each Euclidean gamma matrix is Hermitian in `chiralBasis`.",
+     "statement": "lemma gamma_toMatrix_conjTranspose (μ : Fin 2) :\n    (endomorphismEquivMatrix (gamma μ))ᴴ = endomorphismEquivMatrix (gamma μ)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaMatrix_toMatrix_conjTranspose",
+     "kind": "lemma",
+     "line": 151,
+     "doc": "Clifford multiplication by any real vector `v : Space 2` is Hermitian in `chiralBasis`.",
+     "statement": "lemma gammaMatrix_toMatrix_conjTranspose (v : Space 2) :\n    (endomorphismEquivMatrix (gammaMatrix v))ᴴ = endomorphismEquivMatrix (gammaMatrix v)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma_anticomm",
+     "kind": "lemma",
+     "line": 168,
+     "doc": "The Euclidean Clifford anticommutation relation\n`gamma μ * gamma ν + gamma ν * gamma μ = (2 * δ[μ,ν]) • 1`.",
+     "statement": "lemma gamma_anticomm (μ ν : Fin 2) :\n    gamma μ * gamma ν + gamma ν * gamma μ =\n      ((2 * δ[μ,ν] : ℕ) : ℂ) • (1 : Module.End ℂ DiracTwoDimension)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma_mul_self",
+     "kind": "lemma",
+     "line": 179,
+     "doc": "Every basis Euclidean gamma endomorphism squares to `1`.",
+     "statement": "lemma gamma_mul_self (μ : Fin 2) : gamma μ * gamma μ = 1",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma_toMatrix_mem_unitary",
+     "kind": "lemma",
+     "line": 186,
+     "doc": "Each basis Euclidean gamma matrix is unitary in `chiralBasis`.",
+     "statement": "lemma gamma_toMatrix_mem_unitary (μ : Fin 2) :\n    endomorphismEquivMatrix (gamma μ) ∈ Matrix.unitaryGroup (Fin 2) ℂ",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma_mul_gamma_of_ne",
+     "kind": "lemma",
+     "line": 194,
+     "doc": "Distinct basis gamma endomorphisms anticommute: `gamma μ * gamma ν = -(gamma ν * gamma μ)`.",
+     "statement": "lemma gamma_mul_gamma_of_ne {μ ν : Fin 2} (h : μ ≠ ν) :\n    gamma μ * gamma ν = -(gamma ν * gamma μ)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaMatrix_anticomm",
+     "kind": "lemma",
+     "line": 202,
+     "doc": "Clifford multiplication obeys the Euclidean anticommutation relation\n`gammaMatrix v * gammaMatrix w + gammaMatrix w * gammaMatrix v = (2 * inner ℝ v w) • 1`.",
+     "statement": "lemma gammaMatrix_anticomm (v w : Space 2) :\n    gammaMatrix v * gammaMatrix w + gammaMatrix w * gammaMatrix v =\n      (2 * (inner ℝ v w : ℂ)) • (1 : Module.End ℂ DiracTwoDimension)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gammaMatrix_mul_self",
+     "kind": "lemma",
+     "line": 214,
+     "doc": "Squaring `gammaMatrix v` gives `‖v‖ ^ 2 • 1`.",
+     "statement": "lemma gammaMatrix_mul_self (v : Space 2) :\n    gammaMatrix v * gammaMatrix v =\n      ((‖v‖ ^ 2 : ℝ) : ℂ) • (1 : Module.End ℂ DiracTwoDimension)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma5",
+     "kind": "def",
+     "line": 238,
+     "doc": "The chirality endomorphism `gamma5 = I • (gamma 0 * gamma 1)`.",
+     "statement": "def gamma5 : Module.End ℂ DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma_zero_mul_gamma_one_toMatrix",
+     "kind": "lemma",
+     "line": 242,
+     "doc": "In `chiralBasis`, the product `gamma 0 * gamma 1` has matrix `(-I) • σ3`.",
+     "statement": "lemma gamma_zero_mul_gamma_one_toMatrix :\n    endomorphismEquivMatrix (gamma 0 * gamma 1) = (-I) • σ3",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma5_toMatrix",
+     "kind": "lemma",
+     "line": 250,
+     "doc": "In `chiralBasis`, `gamma5` has matrix `σ3`.",
+     "statement": "lemma gamma5_toMatrix : endomorphismEquivMatrix gamma5 = σ3",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma5_toMatrix_conjTranspose",
+     "kind": "lemma",
+     "line": 257,
+     "doc": "The chirality matrix is Hermitian in `chiralBasis`.",
+     "statement": "lemma gamma5_toMatrix_conjTranspose :\n    (endomorphismEquivMatrix gamma5)ᴴ = endomorphismEquivMatrix gamma5",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma5_mul_self",
+     "kind": "lemma",
+     "line": 264,
+     "doc": "The chirality endomorphism squares to `1`.",
+     "statement": "lemma gamma5_mul_self : gamma5 * gamma5 = 1",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma5_mul_gamma",
+     "kind": "lemma",
+     "line": 270,
+     "doc": "The chirality endomorphism anticommutes with each basis gamma endomorphism:\n`gamma5 * gamma μ = -(gamma μ * gamma5)`.",
+     "statement": "lemma gamma5_mul_gamma (μ : Fin 2) : gamma5 * gamma μ = -(gamma μ * gamma5)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma5_mul_gammaMatrix",
+     "kind": "lemma",
+     "line": 279,
+     "doc": "The chirality endomorphism anticommutes with Clifford multiplication by every `v : Space 2`:\n`gamma5 * gammaMatrix v = -(gammaMatrix v * gamma5)`.",
+     "statement": "lemma gamma5_mul_gammaMatrix (v : Space 2) :\n    gamma5 * gammaMatrix v = -(gammaMatrix v * gamma5)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.gamma_mul_gamma5",
+     "kind": "lemma",
+     "line": 287,
+     "doc": "The two-dimensional Euclidean chirality duality identity:\n`gamma μ * gamma5 = I • ∑ ν : Fin 2, (leviCivitaSymbol ![μ, ν] : ℂ) • gamma ν`.",
+     "statement": "lemma gamma_mul_gamma5 (μ : Fin 2) :\n    gamma μ * gamma5 = I • ∑ ν : Fin 2, (leviCivitaSymbol ![μ, ν] : ℂ) • gamma ν",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.positiveChiralProjector",
+     "kind": "def",
+     "line": 316,
+     "doc": "The projector `(1 + gamma5) / 2` onto the positive-chirality subspace (`gamma5 = +1`).",
+     "statement": "def positiveChiralProjector : Module.End ℂ DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.negativeChiralProjector",
+     "kind": "def",
+     "line": 320,
+     "doc": "The projector `(1 - gamma5) / 2` onto the negative-chirality subspace (`gamma5 = -1`).",
+     "statement": "def negativeChiralProjector : Module.End ℂ DiracTwoDimension",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.positiveChiralProjector_toMatrix",
+     "kind": "lemma",
+     "line": 325,
+     "doc": "In `chiralBasis`, `positiveChiralProjector` has matrix `diagonal ![1, 0]`.",
+     "statement": "lemma positiveChiralProjector_toMatrix :\n    endomorphismEquivMatrix positiveChiralProjector = Matrix.diagonal ![1, 0]",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.negativeChiralProjector_toMatrix",
+     "kind": "lemma",
+     "line": 333,
+     "doc": "In `chiralBasis`, `negativeChiralProjector` has matrix `diagonal ![0, 1]`.",
+     "statement": "lemma negativeChiralProjector_toMatrix :\n    endomorphismEquivMatrix negativeChiralProjector = Matrix.diagonal ![0, 1]",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.positiveChiralProjector_mul_self",
+     "kind": "lemma",
+     "line": 341,
+     "doc": "The positive chiral projector is idempotent.",
+     "statement": "lemma positiveChiralProjector_mul_self :\n    positiveChiralProjector * positiveChiralProjector = positiveChiralProjector",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.negativeChiralProjector_mul_self",
+     "kind": "lemma",
+     "line": 350,
+     "doc": "The negative chiral projector is idempotent.",
+     "statement": "lemma negativeChiralProjector_mul_self :\n    negativeChiralProjector * negativeChiralProjector = negativeChiralProjector",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.positiveChiralProjector_mul_negativeChiralProjector",
+     "kind": "lemma",
+     "line": 359,
+     "doc": "The positive and negative chiral projectors are orthogonal.",
+     "statement": "lemma positiveChiralProjector_mul_negativeChiralProjector :\n    positiveChiralProjector * negativeChiralProjector = 0",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.negativeChiralProjector_mul_positiveChiralProjector",
+     "kind": "lemma",
+     "line": 369,
+     "doc": "The negative and positive chiral projectors are orthogonal.",
+     "statement": "lemma negativeChiralProjector_mul_positiveChiralProjector :\n    negativeChiralProjector * positiveChiralProjector = 0",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.positiveChiralProjector_add_negativeChiralProjector",
+     "kind": "lemma",
+     "line": 379,
+     "doc": "The two chiral projectors sum to the identity endomorphism.",
+     "statement": "lemma positiveChiralProjector_add_negativeChiralProjector :\n    positiveChiralProjector + negativeChiralProjector = 1",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.trace_gamma",
+     "kind": "lemma",
+     "line": 397,
+     "doc": "Each basis Euclidean gamma matrix is traceless.",
+     "statement": "lemma trace_gamma (μ : Fin 2) : (endomorphismEquivMatrix (gamma μ)).trace = 0",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.trace_gamma5",
+     "kind": "lemma",
+     "line": 403,
+     "doc": "The chirality matrix `gamma5` is traceless.",
+     "statement": "lemma trace_gamma5 : (endomorphismEquivMatrix gamma5).trace = 0",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.trace_gamma_mul_gamma",
+     "kind": "lemma",
+     "line": 408,
+     "doc": "Trace of the product of two basis Euclidean gamma matrices:\n`(endomorphismEquivMatrix (gamma μ * gamma ν)).trace = 2 * δ[μ,ν]`.",
+     "statement": "lemma trace_gamma_mul_gamma (μ ν : Fin 2) :\n    (endomorphismEquivMatrix (gamma μ * gamma ν)).trace = ((2 * δ[μ,ν] : ℕ) : ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.vectorRepresentation_commute_gammaMatrix",
+     "kind": "lemma",
+     "line": 415,
+     "doc": "Global vector U(1) transformations commute with Clifford multiplication by any `v : Space 2`.",
+     "statement": "lemma vectorRepresentation_commute_gammaMatrix (g : GlobalGaugeGroup.U1.toSubgroup)\n    (v : Space 2) :\n    vectorRepresentation g * gammaMatrix v = gammaMatrix v * vectorRepresentation g",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.axialRepresentation_commute_gamma5",
+     "kind": "lemma",
+     "line": 423,
+     "doc": "Global axial U(1) transformations commute with the chirality operator `gamma5`.",
+     "statement": "lemma axialRepresentation_commute_gamma5 (g : GlobalGaugeGroup.U1.toSubgroup) :\n    axialRepresentation g * gamma5 = gamma5 * axialRepresentation g",
+     "sorry": false
+    },
+    {
+     "name": "Euclidean.DiracTwoDimension.twistedFermion_diracHamiltonian_eq_gamma",
+     "kind": "lemma",
+     "line": 433,
+     "doc": "The chirality matrix `σ3` in `ConformalFieldTheory.TwistedFermion.diracHamiltonian` equals\n`endomorphismEquivMatrix gamma5 = I • endomorphismEquivMatrix (gamma 0 * gamma 1)`.",
+     "statement": "lemma twistedFermion_diracHamiltonian_eq_gamma (c : SpeedOfLight) (ψ : ℝ → Fin 2 → ℂ) :\n    ConformalFieldTheory.TwistedFermion.diracHamiltonian c ψ =\n      fun x => ((c : ℝ) : ℂ) •\n        ((I • endomorphismEquivMatrix (gamma 0 * gamma 1)) *ᵥ\n          fun s => QuantumMechanics.OneDimension.momentumOperator (fun y => ψ y s) x)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Automorphism.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Automorphism",
+   "title": "Automorphisms of Wick contractions with named external legs",
+   "doc": "Construct the allowed relabellings from the fields and interaction types.\n\n## i. Overview\n\nA slot permutation fixes every external position and transports the fields at each\ninteraction vertex together to a vertex of the same type. The vertex type can encode\nthe coupling, the contour branch and other insertion data. A vertex permutation serves\nas a witness, so exchanges of empty vertices leave the slot group unchanged.\n\n## ii. Key results\n\n- `slotSymmetries` gives the faithful group of allowed relabellings.\n- `mem_slotPermutations` characterizes the enumeration by vertex and field.\n- `card_image_stabilizer` removes the multiplicity from an action with a kernel.\n- `PairingRule.slotSymmetries_mem_select` transports connected contractions across vertices.\n- `PairingRule.sum_automorphism_weights` divides each representative by its stabilizer order.\n\n## iii. Table of contents\n\n- A. The permutation group of a Wick word\n- B. Enumerating allowed relabellings\n- C. Transporting lines and vertex cuts\n- D. Automorphism factors\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 50,
+     "text": "## A. The permutation group of a Wick word"
+    },
+    {
+     "line": 96,
+     "text": "## B. Enumerating allowed relabellings"
+    },
+    {
+     "line": 224,
+     "text": "## C. Transporting lines and vertex cuts"
+    },
+    {
+     "line": 246,
+     "text": "## D. Automorphism factors"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.slotSymmetries",
+     "kind": "def",
+     "line": 55,
+     "doc": "Permutations fixing named legs and transporting every vertex as a whole.",
+     "statement": "def slotSymmetries : Subgroup (Equiv.Perm (Fin w.length))",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_slotSymmetries",
+     "kind": "lemma",
+     "line": 83,
+     "doc": "",
+     "statement": "lemma mem_slotSymmetries (e : Equiv.Perm (Fin w.length)) :\n    e ∈ slotSymmetries w kind ↔ (∀ i, (w.get i).site = none → e i = i) ∧\n    (∀ i, (w.get (e i)).field = (w.get i).field) ∧\n    ∃ σ : Equiv.Perm (Fin n), (∀ v, kind (σ v) = kind v) ∧\n      ∀ i, (w.get (e i)).site = (w.get i).site.map σ",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 89,
+     "doc": "",
+     "statement": "instance [DecidableEq α] [DecidableEq β] :\n    DecidablePred (· ∈ slotSymmetries w kind)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.slotSymmetries_faithful",
+     "kind": "lemma",
+     "line": 93,
+     "doc": "",
+     "statement": "lemma slotSymmetries_faithful : Function.Injective (slotSymmetries w kind).subtype",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.allowedPermutations",
+     "kind": "def",
+     "line": 104,
+     "doc": "At each step send the first remaining index to an allowed target. Swapping that\ntarget with the first index reduces the unused positions to the tail of the list.",
+     "statement": "def allowedPermutations {ι : Type} [DecidableEq ι] :\n    List ι → (ι → ι → Bool) → List (Perm ι)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.allowedPermutations_nodup",
+     "kind": "lemma",
+     "line": 155,
+     "doc": "",
+     "statement": "lemma allowedPermutations_nodup {ι : Type} [DecidableEq ι] {l : List ι}\n    (hl : l.Nodup) (ok : ι → ι → Bool) : (allowedPermutations l ok).Nodup",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.destinations",
+     "kind": "def",
+     "line": 176,
+     "doc": "Vertex relabellings determine a destination for each slot. Forgetting the permutation\nof empty vertices before assigning fields prevents duplicate slot permutations.",
+     "statement": "def destinations [DecidableEq β] : List (Fin w.length → Option (Fin n))",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.assignSlots",
+     "kind": "def",
+     "line": 181,
+     "doc": "Assign slots to their prescribed vertices, fixing named legs and matching field labels.",
+     "statement": "def assignSlots [DecidableEq α] (d : Fin w.length → Option (Fin n))",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.slotPermutations",
+     "kind": "def",
+     "line": 194,
+     "doc": "Each permutation determines its destinations, so the lists can be joined\nwithout a second duplicate check on permutations of the full word.",
+     "statement": "def slotPermutations [DecidableEq α] [DecidableEq β] : Finset (Perm (Fin w.length))",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_slotPermutations",
+     "kind": "lemma",
+     "line": 208,
+     "doc": "The constructive enumeration gives exactly the faithful slot group.",
+     "statement": "lemma mem_slotPermutations [DecidableEq α] [DecidableEq β] (e : Perm (Fin w.length)) :\n    e ∈ slotPermutations w kind ↔ e ∈ slotSymmetries w kind",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 220,
+     "doc": "Enumerate the allowed slot permutations directly for diagram sums and stabilizers.",
+     "statement": "instance (priority := high) [DecidableEq α] [DecidableEq β] :\n    Fintype (slotSymmetries w kind)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.allowed_slotSymmetries",
+     "kind": "lemma",
+     "line": 231,
+     "doc": "Simultaneously transport both sites of a line and preserve its two field labels.",
+     "statement": "lemma PairingRule.allowed_slotSymmetries (r : PairingRule α) (e : slotSymmetries w kind)\n    (i j : Fin w.length) : r.allowed w (e.val i) (e.val j) = r.allowed w i j",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.slotSymmetries_mem_select",
+     "kind": "lemma",
+     "line": 239,
+     "doc": "Exchanges of entire identical vertices and local permutations of their fields\npreserve the connected sector at fixed loop order, including self-contractions.",
+     "statement": "lemma PairingRule.slotSymmetries_mem_select (hp : p ∈ r.select ℓ w)\n    (e : slotSymmetries w kind) :\n    relabel (slotSymmetries w kind).subtype e p ∈ r.select ℓ w",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.automorphisms",
+     "kind": "def",
+     "line": 253,
+     "doc": "The subgroup preserving the partner map under conjugation.",
+     "statement": "def automorphisms : Subgroup (slotSymmetries w kind)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_automorphisms",
+     "kind": "lemma",
+     "line": 257,
+     "doc": "",
+     "statement": "lemma mem_automorphisms (e : slotSymmetries w kind) :\n    e ∈ automorphisms kind p ↔ ∀ i, e.val (p i) = p (e.val i)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 261,
+     "doc": "",
+     "statement": "instance : DecidablePred (· ∈ automorphisms kind p)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.automorphismFactor",
+     "kind": "def",
+     "line": 267,
+     "doc": "Order of the group of distinct slot permutations preserving the partner relation.",
+     "statement": "def automorphismFactor",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.automorphismFactor_pos",
+     "kind": "lemma",
+     "line": 269,
+     "doc": "",
+     "statement": "lemma automorphismFactor_pos : 0 < automorphismFactor kind p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.card_automorphisms",
+     "kind": "lemma",
+     "line": 272,
+     "doc": "",
+     "statement": "lemma card_automorphisms :\n    Fintype.card (automorphisms kind p) = automorphismFactor kind p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.card_image_stabilizer",
+     "kind": "lemma",
+     "line": 281,
+     "doc": "Any presentation of the allowed permutations gives the same factor after\ntaking the image of the stabilizer, even when several group elements act identically.",
+     "statement": "lemma card_image_stabilizer {G : Type} [Group G] [Fintype G]\n    (ρ : G →* Equiv.Perm (Fin w.length)) (hρ : ρ.range = slotSymmetries w kind) :\n    ((Finset.univ.filter fun g => relabel ρ g p = p).image ρ).card =\n      automorphismFactor kind p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.card_diagram_mul_automorphismFactor",
+     "kind": "lemma",
+     "line": 301,
+     "doc": "",
+     "statement": "lemma card_diagram_mul_automorphismFactor :\n    (diagram (slotSymmetries w kind).subtype p).card * automorphismFactor kind p =\n      Fintype.card (slotSymmetries w kind)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.automorphismFactor_eq_of_mem",
+     "kind": "lemma",
+     "line": 307,
+     "doc": "A diagram's factor is independent of its choice of Wick labelling.",
+     "statement": "lemma automorphismFactor_eq_of_mem (hq : q ∈ diagram (slotSymmetries w kind).subtype p) :\n    automorphismFactor kind q = automorphismFactor kind p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.sum_automorphism_weights",
+     "kind": "lemma",
+     "line": 312,
+     "doc": "The normalized connected sum counts every diagram once with its automorphism divisor.",
+     "statement": "lemma PairingRule.sum_automorphism_weights {K : Type} [Field K] [CharZero K]\n    (weight : Partners w → K)\n    (hw : ∀ p ∈ r.select ℓ w, ∀ e, weight (relabel (slotSymmetries w kind).subtype e p) =\n      weight p) :\n    (∑ p ∈ (r.select ℓ w).toFinset, weight p) / (Fintype.card (slotSymmetries w kind) : K) =\n      ∑ p ∈ diagramRepresentatives (slotSymmetries w kind).subtype (r.select ℓ w),\n        weight p / automorphismFactor kind p",
+     "sorry": false
+    }
+   ],
+   "private": 3,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Contractions.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Contractions",
+   "title": "Connected contractions at fixed loop order",
+   "doc": "Select connected pairings by the number of internal lines and interaction vertices.\n\n## i. Overview\n\nAn internal line joins two interaction sites. A connected graph crosses\nevery nontrivial cut. Counting the internal lines then determines the loop order.\n\n## ii. Key results\n\n- `mem_contractions` characterizes all selected partner maps.\n- `trees_nodup` rules out repeated labelled trees.\n\n## iii. Table of contents\n\n- A. Lines and cuts\n- B. Loop order and tree selection\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 44,
+     "text": "## A. Lines and cuts"
+    },
+    {
+     "line": 102,
+     "text": "## B. Loop order and tree selection"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.lines",
+     "kind": "def",
+     "line": 49,
+     "doc": "Pick the earlier slot in the word to represent each unoriented line once.",
+     "statement": "def lines (w : Word α n) (p : Partners w)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.line_once",
+     "kind": "lemma",
+     "line": 52,
+     "doc": "",
+     "statement": "lemma line_once {w : Word α n} {p : Partners w} (hi : Function.Involutive p)\n    (hf : ∀ i, p i ≠ i) (i : Fin w.length) :\n    p i ∈ lines w p ↔ i ∉ lines w p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.lines_append_partners_perm",
+     "kind": "lemma",
+     "line": 62,
+     "doc": "The earlier endpoints and their partners partition the positions of the Wick word.",
+     "statement": "lemma lines_append_partners_perm (hi : Function.Involutive p) (hf : ∀ i, p i ≠ i) :\n    ((lines w p) ++ (lines w p).map p).Perm (List.finRange w.length)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.two_mul_length_lines",
+     "kind": "lemma",
+     "line": 76,
+     "doc": "",
+     "statement": "lemma two_mul_length_lines (hi : Function.Involutive p) (hf : ∀ i, p i ≠ i) :\n    2 * (lines w p).length = w.length",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.internal",
+     "kind": "def",
+     "line": 83,
+     "doc": "Internal vertex pairs, with repeated edges counted separately.",
+     "statement": "def internal (w : Word α n) (p : Partners w) : List (Fin n × Fin n)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.connected",
+     "kind": "def",
+     "line": 90,
+     "doc": "No proper nonempty subset of vertices is isolated.",
+     "statement": "def connected (edges : List (Fin n × Fin n)) : Bool",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.connected_iff",
+     "kind": "lemma",
+     "line": 95,
+     "doc": "",
+     "statement": "lemma connected_iff (es : List (Fin n × Fin n)) :\n    connected es = true ↔ ∀ s, List.Sublist s (List.finRange n) →\n      s ≠ [] → s.length ≠ n → ∃ e ∈ es, decide (e.1 ∈ s) ≠ decide (e.2 ∈ s)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.atLoopOrder",
+     "kind": "def",
+     "line": 107,
+     "doc": "Check connectivity and count independent loops, excluding the empty vacuum.",
+     "statement": "def atLoopOrder (ℓ : ℕ) (w : Word α n) (p : Partners w) : Bool",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.contractions",
+     "kind": "def",
+     "line": 112,
+     "doc": "Connected Wick contractions at loop order ℓ. The vacuum without insertions\nis excluded even if the edge-count equality happens to hold.",
+     "statement": "def contractions (ok : α → α → Bool) (ℓ : ℕ) (w : Word α n) : List (Partners w)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_contractions",
+     "kind": "lemma",
+     "line": 115,
+     "doc": "",
+     "statement": "lemma mem_contractions {ok : α → α → Bool} {w : Word α n} {p : Partners w} {ℓ : ℕ} :\n    p ∈ contractions ok ℓ w ↔ (Function.Involutive p ∧ (∀ i, p i ≠ i) ∧\n      ∀ i, compatible ok w i (p i) = true) ∧\n      (0 < n ∧ (internal w p).length + 1 = n + ℓ) ∧ connected (internal w p) = true",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.contractions_nodup",
+     "kind": "lemma",
+     "line": 122,
+     "doc": "",
+     "statement": "lemma contractions_nodup (ok : α → α → Bool) (ℓ : ℕ) (w : Word α n) : (contractions ok ℓ w).Nodup",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.trees",
+     "kind": "def",
+     "line": 126,
+     "doc": "Connected labelled Wick contractions contributing to the tree sector.",
+     "statement": "def trees (ok : α → α → Bool) (w : Word α n)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_trees",
+     "kind": "lemma",
+     "line": 128,
+     "doc": "",
+     "statement": "lemma mem_trees {ok : α → α → Bool} {w : Word α n} {p : Partners w} :\n    p ∈ trees ok w ↔ (Function.Involutive p ∧ (∀ i, p i ≠ i) ∧\n      ∀ i, compatible ok w i (p i) = true) ∧\n      (internal w p).length + 1 = n ∧ connected (internal w p) = true",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.trees_nodup",
+     "kind": "lemma",
+     "line": 135,
+     "doc": "",
+     "statement": "lemma trees_nodup (ok : α → α → Bool) (w : Word α n) : (trees ok w).Nodup",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/DiagramSum.lean",
+   "module": "PhyslibAlpha.QFT.Wick.DiagramSum",
+   "title": "Sums over unlabelled Wick diagrams",
+   "doc": "Select one representative per diagram and sum its weight divided by its symmetry factor.\n\n## i. Overview\n\nA list of labelled contractions, such as the output of `pairings`, fixes the order in\nwhich we search for representatives. For each diagram we keep the first contraction\nin the list. When all allowed relabellings preserve the list's membership, the diagrams\npartition the set of contractions. Invariant weights can then be evaluated once per diagram.\n\n## ii. Key results\n\n- `existsUnique_representative` identifies the unique representative of each contraction.\n- `sum_diagram_weights` converts the normalized labelled sum into a sum over diagrams.\n\n## iii. Table of contents\n\n- A. Representatives of Wick diagrams\n- B. Sum over diagrams\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 45,
+     "text": "## A. Representatives of Wick diagrams"
+    },
+    {
+     "line": 79,
+     "text": "## B. Sum over diagrams"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.diagramRepresentatives",
+     "kind": "def",
+     "line": 50,
+     "doc": "Keep the first labelled contraction encountered in each diagram.",
+     "statement": "def diagramRepresentatives : Finset (ι → ι)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_diagramRepresentatives",
+     "kind": "lemma",
+     "line": 53,
+     "doc": "",
+     "statement": "lemma mem_diagramRepresentatives {p : ι → ι} :\n    p ∈ diagramRepresentatives ρ xs ↔ xs.find? (fun q => q ∈ diagram ρ p) = some p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.representative_mem",
+     "kind": "lemma",
+     "line": 58,
+     "doc": "",
+     "statement": "lemma representative_mem {p : ι → ι} (hp : p ∈ diagramRepresentatives ρ xs) :\n    p ∈ xs",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.existsUnique_representative",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "Every listed contraction belongs to exactly one of the represented diagrams.",
+     "statement": "lemma existsUnique_representative {p : ι → ι} (hp : p ∈ xs) :\n    ∃! q, q ∈ diagramRepresentatives ρ xs ∧ p ∈ diagram ρ q",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.biUnion_diagramRepresentatives",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "The represented diagrams partition a family closed under allowed relabellings.",
+     "statement": "lemma biUnion_diagramRepresentatives (closed : ∀ p ∈ xs, ∀ g, relabel ρ g p ∈ xs) :\n    (diagramRepresentatives ρ xs).biUnion (diagram ρ) = xs.toFinset",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.pairwiseDisjoint_diagramRepresentatives",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "",
+     "statement": "lemma pairwiseDisjoint_diagramRepresentatives :\n    (diagramRepresentatives ρ xs : Set (ι → ι)).PairwiseDisjoint (diagram ρ)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.sum_diagram_weights",
+     "kind": "lemma",
+     "line": 106,
+     "doc": "Divide the labelled Wick sum by the order of the relabelling group, or equivalently\ndivide each diagram's weight by its own symmetry factor.",
+     "statement": "lemma sum_diagram_weights {K : Type} [Field K] [CharZero K] (weight : (ι → ι) → K)\n    (closed : ∀ p ∈ xs, ∀ g, relabel ρ g p ∈ xs)\n    (hw : ∀ p ∈ xs, ∀ g, weight (relabel ρ g p) = weight p) :\n    (∑ p ∈ xs.toFinset, weight p) / (Fintype.card G : K) =\n      ∑ p ∈ diagramRepresentatives ρ xs, weight p / symmetryFactor ρ p",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/FourPoint.lean",
+   "module": "PhyslibAlpha.QFT.Wick.FourPoint",
+   "title": "Four-point Wick expansion",
+   "doc": "Compute the three contributions with their exchange signs.\n\n## i. Overview\n\nThe direct pairing requires no exchanges. The crossed pairing moves the third\noperator past the second. The nested pairing moves the fourth past both.\n\n## ii. Key results\n\n- `Vacuum.fourPoint` evaluates a time-ordered four-field word.\n\n## iii. Table of contents\n\n- A. Full pairings of four slots\n- B. Exchange signs\n- C. Four-point function\n\n## iv. References\n\n- Physlib, `WickContraction.sign` and `WickContraction.card_of_isfull_even`.",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 40,
+     "text": "## A. Full pairings of four slots"
+    },
+    {
+     "line": 79,
+     "text": "## B. Exchange signs"
+    },
+    {
+     "line": 116,
+     "text": "## C. Four-point function"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.FourPoint.FullFour",
+     "kind": "abbrev",
+     "line": 45,
+     "doc": "A complete pairing of four ordered slots.",
+     "statement": "abbrev FullFour",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.FourPoint.direct",
+     "kind": "def",
+     "line": 48,
+     "doc": "Consecutive pairs.",
+     "statement": "def direct : FullFour",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.FourPoint.crossed",
+     "kind": "def",
+     "line": 51,
+     "doc": "Interleaved pairs.",
+     "statement": "def crossed : FullFour",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.FourPoint.nested",
+     "kind": "def",
+     "line": 54,
+     "doc": "The outer pair encloses the inner pair.",
+     "statement": "def nested : FullFour",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.FourPoint.fullFour_univ",
+     "kind": "lemma",
+     "line": 56,
+     "doc": "",
+     "statement": "lemma fullFour_univ : (Finset.univ : Finset FullFour) = {direct, crossed, nested}",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.FourPoint.sign_direct",
+     "kind": "lemma",
+     "line": 85,
+     "doc": "",
+     "statement": "lemma sign_direct :\n    WickContraction.sign [a, b, c, d] direct.val = 1",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.FourPoint.sign_crossed",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "",
+     "statement": "lemma sign_crossed :\n    WickContraction.sign [a, b, c, d] crossed.val = 𝓢(𝓕 |>ₛ c, 𝓕 |>ₛ b)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.FourPoint.sign_nested",
+     "kind": "lemma",
+     "line": 103,
+     "doc": "",
+     "statement": "lemma sign_nested :\n    WickContraction.sign [a, b, c, d] nested.val = 𝓢(𝓕 |>ₛ d, (𝓕 |>ₛ b) * (𝓕 |>ₛ c))",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Vacuum.fourPoint",
+     "kind": "lemma",
+     "line": 123,
+     "doc": "Wick expansion for four fields of arbitrary statistics.",
+     "statement": "lemma Vacuum.fourPoint {𝓕 : FieldSpecification} (v : Vacuum 𝓕) (a b c d : 𝓕.FieldOp) :\n    v.expect (𝓣(ofFieldOpList [a, b, c, d])) =\n      v.twoPoint a b * v.twoPoint c d +\n      𝓢(𝓕 |>ₛ c, 𝓕 |>ₛ b) * (v.twoPoint a c * v.twoPoint b d) +\n      𝓢(𝓕 |>ₛ d, (𝓕 |>ₛ b) * (𝓕 |>ₛ c)) * (v.twoPoint a d * v.twoPoint b c)",
+     "sorry": false
+    }
+   ],
+   "private": 1,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Graph.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Graph",
+   "title": "Labelled Wick graphs",
+   "doc": "Turn a pairing into a list of lines and retain the multiplicity of each graph.\n\n## i. Overview\n\nForgetting the original slot numbers can produce repeated edge lists.\nThey contribute the multiplicity of a diagram. Evaluate permutation signs\nbefore dropping the slot numbers.\n\n## ii. Key results\n\n- `graph` records both endpoint labels on every interaction line.\n- `weighted_eq_map_loopGraphs` recovers the graph list for weights independent of slot numbers.\n\n## iii. Table of contents\n\n- A. Labelled graphs\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 42,
+     "text": "## A. Labelled graphs"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.Edge",
+     "kind": "structure",
+     "line": 48,
+     "doc": "Every line ends at a local vertex and starts either at an external\ninsertion or another local vertex.",
+     "statement": "structure Edge (α : Type) (n : ℕ) where\n  /-- External index or first local vertex. -/\n  source : Sum ℕ (Fin n)\n  /-- Vertex at the other endpoint. -/\n  target : Fin n\n  /-- Field at the first endpoint. -/\n  left : α\n  /-- Field at the second endpoint. -/\n  right : α\n  deriving DecidableEq, Repr",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Edge.boundary",
+     "kind": "def",
+     "line": 60,
+     "doc": "An external leg from insertion i to vertex v.",
+     "statement": "def Edge.boundary (i : ℕ) (v : Fin n) (f g : α) : Edge α n",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Edge.bulk",
+     "kind": "def",
+     "line": 64,
+     "doc": "An internal line between two local vertices.",
+     "statement": "def Edge.bulk (v w : Fin n) (f g : α) : Edge α n",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Graph",
+     "kind": "abbrev",
+     "line": 68,
+     "doc": "A list of lines. Repeated lists retain the multiplicity of Wick labellings.",
+     "statement": "abbrev Graph (α : Type) (n : ℕ)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.graph",
+     "kind": "def",
+     "line": 71,
+     "doc": "Forget port numbers at each vertex, keeping both endpoint labels.",
+     "statement": "def graph (w : Word α n) (p : Partners w) : Graph α n",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.loopGraphs",
+     "kind": "def",
+     "line": 82,
+     "doc": "The connected graph list including the multiplicity of each labelling.",
+     "statement": "def loopGraphs (ok : α → α → Bool) (ℓ : ℕ) (w : Word α n)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.graphs",
+     "kind": "def",
+     "line": 86,
+     "doc": "All connected tree terms of a given Wick word.",
+     "statement": "def graphs (ok : α → α → Bool) (w : Word α n)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.length_graphs",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "",
+     "statement": "lemma length_graphs (ok : α → α → Bool) (w : Word α n) :\n    (graphs ok w).length = (trees ok w).length",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.weighted",
+     "kind": "def",
+     "line": 94,
+     "doc": "Keep the original partner map until the diagram weight, e.g. a Wick sign,\nhas been evaluated. The label-only graph can forget the order of identical slots.",
+     "statement": "def weighted {β : Type} (ok : α → α → Bool) (ℓ : ℕ) (w : Word α n)\n    (f : Partners w → Graph α n → β)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.weighted_eq_map_loopGraphs",
+     "kind": "lemma",
+     "line": 98,
+     "doc": "",
+     "statement": "lemma weighted_eq_map_loopGraphs {β : Type} (ok : α → α → Bool) (ℓ : ℕ) (w : Word α n)\n    (f : Graph α n → β) :\n    weighted ok ℓ w (fun _ => f) = (loopGraphs ok ℓ w).map f",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/IntegratedWeight.lean",
+   "module": "PhyslibAlpha.QFT.Wick.IntegratedWeight",
+   "title": "Symmetry factors after integration",
+   "doc": "Identify diagram weights under measure-preserving changes of variables.\n\n## i. Overview\n\nExchanging two insertions can exchange their integration times or reroute loop momenta.\nTwo labelled integrands may therefore agree only after a change of variables. A\nmeasure-preserving equivalence for each pair of labellings gives equal integrated weights.\n\n## ii. Key results\n\n- `PairingRule.integral_sum_automorphism_weights` groups the integrated Wick sum by diagram.\n\n## iii. Table of contents\n\n- A. The integrated sum over diagrams\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 43,
+     "text": "## A. The integrated sum over diagrams"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.PairingRule.integral_sum_automorphism_weights",
+     "kind": "lemma",
+     "line": 53,
+     "doc": "Divide the integral of the labelled sum by the order of the slot group.\nEach representative then contributes its integral divided by its own automorphism count.\nThe change of variables may depend on the contraction and the relabelling.",
+     "statement": "lemma PairingRule.integral_sum_automorphism_weights (kind : Fin n → β)\n    (F : Partners w → X → K) (hint : ∀ p ∈ r.select ℓ w, Integrable (F p) μ)\n    (hchange : ∀ p ∈ r.select ℓ w, ∀ e, ∃ τ : X ≃ᵐ X, MeasurePreserving τ μ μ ∧\n      F (relabel (slotSymmetries w kind).subtype e p) =ᵐ[μ] F p ∘ τ) :\n    (∫ x, ∑ p ∈ (r.select ℓ w).toFinset, F p x ∂μ) / (Fintype.card (slotSymmetries w kind) : K) =\n      ∑ p ∈ diagramRepresentatives (slotSymmetries w kind).subtype (r.select ℓ w),\n        (∫ x, F p x ∂μ) / automorphismFactor kind p",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Interaction.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Interaction",
+   "title": "Wick contractions within interaction vertices",
+   "doc": "Select connected contractions at a fixed loop order with optional self-contractions.\n\n## i. Overview\n\nA pair of different slots at one interaction vertex can form a loop when the\nmonomial is not normal ordered. External fields must still attach to vertices.\nThe two orientations of every line must pass the field compatibility test.\n\n## ii. Key results\n\n- `PairingRule.select_normal` recovers the normal-ordered contraction list.\n- `PairingRule.length_graph` proves that graph construction retains every line.\n\n## iii. Table of contents\n\n- A. Interaction rules\n- B. Counting lines\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 43,
+     "text": "## A. Interaction rules"
+    },
+    {
+     "line": 88,
+     "text": "## B. Counting lines"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.PairingRule",
+     "kind": "structure",
+     "line": 48,
+     "doc": "Field compatibility and the normal-ordering convention for interaction vertices.",
+     "statement": "structure PairingRule (α : Type) where\n  /-- Permitted field labels in one orientation of a line. -/\n  contracts : α → α → Bool\n  /-- Whether two slots at the same interaction vertex may contract. -/\n  allowSelf : Bool",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.allowed",
+     "kind": "def",
+     "line": 57,
+     "doc": "Test one orientation of a line. External fields never contract with one another.",
+     "statement": "def allowed (r : PairingRule α) (w : Word α n) (i j : Fin w.length) : Bool",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.select",
+     "kind": "def",
+     "line": 62,
+     "doc": "Connected contractions at loop order `ℓ`, counting each self-contraction as one line.",
+     "statement": "def select (r : PairingRule α) (ℓ : ℕ) (w : Word α n) : List (Partners w)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.mem_select",
+     "kind": "lemma",
+     "line": 68,
+     "doc": "The connected terms are exactly the eligible full pairings at the given loop order.",
+     "statement": "lemma mem_select :\n    p ∈ r.select ℓ w ↔ (Function.Involutive p ∧ (∀ i, p i ≠ i) ∧\n      ∀ i, r.allowed w i (p i) = true) ∧\n      (0 < n ∧ (internal w p).length + 1 = n + ℓ) ∧ connected (internal w p) = true",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.select_nodup",
+     "kind": "lemma",
+     "line": 75,
+     "doc": "",
+     "statement": "lemma select_nodup (r : PairingRule α) (ℓ : ℕ) (w : Word α n) : (r.select ℓ w).Nodup",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.select_normal",
+     "kind": "lemma",
+     "line": 79,
+     "doc": "Normal ordering recovers the original enumeration, including its order.",
+     "statement": "lemma select_normal (ok : α → α → Bool) (ℓ : ℕ) (w : Word α n) :\n    (PairingRule.mk ok false).select ℓ w = contractions ok ℓ w",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.length_graph",
+     "kind": "lemma",
+     "line": 95,
+     "doc": "Every selected line has an interaction endpoint, so the graph retains all lines.",
+     "statement": "lemma PairingRule.length_graph {r : PairingRule α} {ℓ : ℕ} (h : p ∈ r.select ℓ w) :\n    (graph w p).length = (lines w p).length",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Pairing.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Pairing",
+   "title": "Complete Wick pairings",
+   "doc": "Pair every field occurrence with one other occurrence allowed by the contraction rule.\n\n## i. Overview\n\nThe first unused position chooses a partner. Recursion only visits the remaining\npositions. A filter at each step can rule out contractions between different\nspecies before expanding further. Labelling each occurrence preserves the\nmultiplicity of contractions that give the same propagator product.\nThe partner of the first position distinguishes the branches. Each recursive\nmap fixes the removed positions, so inserting their pair loses no information.\nThe same enumeration works before choosing a time contour.\n\n## ii. Key results\n\n- `enumerate` pairs the remaining positions, and `pairings` starts with all labelled slots.\n- `mem_pairings` proves soundness and completeness for a prescribed pairing rule.\n- `pairings_nodup` counts labelled contractions only once.\n\n## iii. Table of contents\n\n- A. Pairing unused positions\n- B. Full contractions\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 49,
+     "text": "## A. Pairing unused positions"
+    },
+    {
+     "line": 207,
+     "text": "## B. Full contractions"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.link",
+     "kind": "def",
+     "line": 54,
+     "doc": "Insert a pair at the two positions just removed from the work list.",
+     "statement": "def link (x y : α) (f : α → α) (i : α) : α",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.link_left",
+     "kind": "lemma",
+     "line": 57,
+     "doc": "",
+     "statement": "lemma link_left (x y : α) (f : α → α) : link x y f x = y",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.link_right",
+     "kind": "lemma",
+     "line": 60,
+     "doc": "",
+     "statement": "lemma link_right (x y : α) (f : α → α) : link x y f y = x",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.link_of_ne",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "",
+     "statement": "lemma link_of_ne {i x y : α} (f : α → α) (hx : i ≠ x) (hy : i ≠ y) :\n    link x y f i = f i",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.nodup_flatMap_link",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "Distinct partners give disjoint branches. Within each branch the recursive\nmaps can be recovered because they fix both endpoints.",
+     "statement": "lemma nodup_flatMap_link (x : α) {ys : List α} (hy : ys.Nodup)\n    (choices : α → List (α → α)) (hn : ∀ y ∈ ys, (choices y).Nodup)\n    (hf : ∀ y ∈ ys, ∀ f ∈ choices y, f x = x ∧ f y = y) :\n    (ys.flatMap fun y => (choices y).map (link x y)).Nodup",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.enumerate",
+     "kind": "def",
+     "line": 91,
+     "doc": "Choose a partner for the first remaining field, allowing at most k pairs.",
+     "statement": "def enumerate (ok : α → α → Bool) : ℕ → List α → List (α → α)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Covers",
+     "kind": "def",
+     "line": 99,
+     "doc": "The partner map restricts to a permitted full contraction on the list.",
+     "statement": "def Covers (ok : α → α → Bool) (xs : List α) (f : α → α) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.enumerate_fixed_of_not_mem",
+     "kind": "lemma",
+     "line": 105,
+     "doc": "A partner map leaves every position outside the work list unchanged.",
+     "statement": "lemma enumerate_fixed_of_not_mem (h : f ∈ enumerate ok k xs) {i : α} (hi : i ∉ xs) :\n    f i = i",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.enumerate_nodup",
+     "kind": "lemma",
+     "line": 124,
+     "doc": "The recursive enumeration generates each labelled contraction at most once,\neven when the recursion budget is smaller than the list length.",
+     "statement": "lemma enumerate_nodup (ok : α → α → Bool) (k : ℕ) (hn : xs.Nodup) :\n    (enumerate ok k xs).Nodup",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.covers_of_mem",
+     "kind": "lemma",
+     "line": 139,
+     "doc": "",
+     "statement": "lemma covers_of_mem (hn : xs.Nodup) (h : f ∈ enumerate ok k xs) : Covers ok xs f",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Covers.remove",
+     "kind": "lemma",
+     "line": 165,
+     "doc": "Removing a field and its partner leaves a complete contraction on the remaining slots.",
+     "statement": "lemma Covers.remove {x : α} (h : Covers ok (x :: xs) f) (hx : x ∉ xs) (hn : xs.Nodup) :\n    Covers ok (xs.erase (f x)) f",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.exists_mem_of_covers",
+     "kind": "lemma",
+     "line": 178,
+     "doc": "",
+     "statement": "lemma exists_mem_of_covers (hn : xs.Nodup) (hk : xs.length ≤ k)\n    (h : Covers ok xs f) : ∃ g ∈ enumerate ok k xs, ∀ i ∈ xs, g i = f i",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.pairings",
+     "kind": "def",
+     "line": 214,
+     "doc": "All labelled contractions of n slots allowed in both orientations.",
+     "statement": "def pairings (ok : Fin n → Fin n → Bool) : List (Fin n → Fin n)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.pairings_nodup",
+     "kind": "lemma",
+     "line": 217,
+     "doc": "",
+     "statement": "lemma pairings_nodup (ok : Fin n → Fin n → Bool) : (pairings ok).Nodup",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.dedup_pairings",
+     "kind": "lemma",
+     "line": 220,
+     "doc": "",
+     "statement": "lemma dedup_pairings (ok : Fin n → Fin n → Bool) : (pairings ok).dedup = pairings ok",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_pairings",
+     "kind": "lemma",
+     "line": 223,
+     "doc": "",
+     "statement": "lemma mem_pairings {ok : Fin n → Fin n → Bool} {p : Fin n → Fin n} :\n    p ∈ pairings ok ↔ Function.Involutive p ∧ (∀ i, p i ≠ i) ∧ ∀ i, ok i (p i) = true",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Partial.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Partial",
+   "title": "Partial Wick contractions",
+   "doc": "Enumerate labelled contractions with any number of uncontracted fields.\n\n## i. Overview\n\nA partner map fixes each uncontracted position. The first unused position chooses\nitself or an eligible partner, and recursion removes the chosen positions.\nThe value at that first position distinguishes the branches, so enumeration\nrequires no comparison of completed maps.\n\n## ii. Key results\n\n- `enumeratePartial` can leave a position unpaired. `partialPairings` starts with all slots.\n- `mem_partialPairings` characterizes the output by involutivity and compatibility.\n- `partialPairings_nodup` gives multiplicity one for every labelled contraction.\n- `pairings_perm_filter_partialPairings` recovers the full terms with their multiplicities.\n\n## iii. Table of contents\n\n- A. Choosing a partner\n- B. Enumeration without repetition\n- C. Partial and complete contractions\n\n## iv. References\n\n- Physlib, `Physlib.QFT.PerturbationTheory.WickContraction.Basic`, disjoint pairs of positions.",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 46,
+     "text": "## A. Choosing a partner"
+    },
+    {
+     "line": 96,
+     "text": "## B. Enumeration without repetition"
+    },
+    {
+     "line": 164,
+     "text": "## C. Partial and complete contractions"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.enumeratePartial",
+     "kind": "def",
+     "line": 101,
+     "doc": "Allow k choices, counting each pair and each field left uncontracted once.",
+     "statement": "def enumeratePartial (ok : α → α → Bool) : ℕ → List α → List (α → α)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.partialPairings",
+     "kind": "def",
+     "line": 171,
+     "doc": "Labelled partial contractions. A fixed point denotes an uncontracted field.",
+     "statement": "def partialPairings (ok : Fin n → Fin n → Bool) : List (Fin n → Fin n)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.partialPairings_nodup",
+     "kind": "lemma",
+     "line": 175,
+     "doc": "Each labelled choice of disjoint pairs occurs at most once.",
+     "statement": "lemma partialPairings_nodup (ok : Fin n → Fin n → Bool) : (partialPairings ok).Nodup",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_partialPairings",
+     "kind": "lemma",
+     "line": 181,
+     "doc": "Eligibility is tested at both ends of each pair and ignored at uncontracted fields.",
+     "statement": "lemma mem_partialPairings :\n    p ∈ partialPairings ok ↔ Function.Involutive p ∧ ∀ i, p i ≠ i → ok i (p i) = true",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_pairings_iff_mem_partialPairings",
+     "kind": "lemma",
+     "line": 187,
+     "doc": "A fully contracted term is a partial contraction with no uncontracted fields.",
+     "statement": "lemma mem_pairings_iff_mem_partialPairings :\n    p ∈ pairings ok ↔ p ∈ partialPairings ok ∧ ∀ i, p i ≠ i",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.pairings_perm_filter_partialPairings",
+     "kind": "lemma",
+     "line": 194,
+     "doc": "Discarding terms with uncontracted fields recovers the complete pairings up to list order.",
+     "statement": "lemma pairings_perm_filter_partialPairings (ok : Fin n → Fin n → Bool) :\n    (pairings ok).Perm ((partialPairings ok).filter fun p => decide (∀ i, p i ≠ i))",
+     "sorry": false
+    }
+   ],
+   "private": 6,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/PartialWickEquiv.lean",
+   "module": "PhyslibAlpha.QFT.Wick.PartialWickEquiv",
+   "title": "Partial partner maps and native Wick contractions",
+   "doc": "Identify the enumerated partner maps with Physlib Wick contractions satisfying the pairing rule.\n\n## i. Overview\n\nA fixed position represents an uncontracted field. The translation to disjoint\npairs respects the eligibility test in both directions. Reading the partner of\neach slot avoids searching all subsets of slots for contracted pairs.\n\n## ii. Key results\n\n- `contractionOfPartners` constructs the pairs directly from the nonfixed positions.\n- `partialWickEquiv` identifies the two descriptions.\n- `mem_uncontracted_iff` identifies the normal-ordered remainder.\n\n## iii. Table of contents\n\n- A. Partial contractions\n\n## iv. References\n\n- Physlib, `WickContraction.equivInvolution`.",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 42,
+     "text": "## A. Partial contractions"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.contractionOfPartners",
+     "kind": "def",
+     "line": 62,
+     "doc": "Read off the unordered pairs of a partner map. The image identifies the two\norientations of each pair, and fixed positions contribute nothing.",
+     "statement": "def contractionOfPartners (f : {p : Fin n → Fin n // Function.Involutive p}) :\n    WickContraction n",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.contractionOfPartners_eq_fromInvolution",
+     "kind": "lemma",
+     "line": 68,
+     "doc": "",
+     "statement": "lemma contractionOfPartners_eq_fromInvolution\n    (f : {p : Fin n → Fin n // Function.Involutive p}) :\n    contractionOfPartners f = fromInvolution f",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.toInvolution_mem_partialPairings_iff",
+     "kind": "lemma",
+     "line": 73,
+     "doc": "",
+     "statement": "lemma toInvolution_mem_partialPairings_iff (ok : Fin n → Fin n → Bool) (c : WickContraction n) :\n    c.toInvolution.val ∈ partialPairings ok ↔ ∀ i j, {i, j} ∈ c.val → ok i j = true",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.partialWickEquiv",
+     "kind": "def",
+     "line": 88,
+     "doc": "Partner maps correspond to Wick contractions whose pairs satisfy the rule in both directions.",
+     "statement": "def partialWickEquiv (ok : Fin n → Fin n → Bool) :\n    {p // p ∈ partialPairings ok} ≃\n      {c : WickContraction n // ∀ i j, {i, j} ∈ c.val → ok i j = true}",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.partialWickEquiv_symm_val",
+     "kind": "lemma",
+     "line": 109,
+     "doc": "",
+     "statement": "lemma partialWickEquiv_symm_val\n    (c : {c : WickContraction n // ∀ i j, {i, j} ∈ c.val → ok i j = true}) :\n    ((partialWickEquiv ok).symm c).val = c.val.toInvolution.val",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.partialWickEquiv_toInvolution",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "",
+     "statement": "lemma partialWickEquiv_toInvolution (p : {p // p ∈ partialPairings ok}) :\n    (partialWickEquiv ok p).val.toInvolution.val = p.val",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.partialWickEquiv_of_toInvolution",
+     "kind": "lemma",
+     "line": 118,
+     "doc": "Reconstruct a native contraction from its eligible partner map.",
+     "statement": "lemma partialWickEquiv_of_toInvolution (c : WickContraction n)\n    (h : c.toInvolution.val ∈ partialPairings ok) :\n    (partialWickEquiv ok ⟨c.toInvolution.val, h⟩).val = c",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_uncontracted_iff",
+     "kind": "lemma",
+     "line": 125,
+     "doc": "The normal-ordered remainder keeps exactly the fixed positions.",
+     "statement": "lemma mem_uncontracted_iff (p : {p // p ∈ partialPairings ok})\n    (i : Fin n) : i ∈ (partialWickEquiv ok p).val.uncontracted ↔ p.val i = i",
+     "sorry": false
+    }
+   ],
+   "private": 1,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Relabel.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Relabel",
+   "title": "Relabelling slots and vertices in Wick diagrams",
+   "doc": "Relabel slots and vertices while preserving connected contractions at fixed loop order.\n\n## i. Overview\n\nAn exchange of identical slots can reverse which endpoint of a line comes first.\nCounting both ends of each internal line removes this ordering dependence. The total\nnumber of internal lines and the number crossing each vertex cut are then invariant.\nThe diagram sum applies to any group of such exchanges with invariant weights.\n\n## ii. Key results\n\n- `countP_internal_eq` preserves every symmetric test on internal lines.\n- `PairingRule.permute_vertices_mem_select` transports contractions along vertex permutations.\n- `PairingRule.sum_diagram_weights` groups them by diagram at fixed loop order.\n\n## iii. Table of contents\n\n- A. Counting internal lines\n- B. Connected contractions at fixed loop order\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 46,
+     "text": "## A. Counting internal lines"
+    },
+    {
+     "line": 111,
+     "text": "## B. Connected contractions at fixed loop order"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.permute_pairing",
+     "kind": "lemma",
+     "line": 74,
+     "doc": "Transport a fixed-point-free involution along a permutation of its slots.",
+     "statement": "lemma permute_pairing (e : Equiv.Perm (Fin w.length)) (hq : ∀ i, q (e i) = e (p i))\n    (hi : Function.Involutive p) (hf : ∀ i, p i ≠ i) :\n    Function.Involutive q ∧ ∀ i, q i ≠ i",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.countP_internal_map",
+     "kind": "lemma",
+     "line": 83,
+     "doc": "A vertex exchange pulls a symmetric test on internal lines back along the vertex map.",
+     "statement": "lemma countP_internal_map (e : Equiv.Perm (Fin w.length)) (σ : Equiv.Perm (Fin n))\n    (he : ∀ i, (w.get (e i)).site = (w.get i).site.map σ) (hq : ∀ i, q (e i) = e (p i))\n    (hi : Function.Involutive p) (hf : ∀ i, p i ≠ i)\n    (f : Fin n × Fin n → Bool) (hs : ∀ a b, f (a, b) = f (b, a)) :\n    (internal w q).countP f = (internal w p).countP (fun x => f (σ x.1, σ x.2))",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.countP_internal_eq",
+     "kind": "lemma",
+     "line": 104,
+     "doc": "A slot permutation preserving the sites leaves all unoriented edge counts unchanged.",
+     "statement": "lemma countP_internal_eq (e : Equiv.Perm (Fin w.length))\n    (he : ∀ i, (w.get (e i)).site = (w.get i).site) (hq : ∀ i, q (e i) = e (p i))\n    (hi : Function.Involutive p) (hf : ∀ i, p i ≠ i)\n    (f : Fin n × Fin n → Bool) (hs : ∀ a b, f (a, b) = f (b, a)) :\n    (internal w q).countP f = (internal w p).countP f",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.permute_vertices_mem_select",
+     "kind": "lemma",
+     "line": 138,
+     "doc": "Transport connected contractions along compatible slot and vertex permutations.\nPulling each cut back along σ preserves the number of lines crossing it.",
+     "statement": "lemma permute_vertices_mem_select (e : Equiv.Perm (Fin w.length)) (σ : Equiv.Perm (Fin n))\n    (site : ∀ i, (w.get (e i)).site = (w.get i).site.map σ)\n    (allowed : ∀ i j, r.allowed w (e i) (e j) = r.allowed w i j)\n    (hq : ∀ i, q (e i) = e (p i)) (hp : p ∈ r.select ℓ w) : q ∈ r.select ℓ w",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.permute_mem_select",
+     "kind": "lemma",
+     "line": 162,
+     "doc": "Exchanging identical slots at a fixed site preserves every connected contraction sector.",
+     "statement": "lemma permute_mem_select (e : Equiv.Perm (Fin w.length))\n    (he : ∀ i, w.get (e i) = w.get i) (hq : ∀ i, q (e i) = e (p i))\n    (hp : p ∈ r.select ℓ w) : q ∈ r.select ℓ w",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.relabel_mem_select",
+     "kind": "lemma",
+     "line": 171,
+     "doc": "A group preserving the slot labels acts on the selected contractions.",
+     "statement": "lemma relabel_mem_select (he : ∀ g i, w.get (ρ g i) = w.get i)\n    (hp : p ∈ r.select ℓ w) (g : G) : relabel ρ g p ∈ r.select ℓ w",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.PairingRule.sum_diagram_weights",
+     "kind": "lemma",
+     "line": 176,
+     "doc": "At fixed loop order, sum over representatives under exchanges of identical slots.",
+     "statement": "lemma sum_diagram_weights [Fintype G] {K : Type} [Field K] [CharZero K]\n    (he : ∀ g i, w.get (ρ g i) = w.get i) (weight : Partners w → K)\n    (hw : ∀ p ∈ r.select ℓ w, ∀ g, weight (relabel ρ g p) = weight p) :\n    (∑ p ∈ (r.select ℓ w).toFinset, weight p) / (Fintype.card G : K) =\n      ∑ p ∈ diagramRepresentatives ρ (r.select ℓ w), weight p / symmetryFactor ρ p",
+     "sorry": false
+    }
+   ],
+   "private": 3,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Star.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Star",
+   "title": "Contact trees with identical fields at each site",
+   "doc": "Count all labelled contractions of a single normal-ordered interaction.\n\n## i. Overview\n\nFor one normal-ordered vertex, each external slot must pair with a vertex slot.\nA permutation specifies all these choices. Forgetting the vertex slot labels\nleaves the same graph in external index order.\n\n## ii. Key results\n\n- `graphs_star` gives the full graph list at arbitrary valence.\n\n## iii. Table of contents\n\n- A. The two blocks of positions\n- B. A permutation for each tree\n- C. Multiplicity of the contact graph\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 49,
+     "text": "## A. The two blocks of positions"
+    },
+    {
+     "line": 107,
+     "text": "## B. A permutation for each tree"
+    },
+    {
+     "line": 193,
+     "text": "## C. Multiplicity of the contact graph"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.star",
+     "kind": "def",
+     "line": 46,
+     "doc": "The contact graph from external fields `f` to vertex fields `g`, in external index order.",
+     "statement": "def star (m : ℕ) (f g : α) : Graph α 1",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.graphs_star",
+     "kind": "lemma",
+     "line": 212,
+     "doc": "For a single normal-ordered vertex, each permutation of the vertex slots\ncontributes one copy of the same ordered star.",
+     "statement": "lemma graphs_star (ok : α → α → Bool) (m : ℕ) (f g : α)\n    (hfg : ok f g = true) (hgf : ok g f = true) :\n    graphs ok (word (List.replicate m f) (fun _ : Fin 1 => List.replicate m g)) =\n      List.replicate m.factorial (star m f g)",
+     "sorry": false
+    }
+   ],
+   "private": 20,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Symmetry.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Symmetry",
+   "title": "Symmetry factors of Wick diagrams",
+   "doc": "Compute the relabellings of a partner map and count those preserving the set of pairs.\n\n## i. Overview\n\nTake the allowed permutations of slots, for example interchanges of identical insertions\nand of equal fields within each insertion, keeping named external legs fixed. Their action\non a partner map is conjugation. Its orbit represents the unlabelled diagram.\nFor a faithful permutation representation the stabilizer counts diagram automorphisms.\nThe formulas also apply to actions with a kernel, counting group elements with multiplicity.\nFor a Wick word `w`, use `Fin w.length` as the type of slots and `Partners w` for the map.\n\nFor a full pairing, forgetting positions gives the multiset of unordered field pairs\ndescribed in Physlib's `QFT/PerturbationTheory/FeynmanDiagrams/API-map.md`.\nField-preserving relabellings preserve that multiset. Fixing external legs and moving\nvertices as units can distinguish diagrams with the same multiset.\n\n## ii. Key results\n\n- `card_diagram_mul_symmetryFactor` counts all allowed relabellings.\n- `diagram_weight` reduces a normalized sum of invariant weights to one representative.\n\n## iii. Table of contents\n\n- A. Relabelling slots\n- B. Symmetry factors and weights\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 51,
+     "text": "## A. Relabelling slots"
+    },
+    {
+     "line": 106,
+     "text": "## B. Symmetry factors and weights"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.relabel",
+     "kind": "def",
+     "line": 58,
+     "doc": "Relabel both ends of each line by the same permutation.",
+     "statement": "def relabel (g : G) (p : ι → ι) (i : ι)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.relabel_one",
+     "kind": "lemma",
+     "line": 60,
+     "doc": "",
+     "statement": "lemma relabel_one (p : ι → ι) : relabel ρ 1 p = p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.relabel_mul",
+     "kind": "lemma",
+     "line": 64,
+     "doc": "",
+     "statement": "lemma relabel_mul (g h : G) (p : ι → ι) :\n    relabel ρ (g * h) p = relabel ρ g (relabel ρ h p)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.relabel_eq_self_iff",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "A relabelling preserves a pairing exactly when it commutes with its partner map.",
+     "statement": "lemma relabel_eq_self_iff (g : G) (p : ι → ι) :\n    relabel ρ g p = p ↔ ∀ i, ρ g (p i) = p (ρ g i)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.relabelAction",
+     "kind": "def",
+     "line": 80,
+     "doc": "Conjugation on partner maps, local to the choice of allowed relabellings.",
+     "statement": "def relabelAction : MulAction G (ι → ι)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.diagram",
+     "kind": "def",
+     "line": 88,
+     "doc": "All distinct labellings of one diagram.",
+     "statement": "def diagram",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_diagram",
+     "kind": "lemma",
+     "line": 90,
+     "doc": "",
+     "statement": "lemma mem_diagram (q : ι → ι) : q ∈ diagram ρ p ↔ ∃ g, relabel ρ g p = q",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.diagram_eq_iff",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "Two representatives give the same diagram exactly when related by a relabelling.",
+     "statement": "lemma diagram_eq_iff (q : ι → ι) : diagram ρ q = diagram ρ p ↔ q ∈ diagram ρ p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.symmetryFactor",
+     "kind": "def",
+     "line": 111,
+     "doc": "Number of allowed group elements preserving the contraction.",
+     "statement": "def symmetryFactor",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.card_diagram_mul_symmetryFactor",
+     "kind": "lemma",
+     "line": 114,
+     "doc": "Orbit size times stabilizer order equals the order of the relabelling group.",
+     "statement": "lemma card_diagram_mul_symmetryFactor :\n    (diagram ρ p).card * symmetryFactor ρ p = Fintype.card G",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.card_diagram_pos",
+     "kind": "lemma",
+     "line": 127,
+     "doc": "",
+     "statement": "lemma card_diagram_pos : 0 < (diagram ρ p).card",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.symmetryFactor_pos",
+     "kind": "lemma",
+     "line": 131,
+     "doc": "",
+     "statement": "lemma symmetryFactor_pos : 0 < symmetryFactor ρ p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.symmetryFactor_eq_of_mem",
+     "kind": "lemma",
+     "line": 136,
+     "doc": "The symmetry factor depends only on the unlabelled diagram.",
+     "statement": "lemma symmetryFactor_eq_of_mem {q : ι → ι} (hq : q ∈ diagram ρ p) :\n    symmetryFactor ρ q = symmetryFactor ρ p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.diagram_weight",
+     "kind": "lemma",
+     "line": 143,
+     "doc": "The normalized contribution of an orbit with invariant weight.",
+     "statement": "lemma diagram_weight {K : Type} [Field K] [CharZero K] (weight : (ι → ι) → K)\n    (hw : ∀ g, weight (relabel ρ g p) = weight p) :\n    (∑ q ∈ diagram ρ p, weight q) / (Fintype.card G : K) = weight p / symmetryFactor ρ p",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Vacuum.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Vacuum",
+   "title": "Vacuum expectation of Wick terms",
+   "doc": "Evaluate time-ordered words as scalar sums over complete pairings.\n\n## i. Overview\n\nA single time contraction acts as a scalar under vacuum expectation.\nApplying this rule one pair at a time leaves a normal-ordered word.\nOnly the empty word contributes, and its coefficient retains the Wick sign.\n\n## ii. Key results\n\n- `Vacuum.timeOrder_eq_sum` expresses a correlator in terms of two-point functions.\n- `Vacuum.timeOrder_eq_pairings` indexes the same sum by generated partner maps.\n\n## iii. Table of contents\n\n- A. Vacuum expectation and two-point functions\n- B. Full contractions\n\n## iv. References\n\n- Physlib, `FieldSpecification.wicks_theorem` and `WickContraction.wickTerm`.",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 41,
+     "text": "## A. Vacuum expectation and two-point functions"
+    },
+    {
+     "line": 99,
+     "text": "## B. Full contractions"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.Vacuum",
+     "kind": "structure",
+     "line": 47,
+     "doc": "A normalized linear functional annihilating nonempty normal products and\nfactoring out a single time contraction on the left.",
+     "statement": "structure Vacuum (𝓕 : FieldSpecification) where\n  /-- Expectation on the Wick algebra. -/\n  expect : 𝓕.WickAlgebra →ₗ[ℂ] ℂ\n  /-- The empty word has unit expectation. -/\n  one : expect 1 = 1\n  /-- Nonempty normal products have zero vacuum expectation. -/\n  normal : ∀ φs : List 𝓕.FieldOp, φs ≠ [] → expect (𝓝(ofFieldOpList φs)) = 0\n  /-- A contracted pair acts by its scalar expectation. -/\n  contract_mul : ∀ (φ ψ : 𝓕.FieldOp) (X : 𝓕.WickAlgebra),\n    expect (WickAlgebra.timeContract φ ψ * X) = expect (WickAlgebra.timeContract φ ψ) * expect X",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Vacuum.twoPoint",
+     "kind": "def",
+     "line": 62,
+     "doc": "Vacuum expectation of the time-ordered two-field word.",
+     "statement": "def twoPoint (φ ψ : 𝓕.FieldOp) : ℂ",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Vacuum.twoPoint_eq_ite",
+     "kind": "lemma",
+     "line": 66,
+     "doc": "The ordering relation selects the raw product. Exchanging two fields contributes\ntheir statistics sign, independently of the sign of the full pairing.",
+     "statement": "lemma twoPoint_eq_ite (φ ψ : 𝓕.FieldOp) :\n    v.twoPoint φ ψ = if timeOrderRel φ ψ then v.expect (ofFieldOp φ * ofFieldOp ψ)\n      else FieldStatistic.exchangeSign (𝓕.fieldOpStatistic φ) (𝓕.fieldOpStatistic ψ) *\n        v.expect (ofFieldOp ψ * ofFieldOp φ)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Vacuum.expect_timeContract",
+     "kind": "lemma",
+     "line": 78,
+     "doc": "",
+     "statement": "lemma expect_timeContract (φ ψ : 𝓕.FieldOp) :\n    v.expect (WickAlgebra.timeContract φ ψ) = v.twoPoint φ ψ",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Vacuum.expect_timeContract_mul",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "Strip off all contractions while leaving the remaining operator untouched.",
+     "statement": "lemma expect_timeContract_mul (c : WickContraction φs.length) (X : 𝓕.WickAlgebra) :\n    v.expect (↑c.timeContract * X) =\n      (∏ a : c.val, v.twoPoint (φs.get (c.fstFieldOfContract a))\n        (φs.get (c.sndFieldOfContract a))) * v.expect X",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Vacuum.uncontractedListGet_eq_nil_iff",
+     "kind": "lemma",
+     "line": 103,
+     "doc": "",
+     "statement": "lemma uncontractedListGet_eq_nil_iff (c : WickContraction φs.length) :\n    [c]ᵘᶜ = [] ↔ c.IsFull",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Vacuum.expect_wickTerm",
+     "kind": "lemma",
+     "line": 110,
+     "doc": "A Wick term contributes precisely its signed product when all slots are paired.",
+     "statement": "lemma expect_wickTerm (c : WickContraction φs.length) :\n    v.expect c.wickTerm = if c.IsFull then\n      c.sign * ∏ a : c.val, v.twoPoint (φs.get (c.fstFieldOfContract a))\n        (φs.get (c.sndFieldOfContract a)) else 0",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Vacuum.timeOrder_eq_sum",
+     "kind": "lemma",
+     "line": 122,
+     "doc": "The vacuum Wick expansion in native full contractions.",
+     "statement": "lemma timeOrder_eq_sum (φs : List 𝓕.FieldOp) :\n    v.expect (𝓣(ofFieldOpList φs)) =\n      ∑ c : {c : WickContraction φs.length // c.IsFull},\n        c.val.sign * ∏ a : c.val.val, v.twoPoint (φs.get (c.val.fstFieldOfContract a))\n          (φs.get (c.val.sndFieldOfContract a))",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Vacuum.timeOrder_eq_pairings",
+     "kind": "lemma",
+     "line": 137,
+     "doc": "Enumerate the scalar expansion by the partner maps returned by `pairings`.",
+     "statement": "lemma timeOrder_eq_pairings (φs : List 𝓕.FieldOp) :\n    v.expect (𝓣(ofFieldOpList φs)) =\n      ((pairings (n := φs.length) (fun _ _ => true)).attach.map fun p =>\n        let c := (unrestrictedEquiv φs.length p).val\n        c.sign * ∏ a : c.val, v.twoPoint (φs.get (c.fstFieldOfContract a))\n          (φs.get (c.sndFieldOfContract a))).sum",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Vacuum.wickTerms_expect_sum",
+     "kind": "lemma",
+     "line": 151,
+     "doc": "Evaluating the enumerated Wick terms gives the same scalar sum as complete pairings.",
+     "statement": "lemma wickTerms_expect_sum (φs : List 𝓕.FieldOp) :\n    ((wickTerms φs).map v.expect).sum =\n      ∑ c : {c : WickContraction φs.length // c.IsFull},\n        c.val.sign * ∏ a : c.val.val, v.twoPoint (φs.get (c.val.fstFieldOfContract a))\n          (φs.get (c.val.sndFieldOfContract a))",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/WickEquiv.lean",
+   "module": "PhyslibAlpha.QFT.Wick.WickEquiv",
+   "title": "Complete Wick contractions of labelled slots",
+   "doc": "Connect the executable enumeration with Physlib Wick contractions.\n\n## i. Overview\n\nThe equivalence in the main library identifies a full contraction with a\nfixed-point-free involution. This file restricts it to the specified pairing rule.\n\n## ii. Key results\n\n- `wickEquiv` identifies the generated partner maps with all eligible full contractions.\n- `toFullContraction` gives the native Wick contraction of an eligible partner map.\n- `length_pairings_of_even` and `length_pairings_of_odd` count unrestricted full contractions\n  of n labelled fields. There are (n − 1)!! for even n and none for odd n.\n\n## iii. Table of contents\n\n- A. The dictionary\n- B. Counting contractions\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 44,
+     "text": "## A. The dictionary"
+    },
+    {
+     "line": 114,
+     "text": "## B. Counting contractions"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.toInvolution_mem_pairings_iff",
+     "kind": "lemma",
+     "line": 52,
+     "doc": "A native contraction occurs in the full enumeration exactly when every slot\nis paired and every pair is allowed in both orientations.",
+     "statement": "lemma toInvolution_mem_pairings_iff (ok : Fin n → Fin n → Bool) (c : WickContraction n) :\n    c.toInvolution.val ∈ pairings ok ↔\n      c.IsFull ∧ ∀ i j, {i, j} ∈ c.val → ok i j = true",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.wickEquiv",
+     "kind": "def",
+     "line": 60,
+     "doc": "Eligible matchings with their native Physlib full-contraction data.",
+     "statement": "def wickEquiv (ok : Fin n → Fin n → Bool) :\n    {p // p ∈ pairings ok} ≃\n      {c : {w : WickContraction n // w.IsFull} //\n        ∀ i, ok i (WickContraction.isFullInvolutionEquiv c |>.1 i) = true}",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.wickEquiv_symm_val",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "",
+     "statement": "lemma wickEquiv_symm_val\n    (c : {c : {w : WickContraction n // w.IsFull} //\n      ∀ i, ok i (WickContraction.isFullInvolutionEquiv c |>.1 i) = true}) :\n    ((wickEquiv ok).symm c).val = c.val.val.toInvolution.val",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.wickEquiv_toInvolution",
+     "kind": "lemma",
+     "line": 89,
+     "doc": "",
+     "statement": "lemma wickEquiv_toInvolution (q : {q // q ∈ pairings ok}) :\n    (wickEquiv ok q).val.val.toInvolution.val = q.val",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.toFullContraction",
+     "kind": "def",
+     "line": 94,
+     "doc": "Forget the eligibility and fullness certificates to use Physlib's Wick operations.",
+     "statement": "def toFullContraction (hp : p ∈ pairings ok) : WickContraction n",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.toFullContraction_isFull",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "",
+     "statement": "lemma toFullContraction_isFull (hp : p ∈ pairings ok) :\n    (toFullContraction hp).IsFull",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.toFullContraction_toInvolution",
+     "kind": "lemma",
+     "line": 101,
+     "doc": "",
+     "statement": "lemma toFullContraction_toInvolution (hp : p ∈ pairings ok) :\n    (toFullContraction hp).toInvolution.val = p",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.toFullContraction_of_toInvolution",
+     "kind": "lemma",
+     "line": 105,
+     "doc": "",
+     "statement": "lemma toFullContraction_of_toInvolution (c : WickContraction n)\n    (h : c.toInvolution.val ∈ pairings ok) : toFullContraction h = c",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.partialWickEquiv_of_pairing",
+     "kind": "lemma",
+     "line": 110,
+     "doc": "A full pairing represents the same native contraction in both enumerations.",
+     "statement": "lemma partialWickEquiv_of_pairing (hp : p ∈ pairings ok) :\n    (partialWickEquiv ok ⟨p, (mem_pairings_iff_mem_partialPairings.mp hp).1⟩).val =\n      toFullContraction hp",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.unrestrictedEquiv",
+     "kind": "def",
+     "line": 119,
+     "doc": "Without species restrictions every full contraction is allowed.",
+     "statement": "def unrestrictedEquiv (n : ℕ) :\n    {p // p ∈ pairings (n := n) (fun _ _ => true)} ≃\n      {w : WickContraction n // w.IsFull}",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.length_pairings_eq_card_isFull",
+     "kind": "lemma",
+     "line": 124,
+     "doc": "",
+     "statement": "lemma length_pairings_eq_card_isFull (n : ℕ) :\n    (pairings (n := n) (fun _ _ => true)).length =\n      Fintype.card {w : WickContraction n // w.IsFull}",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.length_pairings_of_even",
+     "kind": "lemma",
+     "line": 130,
+     "doc": "",
+     "statement": "lemma length_pairings_of_even (h : Even n) :\n    (pairings (n := n) (fun _ _ => true)).length = (n - 1)‼",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.length_pairings_of_odd",
+     "kind": "lemma",
+     "line": 134,
+     "doc": "",
+     "statement": "lemma length_pairings_of_odd (h : Odd n) :\n    (pairings (n := n) (fun _ _ => true)).length = 0",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/WickTerms.lean",
+   "module": "PhyslibAlpha.QFT.Wick.WickTerms",
+   "title": "Time-ordered products of labelled fields",
+   "doc": "Recover the time-ordered product by summing Wick terms with matching field statistics.\n\n## i. Overview\n\nThe enumerator checks field statistics before recursing. Physlib’s\ntime contraction vanishes for a mixed pair, so this pruning preserves the sum.\n\n## ii. Key results\n\n- `wickTerms` lists the signed Wick terms for all statistically compatible partial pairings.\n- `wickTerms_sum` evaluates the statistically filtered list in the Wick algebra.\n\n## iii. Table of contents\n\n- A. Time ordering\n\n## iv. References\n\n- Physlib, `FieldSpecification.wicks_theorem` and\n  `WickContraction.timeContract_of_not_gradingCompliant`.",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 40,
+     "text": "## A. Time ordering"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.sameStatistic",
+     "kind": "def",
+     "line": 48,
+     "doc": "Allow two operators to contract when their field statistics agree.",
+     "statement": "def sameStatistic (i j : Fin φs.length) : Bool",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.mem_partialPairings_sameStatistic",
+     "kind": "lemma",
+     "line": 51,
+     "doc": "",
+     "statement": "lemma mem_partialPairings_sameStatistic (c : WickContraction φs.length) :\n    c.toInvolution.val ∈ partialPairings (sameStatistic φs) ↔ GradingCompliant φs c",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.wickTerms",
+     "kind": "def",
+     "line": 72,
+     "doc": "Each native Wick term includes the contraction sign, the product of time contractions\nand the normal-ordered word of uncontracted fields.",
+     "statement": "noncomputable def wickTerms : List 𝓕.WickAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.wickTerms_sum",
+     "kind": "lemma",
+     "line": 77,
+     "doc": "Summing over the generated partner maps gives the time-ordered product.",
+     "statement": "lemma wickTerms_sum : (wickTerms φs).sum = 𝓣(ofFieldOpList φs)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/Wick/Word.lean",
+   "module": "PhyslibAlpha.QFT.Wick.Word",
+   "title": "Ordered fields of a Wick expansion",
+   "doc": "Record the field and interaction site of each slot in the ordered product.\n\n## i. Overview\n\nExternal observables precede the fields of the interaction vertices.\nPositions distinguish identical fields and retain their original operator order.\n\n## ii. Key results\n\n- `word` keeps field labels and insertion sites.\n- `compatible` tests the normal-ordered selection rule.\n\n## iii. Table of contents\n\n- A. Ordered field positions\n\n## iv. References\n\n- Chen, Wang and Xianyu, [Schwinger-Keldysh Diagrammatics for\n  Primordial Perturbations](https://arxiv.org/pdf/1703.10166v2#page=15),\n  Sec. 2.3. [ref: chen2017]",
+   "copyright": "2026 Yi Wang",
+   "sections": [
+    {
+     "line": 39,
+     "text": "## A. Ordered field positions"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QFT.Wick.Slot",
+     "kind": "structure",
+     "line": 46,
+     "doc": "A field position at a vertex. The value none indicates an external insertion.",
+     "statement": "structure Slot (α : Type) (n : ℕ) where\n  /-- Insertion vertex, or none for an external position. -/\n  site : Option (Fin n)\n  /-- Field and derivative data at this position. -/\n  field : α\n  deriving DecidableEq, Repr",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Word",
+     "kind": "abbrev",
+     "line": 54,
+     "doc": "Slots indexed by their place in the Wick word.",
+     "statement": "abbrev Word (α : Type) (n : ℕ)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.word",
+     "kind": "def",
+     "line": 57,
+     "doc": "The Wick word for external legs and an ordered choice of monomials.",
+     "statement": "def word (ext : List α) (V : Fin n → List α) : Word α n",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.Partners",
+     "kind": "abbrev",
+     "line": 62,
+     "doc": "A partner position for every slot. Pairing rules certify validity.",
+     "statement": "abbrev Partners (w : Word α n)",
+     "sorry": false
+    },
+    {
+     "name": "QFT.Wick.compatible",
+     "kind": "def",
+     "line": 65,
+     "doc": "Test labels only for distinct sites. External insertions share one site.",
+     "statement": "def compatible (ok : α → α → Bool) (w : Word α n) (i j : Fin w.length) : Bool",
      "sorry": false
     }
    ],

@@ -8,7 +8,7 @@ proof: formalized
 
 # Einstein tensor from the Riemann tensor
 
-The module `PhyslibAlpha.Relativity.General.Einstein.OfRiemann`, [PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean): 10 declarations, 10 with a docstring.
+The module `PhyslibAlpha.Relativity.General.Einstein.OfRiemann`, [PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean): 10 declarations, 10 with a docstring.
 
 > Trace reversal of the Ricci tensor of a Riemann tensor and an inverse metric.
 
@@ -45,7 +45,7 @@ The module `PhyslibAlpha.Relativity.General.Einstein.OfRiemann`, [PhyslibAlpha/R
 > Both the Ricci components and the Ricci scalar are traces of the covariant curvature, so the
 > Einstein components are traces of that curvature minus half their own trace times the metric.
 
-**`GeneralRelativity.einsteinOfRiemannComp`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L68).
+**`GeneralRelativity.einsteinOfRiemannComp`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L68).
 
 > Einstein components `G_{σν} = ∑ k l, g^{kl} R_{kσlν} - (1/2) (∑ k l, g^{kl} Ric_{kl}) g_{σν}`
 > from the covariant Riemann tensor, the metric and its inverse.
@@ -56,7 +56,7 @@ noncomputable def einsteinOfRiemannComp {d : ℕ}
     (σ ν : Fin 1 ⊕ Fin d) : ℝ
 ```
 
-**`GeneralRelativity.einsteinOfRiemannComp_def`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L75).
+**`GeneralRelativity.einsteinOfRiemannComp_def`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L75).
 
 > The Einstein components as the trace-reversed Ricci components
 > `G_{σν} = Ric_{σν} - (1/2) R g_{σν}`.
@@ -69,7 +69,7 @@ lemma einsteinOfRiemannComp_def {d : ℕ}
       ricciOfRiemannComp ginv R σ ν - (1 / 2) * ricciScalarOfRiemann ginv R * g σ ν
 ```
 
-**`GeneralRelativity.einsteinOfRiemannComp_symm`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L83).
+**`GeneralRelativity.einsteinOfRiemannComp_symm`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L83).
 
 > The Einstein components are symmetric in their two free indices when the metric data are
 > symmetric: `G_{σν} = G_{νσ}`.
@@ -82,7 +82,7 @@ lemma einsteinOfRiemannComp_symm {d : ℕ}
     einsteinOfRiemannComp g ginv R σ ν = einsteinOfRiemannComp g ginv R ν σ
 ```
 
-**`GeneralRelativity.einsteinTensorOfRiemannTensor`**, a def, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L93).
+**`GeneralRelativity.einsteinTensorOfRiemannTensor`**, a def, [line 93](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L93).
 
 > The all-covariant Einstein tensor of a Riemann tensor and the metric data, with components
 > `G_{σν} = Ric_{σν} - (1/2) R g_{σν}`.
@@ -93,7 +93,7 @@ noncomputable def einsteinTensorOfRiemannTensor {d : ℕ}
     ℝT[d, .down, .down]
 ```
 
-**`GeneralRelativity.einsteinTensorOfRiemannTensor_basis_repr`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L102).
+**`GeneralRelativity.einsteinTensorOfRiemannTensor_basis_repr`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L102).
 
 > The components of the all-covariant Einstein tensor are the Einstein components
 > `einsteinOfRiemannComp`.
@@ -107,7 +107,7 @@ lemma einsteinTensorOfRiemannTensor_basis_repr {d : ℕ}
       einsteinOfRiemannComp g ginv R (b 0) (b 1)
 ```
 
-**`GeneralRelativity.einsteinTensorOfRiemannTensor_swap`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L113).
+**`GeneralRelativity.einsteinTensorOfRiemannTensor_swap`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L113).
 
 > The Einstein components are symmetric, `G_{σν} = G_{νσ}`: exchanging the two lower indices
 > leaves the all-covariant Einstein tensor unchanged.
@@ -124,7 +124,7 @@ lemma einsteinTensorOfRiemannTensor_swap {d : ℕ}
         (einsteinTensorOfRiemannTensor g ginv R)
 ```
 
-**`GeneralRelativity.einsteinTensorOfRiemann`**, a def, [line 134](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L134).
+**`GeneralRelativity.einsteinTensorOfRiemann`**, a def, [line 134](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L134).
 
 > The Einstein tensor of symmetric metric data contracted with a Riemann tensor, carrying the
 > symmetry `G_{σν} = G_{νσ}` as a field.
@@ -136,7 +136,7 @@ noncomputable def einsteinTensorOfRiemann {d : ℕ}
     (hginv : ∀ k l, ginv k l = ginv l k) (R : RiemannTensor d) : EinsteinTensor d
 ```
 
-**`GeneralRelativity.einsteinTensorOfRiemann_comp`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L143).
+**`GeneralRelativity.einsteinTensorOfRiemann_comp`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L143).
 
 > The components of `einsteinTensorOfRiemann` are the Einstein components
 > `einsteinOfRiemannComp`.
@@ -149,7 +149,7 @@ lemma einsteinTensorOfRiemann_comp {d : ℕ} (g ginv : Fin 1 ⊕ Fin d → Fin 1
       einsteinOfRiemannComp g ginv R σ ν
 ```
 
-**`GeneralRelativity.einsteinTensorOfRiemann_tensor`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L153).
+**`GeneralRelativity.einsteinTensorOfRiemann_tensor`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L153).
 
 > The underlying tensor of the packaged Einstein tensor is
 > `einsteinTensorOfRiemannTensor`; its symmetry is the only extra information the packaging adds.
@@ -162,7 +162,7 @@ lemma einsteinTensorOfRiemann_tensor {d : ℕ}
       einsteinTensorOfRiemannTensor g ginv R
 ```
 
-**`GeneralRelativity.einsteinOfRiemannComp_flat`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L161).
+**`GeneralRelativity.einsteinOfRiemannComp_flat`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean#L161).
 
 > The flat Riemann tensor gives a vanishing Einstein tensor.
 
@@ -174,8 +174,8 @@ lemma einsteinOfRiemannComp_flat {d : ℕ} (g ginv : Fin 1 ⊕ Fin d → Fin 1 �
 ## Depends on
 
 - [Einstein curvature tensor](einstein-basic.md)
-- [Ricci scalar](../part-02/ricci-scalar.md)
+- [Ricci scalar](../part-03/ricci-scalar.md)
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean)
+- [PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean)

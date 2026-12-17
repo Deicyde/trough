@@ -8,7 +8,7 @@ proof: formalized
 
 # Homomorphisms into compact groups
 
-The module `Physlib.Mathematics.ForMathlib.CompactGroupHom`, [Physlib/Mathematics/ForMathlib/CompactGroupHom.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean): 10 declarations (1 instance with no name), 9 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.CompactGroupHom`, [Physlib/Mathematics/ForMathlib/CompactGroupHom.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean): 10 declarations (1 instance with no name), 9 with a docstring.
 
 > A group homomorphism into a compact Hausdorff group sends every element conjugate to its own
 > powers to `1`, which makes every such homomorphism out of `SL(2, ℝ)` or `SL(2, ℂ)` trivial.
@@ -54,7 +54,7 @@ The module `Physlib.Mathematics.ForMathlib.CompactGroupHom`, [Physlib/Mathematic
 
 ## A. Elements conjugate to their powers
 
-**`isClosed_conjugatesOf`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L82).
+**`isClosed_conjugatesOf`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L82).
 
 > A conjugacy class of a compact Hausdorff group is closed.
 
@@ -62,7 +62,7 @@ The module `Physlib.Mathematics.ForMathlib.CompactGroupHom`, [Physlib/Mathematic
 lemma isClosed_conjugatesOf (x : K) : IsClosed (conjugatesOf x)
 ```
 
-**`eq_one_of_eventually_isConj_pow`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L92).
+**`eq_one_of_eventually_isConj_pow`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L92).
 
 > In a compact Hausdorff group, an element which is conjugate to all its large powers is `1`.
 > The powers of the element accumulate at `1` and its conjugacy class is closed, so `1` is one of
@@ -73,7 +73,7 @@ lemma eq_one_of_eventually_isConj_pow {x : K} (h : ∀ᶠ n : ℕ in atTop, IsCo
     x = 1
 ```
 
-**`MonoidHom.map_eq_one_of_eventually_isConj_pow`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L99).
+**`MonoidHom.map_eq_one_of_eventually_isConj_pow`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L99).
 
 > A group homomorphism to a compact Hausdorff group sends an element which is conjugate to all
 > its large powers to `1`. The homomorphism need not be continuous.
@@ -85,7 +85,7 @@ lemma MonoidHom.map_eq_one_of_eventually_isConj_pow (φ : G →* K) {g : G}
 
 ## B. Transvections are conjugate to their powers
 
-**`Matrix.SpecialLinearGroup.transvection_pow`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L119).
+**`Matrix.SpecialLinearGroup.transvection_pow`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L119).
 
 > The `n`-th power of the transvection `1 + b • E i j` is the transvection
 > `1 + (n * b) • E i j`.
@@ -95,7 +95,7 @@ lemma transvection_pow {i j : ι} (hij : i ≠ j) (b : F) (n : ℕ) :
     transvection hij b ^ n = transvection hij (n * b)
 ```
 
-**`Matrix.SpecialLinearGroup.diag2n_mul_transvection_mul_inv`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L127).
+**`Matrix.SpecialLinearGroup.diag2n_mul_transvection_mul_inv`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L127).
 
 > Conjugating the transvection `1 + b • E i j` by the diagonal matrix with entries `a` and
 > `a⁻¹` in positions `i` and `j` gives the transvection `1 + (a * a * b) • E i j`.
@@ -106,7 +106,7 @@ lemma diag2n_mul_transvection_mul_inv {i j : ι} (hij : i ≠ j) (a : F) (ha : a
       transvection hij (a * a * b)
 ```
 
-**`Matrix.SpecialLinearGroup.isConj_transvection_pow`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L142).
+**`Matrix.SpecialLinearGroup.isConj_transvection_pow`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L142).
 
 > A transvection is conjugate to its `n`-th power when `n` is a non-zero square of the
 > field.
@@ -118,7 +118,7 @@ lemma isConj_transvection_pow {i j : ι} (hij : i ≠ j) (b : F) {n : ℕ} (hn :
 
 ## C. Homomorphisms from the special linear group
 
-**`Matrix.SpecialLinearGroup.map_transvection_eq_one`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L163).
+**`Matrix.SpecialLinearGroup.map_transvection_eq_one`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L163).
 
 > Over a field of characteristic zero in which every natural number is a square, such as `ℝ`
 > or `ℂ`, a group homomorphism from the special linear group to a compact Hausdorff group sends
@@ -129,7 +129,7 @@ lemma map_transvection_eq_one (hF : ∀ n : ℕ, IsSquare (n : F)) (φ : Special
     {i j : ι} (hij : i ≠ j) (b : F) : φ (transvection hij b) = 1
 ```
 
-**`Matrix.SL2.monoidHom_eq_one`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L174).
+**`Matrix.SL2.monoidHom_eq_one`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L174).
 
 > Over a field `F` of characteristic zero in which every natural number is a square, such as
 > `ℝ` or `ℂ`, every group homomorphism from `SL(2, F)` to a compact Hausdorff group is trivial.
@@ -143,7 +143,7 @@ lemma SL2.monoidHom_eq_one {F K : Type*} [Field F] [CharZero F] [Group K] [Topol
 
 ## D. The unitary group is compact
 
-**`Matrix.isCompact_unitaryGroup`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L191).
+**`Matrix.isCompact_unitaryGroup`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L191).
 
 > The unitary matrices form a compact set, being closed with entries of modulus at most one.
 
@@ -151,7 +151,7 @@ lemma SL2.monoidHom_eq_one {F K : Type*} [Field F] [CharZero F] [Group K] [Topol
 lemma isCompact_unitaryGroup : IsCompact (unitaryGroup n 𝕜 : Set (Matrix n n 𝕜))
 ```
 
-**An instance with no name**, [line 198](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L198).
+**An instance with no name**, [line 198](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L198).
 
 ```lean
 instance : CompactSpace (unitaryGroup n 𝕜)
@@ -163,4 +163,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/CompactGroupHom.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean)
+- [Physlib/Mathematics/ForMathlib/CompactGroupHom.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean)

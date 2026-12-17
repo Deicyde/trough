@@ -1,6 +1,6 @@
 # Relativity
 
-The folder [Physlib/Relativity/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity): 3 modules, an article each, in path order; then 9 folders below it, a page each, 115 modules in all.
+The folder [Physlib/Relativity/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity): 3 modules, an article each, in path order; then 9 folders below it, a page each, 116 modules in all.
 
 - [The Clifford algebra of the gamma matrices](cliffordalgebra.md)
 - [The Minkowski matrix](minkowskimatrix.md)

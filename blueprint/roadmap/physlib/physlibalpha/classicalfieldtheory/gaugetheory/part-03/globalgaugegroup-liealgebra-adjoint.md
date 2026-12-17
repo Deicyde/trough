@@ -8,7 +8,7 @@ proof: formalized
 
 # The adjoint action of a global gauge group on its Lie algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean): 10 declarations, 3 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean): 10 declarations, 3 with a docstring.
 
 > The action `X ↦ g X g⁻¹` of a global gauge group on its Lie algebra.
 
@@ -32,7 +32,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAl
 
 ## A. The adjoint action
 
-**`GlobalGaugeGroup.adjoint`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L54).
+**`GlobalGaugeGroup.adjoint`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L54).
 
 > The adjoint action `X ↦ g X g⁻¹` of an element `g` of the group on its Lie algebra.
 
@@ -40,27 +40,27 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAl
 def adjoint (g : G.toSubgroup) (X : G.lieAlgebra) : G.lieAlgebra
 ```
 
-**`GlobalGaugeGroup.adjoint_val`**, a lemma, [line 61](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L61).
+**`GlobalGaugeGroup.adjoint_val`**, a lemma, [line 61](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L61).
 
 ```lean
 lemma adjoint_val (g : G.toSubgroup) (X : G.lieAlgebra) :
     (G.adjoint g X : Matrix κ κ ℂ) = (g.1 : Matrix κ κ ℂ) * X * (↑g.1⁻¹ : Matrix κ κ ℂ)
 ```
 
-**`GlobalGaugeGroup.adjoint_one`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L65).
+**`GlobalGaugeGroup.adjoint_one`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L65).
 
 ```lean
 lemma adjoint_one (X : G.lieAlgebra) : G.adjoint 1 X = X
 ```
 
-**`GlobalGaugeGroup.adjoint_mul`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L70).
+**`GlobalGaugeGroup.adjoint_mul`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L70).
 
 ```lean
 lemma adjoint_mul (g h : G.toSubgroup) (X : G.lieAlgebra) :
     G.adjoint (g * h) X = G.adjoint g (G.adjoint h X)
 ```
 
-**`GlobalGaugeGroup.adjointLinear`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L77).
+**`GlobalGaugeGroup.adjointLinear`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L77).
 
 > Conjugation by `g`, as a real linear map on the gauge Lie algebra.
 
@@ -68,27 +68,27 @@ lemma adjoint_mul (g h : G.toSubgroup) (X : G.lieAlgebra) :
 def adjointLinear (g : G.toSubgroup) : G.lieAlgebra →ₗ[ℝ] G.lieAlgebra
 ```
 
-**`GlobalGaugeGroup.adjointLinear_apply`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L83).
+**`GlobalGaugeGroup.adjointLinear_apply`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L83).
 
 ```lean
 lemma adjointLinear_apply (g : G.toSubgroup) (X : G.lieAlgebra) :
     G.adjointLinear g X = G.adjoint g X
 ```
 
-**`GlobalGaugeGroup.adjoint_zero`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L87).
+**`GlobalGaugeGroup.adjoint_zero`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L87).
 
 ```lean
 lemma adjoint_zero (g : G.toSubgroup) : G.adjoint g 0 = 0
 ```
 
-**`GlobalGaugeGroup.adjoint_add`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L91).
+**`GlobalGaugeGroup.adjoint_add`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L91).
 
 ```lean
 lemma adjoint_add (g : G.toSubgroup) (X Y : G.lieAlgebra) :
     G.adjoint g (X + Y) = G.adjoint g X + G.adjoint g Y
 ```
 
-**`GlobalGaugeGroup.adjoint_neg`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L96).
+**`GlobalGaugeGroup.adjoint_neg`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L96).
 
 ```lean
 lemma adjoint_neg (g : G.toSubgroup) (X : G.lieAlgebra) :
@@ -97,7 +97,7 @@ lemma adjoint_neg (g : G.toSubgroup) (X : G.lieAlgebra) :
 
 ## B. The adjoint action on one-parameter subgroups
 
-**`GlobalGaugeGroup.oneParameterSubgroup_adjoint`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L107).
+**`GlobalGaugeGroup.oneParameterSubgroup_adjoint`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean#L107).
 
 > The one-parameter subgroup of `g X g⁻¹` is the conjugate by `g` of that of `X`.
 
@@ -112,4 +112,4 @@ lemma oneParameterSubgroup_adjoint (g : G.toSubgroup) (X : G.lieAlgebra) (t : �
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean)

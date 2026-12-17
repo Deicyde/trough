@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/Mathematics/Calculus/AdjFDeriv.lean",
@@ -2247,6 +2247,132 @@
    "informal": 0
   },
   {
+   "file": "Physlib/Mathematics/ForMathlib/CStarAlgebra/CommutativeCompletelyPositive.lean",
+   "module": "Physlib.Mathematics.ForMathlib.CStarAlgebra.CommutativeCompletelyPositive",
+   "title": "Complete positivity and commutative C⋆-algebras",
+   "doc": "A positive map is completely positive as soon as its source or its target is commutative.\n\n## i. Overview\n\nA commutative C⋆-algebra `B` is the algebra of continuous functions on its characters. A matrix `M`\nover `B` is thus a continuous family of scalar matrices `M.map χ`, one for each character `χ`. It is\npositive exactly when every scalar matrix in the family is positive.\n\nFor a positive map `f` into `B` every `χ ∘ f` is a positive functional. A positive functional sends\na positive matrix `star N * N` to a sum of Gram matrices. So every `(M.map f).map χ` is positive\nwhenever `M` is.\n\nFor a positive map `f` out of `B` a positive matrix `M` is a limit of finite sums of positive\nscalar matrices times positive elements of `B`. The map `f` keeps each such sum positive. The\npositive matrices form a closed set, so `M.map f` is positive as well.\n\n## ii. Key results\n\n- `CStarMatrix.nonneg_of_forall_map_nonneg` : a self-adjoint matrix over a commutative\n  C⋆-algebra is positive when every character sends it to a positive scalar matrix.\n- `PositiveLinearMap.isCompletelyPositive_of_commutative_target` : a positive map into a\n  commutative C⋆-algebra is completely positive.\n- `PositiveLinearMap.isCompletelyPositive_of_commutative_source` : a positive map out of a\n  commutative C⋆-algebra is completely positive.\n\n## iii. Table of contents\n\n- A. Positivity through the norm\n- B. Approximation by partitions of unity\n- C. Positive scalar matrices\n- D. Matrices over a commutative C⋆-algebra\n- E. Positive maps into a commutative C⋆-algebra\n- F. Positive maps out of a commutative C⋆-algebra\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 65,
+     "text": "## A. Positivity through the norm"
+    },
+    {
+     "line": 76,
+     "text": "## B. Approximation by partitions of unity"
+    },
+    {
+     "line": 98,
+     "text": "## C. Positive scalar matrices"
+    },
+    {
+     "line": 137,
+     "text": "## D. Matrices over a commutative C⋆-algebra"
+    },
+    {
+     "line": 215,
+     "text": "## E. Positive maps into a commutative C⋆-algebra"
+    },
+    {
+     "line": 227,
+     "text": "## F. Positive maps out of a commutative C⋆-algebra"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "nonneg_iff_norm_algebraMap_sub_le",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "A self-adjoint element `a` with `‖a‖ ≤ t` is positive exactly when it lies within distance `t`\nof the scalar `t`.",
+     "statement": "lemma nonneg_iff_norm_algebraMap_sub_le {a : A} (ha : IsSelfAdjoint a) {t : ℝ}\n    (ht : ‖a‖ ≤ t) : 0 ≤ a ↔ ‖algebraMap ℝ A t - a‖ ≤ t",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousMap.exists_sum_smul_approx",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "A continuous map on a compact space is approximated by finite sums of its sampled values\nweighted by nonnegative continuous functions.",
+     "statement": "lemma ContinuousMap.exists_sum_smul_approx {X E : Type*} [TopologicalSpace X] [T2Space X]\n    [CompactSpace X] [NormedAddCommGroup E] [NormedSpace ℝ E] (F : C(X, E)) {ε : ℝ} (hε : 0 < ε) :\n    ∃ (s : Finset X) (w : X → C(X, ℝ)), (∀ i x, 0 ≤ w i x) ∧\n      ∀ x, dist (∑ i ∈ s, w i x • F i) (F x) < ε",
+     "sorry": false
+    },
+    {
+     "name": "CStarMatrix.nonneg_iff_posSemidef",
+     "kind": "lemma",
+     "line": 101,
+     "doc": "A scalar matrix is positive exactly when it is positive semidefinite.",
+     "statement": "lemma nonneg_iff_posSemidef {M : CStarMatrix n n ℂ} :\n    0 ≤ M ↔ (ofMatrix.symm M).PosSemidef",
+     "sorry": false
+    },
+    {
+     "name": "CStarMatrix.map_nonneg_of_positiveLinearMap",
+     "kind": "lemma",
+     "line": 109,
+     "doc": "A positive functional keeps positive matrices positive. It sends `star N * N` to the sum\nover the rows of `N` of the Gram matrices of their entries.",
+     "statement": "lemma map_nonneg_of_positiveLinearMap (ω : A →ₚ[ℂ] ℂ) {M : CStarMatrix n n A} (hM : 0 ≤ M) :\n    0 ≤ M.map ω",
+     "sorry": false
+    },
+    {
+     "name": "CStarMatrix.map_smul_nonneg",
+     "kind": "lemma",
+     "line": 127,
+     "doc": "Multiplying every entry of a positive scalar matrix by the same positive element `star b * b`\nconjugates the matrix by the diagonal matrix of `b`.",
+     "statement": "lemma map_smul_nonneg {M : CStarMatrix n n ℂ} (hM : 0 ≤ M) {a : A} (ha : 0 ≤ a) :\n    0 ≤ M.map (· • a)",
+     "sorry": false
+    },
+    {
+     "name": "CStarMatrix.gelfandTransform",
+     "kind": "def",
+     "line": 141,
+     "doc": "The Gelfand transform of matrices sends a matrix to the continuous family of the scalar\nmatrices of its characters.",
+     "statement": "noncomputable def gelfandTransform :\n    CStarMatrix n n B →⋆ₙₐ[ℂ] C(characterSpace ℂ B, CStarMatrix n n ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "CStarMatrix.gelfandTransform_injective",
+     "kind": "lemma",
+     "line": 155,
+     "doc": "A matrix over a commutative C⋆-algebra is determined by its character images.",
+     "statement": "lemma gelfandTransform_injective :\n    Function.Injective (gelfandTransform (B := B) (n := n))",
+     "sorry": false
+    },
+    {
+     "name": "CStarMatrix.nonneg_of_forall_map_nonneg",
+     "kind": "lemma",
+     "line": 164,
+     "doc": "A self-adjoint matrix over a commutative C⋆-algebra is positive when every character sends it\nto a positive scalar matrix.",
+     "statement": "lemma nonneg_of_forall_map_nonneg {N : CStarMatrix n n B} (hN : IsSelfAdjoint N)\n    (h : ∀ χ : characterSpace ℂ B, 0 ≤ N.map χ) : 0 ≤ N",
+     "sorry": false
+    },
+    {
+     "name": "CStarMatrix.exists_sum_smul_approx",
+     "kind": "lemma",
+     "line": 182,
+     "doc": "Matrices over a commutative algebra are approximated by finite sums of their character\nimages weighted by nonnegative elements of the algebra.",
+     "statement": "lemma exists_sum_smul_approx (M : CStarMatrix n n B) {ε : ℝ} (hε : 0 < ε) :\n    ∃ (s : Finset (characterSpace ℂ B)) (a : characterSpace ℂ B → B), (∀ χ, 0 ≤ a χ) ∧\n      dist M (∑ χ ∈ s, (M.map χ).map (· • a χ)) < ε",
+     "sorry": false
+    },
+    {
+     "name": "PositiveLinearMap.isCompletelyPositive_of_commutative_target",
+     "kind": "lemma",
+     "line": 219,
+     "doc": "A positive map into a commutative C⋆-algebra is completely positive. Every character turns it\ninto a positive functional.",
+     "statement": "lemma isCompletelyPositive_of_commutative_target (f : A →ₚ[ℂ] B) :\n    f.toLinearMap.IsCompletelyPositive",
+     "sorry": false
+    },
+    {
+     "name": "PositiveLinearMap.isCompletelyPositive_of_commutative_source",
+     "kind": "lemma",
+     "line": 231,
+     "doc": "A positive map out of a commutative C⋆-algebra is completely positive. A positive matrix is a\nlimit of sums of positive scalar matrices times positive elements, which the map keeps positive.",
+     "statement": "lemma isCompletelyPositive_of_commutative_source (f : B →ₚ[ℂ] A) :\n    f.toLinearMap.IsCompletelyPositive",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/Mathematics/ForMathlib/Cutoff.lean",
    "module": "Physlib.Mathematics.ForMathlib.Cutoff",
    "title": "Cutoff functions",
@@ -3267,6 +3393,40 @@
    "informal": 0
   },
   {
+   "file": "Physlib/Mathematics/ForMathlib/Geometry/Manifold/Sphere.lean",
+   "module": "Physlib.Mathematics.ForMathlib.Geometry.Manifold.Sphere",
+   "title": "Regularity of sphere-valued maps",
+   "doc": "Regularity on a region can be checked in the ambient vector space.\n\n## i. Overview\n\nUnit-vector fields in a fixed Euclidean space take values in its unit sphere.\nTheir regularity can be checked using ordinary vector components, including on a chosen\nregion of the source.\n\n## ii. Key results\n\n* `contMDiffWithinAt_sphere_iff_coe`: regularity within a set at a point.\n* `contMDiffOn_sphere_iff_coe`: regularity on a set.\n\n## iii. Table of contents\n\n- A. Regularity in ambient coordinates\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Nikolai Kashcheev",
+   "sections": [
+    {
+     "line": 48,
+     "text": "## A. Regularity in ambient coordinates\n\nAt each sphere point, choose its opposite as the stereographic pole. The coordinates then\nextend to an ambient neighborhood, giving the converse criterion. A charted source suffices;\nno `IsManifold` assumption is required."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "contMDiffWithinAt_sphere_iff_coe",
+     "kind": "lemma",
+     "line": 58,
+     "doc": "A sphere-valued map is `C^r` within a set at a point exactly when its underlying\nvector-valued map is.",
+     "statement": "lemma contMDiffWithinAt_sphere_iff_coe {f : M → Metric.sphere (0 : V) 1}\n    {s : Set M} {x : M} :\n    ContMDiffWithinAt I (𝓡 n) r f s x ↔\n      ContMDiffWithinAt I 𝓘(ℝ, V) r (fun y => (f y : V)) s x",
+     "sorry": false
+    },
+    {
+     "name": "contMDiffOn_sphere_iff_coe",
+     "kind": "lemma",
+     "line": 89,
+     "doc": "A sphere-valued map is `C^r` on a set exactly when its underlying vector-valued map is.",
+     "statement": "lemma contMDiffOn_sphere_iff_coe {f : M → Metric.sphere (0 : V) 1} {s : Set M} :\n    ContMDiffOn I (𝓡 n) r f s ↔\n      ContMDiffOn I 𝓘(ℝ, V) r (fun y => (f y : V)) s",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean",
    "module": "Physlib.Mathematics.ForMathlib.HasTemperateGrowth",
    "title": "Functions of temperate growth",
@@ -3304,6 +3464,22 @@
      "line": 57,
      "doc": "The product of a function of temperate growth and a Schwartz map is integrable.",
      "statement": "lemma integrable_mul_schwartzMap {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] {μ : MeasureTheory.Measure E}\n    [μ.HasTemperateGrowth] {g : E → ℂ} (hg : HasTemperateGrowth g) (ψ : SchwartzMap E ℂ) :\n    MeasureTheory.Integrable (fun x => g x * ψ x) μ",
+     "sorry": false
+    },
+    {
+     "name": "Function.HasTemperateGrowth.conj",
+     "kind": "lemma",
+     "line": 67,
+     "doc": "The complex conjugate of a function of temperate growth has temperate growth.",
+     "statement": "lemma conj {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] {g : E → ℂ}\n    (hg : HasTemperateGrowth g) : HasTemperateGrowth (fun x => (starRingEnd ℂ) (g x))",
+     "sorry": false
+    },
+    {
+     "name": "Function.HasTemperateGrowth.integrable_mul_norm_sq_schwartzMap",
+     "kind": "lemma",
+     "line": 73,
+     "doc": "For a real function `g` of temperate growth and a Schwartz map `ψ`, the function\n`g |ψ|²` is integrable.",
+     "statement": "lemma integrable_mul_norm_sq_schwartzMap {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] {μ : MeasureTheory.Measure E}\n    [μ.HasTemperateGrowth] {g : E → ℝ} (hg : HasTemperateGrowth g) (ψ : SchwartzMap E ℂ) :\n    MeasureTheory.Integrable (fun x => g x * ‖ψ x‖ ^ 2) μ",
      "sorry": false
     }
    ],
@@ -3363,7 +3539,7 @@
      "kind": "lemma",
      "line": 52,
      "doc": "If `∑ ‖xₙ‖²` is finite, then so is the double sum `∑ |⟪bᵢ, xₙ⟫|²`.",
-     "statement": "lemma summable_norm_sq_inner (b : HilbertBasis ι 𝕜 H)\n    (hx : Summable fun n ↦ ‖x n‖ ^ 2) : Summable fun p : ℕ × ι ↦ ‖⟪b p.2, x p.1⟫_𝕜‖ ^ 2",
+     "statement": "lemma summable_norm_sq_inner (b : HilbertBasis ι 𝕜 H)\n    (hx : Summable fun n ↦ ‖x n‖ ^ 2) : Summable fun p : κ × ι ↦ ‖⟪b p.2, x p.1⟫_𝕜‖ ^ 2",
      "sorry": false
     }
    ],
@@ -3445,23 +3621,43 @@
    "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean",
    "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.AbsoluteValue",
    "title": "The absolute value of a trace-class operator",
-   "doc": "An operator `T` is trace class exactly when the diagonal sum of `|T|` is finite.\n\n## i. Overview\n\nA positive operator is trace class exactly when the sum of its diagonal entries in a Hilbert basis\nis finite. The polar decomposition gives `T = V |T|` and `|T| = V⋆ T`, so `T` is trace class\nexactly when the positive operator `|T|` is trace class.\n\n## ii. Key results\n\n- `ContinuousLinearMap.IsTraceClass.iff_summable_of_nonneg` : positive trace-class operators.\n- `ContinuousLinearMap.IsTraceClass.abs_iff` : `|T|` is trace class exactly when `T` is.\n- `ContinuousLinearMap.IsTraceClass.iff_summable_abs` : trace-class operators by the diagonal sum\n  of their absolute value.\n\n## iii. Table of contents\n\n- A. Positive operators\n- B. The absolute value\n\n## iv. References",
+   "doc": "An operator `T` is trace class exactly when the diagonal sum of `|T|` is finite.\n\n## i. Overview\n\nA positive operator is trace class exactly when the sum of its diagonal entries in a Hilbert basis\nis finite. The polar decomposition gives `T = V |T|` and `|T| = V⋆ T`, so `T` is trace class\nexactly when the positive operator `|T|` is trace class.\n\n## ii. Key results\n\n- `ContinuousLinearMap.TraceClass.abs` : the absolute value `|T|` as a trace-class operator.\n- `ContinuousLinearMap.IsTraceClass.iff_summable_of_nonneg` : positive trace-class operators.\n- `ContinuousLinearMap.IsTraceClass.abs_iff` : `|T|` is trace class exactly when `T` is.\n- `ContinuousLinearMap.IsTraceClass.iff_summable_abs` : trace-class operators by the diagonal sum\n  of their absolute value.\n\n## iii. Table of contents\n\n- A. The trace-class absolute value\n- B. Positive operators\n- C. The absolute value\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 47,
-     "text": "## A. Positive operators"
+     "line": 49,
+     "text": "## A. The trace-class absolute value"
     },
     {
-     "line": 64,
-     "text": "## B. The absolute value"
+     "line": 62,
+     "text": "## B. Positive operators"
+    },
+    {
+     "line": 79,
+     "text": "## C. The absolute value"
     }
    ],
    "declarations": [
     {
+     "name": "ContinuousLinearMap.TraceClass.abs",
+     "kind": "def",
+     "line": 52,
+     "doc": "The absolute value `|T|` of a trace-class operator `T` as a trace-class operator.",
+     "statement": "noncomputable def TraceClass.abs (T : TraceClass H) : TraceClass H",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.toOperator_abs",
+     "kind": "lemma",
+     "line": 56,
+     "doc": "The operator of `|T|` is the absolute value of the operator of `T`.",
+     "statement": "lemma TraceClass.toOperator_abs (T : TraceClass H) :\n    TraceClass.toOperator T.abs = CFC.abs (TraceClass.toOperator T)",
+     "sorry": false
+    },
+    {
      "name": "ContinuousLinearMap.IsTraceClass.iff_summable_of_nonneg",
      "kind": "lemma",
-     "line": 50,
+     "line": 65,
      "doc": "A positive operator is trace class exactly when its diagonal sum is finite.",
      "statement": "lemma iff_summable_of_nonneg (hT : 0 ≤ T) (b : HilbertBasis ι ℂ H) :\n    T.IsTraceClass ↔ Summable fun i ↦ ⟪b i, T (b i)⟫_ℂ",
      "sorry": false
@@ -3469,7 +3665,7 @@
     {
      "name": "ContinuousLinearMap.IsTraceClass.abs_iff",
      "kind": "lemma",
-     "line": 67,
+     "line": 82,
      "doc": "The absolute value of an operator is trace class exactly when the operator is.",
      "statement": "lemma abs_iff : (CFC.abs T).IsTraceClass ↔ T.IsTraceClass",
      "sorry": false
@@ -3477,7 +3673,7 @@
     {
      "name": "ContinuousLinearMap.IsTraceClass.iff_summable_abs",
      "kind": "lemma",
-     "line": 75,
+     "line": 90,
      "doc": "An operator is trace class exactly when the diagonal sum of its absolute value is finite.",
      "statement": "lemma iff_summable_abs (b : HilbertBasis ι ℂ H) :\n    T.IsTraceClass ↔ Summable fun i ↦ ⟪b i, CFC.abs T (b i)⟫_ℂ",
      "sorry": false
@@ -3507,11 +3703,11 @@
      "text": "## C. Products with bounded operators and adjoints"
     },
     {
-     "line": 123,
+     "line": 136,
      "text": "## D. The diagonal of a trace-class operator"
     },
     {
-     "line": 131,
+     "line": 144,
      "text": "## E. Constructing trace-class operators"
     }
    ],
@@ -3521,7 +3717,7 @@
      "kind": "structure",
      "line": 59,
      "doc": "The operator `T` is the sum `∑ |xₙ⟩⟨yₙ|` and both `∑ ‖xₙ‖²` and `∑ ‖yₙ‖²` are finite.",
-     "statement": "structure HasRankOneSum (x y : ℕ → H) (T : H →L[ℂ] H) : Prop where\n  /-- The sum `∑ ‖xₙ‖²` is finite. -/\n  left : Summable fun n ↦ ‖x n‖ ^ 2\n  /-- The sum `∑ ‖yₙ‖²` is finite. -/\n  right : Summable fun n ↦ ‖y n‖ ^ 2\n  /-- The operator `T` is the sum `∑ |xₙ⟩⟨yₙ|`. -/\n  hasSum : HasSum (fun n ↦ rankOne ℂ (x n) (y n)) T",
+     "statement": "structure HasRankOneSum (x y : κ → H) (T : H →L[ℂ] H) : Prop where\n  /-- The sum `∑ ‖xₙ‖²` is finite. -/\n  left : Summable fun n ↦ ‖x n‖ ^ 2\n  /-- The sum `∑ ‖yₙ‖²` is finite. -/\n  right : Summable fun n ↦ ‖y n‖ ^ 2\n  /-- The operator `T` is the sum `∑ |xₙ⟩⟨yₙ|`. -/\n  hasSum : HasSum (fun n ↦ rankOne ℂ (x n) (y n)) T",
      "sorry": false
     },
     {
@@ -3537,7 +3733,7 @@
      "kind": "lemma",
      "line": 78,
      "doc": "The double series of the diagonal entries converges absolutely.",
-     "statement": "lemma summable_inner_mul_inner (h : HasRankOneSum x y T) (b : HilbertBasis ι ℂ H) :\n    Summable fun p : ℕ × ι ↦ ⟪y p.1, b p.2⟫_ℂ * ⟪b p.2, x p.1⟫_ℂ",
+     "statement": "lemma summable_inner_mul_inner (h : HasRankOneSum x y T) (b : HilbertBasis ι ℂ H) :\n    Summable fun p : κ × ι ↦ ⟪y p.1, b p.2⟫_ℂ * ⟪b p.2, x p.1⟫_ℂ",
      "sorry": false
     },
     {
@@ -3573,9 +3769,17 @@
      "sorry": false
     },
     {
+     "name": "ContinuousLinearMap.HasRankOneSum.of_hilbertBasis",
+     "kind": "lemma",
+     "line": 119,
+     "doc": "Inserting a Hilbert basis `bᵢ` writes the product `R S` as the sum of the rank-one operators\n`|R bᵢ⟩⟨S⋆ bᵢ|` when `∑ ‖R bᵢ‖²` and `∑ ‖S⋆ bᵢ‖²` are finite.",
+     "statement": "lemma of_hilbertBasis {R S : H →L[ℂ] H} (b : HilbertBasis ι ℂ H)\n    (hR : Summable fun i ↦ ‖R (b i)‖ ^ 2) (hS : Summable fun i ↦ ‖S.adjoint (b i)‖ ^ 2) :\n    HasRankOneSum (R ∘ b) (S.adjoint ∘ b) (R * S)",
+     "sorry": false
+    },
+    {
      "name": "ContinuousLinearMap.IsTraceClass.summable_inner",
      "kind": "lemma",
-     "line": 126,
+     "line": 139,
      "doc": "The diagonal of a trace-class operator is summable in every Hilbert basis.",
      "statement": "lemma summable_inner (hT : T.IsTraceClass) (b : HilbertBasis ι ℂ H) :\n    Summable fun i ↦ ⟪b i, T (b i)⟫_ℂ",
      "sorry": false
@@ -3583,7 +3787,7 @@
     {
      "name": "ContinuousLinearMap.IsTraceClass.of_hasSum",
      "kind": "lemma",
-     "line": 135,
+     "line": 148,
      "doc": "A sum `∑ |xₖ⟩⟨yₖ|` with finite `∑ ‖xₖ‖²` and `∑ ‖yₖ‖²` is trace class, even if there are\nuncountably many `k`. Only countably many `xₖ` are nonzero.",
      "statement": "lemma of_hasSum {x y : κ → H} (hx : Summable fun k ↦ ‖x k‖ ^ 2)\n    (hy : Summable fun k ↦ ‖y k‖ ^ 2) (h : HasSum (fun k ↦ rankOne ℂ (x k) (y k)) T) :\n    T.IsTraceClass",
      "sorry": false
@@ -3591,7 +3795,7 @@
     {
      "name": "ContinuousLinearMap.IsTraceClass.add",
      "kind": "lemma",
-     "line": 151,
+     "line": 164,
      "doc": "The sum of two trace-class operators is trace class.",
      "statement": "lemma add (hS : S.IsTraceClass) (hT : T.IsTraceClass) : (S + T).IsTraceClass",
      "sorry": false
@@ -3599,9 +3803,63 @@
     {
      "name": "ContinuousLinearMap.IsTraceClass.mul",
      "kind": "lemma",
-     "line": 162,
+     "line": 175,
      "doc": "The product `R S` is trace class if `∑ ‖R bᵢ‖²` and `∑ ‖S⋆ bᵢ‖²` are finite for a Hilbert\nbasis `bᵢ`. It is the sum of the rank-one operators `|R bᵢ⟩⟨S⋆ bᵢ|`.",
      "statement": "lemma mul {R S : H →L[ℂ] H} (b : HilbertBasis ι ℂ H)\n    (hR : Summable fun i ↦ ‖R (b i)‖ ^ 2) (hS : Summable fun i ↦ ‖S.adjoint (b i)‖ ^ 2) :\n    (R * S).IsTraceClass",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.IsTraceClass.star",
+     "kind": "lemma",
+     "line": 181,
+     "doc": "The adjoint of a trace-class operator is trace class.",
+     "statement": "lemma star (hT : T.IsTraceClass) : (star T).IsTraceClass",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Complete.lean",
+   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Complete",
+   "title": "Completeness of the trace class",
+   "doc": "The trace class is complete in the trace norm.\n\n## i. Overview\n\nA Cauchy sequence in the trace norm also converges in the operator norm. A bound on the trace norm\nsurvives such a limit. So the limit is trace class and the sequence converges to it in the trace\nnorm.\n\n## ii. Key results\n\n- `ContinuousLinearMap.TraceClass.exists_norm_le_of_tendsto` : a bound on the trace norm survives\n  limits in the operator norm.\n- `ContinuousLinearMap.TraceClass.instCompleteSpace` : the trace class is complete.\n\n## iii. Table of contents\n\n- A. Limits in the operator norm\n- B. Completeness\n\n## iv. References\n\n* Reed and Simon, Methods of Modern Mathematical Physics, Vol. I: Functional Analysis, Section\n  VI.6. [ref: Reed1972]",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 48,
+     "text": "## A. Limits in the operator norm"
+    },
+    {
+     "line": 78,
+     "text": "## B. Completeness"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ContinuousLinearMap.TraceClass.hasSum_norm",
+     "kind": "lemma",
+     "line": 51,
+     "doc": "The trace norm is the sum of the diagonal entries of the absolute value.",
+     "statement": "lemma hasSum_norm (T : TraceClass H) (b : HilbertBasis ι ℂ H) :\n    HasSum (fun i ↦ (⟪b i, CFC.abs (toOperator T) (b i)⟫_ℂ).re) ‖T‖",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.exists_norm_le_of_tendsto",
+     "kind": "lemma",
+     "line": 57,
+     "doc": "An operator-norm limit of trace-class operators with trace norm at most `C` is trace class\nwith trace norm at most `C`.",
+     "statement": "lemma exists_norm_le_of_tendsto {u : ι → TraceClass H} {l : Filter ι} [l.NeBot]\n    {A : H →L[ℂ] H} {C : ℝ} (hA : Tendsto (toOperator ∘ u) l (𝓝 A))\n    (hC : ∀ᶠ i in l, ‖u i‖ ≤ C) : ∃ T : TraceClass H, toOperator T = A ∧ ‖T‖ ≤ C",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.instCompleteSpace",
+     "kind": "instance",
+     "line": 81,
+     "doc": "The trace class is complete in the trace norm.",
+     "statement": "instance instCompleteSpace : CompleteSpace (TraceClass H)",
      "sorry": false
     }
    ],
@@ -3621,7 +3879,7 @@
      "text": "## A. The functional of a trace-class operator"
     },
     {
-     "line": 50,
+     "line": 53,
      "text": "## B. The functional determines the operator"
     }
    ],
@@ -3630,14 +3888,14 @@
      "name": "ContinuousLinearMap.TraceClass.traceFunctional",
      "kind": "def",
      "line": 44,
-     "doc": "The linear functional `A ↦ tr (A T)` on the bounded operators.",
-     "statement": "noncomputable def traceFunctional (T : TraceClass H) : (H →L[ℂ] H) →ₗ[ℂ] ℂ",
+     "doc": "The continuous linear functional `A ↦ tr (A T)` on the bounded operators.",
+     "statement": "noncomputable def traceFunctional : TraceClass H →ₗ[ℂ] StrongDual ℂ (H →L[ℂ] H)",
      "sorry": false
     },
     {
      "name": "ContinuousLinearMap.TraceClass.traceFunctional_apply",
      "kind": "lemma",
-     "line": 47,
+     "line": 50,
      "doc": "",
      "statement": "lemma traceFunctional_apply (T : TraceClass H) (A : H →L[ℂ] H) :\n    traceFunctional T A = trace (A • T)",
      "sorry": false
@@ -3645,7 +3903,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass.traceFunctional_injective",
      "kind": "lemma",
-     "line": 53,
+     "line": 56,
      "doc": "A trace-class operator is determined by its functional.",
      "statement": "lemma traceFunctional_injective : Function.Injective (traceFunctional (H := H))",
      "sorry": false
@@ -3659,7 +3917,7 @@
    "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
    "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal",
    "title": "The ideal of trace-class operators",
-   "doc": "The trace-class operators are a left ideal of the bounded operators.\n\n## i. Overview\n\nSums of trace-class operators and their products with bounded operators are trace class. The\ntrace-class operators are therefore a left ideal and a bounded operator `A` acts on a trace-class\noperator `T` by `A • T`. They have their own type, since their natural norm is not the operator\nnorm.\n\n## ii. Key results\n\n- `ContinuousLinearMap.traceClassIdeal` : the left ideal of trace-class operators.\n- `ContinuousLinearMap.TraceClass` : the space of trace-class operators.\n- `ContinuousLinearMap.TraceClass.toOperator` : the inclusion into the bounded operators.\n\n## iii. Table of contents\n\n- A. The left ideal\n- B. The space of trace-class operators\n- C. Right multiplication\n\n## iv. References\n\n* None.",
+   "doc": "The trace-class operators are a left ideal of the bounded operators.\n\n## i. Overview\n\nSums of trace-class operators and their products with bounded operators are trace class. The\ntrace-class operators are therefore a left ideal and a bounded operator `A` acts on a trace-class\noperator `T` by `A • T`. The adjoint of a trace-class operator is trace class too. The\ntrace-class operators have their own type, since their natural norm is not the operator norm.\n\n## ii. Key results\n\n- `ContinuousLinearMap.traceClassIdeal` : the left ideal of trace-class operators.\n- `ContinuousLinearMap.TraceClass` : the space of trace-class operators.\n- `ContinuousLinearMap.TraceClass.toOperator` : the inclusion into the bounded operators.\n\n## iii. Table of contents\n\n- A. The left ideal\n- B. The space of trace-class operators\n- C. Adjoints and right multiplication\n\n## iv. References\n\n* None.",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
@@ -3672,7 +3930,7 @@
     },
     {
      "line": 88,
-     "text": "## C. Right multiplication"
+     "text": "## C. Adjoints and right multiplication"
     }
    ],
    "declarations": [
@@ -3765,9 +4023,33 @@
      "sorry": false
     },
     {
+     "name": "",
+     "kind": "instance",
+     "line": 92,
+     "doc": "",
+     "statement": "noncomputable instance : StarAddMonoid (TraceClass H)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.toOperator_star",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "",
+     "statement": "lemma toOperator_star (T : TraceClass H) : toOperator (star T) = star (toOperator T)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 99,
+     "doc": "",
+     "statement": "instance : StarModule ℂ (TraceClass H)",
+     "sorry": false
+    },
+    {
      "name": "ContinuousLinearMap.TraceClass.mulRight",
      "kind": "def",
-     "line": 93,
+     "line": 103,
      "doc": "Multiplication by a bounded operator on the right.",
      "statement": "def mulRight (A : H →L[ℂ] H) (T : TraceClass H) : TraceClass H",
      "sorry": false
@@ -3775,9 +4057,159 @@
     {
      "name": "ContinuousLinearMap.TraceClass.toOperator_mulRight",
      "kind": "lemma",
-     "line": 98,
+     "line": 108,
      "doc": "",
      "statement": "lemma toOperator_mulRight (A : H →L[ℂ] H) (T : TraceClass H) :\n    toOperator (mulRight A T) = toOperator T * A",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Norm.lean",
+   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Norm",
+   "title": "The trace norm",
+   "doc": "The trace norm of `T` is the norm of the functional `A ↦ tr (A T)` on the bounded operators.\n\n## i. Overview\n\nThe functional `A ↦ tr (A T)` determines `T`, so its operator norm is a norm on the trace class.\nThis norm equals `tr |T|`. For a positive operator it equals `tr T`.\n\nThe trace norm is at least the operator norm. Adjoints preserve it and multiplication by a bounded\noperator `A` on either side increases it by at most the factor `‖A‖`.\n\n## ii. Key results\n\n- `ContinuousLinearMap.TraceClass.isometry_traceFunctional` : the trace functional is an isometry.\n- `ContinuousLinearMap.TraceClass.norm_eq_trace_abs` : the trace norm is the trace of `|T|`.\n- `ContinuousLinearMap.TraceClass.continuous_trace` : the trace is continuous in the trace norm.\n- `ContinuousLinearMap.TraceClass.norm_toOperator_le` : the operator norm is at most the trace norm.\n- `ContinuousLinearMap.TraceClass.norm_mulRight_le` : the estimate `‖T A‖ ≤ ‖T‖ ‖A‖`. The\n  estimate `‖A T‖ ≤ ‖A‖ ‖T‖` is `norm_smul_le`.\n\n## iii. Table of contents\n\n- A. The trace norm\n- B. Comparison with the operator norm\n\n## iv. References\n\n* Reed and Simon, Methods of Modern Mathematical Physics, Vol. I: Functional Analysis, Section\n  VI.6. [ref: Reed1972]",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 53,
+     "text": "## A. The trace norm"
+    },
+    {
+     "line": 121,
+     "text": "## B. Comparison with the operator norm"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 55,
+     "doc": "",
+     "statement": "noncomputable instance : NormedAddCommGroup (TraceClass H)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 58,
+     "doc": "",
+     "statement": "noncomputable instance : NormedSpace ℂ (TraceClass H)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.norm_traceFunctional",
+     "kind": "lemma",
+     "line": 61,
+     "doc": "The trace norm of `T` is the norm of its functional.",
+     "statement": "lemma norm_traceFunctional (T : TraceClass H) : ‖traceFunctional T‖ = ‖T‖",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 63,
+     "doc": "",
+     "statement": "instance : NormedStarGroup (TraceClass H)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 70,
+     "doc": "",
+     "statement": "instance : IsBoundedSMul (H →L[ℂ] H) (TraceClass H)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.norm_mulRight_le",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "Multiplication on the right increases the trace norm by at most the operator norm.",
+     "statement": "lemma norm_mulRight_le (A : H →L[ℂ] H) (T : TraceClass H) : ‖mulRight A T‖ ≤ ‖T‖ * ‖A‖",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.isometry_traceFunctional",
+     "kind": "lemma",
+     "line": 85,
+     "doc": "The functional of a trace-class operator is an isometry in the trace norm.",
+     "statement": "lemma isometry_traceFunctional : Isometry (traceFunctional (H := H))",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.norm_trace_smul_le_norm",
+     "kind": "lemma",
+     "line": 89,
+     "doc": "The trace norm bounds the trace of `A T`.",
+     "statement": "lemma norm_trace_smul_le_norm (A : H →L[ℂ] H) (T : TraceClass H) :\n    ‖trace (A • T)‖ ≤ ‖T‖ * ‖A‖",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.norm_le_of_forall",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "The trace norm is the smallest bound of the functional.",
+     "statement": "lemma norm_le_of_forall {T : TraceClass H} {C : ℝ} (hC : 0 ≤ C)\n    (h : ∀ A : H →L[ℂ] H, ‖trace (A • T)‖ ≤ C * ‖A‖) : ‖T‖ ≤ C",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.norm_eq_trace_abs",
+     "kind": "lemma",
+     "line": 99,
+     "doc": "The trace norm is the trace of the absolute value.",
+     "statement": "lemma norm_eq_trace_abs (T : TraceClass H) : ‖T‖ = (trace T.abs).re",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.norm_eq_trace_of_nonneg",
+     "kind": "lemma",
+     "line": 107,
+     "doc": "The trace norm of a positive operator is its trace.",
+     "statement": "lemma norm_eq_trace_of_nonneg {T : TraceClass H} (hT : 0 ≤ toOperator T) :\n    ‖T‖ = (trace T).re",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.norm_trace_le",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "The trace is at most the trace norm.",
+     "statement": "lemma norm_trace_le (T : TraceClass H) : ‖trace T‖ ≤ ‖T‖",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.continuous_trace",
+     "kind": "lemma",
+     "line": 118,
+     "doc": "The trace is continuous in the trace norm.",
+     "statement": "lemma continuous_trace : Continuous (trace (H := H))",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.norm_toOperator_le",
+     "kind": "lemma",
+     "line": 124,
+     "doc": "The operator norm is at most the trace norm.",
+     "statement": "lemma norm_toOperator_le (T : TraceClass H) : ‖toOperator T‖ ≤ ‖T‖",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.toOperatorL",
+     "kind": "def",
+     "line": 132,
+     "doc": "The inclusion of the trace class into the bounded operators is continuous.",
+     "statement": "noncomputable def toOperatorL : TraceClass H →L[ℂ] H →L[ℂ] H",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.toOperatorL_apply",
+     "kind": "lemma",
+     "line": 135,
+     "doc": "",
+     "statement": "lemma toOperatorL_apply (T : TraceClass H) : toOperatorL T = toOperator T",
      "sorry": false
     }
    ],
@@ -3789,23 +4221,27 @@
    "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Trace.lean",
    "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Trace",
    "title": "The trace of a trace-class operator",
-   "doc": "The trace is the sum of the diagonal entries in any Hilbert basis.\n\n## i. Overview\n\nA trace-class operator is a sum of rank-one operators `T = ∑ |xₙ⟩⟨yₙ|`. Its diagonal entries sum to\n`∑ ⟪yₙ, xₙ⟫` in every Hilbert basis, so the trace does not depend on the basis. In finite\ndimensions it is the usual trace.\n\n## ii. Key results\n\n- `ContinuousLinearMap.TraceClass.trace` : the trace as a linear map.\n- `ContinuousLinearMap.TraceClass.hasSum_trace` : the trace in any Hilbert basis.\n- `ContinuousLinearMap.TraceClass.trace_eq_linearMap_trace` : the trace in finite dimensions.\n- `ContinuousLinearMap.TraceClass.trace_rankOne_smul` : the trace against a rank-one operator.\n- `ContinuousLinearMap.TraceClass.trace_mulRight` : cyclicity of the trace.\n- `ContinuousLinearMap.TraceClass.trace_smul_nonneg` : positivity of the trace pairing.\n\n## iii. Table of contents\n\n- A. The trace\n- B. Traces of products\n\n## iv. References\n\n* None.",
+   "doc": "The trace is the sum of the diagonal entries in any Hilbert basis.\n\n## i. Overview\n\nA trace-class operator is a sum of rank-one operators `T = ∑ |xₙ⟩⟨yₙ|`. Its diagonal entries sum to\n`∑ ⟪yₙ, xₙ⟫` in every Hilbert basis, so the trace does not depend on the basis. In finite\ndimensions it is the usual trace.\n\n## ii. Key results\n\n- `ContinuousLinearMap.TraceClass.trace` : the trace as a linear map.\n- `ContinuousLinearMap.TraceClass.hasSum_trace` : the trace in any Hilbert basis.\n- `ContinuousLinearMap.TraceClass.trace_eq_linearMap_trace` : the trace in finite dimensions.\n- `ContinuousLinearMap.TraceClass.trace_star` : the trace of the adjoint.\n- `ContinuousLinearMap.TraceClass.trace_rankOne_smul` : the trace against a rank-one operator.\n- `ContinuousLinearMap.TraceClass.trace_mulRight` : cyclicity of the trace.\n- `ContinuousLinearMap.TraceClass.trace_smul_nonneg` : positivity of the trace pairing.\n- `ContinuousLinearMap.TraceClass.norm_trace_smul_le` : the bound `‖tr (A T)‖ ≤ tr |T| ‖A‖`.\n\n## iii. Table of contents\n\n- A. The trace\n- B. Traces of products\n- C. The bound by the absolute value\n\n## iv. References\n\n* None.",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 54,
+     "line": 56,
      "text": "## A. The trace"
     },
     {
-     "line": 85,
+     "line": 93,
      "text": "## B. Traces of products"
+    },
+    {
+     "line": 126,
+     "text": "## C. The bound by the absolute value"
     }
    ],
    "declarations": [
     {
      "name": "ContinuousLinearMap.TraceClass.trace",
      "kind": "def",
-     "line": 57,
+     "line": 59,
      "doc": "The trace of a trace-class operator.",
      "statement": "noncomputable def trace : TraceClass H →ₗ[ℂ] ℂ",
      "sorry": false
@@ -3813,15 +4249,15 @@
     {
      "name": "ContinuousLinearMap.TraceClass.trace_eq_tsum",
      "kind": "lemma",
-     "line": 67,
+     "line": 69,
      "doc": "The trace of a sum of rank-one operators `|xₙ⟩⟨yₙ|` is the sum of `⟪yₙ, xₙ⟫`.",
-     "statement": "lemma trace_eq_tsum {x y : ℕ → H} {T : TraceClass H} (h : HasRankOneSum x y (toOperator T)) :\n    trace T = ∑' n, ⟪y n, x n⟫_ℂ",
+     "statement": "lemma trace_eq_tsum {x y : κ → H} {T : TraceClass H} (h : HasRankOneSum x y (toOperator T)) :\n    trace T = ∑' n, ⟪y n, x n⟫_ℂ",
      "sorry": false
     },
     {
      "name": "ContinuousLinearMap.TraceClass.hasSum_trace",
      "kind": "lemma",
-     "line": 72,
+     "line": 74,
      "doc": "The trace is the sum of the diagonal entries in any Hilbert basis.",
      "statement": "lemma hasSum_trace (T : TraceClass H) (b : HilbertBasis ι ℂ H) :\n    HasSum (fun i ↦ ⟪b i, toOperator T (b i)⟫_ℂ) (trace T)",
      "sorry": false
@@ -3829,15 +4265,23 @@
     {
      "name": "ContinuousLinearMap.TraceClass.trace_eq_linearMap_trace",
      "kind": "lemma",
-     "line": 79,
+     "line": 81,
      "doc": "In finite dimensions the trace is the usual trace.",
      "statement": "lemma trace_eq_linearMap_trace [FiniteDimensional ℂ H] (T : TraceClass H) :\n    trace T = LinearMap.trace ℂ H (toOperator T).toLinearMap",
      "sorry": false
     },
     {
-     "name": "ContinuousLinearMap.TraceClass.trace_rankOne_smul",
+     "name": "ContinuousLinearMap.TraceClass.trace_star",
      "kind": "lemma",
      "line": 88,
+     "doc": "The trace of the adjoint is the complex conjugate of the trace.",
+     "statement": "lemma trace_star (T : TraceClass H) : trace (star T) = star (trace T)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.trace_rankOne_smul",
+     "kind": "lemma",
+     "line": 96,
      "doc": "The trace of `|x⟩⟨y| T` is the matrix element `⟪y, T x⟫`.",
      "statement": "lemma trace_rankOne_smul (T : TraceClass H) (x y : H) :\n    trace (rankOne ℂ x y • T) = ⟪y, toOperator T x⟫_ℂ",
      "sorry": false
@@ -3845,7 +4289,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass.trace_mulRight",
      "kind": "lemma",
-     "line": 96,
+     "line": 104,
      "doc": "The trace is cyclic.",
      "statement": "lemma trace_mulRight (A : H →L[ℂ] H) (T : TraceClass H) :\n    trace (mulRight A T) = trace (A • T)",
      "sorry": false
@@ -3853,7 +4297,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass.trace_nonneg",
      "kind": "lemma",
-     "line": 103,
+     "line": 111,
      "doc": "The trace of a positive operator is nonnegative.",
      "statement": "lemma trace_nonneg {T : TraceClass H} (hT : 0 ≤ toOperator T) : 0 ≤ trace T",
      "sorry": false
@@ -3861,7 +4305,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass.trace_smul_eq_sqrt",
      "kind": "lemma",
-     "line": 108,
+     "line": 116,
      "doc": "The trace of `A T` is the trace of `√A T √A` for a positive operator `A`.",
      "statement": "lemma trace_smul_eq_sqrt {A : H →L[ℂ] H} (hA : 0 ≤ A) (T : TraceClass H) :\n    trace (A • T) = trace (mulRight (CFC.sqrt A) (CFC.sqrt A • T))",
      "sorry": false
@@ -3869,9 +4313,33 @@
     {
      "name": "ContinuousLinearMap.TraceClass.trace_smul_nonneg",
      "kind": "lemma",
-     "line": 113,
+     "line": 121,
      "doc": "The trace of a product of two positive operators is nonnegative.",
      "statement": "lemma trace_smul_nonneg {A : H →L[ℂ] H} (hA : 0 ≤ A) {T : TraceClass H}\n    (hT : 0 ≤ toOperator T) : 0 ≤ trace (A • T)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.hasSum_norm_sqrt_abs_sq",
+     "kind": "lemma",
+     "line": 129,
+     "doc": "The squares `‖√|T| bᵢ‖²` sum to the trace of `|T|` in every Hilbert basis `bᵢ`.",
+     "statement": "lemma hasSum_norm_sqrt_abs_sq (T : TraceClass H) (b : HilbertBasis ι ℂ H) :\n    HasSum (fun i ↦ ‖(CFC.sqrt (CFC.abs (toOperator T)) : H →L[ℂ] H) (b i)‖ ^ 2)\n      (trace T.abs).re",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.hasRankOneSum_polarFactor",
+     "kind": "lemma",
+     "line": 139,
+     "doc": "The polar decomposition `T = V √|T| √|T|` writes `T` as the sum of the rank-one operators\n`|V √|T| bᵢ⟩⟨√|T| bᵢ|` over a Hilbert basis `bᵢ`.",
+     "statement": "lemma hasRankOneSum_polarFactor (T : TraceClass H) (b : HilbertBasis ι ℂ H) :\n    HasRankOneSum\n      (polarFactor (toOperator T) ∘ (CFC.sqrt (CFC.abs (toOperator T)) : H →L[ℂ] H) ∘ b)\n      ((CFC.sqrt (CFC.abs (toOperator T)) : H →L[ℂ] H) ∘ b) (toOperator T)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.norm_trace_smul_le",
+     "kind": "lemma",
+     "line": 152,
+     "doc": "The trace of `A T` is at most the trace of `|T|` times `‖A‖`.",
+     "statement": "lemma norm_trace_smul_le (A : H →L[ℂ] H) (T : TraceClass H) :\n    ‖trace (A • T)‖ ≤ (trace T.abs).re * ‖A‖",
      "sorry": false
     }
    ],
@@ -6039,19 +6507,19 @@
    "file": "Physlib/Mathematics/ForMathlib/Representation.lean",
    "module": "Physlib.Mathematics.ForMathlib.Representation",
    "title": "Constructions on representations",
-   "doc": "The tensor product of a family of representations, invariant pairings, and the cast along an\nequality of indices.\n\n## i. Overview\n\n`piTprod ρ` is the representation of a monoid `G` on the tensor product `⨂[k] i, M i` of a family\nof representations `ρ i` on the `k`-modules `M i`. An element `g` of `G` acts by `ρ i g` on every\nfactor at once. Mathlib has this for two factors, `Representation.tprod`.\n\nFor a Lorentz tensor `T^μ_ν` the two factors are the vectors, where a Lorentz transformation `Λ`\nacts by `v^μ ↦ Λ^μ_σ v^σ`, and the covectors, where it acts by `α_ν ↦ α_τ (Λ⁻¹)^τ_ν`. Then\n`piTprod ρ Λ` sends the pure tensor `v ⊗ α` to `Λv ⊗ Λα` (`piTprod_tprod`), so\n`(ΛT)^μ_ν = Λ^μ_σ (Λ⁻¹)^τ_ν T^σ_τ`.\n\nAn invariant perfect pairing of `ρ` with `σ` gives an equivalence of `ρ` with the dual of `σ`,\n`IntertwiningMap.toDualEquiv` (B). For Lorentz vectors and covectors it reads `u^μ` as the linear\nform `α_μ ↦ u^μ α_μ`.\n\nFor a family of representations `ρ i`, an equality `i = j` moves a vector of `M i` to `M j` without\nchanging it, `Representation.Equiv.cast` (C).\n\n## ii. Key results\n\n- `Representation.piTprod` : the representation on `⨂[k] i, M i` of a family of representations.\n- `Representation.IntertwiningMap.flip` : an intertwining map on `ρ ⊗ σ` as one on `σ ⊗ ρ`.\n- `Representation.IntertwiningMap.toDualEquiv` : an invariant perfect pairing as an equivalence\n  with a dual representation.\n- `Representation.Equiv.cast` : Mathlib's `LinearEquiv.cast` as an equivalence of representations.\n\n## iii. Table of contents\n\n- A. The representation on a tensor product of a family\n- B. Invariant pairings\n- C. Moving a vector along an equality of indices\n\n## iv. References\n\nNone.",
+   "doc": "The tensor product of a family of representations, invariant pairings, and the cast along an\nequality of indices.\n\n## i. Overview\n\n`piTprod ρ` is the representation of a monoid `G` on the tensor product `⨂[k] i, M i` of a family\nof representations `ρ i` on the `k`-modules `M i`. An element `g` of `G` acts by `ρ i g` on every\nfactor at once. Mathlib has this for two factors, `Representation.tprod`.\n\nFor a Lorentz tensor `T^μ_ν` the two factors are the vectors, where a Lorentz transformation `Λ`\nacts by `v^μ ↦ Λ^μ_σ v^σ`, and the covectors, where it acts by `α_ν ↦ α_τ (Λ⁻¹)^τ_ν`. Then\n`piTprod ρ Λ` sends the pure tensor `v ⊗ α` to `Λv ⊗ Λα` (`piTprod_tprod`), so\n`(ΛT)^μ_ν = Λ^μ_σ (Λ⁻¹)^τ_ν T^σ_τ`.\n\n`Representation.Equiv.ofPerfPair` is the equivalence of `ρ` with the representation on the linear\nforms on `W`, `σ.dual`, given by a perfect pairing of `ρ` with `σ` that is invariant under `G` (B).\nFor Lorentz vectors and covectors it reads `u^μ` as the linear form `α_μ ↦ u^μ α_μ`.\n\n`Representation.Equiv.cast` moves a vector of `M i` to `M j` without changing it, for a family of\nrepresentations `ρ i` and an equality `i = j` (C).\n\n## ii. Key results\n\n- `Representation.piTprod` : the representation on `⨂[k] i, M i` of a family of representations.\n- `Representation.Equiv.ofPerfPair` : an invariant perfect pairing as an equivalence with a dual\n  representation.\n- `Representation.Equiv.cast` : Mathlib's `LinearEquiv.cast` as an equivalence of representations.\n\n## iii. Table of contents\n\n- A. The representation on a tensor product of a family\n- B. Invariant pairings\n- C. Moving a vector along an equality of indices\n\n## iv. References\n\nNone.",
    "copyright": "2026 Andrea Pari",
    "sections": [
     {
-     "line": 61,
+     "line": 60,
      "text": "## A. The representation on a tensor product of a family\n\n`piTprod ρ` transforms each factor by its own representation."
     },
     {
-     "line": 92,
-     "text": "## B. Invariant pairings\n\n`B.flip` swaps the two factors of an invariant map `B` on `ρ ⊗ σ`. An invariant perfect pairing `B`\nof `ρ` with `σ` reads a vector of `ρ` as a linear form on `σ`, `B.toDualEquiv`. For the pairing\n`u^μ α_μ` of Lorentz vectors with covectors, it sends `u^μ` to the linear form `α_μ ↦ u^μ α_μ`."
+     "line": 91,
+     "text": "## B. Invariant pairings\n\nA perfect pairing `B` of `ρ` with `σ`, invariant under `G`, reads a vector of `ρ` as a linear form\non `σ`, `Representation.Equiv.ofPerfPair B hB`. For the pairing `u^μ α_μ` of Lorentz vectors with\ncovectors, it sends `u^μ` to the linear form `α_μ ↦ u^μ α_μ`."
     },
     {
-     "line": 137,
+     "line": 115,
      "text": "## C. Moving a vector along an equality of indices\n\nFor a family of representations `ρ i`, an equality `i = j` gives an equivalence of `ρ i` with\n`ρ j`, Mathlib's `LinearEquiv.cast` with the actions kept."
     }
    ],
@@ -6059,7 +6527,7 @@
     {
      "name": "Representation.piTprod",
      "kind": "def",
-     "line": 76,
+     "line": 75,
      "doc": "`piTprod ρ` is the representation `g ↦ ⨂ i, ρ i g` on `⨂[k] i, M i`. Each `g` acts on every\nfactor at once.",
      "statement": "def piTprod (ρ : Π i, Representation k G (M i)) : Representation k G (⨂[k] i, M i)",
      "sorry": false
@@ -6067,7 +6535,7 @@
     {
      "name": "Representation.piTprod_apply",
      "kind": "lemma",
-     "line": 80,
+     "line": 79,
      "doc": "`piTprod ρ g` is Mathlib's `PiTensorProduct.map` of the `ρ i g`.",
      "statement": "lemma piTprod_apply (ρ : Π i, Representation k G (M i)) (g : G) :\n    piTprod ρ g = PiTensorProduct.map fun i => ρ i g",
      "sorry": false
@@ -6075,47 +6543,23 @@
     {
      "name": "Representation.piTprod_tprod",
      "kind": "lemma",
-     "line": 86,
+     "line": 85,
      "doc": "On a pure tensor, `piTprod ρ g` acts by `ρ i g` on the vector at each index `i`.",
      "statement": "lemma piTprod_tprod (ρ : Π i, Representation k G (M i)) (g : G) (m : Π i, M i) :\n    piTprod ρ g (⨂ₜ[k] i, m i) = ⨂ₜ[k] i, ρ i g (m i)",
      "sorry": false
     },
     {
-     "name": "Representation.IntertwiningMap.flip",
+     "name": "Representation.Equiv.ofPerfPair",
      "kind": "def",
-     "line": 110,
-     "doc": "The intertwining map `B` with the two factors of its tensor product swapped,\n`w ⊗ v ↦ B (v ⊗ w)`.",
-     "statement": "noncomputable def IntertwiningMap.flip (B : (ρ.tprod σ).IntertwiningMap τ) :\n    (σ.tprod ρ).IntertwiningMap τ",
-     "sorry": false
-    },
-    {
-     "name": "Representation.IntertwiningMap.flip_tmul",
-     "kind": "lemma",
-     "line": 116,
-     "doc": "`B.flip (w ⊗ v)` is `B (v ⊗ w)`.",
-     "statement": "lemma IntertwiningMap.flip_tmul (B : (ρ.tprod σ).IntertwiningMap τ) (w : W) (v : V) :\n    B.flip (w ⊗ₜ v) = B (v ⊗ₜ w)",
-     "sorry": false
-    },
-    {
-     "name": "Representation.IntertwiningMap.curry_flip",
-     "kind": "lemma",
-     "line": 121,
-     "doc": "Currying `B.flip` gives the flip of the curried `B`.",
-     "statement": "lemma IntertwiningMap.curry_flip (B : (ρ.tprod σ).IntertwiningMap (trivial k G k)) :\n    TensorProduct.curry B.flip.toLinearMap = (TensorProduct.curry B.toLinearMap).flip",
-     "sorry": false
-    },
-    {
-     "name": "Representation.IntertwiningMap.toDualEquiv",
-     "kind": "def",
-     "line": 127,
-     "doc": "A perfect pairing `B` of `ρ` with `σ`, invariant under `G`, as the equivalence\n`v ↦ (w ↦ B (v ⊗ w))` of `ρ` with the dual of `σ`.",
-     "statement": "noncomputable def IntertwiningMap.toDualEquiv (B : (ρ.tprod σ).IntertwiningMap (trivial k G k))\n    [(TensorProduct.curry B.toLinearMap).IsPerfPair] : ρ.Equiv σ.dual",
+     "line": 108,
+     "doc": "A perfect pairing `B` of `ρ` with `σ`, invariant under `G`, as the equivalence\n`v ↦ (w ↦ B v w)` of `ρ` with `σ.dual`, the representation on the linear forms on `W`.",
+     "statement": "noncomputable def Equiv.ofPerfPair (B : V →ₗ[k] W →ₗ[k] k) [B.IsPerfPair]\n    (hB : ∀ g v w, B (ρ g v) (σ g w) = B v w) : ρ.Equiv σ.dual",
      "sorry": false
     },
     {
      "name": "Representation.Equiv.cast",
      "kind": "def",
-     "line": 153,
+     "line": 131,
      "doc": "`Representation.Equiv.cast ρ h` is Mathlib's `LinearEquiv.cast h` as an equivalence of the\nrepresentations `ρ i` and `ρ j` of a family, for `h : i = j`.",
      "statement": "protected def Equiv.cast (ρ : Π i, Representation k G (M i)) {i j : ι} (h : i = j) :\n    (ρ i).Equiv (ρ j)",
      "sorry": false
@@ -6123,7 +6567,7 @@
     {
      "name": "Representation.Equiv.cast_apply",
      "kind": "lemma",
-     "line": 159,
+     "line": 137,
      "doc": "`Representation.Equiv.cast ρ h` is Mathlib's `cast` of the vector.",
      "statement": "lemma Equiv.cast_apply (ρ : Π i, Representation k G (M i)) {i j : ι} (h : i = j) (x : M i) :\n    Representation.Equiv.cast ρ h x = cast (congrArg M h) x",
      "sorry": false
@@ -6388,6 +6832,208 @@
     }
    ],
    "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/SpecialOrthogonal.lean",
+   "module": "Physlib.Mathematics.ForMathlib.SpecialOrthogonal",
+   "title": "The special orthogonal group is path connected",
+   "doc": "The real special orthogonal group `SO(n)` is path connected.\n\n## i. Overview\n\nThis file proves that `Matrix.specialOrthogonalGroup n ℝ` is path connected, for every finite\nindex type `n`.\n\nBy the Cartan–Dieudonné theorem (`LinearIsometryEquiv.reflections_generate_dim`), every\northogonal matrix is a product of matrices of reflections in hyperplanes `(ℝ ∙ v)ᗮ`. The\nreflection in `(ℝ ∙ v)ᗮ` has determinant `-1` when `v ≠ 0`, so a special orthogonal matrix is\na product of an even number of them.\n\nIt therefore suffices to join a product of two reflections, in `(ℝ ∙ v)ᗮ` and in `(ℝ ∙ w)ᗮ`,\nto the identity. If the segment from `w` to `v` avoids the origin, we move `w` to `v` along\nthat segment, and use that a reflection squares to the identity. Otherwise `w` is a multiple\nof `v`, the two reflections agree, and their product is already the identity.\n\n## ii. Key results\n\n- `Matrix.reflectionMatrix` is the matrix of the reflection in the hyperplane `(ℝ ∙ v)ᗮ`.\n- `Matrix.exists_list_prod_reflectionMatrix_of_mem_orthogonalGroup` writes every orthogonal\n  matrix as a product of reflection matrices of non-zero vectors.\n- `Matrix.isPathConnected_specialOrthogonalGroup` states that the special orthogonal group is\n  path connected as a subset of the matrices.\n- `Matrix.instPathConnectedSpaceSpecialOrthogonalGroup` is the corresponding instance.\n\n## iii. Table of contents\n\n- A. Reflections in hyperplanes as continuous linear maps\n- B. Matrices of reflections\n  - B.1. Basic properties\n  - B.2. Determinant, orthogonality and continuity\n  - B.3. Orthogonal matrices as products of reflection matrices\n- C. Joining products of reflection matrices to the identity\n  - C.1. Products of two reflection matrices\n  - C.2. Products of lists of reflection matrices\n- D. The special orthogonal group is path connected\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Robert Sneiderman",
+   "sections": [
+    {
+     "line": 60,
+     "text": "## A. Reflections in hyperplanes as continuous linear maps"
+    },
+    {
+     "line": 102,
+     "text": "## B. Matrices of reflections"
+    },
+    {
+     "line": 114,
+     "text": "### B.1. Basic properties"
+    },
+    {
+     "line": 148,
+     "text": "### B.2. Determinant, orthogonality and continuity"
+    },
+    {
+     "line": 197,
+     "text": "### B.3. Orthogonal matrices as products of reflection matrices"
+    },
+    {
+     "line": 239,
+     "text": "## C. Joining products of reflection matrices to the identity"
+    },
+    {
+     "line": 245,
+     "text": "### C.1. Products of two reflection matrices"
+    },
+    {
+     "line": 285,
+     "text": "### C.2. Products of lists of reflection matrices"
+    },
+    {
+     "line": 314,
+     "text": "## D. The special orthogonal group is path connected"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Submodule.reflection_orthogonal_span_singleton_eq",
+     "kind": "lemma",
+     "line": 72,
+     "doc": "The reflection in the hyperplane `(ℝ ∙ v)ᗮ` sends `x` to `x - (2 / ‖v‖ ^ 2) • ⟪v, x⟫ • v`,\nas an equality of continuous linear maps.",
+     "statement": "lemma reflection_orthogonal_span_singleton_eq (v : F) :\n    ((ℝ ∙ v)ᗮ.reflection : F →L[ℝ] F) =\n    ContinuousLinearMap.id ℝ F - (2 / ‖v‖ ^ 2) • (innerSL ℝ v).smulRight v",
+     "sorry": false
+    },
+    {
+     "name": "Submodule.continuousOn_reflection_orthogonal_span_singleton",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "The reflection in the hyperplane `(ℝ ∙ v)ᗮ`, as a continuous linear map, depends\ncontinuously on `v` away from the origin.",
+     "statement": "lemma continuousOn_reflection_orthogonal_span_singleton :\n    ContinuousOn (fun v : F => ((ℝ ∙ v)ᗮ.reflection : F →L[ℝ] F)) {0}ᶜ",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.reflectionMatrix",
+     "kind": "def",
+     "line": 110,
+     "doc": "The matrix of the reflection in the hyperplane `(ℝ ∙ v)ᗮ` of `EuclideanSpace ℝ n`. It is the\nidentity when `v = 0`, and the Householder matrix `1 - 2 v vᵀ / ‖v‖ ^ 2` otherwise.",
+     "statement": "noncomputable def reflectionMatrix (v : EuclideanSpace ℝ n) : Matrix n n ℝ",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.toEuclideanCLM_reflectionMatrix",
+     "kind": "lemma",
+     "line": 121,
+     "doc": "",
+     "statement": "lemma toEuclideanCLM_reflectionMatrix (v : EuclideanSpace ℝ n) :\n    toEuclideanCLM (n := n) (𝕜 := ℝ) (reflectionMatrix v) =\n    ((ℝ ∙ v)ᗮ.reflection : EuclideanSpace ℝ n →L[ℝ] EuclideanSpace ℝ n)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.reflectionMatrix_zero",
+     "kind": "lemma",
+     "line": 127,
+     "doc": "",
+     "statement": "lemma reflectionMatrix_zero : reflectionMatrix (0 : EuclideanSpace ℝ n) = 1",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.reflectionMatrix_smul",
+     "kind": "lemma",
+     "line": 134,
+     "doc": "The reflection matrix of `v` only depends on the line spanned by `v`.",
+     "statement": "lemma reflectionMatrix_smul {c : ℝ} (hc : c ≠ 0) (v : EuclideanSpace ℝ n) :\n    reflectionMatrix (c • v) = reflectionMatrix v",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.reflectionMatrix_mul_self",
+     "kind": "lemma",
+     "line": 140,
+     "doc": "A reflection matrix squares to the identity.",
+     "statement": "lemma reflectionMatrix_mul_self (v : EuclideanSpace ℝ n) :\n    reflectionMatrix v * reflectionMatrix v = 1",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.reflectionMatrix_mem_orthogonalGroup",
+     "kind": "lemma",
+     "line": 154,
+     "doc": "",
+     "statement": "lemma reflectionMatrix_mem_orthogonalGroup (v : EuclideanSpace ℝ n) :\n    reflectionMatrix v ∈ orthogonalGroup n ℝ",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.det_toEuclideanCLM",
+     "kind": "lemma",
+     "line": 161,
+     "doc": "The determinant of a matrix is the determinant of the associated linear map on Euclidean\nspace.",
+     "statement": "lemma det_toEuclideanCLM (A : Matrix n n ℝ) :\n    LinearMap.det (toEuclideanCLM (n := n) (𝕜 := ℝ) A).toLinearMap = A.det",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.det_reflectionMatrix",
+     "kind": "lemma",
+     "line": 167,
+     "doc": "The reflection matrix of a non-zero vector has determinant `-1`.",
+     "statement": "lemma det_reflectionMatrix {v : EuclideanSpace ℝ n} (hv : v ≠ 0) :\n    (reflectionMatrix v).det = -1",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.reflectionMatrix_mul_reflectionMatrix_mem_specialOrthogonalGroup",
+     "kind": "lemma",
+     "line": 175,
+     "doc": "A product of two reflection matrices of non-zero vectors is special orthogonal.",
+     "statement": "lemma reflectionMatrix_mul_reflectionMatrix_mem_specialOrthogonalGroup\n    {v w : EuclideanSpace ℝ n} (hv : v ≠ 0) (hw : w ≠ 0) :\n    reflectionMatrix v * reflectionMatrix w ∈ specialOrthogonalGroup n ℝ",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.continuousOn_reflectionMatrix",
+     "kind": "lemma",
+     "line": 183,
+     "doc": "The reflection matrix of `v` depends continuously on `v` away from the origin.",
+     "statement": "lemma continuousOn_reflectionMatrix :\n    ContinuousOn (reflectionMatrix (n := n)) {0}ᶜ",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.det_list_prod_reflectionMatrix",
+     "kind": "lemma",
+     "line": 189,
+     "doc": "",
+     "statement": "lemma det_list_prod_reflectionMatrix (l : List (EuclideanSpace ℝ n)) (hl : ∀ v ∈ l, v ≠ 0) :\n    (l.map reflectionMatrix).prod.det = (-1) ^ l.length",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.exists_list_ne_zero_prod_reflectionMatrix_eq",
+     "kind": "lemma",
+     "line": 204,
+     "doc": "The zero vectors can be removed from a product of reflection matrices.",
+     "statement": "lemma exists_list_ne_zero_prod_reflectionMatrix_eq (l : List (EuclideanSpace ℝ n)) :\n    ∃ l' : List (EuclideanSpace ℝ n), (∀ v ∈ l', v ≠ 0) ∧\n      (l'.map reflectionMatrix).prod = (l.map reflectionMatrix).prod",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.exists_list_prod_reflectionMatrix_of_mem_orthogonalGroup",
+     "kind": "lemma",
+     "line": 220,
+     "doc": "Every orthogonal matrix is a product of matrices of reflections in the hyperplanes\northogonal to non-zero vectors.",
+     "statement": "lemma exists_list_prod_reflectionMatrix_of_mem_orthogonalGroup {A : Matrix n n ℝ}\n    (hA : A ∈ orthogonalGroup n ℝ) :\n    ∃ l : List (EuclideanSpace ℝ n), (∀ v ∈ l, v ≠ 0) ∧ A = (l.map reflectionMatrix).prod",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.reflectionMatrix_eq_of_zero_mem_segment",
+     "kind": "lemma",
+     "line": 253,
+     "doc": "If the origin lies on the segment between two non-zero vectors, then their reflection\nmatrices agree.",
+     "statement": "lemma reflectionMatrix_eq_of_zero_mem_segment {v w : EuclideanSpace ℝ n}\n    (hv : v ≠ 0) (hw : w ≠ 0) (h : (0 : EuclideanSpace ℝ n) ∈ segment ℝ w v) :\n    reflectionMatrix w = reflectionMatrix v",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.joinedIn_one_reflectionMatrix_mul_reflectionMatrix",
+     "kind": "lemma",
+     "line": 263,
+     "doc": "A product of two reflection matrices of non-zero vectors is joined to the identity within\nthe special orthogonal group.",
+     "statement": "lemma joinedIn_one_reflectionMatrix_mul_reflectionMatrix {v w : EuclideanSpace ℝ n}\n    (hv : v ≠ 0) (hw : w ≠ 0) :\n    JoinedIn (specialOrthogonalGroup n ℝ : Set (Matrix n n ℝ)) 1\n      (reflectionMatrix v * reflectionMatrix w)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.isPathConnected_specialOrthogonalGroup",
+     "kind": "lemma",
+     "line": 321,
+     "doc": "The real special orthogonal group is path connected, as a subset of the matrices.",
+     "statement": "lemma isPathConnected_specialOrthogonalGroup :\n    IsPathConnected (specialOrthogonalGroup n ℝ : Set (Matrix n n ℝ))",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.instPathConnectedSpaceSpecialOrthogonalGroup",
+     "kind": "instance",
+     "line": 331,
+     "doc": "The real special orthogonal group is a path connected space.",
+     "statement": "instance instPathConnectedSpaceSpecialOrthogonalGroup :\n    PathConnectedSpace (specialOrthogonalGroup n ℝ)",
+     "sorry": false
+    }
+   ],
+   "private": 1,
    "aliases": 0,
    "informal": 0
   },
@@ -8268,6 +8914,346 @@
    "informal": 0
   },
   {
+   "file": "Physlib/Mathematics/Groups/SpecialUnitary/Manifold.lean",
+   "module": "Physlib.Mathematics.Groups.SpecialUnitary.Manifold",
+   "title": "The special unitary group as a real analytic Lie group",
+   "doc": "An analytic atlas and group operations, with regularity criteria in matrix coordinates.\n\n## i. Overview\n\nSpacetime-dependent SU(n) gauge transformations can be differentiated through their matrix entries.\nThe analytic Lie group structure makes this matrix calculus compatible with differentiation on\nthe group: a transformation has the same regularity as its entries.\n\n## ii. Key results\n\n- `Matrix.specialUnitaryGroup.instIsManifold`: the real analytic manifold structure.\n- `Matrix.specialUnitaryGroup.instLieGroup`: analytic multiplication and inversion.\n- `Matrix.specialUnitaryGroup.chartAt_symm_apply`: inverse charts are translated exponentials.\n- `Matrix.specialUnitaryGroup.contMDiffWithinAt_iff_coe`: regularity through matrix inclusion.\n- `Matrix.specialUnitaryGroup.contMDiffWithinAt_iff_entries`: regularity through matrix entries.\n- `Matrix.specialUnitaryGroup.contMDiff_exp`: the analytic group-valued exponential.\n- `Matrix.specialUnitaryGroup.contMDiffOn_expOpenPartialHomeomorph_symm`: analytic local\n  inverse coordinates on the chart target.\n\n## iii. Table of contents\n\n- A. The model spaces\n- B. The analytic atlas\n- C. Regularity in matrix coordinates\n- D. The smooth group operations\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Nikolai Kashcheev",
+   "sections": [
+    {
+     "line": 62,
+     "text": "## A. The model spaces\n\nCoordinates are traceless skew-Hermitian generators `X`. In the Hermitian convention, `X = i H`\nwith `H` traceless and Hermitian. The ambient model contains all complex matrices, so regularity\ncan also be expressed through matrix entries."
+    },
+    {
+     "line": 104,
+     "text": "## B. The analytic atlas\n\nFor `U` in SU(n) near a group element `g`, the chart assigns the generator `X` in `U = g exp X`,\nwith `X` in the chosen neighborhood of zero. These coordinates cover the group, and their analytic\nchanges of coordinates let us differentiate across chart overlaps."
+    },
+    {
+     "line": 182,
+     "text": "## C. Regularity in matrix coordinates\n\nA family `g(x)` of special unitary matrices has a given regularity exactly when each complex entry\n`g(x)_{ij}` does. The criteria apply at points and on subsets, allowing calculations restricted to\na physical region without changing the source or the regularity order."
+    },
+    {
+     "line": 313,
+     "text": "## D. The smooth group operations\n\nProducts and inverses of smoothly varying gauge transformations must again vary smoothly.\nMatrix multiplication and conjugate transpose give these operations on SU(n); the matrix\nregularity criterion proves their real analyticity."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Matrix.specialUnitaryGroup.instSecondCountableTopologyModel",
+     "kind": "instance",
+     "line": 71,
+     "doc": "The coordinate subspace has a countable basis of open sets.",
+     "statement": "instance instSecondCountableTopologyModel (ι : Type*) [Fintype ι] :\n    SecondCountableTopology (modelSubmodule ι)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.instLocallyCompactSpaceModel",
+     "kind": "instance",
+     "line": 76,
+     "doc": "The finite-dimensional real coordinate subspace is locally compact.",
+     "statement": "instance instLocallyCompactSpaceModel (ι : Type*) [Fintype ι] :\n    LocallyCompactSpace (modelSubmodule ι)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.instSecondCountableTopology",
+     "kind": "instance",
+     "line": 81,
+     "doc": "The special unitary group has a countable basis in its usual matrix topology.",
+     "statement": "instance instSecondCountableTopology (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    SecondCountableTopology (SU[ι])",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.modelWithCorners",
+     "kind": "abbrev",
+     "line": 88,
+     "doc": "The real coordinate model of traceless skew-Hermitian generators.",
+     "statement": "abbrev modelWithCorners (ι : Type*) [Fintype ι] :\n    ModelWithCorners ℝ (modelSubmodule ι) (modelSubmodule ι)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.ambientModelWithCorners",
+     "kind": "abbrev",
+     "line": 93,
+     "doc": "The real ambient matrix model with its usual topology and the operator norm.",
+     "statement": "abbrev ambientModelWithCorners (ι : Type*) [Fintype ι] :\n    ModelWithCorners ℝ (Mat[ι]) (Mat[ι])",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.instChartedSpace",
+     "kind": "instance",
+     "line": 133,
+     "doc": "The special unitary atlas obtained by translating the exponential chart.",
+     "statement": "instance instChartedSpace (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    ChartedSpace (modelSubmodule ι) (SU[ι])",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.instLocallyCompactSpace",
+     "kind": "instance",
+     "line": 141,
+     "doc": "The special unitary group is locally compact in its usual matrix topology.",
+     "statement": "instance instLocallyCompactSpace (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    LocallyCompactSpace (SU[ι])",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.chartAt_symm_apply",
+     "kind": "lemma",
+     "line": 146,
+     "doc": "Inverse chart coordinates are matrix exponentials followed by left translation.",
+     "statement": "lemma chartAt_symm_apply (g : SU[ι]) (A : modelSubmodule ι) :\n    (chartAt (modelSubmodule ι) g).symm A = g * expOpenPartialHomeomorph ι A",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.chartAt_apply",
+     "kind": "lemma",
+     "line": 151,
+     "doc": "Chart coordinates are the chosen local logarithmic coordinates after left translation.",
+     "statement": "lemma chartAt_apply (g U : SU[ι]) :\n    chartAt (modelSubmodule ι) g U = matrixLogCoordinates ι (g⁻¹ * U).val",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.instIsManifold",
+     "kind": "instance",
+     "line": 172,
+     "doc": "The translated exponential charts form a real analytic atlas.",
+     "statement": "instance instIsManifold (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    IsManifold (modelWithCorners ι) ω (SU[ι])",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiff_coe",
+     "kind": "lemma",
+     "line": 223,
+     "doc": "The inclusion of the special unitary group into complex matrices is `C^r`.",
+     "statement": "lemma contMDiff_coe (ι : Type*) [Fintype ι] [DecidableEq ι] {r : ℕ∞ω} :\n    ContMDiff (modelWithCorners ι) (ambientModelWithCorners ι) r (Subtype.val : SU[ι] → Mat[ι])",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiffWithinAt_iff_coe",
+     "kind": "lemma",
+     "line": 229,
+     "doc": "Within a set at a point, a special unitary family has the same regularity as its\nmatrix-valued map.",
+     "statement": "lemma contMDiffWithinAt_iff_coe {f : M → SU[ι]} {s : Set M} {x : M} :\n    ContMDiffWithinAt I (modelWithCorners ι) r f s x ↔\n      ContMDiffWithinAt I (ambientModelWithCorners ι) r (fun y => (f y).val) s x",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiffAt_iff_coe",
+     "kind": "lemma",
+     "line": 236,
+     "doc": "Regularity at a point is equivalent to regularity of the underlying matrix-valued map.",
+     "statement": "lemma contMDiffAt_iff_coe {f : M → SU[ι]} {x : M} :\n    ContMDiffAt I (modelWithCorners ι) r f x ↔\n      ContMDiffAt I (ambientModelWithCorners ι) r (fun y => (f y).val) x",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiffOn_iff_coe",
+     "kind": "lemma",
+     "line": 242,
+     "doc": "A map into the special unitary group is `C^r` on a set exactly when its matrix inclusion is.",
+     "statement": "lemma contMDiffOn_iff_coe {f : M → SU[ι]} {s : Set M} :\n    ContMDiffOn I (modelWithCorners ι) r f s ↔\n      ContMDiffOn I (ambientModelWithCorners ι) r (fun y => (f y).val) s",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiff_iff_coe",
+     "kind": "lemma",
+     "line": 249,
+     "doc": "A map into the special unitary group is `C^r` exactly when its matrix inclusion is.",
+     "statement": "lemma contMDiff_iff_coe {f : M → SU[ι]} :\n    ContMDiff I (modelWithCorners ι) r f ↔\n      ContMDiff I (ambientModelWithCorners ι) r (fun y => (f y).val)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiff_exp",
+     "kind": "lemma",
+     "line": 255,
+     "doc": "The global matrix exponential into the special unitary group is real analytic.",
+     "statement": "lemma contMDiff_exp :\n    ContMDiff (modelWithCorners ι) (modelWithCorners ι) ω (exp (ι := ι))",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiffOn_expOpenPartialHomeomorph_symm",
+     "kind": "lemma",
+     "line": 262,
+     "doc": "The local generator coordinates are real analytic on the exponential chart target.",
+     "statement": "lemma contMDiffOn_expOpenPartialHomeomorph_symm :\n    ContMDiffOn (modelWithCorners ι) (modelWithCorners ι) ω\n      (expOpenPartialHomeomorph ι).symm (expOpenPartialHomeomorph ι).target",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiffWithinAt_iff_entries",
+     "kind": "lemma",
+     "line": 276,
+     "doc": "Regularity within a set is equivalent to regularity of each complex matrix entry.",
+     "statement": "lemma contMDiffWithinAt_iff_entries {f : M → SU[ι]} {s : Set M} {x : M} :\n    ContMDiffWithinAt I (modelWithCorners ι) r f s x ↔\n      ∀ i j, ContMDiffWithinAt I 𝓘(ℝ, ℂ) r (fun y => (f y).val i j) s x",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiffAt_iff_entries",
+     "kind": "lemma",
+     "line": 292,
+     "doc": "Regularity at a point is equivalent to regularity of each complex matrix entry.",
+     "statement": "lemma contMDiffAt_iff_entries {f : M → SU[ι]} {x : M} :\n    ContMDiffAt I (modelWithCorners ι) r f x ↔\n      ∀ i j, ContMDiffAt I 𝓘(ℝ, ℂ) r (fun y => (f y).val i j) x",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiffOn_iff_entries",
+     "kind": "lemma",
+     "line": 298,
+     "doc": "Regularity on a set is equivalent to regularity of each complex matrix entry.",
+     "statement": "lemma contMDiffOn_iff_entries {f : M → SU[ι]} {s : Set M} :\n    ContMDiffOn I (modelWithCorners ι) r f s ↔\n      ∀ i j, ContMDiffOn I 𝓘(ℝ, ℂ) r (fun x => (f x).val i j) s",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contMDiff_iff_entries",
+     "kind": "lemma",
+     "line": 305,
+     "doc": "Global regularity is equivalent to regularity of each complex matrix entry.",
+     "statement": "lemma contMDiff_iff_entries {f : M → SU[ι]} :\n    ContMDiff I (modelWithCorners ι) r f ↔\n      ∀ i j, ContMDiff I 𝓘(ℝ, ℂ) r (fun x => (f x).val i j)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.instLieGroup",
+     "kind": "instance",
+     "line": 322,
+     "doc": "Matrix multiplication and inversion are real analytic on the special unitary group.",
+     "statement": "instance instLieGroup (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    LieGroup (modelWithCorners ι) ω (SU[ι])",
+     "sorry": false
+    }
+   ],
+   "private": 9,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/Groups/Unitary/Manifold.lean",
+   "module": "Physlib.Mathematics.Groups.Unitary.Manifold",
+   "title": "Geometry of the complex unitary group",
+   "doc": "The real analytic Lie group structure on unitary complex scalars.\n\n## i. Overview\n\nThe unitary complex scalars describe phases in `U(1)`. They are identified\nwith the unit circle without changing their complex coordinate or their group\noperations. Transporting the circle atlas lets one check the regularity of a\nphase through its usual complex value.\n\n## ii. Key results\n\n* `Unitary.complexToCircle`: the canonical homeomorphism with the circle.\n* `Unitary.instLieGroupComplex`: the real analytic Lie group structure.\n* `Unitary.contMDiffOn_iff_coe_complex`: the complex coordinate detects regularity.\n\n## iii. Table of contents\n\n- A. The circle atlas\n- B. The Lie group and its complex coordinate\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Nikolai Kashcheev",
+   "sections": [
+    {
+     "line": 50,
+     "text": "## A. The circle atlas"
+    },
+    {
+     "line": 134,
+     "text": "## B. The Lie group and its complex coordinate"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Unitary.mem_unitary_iff_mem_sphere",
+     "kind": "lemma",
+     "line": 55,
+     "doc": "A complex scalar is unitary exactly when it lies on the unit circle.",
+     "statement": "lemma mem_unitary_iff_mem_sphere (z : ℂ) :\n    z ∈ unitary ℂ ↔ z ∈ Metric.sphere (0 : ℂ) 1",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.complexToCircle",
+     "kind": "def",
+     "line": 65,
+     "doc": "The unitary complex scalars and the unit circle have the same complex coordinates.",
+     "statement": "def complexToCircle : unitary ℂ ≃ₜ Circle",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.coe_complexToCircle",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "The circle identification leaves the complex coordinate unchanged.",
+     "statement": "lemma coe_complexToCircle (u : unitary ℂ) :\n    (complexToCircle u : ℂ) = (u : ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.complexToCircle_mul",
+     "kind": "lemma",
+     "line": 75,
+     "doc": "The identification of unitary complex scalars with the circle preserves multiplication.",
+     "statement": "lemma complexToCircle_mul (u v : unitary ℂ) :\n    complexToCircle (u * v) = complexToCircle u * complexToCircle v",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.complexToCircle_inv",
+     "kind": "lemma",
+     "line": 79,
+     "doc": "The identification of unitary complex scalars with the circle preserves inversion.",
+     "statement": "lemma complexToCircle_inv (u : unitary ℂ) :\n    complexToCircle u⁻¹ = (complexToCircle u)⁻¹",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.instLocallyCompactSpaceComplex",
+     "kind": "instance",
+     "line": 85,
+     "doc": "Unitary complex scalars are locally compact in their usual topology.",
+     "statement": "instance instLocallyCompactSpaceComplex : LocallyCompactSpace (unitary ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.instChartedSpaceComplex",
+     "kind": "instance",
+     "line": 95,
+     "doc": "The circle atlas on unitary complex scalars.",
+     "statement": "instance instChartedSpaceComplex : ChartedSpace R1 (unitary ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.instIsManifoldComplex",
+     "kind": "instance",
+     "line": 102,
+     "doc": "Unitary complex scalars form a real analytic manifold.",
+     "statement": "instance instIsManifoldComplex : IsManifold (𝓡 1) ω (unitary ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.contMDiff_complexToCircle",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "The identification with the circle is real analytic.",
+     "statement": "lemma contMDiff_complexToCircle : ContMDiff (𝓡 1) (𝓡 1) ω complexToCircle",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.contMDiff_complexToCircle_symm",
+     "kind": "lemma",
+     "line": 124,
+     "doc": "The inverse identification with the circle is real analytic.",
+     "statement": "lemma contMDiff_complexToCircle_symm : ContMDiff (𝓡 1) (𝓡 1) ω complexToCircle.symm",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.instLieGroupComplex",
+     "kind": "instance",
+     "line": 139,
+     "doc": "Multiplication and inversion of unitary complex scalars are real analytic.",
+     "statement": "instance instLieGroupComplex : LieGroup (𝓡 1) ω (unitary ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.contMDiff_coe_complex",
+     "kind": "lemma",
+     "line": 154,
+     "doc": "The inclusion of unitary complex scalars into the complex plane is `C^r`.",
+     "statement": "lemma contMDiff_coe_complex {r : ℕ∞ω} :\n    ContMDiff (𝓡 1) 𝓘(ℝ, ℂ) r ((↑) : unitary ℂ → ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.contMDiffOn_iff_coe_complex",
+     "kind": "lemma",
+     "line": 166,
+     "doc": "A unitary scalar valued map is `C^r` on a set exactly when its complex coordinate is.",
+     "statement": "lemma contMDiffOn_iff_coe_complex {f : M → unitary ℂ} {s : Set M} :\n    ContMDiffOn I (𝓡 1) r f s ↔ ContMDiffOn I 𝓘(ℝ, ℂ) r (fun x => (f x : ℂ)) s",
+     "sorry": false
+    },
+    {
+     "name": "Unitary.contMDiff_iff_coe_complex",
+     "kind": "lemma",
+     "line": 178,
+     "doc": "A unitary scalar valued map is `C^r` exactly when its complex coordinate is.",
+     "statement": "lemma contMDiff_iff_coe_complex {f : M → unitary ℂ} :\n    ContMDiff I (𝓡 1) r f ↔ ContMDiff I 𝓘(ℝ, ℂ) r (fun x => (f x : ℂ))",
+     "sorry": false
+    }
+   ],
+   "private": 2,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/Mathematics/InnerProductSpace/Adjoint.lean",
    "module": "Physlib.Mathematics.InnerProductSpace.Adjoint",
    "title": "Adjoint of a linear map",
@@ -9676,6 +10662,23 @@
    "informal": 0
   },
   {
+   "file": "Physlib/Mathematics/PositiveReal.lean",
+   "module": "Physlib.Mathematics.PositiveReal",
+   "title": "Positive real numbers",
+   "doc": "The notation `ℝ+` for the type of positive real numbers.\n\n## i. Overview\n\nMany physical quantities are strictly positive real numbers. Examples are the mass of a\nparticle, an absolute temperature above absolute zero, an inverse temperature, and the factor\nby which a reference frame rescales vectors. Giving such a quantity the type `ℝ+` records its\npositivity in its type, instead of in a separate hypothesis.\n\nThe notation `ℝ+` stands for the subtype `{x : ℝ // 0 < x}`. Mathlib already makes this type\nclosed under multiplication, division and inverses. This module imports that structure, so\nthat it is available wherever `ℝ+` is used.\n\nThe notation lives here, rather than next to a particular physical system, so that any area\nof Physlib can use it.\n\n## ii. Key results\n\n- `ℝ+` : the type of positive real numbers.\n\n## iii. Table of contents\n\n- A. The positive real numbers\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Trong-Nghia Be",
+   "sections": [
+    {
+     "line": 46,
+     "text": "## A. The positive real numbers"
+    }
+   ],
+   "declarations": [],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/Mathematics/Projection/Compress.lean",
    "module": "Physlib.Mathematics.Projection.Compress",
    "title": "Compression by a projection",
@@ -10567,127 +11570,95 @@
    "file": "Physlib/Mathematics/Tensors/Species.lean",
    "module": "Physlib.Mathematics.Tensors.Species",
    "title": "Tensor species",
-   "doc": "A species is a kind of tensor, such as the real Lorentz tensors or the complex Lorentz tensors with\nWeyl spinor indices. It assigns a vector space to each index, says how the group acts on it, and\nsays how an upper index contracts with a lower one.\n\n## i. Overview\n\nEach index of a tensor has a color (`Color.lean`). A species assigns to each color a vector space\nwith an action of the group `G`. For real Lorentz tensors in `1 + d` dimensions, `G` is the Lorentz\ngroup, the vector space of an upper index `v^μ` is `Lorentz.Vector d` and that of a lower index\n`α_μ` is `Lorentz.CoVector d`, and the two contract by `u^μ α_μ` (`Lorentz.Vector.contract`). A\ntensor `T^μ_ν` of this species is an element of `Lorentz.Vector d ⊗ Lorentz.CoVector d`.\n\nThe vector spaces of a species are a family `V : Color K → Type`, and a species `S` stores\n- `S.rep c`, the action of `G` on `V c`, for each color `c`;\n- `S.pairing κ`, an invariant pairing `u ⊗ α ↦ u^μ α_μ` of `V ⟨κ, up⟩` with `V ⟨κ, down⟩`, for each\n  kind `κ`;\n- `S.isPerfPair κ`, the fact that this pairing is perfect.\n\nFrom the pairings the file derives\n- `S.contr c : V c ⊗ V c.dual → k`, the contraction of every color with its dual, which is the\n  pairing at `up` and the pairing with its factors swapped at `down`. A tensor contracts an index\n  of any color with an index of the dual color (A.1).\n- `S.toDual c : V c ≃ Module.Dual k (V c.dual)`, which reads a vector `u` as the linear form\n  `α ↦ u^μ α_μ`, so that Mathlib's linear algebra of dual spaces applies (B).\n\n`S.cast` moves a vector between the vector spaces of two colors that are equal by a proof (C).\n\n## ii. Key results\n\n- `Species` : the representations of the colors and the pairing of each kind of a species.\n- `Species.contr` : the contraction `u^μ α_μ`, a perfect pairing, with\n  `Species.contr_invariant` : it is invariant, and `Species.contr_tmul_symm` : it is symmetric.\n- `Species.isReflexive`, `Species.finite` : the vector space of each color is reflexive and\n  finite-dimensional, by the perfect contraction.\n- `Species.toDual` : a vector as a linear form on the dual color, Mathlib's `Module.Dual`.\n- `Species.cast` : the cast of a vector along an equality of colors.\n\n## iii. Table of contents\n\n- A. Species\n  - A.1. The contraction of a color with its dual\n- B. The dual space\n- C. Casts\n\n## iv. References\n\nThere are no known references for the material in this module.",
+   "doc": "A species is a kind of tensor, such as the real Lorentz tensors or the complex Lorentz tensors with\nWeyl spinor indices. It assigns a vector space to each index, says how the group acts on it, and\nsays how an upper index contracts with a lower one.\n\n## i. Overview\n\nEach index of a tensor has a color (`Color.lean`). A species assigns to each color a vector space\nwith an action of the group `G`, and a contraction of upper with lower indices. It takes existing\nvector spaces, actions and contractions as they are, so their lemmas apply to its tensors.\n\nFor real Lorentz tensors in `1 + d` dimensions, `G` is the Lorentz group. An upper index `v^μ` lives\nin `Lorentz.Vector d`, with the action `Lorentz.Vector.rep`, and a lower index `α_μ` in\n`Lorentz.CoVector d`, with `Lorentz.CoVector.rep`. They contract by `u^μ α_μ`, which is\n`Lorentz.Vector.contract`. A tensor `T^μ_ν` of this species is an element of\n`Lorentz.Vector d ⊗ Lorentz.CoVector d`.\n\nThe vector spaces of a species are a family `V : Color K → Type`, and a species `S` stores\n- `S.rep c`, the action of `G` on `V c`, for each color `c`;\n- `S.pairing κ`, an invariant pairing `u ⊗ α ↦ u^μ α_μ` of `V ⟨κ, up⟩` with `V ⟨κ, down⟩`, for each\n  kind `κ`;\n- `S.isPerfPair κ`, the fact that this pairing is perfect.\n\nFrom the pairings the file derives\n- `S.contr c : V c →ₗ[k] V c.dual →ₗ[k] k`, the contraction of every color with its dual,\n  `S.contr c u α = u^μ α_μ`. It is the pairing with its two arguments separated, a bilinear map.\n  At `down` the two arguments are swapped (B).\n- `S.toDual c : V c ≃ Module.Dual k (V c.dual)`, which reads a vector `u` as the linear form\n  `α ↦ u^μ α_μ`, so that Mathlib's linear algebra of dual spaces applies (C).\n\n`S.cast` moves a vector between the vector spaces of two colors that are equal by a proof (D).\n\n## ii. Key results\n\n- `Species` : the representations of the colors and the pairing of each kind of a species.\n- `Species.contr` : the contraction `u^μ α_μ` of every color with its dual, a bilinear map.\n- `Species.contr_isPerfPair` : the contraction is a perfect pairing.\n- `Species.contr_invariant` : the contraction is invariant under the action of `G`.\n- `Species.contr_symm` : the contraction is symmetric, `u^μ α_μ = α_μ u^μ`.\n- `Species.isReflexive`, `Species.finite` : the vector space of each color is reflexive and\n  finite-dimensional, by the perfect contraction.\n- `Species.toDual` : a vector as a linear form on the dual color, Mathlib's `Module.Dual`.\n- `Species.cast` : the cast of a vector along an equality of colors.\n\n## iii. Table of contents\n\n- A. Species\n- B. The contraction of a color with its dual\n- C. The dual space\n- D. Casts\n\n## iv. References\n\nThere are no known references for the material in this module.",
    "copyright": "2026 Andrea Pari",
    "sections": [
     {
-     "line": 72,
-     "text": "## A. Species\n\nThe vector spaces are a parameter `V` of the structure, as the factors are for Mathlib's\n`PiTensorProduct`, so lemmas on `Lorentz.Vector d` apply unchanged to the vectors of the real\nLorentz tensors.\n\nA species stores only the independent data, the pairing of each kind. The contraction at every\ncolor, its symmetry and its perfectness at `down` are derived (A.1).\n\nA vector and a covector have different types only when `V` gives their colors different types,\nas `Lorentz.Vector d` and `Lorentz.CoVector d` are. Then a vector is rejected where a covector is\nexpected, and `T^{μν}` where `T^μ_ν` is expected.\n\nImplementation note. A concrete species, such as the real Lorentz tensors, is an `abbrev`, so that\nits operations are those of its vector spaces: its action at `.up` is `Lorentz.Vector.rep`. `simp`\nsees through the `abbrev`, so a general `simp` lemma marks the types it matches `no_index`, as\n`toDual_apply` does. Without it, `simp` skips the lemma at a concrete species with no error. The\nlemmas of a concrete species, such as its contraction, are fully applied, `no_index` and\n`simp low`: the general lemmas apply first, and the lemmas of the concrete species give the result\nin the names of its vector spaces. Through the unification hints of `Color.lean`, a lemma about\n`c` and `c.dual` applies at either color. A lemma whose conclusion does not mention `S`, such as\n`finite`, takes `S` explicitly."
+     "line": 78,
+     "text": "## A. Species\n\nThe vector spaces are a parameter `V`, and `pairing` has the type of the existing contractions.\nAs `Lorentz.Vector d` and `Lorentz.CoVector d` differ, a covector is rejected where a vector is\nexpected."
     },
     {
-     "line": 121,
-     "text": "### A.1. The contraction of a color with its dual\n\n`S.contr ⟨κ, up⟩ (u ⊗ₜ α) = S.pairing κ (u ⊗ₜ α)` and\n`S.contr ⟨κ, down⟩ (α ⊗ₜ u) = S.pairing κ (u ⊗ₜ α)`. So the contraction is symmetric by definition,\nand perfect at `down` as the flip of the pairing."
+     "line": 109,
+     "text": "## B. The contraction of a color with its dual\n\nThe contraction is built from the pairing. Its symmetry, invariance and perfectness follow from it.\nAt the real Lorentz species, `S.contr .up u α` is `u^μ α_μ`, which is\n`Lorentz.Vector.contract (u ⊗ₜ α)`, and `S.contr .down α u` is the same number, `α_μ u^μ`."
     },
     {
-     "line": 157,
-     "text": "## B. The dual space\n\n`S.toDual c : V c ≃ Module.Dual k (V c.dual)` reads a vector `u` as the linear form `α ↦ u^μ α_μ`\non the dual color. It is an equivalence because the contraction is perfect, and it commutes with\nthe action of `G`. A Lorentz vector, for example, is the same as a linear form on covectors. So\n`u^μ α_μ` can be written `S.contr c (u ⊗ₜ α)` or `S.toDual c u α`. Lemmas use the first, which is\nwhat contracting two indices of a tensor produces (`toDual_apply`). The perfect contraction also\nmakes each vector space reflexive and finite-dimensional."
+     "line": 168,
+     "text": "## C. The dual space\n\n`S.toDual c` is `S.contr c` as an equivalence. It reads a vector as a linear form on the dual\ncolor. A Lorentz vector, for example, gives a linear form on covectors. `simp` rewrites\n`S.toDual c u α` to `S.contr c u α` (`toDual_apply`)."
     },
     {
-     "line": 219,
-     "text": "## C. Casts\n\n`S.cast p` moves a vector from `V a` to `V a'` along a proof `p : a = a'`, for colors equal only\nby a hypothesis, such as `c i = .up` for an index `i` of a tensor. Colors equal by computation, such\nas `c.dual.dual` and `c`, need no cast."
+     "line": 204,
+     "text": "## D. Casts\n\n`S.cast p` moves a vector from `V a` to `V a'` along a proof `p : a = a'`, for colors equal only\nby a hypothesis, such as `c i = .up` for an index `i` of a tensor. Colors equal by computation, such\nas `c.dual.dual` and `c`, need no cast."
     }
    ],
    "declarations": [
     {
      "name": "Tensor.Species",
      "kind": "structure",
-     "line": 102,
-     "doc": "A tensor species on the vector spaces `V c` of the colors `c` gives a representation `rep c`\nof `G` on each, and for each kind `κ` the pairing `pairing κ` of `V ⟨κ, up⟩` with `V ⟨κ, down⟩`, an\ninvariant perfect pairing.",
-     "statement": "structure Species (k : Type) [RCLike k] (G : Type) [Group G] (K : Type) (V : Color K → Type)\n    [∀ c, AddCommGroup (V c)] [∀ c, Module k (V c)] where\n  /-- The representation at an index of the color `c`. -/\n  rep : (c : Color K) → Representation k G (V c)\n  /-- The pairing `u ⊗ α ↦ u^μ α_μ` of the upper and lower spaces of the kind `κ`, invariant. -/\n  pairing (κ : K) :\n    ((rep ⟨κ, .up⟩).tprod (rep ⟨κ, .down⟩)).IntertwiningMap (Representation.trivial k G k)\n  /-- The pairing is perfect. -/\n  [isPerfPair : ∀ κ, (TensorProduct.curry (pairing κ).toLinearMap).IsPerfPair]",
+     "line": 90,
+     "doc": "A tensor species gives a representation of `G` on `V c` for each color `c`, and an invariant\nperfect pairing of the upper and lower spaces of each kind.",
+     "statement": "structure Species (k : Type) [RCLike k] (G : Type) [Group G] (K : Type) (V : Color K → Type)\n    [∀ c, AddCommGroup (V c)] [∀ c, Module k (V c)] where\n  /-- The representation at an index of the color `c`. -/\n  rep : (c : Color K) → Representation k G (V c)\n  /-- The invariant pairing `u ⊗ α ↦ u^μ α_μ` of the upper and lower spaces of the kind `κ`. -/\n  pairing (κ : K) :\n    ((rep ⟨κ, .up⟩).tprod (rep ⟨κ, .down⟩)).IntertwiningMap (Representation.trivial k G k)\n  /-- The pairing is perfect. -/\n  [isPerfPair : ∀ κ, (TensorProduct.curry (pairing κ).toLinearMap).IsPerfPair]",
      "sorry": false
     },
     {
      "name": "Tensor.Species.contr",
      "kind": "def",
-     "line": 133,
-     "doc": "The contraction `u ⊗ α ↦ u^μ α_μ` of `V c` with `V c.dual`: the pairing at `⟨κ, up⟩`, and the\npairing after `α ⊗ u ↦ u ⊗ α` at `⟨κ, down⟩`.",
-     "statement": "noncomputable def contr :\n    (c : Color K) → ((S.rep c).tprod (S.rep c.dual)).IntertwiningMap (Representation.trivial k G k)",
+     "line": 121,
+     "doc": "The contraction `u^μ α_μ` of `u : V c` with `α : V c.dual`, a bilinear map. It is the pairing\nat `⟨κ, up⟩`, and the pairing with its arguments swapped at `⟨κ, down⟩`.",
+     "statement": "noncomputable def contr : (c : Color K) → V c →ₗ[k] V c.dual →ₗ[k] k",
      "sorry": false
     },
     {
      "name": "Tensor.Species.contr_up",
      "kind": "lemma",
-     "line": 140,
-     "doc": "The contraction at an upper color is the pairing. It is not a `simp` lemma, so that the `simp`\nlemmas on `S.contr` apply at written-out colors.",
-     "statement": "lemma contr_up (κ : K) : S.contr ⟨κ, .up⟩ = S.pairing κ",
+     "line": 126,
+     "doc": "The contraction at an upper color is the pairing.",
+     "statement": "lemma contr_up (κ : K) (u : V ⟨κ, .up⟩) (α : V ⟨κ, .down⟩) :\n    S.contr ⟨κ, .up⟩ u α = S.pairing κ (u ⊗ₜ α)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.contr_down_tmul",
+     "name": "Tensor.Species.contr_down",
      "kind": "lemma",
-     "line": 143,
-     "doc": "The contraction at a lower color is the pairing with its factors swapped.",
-     "statement": "lemma contr_down_tmul (κ : K) (α : V ⟨κ, .down⟩) (u : V ⟨κ, .up⟩) :\n    S.contr ⟨κ, .down⟩ (α ⊗ₜ u) = S.pairing κ (u ⊗ₜ α)",
+     "line": 130,
+     "doc": "The contraction at a lower color is the pairing with its arguments swapped.",
+     "statement": "lemma contr_down (κ : K) (α : V ⟨κ, .down⟩) (u : V ⟨κ, .up⟩) :\n    S.contr ⟨κ, .down⟩ α u = S.pairing κ (u ⊗ₜ α)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.contr_tmul_symm",
+     "name": "Tensor.Species.contr_symm",
      "kind": "lemma",
-     "line": 147,
+     "line": 134,
      "doc": "The contraction is symmetric, `u^μ α_μ = α_μ u^μ`.",
-     "statement": "lemma contr_tmul_symm : ∀ (c : Color K) (u : V c) (α : V c.dual),\n    S.contr c (u ⊗ₜ α) = S.contr c.dual (α ⊗ₜ u)",
+     "statement": "lemma contr_symm : ∀ (c : Color K) (u : V c) (α : V c.dual),\n    S.contr c u α = S.contr c.dual α u",
      "sorry": false
     },
     {
      "name": "Tensor.Species.contr_isPerfPair",
      "kind": "instance",
-     "line": 153,
+     "line": 140,
      "doc": "The contraction of every color is a perfect pairing.",
-     "statement": "instance contr_isPerfPair : ∀ c, (curry (S.contr c).toLinearMap).IsPerfPair",
-     "sorry": false
-    },
-    {
-     "name": "Tensor.Species.toDual",
-     "kind": "def",
-     "line": 171,
-     "doc": "A vector of the color `c` as a linear form on `c.dual`, `u ↦ (α ↦ u^μ α_μ)`.",
-     "statement": "noncomputable def toDual (c : Color K) : (S.rep c).Equiv (S.rep c.dual).dual",
-     "sorry": false
-    },
-    {
-     "name": "Tensor.Species.toDual_apply",
-     "kind": "lemma",
-     "line": 176,
-     "doc": "`S.toDual c u α` is the contraction `u^μ α_μ`.",
-     "statement": "lemma toDual_apply (c : Color K) (u : V c) (α : V c.dual) :\n    @DFunLike.coe _ _ _ _ (@DFunLike.coe (no_index _) _ _ _ (S.toDual c) u) α =\n      S.contr c (u ⊗ₜ α)",
-     "sorry": false
-    },
-    {
-     "name": "Tensor.Species.contr_toDual_symm_tmul",
-     "kind": "lemma",
-     "line": 183,
-     "doc": "Contracting the vector of a linear form `f` on `c.dual` with `α` gives `f α`.",
-     "statement": "lemma contr_toDual_symm_tmul (c : Color K) (f : Module.Dual k (V c.dual)) (α : V c.dual) :\n    @DFunLike.coe (no_index _) (no_index _) _ _ (S.contr c)\n      (no_index ((S.toDual c).symm f ⊗ₜ α)) = f α",
-     "sorry": false
-    },
-    {
-     "name": "Tensor.Species.contr_tmul_toDual_symm",
-     "kind": "lemma",
-     "line": 191,
-     "doc": "Contracting `u` with the vector of a linear form `f` on `c` gives `f u`.",
-     "statement": "lemma contr_tmul_toDual_symm (c : Color K) (u : V c) (f : Module.Dual k (V c)) :\n    @DFunLike.coe (no_index _) (no_index _) _ _ (S.contr c)\n      (no_index (u ⊗ₜ (S.toDual c.dual).symm f)) = f u",
+     "statement": "instance contr_isPerfPair : ∀ c, (S.contr c).IsPerfPair",
      "sorry": false
     },
     {
      "name": "Tensor.Species.contr_invariant",
      "kind": "lemma",
-     "line": 197,
+     "line": 145,
      "doc": "The contraction is invariant, `(Λu)^μ (Λα)_μ = u^μ α_μ` for every `Λ : G`.",
-     "statement": "lemma contr_invariant (c : Color K) (g : G) (x : V c) (y : V c.dual) :\n    S.contr c (S.rep c g x ⊗ₜ[k] S.rep c.dual g y) = S.contr c (x ⊗ₜ[k] y)",
+     "statement": "lemma contr_invariant : ∀ (c : Color K) (g : G) (u : V c) (α : V c.dual),\n    S.contr c (S.rep c g u) (S.rep c.dual g α) = S.contr c u α",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.contr_tmul_rep",
+     "name": "Tensor.Species.contr_rep",
      "kind": "lemma",
-     "line": 202,
+     "line": 153,
      "doc": "Contracting `u` with `Λα` is contracting `Λ⁻¹u` with `α`.",
-     "statement": "lemma contr_tmul_rep (c : Color K) (g : G) (u : V c) (α : V c.dual) :\n    S.contr c (u ⊗ₜ S.rep c.dual g α) = S.contr c (S.rep c g⁻¹ u ⊗ₜ α)",
+     "statement": "lemma contr_rep (c : Color K) (g : G) (u : V c) (α : V c.dual) :\n    S.contr c u (S.rep c.dual g α) = S.contr c (S.rep c g⁻¹ u) α",
      "sorry": false
     },
     {
      "name": "Tensor.Species.isReflexive",
      "kind": "lemma",
-     "line": 208,
+     "line": 159,
      "doc": "The vector space of a color is reflexive, by the perfect contraction with its dual.",
      "statement": "lemma isReflexive (c : Color K) : Module.IsReflexive k (V c)",
      "sorry": false
@@ -10695,15 +11666,47 @@
     {
      "name": "Tensor.Species.finite",
      "kind": "lemma",
-     "line": 213,
+     "line": 164,
      "doc": "The vector space of a color is finite-dimensional, as it is reflexive.",
      "statement": "lemma finite (c : Color K) : Module.Finite k (V c)",
      "sorry": false
     },
     {
+     "name": "Tensor.Species.toDual",
+     "kind": "def",
+     "line": 179,
+     "doc": "A vector of the color `c` as a linear form on `c.dual`, `u ↦ (α ↦ u^μ α_μ)`.",
+     "statement": "noncomputable def toDual (c : Color K) : (S.rep c).Equiv (S.rep c.dual).dual",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Species.toDual_apply",
+     "kind": "lemma",
+     "line": 184,
+     "doc": "`S.toDual c u α` is the contraction `u^μ α_μ`.",
+     "statement": "lemma toDual_apply (c : Color K) (u : V c) (α : V c.dual) :\n    @DFunLike.coe _ _ _ _ (@DFunLike.coe (no_index _) _ _ _ (S.toDual c) u) α =\n      S.contr c u α",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Species.contr_toDual_symm_left",
+     "kind": "lemma",
+     "line": 191,
+     "doc": "Contracting the vector of a linear form `f` on `c.dual` with `α` gives `f α`.",
+     "statement": "lemma contr_toDual_symm_left (c : Color K) (f : Module.Dual k (V c.dual)) (α : V c.dual) :\n    S.contr c (no_index ((S.toDual c).symm f)) α = f α",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Species.contr_toDual_symm_right",
+     "kind": "lemma",
+     "line": 198,
+     "doc": "Contracting `u` with the vector of a linear form `f` on `c` gives `f u`.",
+     "statement": "lemma contr_toDual_symm_right (c : Color K) (u : V c) (f : Module.Dual k (V c)) :\n    S.contr c u (no_index ((S.toDual c.dual).symm f)) = f u",
+     "sorry": false
+    },
+    {
      "name": "Tensor.Species.cast",
      "kind": "abbrev",
-     "line": 231,
+     "line": 216,
      "doc": "Moving a vector along `a = a'`, `Representation.Equiv.cast` of the representations.",
      "statement": "protected noncomputable abbrev cast {a a' : Color K} (p : a = a') : (S.rep a).Equiv (S.rep a')",
      "sorry": false
@@ -10711,7 +11714,7 @@
     {
      "name": "Tensor.Species.cast_cast",
      "kind": "lemma",
-     "line": 235,
+     "line": 220,
      "doc": "Moving a vector along `a = a'` and then `a' = a''` is moving it along `a = a''`.",
      "statement": "protected lemma cast_cast {a a' a'' : Color K} (p : a = a') (p' : a' = a'') (v : V a) :\n    S.cast p' (S.cast p v) = S.cast (p.trans p') v",
      "sorry": false

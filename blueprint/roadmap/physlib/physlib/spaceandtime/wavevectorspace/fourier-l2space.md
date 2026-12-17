@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: WaveVectorSpace.fourierL2, WaveVectorSpace.fourierL2_toL2_eq, WaveVectorSpace.fourierL2_symm_toL2_eq, WaveVectorSpace.norm_fourierL2_map, WaveVectorSpace.norm_fourierL2_symm_map, WaveVectorSpace.fourierL2ₗᵢ, WaveVectorSpace.fourierL2ₗᵢ_toL2_eq, WaveVectorSpace.fourierL2ₗᵢ_symm_toL2_eq
+lean: WaveVectorSpace.fourierL2, WaveVectorSpace.fourierL2_toL2_eq, WaveVectorSpace.fourierL2_symm_toL2_eq, WaveVectorSpace.inner_fourierL2_fourierL2, WaveVectorSpace.inner_fourierL2_symm_fourierL2_symm, WaveVectorSpace.norm_fourierL2_map, WaveVectorSpace.norm_fourierL2_symm_map, WaveVectorSpace.fourierL2ₗᵢ
 statement: formalized
 proof: formalized
 ---
 
 # Fourier transforms between `L²(Space d, E)` and `L²(WaveVectorSpace d, E)`
 
-The module `Physlib.SpaceAndTime.WaveVectorSpace.Fourier.L2Space`, [Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean): 9 declarations, 2 with a docstring.
+The module `Physlib.SpaceAndTime.WaveVectorSpace.Fourier.L2Space`, [Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean): 11 declarations, 2 with a docstring.
 
 ## i. Overview
 
@@ -33,7 +33,7 @@ The module `Physlib.SpaceAndTime.WaveVectorSpace.Fourier.L2Space`, [Physlib/Spac
 
 ## A. As a continuous linear equivalence
 
-**`WaveVectorSpace.fourierL2`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L63).
+**`WaveVectorSpace.fourierL2`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L63).
 
 > The Fourier transform between L2 spaces as a continuous linear equivalence.
 
@@ -41,14 +41,14 @@ The module `Physlib.SpaceAndTime.WaveVectorSpace.Fourier.L2Space`, [Physlib/Spac
 def fourierL2 : (Space d →₂[volume] E) ≃L[ℂ] WaveVectorSpace d →₂[volume] E
 ```
 
-**`WaveVectorSpace.fourierL2_toL2_eq`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L73).
+**`WaveVectorSpace.fourierL2_toL2_eq`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L73).
 
 ```lean
 lemma fourierL2_toL2_eq (f : 𝓢(Space d, E)) :
     fourierL2 a b (f.toLp 2) = (fourierSchwartz a b ℂ f).toLp 2
 ```
 
-**`WaveVectorSpace.fourierL2_symm_toL2_eq`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L78).
+**`WaveVectorSpace.fourierL2_symm_toL2_eq`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L78).
 
 ```lean
 lemma fourierL2_symm_toL2_eq (g : 𝓢(WaveVectorSpace d, E)) :
@@ -57,16 +57,30 @@ lemma fourierL2_symm_toL2_eq (g : 𝓢(WaveVectorSpace d, E)) :
 
 ### A.1. a.e.-equality with Fourier integrals
 
-### A.2. Norms
+### A.2. Inner products & norms
 
-**`WaveVectorSpace.norm_fourierL2_map`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L100).
+**`WaveVectorSpace.inner_fourierL2_fourierL2`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L103).
+
+```lean
+lemma inner_fourierL2_fourierL2 (f₁ f₂ : Space d →₂[volume] E) :
+    ⟪fourierL2 a b f₁, fourierL2 a b f₂⟫_ℂ = (2 * π) ^ (a * d) • ⟪f₁, f₂⟫_ℂ
+```
+
+**`WaveVectorSpace.inner_fourierL2_symm_fourierL2_symm`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L112).
+
+```lean
+lemma inner_fourierL2_symm_fourierL2_symm (g₁ g₂ : WaveVectorSpace d →₂[volume] E) :
+    ⟪(fourierL2 a b).symm g₁, (fourierL2 a b).symm g₂⟫_ℂ = (2 * π) ^ (-a * d) • ⟪g₁, g₂⟫_ℂ
+```
+
+**`WaveVectorSpace.norm_fourierL2_map`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L122).
 
 ```lean
 lemma norm_fourierL2_map (f : Space d →₂[volume] E) :
     ‖fourierL2 a b f‖ = (2 * π) ^ (a * d / 2) * ‖f‖
 ```
 
-**`WaveVectorSpace.norm_fourierL2_symm_map`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L108).
+**`WaveVectorSpace.norm_fourierL2_symm_map`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L129).
 
 ```lean
 lemma norm_fourierL2_symm_map (g : WaveVectorSpace d →₂[volume] E) :
@@ -75,7 +89,7 @@ lemma norm_fourierL2_symm_map (g : WaveVectorSpace d →₂[volume] E) :
 
 ## B. As a linear isometry equivalence
 
-**`WaveVectorSpace.fourierL2ₗᵢ`**, a def, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L120).
+**`WaveVectorSpace.fourierL2ₗᵢ`**, a def, [line 142](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L142).
 
 > The Fourier transform between L2 spaces as a linear isometry equivalence.
 
@@ -83,21 +97,21 @@ lemma norm_fourierL2_symm_map (g : WaveVectorSpace d →₂[volume] E) :
 def fourierL2ₗᵢ : (Space d →₂[volume] E) ≃ₗᵢ[ℂ] WaveVectorSpace d →₂[volume] E
 ```
 
-**`WaveVectorSpace.fourierL2ₗᵢ_toL2_eq`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L128).
+**`WaveVectorSpace.fourierL2ₗᵢ_toL2_eq`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L150).
 
 ```lean
 lemma fourierL2ₗᵢ_toL2_eq (f : 𝓢(Space d, E)) :
     fourierL2ₗᵢ b (f.toLp 2) = (fourierSchwartzEquiv 0 b ℂ f).toLp 2
 ```
 
-**`WaveVectorSpace.fourierL2ₗᵢ_symm_toL2_eq`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L133).
+**`WaveVectorSpace.fourierL2ₗᵢ_symm_toL2_eq`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L155).
 
 ```lean
 lemma fourierL2ₗᵢ_symm_toL2_eq (g : 𝓢(WaveVectorSpace d, E)):
     (fourierL2ₗᵢ b).symm (g.toLp 2) = (fourierSchwartzEquiv 0 b ℂ |>.symm g).toLp 2
 ```
 
-**`WaveVectorSpace.toContinuousLinearEquiv_fourierL2ₗᵢ`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L138).
+**`WaveVectorSpace.toContinuousLinearEquiv_fourierL2ₗᵢ`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean#L160).
 
 ```lean
 lemma toContinuousLinearEquiv_fourierL2ₗᵢ :
@@ -110,4 +124,4 @@ lemma toContinuousLinearEquiv_fourierL2ₗᵢ :
 
 ## Sources
 
-- [Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean)
+- [Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean)

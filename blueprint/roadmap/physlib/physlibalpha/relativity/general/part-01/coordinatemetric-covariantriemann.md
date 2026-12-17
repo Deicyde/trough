@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: GeneralRelativity.CoordinateMetric.covariantRiemann, GeneralRelativity.CoordinateMetric.covariantRiemannComp, GeneralRelativity.CoordinateMetric.covariantRiemannComp_formula, GeneralRelativity.CoordinateMetric.riemannComp_eq_sum_ginvComp_covariantRiemannComp, GeneralRelativity.CoordinateMetric.covariantRiemann_basis_repr_apply, GeneralRelativity.CoordinateMetric.covariantRiemannComp_skew_last, GeneralRelativity.CoordinateMetric.covariantRiemann_skew_last, GeneralRelativity.CoordinateMetric.covariantRiemannComp_first_bianchi
+lean: GeneralRelativity.CoordinateMetric.covariantRiemann, GeneralRelativity.CoordinateMetric.covariantRiemannComp, GeneralRelativity.CoordinateMetric.covariantRiemannComp_formula, GeneralRelativity.CoordinateMetric.covariantRiemannComp_eq_gComp_mul_of_diagonal, GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_covariantRiemannComp_of_diagonal, GeneralRelativity.CoordinateMetric.riemannComp_eq_sum_ginvComp_covariantRiemannComp, GeneralRelativity.CoordinateMetric.covariantRiemann_basis_repr_apply, GeneralRelativity.CoordinateMetric.covariantRiemannComp_skew_last
 statement: formalized
 proof: formalized
 ---
 
 # Covariant coordinate Riemann curvature
 
-The module `PhyslibAlpha.Relativity.General.CoordinateMetric.CovariantRiemann`, [PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean): 16 declarations, 16 with a docstring; 2 private, not shown.
+The module `PhyslibAlpha.Relativity.General.CoordinateMetric.CovariantRiemann`, [PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean): 18 declarations, 18 with a docstring; 2 private, not shown.
 
 > Lowering the first index of the coordinate Riemann tensor with the metric and deriving its full
 > covariant symmetry relations from metric regularity.
@@ -31,6 +31,9 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.CovariantRiemann`, 
 >   contracting `g_{ρα}` with `R^α_{σμν}`.
 > - `CoordinateMetric.covariantRiemann_skew_first`, `CoordinateMetric.covariantRiemann_pair_symm` :
 >   first-pair antisymmetry and pair-exchange symmetry for regular `C²` metrics.
+> - `CoordinateMetric.covariantRiemannComp_eq_gComp_mul_of_diagonal`,
+>   `CoordinateMetric.sum_ginvComp_mul_covariantRiemannComp_of_diagonal` : lowering and raising
+>   collapse to the diagonal term for a diagonal metric.
 > - `CoordinateMetric.riemannComp_eq_sum_ginvComp_covariantRiemannComp` : raising the first index
 >   of the curvature with the inverse metric, `R^ρ_{σμν} = ∑ λ, g^{ρλ} R_{λσμν}`.
 > - `CoordinateMetric.covariantRiemann_first_bianchi` : first (algebraic) Bianchi identity.
@@ -53,7 +56,7 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.CovariantRiemann`, 
 > `(0, 4)` curvature tensor `R_{ρσμν}`, directly inheriting last-pair antisymmetry and the first
 > Bianchi identity.
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemann`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L79).
+**`GeneralRelativity.CoordinateMetric.covariantRiemann`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L82).
 
 > Covariant `(0, 4)` coordinate Riemann curvature tensor obtained by lowering the first index
 > with the metric: `R_{ρσμν} = g_{ρα} R^α_{σμν}`.
@@ -63,7 +66,7 @@ noncomputable def covariantRiemann {d : ℕ} (C : CoordinateMetric d) (x : Space
     ℝT[d, .down, .down, .down, .down]
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemannComp`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L85).
+**`GeneralRelativity.CoordinateMetric.covariantRiemannComp`**, a def, [line 88](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L88).
 
 > Standard-basis component formula for the covariant coordinate Riemann curvature:
 > `R_{ρσμν} = ∑ a, g_{ρa} R^a_{σμν}`.
@@ -73,7 +76,7 @@ noncomputable def covariantRiemannComp {d : ℕ} (C : CoordinateMetric d)
     (x : SpaceTime d) (ρ σ μ ν : Fin 1 ⊕ Fin d) : ℝ
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_formula`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L90).
+**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_formula`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L93).
 
 > Explicit contraction formula for `covariantRiemannComp`.
 
@@ -83,7 +86,36 @@ lemma covariantRiemannComp_formula {d : ℕ} (C : CoordinateMetric d)
     C.covariantRiemannComp x ρ σ μ ν = ∑ a, C.gComp x ρ a * C.riemannComp x a σ μ ν
 ```
 
-**`GeneralRelativity.CoordinateMetric.riemannComp_eq_sum_ginvComp_covariantRiemannComp`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L97).
+**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_eq_gComp_mul_of_diagonal`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L100).
+
+> For a diagonal metric the lowering sum keeps only its own index, so the covariant
+> component is `g_{ρρ} R^ρ_{σμν}`.
+
+```lean
+lemma covariantRiemannComp_eq_gComp_mul_of_diagonal {d : ℕ} (C : CoordinateMetric d)
+    (x : SpaceTime d) (ρ σ μ ν : Fin 1 ⊕ Fin d)
+    (hdiag : ∀ i j, i ≠ j → C.gComp x i j = 0) :
+    C.covariantRiemannComp x ρ σ μ ν = C.gComp x ρ ρ * C.riemannComp x ρ σ μ ν
+```
+
+**`GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_covariantRiemannComp_of_diagonal`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L112).
+
+> Contracting the covariant components against four inverse-metric slots of a diagonal
+> metric keeps only the diagonal term.
+
+```lean
+lemma sum_ginvComp_mul_covariantRiemannComp_of_diagonal {d : ℕ} (C : CoordinateMetric d)
+    (x : SpaceTime d) (a b c e : Fin 1 ⊕ Fin d)
+    (hdiag : ∀ i j, i ≠ j → C.ginvComp x i j = 0) :
+    (∑ α : Fin 1 ⊕ Fin d, ∑ β : Fin 1 ⊕ Fin d, ∑ γ : Fin 1 ⊕ Fin d,
+        ∑ δ : Fin 1 ⊕ Fin d,
+          C.ginvComp x a α * C.ginvComp x b β * C.ginvComp x c γ * C.ginvComp x e δ *
+            C.covariantRiemannComp x α β γ δ) =
+      C.ginvComp x a a * C.ginvComp x b b * C.ginvComp x c c * C.ginvComp x e e *
+        C.covariantRiemannComp x a b c e
+```
+
+**`GeneralRelativity.CoordinateMetric.riemannComp_eq_sum_ginvComp_covariantRiemannComp`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L148).
 
 > Raising the first index of the covariant curvature with the inverse metric recovers the mixed
 > components: `R^ρ_{σμν} = ∑ λ, g^{ρλ} R_{λσμν}`.
@@ -95,7 +127,7 @@ lemma riemannComp_eq_sum_ginvComp_covariantRiemannComp {d : ℕ} (C : Coordinate
       ∑ l, C.ginvComp x ρ l * C.covariantRiemannComp x l σ μ ν
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemann_basis_repr_apply`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L106).
+**`GeneralRelativity.CoordinateMetric.covariantRiemann_basis_repr_apply`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L157).
 
 > Standard-basis components of `covariantRiemann` equal `covariantRiemannComp`.
 
@@ -106,7 +138,7 @@ lemma covariantRiemann_basis_repr_apply {d : ℕ} (C : CoordinateMetric d) (x : 
       C.covariantRiemannComp x (b 0) (b 1) (b 2) (b 3)
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_skew_last`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L118).
+**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_skew_last`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L169).
 
 > Antisymmetry of the covariant coordinate Riemann components in the last index pair,
 > `R_{ρσμν} = -R_{ρσνμ}`.
@@ -117,7 +149,7 @@ lemma covariantRiemannComp_skew_last {d : ℕ} (C : CoordinateMetric d) (x : Spa
     C.covariantRiemannComp x ρ σ μ ν = -C.covariantRiemannComp x ρ σ ν μ
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemann_skew_last`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L128).
+**`GeneralRelativity.CoordinateMetric.covariantRiemann_skew_last`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L179).
 
 > Antisymmetry of the covariant coordinate Riemann tensor in its last index pair,
 > `R_{ρσμν} = -R_{ρσνμ}`.
@@ -127,7 +159,7 @@ lemma covariantRiemann_skew_last {d : ℕ} (C : CoordinateMetric d) (x : SpaceTi
     {C.covariantRiemann x | ρ σ μ ν = -(C.covariantRiemann x | ρ σ ν μ)}ᵀ
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_first_bianchi`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L138).
+**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_first_bianchi`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L189).
 
 > Algebraic first Bianchi identity for the covariant coordinate Riemann components,
 > `R_{ασμν} + R_{αμνσ} + R_{ανσμ} = 0`.
@@ -139,7 +171,7 @@ lemma covariantRiemannComp_first_bianchi {d : ℕ} (C : CoordinateMetric d) (x :
       C.covariantRiemannComp x α ν σ μ = 0
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemann_first_bianchi`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L150).
+**`GeneralRelativity.CoordinateMetric.covariantRiemann_first_bianchi`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L201).
 
 > Algebraic first Bianchi identity for the covariant coordinate Riemann tensor,
 > `R_{ρσμν} + R_{ρμνσ} + R_{ρνσμ} = 0`.
@@ -150,7 +182,7 @@ lemma covariantRiemann_first_bianchi {d : ℕ} (C : CoordinateMetric d) (x : Spa
       C.covariantRiemann x | ρ ν σ μ}ᵀ = 0
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_const`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L163).
+**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_const`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L214).
 
 > A locally constant metric has vanishing covariant curvature components.
 
@@ -160,7 +192,7 @@ lemma covariantRiemannComp_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTi
     C.covariantRiemannComp x ρ σ μ ν = 0
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemann_const`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L170).
+**`GeneralRelativity.CoordinateMetric.covariantRiemann_const`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L221).
 
 > A locally constant metric has vanishing covariant curvature tensor.
 
@@ -177,7 +209,7 @@ lemma covariantRiemann_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d
 > `∂_μ ∂_ν g_{ασ} - ∂_ν ∂_μ g_{ασ} = R_{ασμν} + R_{σαμν}`, so Schwarz symmetry yields first-pair
 > antisymmetry and pair-exchange symmetry follows from the algebraic first Bianchi identity.
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_add_swap_eq_comm`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L208).
+**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_add_swap_eq_comm`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L259).
 
 > The symmetric sum `R_{ασμν} + R_{σαμν}` equals the commutator
 > `∂_μ ∂_ν g_{ασ} - ∂_ν ∂_μ g_{ασ}` of second spacetime partial derivatives of the metric.
@@ -192,7 +224,7 @@ lemma covariantRiemannComp_add_swap_eq_comm {d : ℕ} (C : CoordinateMetric d) {
         ∂_ ν (∂_ μ (fun z => C.gComp z α σ)) x
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_skew_first`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L237).
+**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_skew_first`**, a lemma, [line 288](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L288).
 
 > Antisymmetry of the covariant coordinate Riemann components in their first index pair
 > (`R_{ασμν} = -R_{σαμν}`), derived from Schwarz mixed-derivative symmetry on a `C²` metric field
@@ -206,7 +238,7 @@ lemma covariantRiemannComp_skew_first {d : ℕ} (C : CoordinateMetric d) {x : Sp
     C.covariantRiemannComp x α σ μ ν = -C.covariantRiemannComp x σ α μ ν
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemann_skew_first`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L251).
+**`GeneralRelativity.CoordinateMetric.covariantRiemann_skew_first`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L302).
 
 > Antisymmetry of the covariant coordinate Riemann tensor in its first index pair,
 > `R_{ρσμν} = -R_{σρμν}`, for a regular `C²` metric.
@@ -218,7 +250,7 @@ lemma covariantRiemann_skew_first {d : ℕ} (C : CoordinateMetric d) {x : SpaceT
     {C.covariantRiemann x | ρ σ μ ν = -(C.covariantRiemann x | σ ρ μ ν)}ᵀ
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemann_pair_symm`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L263).
+**`GeneralRelativity.CoordinateMetric.covariantRiemann_pair_symm`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L314).
 
 > Pair-exchange symmetry `R_{ρσμν} = R_{μνρσ}` of the covariant coordinate Riemann tensor for a
 > regular `C²` metric.
@@ -230,7 +262,7 @@ lemma covariantRiemann_pair_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTi
     {C.covariantRiemann x | ρ σ μ ν = C.covariantRiemann x | μ ν ρ σ}ᵀ
 ```
 
-**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_pair_symm`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L274).
+**`GeneralRelativity.CoordinateMetric.covariantRiemannComp_pair_symm`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L325).
 
 > Pair-exchange symmetry of the covariant curvature in components: `R_{ρσμν} = R_{μνρσ}` for a
 > regular `C²` metric.
@@ -248,8 +280,8 @@ lemma covariantRiemannComp_pair_symm {d : ℕ} (C : CoordinateMetric d) {x : Spa
 
 ## Proof depends on
 
-- [Covariant Riemann curvature tensor](../part-02/riemann-basic.md)
+- [Covariant Riemann curvature tensor](../part-03/riemann-basic.md)
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean)
+- [PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean)

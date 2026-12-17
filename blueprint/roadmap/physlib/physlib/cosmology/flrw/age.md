@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: Cosmology.FLRW.FriedmannEquation.age, Cosmology.FLRW.FriedmannEquation.age_eq
+lean: Cosmology.FLRW.FriedmannEquation.age, Cosmology.FLRW.FriedmannEquation.age_eq, Cosmology.FLRW.FriedmannEquation.age_reducedHubble_einsteinDeSitter, Cosmology.FLRW.FriedmannEquation.age_reducedHubble_radiation
 statement: formalized
 proof: formalized
 ---
 
 # The age of the universe
 
-The module `Physlib.Cosmology.FLRW.Age`, [Physlib/Cosmology/FLRW/Age.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Age.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.Cosmology.FLRW.Age`, [Physlib/Cosmology/FLRW/Age.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Cosmology/FLRW/Age.lean): 4 declarations, 4 with a docstring.
 
 ## i. Overview
 
@@ -25,14 +25,18 @@ The module `Physlib.Cosmology.FLRW.Age`, [Physlib/Cosmology/FLRW/Age.lean](https
 
 > - `age`: `t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x))`.
 > - `age_eq`: `t₀ ∝ 1 / H₀`.
+> - `age_reducedHubble_einsteinDeSitter`: a universe of matter alone (`E(x) = x^(-3/2)`) has age
+>   `t₀ = 2 / (3 H₀)`.
+> - `age_reducedHubble_radiation`: a universe of radiation alone (`E(x) = x⁻²`) has age
+>   `t₀ = 1 / (2 H₀)`.
 
 ## iv. References
 
-> * None.
+> * D. Tong, Lectures on Cosmology, §1.3.1. [ref: tong\_cosmology]
 
 ## A. The age of the universe
 
-**`Cosmology.FLRW.FriedmannEquation.age`**, a def, [line 52](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Age.lean#L52).
+**`Cosmology.FLRW.FriedmannEquation.age`**, a def, [line 58](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Cosmology/FLRW/Age.lean#L58).
 
 > The age of the universe `t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x))` for a reduced Hubble function `E`:
 > the time elapsed since `a = 0`, obtained by integrating `dt = da / (a H)` with
@@ -42,7 +46,7 @@ The module `Physlib.Cosmology.FLRW.Age`, [Physlib/Cosmology/FLRW/Age.lean](https
 noncomputable def age (H₀ : ℝ) (E : ℝ → ℝ) : ℝ
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.age_eq`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Age.lean#L56).
+**`Cosmology.FLRW.FriedmannEquation.age_eq`**, a lemma, [line 62](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Cosmology/FLRW/Age.lean#L62).
 
 > The age is proportional to `1 / H₀`.
 
@@ -50,10 +54,32 @@ noncomputable def age (H₀ : ℝ) (E : ℝ → ℝ) : ℝ
 lemma age_eq (H₀ : ℝ) (E : ℝ → ℝ) : age H₀ E = (1 / H₀) * age 1 E
 ```
 
+## B. Universes of a single component
+
+**`Cosmology.FLRW.FriedmannEquation.age_reducedHubble_einsteinDeSitter`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Cosmology/FLRW/Age.lean#L74).
+
+> In a universe of matter alone (the Einstein-de Sitter universe), with reduced Hubble function
+> `E(x) = x^(-3/2)`, the age of the universe is `t₀ = 2 / (3 H₀)`.
+
+```lean
+lemma age_reducedHubble_einsteinDeSitter (H₀ : ℝ) :
+    age H₀ (reducedHubble 0 1 0 0) = 2 / (3 * H₀)
+```
+
+**`Cosmology.FLRW.FriedmannEquation.age_reducedHubble_radiation`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Cosmology/FLRW/Age.lean#L92).
+
+> In a universe of radiation alone, with reduced Hubble function `E(x) = x⁻²`, the age of the
+> universe is `t₀ = 1 / (2 H₀)`.
+
+```lean
+lemma age_reducedHubble_radiation (H₀ : ℝ) :
+    age H₀ (reducedHubble 0 0 1 0) = 1 / (2 * H₀)
+```
+
 ## Depends on
 
-Its declarations' statements use no declaration of another module with an article here.
+- [The reduced Hubble function of the standard cosmological model](reducedhubble.md)
 
 ## Sources
 
-- [Physlib/Cosmology/FLRW/Age.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Age.lean)
+- [Physlib/Cosmology/FLRW/Age.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Cosmology/FLRW/Age.lean)

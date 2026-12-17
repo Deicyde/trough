@@ -8,7 +8,7 @@ proof: formalized
 
 # The normal states of a finite classical system form a simplex
 
-The module `Physlib.ProbabilisticTheory.Classical.Simplex`, [Physlib/ProbabilisticTheory/Classical/Simplex.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical/Simplex.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.ProbabilisticTheory.Classical.Simplex`, [Physlib/ProbabilisticTheory/Classical/Simplex.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Classical/Simplex.lean): 2 declarations, 2 with a docstring.
 
 > Every normal state of a finite classical system is a convex sum of Dirac states in exactly one way.
 
@@ -30,7 +30,7 @@ The module `Physlib.ProbabilisticTheory.Classical.Simplex`, [Physlib/Probabilist
 
 ## A. The normal states form a simplex
 
-**`ProbabilisticTheory.Classical.simplexEquiv`**, a def, [line 50](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical/Simplex.lean#L50).
+**`ProbabilisticTheory.Classical.simplexEquiv`**, a def, [line 50](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Classical/Simplex.lean#L50).
 
 > Every normal state is the convex sum `∑ₓ tₓ δₓ` of Dirac states for exactly one family of
 > weights `tₓ ≥ 0` with `∑ₓ tₓ = 1`. The normal states form a simplex whose vertices are the Dirac
@@ -41,7 +41,7 @@ noncomputable def simplexEquiv :
     Convexity.StdSimplex ℝ X ≃ {ω : State (measurable X) // ω.IsNormal}
 ```
 
-**`ProbabilisticTheory.Classical.simplexEquiv_apply`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical/Simplex.lean#L75).
+**`ProbabilisticTheory.Classical.simplexEquiv_apply`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Classical/Simplex.lean#L75).
 
 > The normal state of a probability vector `t` is the convex sum `∑ₓ tₓ δₓ` of Dirac states.
 
@@ -56,4 +56,4 @@ lemma simplexEquiv_apply (t : Convexity.StdSimplex ℝ X) (f : Observables (meas
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/Classical/Simplex.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical/Simplex.lean)
+- [Physlib/ProbabilisticTheory/Classical/Simplex.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Classical/Simplex.lean)

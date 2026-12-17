@@ -1,6 +1,6 @@
 # Calculus
 
-The folder [PhyslibAlpha/Mathematics/Calculus/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus): 6 modules, an article each, in path order.
+The folder [PhyslibAlpha/Mathematics/Calculus/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/Calculus): 6 modules, an article each, in path order.
 
 - [Coordinate partial derivatives](coordderiv.md)
 - [Bounds on iterated derivatives](iteratedfderivbounds.md)

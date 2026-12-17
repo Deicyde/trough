@@ -8,7 +8,7 @@ proof: formalized
 
 # Power in a Newtonian system
 
-The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Power`, [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean): 6 declarations, 6 with a docstring.
+The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Power`, [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean): 6 declarations, 6 with a docstring.
 
 > Total power, work, and the work–energy theorem for a Newtonian particle system.
 
@@ -33,7 +33,7 @@ The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Power`, [Ph
 
 ## A. Total power and kinetic energy
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.totalPower`**, a def, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L56).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.totalPower`**, a def, [line 56](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L56).
 
 > The total power delivered by the internal and external forces at time `t`.
 
@@ -41,7 +41,7 @@ The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Power`, [Ph
 def totalPower (t : ℝ) : ℝ
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.totalPower_eq_sum`**, a lemma, [line 61](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L61).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.totalPower_eq_sum`**, a lemma, [line 61](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L61).
 
 > Total power is the sum over particles of velocity paired with net force.
 
@@ -52,7 +52,7 @@ lemma totalPower_eq_sum (t : ℝ) :
         ⟪p.velocity t, netForce p system.internalForces system.externalForces t⟫_ℝ
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.work`**, a def, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L67).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.work`**, a def, [line 67](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L67).
 
 > The work done on the system by all forces over the oriented time interval from `a` to `b`.
 
@@ -60,7 +60,7 @@ lemma totalPower_eq_sum (t : ℝ) :
 def work (a b : ℝ) : ℝ
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_kineticEnergy_totalPower`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L70).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_kineticEnergy_totalPower`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L70).
 
 > The time derivative of total kinetic energy is the total power delivered to the system.
 
@@ -69,7 +69,7 @@ lemma hasDerivAt_kineticEnergy_totalPower (t : ℝ) :
     HasDerivAt system.kineticEnergy (system.totalPower t) t
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_sub_eq_integral_totalPower`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L83).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_sub_eq_integral_totalPower`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L83).
 
 > The change in total kinetic energy equals the integral of the total power over the
 > oriented time interval from `a` to `b`.
@@ -80,7 +80,7 @@ lemma kineticEnergy_sub_eq_integral_totalPower (a b : ℝ)
     system.kineticEnergy b - system.kineticEnergy a = ∫ t in a..b, system.totalPower t
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_sub_eq_work`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L90).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_sub_eq_work`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L90).
 
 > The work–energy theorem for the work done on the particle system from `a` to `b`.
 
@@ -95,4 +95,4 @@ lemma kineticEnergy_sub_eq_work (a b : ℝ) (h : IntervalIntegrable system.total
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean)
+- [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean)

@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean",
@@ -8783,52 +8783,28 @@
   {
    "file": "PhyslibAlpha/Particles/StandardModel/GaugeGroup/GlobalGaugeGroup.lean",
    "module": "PhyslibAlpha.Particles.StandardModel.GaugeGroup.GlobalGaugeGroup",
-   "title": "The Standard Model gauge group as a global gauge group",
-   "doc": "The gauge group `SU(3) × SU(2) × U(1)` as block-diagonal `6 × 6` complex matrices.\n\n## i. Overview\n\nThe global gauge group of the Standard Model is the product `SU(3) × (SU(2) × U(1))` of global\ngauge groups, made of the block-diagonal matrices `diag(g₃, g₂, u)`. Its elements are the\nelements of `GaugeGroupI`, through `StandardModel.gaugeGroupEquiv`. Taking the `SU(3)` block,\nthe `SU(2)` block and the phase `u` are continuous homomorphisms.\n\nThe representations of the three factors are pulled back along the projections to the blocks.\nThe `SU(3)` and `SU(2)` blocks act on the fundamental representations, and the phase `u` is the\nhypercharge character. The matter fields of the Standard Model are built from these.\n\n## ii. Key results\n\n- `StandardModel.globalGaugeGroup` : the global gauge group `SU(3) × SU(2) × U(1)`.\n- `StandardModel.gaugeGroupEquiv` : its elements are those of `GaugeGroupI`.\n- The instance `CompactSpace globalGaugeGroup.toSubgroup` : the global gauge group is compact.\n- `StandardModel.su3Block`, `StandardModel.su2Block`, `StandardModel.u1Phase` : the blocks of\n  its elements, which on the image of `gaugeGroupEquiv` are the three factors\n  (`StandardModel.su3Block_gaugeGroupEquiv` and its companions).\n- `StandardModel.su3Fund`, `StandardModel.su2Fund` : the fundamental representations of the\n  `SU(3)` and `SU(2)` factors, as continuous matrix representations of the global gauge group,\n  with derivatives `StandardModel.derivMat_su3Fund` and `StandardModel.derivMat_su2Fund`.\n- `StandardModel.hypercharge` : the hypercharge character, with derivative the `u(1)` entry\n  (see `StandardModel.hypercharge_exp`).\n\n## iii. Table of contents\n\n- A. The global gauge group\n- B. The blocks of the global gauge group\n- C. The representations of the factors\n\n## iv. References\n\n* None.",
+   "title": "The blocks and representations of the Standard Model global gauge group",
+   "doc": "The compactness, blocks and factor representations of the gauge group `SU(3) × SU(2) × U(1)`.\n\n## i. Overview\n\nThe global gauge group of the Standard Model, the block-diagonal matrices `diag(g₃, g₂, u)`,\nis compact, and taking the `SU(3)` block, the `SU(2)` block and the phase `u` are continuous\nhomomorphisms.\n\nThe representations of the three factors are pulled back along the projections to the blocks.\nThe `SU(3)` and `SU(2)` blocks act on the fundamental representations, and the phase `u` is the\nhypercharge character. The matter fields of the Standard Model are built from these.\n\n## ii. Key results\n\n- The instance `CompactSpace globalGaugeGroup.toSubgroup` : the global gauge group is compact.\n- `StandardModel.su3Block`, `StandardModel.su2Block`, `StandardModel.u1Phase` : the blocks of\n  its elements, which on the image of `gaugeGroupEquiv` are the three factors\n  (`StandardModel.su3Block_gaugeGroupEquiv` and its companions).\n- `StandardModel.su3Fund`, `StandardModel.su2Fund` : the fundamental representations of the\n  `SU(3)` and `SU(2)` factors, as continuous matrix representations of the global gauge group,\n  with derivatives `StandardModel.derivMat_su3Fund` and `StandardModel.derivMat_su2Fund`.\n- `StandardModel.hypercharge` : the hypercharge character, with derivative the `u(1)` entry\n  (see `StandardModel.hypercharge_exp`).\n\n## iii. Table of contents\n\n- A. Compactness of the global gauge group\n- B. The blocks of the global gauge group\n- C. The representations of the factors\n\n## iv. References\n\n* None.",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 63,
-     "text": "## A. The global gauge group\n\nThe product of the global gauge groups `SU 3`, `SU 2` and `U1`, its identification with\n`GaugeGroupI` and its compactness."
+     "line": 61,
+     "text": "## A. Compactness of the global gauge group"
     },
     {
-     "line": 98,
+     "line": 73,
      "text": "## B. The blocks of the global gauge group\n\nThe `SU(3)` block, the `SU(2)` block and the phase of an element, as homomorphisms, read off\nthe matrix and continuous."
     },
     {
-     "line": 194,
+     "line": 169,
      "text": "## C. The representations of the factors\n\nThe fundamental representations of the `SU(3)` and `SU(2)` factors are the blocks of a gauge\ntransformation `diag(g₃, g₂, u)`, which act by `g₃` and `g₂`. The hypercharge character is the\nphase `u`, and its derivative is the entry of the `U(1)` block of a Lie algebra element."
     }
    ],
    "declarations": [
     {
-     "name": "StandardModel.globalGaugeGroup",
-     "kind": "def",
-     "line": 74,
-     "doc": "The global gauge group of the Standard Model, `SU(3) × SU(2) × U(1)` as the\nblock-diagonal matrices `diag(g₃, g₂, u)` on `ℂ³ ⊕ ℂ² ⊕ ℂ`.",
-     "statement": "def globalGaugeGroup : GlobalGaugeGroup (Fin 3 ⊕ (Fin 2 ⊕ Fin 1))",
-     "sorry": false
-    },
-    {
-     "name": "StandardModel.gaugeGroupEquiv",
-     "kind": "def",
-     "line": 79,
-     "doc": "The gauge group `GaugeGroupI` of the Standard Model is its global gauge group, through the\nblock-diagonal matrices.",
-     "statement": "noncomputable def gaugeGroupEquiv : GaugeGroupI ≃* globalGaugeGroup.toSubgroup",
-     "sorry": false
-    },
-    {
-     "name": "StandardModel.gaugeGroupEquiv_val",
-     "kind": "lemma",
-     "line": 86,
-     "doc": "An element of `GaugeGroupI` is the block-diagonal matrix of its three components.",
-     "statement": "lemma gaugeGroupEquiv_val (g : GaugeGroupI) :\n    (((gaugeGroupEquiv g : globalGaugeGroup.toSubgroup) : GL (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) : 𝕄) =\n      fromBlocks (g.1 : Matrix (Fin 3) (Fin 3) ℂ) 0 0\n        (fromBlocks (g.2.1 : Matrix (Fin 2) (Fin 2) ℂ) 0 0 (scalar (Fin 1) (g.2.2 : ℂ)))",
-     "sorry": false
-    },
-    {
      "name": "",
      "kind": "instance",
-     "line": 94,
+     "line": 69,
      "doc": "The global gauge group of the Standard Model is compact, being a product of the compact\ngroups `SU(3)`, `SU(2)` and `U(1)`.",
      "statement": "instance : CompactSpace globalGaugeGroup.toSubgroup",
      "sorry": false
@@ -8836,7 +8812,7 @@
     {
      "name": "StandardModel.su3Block",
      "kind": "def",
-     "line": 108,
+     "line": 83,
      "doc": "The `SU(3)` block `g₃` of an element `diag(g₃, g₂, u)` of the global gauge group.",
      "statement": "noncomputable def su3Block : globalGaugeGroup.toSubgroup →* Matrix (Fin 3) (Fin 3) ℂ",
      "sorry": false
@@ -8844,7 +8820,7 @@
     {
      "name": "StandardModel.su2Block",
      "kind": "def",
-     "line": 113,
+     "line": 88,
      "doc": "The `SU(2)` block `g₂` of an element `diag(g₃, g₂, u)` of the global gauge group.",
      "statement": "noncomputable def su2Block : globalGaugeGroup.toSubgroup →* Matrix (Fin 2) (Fin 2) ℂ",
      "sorry": false
@@ -8852,7 +8828,7 @@
     {
      "name": "StandardModel.u1Phase",
      "kind": "def",
-     "line": 118,
+     "line": 93,
      "doc": "The phase `u` of an element `diag(g₃, g₂, u)` of the global gauge group.",
      "statement": "noncomputable def u1Phase : globalGaugeGroup.toSubgroup →* ℂˣ",
      "sorry": false
@@ -8860,7 +8836,7 @@
     {
      "name": "StandardModel.su3Block_gaugeGroupEquiv",
      "kind": "lemma",
-     "line": 124,
+     "line": 99,
      "doc": "The `SU(3)` block of the image of a gauge transformation is its colour factor.",
      "statement": "lemma su3Block_gaugeGroupEquiv (g : GaugeGroupI) :\n    su3Block (gaugeGroupEquiv g) = (g.toSU3.1 : Matrix (Fin 3) (Fin 3) ℂ)",
      "sorry": false
@@ -8868,7 +8844,7 @@
     {
      "name": "StandardModel.su2Block_gaugeGroupEquiv",
      "kind": "lemma",
-     "line": 133,
+     "line": 108,
      "doc": "The `SU(2)` block of the image of a gauge transformation is its isospin factor.",
      "statement": "lemma su2Block_gaugeGroupEquiv (g : GaugeGroupI) :\n    su2Block (gaugeGroupEquiv g) = (g.toSU2.1 : Matrix (Fin 2) (Fin 2) ℂ)",
      "sorry": false
@@ -8876,7 +8852,7 @@
     {
      "name": "StandardModel.u1Phase_gaugeGroupEquiv",
      "kind": "lemma",
-     "line": 142,
+     "line": 117,
      "doc": "The phase of the image of a gauge transformation is its hypercharge factor.",
      "statement": "lemma u1Phase_gaugeGroupEquiv (g : GaugeGroupI) :\n    ((u1Phase (gaugeGroupEquiv g) : ℂˣ) : ℂ) = (g.toU1.1 : ℂ)",
      "sorry": false
@@ -8884,7 +8860,7 @@
     {
      "name": "StandardModel.globalGaugeGroup_val_eq_fromBlocks",
      "kind": "lemma",
-     "line": 149,
+     "line": 124,
      "doc": "An element of the global gauge group is the block-diagonal matrix of its blocks.",
      "statement": "lemma globalGaugeGroup_val_eq_fromBlocks (g : globalGaugeGroup.toSubgroup) :\n    ((g : GL (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) : 𝕄) =\n      fromBlocks (su3Block g) 0 0 (fromBlocks (su2Block g) 0 0\n        (scalar (Fin 1) (u1Phase g : ℂ)))",
      "sorry": false
@@ -8892,7 +8868,7 @@
     {
      "name": "StandardModel.su3Block_eq",
      "kind": "lemma",
-     "line": 157,
+     "line": 132,
      "doc": "The `SU(3)` block is the upper-left `3 × 3` block of the matrix.",
      "statement": "lemma su3Block_eq (g : globalGaugeGroup.toSubgroup) :\n    su3Block g = toBlocks₁₁ ((g : GL (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) : 𝕄)",
      "sorry": false
@@ -8900,7 +8876,7 @@
     {
      "name": "StandardModel.su2Block_eq",
      "kind": "lemma",
-     "line": 162,
+     "line": 137,
      "doc": "The `SU(2)` block is the middle `2 × 2` block of the matrix.",
      "statement": "lemma su2Block_eq (g : globalGaugeGroup.toSubgroup) :\n    su2Block g = toBlocks₁₁ (toBlocks₂₂ ((g : GL (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) : 𝕄))",
      "sorry": false
@@ -8908,7 +8884,7 @@
     {
      "name": "StandardModel.u1Phase_eq",
      "kind": "lemma",
-     "line": 167,
+     "line": 142,
      "doc": "The phase is the lower-right entry of the matrix.",
      "statement": "lemma u1Phase_eq (g : globalGaugeGroup.toSubgroup) :\n    (u1Phase g : ℂ) = toBlocks₂₂ (toBlocks₂₂ ((g : GL (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) : 𝕄)) 0 0",
      "sorry": false
@@ -8916,7 +8892,7 @@
     {
      "name": "StandardModel.continuous_globalGaugeGroup_val",
      "kind": "lemma",
-     "line": 173,
+     "line": 148,
      "doc": "The matrix of an element of the global gauge group depends continuously on it.",
      "statement": "lemma continuous_globalGaugeGroup_val :\n    Continuous fun g : globalGaugeGroup.toSubgroup => ((g : GL (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) : 𝕄)",
      "sorry": false
@@ -8924,7 +8900,7 @@
     {
      "name": "StandardModel.continuous_su3Block",
      "kind": "lemma",
-     "line": 178,
+     "line": 153,
      "doc": "The `SU(3)` block depends continuously on the gauge transformation.",
      "statement": "lemma continuous_su3Block : Continuous fun g => su3Block g",
      "sorry": false
@@ -8932,7 +8908,7 @@
     {
      "name": "StandardModel.continuous_su2Block",
      "kind": "lemma",
-     "line": 184,
+     "line": 159,
      "doc": "The `SU(2)` block depends continuously on the gauge transformation.",
      "statement": "lemma continuous_su2Block : Continuous fun g => su2Block g",
      "sorry": false
@@ -8940,7 +8916,7 @@
     {
      "name": "StandardModel.continuous_u1Phase",
      "kind": "lemma",
-     "line": 190,
+     "line": 165,
      "doc": "The phase depends continuously on the gauge transformation.",
      "statement": "lemma continuous_u1Phase : Continuous fun g => (u1Phase g : ℂ)",
      "sorry": false
@@ -8948,7 +8924,7 @@
     {
      "name": "StandardModel.continuous_toHomUnits",
      "kind": "lemma",
-     "line": 206,
+     "line": 181,
      "doc": "A continuous monoid homomorphism from the global gauge group to a monoid, which takes\nvalues in the units, is a continuous homomorphism to the units.",
      "statement": "lemma continuous_toHomUnits {M : Type} [Monoid M] [TopologicalSpace M]\n    {f : globalGaugeGroup.toSubgroup →* M} (hf : Continuous f) : Continuous f.toHomUnits",
      "sorry": false
@@ -8956,7 +8932,7 @@
     {
      "name": "StandardModel.su3Fund",
      "kind": "def",
-     "line": 213,
+     "line": 188,
      "doc": "The fundamental representation of the `SU(3)` factor, as a continuous representation of the\nglobal gauge group. A gauge transformation `diag(g₃, g₂, u)` acts by `g₃`.",
      "statement": "noncomputable def su3Fund : globalGaugeGroup.toSubgroup →ₜ* (Matrix (Fin 3) (Fin 3) ℂ)ˣ",
      "sorry": false
@@ -8964,7 +8940,7 @@
     {
      "name": "StandardModel.su2Fund",
      "kind": "def",
-     "line": 218,
+     "line": 193,
      "doc": "The fundamental representation of the `SU(2)` factor, as a continuous representation of the\nglobal gauge group. A gauge transformation `diag(g₃, g₂, u)` acts by `g₂`.",
      "statement": "noncomputable def su2Fund : globalGaugeGroup.toSubgroup →ₜ* (Matrix (Fin 2) (Fin 2) ℂ)ˣ",
      "sorry": false
@@ -8972,7 +8948,7 @@
     {
      "name": "StandardModel.su3Fund_val",
      "kind": "lemma",
-     "line": 224,
+     "line": 199,
      "doc": "A gauge transformation acts on the fundamental representation of the `SU(3)` factor by\nits `SU(3)` block.",
      "statement": "lemma su3Fund_val (g : globalGaugeGroup.toSubgroup) :\n    ((su3Fund g : (Matrix (Fin 3) (Fin 3) ℂ)ˣ) : Matrix (Fin 3) (Fin 3) ℂ) = su3Block g",
      "sorry": false
@@ -8980,7 +8956,7 @@
     {
      "name": "StandardModel.su2Fund_val",
      "kind": "lemma",
-     "line": 230,
+     "line": 205,
      "doc": "A gauge transformation acts on the fundamental representation of the `SU(2)` factor by\nits `SU(2)` block.",
      "statement": "lemma su2Fund_val (g : globalGaugeGroup.toSubgroup) :\n    ((su2Fund g : (Matrix (Fin 2) (Fin 2) ℂ)ˣ) : Matrix (Fin 2) (Fin 2) ℂ) = su2Block g",
      "sorry": false
@@ -8988,7 +8964,7 @@
     {
      "name": "StandardModel.derivMat_su3Fund",
      "kind": "lemma",
-     "line": 235,
+     "line": 210,
      "doc": "The Lie algebra acts on the fundamental representation of the `SU(3)` factor by its\n`SU(3)` block.",
      "statement": "lemma derivMat_su3Fund (c : globalGaugeGroup.lieSubalgebra) :\n    derivMat su3Fund c = (c : 𝕄).toBlocks₁₁",
      "sorry": false
@@ -8996,7 +8972,7 @@
     {
      "name": "StandardModel.derivMat_su2Fund",
      "kind": "lemma",
-     "line": 244,
+     "line": 219,
      "doc": "The Lie algebra acts on the fundamental representation of the `SU(2)` factor by its\n`SU(2)` block.",
      "statement": "lemma derivMat_su2Fund (c : globalGaugeGroup.lieSubalgebra) :\n    derivMat su2Fund c = (c : 𝕄).toBlocks₂₂.toBlocks₁₁",
      "sorry": false
@@ -9004,7 +8980,7 @@
     {
      "name": "StandardModel.hypercharge",
      "kind": "def",
-     "line": 257,
+     "line": 232,
      "doc": "The hypercharge character of the global gauge group is the phase `u` of an element\n`diag(g₃, g₂, u)`. Its derivative is the entry of the `U(1)` block of a Lie algebra\nelement, see `hypercharge_exp`.",
      "statement": "noncomputable def hypercharge : globalGaugeGroup.toSubgroup →ₜ* ℂˣ",
      "sorry": false
@@ -9012,7 +8988,7 @@
     {
      "name": "StandardModel.hypercharge_exp",
      "kind": "lemma",
-     "line": 265,
+     "line": 240,
      "doc": "The hypercharge character of the exponential of a Lie algebra element is the exponential of\nthe entry of its `U(1)` block, that is `hypercharge (exp (t c)) = exp (t z)` with `z` the\nderivative of the hypercharge at `c`.",
      "statement": "lemma hypercharge_exp (c : globalGaugeGroup.lieSubalgebra) (t : ℝ)\n    (g : globalGaugeGroup.toSubgroup)\n    (hg : ((g : GL (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) : 𝕄) =\n      NormedSpace.exp (t • (c : 𝕄))) :\n    ((hypercharge g : ℂˣ) : ℂ) = Complex.exp (t * (c : 𝕄).toBlocks₂₂.toBlocks₂₂ 0 0)",
      "sorry": false
@@ -9750,7 +9726,7 @@
     {
      "name": "StandardModel.dualMap_adjointRep_comp_symm",
      "kind": "lemma",
-     "line": 266,
+     "line": 252,
      "doc": "The dual of the adjoint action of the global gauge group on a functional of the form\n`φ ∘ gaugeAlgebraEquiv⁻¹` is the transport of the dual of `GaugeAlgebra.adjointMap`.",
      "statement": "lemma dualMap_adjointRep_comp_symm (g : GaugeGroupI)\n    (φ : Module.Dual ℝ GaugeAlgebra) :\n    (globalGaugeGroup.adjointRep (gaugeGroupEquiv g)).dualMap\n        (φ ∘ₗ (gaugeAlgebraEquiv.symm : globalGaugeGroup.lieSubalgebra →ₗ[ℝ] GaugeAlgebra)) =\n      ((GaugeAlgebra.adjointMap g).dualMap φ) ∘ₗ\n        (gaugeAlgebraEquiv.symm : globalGaugeGroup.lieSubalgebra →ₗ[ℝ] GaugeAlgebra)",
      "sorry": false
@@ -9758,7 +9734,7 @@
     {
      "name": "StandardModel.gaugeDualToLie",
      "kind": "abbrev",
-     "line": 278,
+     "line": 264,
      "doc": "A functional on the gauge algebra `GaugeAlgebra`, transported along `gaugeAlgebraEquiv` to\none on the Lie algebra of the global gauge group.",
      "statement": "noncomputable abbrev gaugeDualToLie (φ : Module.Dual ℝ GaugeAlgebra) :\n    Module.Dual ℝ globalGaugeGroup.lieSubalgebra",
      "sorry": false

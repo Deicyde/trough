@@ -8,7 +8,7 @@ proof: formalized
 
 # Finite-dimensional unitary representations of the restricted Lorentz group
 
-The module `Physlib.Relativity.LorentzGroup.Restricted.UnitaryRepresentation`, [Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean): 3 declarations, 3 with a docstring, 1 listed as significant.
+The module `Physlib.Relativity.LorentzGroup.Restricted.UnitaryRepresentation`, [Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean): 3 declarations, 3 with a docstring, 1 listed as significant.
 
 > The restricted Lorentz group has no finite-dimensional unitary representation other than the
 > trivial one.
@@ -52,7 +52,7 @@ The module `Physlib.Relativity.LorentzGroup.Restricted.UnitaryRepresentation`, [
 
 ## A. Homomorphisms to compact groups
 
-**`LorentzGroup.restricted_monoidHom_eq_one`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean#L78).
+**`LorentzGroup.restricted_monoidHom_eq_one`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean#L78).
 
 > Every group homomorphism from the restricted Lorentz group to a compact Hausdorff group is
 > trivial. The homomorphism need not be continuous.
@@ -61,7 +61,7 @@ The module `Physlib.Relativity.LorentzGroup.Restricted.UnitaryRepresentation`, [
 lemma restricted_monoidHom_eq_one (φ : restricted 3 →* K) : φ = 1
 ```
 
-**`LorentzGroup.restricted_le_ker`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean#L86).
+**`LorentzGroup.restricted_le_ker`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean#L86).
 
 > A group homomorphism from the Lorentz group to a compact Hausdorff group sends every
 > element of the restricted Lorentz group to the identity.
@@ -72,7 +72,7 @@ lemma restricted_le_ker (φ : LorentzGroup 3 →* K) : restricted 3 ≤ φ.ker
 
 ## B. Unitary representations
 
-**`LorentzGroup.restricted_monoidHom_unitaryGroup_eq_one`**, a theorem, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean#L100). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/scripts/lint/exemptions/Theorems.txt).
+**`LorentzGroup.restricted_monoidHom_unitaryGroup_eq_one`**, a theorem, [line 100](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean#L100). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/scripts/lint/exemptions/Theorems.txt).
 
 > The no-go theorem for unitary representations of the restricted Lorentz group: a
 > finite-dimensional unitary representation, given here as a group homomorphism to the unitary
@@ -95,4 +95,4 @@ theorem restricted_monoidHom_unitaryGroup_eq_one {n 𝕜 : Type*} [Fintype n] [D
 
 ## Sources
 
-- [Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean)
+- [Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean)

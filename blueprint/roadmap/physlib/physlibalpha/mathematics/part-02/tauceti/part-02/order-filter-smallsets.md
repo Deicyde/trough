@@ -8,7 +8,7 @@ proof: formalized
 
 # Indexing a net by the members of a filter
 
-The module `PhyslibAlpha.Mathematics.TauCeti.Order.Filter.SmallSets`, [PhyslibAlpha/Mathematics/TauCeti/Order/Filter/SmallSets.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Order/Filter/SmallSets.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.Mathematics.TauCeti.Order.Filter.SmallSets`, [PhyslibAlpha/Mathematics/TauCeti/Order/Filter/SmallSets.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/TauCeti/Order/Filter/SmallSets.lean): 1 declaration, 1 with a docstring.
 
 > A family indexed by the members of a filter `l` — a net of the shape `k : {s : Set α // s ∈ l} → β`
 > — is naturally taken along `Filter.comap Subtype.val l.smallSets`, for which `∀ᶠ s in _, p s` says
@@ -31,7 +31,7 @@ The module `PhyslibAlpha.Mathematics.TauCeti.Order.Filter.SmallSets`, [PhyslibAl
 
 ## A. Development
 
-**`TauCeti.comap_val_smallSets_neBot`**, a lemma, [line 49](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Order/Filter/SmallSets.lean#L49).
+**`TauCeti.comap_val_smallSets_neBot`**, a lemma, [line 49](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/TauCeti/Order/Filter/SmallSets.lean#L49).
 
 > **A filter indexes a nontrivial net by its own members.** A net indexed by the members of a
 > filter `l` converges along this filter, the members read through `Filter.smallSets`, so that
@@ -49,4 +49,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/TauCeti/Order/Filter/SmallSets.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Order/Filter/SmallSets.lean)
+- [PhyslibAlpha/Mathematics/TauCeti/Order/Filter/SmallSets.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/TauCeti/Order/Filter/SmallSets.lean)

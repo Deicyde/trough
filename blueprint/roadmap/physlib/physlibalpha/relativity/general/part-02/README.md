@@ -2,23 +2,34 @@
 navigation: transparent
 ---
 
-# Riemann curvature of the static… to Schwarzschild's incompressible…
+# The Reissner–Nordström radial… to Static spherically symmetric…
 
-- [Riemann curvature of the static spherical metric](metrics-spherical-riemanncurv.md)
-- [The Christoffel table of a static spherically symmetric metric](metrics-spherical-tables.md)
+- [The Reissner–Nordström radial profile](metrics-reissnernordstrom.md)
 
-Modules in [Ricci/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Ricci):
+Modules in [Metrics/Conformal/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Metrics/Conformal):
 
-- [Ricci curvature tensor](ricci-basic.md)
-- [Ricci tensor from the Riemann tensor](ricci-ofriemann.md)
-- [Ricci scalar](ricci-scalar.md)
+- [Conformal rescalings of a coordinate metric](metrics-conformal-basic.md)
+- [Christoffel symbols of a conformally rescaled metric](metrics-conformal-christoffel.md)
+- [The Einstein tensor of a conformal rescaling](metrics-conformal-einstein.md)
+- [Null vectors and conformal invariance](metrics-conformal-nullvector.md)
+- [Ricci curvature of a conformal rescaling](metrics-conformal-ricci.md)
+- [The scalar curvature of a conformal rescaling](metrics-conformal-ricciscalar.md)
 
-Modules in [Riemann/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Riemann):
+Modules in [Metrics/Linearized/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Metrics/Linearized):
 
-- [Covariant Riemann curvature tensor](riemann-basic.md)
-- [Kretschmann scalar](riemann-kretschmann.md)
-- [Riemann curvature from connection coefficients](riemann-ofconnection.md)
+- [Linearized metric perturbations](metrics-linearized-basic.md)
+- [Linearized Christoffel symbols](metrics-linearized-christoffel.md)
+- [Linearized Einstein tensor](metrics-linearized-einsteincurv.md)
+- [The linearized vacuum field equations](metrics-linearized-einsteinvacuum.md)
+- [Linearized diffeomorphism gauge transformations](metrics-linearized-gaugetransform.md)
+- [Linearity of the linearized curvature](metrics-linearized-linearity.md)
+- [Lorenz gauge](metrics-linearized-lorenzgauge.md)
+- [Weak-field Newtonian perturbation](metrics-linearized-newtonianperturbation.md)
+- [Plane gravitational waves](metrics-linearized-planewave.md)
+- [Linearized Ricci curvature](metrics-linearized-riccicurv.md)
+- [Linearized Riemann curvature](metrics-linearized-riemanncurv.md)
+- [Trace-reversed metric perturbations](metrics-linearized-tracereversed.md)
 
-Modules in [Schwarzschild/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/Schwarzschild):
+Modules in [Metrics/Spherical/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/Metrics/Spherical):
 
-- [Schwarzschild's incompressible fluid sphere and its junction with the exterior solution](schwarzschild-incompressiblesphere.md)
+- [Static spherically symmetric metrics](metrics-spherical-basic.md)

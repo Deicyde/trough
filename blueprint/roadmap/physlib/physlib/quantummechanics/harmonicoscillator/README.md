@@ -1,13 +1,13 @@
 # HarmonicOscillator
 
-The folder [Physlib/QuantumMechanics/HarmonicOscillator/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HarmonicOscillator): 9 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/QuantumMechanics/HarmonicOscillator/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HarmonicOscillator): 9 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [The quantum harmonic oscillator](basic.md)
 - [Energy eigenstates of the quantum harmonic oscillator](eigenstates.md)
 - [Ladder operators](ladderoperators.md)
 - [Number operators](numberoperator.md)
 
-Modules in [OneDimension/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HarmonicOscillator/OneDimension):
+Modules in [OneDimension/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/QuantumMechanics/HarmonicOscillator/OneDimension):
 
 - [1d Harmonic Oscillator](onedimension-basic.md)
 - [Completeness of the eigenfunctions of the Harmonic Oscillator](onedimension-completeness.md)

@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "api_maps": [
   {
    "file": "Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md",
@@ -9,7 +9,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### Geometric formulation\n\nGeometrically, a gauge theory is described in terms of a principal bundle with the gauge group G\nas its fiber, whose gauge transformations are the continuous, fiber-preserving maps of the bundle\nthat commute with the right action of G. [19] Gauge transformations form a group. [20] The gauge\nfield is a connection on the principal bundle. [TODO]\n\nOver spacetime we work with the trivial bundle, the product of spacetime with the gauge\ngroup. [21] On the trivial bundle a connection is determined by its restriction to the identity\nsection, the gauge potential A, a one-form on spacetime with values in the Lie algebra of the\ngauge group. [22] The gauge transformations of the trivial bundle are exactly the continuous maps\nfrom spacetime to the gauge group. [23] Transporting the connection by a smooth gauge\ntransformation U and restricting it again gives the transformation law A ↦ Ad_U A − (∂U) U⁻¹, an\naction of the smooth gauge transformations on potentials. [24] For a unitary gauge group A is\nanti-Hermitian, so a = −i A is Hermitian. [25] In terms of a the law reads\na ↦ U a U⁻¹ + i (∂U) U⁻¹, the convention of the local formulation below. [26]\n\n### Local formulation\n\nDespite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\nWe first introduce a general concept called *local gauge data*, which abstractly encapsulates\nall the information needed to describe gauge transformations and gauge fields at a\nsingle spacetime point.\n\n#### Local gauge data\n\nIf one only cares about local gauge transformations, one can ask what data is needed at a point x.\nLet G be the gauge group and 𝔤 its Lie algebra. A local Lagrangian sees a gauge transformation only\nthrough its action on the fields and finitely many of their derivatives at x, and so only through\nthe Taylor series of the gauge transformation at x. If every smooth function is an allowed gauge\ntransformation, Borel's theorem shows that every Taylor series compatible with G arises, convergent\nor not. These Taylor series, the jets at x, form a group G_J, and their infinitesimal counterparts a\nLie algebra 𝔤_J over ℝ.\n\nSo at x, a gauge transformation is replaced by its jet U ∈ G_J, and an infinitesimal gauge\ntransformation by a jet a ∈ 𝔤_J. The data needed at x is whatever enters the transformation laws. A\ngauge field A_μ is Lie algebra valued, and under U it transforms as A_μ ↦ Ad_U A_μ + θ_μ(U). Here\nAd_U is the adjoint action, U A_μ U⁻¹ for a matrix group, and θ_μ(U) = i (∂_μ U) U⁻¹ is the\nMaurer–Cartan form, the inhomogeneous term that makes A_μ a gauge field rather than a matter field.\nA Lagrangian also involves derivatives of the gauge field, as in the field strength\nF_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆ with ⁅A, B⁆ = i (AB − BA), so one needs the spacetime\nderivatives ∂_μ of Lie algebra jets, together with multiplication by a coordinate x_μ to build jets\nwith prescribed derivatives. Finally, a jet can be evaluated at x, giving U(x) ∈ G and a(x) ∈ 𝔤, and\na global gauge transformation g ∈ G, or c ∈ 𝔤, gives a constant jet. We define *local gauge data* to\nbe exactly this information: G, 𝔤, G_J, 𝔤_J and these operations, subject to the rules that make the\ntransformation laws consistent. Among them are the Leibniz rules\n∂_μ ⁅a, b⁆ = ⁅∂_μ a, b⁆ + ⁅a, ∂_μ b⁆ and ∂_μ (x_ν a) = x_ν ∂_μ a + δ_μν a; the cocycle law\nθ_μ(UV) = θ_μ(U) + Ad_U θ_μ(V), which says that transforming A_μ by V and then by U is the same as\ntransforming by UV; and ∂_μ θ_ν(U) − ∂_ν θ_μ(U) + ⁅θ_μ(U), θ_ν(U)⁆ = 0, which says that a pure-gauge\nfield has vanishing field strength. [9]\n\nEvery g ∈ G is the value at x of its constant jet, so evaluation G_J → G is surjective and the\ninclusion of constants G → G_J is injective; the same holds for 𝔤_J → 𝔤 and 𝔤 → 𝔤_J. [10] Applied to\nconstant jets, the rules for G_J and 𝔤_J show that Ad_g is a Lie algebra automorphism of 𝔤 for every\ng ∈ G, and that ∂_μ commutes with Ad_g. [11]\n\nFor a multiset s of directions, the iterated derivative ∂_s applies ∂_μ once for each μ in s. It\nsatisfies ∂_(s + t) = ∂_s ∂_t and the iterated Leibniz rule ∂_s ⁅a, b⁆ = Σ ⁅∂_s₁ a, ∂_s₂ b⁆, the sum\nrunning over the ways of splitting s as s₁ + s₂. If s is non-empty then ∂_s c = 0 for every constant\nc ∈ 𝔤, and ∂_s commutes with Ad_g for g ∈ G. [12] The value (∂_s (x_μ a))(x) is the number of times\nμ occurs in s, multiplied by (∂_(s − μ) a)(x). [13]\n\nA morphism of local gauge data consists of maps G → G', 𝔤 → 𝔤', G_J → G'_J and 𝔤_J → 𝔤'_J compatible\nwith all of the operations above. It intertwines Ad on 𝔤 and 𝔤', and commutes with ∂_s. [14]\nMorphisms have identities and compose. [15] A homomorphism of Lie groups induces a morphism of local\ngauge data. [TODO]\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [16] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [17] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [18]\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
+     "text": "### Geometric formulation\n\nGeometrically, a gauge theory is described in terms of a principal bundle with the gauge group G\nas its fiber, whose gauge transformations are the continuous, fiber-preserving maps of the bundle\nthat commute with the right action of G. [19] Gauge transformations form a group. [20] The gauge\nfield is a connection on the principal bundle. [TODO]\n\nOver spacetime we work with the trivial bundle, the product of spacetime with the gauge\ngroup. [21] On the trivial bundle a connection is determined by its restriction to the identity\nsection, the gauge potential A, a one-form on spacetime with values in the Lie algebra of the\ngauge group. [22] The gauge transformations of the trivial bundle are exactly the continuous maps\nfrom spacetime to the gauge group. [23] Transporting the connection by a smooth gauge\ntransformation U and restricting it again gives the transformation law A ↦ Ad_U A − (∂U) U⁻¹, an\naction of the smooth gauge transformations on potentials. [24] For a unitary gauge group A is\nanti-Hermitian, so a = −i A is Hermitian. [25] In terms of a the law reads\na ↦ U a U⁻¹ + i (∂U) U⁻¹. [26]\n\n### Local formulation\n\nDespite the geometric formulation being global, in practice gauge theories are often described\nlocally. This local formulation is what is commonly used in physics, particularly in the context of\nelectromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [15] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [16] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [17] U(1) is the group\nof unitary 1 × 1 matrices, the phases acting on a charged field. [27] The product of two global\ngauge groups is the group of block-diagonal matrices diag(g₁, g₂), with g₁ and g₂ in the two\ngroups. [18]\n\n#### Gauge jets\n\nA local Lagrangian sees a gauge transformation only through its action on the fields and finitely\nmany of their derivatives at a point x, and so only through its Taylor series at x, its jet. For a\nglobal gauge group G with Lie algebra 𝔤, a Lie algebra jet is a matrix of formal Taylor series whose\nderivatives at x all lie in 𝔤, and these jets form a Lie algebra 𝔤_J over ℝ. [9] A gauge jet is an\ninvertible matrix of formal Taylor series U whose value at x lies in G and for which (∂_μ U) U⁻¹ is\na Lie algebra jet, and the gauge jets form a group G_J. [10] Evaluation at x is a homomorphism from\nG_J to G, and a global gauge transformation g ∈ G gives a constant jet whose value at x is g. [11]\nIn the same way a Lie algebra jet has a value in 𝔤, and c ∈ 𝔤 gives a constant jet with value\nc. [12]\n\nWhen a gauge field transforms, the right Maurer–Cartan form ω_μ = (∂_μ U) U⁻¹ supplies the\ninhomogeneous term. Its cocycle law describes how that term combines under successive gauge\ntransformations. [13] Its structure equation ∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν] says that a\npure-gauge field has vanishing field strength. [14]\n\nOn four-dimensional spacetime, taking the Taylor series at x defines a group homomorphism J\nfrom the smooth gauge transformations of the geometric formulation to G_J. The jet J(U) has\nvalue U(x) at x and Maurer–Cartan form ω_μ(J(U)) = J((∂_μ U) U⁻¹). [29]\n\nEach component A_μ of a smooth gauge potential gives a Lie algebra jet J(A_μ). Transforming\nthe potential by U and then taking its jet gives the same result as transforming the jet by\nJ(U): J(A_μ) ↦ J(U) J(A_μ) J(U)⁻¹ − ω_μ(J(U)). The same law holds for a connection on the\ntrivial bundle via its potential on the identity section. [30]\n\nEvery formal complex Taylor series is the Taylor series at x of a smooth complex-valued function\non spacetime, by Borel's theorem. [TODO] For U(1) and SU(n), taking Taylor series identifies the\nsmooth local gauge transformations, modulo agreement of all derivatives at x, with the gauge\njets. [TODO] Progress on this identification is tracked in a GitHub issue {6}.\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1] Its elements act on\nℂ³ ⊕ ℂ² ⊕ ℂ by the block-diagonal matrices diag(g₃, g₂, u), which form a global gauge group. [28]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
     }
    ],
    "lean": {
@@ -74,77 +74,13 @@
       "gaugeTransform_equivariant"
      ]
     },
-    "9": {
-     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
-     "names": [
-      "LocalGaugeData"
-     ]
-    },
-    "10": {
-     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
-     "names": [
-      "LocalGaugeData.eval_surjective",
-      "LocalGaugeData.ofConstant_injective",
-      "LocalGaugeData.evalLie_surjective",
-      "LocalGaugeData.ofConstantLie_injective"
-     ]
-    },
-    "11": {
-     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
-     "names": [
-      "LocalGaugeData.adjoint_bracket",
-      "LocalGaugeData.deriv_adjointJ_ofConstant"
-     ]
-    },
-    "12": {
-     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
-     "names": [
-      "LocalGaugeData.iteratedDeriv",
-      "LocalGaugeData.iteratedDeriv_zero",
-      "LocalGaugeData.iteratedDeriv_cons",
-      "LocalGaugeData.iteratedDeriv_add",
-      "LocalGaugeData.iteratedDeriv_singleton",
-      "LocalGaugeData.iteratedDeriv_bracket",
-      "LocalGaugeData.iteratedDeriv_ofConstantLie_of_ne_zero",
-      "LocalGaugeData.iteratedDeriv_adjointJ_ofConstant"
-     ]
-    },
-    "13": {
-     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
-     "names": [
-      "LocalGaugeData.evalLie_iteratedDeriv_mulCoord"
-     ]
-    },
-    "14": {
-     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
-     "names": [
-      "LocalGaugeData.Hom",
-      "LocalGaugeData.Hom.lie_adjoint",
-      "LocalGaugeData.Hom.lieJ_iteratedDeriv"
-     ]
-    },
     "15": {
-     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
-     "names": [
-      "LocalGaugeData.Hom.id",
-      "LocalGaugeData.Hom.comp"
-     ]
-    },
-    "16": {
      "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
      "names": [
       "GlobalGaugeGroup"
      ]
     },
     "17": {
-     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
-     "names": [
-      "GlobalGaugeGroup.ofSubmonoid",
-      "GlobalGaugeGroup.mem_ofSubmonoid_iff",
-      "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem"
-     ]
-    },
-    "18": {
      "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean",
      "names": [
       "GlobalGaugeGroup.SU",
@@ -153,66 +89,30 @@
       "GlobalGaugeGroup.SU.groupEquiv"
      ]
     },
-    "19": {
-     "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+    "18": {
+     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Prod.lean",
      "names": [
-      "GlobalGaugeGroup.GaugeTransform"
+      "GlobalGaugeGroup.prod",
+      "GlobalGaugeGroup.mem_prod_iff",
+      "GlobalGaugeGroup.prodGroupEquiv"
      ]
     },
-    "20": {
-     "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+    "27": {
+     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1.lean",
      "names": [
-      "GlobalGaugeGroup.GaugeTransform.instGroup"
-     ]
-    },
-    "21": {
-     "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
-     "names": [
-      "GlobalGaugeGroup.TrivialBundle"
-     ]
-    },
-    "22": {
-     "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
-     "names": [
-      "GlobalGaugeGroup.TrivialConnection",
-      "GlobalGaugeGroup.GaugePotential",
-      "GlobalGaugeGroup.TrivialConnection.potentialEquiv"
-     ]
-    },
-    "23": {
-     "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
-     "names": [
-      "GlobalGaugeGroup.GaugeTransform.ofContinuousMap",
-      "GlobalGaugeGroup.GaugeTransform.trivialEquiv"
-     ]
-    },
-    "24": {
-     "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
-     "names": [
-      "GlobalGaugeGroup.TrivialConnection.smul_form",
-      "GlobalGaugeGroup.TrivialConnection.potential_smul",
-      "GlobalGaugeGroup.GaugePotential.smul_form"
-     ]
-    },
-    "25": {
-     "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
-     "names": [
-      "GlobalGaugeGroup.GaugePotential.isHermitian_neg_I_smul_form"
-     ]
-    },
-    "26": {
-     "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
-     "names": [
-      "GlobalGaugeGroup.GaugePotential.neg_I_smul_smul_form"
+      "GlobalGaugeGroup.U1",
+      "GlobalGaugeGroup.mem_U1_iff_mem_unitaryGroup",
+      "GlobalGaugeGroup.U1.groupEquiv"
      ]
     }
    },
    "references": {
     "1": "Electromagnetic Potential API map — Physlib/Electromagnetism/Kinematics/API-map.md",
-    "2": "Wikipedia, Mathematical descriptions of the electromagnetic field, Gauge freedom, https://en.wikipedia.org/wiki/Mathematical_descriptions_of_the_electromagnetic_field#Gauge_freedom",
+    "2": "Wikipedia, Mathematical descriptions of the electromagnetic field, [Gauge freedom](https://en.wikipedia.org/wiki/Mathematical_descriptions_of_the_electromagnetic_field#Gauge_freedom)",
     "3": "Standard Model gauge group API map — Physlib/Particles/StandardModel/GaugeGroup/API-map.md",
-    "4": "Wikipedia, Gauge theory, https://en.wikipedia.org/wiki/Gauge_theory",
-    "5": "Physlib GitHub issue #859, https://github.com/leanprover-community/physlib/issues/859"
+    "4": "Wikipedia, Gauge theory, <https://en.wikipedia.org/wiki/Gauge_theory>",
+    "5": "Physlib GitHub issue #859, <https://github.com/leanprover-community/physlib/issues/859>",
+    "6": "Physlib GitHub issue #1978, <https://github.com/leanprover-community/physlib/issues/1978>"
    }
   },
   {
@@ -1200,7 +1100,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### Geometry and the FLRW model\n\nThe constant-time slices have one of three spatial geometries, spherical, flat or saddle, with\nmetric profile giving the transverse radius k sin(r/k), r, or k sinh(r/k) in the three\ncases. [1] The flat geometry is the large-radius limit of the curved ones: the profiles of the\nspherical and saddle geometries tend to the flat profile as the curvature radius tends to\ninfinity. [2]\n\nAn FLRW model is a scale factor, positive and twice differentiable on an open interval of cosmic\ntime {1}, together with a spatial geometry. [3] The spatial geometry supplies the curvature\nparameter of the Friedmann equations, positive for the spherical geometry, zero for the flat one\nand negative for the saddle one. [3] (For the Robertson–Walker metric see Weinberg {2} and\nBaumann {3}.)\n\n### The Friedmann equations\n\nThe first-order Friedmann equation (∂ₜ a / a)² = (8πG/3) ρ − k c² / a² + Λ c² / 3 relates a\nscale factor and an energy density, with the curvature parameter explicit; the second-order\nFriedmann equation ∂ₜ ∂ₜ a / a = −(4πG/3) (ρ + 3 p / c²) + Λ c² / 3 involves a pressure as well\nand has no curvature term. The cosmological constant, Newton's constant and the speed of light\nappear explicitly in both; the speed of light is positive by construction, so no result needs a\nhypothesis on it. [8]\n\nA cosmic fluid is an energy density and a pressure, each a function of cosmic time; the empty\nfluid has zero density and pressure. [4] A model filled with a fluid solves the Friedmann equations\nwhen both hold on the interval of the model, the curvature parameter being read off the spatial\ngeometry. [4] Every such solution satisfies the continuity equation [5] and the closure relation\nof the density parameters. [6] The de Sitter model at all times, and the Milne model after its\nBig Bang, each filled with the empty fluid, solve the Friedmann equations. [17][7] The flat\npower-law models, filled with their fluid, solve the Friedmann equations on t > 0 for the matching\nequation of state. [25] The radiation-dominated and Einstein–de Sitter models are the cases n = 1/2\nand n = 2/3, and after their Big Bang they too solve the Friedmann equations. [26][27]\n\n### Hubble and deceleration parameters\n\nThe Hubble parameter H = ∂ₜ a / a is a function of the scale factor and cosmic time, and is\nnonzero wherever the scale factor and its derivative both are. [9] The present time t₀ of a\nmodel is an instant in its interval, a datum of the model rather than a free instant, and the\nHubble constant H₀ is the Hubble parameter at t₀, nonzero when the scale factor has nonzero\nderivative there. [9] The deceleration parameter is\nq = −(∂ₜ ∂ₜ a) a / (∂ₜ a)². The derivative ∂ₜ H obeys the quotient-rule formula, q equals\n−(1 + (∂ₜ H) / H²) and ∂ₜ H equals −H² (1 + q), and ∂ₜ H < 0 holds exactly when q > −1, both\npointwise and in existential form. [10]\n\n### Matter content\n\nThe continuity equation ∂ₜ ρ + 3 H (ρ + P/c²) = 0 of the cosmic fluid holds at an instant\nwhenever the first-order Friedmann equation holds throughout a neighbourhood of that instant\ntogether with the second-order equation; conversely, the second-order equation follows from the\nfirst-order equation and the continuity equation wherever the scale factor is changing. [11]\n(See Dodelson and Schmidt {4} for the smooth, expanding universe.)\n\nUnder the barotropic equation of state P = w ρ c², the continuity equation implies the density\nscaling law ρ t = ρ t₀ (a t / a t₀)^(−3(1+w)), and conversely; dust, radiation and vacuum energy\nare special cases. [12] The cosmological constant is itself a fluid, with density\nρ_Λ = Λ c² / (8πG) and pressure p_Λ = −ρ_Λ c², and folding it into the cosmic fluid gives the\nfluid with density ρ + ρ_Λ and pressure p + p_Λ. [18] Each Friedmann equation with a cosmological\nconstant is equivalent to the same equation without one for the combined fluid, and that\npressure is the w = −1 barotropic pressure of that density. [13] Hence a solution of the Friedmann\nequations with Λ is a solution without Λ for the combined fluid. [19]\n\n### Density parameters, the standard model and the age\n\nThe critical density of an FLRW model is ρ_cr = 3 H² / (8πG), and the density parameters are\nΩ = ρ / ρ_cr for a cosmic fluid in the model, Ω_K = −k c² / (H² a²), k being the curvature parameter\nof its spatial geometry, and Ω_Λ = Λ c² / (3 H²), the density parameter of the cosmological constant\nas a fluid; folding the cosmological constant into the fluid adds Ω_Λ to its density parameter. [14]\nFor a solution of the Friedmann equations, the first-order equation is the closure relation\nΩ + Ω_Λ + Ω_K = 1 at the times of its interval at which H ≠ 0. [6]\n\nThe standard cosmological model has reduced Hubble function\nE(x)² = Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻², with H = H₀ E(a / a₀) for a solution of the Friedmann\nequations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two\ntimes of its interval, and with radiation–matter and matter–Λ equality scale factors. A further\nfluid, such as dark energy, whose density has diluted by a factor g between the two times adds\nthe term Ω_x g to E(x)². [15] The age\nof the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)). [16]\n\n### Energy conditions and acceleration\n\nThe null, weak, strong and dominant energy conditions of the cosmic fluid are defined, with the\nimplications between them: the dominant condition implies the weak one, and the weak and strong\nconditions each imply the null one. [20] On the interval of a solution of the Friedmann equations\nthe universe accelerates, 0 < ∂ₜ ∂ₜ a, exactly when ρ + 3 p / c² < 0, without and with Λ; and the\ndeceleration parameter is q = ½ Σ_i Ω_i (1 + 3 w_i) in terms of the density parameters of\nbarotropic components, with its ΛCDM special case. [21]\n\n### Eternal expansion and the Big Bang\n\nAn FLRW model that decelerates on its interval and is expanding at t₀ lies below its tangent line\nat t₀, so it cannot be defined earlier than t₀ − 1 / H(t₀) and its interval is bounded below. [22]\nOn the interval of a solution, for a spatial geometry of non-positive curvature, 0 ≤ Λ and positive\ndensity, the expansion never stops; with 0 ≤ ρ, 0 ≤ p and Λ = 0 the solution decelerates, so it\nhas a Big Bang in the finite past. [23] The de Sitter model, by contrast, is defined at all times.\n[24]\n\n### Distances, redshift and horizons\n\nThe distances are defined for an FLRW model, at the times of its interval. The comoving distance\nof a source emitting at t and observed at t₀ is χ = c ∫ dτ / a from t to t₀, so that\n∂ₜ χ = −c / a. The redshift is 1 + z = a(t₀) / a(t), with ∂ₜ z = −(1 + z) H, and ∂ₜ a = a H;\ncombining the two, ∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z, the change of variables dχ = c dz / H for\na(t₀) = 1. The proper distance D = a χ obeys the Hubble–Lemaître law ∂ₜ D = H D, and the recession\nvelocity ∂ₜ D equals c exactly at the Hubble radius R_H = c / H, which is positive when H > 0\nand satisfies H R_H = c. [28] The transverse comoving\ndistance r(χ) is the profile of the spatial geometry of the model. With K its curvature parameter\nand curvature radius 1 / √|K|, it is (1 / √K) sin(√K χ), χ or (1 / √(−K)) sinh(√(−K) χ) for\npositive, zero or negative K. The particle and event horizons at t integrate c / a over the times\nof the interval before and after t, and the particle horizon of the Einstein–de Sitter model is\n3 c t₀^(2/3) t^(1/3). [29]\n\nThe energy of a photon scales as E ∝ 1 / a along its null geodesic, and the comoving distance is\nthe integral χ = c ∫ dz / H(z) in the redshift for a(t₀) = 1. [TODO]"
+     "text": "### Geometry and the FLRW model\n\nThe constant-time slices have one of three spatial geometries, spherical, flat or saddle, with\nmetric profile giving the transverse radius k sin(r/k), r, or k sinh(r/k) in the three\ncases. [1] The flat geometry is the large-radius limit of the curved ones: the profiles of the\nspherical and saddle geometries tend to the flat profile as the curvature radius tends to\ninfinity. [2]\n\nAn FLRW model is a scale factor, positive and twice differentiable on an open interval of cosmic\ntime {1}, together with a spatial geometry. [3] The spatial geometry supplies the curvature\nparameter of the Friedmann equations, positive for the spherical geometry, zero for the flat one\nand negative for the saddle one. [3] (For the Robertson–Walker metric see Weinberg {2} and\nBaumann {3}.)\n\n### The Friedmann equations\n\nThe first-order Friedmann equation (∂ₜ a / a)² = (8πG/3) ρ − k c² / a² + Λ c² / 3 relates a\nscale factor and an energy density, with the curvature parameter explicit; the second-order\nFriedmann equation ∂ₜ ∂ₜ a / a = −(4πG/3) (ρ + 3 p / c²) + Λ c² / 3 involves a pressure as well\nand has no curvature term. The cosmological constant, Newton's constant and the speed of light\nappear explicitly in both; the speed of light is positive by construction, so no result needs a\nhypothesis on it. [8]\n\nA cosmic fluid is an energy density and a pressure, each a function of cosmic time; the empty\nfluid has zero density and pressure. [4] A model filled with a fluid solves the Friedmann equations\nwhen both hold on the interval of the model, the curvature parameter being read off the spatial\ngeometry. [4] Every such solution satisfies the continuity equation [5] and the closure relation\nof the density parameters. [6] The de Sitter model at all times, and the Milne model after its\nBig Bang, each filled with the empty fluid, solve the Friedmann equations. [17][7] The flat\npower-law models, filled with their fluid, solve the Friedmann equations on t > 0 for the matching\nequation of state. [25] The radiation-dominated and Einstein–de Sitter models are the cases n = 1/2\nand n = 2/3, and after their Big Bang they too solve the Friedmann equations. [26][27]\n\n### Hubble and deceleration parameters\n\nThe Hubble parameter H = ∂ₜ a / a is a function of the scale factor and cosmic time, and is\nnonzero wherever the scale factor and its derivative both are. [9] The present time t₀ of a\nmodel is an instant in its interval, a datum of the model rather than a free instant, and the\nHubble constant H₀ is the Hubble parameter at t₀, nonzero when the scale factor has nonzero\nderivative there. [9] The deceleration parameter is\nq = −(∂ₜ ∂ₜ a) a / (∂ₜ a)². The derivative ∂ₜ H obeys the quotient-rule formula, q equals\n−(1 + (∂ₜ H) / H²) and ∂ₜ H equals −H² (1 + q), and ∂ₜ H < 0 holds exactly when q > −1, both\npointwise and in existential form. [10]\n\n### Matter content\n\nThe continuity equation ∂ₜ ρ + 3 H (ρ + P/c²) = 0 of the cosmic fluid holds at an instant\nwhenever the first-order Friedmann equation holds throughout a neighbourhood of that instant\ntogether with the second-order equation; conversely, the second-order equation follows from the\nfirst-order equation and the continuity equation wherever the scale factor is changing. [11]\n(See Dodelson and Schmidt {4} for the smooth, expanding universe.)\n\nUnder the barotropic equation of state P = w ρ c², the continuity equation implies the density\nscaling law ρ t = ρ t₀ (a t / a t₀)^(−3(1+w)), and conversely; dust, radiation and vacuum energy\nare special cases. [12] The cosmological constant is itself a fluid, with density\nρ_Λ = Λ c² / (8πG) and pressure p_Λ = −ρ_Λ c², and folding it into the cosmic fluid gives the\nfluid with density ρ + ρ_Λ and pressure p + p_Λ. [18] Each Friedmann equation with a cosmological\nconstant is equivalent to the same equation without one for the combined fluid, and that\npressure is the w = −1 barotropic pressure of that density. [13] Hence a solution of the Friedmann\nequations with Λ is a solution without Λ for the combined fluid. [19]\n\n### Density parameters, the standard model and the age\n\nThe critical density of an FLRW model is ρ_cr = 3 H² / (8πG), and the density parameters are\nΩ = ρ / ρ_cr for a cosmic fluid in the model, Ω_K = −k c² / (H² a²), k being the curvature parameter\nof its spatial geometry, and Ω_Λ = Λ c² / (3 H²), the density parameter of the cosmological constant\nas a fluid; folding the cosmological constant into the fluid adds Ω_Λ to its density parameter. [14]\nFor a solution of the Friedmann equations, the first-order equation is the closure relation\nΩ + Ω_Λ + Ω_K = 1 at the times of its interval at which H ≠ 0. [6]\n\nThe standard cosmological model has reduced Hubble function\nE(x)² = Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻², or Ω_Λ + Ω_m (1 + z)³ + Ω_r (1 + z)⁴ + Ω_K (1 + z)² in\nthe redshift z with x = 1 / (1 + z), with H = H₀ E(a / a₀) for a solution of the Friedmann\nequations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two\ntimes of its interval, and with radiation–matter and matter–Λ equality scale factors. A further\nfluid, such as dark energy, whose density has diluted by a factor g between the two times adds\nthe term Ω_x g to E(x)². [15] The age\nof the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)); it is 2 / (3 H₀) for matter alone and\n1 / (2 H₀) for radiation alone. [16]\n\n### Energy conditions and acceleration\n\nThe null, weak, strong and dominant energy conditions of the cosmic fluid are defined, with the\nimplications between them: the dominant condition implies the weak one, and the weak and strong\nconditions each imply the null one. [20] On the interval of a solution of the Friedmann equations\nthe universe accelerates, 0 < ∂ₜ ∂ₜ a, exactly when ρ + 3 p / c² < 0, without and with Λ; and the\ndeceleration parameter is q = ½ Σ_i Ω_i (1 + 3 w_i) in terms of the density parameters of\nbarotropic components, with its ΛCDM special case. [21]\n\n### Eternal expansion and the Big Bang\n\nAn FLRW model that decelerates on its interval and is expanding at t₀ lies below its tangent line\nat t₀, so it cannot be defined earlier than t₀ − 1 / H(t₀) and its interval is bounded below. [22]\nOn the interval of a solution, for a spatial geometry of non-positive curvature, 0 ≤ Λ and positive\ndensity, the expansion never stops; with 0 ≤ ρ, 0 ≤ p and Λ = 0 the solution decelerates, so it\nhas a Big Bang in the finite past. [23] The de Sitter model, by contrast, is defined at all times.\n[24]\n\n### Distances, redshift and horizons\n\nThe distances are defined for an FLRW model, at the times of its interval. The comoving distance\nof a source emitting at t and observed at t₀ is χ = c ∫ dτ / a from t to t₀, so that\n∂ₜ χ = −c / a. The redshift is 1 + z = a(t₀) / a(t), with ∂ₜ z = −(1 + z) H, and ∂ₜ a = a H;\ncombining the two, ∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z, the change of variables dχ = c dz / H for\na(t₀) = 1. The proper distance D = a χ obeys the Hubble–Lemaître law ∂ₜ D = H D, and the recession\nvelocity ∂ₜ D equals c exactly at the Hubble radius R_H = c / H, which is positive when H > 0\nand satisfies H R_H = c. [28] The transverse comoving\ndistance r(χ) is the profile of the spatial geometry of the model. With K its curvature parameter\nand curvature radius 1 / √|K|, it is (1 / √K) sin(√K χ), χ or (1 / √(−K)) sinh(√(−K) χ) for\npositive, zero or negative K. The particle and event horizons at t integrate c / a over the times\nof the interval before and after t, and the particle horizon of the Einstein–de Sitter model is\n3 c t₀^(2/3) t^(1/3). [29]\n\nThe energy of a photon scales as E ∝ 1 / a along its null geodesic, and the comoving distance is\nthe integral χ = c ∫ dz / H(z) in the redshift for a(t₀) = 1. [TODO]"
     }
    ],
    "lean": {
@@ -1329,6 +1229,7 @@
      "file": "Physlib/Cosmology/FLRW/ReducedHubble.lean",
      "names": [
       "reducedHubble",
+      "reducedHubble_one_div_one_add",
       "FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters",
       "FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters_add",
       "FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble",
@@ -1341,7 +1242,9 @@
      "file": "Physlib/Cosmology/FLRW/Age.lean",
      "names": [
       "age",
-      "age_eq"
+      "age_eq",
+      "age_reducedHubble_einsteinDeSitter",
+      "age_reducedHubble_radiation"
      ]
     },
     "17": {
@@ -1766,7 +1669,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### The full gauge group\n\nThe full gauge group is SU(3) × SU(2) × U(1); it projects onto each of its three factors, and an\nelement is determined by its three projections. [1] Its star operation commutes with the three\nprojections. [2] Sending a phase a to the diagonal matrix diag(a, ā) gives a homomorphism from\nU(1) into SU(2); an element of SU(2) with vanishing upper-right entry is of this form. The electromagnetic U(1), generated by Q = T₃ + Y, embeds in the gauge group as u ↦ (1, diag(u³, ū³), u), fixing a nonzero Higgs vacuum of the form (0, v). Its projections onto SU(3), SU(2) and U(1) are computed explicitly. [3]\nThe unbroken gauge group SU(3) × U(1)_EM, color together with electromagnetism, is a group in its\nown right, included in the gauge group as (h, u) ↦ (h, diag(u³, ū³), u), with its projections\ncomputed explicitly. [13]\nThe gauge groups are Lie groups. [11][TODO]\nThe gauge bundle over spacetime and its global sections, the gauge transformations, are built\nfrom the full gauge group. [12][TODO]\n\n### Central subgroups and quotients\n\nThe sixth roots of unity embed in the gauge group as a central subgroup, built factor by factor;\nmembership in it has an explicit description, and it is normal. [4] The quotient of the gauge\ngroup by that subgroup is a group, with its projection from the full group. [5] The second roots\nof unity form a central subgroup contained in the sixth-roots subgroup, with its own\nquotient. [6] So do the third roots of unity. [7] The center of the full gauge group is\ncharacterized exactly, and not merely shown to contain these subgroups. [TODO]\n\nThe choice of quotient, which the physics known so far does not settle {1}, is itself a parameter,\nranging over the sixth, second and third roots of unity and the trivial quotient; for each choice\nthere is a gauge group and a central subgroup, normal and contained in the sixth-roots subgroup. [8]\nA single quotient map out of the full gauge group serves every choice: it is computed on each\ncentral embedding, and its kernel is exactly the chosen subgroup. [9]\n\n### Higgs-sector representations and beyond\n\nOn the two-dimensional complex space of the Higgs sector {2}, U(1) acts by a representation and\nSU(2) by its fundamental action, and the two commute. [10] The fermionic content of the Standard\nModel, together with its representations of the gauge group, forms a single structure. [TODO]"
+     "text": "### The full gauge group\n\nThe full gauge group is SU(3) × SU(2) × U(1); it projects onto each of its three factors, and an\nelement is determined by its three projections. [1] Its star operation commutes with the three\nprojections. [2] Sending a phase a to the diagonal matrix diag(a, ā) gives a homomorphism from\nU(1) into SU(2); an element of SU(2) with vanishing upper-right entry is of this form. The electromagnetic U(1), generated by Q = T₃ + Y, embeds in the gauge group as u ↦ (1, diag(u³, ū³), u), fixing a nonzero Higgs vacuum of the form (0, v). Its projections onto SU(3), SU(2) and U(1) are computed explicitly. [3]\nThe unbroken gauge group SU(3) × U(1)_EM, color together with electromagnetism, is a group in its\nown right, included in the gauge group as (h, u) ↦ (h, diag(u³, ū³), u), with its projections\ncomputed explicitly. [13]\nThe full, unquotiented group is a real analytic Lie group. The regularity of a transformation can\nbe checked through the color and weak matrix entries and the complex hypercharge phase, including\non a chosen region of spacetime. [14] The quotient groups are Lie groups. [11][TODO]\nThe gauge bundle over spacetime is the trivial bundle with the full gauge group as fiber.\nIn its product trivialization, sections describe gauge transformations as group-valued fields.\n[12][TODO]\n\n### Central subgroups and quotients\n\nThe sixth roots of unity embed in the gauge group as a central subgroup, built factor by factor;\nmembership in it has an explicit description, and it is normal. [4] The quotient of the gauge\ngroup by that subgroup is a group, with its projection from the full group. [5] The second roots\nof unity form a central subgroup contained in the sixth-roots subgroup, with its own\nquotient. [6] So do the third roots of unity. [7] The center of the full gauge group is\ncharacterized exactly, and not merely shown to contain these subgroups. [TODO]\n\nThe choice of quotient, which the physics known so far does not settle {1}, is itself a parameter,\nranging over the sixth, second and third roots of unity and the trivial quotient; for each choice\nthere is a gauge group and a central subgroup, normal and contained in the sixth-roots subgroup. [8]\nA single quotient map out of the full gauge group serves every choice: it is computed on each\ncentral embedding, and its kernel is exactly the chosen subgroup. [9]\n\n### Higgs-sector representations and beyond\n\nOn the two-dimensional complex space of the Higgs sector {2}, U(1) acts by a representation and\nSU(2) by its fundamental action, and the two commute. [10] The fermionic content of the Standard\nModel, together with its representations of the gauge group, forms a single structure. [TODO]"
     }
    ],
    "lean": {
@@ -1889,7 +1792,6 @@
     "11": {
      "file": "Physlib/Particles/StandardModel/GaugeGroup/Basic.lean",
      "names": [
-      "gaugeGroupI_lie",
       "gaugeGroup_lie"
      ]
     },
@@ -1909,10 +1811,18 @@
       "incl_toSU2",
       "incl_toU1"
      ]
+    },
+    "14": {
+     "file": "Physlib/Particles/StandardModel/GaugeGroup/Lie.lean",
+     "names": [
+      "gaugeGroupI_lie",
+      "GaugeGroupI.contMDiffOn_iff_components",
+      "GaugeGroupI.contMDiff_iff_components"
+     ]
     }
    },
    "references": {
-    "1": "D. Tong, *Line Operators in the Standard Model*, JHEP 07 (2017) 104, arXiv:1705.01853, https://arxiv.org/abs/1705.01853",
+    "1": "D. Tong, *Line Operators in the Standard Model*, JHEP 07 (2017) 104, sections 1 and 3, pp. 1-2: https://arxiv.org/pdf/1705.01853#page=2; pp. 7-8: https://arxiv.org/pdf/1705.01853#page=8 [ref: tong_line_operators_sm]",
     "2": "Higgs field API map — Physlib/Particles/StandardModel/HiggsBoson/API-map.md"
    }
   },
@@ -5277,7 +5187,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### Wavevectors and their basic structure\n\nA wavevector is identified by its $d$ real coordinates. [1]\nWavevector space has a distinguished zero and is a vector space over the reals:\nwavevectors may be added, subtracted and multiplied by real numbers. [2]\nIt has both a norm and inner product structure with which it is isometric\nto standard $d$-dimensional Euclidean space. [3]\nIt has an orthonormal set of basis vectors, and for each basis vector\nthere is a corresponding coordinate function given by orthogonal projection. [4]\nWavevectors carry units of inverse-length and are rescaled\nunder a change of inverse-length unit. [TODO]\n\n### Derivatives\n\nFunctions from wavevector space into a normed space can be differentiated along\nthe coordinate directions; the partial derivatives satisfy the usual linearity properties,\nproduct rule and power rule. [5]\nThe gradient, divergence, laplacian and curl are defined for functions of wavevector. [TODO]\n\n### Duality with Space\n\nThere is a natural pairing of wavevector space with spatial displacements in Space {1}:\nfor a given wavevector $k$ and point in space $x$ the pairing $k\\cdot x = \\sum_i k_ix^i$\ngives the phase difference relative to some fixed reference point. [6]\nFixing a wavevector $k$ gives its dual functional $x \\mapsto k\\cdot x$ on space and similarly\nfixing a displacement $x$ gives its dual functional $k \\mapsto k\\cdot x$ on wavevector space. [7]\nChanging the reference point changes the phase at all points in space by the same amount. [TODO]\n\n### Fourier transforms\n\nThe Fourier transform (FT) takes a suitably nice function of space to a function of wavevector,\nresolving its spatial dependence into plane-wave components; the inverse Fourier transform (IFT)\nreconstructs the spatial function from those components. [8]\nUnder suitable regularity and integrability assumptions,\nthe FT maps derivatives with respect to space to multiplication by wavevector and *vice versa* [9],\nthe FT and IFT are in fact left and right inverses with a consistent choice of normalization [10],\nand the FT and IFT are continuously differentiable [11].\nThe FT and IFT between Schwartz spaces are continuous linear maps, and together comprise\na continuous linear equivalence when the target space is complete. [12]\n\nThe FT and IFT between $L^2$ spaces are continuous linear maps and preserve inner products up\nto a multiplicative constant. [TODO]\nFor a certain choice of parameter the transforms are linear isometries. [TODO]"
+     "text": "### Wavevectors and their basic structure\n\nA wavevector is identified by its $d$ real coordinates. [1]\nWavevector space has a distinguished zero and is a vector space over the reals:\nwavevectors may be added, subtracted and multiplied by real numbers. [2]\nIt has both a norm and inner product structure with which it is isometric\nto standard $d$-dimensional Euclidean space. [3]\nIt has an orthonormal set of basis vectors, and for each basis vector\nthere is a corresponding coordinate function given by orthogonal projection. [4]\nWavevectors carry units of inverse-length and are rescaled\nunder a change of inverse-length unit. [5]\n\n### Derivatives\n\nFunctions from wavevector space into a normed space can be differentiated along\nthe coordinate directions; the partial derivatives satisfy the usual linearity properties,\nproduct rule and power rule. [6]\nThe gradient, divergence, laplacian and curl are defined for functions of wavevector. [TODO]\n\n### Duality with Space\n\nThere is a natural pairing of wavevector space with spatial displacements in Space {1}:\nfor a given wavevector $k$ and point in space $x$ the pairing $k\\cdot x = \\sum_i k_ix^i$\ngives the phase difference relative to some fixed reference point. [7]\nFixing a wavevector $k$ gives its dual functional $x \\mapsto k\\cdot x$ on space and similarly\nfixing a displacement $x$ gives its dual functional $k \\mapsto k\\cdot x$ on wavevector space. [8]\nChanging the reference point changes the phase at all points in space by the same amount. [TODO]\n\n### Fourier transforms\n\nThe Fourier transform (FT) takes a suitably nice function of space to a function of wavevector,\nresolving its spatial dependence into plane-wave components; the inverse Fourier transform (IFT)\nreconstructs the spatial function from those components. [9]\nUnder suitable regularity and integrability assumptions,\nthe FT maps derivatives with respect to space to multiplication by wavevector and *vice versa* [10],\nthe FT and IFT are in fact left and right inverses with a consistent choice of normalization [11],\nand the FT and IFT are continuously differentiable [12].\nThe FT and IFT between Schwartz spaces are continuous linear maps, and together comprise\na continuous linear equivalence when the target space is complete. [13]\nThe FT and IFT between $L^2$ spaces are bundled as a continuous linear equivalence\nwhich preserves inner products up to a multiplicative constant. [14]\nFor a certain choice of parameter the Fourier transform between $L^2$ spaces\nis upgraded to a linear isometry equivalence. [15]"
     }
    ],
    "lean": {
@@ -5311,6 +5221,12 @@
      ]
     },
     "5": {
+     "file": "Physlib/SpaceAndTime/WaveVectorSpace/Basic.lean",
+     "names": [
+      "instCarriesDimension"
+     ]
+    },
+    "6": {
      "file": "Physlib/SpaceAndTime/WaveVectorSpace/Derivatives/Basic.lean",
      "names": [
       "deriv",
@@ -5320,20 +5236,20 @@
       "deriv_pow"
      ]
     },
-    "6": {
+    "7": {
      "file": "Physlib/SpaceAndTime/WaveVectorSpace/DualPairing.lean",
      "names": [
       "pairingCLM"
      ]
     },
-    "7": {
+    "8": {
      "file": "Physlib/SpaceAndTime/WaveVectorSpace/DualPairing.lean",
      "names": [
       "WaveVectorSpace.dual",
       "Space.dual"
      ]
     },
-    "9": {
+    "10": {
      "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
      "names": [
       "fderiv_fourierIntegral",
@@ -5346,7 +5262,7 @@
       "fourierIntegralInv_deriv"
      ]
     },
-    "11": {
+    "12": {
      "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
      "names": [
       "differentiable_fourierIntegral",
@@ -5355,12 +5271,27 @@
       "contDiff_fourierIntegralInv"
      ]
     },
-    "12": {
+    "13": {
      "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/SchwartzMap.lean",
      "names": [
       "fourierSchwartz",
       "fourierSchwartzInv",
       "fourierSchwartzEquiv"
+     ]
+    },
+    "14": {
+     "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean",
+     "names": [
+      "fourierL2",
+      "inner_fourierL2_fourierL2",
+      "inner_fourierL2_symm_fourierL2_symm"
+     ]
+    },
+    "15": {
+     "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean",
+     "names": [
+      "fourierL2ₗᵢ",
+      "toContinuousLinearEquiv_fourierL2ₗᵢ"
      ]
     }
    },
@@ -5375,7 +5306,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### Ensembles and their measures\n\nA canonical ensemble {1} is given by its microstates, its energy function, its degrees of freedom,\nits phase-space unit and a σ-finite measure; independent ensembles add, a system has several\nnon-interacting copies, and an ensemble transports along a measurable equivalence. [1] The\ntemperature enters through the inverse temperature {2}. An ensemble carries an\nunnormalized Boltzmann measure and a normalized probability measure, together with pointwise\nmathematical and physical probability densities. [2] The mathematical partition function is the\nintegral of the Boltzmann factor, and the physical one is that divided by the phase-space unit\nraised to the degrees of freedom; both are positive. [3]\n\n### Thermodynamic quantities\n\nAn ensemble has a mean energy, a mean square energy and an energy variance, [4] and the\nvariance is the mean square minus the square of the mean. [5] The Helmholtz free energy comes\nfrom the partition function. [6] An ensemble has a differential entropy and an absolute\nthermodynamic entropy, [7] and for finitely many microstates the thermodynamic entropy is the\nShannon entropy. [8]\n\nThe fundamental thermodynamic identity holds: the free energy is the mean energy less the\ntemperature times the entropy. [9] The mean energy is minus the derivative of the logarithm of\nthe partition function with respect to the inverse temperature. [10] The heat capacity is the\nderivative of the mean energy with respect to temperature, and whenever the energy variance is\nminus the derivative of the mean energy with respect to the inverse temperature, the heat\ncapacity is the energy variance divided by the Boltzmann constant times the square of the\ntemperature. [11] For a finite ensemble at positive temperature this fluctuation–dissipation\ntheorem holds outright. [12] These identities are developed in Tong's lectures {3}.\n\n### Finite ensembles and the two-state system\n\nFor systems with finitely many discrete microstates the integral definitions reduce to finite\nsums. [13] The two-state ensemble has closed forms for its partition function, its state\nprobabilities and its mean energy. [14] Its thermodynamic entropy has a closed form. [TODO]\nIts Helmholtz free energy has a closed form. [TODO]"
+     "text": "### Ensembles and their measures\n\nA canonical ensemble {1} is given by its microstates, its energy function, its degrees of freedom,\nits phase-space unit and a σ-finite measure; independent ensembles add, a system has several\nnon-interacting copies, and an ensemble transports along a measurable equivalence. [1] The\ntemperature enters through the inverse temperature {2}. An ensemble carries an\nunnormalized Boltzmann measure and a normalized probability measure, together with pointwise\nmathematical and physical probability densities. [2] The mathematical partition function is the\nintegral of the Boltzmann factor, and the physical one is that divided by the phase-space unit\nraised to the degrees of freedom; both are positive. [3]\n\n### Thermodynamic quantities\n\nAn ensemble has a mean energy, a mean square energy and an energy variance, [4] and the\nvariance is the mean square minus the square of the mean. [5] The Helmholtz free energy comes\nfrom the partition function. [6] An ensemble has a differential entropy and an absolute\nthermodynamic entropy, [7] and for finitely many microstates the thermodynamic entropy is the\nShannon entropy. [8]\n\nThe fundamental thermodynamic identity holds: the free energy is the mean energy less the\ntemperature times the entropy. [9] The mean energy is minus the derivative of the logarithm of\nthe partition function with respect to the inverse temperature. [10] The heat capacity is the\nderivative of the mean energy with respect to temperature, and whenever the energy variance is\nminus the derivative of the mean energy with respect to the inverse temperature, the heat\ncapacity is the energy variance divided by the Boltzmann constant times the square of the\ntemperature. [11] For a finite ensemble at positive temperature this fluctuation–dissipation\ntheorem holds outright. [12] These identities are developed in Tong's lectures {3}.\n\n### Finite ensembles and the two-state system\n\nFor systems with finitely many discrete microstates the integral definitions reduce to finite\nsums. [13] The two-state ensemble has closed forms for its partition function, its state\nprobabilities and its mean energy. [14] Its thermodynamic entropy has a closed form. [15]\nIts Helmholtz free energy has a closed form. [16] Its energy variance has a closed form, [17]\nand at positive temperature so does its heat capacity. [18]"
     }
    ],
    "lean": {
@@ -5479,6 +5410,30 @@
       "twoState_probability_fst",
       "twoState_probability_snd",
       "twoState_meanEnergy_eq"
+     ]
+    },
+    "15": {
+     "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/TwoState.lean",
+     "names": [
+      "twoState_entropy_eq"
+     ]
+    },
+    "16": {
+     "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/TwoState.lean",
+     "names": [
+      "twoState_helmholtzFreeEnergy_eq"
+     ]
+    },
+    "17": {
+     "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/TwoState.lean",
+     "names": [
+      "twoState_energyVariance_eq"
+     ]
+    },
+    "18": {
+     "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/TwoState.lean",
+     "names": [
+      "twoState_heatCapacity_eq"
      ]
     }
    },

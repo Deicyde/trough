@@ -1,6 +1,6 @@
 # StandardModel
 
-The folder [PhyslibAlpha/Particles/StandardModel/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel): 72 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/Particles/StandardModel/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Particles/StandardModel): 72 modules, an article each, in path order with Basic.lean first in its folder.
 
 ## [The field data of the Standard… to The root decomposition of the…](part-01/README.md)
 
@@ -29,7 +29,7 @@ The folder [PhyslibAlpha/Particles/StandardModel/](https://github.com/leanprover
 - [A cube root of unity and the factors of a gauge transformation](part-02/gaugegroup-basic.md)
 - [The adjoint matrices of `SU(2)` and `SU(3)`](part-02/gaugegroup-adjointmatrix.md)
 - [Gauge weight decompositions](part-02/gaugegroup-gaugeweight.md)
-- [The Standard Model gauge group as a global gauge group](part-02/gaugegroup-globalgaugegroup.md)
+- [The blocks and representations of the Standard Model global gauge group](part-02/gaugegroup-globalgaugegroup.md)
 - [The gauge algebra as the Lie algebra of the global gauge group](part-02/gaugegroup-liealgebra.md)
 - [The antisymmetric symbol and complex conjugation in `SU(2)`](part-02/gaugegroup-su2conjugation.md)
 - [Families of colour and isospin components and their invariants](part-02/gaugegroup-invariants-basic.md)

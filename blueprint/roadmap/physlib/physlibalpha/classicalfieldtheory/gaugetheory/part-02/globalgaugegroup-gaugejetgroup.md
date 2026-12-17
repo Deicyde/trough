@@ -8,7 +8,7 @@ proof: formalized
 
 # The jet gauge group of a global gauge group
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean): 10 declarations (1 instance with no name), 7 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean): 10 declarations (1 instance with no name), 7 with a docstring.
 
 > The Taylor series at a point of the gauge transformations.
 
@@ -41,18 +41,18 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Gauge
 
 ## A. The jet gauge group
 
-**`GlobalGaugeGroup.gaugeJetGroup`**, a def, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L67).
+**`GlobalGaugeGroup.gaugeJetGroup`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L68).
 
 > The jet gauge group, the invertible matrices of jets `U` with value in the group and
-> `(∂_μ U) U⁻¹` a Lie algebra jet. These are the Taylor series at a point of smooth maps from
-> spacetime into the group, the gauge transformations seen to all orders. This is not the jet
-> group of diffeomorphisms of differential geometry.
+> `(∂_μ U) U⁻¹` a Lie algebra jet. This group models the Taylor data of a smooth gauge
+> transformation at the base point. This is not the jet group of diffeomorphisms of
+> differential geometry.
 
 ```lean
 def gaugeJetGroup : Subgroup (GeneralLinearGroup κ SpaceTimeAlgebra)
 ```
 
-**`GlobalGaugeGroup.mem_gaugeJetGroup`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L82).
+**`GlobalGaugeGroup.mem_gaugeJetGroup`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L83).
 
 ```lean
 lemma mem_gaugeJetGroup {U : GeneralLinearGroup κ SpaceTimeAlgebra} :
@@ -63,7 +63,7 @@ lemma mem_gaugeJetGroup {U : GeneralLinearGroup κ SpaceTimeAlgebra} :
 
 ## B. Evaluation and constant gauge jets
 
-**`GlobalGaugeGroup.evalGaugeJet`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L95).
+**`GlobalGaugeGroup.evalGaugeJet`**, a def, [line 100](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L100).
 
 > The value of a gauge jet at the base point, as a homomorphism to the group.
 
@@ -71,7 +71,7 @@ lemma mem_gaugeJetGroup {U : GeneralLinearGroup κ SpaceTimeAlgebra} :
 noncomputable def evalGaugeJet : G.gaugeJetGroup →* G.toSubgroup
 ```
 
-**`GlobalGaugeGroup.evalGaugeJet_val`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L101).
+**`GlobalGaugeGroup.evalGaugeJet_val`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L106).
 
 ```lean
 lemma evalGaugeJet_val (U : G.gaugeJetGroup) :
@@ -79,7 +79,7 @@ lemma evalGaugeJet_val (U : G.gaugeJetGroup) :
       (constantCoeff : SpaceTimeAlgebra →+* ℂ).mapMatrix U.1
 ```
 
-**`GlobalGaugeGroup.unitsOfConstant_mem_gaugeJetGroup`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L106).
+**`GlobalGaugeGroup.unitsOfConstant_mem_gaugeJetGroup`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L111).
 
 > The jet of a constant gauge transformation is a gauge jet.
 
@@ -88,7 +88,7 @@ lemma unitsOfConstant_mem_gaugeJetGroup {g : GeneralLinearGroup κ ℂ} (hg : g 
     unitsOfConstant g ∈ G.gaugeJetGroup
 ```
 
-**`GlobalGaugeGroup.gaugeJetOfConstant`**, a def, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L113).
+**`GlobalGaugeGroup.gaugeJetOfConstant`**, a def, [line 118](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L118).
 
 > The jet of a constant gauge transformation, as a homomorphism from the group.
 
@@ -96,7 +96,7 @@ lemma unitsOfConstant_mem_gaugeJetGroup {g : GeneralLinearGroup κ ℂ} (hg : g 
 noncomputable def gaugeJetOfConstant : G.toSubgroup →* G.gaugeJetGroup
 ```
 
-**`GlobalGaugeGroup.gaugeJetOfConstant_val`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L119).
+**`GlobalGaugeGroup.gaugeJetOfConstant_val`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L124).
 
 ```lean
 lemma gaugeJetOfConstant_val (g : G.toSubgroup) :
@@ -104,7 +104,7 @@ lemma gaugeJetOfConstant_val (g : G.toSubgroup) :
       (C : ℂ →+* SpaceTimeAlgebra).mapMatrix g.1
 ```
 
-**`GlobalGaugeGroup.evalGaugeJet_gaugeJetOfConstant`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L125).
+**`GlobalGaugeGroup.evalGaugeJet_gaugeJetOfConstant`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L130).
 
 > A constant gauge jet has the constant as its value.
 
@@ -115,7 +115,7 @@ lemma evalGaugeJet_gaugeJetOfConstant (g : G.toSubgroup) :
 
 ## C. The adjoint action on the Lie algebra jets
 
-**`GlobalGaugeGroup.adjoint_mem_jetLieAlgebra`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L136).
+**`GlobalGaugeGroup.adjoint_mem_jetLieAlgebra`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L141).
 
 > Conjugation `A ↦ U A U⁻¹` by a gauge jet preserves the Lie algebra jets.
 
@@ -126,7 +126,7 @@ lemma adjoint_mem_jetLieAlgebra (U : G.gaugeJetGroup) {A : Matrix κ κ SpaceTim
       ∈ G.jetLieAlgebra
 ```
 
-**An instance with no name**, [line 144](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L144).
+**An instance with no name**, [line 149](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean#L149).
 
 > The group structure of the gauge jets, recorded directly so that instance search does not
 > pass through the units of the matrices of jets.
@@ -141,4 +141,4 @@ noncomputable instance : Group G.gaugeJetGroup
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean)

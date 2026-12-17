@@ -8,7 +8,7 @@ proof: formalized
 
 # Gauge transformations of principal bundles
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeTransformation`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean): 38 declarations, 23 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeTransformation`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean): 38 declarations, 23 with a docstring.
 
 > Gauge transformations of an arbitrary principal `G`-bundle for a global gauge group `G`, their
 > identification with adjoint-equivariant maps to `G`, and specialization to the trivial bundle over
@@ -71,7 +71,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Gauge
 
 ## A. Gauge transformations of a principal bundle
 
-**`GlobalGaugeGroup.GaugeTransform`**, a structure, [line 103](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L103).
+**`GlobalGaugeGroup.GaugeTransform`**, a structure, [line 103](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L103).
 
 > A gauge transformation of a principal `G`-bundle `P → B`: a continuous, fiber-preserving map
 > of the total space that commutes with the right action of `G`.
@@ -91,20 +91,20 @@ structure GaugeTransform (G : GlobalGaugeGroup κ) {B : Type*} [TopologicalSpace
   map_op_smul' : ∀ z (g : G.toSubgroup), toFun (z <• g) = toFun z <• g
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.instFunLike`**, an instance, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L123).
+**`GlobalGaugeGroup.GaugeTransform.instFunLike`**, an instance, [line 123](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L123).
 
 ```lean
 instance instFunLike :
     FunLike (G.GaugeTransform P) (TotalSpace G.toSubgroup P) (TotalSpace G.toSubgroup P)
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.ext`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L129).
+**`GlobalGaugeGroup.GaugeTransform.ext`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L129).
 
 ```lean
 lemma ext {f₁ f₂ : G.GaugeTransform P} (h : ∀ z, f₁ z = f₂ z) : f₁ = f₂
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.continuous`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L133).
+**`GlobalGaugeGroup.GaugeTransform.continuous`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L133).
 
 > A gauge transformation is continuous.
 
@@ -112,21 +112,21 @@ lemma ext {f₁ f₂ : G.GaugeTransform P} (h : ∀ z, f₁ z = f₂ z) : f₁ =
 lemma continuous (f : G.GaugeTransform P) : Continuous f
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.proj_apply`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L137).
+**`GlobalGaugeGroup.GaugeTransform.proj_apply`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L137).
 
 ```lean
 lemma proj_apply (f : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) :
     (f z).proj = z.proj
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.map_op_smul`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L142).
+**`GlobalGaugeGroup.GaugeTransform.map_op_smul`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L142).
 
 ```lean
 lemma map_op_smul (f : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) (g : G.toSubgroup) :
     f (z <• g) = f z <• g
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.fiberMap`**, a def, [line 147](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L147).
+**`GlobalGaugeGroup.GaugeTransform.fiberMap`**, a def, [line 147](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L147).
 
 > The fiberwise action of a gauge transformation `f` on the fiber `P b`.
 
@@ -134,7 +134,7 @@ lemma map_op_smul (f : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) (g : 
 def fiberMap (f : G.GaugeTransform P) (b : B) (p : P b) : P b
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.mk_fiberMap`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L150).
+**`GlobalGaugeGroup.GaugeTransform.mk_fiberMap`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L150).
 
 ```lean
 lemma mk_fiberMap (f : G.GaugeTransform P) (b : B) (p : P b) :
@@ -143,7 +143,7 @@ lemma mk_fiberMap (f : G.GaugeTransform P) (b : B) (p : P b) :
 
 ## B. Correspondence with adjoint-equivariant maps
 
-**`GlobalGaugeGroup.GaugeTransform.toEquivariantMap`**, a def, [line 162](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L162).
+**`GlobalGaugeGroup.GaugeTransform.toEquivariantMap`**, a def, [line 162](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L162).
 
 > The map `TotalSpace G.toSubgroup P → G.toSubgroup` associated to a gauge transformation `f`,
 > sending `z` to the unique element of `G` carrying `z` to `f z`.
@@ -153,7 +153,7 @@ noncomputable def toEquivariantMap (f : G.GaugeTransform P)
     (z : TotalSpace G.toSubgroup P) : G.toSubgroup
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.op_smul_toEquivariantMap`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L168).
+**`GlobalGaugeGroup.GaugeTransform.op_smul_toEquivariantMap`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L168).
 
 > Acting on `z` on the right by `f.toEquivariantMap z` recovers `f z`.
 
@@ -162,7 +162,7 @@ lemma op_smul_toEquivariantMap (f : G.GaugeTransform P) (z : TotalSpace G.toSubg
     z <• f.toEquivariantMap z = f z
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.toEquivariantMap_eq_iff`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L175).
+**`GlobalGaugeGroup.GaugeTransform.toEquivariantMap_eq_iff`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L175).
 
 > Characterization of `f.toEquivariantMap z`: it is the unique `g` with `z <• g = f z`.
 
@@ -172,7 +172,7 @@ lemma toEquivariantMap_eq_iff (f : G.GaugeTransform P) (z : TotalSpace G.toSubgr
     f.toEquivariantMap z = g ↔ z <• g = f z
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.toEquivariantMap_op_smul`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L184).
+**`GlobalGaugeGroup.GaugeTransform.toEquivariantMap_op_smul`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L184).
 
 > The map `f.toEquivariantMap` is adjoint-equivariant: `φ (z <• g) = g⁻¹ * φ z * g`.
 
@@ -182,7 +182,7 @@ lemma toEquivariantMap_op_smul (f : G.GaugeTransform P) (z : TotalSpace G.toSubg
     f.toEquivariantMap (z <• g) = g⁻¹ * f.toEquivariantMap z * g
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.continuous_toEquivariantMap`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L197).
+**`GlobalGaugeGroup.GaugeTransform.continuous_toEquivariantMap`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L197).
 
 > The adjoint-equivariant map associated to a gauge transformation is continuous.
 
@@ -191,7 +191,7 @@ lemma continuous_toEquivariantMap (f : G.GaugeTransform P) :
     Continuous f.toEquivariantMap
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.ofEquivariantMap`**, a def, [line 210](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L210).
+**`GlobalGaugeGroup.GaugeTransform.ofEquivariantMap`**, a def, [line 210](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L210).
 
 > A continuous adjoint-equivariant map `φ : TotalSpace G.toSubgroup P → G.toSubgroup` defines a
 > gauge transformation `z ↦ z <• φ z`.
@@ -201,7 +201,7 @@ def ofEquivariantMap (φ : TotalSpace G.toSubgroup P → G.toSubgroup) (hφ_cont
     (hφ_conj : ∀ z (g : G.toSubgroup), φ (z <• g) = g⁻¹ * φ z * g) : G.GaugeTransform P
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.ofEquivariantMap_apply`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L220).
+**`GlobalGaugeGroup.GaugeTransform.ofEquivariantMap_apply`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L220).
 
 ```lean
 lemma ofEquivariantMap_apply (φ : TotalSpace G.toSubgroup P → G.toSubgroup)
@@ -210,7 +210,7 @@ lemma ofEquivariantMap_apply (φ : TotalSpace G.toSubgroup P → G.toSubgroup)
     ofEquivariantMap φ hφ_cont hφ_conj z = z <• φ z
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.ofEquivariantMap_toEquivariantMap`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L226).
+**`GlobalGaugeGroup.GaugeTransform.ofEquivariantMap_toEquivariantMap`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L226).
 
 ```lean
 lemma ofEquivariantMap_toEquivariantMap (f : G.GaugeTransform P) :
@@ -218,7 +218,7 @@ lemma ofEquivariantMap_toEquivariantMap (f : G.GaugeTransform P) :
       f
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.toEquivariantMap_ofEquivariantMap`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L232).
+**`GlobalGaugeGroup.GaugeTransform.toEquivariantMap_ofEquivariantMap`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L232).
 
 ```lean
 lemma toEquivariantMap_ofEquivariantMap (φ : TotalSpace G.toSubgroup P → G.toSubgroup)
@@ -228,7 +228,7 @@ lemma toEquivariantMap_ofEquivariantMap (φ : TotalSpace G.toSubgroup P → G.to
 
 ## C. The gauge group structure
 
-**`GlobalGaugeGroup.GaugeTransform.instGroup`**, an instance, [line 246](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L246).
+**`GlobalGaugeGroup.GaugeTransform.instGroup`**, an instance, [line 246](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L246).
 
 > Gauge transformations of a principal `G`-bundle form a group under composition, with inverses
 > constructed via the adjoint-equivariant map.
@@ -237,28 +237,28 @@ lemma toEquivariantMap_ofEquivariantMap (φ : TotalSpace G.toSubgroup P → G.to
 noncomputable instance instGroup : Group (G.GaugeTransform P)
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.one_apply`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L274).
+**`GlobalGaugeGroup.GaugeTransform.one_apply`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L274).
 
 ```lean
 lemma one_apply (z : TotalSpace G.toSubgroup P) :
     (1 : G.GaugeTransform P) z = z
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.mul_apply`**, a lemma, [line 278](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L278).
+**`GlobalGaugeGroup.GaugeTransform.mul_apply`**, a lemma, [line 278](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L278).
 
 ```lean
 lemma mul_apply (f₁ f₂ : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) :
     (f₁ * f₂) z = f₁ (f₂ z)
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.inv_apply`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L282).
+**`GlobalGaugeGroup.GaugeTransform.inv_apply`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L282).
 
 ```lean
 lemma inv_apply (f : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) :
     f⁻¹ z = z <• (f.toEquivariantMap z)⁻¹
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.toEquivariantMap_mul`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L286).
+**`GlobalGaugeGroup.GaugeTransform.toEquivariantMap_mul`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L286).
 
 > The equivariant map of a composition of gauge transformations is the pointwise product.
 
@@ -267,7 +267,7 @@ lemma toEquivariantMap_mul (f₁ f₂ : G.GaugeTransform P) (z : TotalSpace G.to
     (f₁ * f₂).toEquivariantMap z = f₁.toEquivariantMap z * f₂.toEquivariantMap z
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.toHomeomorph`**, a def, [line 297](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L297).
+**`GlobalGaugeGroup.GaugeTransform.toHomeomorph`**, a def, [line 297](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L297).
 
 > Every gauge transformation is a homeomorphism of the total space.
 
@@ -278,7 +278,7 @@ noncomputable def toHomeomorph (f : G.GaugeTransform P) :
 
 ## D. The trivial principal bundle over spacetime
 
-**`GlobalGaugeGroup.TrivialBundle`**, an abbrev, [line 320](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L320).
+**`GlobalGaugeGroup.TrivialBundle`**, an abbrev, [line 320](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L320).
 
 > The trivial principal `G`-bundle `SpaceTime d × G` over spacetime, whose fiber over each
 > point is a copy of the global gauge group `G`.
@@ -287,7 +287,7 @@ noncomputable def toHomeomorph (f : G.GaugeTransform P) :
 abbrev TrivialBundle (G : GlobalGaugeGroup κ) (d : ℕ) : SpaceTime d → Type
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.ofContinuousMap`**, a def, [line 330](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L330).
+**`GlobalGaugeGroup.GaugeTransform.ofContinuousMap`**, a def, [line 330](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L330).
 
 > The gauge transformation of the trivial principal bundle determined by a continuous local
 > gauge transformation `U : C(SpaceTime d, G.toSubgroup)`, acting by left multiplication
@@ -298,7 +298,7 @@ def ofContinuousMap (U : C(SpaceTime d, G.toSubgroup)) :
     G.GaugeTransform (G.TrivialBundle d)
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.ofContinuousMap_apply`**, a lemma, [line 347](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L347).
+**`GlobalGaugeGroup.GaugeTransform.ofContinuousMap_apply`**, a lemma, [line 347](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L347).
 
 ```lean
 lemma ofContinuousMap_apply (U : C(SpaceTime d, G.toSubgroup)) (x : SpaceTime d)
@@ -306,7 +306,7 @@ lemma ofContinuousMap_apply (U : C(SpaceTime d, G.toSubgroup)) (x : SpaceTime d)
     ofContinuousMap U ⟨x, p⟩ = ⟨x, U x * p⟩
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.trivialEquiv`**, a def, [line 353](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L353).
+**`GlobalGaugeGroup.GaugeTransform.trivialEquiv`**, a def, [line 353](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L353).
 
 > The group isomorphism between gauge transformations of the trivial principal bundle over
 > spacetime and continuous local gauge transformations `C(SpaceTime d, G.toSubgroup)`.
@@ -316,14 +316,14 @@ noncomputable def trivialEquiv :
     G.GaugeTransform (G.TrivialBundle d) ≃* C(SpaceTime d, G.toSubgroup)
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.trivialEquiv_apply`**, a lemma, [line 382](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L382).
+**`GlobalGaugeGroup.GaugeTransform.trivialEquiv_apply`**, a lemma, [line 382](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L382).
 
 ```lean
 lemma trivialEquiv_apply (f : G.GaugeTransform (G.TrivialBundle d)) (x : SpaceTime d) :
     trivialEquiv f x = (f ⟨x, 1⟩).snd
 ```
 
-**`GlobalGaugeGroup.GaugeTransform.trivialEquiv_symm_apply`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L386).
+**`GlobalGaugeGroup.GaugeTransform.trivialEquiv_symm_apply`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L386).
 
 ```lean
 lemma trivialEquiv_symm_apply (U : C(SpaceTime d, G.toSubgroup)) :
@@ -332,7 +332,7 @@ lemma trivialEquiv_symm_apply (U : C(SpaceTime d, G.toSubgroup)) :
 
 ## E. Differentiable local gauge transformations
 
-**`GlobalGaugeGroup.differentiableLocalGaugeTransforms`**, a def, [line 406](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L406).
+**`GlobalGaugeGroup.differentiableLocalGaugeTransforms`**, a def, [line 406](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L406).
 
 > The differentiable local gauge transformations: the continuous local gauge transformations
 > `U : C(SpaceTime d, G.toSubgroup)` which are differentiable as maps into matrices. They form a
@@ -343,7 +343,7 @@ lemma trivialEquiv_symm_apply (U : C(SpaceTime d, G.toSubgroup)) :
 def differentiableLocalGaugeTransforms : Subgroup C(SpaceTime d, G.toSubgroup)
 ```
 
-**`GlobalGaugeGroup.rightLogDeriv`**, a def, [line 426](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L426).
+**`GlobalGaugeGroup.rightLogDeriv`**, a def, [line 426](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L426).
 
 > The right logarithmic derivative `v ↦ (∂_v U)(x) U(x)⁻¹` of a differentiable local gauge
 > transformation `U` at `x`, a linear map from spacetime directions into the Lie algebra. It is
@@ -354,7 +354,7 @@ noncomputable def rightLogDeriv (U : G.differentiableLocalGaugeTransforms d) (x 
     SpaceTime d →ₗ[ℝ] G.lieAlgebra
 ```
 
-**`GlobalGaugeGroup.rightLogDeriv_val`**, a lemma, [line 434](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L434).
+**`GlobalGaugeGroup.rightLogDeriv_val`**, a lemma, [line 434](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L434).
 
 ```lean
 lemma rightLogDeriv_val (U : G.differentiableLocalGaugeTransforms d) (x v : SpaceTime d) :
@@ -362,7 +362,7 @@ lemma rightLogDeriv_val (U : G.differentiableLocalGaugeTransforms d) (x v : Spac
       fderiv ℝ (fun y => ((U.1 y).1 : Matrix κ κ ℂ)) x v * (↑(U.1 x).1⁻¹ : Matrix κ κ ℂ)
 ```
 
-**`GlobalGaugeGroup.rightLogDeriv_one`**, a lemma, [line 441](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L441).
+**`GlobalGaugeGroup.rightLogDeriv_one`**, a lemma, [line 441](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L441).
 
 > The constant gauge transformation `1` has vanishing right logarithmic derivative.
 
@@ -371,7 +371,7 @@ lemma rightLogDeriv_one (x : SpaceTime d) :
     rightLogDeriv (1 : G.differentiableLocalGaugeTransforms d) x = 0
 ```
 
-**`GlobalGaugeGroup.rightLogDeriv_mul`**, a lemma, [line 450](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L450).
+**`GlobalGaugeGroup.rightLogDeriv_mul`**, a lemma, [line 450](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L450).
 
 > The cocycle law of the right logarithmic derivative,
 > `∂(U V) (U V)⁻¹ = (∂U) U⁻¹ + U ((∂V) V⁻¹) U⁻¹`. It makes the shift of a gauge field by a
@@ -384,7 +384,7 @@ lemma rightLogDeriv_mul (U V : G.differentiableLocalGaugeTransforms d) (x v : Sp
 
 ## F. Smooth local gauge transformations
 
-**`GlobalGaugeGroup.contDiff_val_inv`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L479).
+**`GlobalGaugeGroup.contDiff_val_inv`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L479).
 
 > Pointwise inversion of a smooth family of group elements is smooth as a matrix-valued map.
 
@@ -394,7 +394,7 @@ lemma contDiff_val_inv {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
     ContDiff ℝ ∞ fun e => (↑(g e).1⁻¹ : Matrix κ κ ℂ)
 ```
 
-**`GlobalGaugeGroup.smoothLocalGaugeTransforms`**, a def, [line 489](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L489).
+**`GlobalGaugeGroup.smoothLocalGaugeTransforms`**, a def, [line 489](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L489).
 
 > Local gauge transformations that are smooth as matrix-valued functions on spacetime.
 
@@ -402,7 +402,7 @@ lemma contDiff_val_inv {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
 def smoothLocalGaugeTransforms : Subgroup C(SpaceTime d, G.toSubgroup)
 ```
 
-**`GlobalGaugeGroup.toDifferentiableLocalGaugeTransform`**, a def, [line 501](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L501).
+**`GlobalGaugeGroup.toDifferentiableLocalGaugeTransform`**, a def, [line 501](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L501).
 
 > The inclusion of smooth local gauge transformations into the differentiable subgroup.
 
@@ -411,7 +411,7 @@ noncomputable def toDifferentiableLocalGaugeTransform :
     G.smoothLocalGaugeTransforms d →* G.differentiableLocalGaugeTransforms d
 ```
 
-**`GlobalGaugeGroup.contDiff_rightLogDeriv`**, a lemma, [line 506](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L506).
+**`GlobalGaugeGroup.contDiff_rightLogDeriv`**, a lemma, [line 506](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L506).
 
 > For smooth `U`, the matrix `(∂_v U)(x) U(x)⁻¹` depends smoothly on `(x, v)`.
 
@@ -429,4 +429,4 @@ lemma contDiff_rightLogDeriv (U : G.smoothLocalGaugeTransforms d) :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Casimir energy of a twisted free Dirac fermion on a circle
 
-The module `PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.CasimirEnergy`, [PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean): 27 declarations, 27 with a docstring.
+The module `PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.CasimirEnergy`, [PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean): 27 declarations, 27 with a docstring.
 
 > Hurwitz-zeta regularized Casimir ground-state energy, exact symmetries, and twist-field scaling
 > dimension of a massless (1+1)-dimensional Dirac fermion on a spatial circle.
@@ -57,7 +57,7 @@ The module `PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.CasimirEnergy`,
 > symmetrically ordered Casimir ground-state energy `E_ch(c) = -(1/2) ℏ Re ζ_ch(c, -1)` of one
 > chiral component.
 
-**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy`**, a def, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L84).
+**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy`**, a def, [line 84](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L84).
 
 > The Hurwitz-zeta regularized Casimir energy of one chiral component, with zero-point sign
 > determined by the fermionic field statistics `FieldStatistic.exchangeSign`:
@@ -67,7 +67,7 @@ The module `PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.CasimirEnergy`,
 def chiralCasimirEnergy (c : SpeedOfLight) : ℝ
 ```
 
-**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_eq_neg_half`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L89).
+**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_eq_neg_half`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L89).
 
 > Expanding the fermionic exchange sign gives `E_ch(c) = -(1/2) ℏ Re ζ_ch(c, -1)`.
 
@@ -76,7 +76,7 @@ lemma chiralCasimirEnergy_eq_neg_half (c : SpeedOfLight) :
     F.chiralCasimirEnergy c = -(1 / 2) * (ℏ : ℝ) * (F.chiralSpectralZeta c (-1)).re
 ```
 
-**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_chargeConjugate`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L95).
+**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_chargeConjugate`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L95).
 
 > The chiral Casimir energy is invariant under charge conjugation.
 
@@ -85,7 +85,7 @@ lemma chiralCasimirEnergy_chargeConjugate (c : SpeedOfLight) :
     F.chargeConjugate.chiralCasimirEnergy c = F.chiralCasimirEnergy c
 ```
 
-**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_shiftTwist`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L100).
+**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_shiftTwist`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L100).
 
 > The chiral Casimir energy is periodic under integer spectral-flow shifts of the twist.
 
@@ -94,7 +94,7 @@ lemma chiralCasimirEnergy_shiftTwist (c : SpeedOfLight) (m : ℤ) :
     (F.shiftTwist m).chiralCasimirEnergy c = F.chiralCasimirEnergy c
 ```
 
-**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_scaleCircumference`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L106).
+**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_scaleCircumference`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L106).
 
 > Rescaling the circle circumference by a positive scale factor scales the chiral Casimir
 > energy by the inverse of that factor.
@@ -105,7 +105,7 @@ lemma chiralCasimirEnergy_scaleCircumference (c : SpeedOfLight) (scale : ℝ) (h
       scale⁻¹ * F.chiralCasimirEnergy c
 ```
 
-**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_eq`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L121).
+**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_eq`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L121).
 
 > On the vacuum branch `|ν| ≤ 1/2`, the chiral Casimir energy evaluates to
 > `(2π ℏ c / L)(-1/24 + ν² / 2)`.
@@ -116,7 +116,7 @@ lemma chiralCasimirEnergy_eq (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :
       (2 * Real.pi * (ℏ : ℝ) * (c : ℝ) / F.circumference) * (-(1 / 24) + F.twist ^ 2 / 2)
 ```
 
-**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_eq_fundamentalEnergy_mul`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L161).
+**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_eq_fundamentalEnergy_mul`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L161).
 
 > Expressed in terms of the fundamental energy quantum `h c / L`, the chiral Casimir energy on
 > `|ν| ≤ 1/2` equals `(h c / L)(-1/24 + ν² / 2)`.
@@ -126,7 +126,7 @@ lemma chiralCasimirEnergy_eq_fundamentalEnergy_mul (c : SpeedOfLight) (hν : |F.
     F.chiralCasimirEnergy c = F.fundamentalEnergy c * (-(1 / 24) + F.twist ^ 2 / 2)
 ```
 
-**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_neveuSchwarz`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L167).
+**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_neveuSchwarz`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L167).
 
 > In the Neveu-Schwarz (antiperiodic) sector, one chiral fermion has Casimir energy
 > `-π ℏ c / (12 L)`.
@@ -138,7 +138,7 @@ lemma chiralCasimirEnergy_neveuSchwarz (c : SpeedOfLight) (circumference : ℝ)
       -(Real.pi * (ℏ : ℝ) * (c : ℝ) / (12 * circumference))
 ```
 
-**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_ramond`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L178).
+**`ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_ramond`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L178).
 
 > In the Ramond (periodic) sector, one chiral fermion has Casimir energy `π ℏ c / (6 L)`.
 
@@ -154,7 +154,7 @@ lemma chiralCasimirEnergy_ramond (c : SpeedOfLight) (circumference : ℝ)
 > Combining the right-moving (`σ₃ = +1`) and left-moving (`σ₃ = -1`) chiralities gives the Casimir
 > ground-state energy `E_Dirac(c) = 2 E_ch(c)` of the full two-component massless Dirac fermion.
 
-**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy`**, a def, [line 199](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L199).
+**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy`**, a def, [line 199](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L199).
 
 > The Casimir ground-state energy of the full two-component massless Dirac fermion, combining
 > both chiralities: `E_Dirac(c) = 2 E_ch(c)`.
@@ -163,7 +163,7 @@ lemma chiralCasimirEnergy_ramond (c : SpeedOfLight) (circumference : ℝ)
 def diracCasimirEnergy (c : SpeedOfLight) : ℝ
 ```
 
-**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_chargeConjugate`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L203).
+**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_chargeConjugate`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L203).
 
 > The full Dirac Casimir energy is invariant under charge conjugation.
 
@@ -172,7 +172,7 @@ lemma diracCasimirEnergy_chargeConjugate (c : SpeedOfLight) :
     F.chargeConjugate.diracCasimirEnergy c = F.diracCasimirEnergy c
 ```
 
-**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_shiftTwist`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L208).
+**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_shiftTwist`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L208).
 
 > The Dirac Casimir energy is periodic under integer spectral-flow shifts of the twist.
 
@@ -181,7 +181,7 @@ lemma diracCasimirEnergy_shiftTwist (c : SpeedOfLight) (m : ℤ) :
     (F.shiftTwist m).diracCasimirEnergy c = F.diracCasimirEnergy c
 ```
 
-**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_scaleCircumference`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L214).
+**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_scaleCircumference`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L214).
 
 > Rescaling the circle circumference by a positive scale factor scales the Dirac Casimir energy
 > by the inverse of that factor.
@@ -192,7 +192,7 @@ lemma diracCasimirEnergy_scaleCircumference (c : SpeedOfLight) (scale : ℝ) (hs
       scale⁻¹ * F.diracCasimirEnergy c
 ```
 
-**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_eq`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L222).
+**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_eq`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L222).
 
 > On the vacuum branch `|ν| ≤ 1/2`, the full Dirac Casimir energy evaluates to
 > `(2π ℏ c / L)(-1/12 + ν²)`.
@@ -203,7 +203,7 @@ lemma diracCasimirEnergy_eq (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :
       (2 * Real.pi * (ℏ : ℝ) * (c : ℝ) / F.circumference) * (-(1 / 12) + F.twist ^ 2)
 ```
 
-**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_eq_fundamentalEnergy_mul`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L230).
+**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_eq_fundamentalEnergy_mul`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L230).
 
 > Expressed in terms of the fundamental energy quantum `h c / L`, the Dirac Casimir energy on
 > `|ν| ≤ 1/2` equals `(h c / L)(-1/12 + ν²)`.
@@ -213,7 +213,7 @@ lemma diracCasimirEnergy_eq_fundamentalEnergy_mul (c : SpeedOfLight) (hν : |F.t
     F.diracCasimirEnergy c = F.fundamentalEnergy c * (-(1 / 12) + F.twist ^ 2)
 ```
 
-**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_neveuSchwarz`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L236).
+**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_neveuSchwarz`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L236).
 
 > In the Neveu-Schwarz (antiperiodic) sector, the massless Dirac fermion (central charge `1`)
 > has Casimir energy `-π ℏ c / (6 L)`.
@@ -225,7 +225,7 @@ lemma diracCasimirEnergy_neveuSchwarz (c : SpeedOfLight) (circumference : ℝ)
       -(Real.pi * (ℏ : ℝ) * (c : ℝ) / (6 * circumference))
 ```
 
-**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_ramond`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L245).
+**`ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_ramond`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L245).
 
 > In the Ramond (periodic) sector, the massless Dirac fermion has Casimir energy
 > `π ℏ c / (3 L)`.
@@ -244,7 +244,7 @@ lemma diracCasimirEnergy_ramond (c : SpeedOfLight) (circumference : ℝ)
 > dimensionless U(1) twist-field scaling dimension `Δ_ν = ν²`, independent of the circle
 > circumference, the speed of light, and Planck's constant.
 
-**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift`**, a def, [line 265](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L265).
+**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift`**, a def, [line 265](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L265).
 
 > The Dirac Casimir energy shift relative to the untwisted Neveu-Schwarz vacuum on the same
 > circle.
@@ -253,7 +253,7 @@ lemma diracCasimirEnergy_ramond (c : SpeedOfLight) (circumference : ℝ)
 def casimirEnergyShift (c : SpeedOfLight) : ℝ
 ```
 
-**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift_chargeConjugate`**, a lemma, [line 270](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L270).
+**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift_chargeConjugate`**, a lemma, [line 270](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L270).
 
 > The Casimir energy shift is invariant under charge conjugation.
 
@@ -262,7 +262,7 @@ lemma casimirEnergyShift_chargeConjugate (c : SpeedOfLight) :
     F.chargeConjugate.casimirEnergyShift c = F.casimirEnergyShift c
 ```
 
-**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift_shiftTwist`**, a lemma, [line 275](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L275).
+**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift_shiftTwist`**, a lemma, [line 275](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L275).
 
 > The Casimir energy shift is periodic under integer spectral-flow shifts of the twist.
 
@@ -271,7 +271,7 @@ lemma casimirEnergyShift_shiftTwist (c : SpeedOfLight) (m : ℤ) :
     (F.shiftTwist m).casimirEnergyShift c = F.casimirEnergyShift c
 ```
 
-**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift_scaleCircumference`**, a lemma, [line 281](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L281).
+**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift_scaleCircumference`**, a lemma, [line 281](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L281).
 
 > Rescaling the circle circumference by a positive scale factor scales the Casimir energy shift
 > by the inverse of that factor.
@@ -282,7 +282,7 @@ lemma casimirEnergyShift_scaleCircumference (c : SpeedOfLight) (scale : ℝ) (hs
       scale⁻¹ * F.casimirEnergyShift c
 ```
 
-**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift_eq`**, a lemma, [line 293](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L293).
+**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift_eq`**, a lemma, [line 293](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L293).
 
 > On the vacuum branch `|ν| ≤ 1/2`, the Dirac Casimir energy shift relative to the
 > Neveu-Schwarz vacuum is `(2π ℏ c / L) ν²`.
@@ -293,7 +293,7 @@ lemma casimirEnergyShift_eq (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :
       (2 * Real.pi * (ℏ : ℝ) * (c : ℝ) / F.circumference) * F.twist ^ 2
 ```
 
-**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift_eq_fundamentalEnergy_mul`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L301).
+**`ConformalFieldTheory.TwistedFermion.casimirEnergyShift_eq_fundamentalEnergy_mul`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L301).
 
 > Expressed in terms of the fundamental energy quantum `h c / L`, the Casimir energy shift on
 > `|ν| ≤ 1/2` equals `(h c / L) ν²`.
@@ -303,7 +303,7 @@ lemma casimirEnergyShift_eq_fundamentalEnergy_mul (c : SpeedOfLight) (hν : |F.t
     F.casimirEnergyShift c = F.fundamentalEnergy c * F.twist ^ 2
 ```
 
-**`ConformalFieldTheory.TwistedFermion.twistScalingDimension`**, a def, [line 307](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L307).
+**`ConformalFieldTheory.TwistedFermion.twistScalingDimension`**, a def, [line 307](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L307).
 
 > The dimensionless U(1) twist-field scaling dimension extracted from the Casimir energy shift
 > via the state-operator correspondence: `Δ_ν = ΔE_Dirac(c) / (h c / L)`.
@@ -312,7 +312,7 @@ lemma casimirEnergyShift_eq_fundamentalEnergy_mul (c : SpeedOfLight) (hν : |F.t
 def twistScalingDimension (c : SpeedOfLight) : ℝ
 ```
 
-**`ConformalFieldTheory.TwistedFermion.twistScalingDimension_eq`**, a lemma, [line 312](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L312).
+**`ConformalFieldTheory.TwistedFermion.twistScalingDimension_eq`**, a lemma, [line 312](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L312).
 
 > On the vacuum branch `|ν| ≤ 1/2`, the dimensionless twist-field scaling dimension equals
 > `ν²`, independent of the circle circumference, the speed of light, and Planck's constant.
@@ -322,7 +322,7 @@ lemma twistScalingDimension_eq (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :
     F.twistScalingDimension c = F.twist ^ 2
 ```
 
-**`ConformalFieldTheory.TwistedFermion.twistScalingDimension_neveuSchwarz`**, a lemma, [line 318](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L318).
+**`ConformalFieldTheory.TwistedFermion.twistScalingDimension_neveuSchwarz`**, a lemma, [line 318](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L318).
 
 > The Neveu-Schwarz vacuum has twist-field scaling dimension `0`.
 
@@ -332,7 +332,7 @@ lemma twistScalingDimension_neveuSchwarz (c : SpeedOfLight) (circumference : ℝ
     (neveuSchwarz circumference hL).twistScalingDimension c = 0
 ```
 
-**`ConformalFieldTheory.TwistedFermion.twistScalingDimension_ramond`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L329).
+**`ConformalFieldTheory.TwistedFermion.twistScalingDimension_ramond`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L329).
 
 > The Ramond twist field (`ν = 1/2`) has scaling dimension `1/4` (sum of holomorphic and
 > antiholomorphic weights `1/8 + 1/8`).
@@ -349,4 +349,4 @@ lemma twistScalingDimension_ramond (c : SpeedOfLight) (circumference : ℝ)
 
 ## Sources
 
-- [PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean)
+- [PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean)

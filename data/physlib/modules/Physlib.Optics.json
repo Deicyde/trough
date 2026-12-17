@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/Optics/Basic.lean",
@@ -44,10 +44,364 @@
    "file": "Physlib/Optics/Polarization/Basic.lean",
    "module": "Physlib.Optics.Polarization.Basic",
    "title": "Polarization",
-   "doc": "In this file the real representation is used to develop representations of polarizations\nsuch as the polarization ellipse, Stokes parameters and the Poincaré sphere for monochromatic\ntime-harmonic electromagnetic plane waves.\n\nMore general definitions that can be applied to a wider range of situations will be shown to\nbe equivalent to the definitions in this file where appropriate.\n\nThe material that was in this file has been moved to\n`Physlib.Electromagnetism.Vacuum.HarmonicWave` for better organization.\nThis file is kept because there is still some material to be added here in the future.",
+   "doc": "Bundled Stokes vectors, physical cone instances, degree of polarization, and canonical\nclassical polarization states.\n\n## i. Overview\n\nIn this module we formalize classical Stokes vectors (`StokesVector`) with the physical\nadmissibility constraints (`0 ≤ s0` and `s1 ^ 2 + s2 ^ 2 + s3 ^ 2 ≤ s0 ^ 2`) bundled\ndirectly into the type. Keeping these constraints in the structure prevents unphysical states\nfrom being constructed or propagated through algebraic operations.\n\nBecause physically admissible Stokes vectors form a closed convex cone rather than a vector\nspace, `StokesVector` carries `Zero`, `Add`, `AddCommMonoid`, `SMul ℝ≥0`, and\n`Module ℝ≥0` instances corresponding to incoherent beam superposition and nonnegative\nintensity scaling.\n\n## ii. Key results\n\n- `Optics.StokesVector` : Bundled Stokes vector with `s0_nonneg` and `stokes_ineq`.\n- `Optics.StokesVector.dot_le_mul_s0` : Cauchy–Schwarz bound on Stokes spatial components.\n- `Optics.StokesVector.instAddCommMonoid` : Incoherent superposition of Stokes vectors.\n- `Optics.StokesVector.instModuleNNReal` : Nonnegative intensity scaling cone structure.\n- `Optics.StokesVector.IsFullyPolarized` : Pure polarization boundary predicate.\n- `Optics.StokesVector.IsUnpolarized` : Zero-polarization axis predicate.\n- `Optics.StokesVector.degreeOfPolarization` : Degree of polarization with `0 ≤ DoP ≤ 1`.\n\n## iii. Table of contents\n\n- A. Bundled Stokes vectors\n- B. Incoherent superposition and scaling instances\n- C. Polarization predicates and degree of polarization\n- D. Canonical Stokes states\n\n## iv. References\n\n- M. Born and E. Wolf, *Principles of Optics*, 7th expanded ed., §10.9. [ref: born_wolf_optics]\n- D. H. Goldstein, *Polarized Light*, 3rd ed., Chapter 5. [ref: goldstein_polarized_light]",
    "copyright": "2025 Zhi Kai Pong",
-   "sections": [],
-   "declarations": [],
+   "sections": [
+    {
+     "line": 59,
+     "text": "## A. Bundled Stokes vectors"
+    },
+    {
+     "line": 94,
+     "text": "## B. Incoherent superposition and scaling instances"
+    },
+    {
+     "line": 187,
+     "text": "## C. Polarization predicates and degree of polarization"
+    },
+    {
+     "line": 231,
+     "text": "## D. Canonical Stokes states"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Optics.StokesVector",
+     "kind": "structure",
+     "line": 69,
+     "doc": "A physically admissible four-component Stokes vector `(s0, s1, s2, s3)`.\n\nThe total intensity `s0` is nonnegative and dominates the Euclidean norm of `(s1, s2, s3)`.",
+     "statement": "structure StokesVector where\n  /-- Total intensity `S₀`. -/\n  s0 : ℝ\n  /-- Horizontal/vertical linear polarization difference `S₁`. -/\n  s1 : ℝ\n  /-- `+45° / -45°` diagonal linear polarization difference `S₂`. -/\n  s2 : ℝ\n  /-- Circular polarization component `S₃`. -/\n  s3 : ℝ\n  /-- Physical nonnegativity of total intensity `0 ≤ S₀`. -/\n  s0_nonneg : 0 ≤ s0\n  /-- Physical Poincaré-sphere bound `S₁² + S₂² + S₃² ≤ S₀²`. -/\n  stokes_ineq : s1 ^ 2 + s2 ^ 2 + s3 ^ 2 ≤ s0 ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.dot_le_mul_s0",
+     "kind": "lemma",
+     "line": 86,
+     "doc": "Cauchy–Schwarz bound for the spatial Stokes parts of two admissible Stokes vectors.",
+     "statement": "lemma dot_le_mul_s0 (u v : StokesVector) :\n    u.s1 * v.s1 + u.s2 * v.s2 + u.s3 * v.s3 ≤ u.s0 * v.s0",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 100,
+     "doc": "",
+     "statement": "instance : Zero StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.zero_s0",
+     "kind": "lemma",
+     "line": 104,
+     "doc": "",
+     "statement": "lemma zero_s0 : (0 : StokesVector).s0 = 0",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.zero_s1",
+     "kind": "lemma",
+     "line": 107,
+     "doc": "",
+     "statement": "lemma zero_s1 : (0 : StokesVector).s1 = 0",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.zero_s2",
+     "kind": "lemma",
+     "line": 110,
+     "doc": "",
+     "statement": "lemma zero_s2 : (0 : StokesVector).s2 = 0",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.zero_s3",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "",
+     "statement": "lemma zero_s3 : (0 : StokesVector).s3 = 0",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.s0_eq_zero_iff",
+     "kind": "lemma",
+     "line": 116,
+     "doc": "A Stokes vector with zero total intensity is the dark state `0`.",
+     "statement": "lemma s0_eq_zero_iff (s : StokesVector) : s.s0 = 0 ↔ s = 0",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 128,
+     "doc": "",
+     "statement": "instance : Add StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.add_s0",
+     "kind": "lemma",
+     "line": 139,
+     "doc": "",
+     "statement": "lemma add_s0 (u v : StokesVector) : (u + v).s0 = u.s0 + v.s0",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.add_s1",
+     "kind": "lemma",
+     "line": 142,
+     "doc": "",
+     "statement": "lemma add_s1 (u v : StokesVector) : (u + v).s1 = u.s1 + v.s1",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.add_s2",
+     "kind": "lemma",
+     "line": 145,
+     "doc": "",
+     "statement": "lemma add_s2 (u v : StokesVector) : (u + v).s2 = u.s2 + v.s2",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.add_s3",
+     "kind": "lemma",
+     "line": 148,
+     "doc": "",
+     "statement": "lemma add_s3 (u v : StokesVector) : (u + v).s3 = u.s3 + v.s3",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.instAddCommMonoid",
+     "kind": "instance",
+     "line": 150,
+     "doc": "",
+     "statement": "instance instAddCommMonoid : AddCommMonoid StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 157,
+     "doc": "",
+     "statement": "instance : SMul ℝ≥0 StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.smul_s0",
+     "kind": "lemma",
+     "line": 168,
+     "doc": "",
+     "statement": "lemma smul_s0 (a : ℝ≥0) (s : StokesVector) : (a • s).s0 = a * s.s0",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.smul_s1",
+     "kind": "lemma",
+     "line": 171,
+     "doc": "",
+     "statement": "lemma smul_s1 (a : ℝ≥0) (s : StokesVector) : (a • s).s1 = a * s.s1",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.smul_s2",
+     "kind": "lemma",
+     "line": 174,
+     "doc": "",
+     "statement": "lemma smul_s2 (a : ℝ≥0) (s : StokesVector) : (a • s).s2 = a * s.s2",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.smul_s3",
+     "kind": "lemma",
+     "line": 177,
+     "doc": "",
+     "statement": "lemma smul_s3 (a : ℝ≥0) (s : StokesVector) : (a • s).s3 = a * s.s3",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.instModuleNNReal",
+     "kind": "instance",
+     "line": 179,
+     "doc": "",
+     "statement": "instance instModuleNNReal : Module ℝ≥0 StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.IsFullyPolarized",
+     "kind": "def",
+     "line": 194,
+     "doc": "A nonzero Stokes vector lying on the boundary of the Poincaré cone.",
+     "statement": "def IsFullyPolarized (s : StokesVector) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.IsUnpolarized",
+     "kind": "def",
+     "line": 198,
+     "doc": "A completely unpolarized Stokes vector `(s0, 0, 0, 0)`.",
+     "statement": "def IsUnpolarized (s : StokesVector) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.degreeOfPolarization",
+     "kind": "def",
+     "line": 202,
+     "doc": "The degree of polarization `√(s1² + s2² + s3²) / s0` (taking value `0` on the dark state).",
+     "statement": "noncomputable def degreeOfPolarization (s : StokesVector) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.degreeOfPolarization_nonneg",
+     "kind": "lemma",
+     "line": 206,
+     "doc": "The degree of polarization is always nonnegative.",
+     "statement": "lemma degreeOfPolarization_nonneg (s : StokesVector) : 0 ≤ s.degreeOfPolarization",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.degreeOfPolarization_le_one",
+     "kind": "lemma",
+     "line": 210,
+     "doc": "The degree of polarization never exceeds `1`.",
+     "statement": "lemma degreeOfPolarization_le_one (s : StokesVector) : s.degreeOfPolarization ≤ 1",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.IsFullyPolarized.degreeOfPolarization_eq_one",
+     "kind": "lemma",
+     "line": 217,
+     "doc": "Every fully polarized Stokes vector has degree of polarization `1`.",
+     "statement": "lemma IsFullyPolarized.degreeOfPolarization_eq_one {s : StokesVector} (h : IsFullyPolarized s) :\n    s.degreeOfPolarization = 1",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.IsUnpolarized.degreeOfPolarization_eq_zero",
+     "kind": "lemma",
+     "line": 222,
+     "doc": "Every unpolarized Stokes vector has degree of polarization `0`.",
+     "statement": "lemma IsUnpolarized.degreeOfPolarization_eq_zero {s : StokesVector} (h : IsUnpolarized s) :\n    s.degreeOfPolarization = 0",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.degreeOfPolarization_smul",
+     "kind": "lemma",
+     "line": 227,
+     "doc": "Rescaling a Stokes vector by a positive intensity preserves its degree of polarization.",
+     "statement": "lemma degreeOfPolarization_smul {a : ℝ≥0} (ha : 0 < a) (s : StokesVector) :\n    (a • s).degreeOfPolarization = s.degreeOfPolarization",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.horizontal",
+     "kind": "def",
+     "line": 238,
+     "doc": "Unit-intensity horizontal linear polarization `(1, 1, 0, 0)`.",
+     "statement": "def horizontal : StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.vertical",
+     "kind": "def",
+     "line": 241,
+     "doc": "Unit-intensity vertical linear polarization `(1, -1, 0, 0)`.",
+     "statement": "def vertical : StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.diagonal",
+     "kind": "def",
+     "line": 244,
+     "doc": "Unit-intensity `+45°` diagonal linear polarization `(1, 0, 1, 0)`.",
+     "statement": "def diagonal : StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.antiDiagonal",
+     "kind": "def",
+     "line": 247,
+     "doc": "Unit-intensity `-45°` anti-diagonal linear polarization `(1, 0, -1, 0)`.",
+     "statement": "def antiDiagonal : StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.rightCircular",
+     "kind": "def",
+     "line": 250,
+     "doc": "Unit-intensity circular state with `s3 = +1`.",
+     "statement": "def rightCircular : StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.leftCircular",
+     "kind": "def",
+     "line": 253,
+     "doc": "Unit-intensity circular state with `s3 = -1`.",
+     "statement": "def leftCircular : StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.unpolarized",
+     "kind": "def",
+     "line": 256,
+     "doc": "Unit-intensity completely unpolarized state `(1, 0, 0, 0)`.",
+     "statement": "def unpolarized : StokesVector",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.isFullyPolarized_horizontal",
+     "kind": "lemma",
+     "line": 259,
+     "doc": "`horizontal` is fully polarized.",
+     "statement": "lemma isFullyPolarized_horizontal : IsFullyPolarized horizontal",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.isFullyPolarized_vertical",
+     "kind": "lemma",
+     "line": 264,
+     "doc": "`vertical` is fully polarized.",
+     "statement": "lemma isFullyPolarized_vertical : IsFullyPolarized vertical",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.isFullyPolarized_diagonal",
+     "kind": "lemma",
+     "line": 269,
+     "doc": "`diagonal` is fully polarized.",
+     "statement": "lemma isFullyPolarized_diagonal : IsFullyPolarized diagonal",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.isFullyPolarized_antiDiagonal",
+     "kind": "lemma",
+     "line": 274,
+     "doc": "`antiDiagonal` is fully polarized.",
+     "statement": "lemma isFullyPolarized_antiDiagonal : IsFullyPolarized antiDiagonal",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.isFullyPolarized_rightCircular",
+     "kind": "lemma",
+     "line": 279,
+     "doc": "`rightCircular` is fully polarized.",
+     "statement": "lemma isFullyPolarized_rightCircular : IsFullyPolarized rightCircular",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.isFullyPolarized_leftCircular",
+     "kind": "lemma",
+     "line": 284,
+     "doc": "`leftCircular` is fully polarized.",
+     "statement": "lemma isFullyPolarized_leftCircular : IsFullyPolarized leftCircular",
+     "sorry": false
+    },
+    {
+     "name": "Optics.StokesVector.isUnpolarized_unpolarized",
+     "kind": "lemma",
+     "line": 289,
+     "doc": "`unpolarized` satisfies the `IsUnpolarized` predicate.",
+     "statement": "lemma isUnpolarized_unpolarized : IsUnpolarized unpolarized",
+     "sorry": false
+    }
+   ],
    "private": 0,
    "aliases": 0,
    "informal": 0

@@ -8,7 +8,7 @@ proof: formalized
 
 # The Degradable Order
 
-The module `QuantumInfo.Channels.DegradableOrder`, [QuantumInfo/Channels/DegradableOrder.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/QuantumInfo/Channels/DegradableOrder.lean): 1 declaration, none with a docstring.
+The module `QuantumInfo.Channels.DegradableOrder`, [QuantumInfo/Channels/DegradableOrder.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/QuantumInfo/Channels/DegradableOrder.lean): 1 declaration, none with a docstring.
 
 > We define the "degradable order" on channels, where M ≤ N if N can be degraded to M. This is a
 > scoped instance, because there are other reasonable orders on channels.
@@ -28,7 +28,7 @@ The module `QuantumInfo.Channels.DegradableOrder`, [QuantumInfo/Channels/Degrada
 > channels parameterized by their output type. And since the output type needs to be a Fintype and
 > DecidableEq, the argument is also a Sigma to bring this along.
 
-**`DegradablePreorder`**, a def, [line 37](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/QuantumInfo/Channels/DegradableOrder.lean#L37).
+**`DegradablePreorder`**, a def, [line 37](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/QuantumInfo/Channels/DegradableOrder.lean#L37).
 
 ```lean
 def DegradablePreorder (dIn : Type*) [Fintype dIn] [DecidableEq dIn] : Preorder
@@ -41,4 +41,4 @@ def DegradablePreorder (dIn : Type*) [Fintype dIn] [DecidableEq dIn] : Preorder
 
 ## Sources
 
-- [QuantumInfo/Channels/DegradableOrder.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/QuantumInfo/Channels/DegradableOrder.lean)
+- [QuantumInfo/Channels/DegradableOrder.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/QuantumInfo/Channels/DegradableOrder.lean)

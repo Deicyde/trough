@@ -8,7 +8,7 @@ proof: formalized
 
 # Ricci scalar of a coordinate metric
 
-The module `PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar`, [PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean): 7 declarations, 7 with a docstring.
+The module `PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar`, [PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean): 7 declarations, 7 with a docstring.
 
 > The scalar curvature of a spacetime coordinate metric field.
 
@@ -48,7 +48,7 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar`, [Phys
 
 > The trace reuses both `ginvComp` and `ricciComp` of the same coordinate metric.
 
-**`GeneralRelativity.CoordinateMetric.ricciScalar`**, a def, [line 72](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L72).
+**`GeneralRelativity.CoordinateMetric.ricciScalar`**, a def, [line 72](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L72).
 
 > The Ricci scalar of a metric on `SpaceTime d`: `R = ∑ σ ν, g^{σν} Ric_{σν}`, the trace of the
 > Ricci tensor against the inverse metric.
@@ -57,7 +57,7 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar`, [Phys
 noncomputable def ricciScalar {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) : ℝ
 ```
 
-**`GeneralRelativity.CoordinateMetric.ricciScalar_def`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L77).
+**`GeneralRelativity.CoordinateMetric.ricciScalar_def`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L77).
 
 > The Ricci scalar as the trace `∑ σ ν, g^{σν} Ric_{σν}` of the Ricci components against the
 > inverse metric.
@@ -67,7 +67,7 @@ lemma ricciScalar_def {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :
     C.ricciScalar x = ∑ σ, ∑ ν, C.ginvComp x σ ν * C.ricciComp x σ ν
 ```
 
-**`GeneralRelativity.CoordinateMetric.ricciScalar_eq_ricciScalarOfRiemann`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L82).
+**`GeneralRelativity.CoordinateMetric.ricciScalar_eq_ricciScalarOfRiemann`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L82).
 
 > The Ricci scalar of a coordinate metric is the Ricci scalar of its curvature read as a
 > `RiemannTensor`, with the same inverse metric: `R = ricciScalarOfRiemann g^{·} R`.
@@ -80,7 +80,7 @@ lemma ricciScalar_eq_ricciScalarOfRiemann {d : ℕ} (C : CoordinateMetric d) {x 
       ricciScalarOfRiemann (C.ginvComp x) (C.toRiemannTensorOfC2 hdom hgC2)
 ```
 
-**`GeneralRelativity.CoordinateMetric.ricciScalar_eq_sum_ginvComp_ricciTensor`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L93).
+**`GeneralRelativity.CoordinateMetric.ricciScalar_eq_sum_ginvComp_ricciTensor`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L93).
 
 > The Ricci scalar is the trace of the packaged coordinate Ricci tensor against the inverse
 > metric: `R = ∑ σ ν, g^{σν} (ricciTensor hdom hgC2).comp σ ν`.
@@ -93,7 +93,7 @@ lemma ricciScalar_eq_sum_ginvComp_ricciTensor {d : ℕ} (C : CoordinateMetric d)
       ∑ σ, ∑ ν, C.ginvComp x σ ν * (C.ricciTensor hdom hgC2).comp σ ν
 ```
 
-**`GeneralRelativity.CoordinateMetric.ricciScalar_eq_sum_ginvComp_ricciComp_swap`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L105).
+**`GeneralRelativity.CoordinateMetric.ricciScalar_eq_sum_ginvComp_ricciComp_swap`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L105).
 
 > The scalar curvature only sees the symmetric part of the Ricci tensor: swapping the two Ricci
 > indices leaves it unchanged, by `ricciComp_symm`.
@@ -105,7 +105,7 @@ lemma ricciScalar_eq_sum_ginvComp_ricciComp_swap {d : ℕ} (C : CoordinateMetric
     C.ricciScalar x = ∑ σ, ∑ ν, C.ginvComp x σ ν * C.ricciComp x ν σ
 ```
 
-**`GeneralRelativity.CoordinateMetric.ricciScalar_eq_diag`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L115).
+**`GeneralRelativity.CoordinateMetric.ricciScalar_eq_diag`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L115).
 
 > For a diagonal inverse metric the Ricci scalar reduces to the single sum
 > `∑ σ, g^{σσ} Ric_{σσ}`.
@@ -116,7 +116,7 @@ lemma ricciScalar_eq_diag {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
     C.ricciScalar x = ∑ σ, C.ginvComp x σ σ * C.ricciComp x σ σ
 ```
 
-**`GeneralRelativity.CoordinateMetric.ricciScalar_const`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L128).
+**`GeneralRelativity.CoordinateMetric.ricciScalar_const`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L128).
 
 > If the metric is constant in a neighborhood of a spacetime point, its Ricci scalar vanishes
 > there.
@@ -129,8 +129,8 @@ lemma ricciScalar_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
 ## Depends on
 
 - [Ricci curvature of a coordinate metric](coordinatemetric-ricci.md)
-- [Ricci scalar](../part-02/ricci-scalar.md)
+- [Ricci scalar](../part-03/ricci-scalar.md)
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean)
+- [PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean)

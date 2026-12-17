@@ -1,8 +1,11 @@
 # Classical
 
-The folder [Physlib/ProbabilisticTheory/Classical/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical): 10 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/ProbabilisticTheory/Classical/](https://github.com/leanprover-community/physlib/tree/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/ProbabilisticTheory/Classical): 13 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [Classical probabilistic theories](basic.md)
+- [Approximation of classical observables](approxobservables.md)
+- [Channels of classical systems](channel.md)
+- [Complete positivity of classical channels (Physlib)](completelypositive.md)
 - [Dirac states](dirac.md)
 - [Effects of classical theories](effect.md)
 - [Koopman channels](koopman.md)

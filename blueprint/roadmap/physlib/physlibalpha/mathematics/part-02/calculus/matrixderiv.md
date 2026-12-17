@@ -8,7 +8,7 @@ proof: formalized
 
 # Differentiability of matrix determinants, adjugates, and inverses
 
-The module `PhyslibAlpha.Mathematics.Calculus.MatrixDeriv`, [PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean): 3 declarations, 3 with a docstring.
+The module `PhyslibAlpha.Mathematics.Calculus.MatrixDeriv`, [PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean): 3 declarations, 3 with a docstring.
 
 > Entrywise differentiability criteria for the determinant, adjugate, and inverse of a matrix-valued
 > function of real coordinates.
@@ -40,7 +40,7 @@ The module `PhyslibAlpha.Mathematics.Calculus.MatrixDeriv`, [PhyslibAlpha/Mathem
 > Expansion of determinants in terms of permutations yields differentiability of determinants,
 > cofactor adjugates, and nonsingular inverses from entrywise differentiability.
 
-**`DifferentiableAt.matrix_det`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L63).
+**`DifferentiableAt.matrix_det`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L63).
 
 > If every entry of a matrix-valued map is differentiable at a point, then its determinant is
 > differentiable at that point.
@@ -53,7 +53,7 @@ lemma matrix_det {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
     DifferentiableAt ℝ (fun y => (M y).det) x
 ```
 
-**`DifferentiableAt.matrix_adjugate`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L75).
+**`DifferentiableAt.matrix_adjugate`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L75).
 
 > If every entry of a matrix-valued map is differentiable at a point, then every entry of its
 > adjugate is differentiable at that point.
@@ -66,7 +66,7 @@ lemma matrix_adjugate {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
     DifferentiableAt ℝ (fun y => (M y).adjugate a b) x
 ```
 
-**`DifferentiableAt.matrix_inv`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L91).
+**`DifferentiableAt.matrix_inv`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L91).
 
 > If every entry of a matrix-valued map is differentiable at a nonsingular point, then every
 > entry of its matrix inverse is differentiable at that point.
@@ -86,4 +86,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean)
+- [PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean)

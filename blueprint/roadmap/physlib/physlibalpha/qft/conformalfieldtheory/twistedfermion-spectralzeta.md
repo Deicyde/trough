@@ -8,7 +8,7 @@ proof: formalized
 
 # Spectral zeta function of a twisted free Dirac fermion on a circle
 
-The module `PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.SpectralZeta`, [PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean): 5 declarations, 5 with a docstring.
+The module `PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.SpectralZeta`, [PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean): 5 declarations, 5 with a docstring.
 
 > The analytically continued spectral zeta function of one chiral component of a massless
 > (1+1)-dimensional Dirac fermion on a spatial circle with twisted U(1) boundary conditions.
@@ -47,7 +47,7 @@ The module `PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.SpectralZeta`, 
 
 ## A. The chiral spectral zeta function
 
-**`ConformalFieldTheory.TwistedFermion.chiralSpectralZeta`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L77).
+**`ConformalFieldTheory.TwistedFermion.chiralSpectralZeta`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L77).
 
 > The analytically continued spectral zeta function of a single chiral component evaluated at
 > the given speed of light and complex spectral exponent `s`:
@@ -59,7 +59,7 @@ def chiralSpectralZeta (c : SpeedOfLight) (s : ℂ) : ℂ
 
 ## B. Convergence to the mode frequency sum
 
-**`ConformalFieldTheory.TwistedFermion.hasSum_chiralSpectralZeta`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L91).
+**`ConformalFieldTheory.TwistedFermion.hasSum_chiralSpectralZeta`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L91).
 
 > On the open vacuum branch `|ν| < 1/2` and in the convergence half-plane `Re(s) > 1`, the sum
 > of inverse `s`-th powers of the particle and hole angular frequencies converges to the chiral
@@ -75,7 +75,7 @@ lemma hasSum_chiralSpectralZeta (c : SpeedOfLight) (hν : |F.twist| < 1 / 2) {s 
 
 ## C. Evaluation at s = -1 and symmetries
 
-**`ConformalFieldTheory.TwistedFermion.chiralSpectralZeta_neg_one`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L154).
+**`ConformalFieldTheory.TwistedFermion.chiralSpectralZeta_neg_one`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L154).
 
 > At spectral exponent `s = -1`, the prefactor of the chiral spectral zeta function simplifies
 > to the fundamental circle angular frequency `2π c / L`.
@@ -88,7 +88,7 @@ lemma chiralSpectralZeta_neg_one (c : SpeedOfLight) :
           HurwitzZeta.hurwitzZeta ((1 / 2 - F.twist : ℝ) : UnitAddCircle) (-1))
 ```
 
-**`ConformalFieldTheory.TwistedFermion.chiralSpectralZeta_chargeConjugate`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L163).
+**`ConformalFieldTheory.TwistedFermion.chiralSpectralZeta_chargeConjugate`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L163).
 
 > The chiral spectral zeta function is invariant under charge conjugation, which exchanges
 > particle and hole sectors.
@@ -98,7 +98,7 @@ lemma chiralSpectralZeta_chargeConjugate (c : SpeedOfLight) (s : ℂ) :
     F.chargeConjugate.chiralSpectralZeta c s = F.chiralSpectralZeta c s
 ```
 
-**`ConformalFieldTheory.TwistedFermion.chiralSpectralZeta_shiftTwist`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L172).
+**`ConformalFieldTheory.TwistedFermion.chiralSpectralZeta_shiftTwist`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L172).
 
 > The chiral spectral zeta function is periodic under integer spectral-flow shifts of the
 > boundary twist.
@@ -114,4 +114,4 @@ lemma chiralSpectralZeta_shiftTwist (c : SpeedOfLight) (m : ℤ) (s : ℂ) :
 
 ## Sources
 
-- [PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean)
+- [PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean)

@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "rev": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
  "modules": [
   {
    "file": "Physlib/Particles/BeyondTheStandardModel/GeorgiGlashow/Basic.lean",
@@ -6671,52 +6671,52 @@
   {
    "file": "Physlib/Particles/StandardModel/GaugeGroup/Basic.lean",
    "module": "Physlib.Particles.StandardModel.GaugeGroup.Basic",
-   "title": "The Standard Model Gauge Group",
-   "doc": "The standard model gauge group, `SU(3) x SU(2) x U(1)` and its quotients.\n\n## References\n\n* Baez's Grand Unified Theories notes, cited throughout below. [ref: baez_guts_notes]",
+   "title": "The Standard Model gauge group",
+   "doc": "The unquotiented Standard Model gauge group and its discrete central quotients.\n\n## i. Overview\n\nThe color, weak isospin and hypercharge factors form `SU(3) x SU(2) x U(1)`.\nDividing out a chosen central subgroup gives the possible global forms of the Standard Model\ngauge group. The common quotient map records exactly which transformations are identified.\nThe electromagnetic subgroup fixes a Higgs vacuum and remains unbroken.\n\n## ii. Key results\n\n- `StandardModel.GaugeGroupI`: the unquotiented product.\n- `StandardModel.GaugeGroupI.electromagnetismU1`: the electromagnetic subgroup embedding.\n- `StandardModel.GaugeGroup`: the group for a chosen central quotient.\n- `StandardModel.GaugeGroupQuot.quotientMap`: the common projection to these quotient groups.\n- `StandardModel.GaugeGroupQuot.mem_subgroup_iff_quotientMap_eq_one`: the kernel of the projection.\n\n## iii. Table of contents\n\n- A. The unquotiented gauge group\n- B. The sixth-roots quotient\n- C. The second-roots quotient\n- D. The third-roots quotient\n- E. Gauge groups from quotient choices\n- F. Lie group structures on the quotients\n- G. Gauge bundles and transformations\n\n## iv. References\n\n* J. C. Baez and J. Huerta, *The Algebra of Grand Unified Theories*, section 3.1, pp. 34-36.\n  https://math.ucr.edu/home/baez/guts.pdf#page=34 [ref: baez_guts_notes]\n* D. Tong, *Line Operators in the Standard Model*, sections 1 and 3.\n  pp. 1-2: https://arxiv.org/pdf/1705.01853#page=2;\n  pp. 7-8: https://arxiv.org/pdf/1705.01853#page=8 [ref: tong_line_operators_sm]",
    "copyright": "2024 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 31,
-     "text": "## The unquotiented gauge group"
+     "line": 59,
+     "text": "## A. The unquotiented gauge group"
     },
     {
-     "line": 154,
-     "text": "## The ℤ₆ quotient"
+     "line": 181,
+     "text": "## B. The sixth-roots quotient"
     },
     {
-     "line": 370,
-     "text": "## The ℤ₂ quotient"
+     "line": 397,
+     "text": "## C. The second-roots quotient"
     },
     {
-     "line": 481,
-     "text": "## The ℤ₃ quotient"
+     "line": 508,
+     "text": "## D. The third-roots quotient"
     },
     {
-     "line": 592,
-     "text": "## Gauge groups from quotient choices"
+     "line": 619,
+     "text": "## E. Gauge groups from quotient choices"
     },
     {
-     "line": 710,
-     "text": "## Smoothness structure on the gauge group."
+     "line": 735,
+     "text": "## F. Lie group structures on the quotients\n\nThe analytic structure on the unquotiented group is supplied in `GaugeGroup.Lie`;\nthe structures on the discrete central quotients remain to be constructed."
     },
     {
-     "line": 726,
-     "text": "## Gauge bundles and transformations"
+     "line": 749,
+     "text": "## G. Gauge bundles and transformations"
     }
    ],
    "declarations": [
     {
      "name": "StandardModel.GaugeGroupI",
      "kind": "abbrev",
-     "line": 39,
-     "doc": "The global gauge group of the Standard Model with no discrete quotients.\nThe `I` in the Name is an indication of the statement that this has no discrete quotients.",
+     "line": 66,
+     "doc": "The unquotiented Standard Model gauge group `SU(3) × SU(2) × U(1)`.",
      "statement": "abbrev GaugeGroupI : Type",
      "sorry": false
     },
     {
      "name": "StandardModel.GaugeGroupI.toSU3",
      "kind": "def",
-     "line": 45,
+     "line": 72,
      "doc": "The underlying element of `SU(3)` of an element in `GaugeGroupI`.",
      "statement": "def toSU3 : GaugeGroupI →* specialUnitaryGroup (Fin 3) ℂ",
      "sorry": false
@@ -6724,7 +6724,7 @@
     {
      "name": "StandardModel.GaugeGroupI.toSU2",
      "kind": "def",
-     "line": 51,
+     "line": 78,
      "doc": "The underlying element of `SU(2)` of an element in `GaugeGroupI`.",
      "statement": "def toSU2 : GaugeGroupI →* specialUnitaryGroup (Fin 2) ℂ",
      "sorry": false
@@ -6732,7 +6732,7 @@
     {
      "name": "StandardModel.GaugeGroupI.toU1",
      "kind": "def",
-     "line": 57,
+     "line": 84,
      "doc": "The underlying element of `U(1)` of an element in `GaugeGroupI`.",
      "statement": "def toU1 : GaugeGroupI →* unitary ℂ",
      "sorry": false
@@ -6740,7 +6740,7 @@
     {
      "name": "StandardModel.GaugeGroupI.ext",
      "kind": "lemma",
-     "line": 63,
+     "line": 90,
      "doc": "",
      "statement": "lemma ext {g g' : GaugeGroupI} (hSU3 : toSU3 g = toSU3 g')\n    (hSU2 : toSU2 g = toSU2 g') (hU1 : toU1 g = toU1 g') : g = g'",
      "sorry": false
@@ -6748,7 +6748,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 67,
+     "line": 94,
      "doc": "",
      "statement": "instance : Star GaugeGroupI",
      "sorry": false
@@ -6756,7 +6756,7 @@
     {
      "name": "StandardModel.GaugeGroupI.star_eq",
      "kind": "lemma",
-     "line": 70,
+     "line": 97,
      "doc": "",
      "statement": "lemma star_eq (g : GaugeGroupI) : star g = (star g.1, star g.2.1, star g.2.2)",
      "sorry": false
@@ -6764,7 +6764,7 @@
     {
      "name": "StandardModel.GaugeGroupI.star_toSU3",
      "kind": "lemma",
-     "line": 73,
+     "line": 100,
      "doc": "",
      "statement": "lemma star_toSU3 (g : GaugeGroupI) : toSU3 (star g) = star (toSU3 g)",
      "sorry": false
@@ -6772,7 +6772,7 @@
     {
      "name": "StandardModel.GaugeGroupI.star_toSU2",
      "kind": "lemma",
-     "line": 76,
+     "line": 103,
      "doc": "",
      "statement": "lemma star_toSU2 (g : GaugeGroupI) : toSU2 (star g) = star (toSU2 g)",
      "sorry": false
@@ -6780,7 +6780,7 @@
     {
      "name": "StandardModel.GaugeGroupI.star_toU1",
      "kind": "lemma",
-     "line": 79,
+     "line": 106,
      "doc": "",
      "statement": "lemma star_toU1 (g : GaugeGroupI) : toU1 (star g) = star (toU1 g)",
      "sorry": false
@@ -6788,7 +6788,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 81,
+     "line": 108,
      "doc": "",
      "statement": "instance : InvolutiveStar GaugeGroupI",
      "sorry": false
@@ -6796,7 +6796,7 @@
     {
      "name": "StandardModel.GaugeGroupI.diagSU2",
      "kind": "def",
-     "line": 87,
+     "line": 114,
      "doc": "The diagonal element `diag(a, ā)` of `SU(2)` associated with a phase `a`.\nThese elements form a maximal torus of `SU(2)`.",
      "statement": "noncomputable def diagSU2 : unitary ℂ →* specialUnitaryGroup (Fin 2) ℂ",
      "sorry": false
@@ -6804,7 +6804,7 @@
     {
      "name": "StandardModel.GaugeGroupI.diagSU2_coe",
      "kind": "lemma",
-     "line": 103,
+     "line": 130,
      "doc": "",
      "statement": "lemma diagSU2_coe (a : unitary ℂ) :\n    (diagSU2 a : Matrix (Fin 2) (Fin 2) ℂ) = !![(a : ℂ), 0; 0, (star a : ℂ)]",
      "sorry": false
@@ -6812,7 +6812,7 @@
     {
      "name": "StandardModel.GaugeGroupI.eq_diagSU2_of_apply_zero_one_eq_zero",
      "kind": "lemma",
-     "line": 108,
+     "line": 135,
      "doc": "An element of `SU(2)` whose upper-right entry vanishes and whose lower-right entry is `w̄`,\nfor a phase `w`, is the diagonal element `diag(w, w̄)`.",
      "statement": "lemma eq_diagSU2_of_apply_zero_one_eq_zero {M : specialUnitaryGroup (Fin 2) ℂ} {w : unitary ℂ}\n    (h01 : (M : Matrix (Fin 2) (Fin 2) ℂ) 0 1 = 0)\n    (h11 : (M : Matrix (Fin 2) (Fin 2) ℂ) 1 1 = conj (w : ℂ)) : M = diagSU2 w",
      "sorry": false
@@ -6820,7 +6820,7 @@
     {
      "name": "StandardModel.GaugeGroupI.electromagnetismU1",
      "kind": "def",
-     "line": 131,
+     "line": 158,
      "doc": "The electromagnetic `U(1)`: the embedding of `U(1)` into the gauge group given by\n`u ↦ (1, diag(u³, ū³), u)`, trivial on `SU(3)`. It is generated by the electric charge\n`Q = T₃ + Y`, in the normalisation `6Q = 6T₃ + 6Y` where the hypercharges `6Y` are integers.\nIt is the subgroup left unbroken by a Higgs vacuum of the form `(0, v)`.",
      "statement": "noncomputable def electromagnetismU1 : unitary ℂ →* GaugeGroupI",
      "sorry": false
@@ -6828,7 +6828,7 @@
     {
      "name": "StandardModel.GaugeGroupI.electromagnetismU1_toSU3",
      "kind": "lemma",
-     "line": 138,
+     "line": 165,
      "doc": "",
      "statement": "lemma electromagnetismU1_toSU3 (u1 : unitary ℂ) :\n    toSU3 (electromagnetismU1 u1) = 1",
      "sorry": false
@@ -6836,7 +6836,7 @@
     {
      "name": "StandardModel.GaugeGroupI.electromagnetismU1_toSU2",
      "kind": "lemma",
-     "line": 142,
+     "line": 169,
      "doc": "",
      "statement": "lemma electromagnetismU1_toSU2 (u1 : unitary ℂ) :\n    toSU2 (electromagnetismU1 u1) = diagSU2 (u1 ^ 3)",
      "sorry": false
@@ -6844,7 +6844,7 @@
     {
      "name": "StandardModel.GaugeGroupI.electromagnetismU1_toU1",
      "kind": "lemma",
-     "line": 146,
+     "line": 173,
      "doc": "",
      "statement": "lemma electromagnetismU1_toU1 (u1 : unitary ℂ) :\n    toU1 (electromagnetismU1 u1) = u1",
      "sorry": false
@@ -6852,7 +6852,7 @@
     {
      "name": "StandardModel.GaugeGroupI.electromagnetismU1_injective",
      "kind": "lemma",
-     "line": 149,
+     "line": 176,
      "doc": "",
      "statement": "lemma electromagnetismU1_injective : Function.Injective electromagnetismU1",
      "sorry": false
@@ -6860,7 +6860,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆UnitaryOfRoot",
      "kind": "def",
-     "line": 161,
+     "line": 188,
      "doc": "The unitary complex number associated to a sixth root of unity.",
      "statement": "noncomputable def gaugeGroupℤ₆UnitaryOfRoot (α : rootsOfUnity 6 ℂ) : unitary ℂ",
      "sorry": false
@@ -6868,7 +6868,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆UnitaryOfRoot_coe",
      "kind": "lemma",
-     "line": 171,
+     "line": 198,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆UnitaryOfRoot_coe (α : rootsOfUnity 6 ℂ) :\n    (gaugeGroupℤ₆UnitaryOfRoot α : ℂ) = ((α : ℂˣ) : ℂ)",
      "sorry": false
@@ -6876,7 +6876,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆SU3OfRoot",
      "kind": "def",
-     "line": 175,
+     "line": 202,
      "doc": "The `SU(3)` scalar matrix associated to a sixth root of unity.",
      "statement": "noncomputable def gaugeGroupℤ₆SU3OfRoot (α : rootsOfUnity 6 ℂ) :\n    specialUnitaryGroup (Fin 3) ℂ",
      "sorry": false
@@ -6884,7 +6884,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆SU3OfRoot_eq_mul_id",
      "kind": "lemma",
-     "line": 198,
+     "line": 225,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆SU3OfRoot_eq_mul_id (α : rootsOfUnity 6 ℂ) :\n    (gaugeGroupℤ₆SU3OfRoot α).1 = ((α : ℂˣ) : ℂ) ^ 2 • 1",
      "sorry": false
@@ -6892,7 +6892,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆SU3OfRoot_toEuclideanLin_apply",
      "kind": "lemma",
-     "line": 203,
+     "line": 230,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆SU3OfRoot_toEuclideanLin_apply (α : rootsOfUnity 6 ℂ)\n    (v : EuclideanSpace ℂ (Fin 3)) :\n    (gaugeGroupℤ₆SU3OfRoot α).1.toEuclideanLin v = ((α : ℂˣ) : ℂ) ^ 2 • v",
      "sorry": false
@@ -6900,7 +6900,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆SU2OfRoot",
      "kind": "def",
-     "line": 209,
+     "line": 236,
      "doc": "The `SU(2)` scalar matrix associated to a sixth root of unity.",
      "statement": "noncomputable def gaugeGroupℤ₆SU2OfRoot (α : rootsOfUnity 6 ℂ) :\n    specialUnitaryGroup (Fin 2) ℂ",
      "sorry": false
@@ -6908,7 +6908,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆SU2OfRoot_eq_mul_id",
      "kind": "lemma",
-     "line": 238,
+     "line": 265,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆SU2OfRoot_eq_mul_id (α : rootsOfUnity 6 ℂ) :\n    (gaugeGroupℤ₆SU2OfRoot α).1 = star ((α : ℂˣ) : ℂ) ^ 3 • 1",
      "sorry": false
@@ -6916,7 +6916,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆SU2OfRoot_toEuclideanLin_apply",
      "kind": "lemma",
-     "line": 243,
+     "line": 270,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆SU2OfRoot_toEuclideanLin_apply (α : rootsOfUnity 6 ℂ)\n    (v : EuclideanSpace ℂ (Fin 2)) :\n    (gaugeGroupℤ₆SU2OfRoot α).1.toEuclideanLin v = star ((α : ℂˣ) : ℂ) ^ 3 • v",
      "sorry": false
@@ -6924,7 +6924,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆OfRoot",
      "kind": "def",
-     "line": 249,
+     "line": 276,
      "doc": "The element of `GaugeGroupI` associated to a sixth root of unity.",
      "statement": "noncomputable def gaugeGroupℤ₆OfRoot (α : rootsOfUnity 6 ℂ) : GaugeGroupI",
      "sorry": false
@@ -6932,7 +6932,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆OfRoot_toSU3",
      "kind": "lemma",
-     "line": 253,
+     "line": 280,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆OfRoot_toSU3 (α : rootsOfUnity 6 ℂ) :\n    GaugeGroupI.toSU3 (gaugeGroupℤ₆OfRoot α) = gaugeGroupℤ₆SU3OfRoot α",
      "sorry": false
@@ -6940,7 +6940,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆OfRoot_toSU2",
      "kind": "lemma",
-     "line": 257,
+     "line": 284,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆OfRoot_toSU2 (α : rootsOfUnity 6 ℂ) :\n    GaugeGroupI.toSU2 (gaugeGroupℤ₆OfRoot α) = gaugeGroupℤ₆SU2OfRoot α",
      "sorry": false
@@ -6948,7 +6948,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆OfRoot_toU1",
      "kind": "lemma",
-     "line": 261,
+     "line": 288,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆OfRoot_toU1 (α : rootsOfUnity 6 ℂ) :\n    GaugeGroupI.toU1 (gaugeGroupℤ₆OfRoot α) = gaugeGroupℤ₆UnitaryOfRoot α",
      "sorry": false
@@ -6956,7 +6956,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆OfRoot_mem_center",
      "kind": "lemma",
-     "line": 264,
+     "line": 291,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆OfRoot_mem_center (α : rootsOfUnity 6 ℂ) :\n    gaugeGroupℤ₆OfRoot α ∈ Subgroup.center GaugeGroupI",
      "sorry": false
@@ -6964,7 +6964,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆Hom",
      "kind": "def",
-     "line": 272,
+     "line": 299,
      "doc": "The homomorphism from sixth roots of unity to `GaugeGroupI`.",
      "statement": "noncomputable def gaugeGroupℤ₆Hom : rootsOfUnity 6 ℂ →* GaugeGroupI",
      "sorry": false
@@ -6972,7 +6972,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆Hom_apply",
      "kind": "lemma",
-     "line": 304,
+     "line": 331,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆Hom_apply (α : rootsOfUnity 6 ℂ) :\n    gaugeGroupℤ₆Hom α = gaugeGroupℤ₆OfRoot α",
      "sorry": false
@@ -6980,7 +6980,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆Hom_toSU3",
      "kind": "lemma",
-     "line": 308,
+     "line": 335,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆Hom_toSU3 (α : rootsOfUnity 6 ℂ) :\n    GaugeGroupI.toSU3 (gaugeGroupℤ₆Hom α) = gaugeGroupℤ₆SU3OfRoot α",
      "sorry": false
@@ -6988,7 +6988,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆Hom_toSU2",
      "kind": "lemma",
-     "line": 312,
+     "line": 339,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆Hom_toSU2 (α : rootsOfUnity 6 ℂ) :\n    GaugeGroupI.toSU2 (gaugeGroupℤ₆Hom α) = gaugeGroupℤ₆SU2OfRoot α",
      "sorry": false
@@ -6996,7 +6996,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆Hom_toU1",
      "kind": "lemma",
-     "line": 316,
+     "line": 343,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆Hom_toU1 (α : rootsOfUnity 6 ℂ) :\n    GaugeGroupI.toU1 (gaugeGroupℤ₆Hom α) = gaugeGroupℤ₆UnitaryOfRoot α",
      "sorry": false
@@ -7004,15 +7004,15 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆SubGroup",
      "kind": "def",
-     "line": 325,
-     "doc": "The subgroup of the un-quotiented gauge group which acts trivially on all particles in the\nstandard model, i.e., the ℤ₆-subgroup of `GaugeGroupI` with elements `(α^2 * I₃, α^(-3) * I₂, α)`,\nwhere `α` is a sixth complex root of unity.\n\nSee https://math.ucr.edu/home/baez/guts.pdf [ref: baez_guts_notes]",
+     "line": 352,
+     "doc": "The subgroup of the un-quotiented gauge group which acts trivially on all particles in the\nstandard model, i.e., the ℤ₆-subgroup of `GaugeGroupI` with elements `(α^2 * I₃, α^(-3) * I₂, α)`,\nwhere `α` is a sixth complex root of unity.\n\nSee Baez and Huerta, section 3.1, pp. 34-36. [ref: baez_guts_notes]",
      "statement": "noncomputable def gaugeGroupℤ₆SubGroup : Subgroup GaugeGroupI",
      "sorry": false
     },
     {
      "name": "StandardModel.gaugeGroupℤ₆OfRoot_mem",
      "kind": "lemma",
-     "line": 328,
+     "line": 355,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆OfRoot_mem (α : rootsOfUnity 6 ℂ) :\n    gaugeGroupℤ₆OfRoot α ∈ gaugeGroupℤ₆SubGroup",
      "sorry": false
@@ -7020,7 +7020,7 @@
     {
      "name": "StandardModel.mem_gaugeGroupℤ₆SubGroup_iff",
      "kind": "lemma",
-     "line": 332,
+     "line": 359,
      "doc": "",
      "statement": "lemma mem_gaugeGroupℤ₆SubGroup_iff (g : GaugeGroupI) :\n    g ∈ gaugeGroupℤ₆SubGroup ↔ ∃ α : rootsOfUnity 6 ℂ, gaugeGroupℤ₆OfRoot α = g",
      "sorry": false
@@ -7028,7 +7028,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆SubGroup_le_center",
      "kind": "lemma",
-     "line": 336,
+     "line": 363,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₆SubGroup_le_center :\n    gaugeGroupℤ₆SubGroup ≤ Subgroup.center GaugeGroupI",
      "sorry": false
@@ -7036,7 +7036,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₆SubGroup_normal",
      "kind": "instance",
-     "line": 341,
+     "line": 368,
      "doc": "",
      "statement": "instance gaugeGroupℤ₆SubGroup_normal : gaugeGroupℤ₆SubGroup.Normal",
      "sorry": false
@@ -7044,15 +7044,15 @@
     {
      "name": "StandardModel.GaugeGroupℤ₆",
      "kind": "def",
-     "line": 351,
-     "doc": "The smallest possible gauge group of the Standard Model, i.e., the quotient of `GaugeGroupI` by\nthe ℤ₆-subgroup `gaugeGroupℤ₆SubGroup`.\n\nSee https://math.ucr.edu/home/baez/guts.pdf [ref: baez_guts_notes]",
+     "line": 378,
+     "doc": "The smallest possible gauge group of the Standard Model, i.e., the quotient of `GaugeGroupI` by\nthe ℤ₆-subgroup `gaugeGroupℤ₆SubGroup`.\n\nSee Baez and Huerta, section 3.1, p. 34. [ref: baez_guts_notes]",
      "statement": "def GaugeGroupℤ₆ : Type",
      "sorry": false
     },
     {
      "name": "",
      "kind": "instance",
-     "line": 354,
+     "line": 381,
      "doc": "",
      "statement": "noncomputable instance : Group GaugeGroupℤ₆",
      "sorry": false
@@ -7060,7 +7060,7 @@
     {
      "name": "StandardModel.GaugeGroupℤ₆.mk",
      "kind": "def",
-     "line": 360,
+     "line": 387,
      "doc": "The quotient map from `GaugeGroupI` to `GaugeGroupℤ₆`.",
      "statement": "noncomputable def mk : GaugeGroupI →* GaugeGroupℤ₆",
      "sorry": false
@@ -7068,7 +7068,7 @@
     {
      "name": "StandardModel.GaugeGroupℤ₆.mk_gaugeGroupℤ₆OfRoot",
      "kind": "lemma",
-     "line": 364,
+     "line": 391,
      "doc": "",
      "statement": "lemma mk_gaugeGroupℤ₆OfRoot (α : rootsOfUnity 6 ℂ) :\n    mk (gaugeGroupℤ₆OfRoot α) = 1",
      "sorry": false
@@ -7076,7 +7076,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂RootToℤ₆Root",
      "kind": "def",
-     "line": 377,
+     "line": 404,
      "doc": "The inclusion of second roots of unity into sixth roots of unity.",
      "statement": "noncomputable def gaugeGroupℤ₂RootToℤ₆Root : rootsOfUnity 2 ℂ →* rootsOfUnity 6 ℂ",
      "sorry": false
@@ -7084,7 +7084,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂OfRoot",
      "kind": "def",
-     "line": 381,
+     "line": 408,
      "doc": "The element of `GaugeGroupI` associated to a second root of unity.",
      "statement": "noncomputable def gaugeGroupℤ₂OfRoot (α : rootsOfUnity 2 ℂ) : GaugeGroupI",
      "sorry": false
@@ -7092,7 +7092,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂OfRoot_toSU3",
      "kind": "lemma",
-     "line": 385,
+     "line": 412,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂OfRoot_toSU3 (α : rootsOfUnity 2 ℂ) :\n    GaugeGroupI.toSU3 (gaugeGroupℤ₂OfRoot α) =\n      gaugeGroupℤ₆SU3OfRoot (gaugeGroupℤ₂RootToℤ₆Root α)",
      "sorry": false
@@ -7100,7 +7100,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂OfRoot_toSU2",
      "kind": "lemma",
-     "line": 390,
+     "line": 417,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂OfRoot_toSU2 (α : rootsOfUnity 2 ℂ) :\n    GaugeGroupI.toSU2 (gaugeGroupℤ₂OfRoot α) =\n      gaugeGroupℤ₆SU2OfRoot (gaugeGroupℤ₂RootToℤ₆Root α)",
      "sorry": false
@@ -7108,7 +7108,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂OfRoot_toU1",
      "kind": "lemma",
-     "line": 395,
+     "line": 422,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂OfRoot_toU1 (α : rootsOfUnity 2 ℂ) :\n    GaugeGroupI.toU1 (gaugeGroupℤ₂OfRoot α) =\n      gaugeGroupℤ₆UnitaryOfRoot (gaugeGroupℤ₂RootToℤ₆Root α)",
      "sorry": false
@@ -7116,7 +7116,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂OfRoot_mem_center",
      "kind": "lemma",
-     "line": 399,
+     "line": 426,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂OfRoot_mem_center (α : rootsOfUnity 2 ℂ) :\n    gaugeGroupℤ₂OfRoot α ∈ Subgroup.center GaugeGroupI",
      "sorry": false
@@ -7124,7 +7124,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂Hom",
      "kind": "def",
-     "line": 404,
+     "line": 431,
      "doc": "The homomorphism from second roots of unity to `GaugeGroupI`.",
      "statement": "noncomputable def gaugeGroupℤ₂Hom : rootsOfUnity 2 ℂ →* GaugeGroupI",
      "sorry": false
@@ -7132,7 +7132,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂Hom_apply",
      "kind": "lemma",
-     "line": 408,
+     "line": 435,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂Hom_apply (α : rootsOfUnity 2 ℂ) :\n    gaugeGroupℤ₂Hom α = gaugeGroupℤ₂OfRoot α",
      "sorry": false
@@ -7140,7 +7140,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂Hom_toSU3",
      "kind": "lemma",
-     "line": 412,
+     "line": 439,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂Hom_toSU3 (α : rootsOfUnity 2 ℂ) :\n    GaugeGroupI.toSU3 (gaugeGroupℤ₂Hom α) =\n      gaugeGroupℤ₆SU3OfRoot (gaugeGroupℤ₂RootToℤ₆Root α)",
      "sorry": false
@@ -7148,7 +7148,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂Hom_toSU2",
      "kind": "lemma",
-     "line": 417,
+     "line": 444,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂Hom_toSU2 (α : rootsOfUnity 2 ℂ) :\n    GaugeGroupI.toSU2 (gaugeGroupℤ₂Hom α) =\n      gaugeGroupℤ₆SU2OfRoot (gaugeGroupℤ₂RootToℤ₆Root α)",
      "sorry": false
@@ -7156,7 +7156,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂Hom_toU1",
      "kind": "lemma",
-     "line": 422,
+     "line": 449,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂Hom_toU1 (α : rootsOfUnity 2 ℂ) :\n    GaugeGroupI.toU1 (gaugeGroupℤ₂Hom α) =\n      gaugeGroupℤ₆UnitaryOfRoot (gaugeGroupℤ₂RootToℤ₆Root α)",
      "sorry": false
@@ -7164,15 +7164,15 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂SubGroup",
      "kind": "def",
-     "line": 432,
-     "doc": "The ℤ₂-subgroup of the un-quotiented gauge group which acts trivially on all particles in the\nstandard model, i.e., the ℤ₂-subgroup of `GaugeGroupI` derived from the ℤ₂ subgroup of\n`gaugeGroupℤ₆SubGroup`.\n\nSee https://math.ucr.edu/home/baez/guts.pdf [ref: baez_guts_notes]",
+     "line": 459,
+     "doc": "The ℤ₂-subgroup of the un-quotiented gauge group which acts trivially on all particles in the\nstandard model, i.e., the ℤ₂-subgroup of `GaugeGroupI` derived from the ℤ₂ subgroup of\n`gaugeGroupℤ₆SubGroup`.\n\nSee Tong, section 3, pp. 7-8. [ref: tong_line_operators_sm]",
      "statement": "noncomputable def gaugeGroupℤ₂SubGroup : Subgroup GaugeGroupI",
      "sorry": false
     },
     {
      "name": "StandardModel.gaugeGroupℤ₂OfRoot_mem",
      "kind": "lemma",
-     "line": 435,
+     "line": 462,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂OfRoot_mem (α : rootsOfUnity 2 ℂ) :\n    gaugeGroupℤ₂OfRoot α ∈ gaugeGroupℤ₂SubGroup",
      "sorry": false
@@ -7180,7 +7180,7 @@
     {
      "name": "StandardModel.mem_gaugeGroupℤ₂SubGroup_iff",
      "kind": "lemma",
-     "line": 439,
+     "line": 466,
      "doc": "",
      "statement": "lemma mem_gaugeGroupℤ₂SubGroup_iff (g : GaugeGroupI) :\n    g ∈ gaugeGroupℤ₂SubGroup ↔ ∃ α : rootsOfUnity 2 ℂ, gaugeGroupℤ₂OfRoot α = g",
      "sorry": false
@@ -7188,7 +7188,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂SubGroup_le_gaugeGroupℤ₆SubGroup",
      "kind": "lemma",
-     "line": 443,
+     "line": 470,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂SubGroup_le_gaugeGroupℤ₆SubGroup :\n    gaugeGroupℤ₂SubGroup ≤ gaugeGroupℤ₆SubGroup",
      "sorry": false
@@ -7196,7 +7196,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂SubGroup_le_center",
      "kind": "lemma",
-     "line": 448,
+     "line": 475,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₂SubGroup_le_center :\n    gaugeGroupℤ₂SubGroup ≤ Subgroup.center GaugeGroupI",
      "sorry": false
@@ -7204,7 +7204,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₂SubGroup_normal",
      "kind": "instance",
-     "line": 452,
+     "line": 479,
      "doc": "",
      "statement": "instance gaugeGroupℤ₂SubGroup_normal : gaugeGroupℤ₂SubGroup.Normal",
      "sorry": false
@@ -7212,15 +7212,15 @@
     {
      "name": "StandardModel.GaugeGroupℤ₂",
      "kind": "def",
-     "line": 462,
-     "doc": "The gauge group of the Standard Model with a ℤ₂ quotient, i.e., the quotient of `GaugeGroupI` by\nthe ℤ₂-subgroup `gaugeGroupℤ₂SubGroup`.\n\nSee https://math.ucr.edu/home/baez/guts.pdf [ref: baez_guts_notes]",
+     "line": 489,
+     "doc": "The gauge group of the Standard Model with a ℤ₂ quotient, i.e., the quotient of `GaugeGroupI` by\nthe ℤ₂-subgroup `gaugeGroupℤ₂SubGroup`.\n\nSee Tong, section 3, pp. 7-8. [ref: tong_line_operators_sm]",
      "statement": "def GaugeGroupℤ₂ : Type",
      "sorry": false
     },
     {
      "name": "",
      "kind": "instance",
-     "line": 465,
+     "line": 492,
      "doc": "",
      "statement": "noncomputable instance : Group GaugeGroupℤ₂",
      "sorry": false
@@ -7228,7 +7228,7 @@
     {
      "name": "StandardModel.GaugeGroupℤ₂.mk",
      "kind": "def",
-     "line": 471,
+     "line": 498,
      "doc": "The quotient map from `GaugeGroupI` to `GaugeGroupℤ₂`.",
      "statement": "noncomputable def mk : GaugeGroupI →* GaugeGroupℤ₂",
      "sorry": false
@@ -7236,7 +7236,7 @@
     {
      "name": "StandardModel.GaugeGroupℤ₂.mk_gaugeGroupℤ₂OfRoot",
      "kind": "lemma",
-     "line": 475,
+     "line": 502,
      "doc": "",
      "statement": "lemma mk_gaugeGroupℤ₂OfRoot (α : rootsOfUnity 2 ℂ) :\n    mk (gaugeGroupℤ₂OfRoot α) = 1",
      "sorry": false
@@ -7244,7 +7244,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃RootToℤ₆Root",
      "kind": "def",
-     "line": 488,
+     "line": 515,
      "doc": "The inclusion of third roots of unity into sixth roots of unity.",
      "statement": "noncomputable def gaugeGroupℤ₃RootToℤ₆Root : rootsOfUnity 3 ℂ →* rootsOfUnity 6 ℂ",
      "sorry": false
@@ -7252,7 +7252,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃OfRoot",
      "kind": "def",
-     "line": 492,
+     "line": 519,
      "doc": "The element of `GaugeGroupI` associated to a third root of unity.",
      "statement": "noncomputable def gaugeGroupℤ₃OfRoot (α : rootsOfUnity 3 ℂ) : GaugeGroupI",
      "sorry": false
@@ -7260,7 +7260,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃OfRoot_toSU3",
      "kind": "lemma",
-     "line": 496,
+     "line": 523,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃OfRoot_toSU3 (α : rootsOfUnity 3 ℂ) :\n    GaugeGroupI.toSU3 (gaugeGroupℤ₃OfRoot α) =\n      gaugeGroupℤ₆SU3OfRoot (gaugeGroupℤ₃RootToℤ₆Root α)",
      "sorry": false
@@ -7268,7 +7268,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃OfRoot_toSU2",
      "kind": "lemma",
-     "line": 501,
+     "line": 528,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃OfRoot_toSU2 (α : rootsOfUnity 3 ℂ) :\n    GaugeGroupI.toSU2 (gaugeGroupℤ₃OfRoot α) =\n      gaugeGroupℤ₆SU2OfRoot (gaugeGroupℤ₃RootToℤ₆Root α)",
      "sorry": false
@@ -7276,7 +7276,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃OfRoot_toU1",
      "kind": "lemma",
-     "line": 506,
+     "line": 533,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃OfRoot_toU1 (α : rootsOfUnity 3 ℂ) :\n    GaugeGroupI.toU1 (gaugeGroupℤ₃OfRoot α) =\n      gaugeGroupℤ₆UnitaryOfRoot (gaugeGroupℤ₃RootToℤ₆Root α)",
      "sorry": false
@@ -7284,7 +7284,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃OfRoot_mem_center",
      "kind": "lemma",
-     "line": 510,
+     "line": 537,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃OfRoot_mem_center (α : rootsOfUnity 3 ℂ) :\n    gaugeGroupℤ₃OfRoot α ∈ Subgroup.center GaugeGroupI",
      "sorry": false
@@ -7292,7 +7292,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃Hom",
      "kind": "def",
-     "line": 515,
+     "line": 542,
      "doc": "The homomorphism from third roots of unity to `GaugeGroupI`.",
      "statement": "noncomputable def gaugeGroupℤ₃Hom : rootsOfUnity 3 ℂ →* GaugeGroupI",
      "sorry": false
@@ -7300,7 +7300,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃Hom_apply",
      "kind": "lemma",
-     "line": 519,
+     "line": 546,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃Hom_apply (α : rootsOfUnity 3 ℂ) :\n    gaugeGroupℤ₃Hom α = gaugeGroupℤ₃OfRoot α",
      "sorry": false
@@ -7308,7 +7308,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃Hom_toSU3",
      "kind": "lemma",
-     "line": 523,
+     "line": 550,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃Hom_toSU3 (α : rootsOfUnity 3 ℂ) :\n    GaugeGroupI.toSU3 (gaugeGroupℤ₃Hom α) =\n      gaugeGroupℤ₆SU3OfRoot (gaugeGroupℤ₃RootToℤ₆Root α)",
      "sorry": false
@@ -7316,7 +7316,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃Hom_toSU2",
      "kind": "lemma",
-     "line": 528,
+     "line": 555,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃Hom_toSU2 (α : rootsOfUnity 3 ℂ) :\n    GaugeGroupI.toSU2 (gaugeGroupℤ₃Hom α) =\n      gaugeGroupℤ₆SU2OfRoot (gaugeGroupℤ₃RootToℤ₆Root α)",
      "sorry": false
@@ -7324,7 +7324,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃Hom_toU1",
      "kind": "lemma",
-     "line": 533,
+     "line": 560,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃Hom_toU1 (α : rootsOfUnity 3 ℂ) :\n    GaugeGroupI.toU1 (gaugeGroupℤ₃Hom α) =\n      gaugeGroupℤ₆UnitaryOfRoot (gaugeGroupℤ₃RootToℤ₆Root α)",
      "sorry": false
@@ -7332,15 +7332,15 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃SubGroup",
      "kind": "def",
-     "line": 543,
-     "doc": "The ℤ₃-subgroup of the un-quotiented gauge group which acts trivially on all particles in the\nstandard model, i.e., the ℤ₃-subgroup of `GaugeGroupI` derived from the ℤ₃ subgroup of\n`gaugeGroupℤ₆SubGroup`.\n\nSee https://math.ucr.edu/home/baez/guts.pdf [ref: baez_guts_notes]",
+     "line": 570,
+     "doc": "The ℤ₃-subgroup of the un-quotiented gauge group which acts trivially on all particles in the\nstandard model, i.e., the ℤ₃-subgroup of `GaugeGroupI` derived from the ℤ₃ subgroup of\n`gaugeGroupℤ₆SubGroup`.\n\nSee Tong, section 3, pp. 7-8. [ref: tong_line_operators_sm]",
      "statement": "noncomputable def gaugeGroupℤ₃SubGroup : Subgroup GaugeGroupI",
      "sorry": false
     },
     {
      "name": "StandardModel.gaugeGroupℤ₃OfRoot_mem",
      "kind": "lemma",
-     "line": 546,
+     "line": 573,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃OfRoot_mem (α : rootsOfUnity 3 ℂ) :\n    gaugeGroupℤ₃OfRoot α ∈ gaugeGroupℤ₃SubGroup",
      "sorry": false
@@ -7348,7 +7348,7 @@
     {
      "name": "StandardModel.mem_gaugeGroupℤ₃SubGroup_iff",
      "kind": "lemma",
-     "line": 550,
+     "line": 577,
      "doc": "",
      "statement": "lemma mem_gaugeGroupℤ₃SubGroup_iff (g : GaugeGroupI) :\n    g ∈ gaugeGroupℤ₃SubGroup ↔ ∃ α : rootsOfUnity 3 ℂ, gaugeGroupℤ₃OfRoot α = g",
      "sorry": false
@@ -7356,7 +7356,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃SubGroup_le_gaugeGroupℤ₆SubGroup",
      "kind": "lemma",
-     "line": 554,
+     "line": 581,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃SubGroup_le_gaugeGroupℤ₆SubGroup :\n    gaugeGroupℤ₃SubGroup ≤ gaugeGroupℤ₆SubGroup",
      "sorry": false
@@ -7364,7 +7364,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃SubGroup_le_center",
      "kind": "lemma",
-     "line": 559,
+     "line": 586,
      "doc": "",
      "statement": "lemma gaugeGroupℤ₃SubGroup_le_center :\n    gaugeGroupℤ₃SubGroup ≤ Subgroup.center GaugeGroupI",
      "sorry": false
@@ -7372,7 +7372,7 @@
     {
      "name": "StandardModel.gaugeGroupℤ₃SubGroup_normal",
      "kind": "instance",
-     "line": 563,
+     "line": 590,
      "doc": "",
      "statement": "instance gaugeGroupℤ₃SubGroup_normal : gaugeGroupℤ₃SubGroup.Normal",
      "sorry": false
@@ -7380,15 +7380,15 @@
     {
      "name": "StandardModel.GaugeGroupℤ₃",
      "kind": "def",
-     "line": 573,
-     "doc": "The gauge group of the Standard Model with a ℤ₃-quotient, i.e., the quotient of `GaugeGroupI` by\nthe ℤ₃-subgroup `gaugeGroupℤ₃SubGroup`.\n\nSee https://math.ucr.edu/home/baez/guts.pdf [ref: baez_guts_notes]",
+     "line": 600,
+     "doc": "The gauge group of the Standard Model with a ℤ₃-quotient, i.e., the quotient of `GaugeGroupI` by\nthe ℤ₃-subgroup `gaugeGroupℤ₃SubGroup`.\n\nSee Tong, section 3, pp. 7-8. [ref: tong_line_operators_sm]",
      "statement": "def GaugeGroupℤ₃ : Type",
      "sorry": false
     },
     {
      "name": "",
      "kind": "instance",
-     "line": 576,
+     "line": 603,
      "doc": "",
      "statement": "noncomputable instance : Group GaugeGroupℤ₃",
      "sorry": false
@@ -7396,7 +7396,7 @@
     {
      "name": "StandardModel.GaugeGroupℤ₃.mk",
      "kind": "def",
-     "line": 582,
+     "line": 609,
      "doc": "The quotient map from `GaugeGroupI` to `GaugeGroupℤ₃`.",
      "statement": "noncomputable def mk : GaugeGroupI →* GaugeGroupℤ₃",
      "sorry": false
@@ -7404,7 +7404,7 @@
     {
      "name": "StandardModel.GaugeGroupℤ₃.mk_gaugeGroupℤ₃OfRoot",
      "kind": "lemma",
-     "line": 586,
+     "line": 613,
      "doc": "",
      "statement": "lemma mk_gaugeGroupℤ₃OfRoot (α : rootsOfUnity 3 ℂ) :\n    mk (gaugeGroupℤ₃OfRoot α) = 1",
      "sorry": false
@@ -7412,7 +7412,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot",
      "kind": "inductive",
-     "line": 601,
+     "line": 628,
      "doc": "Specifies the allowed quotients of `SU(3) x SU(2) x U(1)` which give a valid\ngauge group of the Standard Model.",
      "statement": "inductive GaugeGroupQuot : Type\n  /-- The element of `GaugeGroupQuot` corresponding to the quotient of the full SM gauge group\n    by the sub-group `ℤ₆`. -/\n  | ℤ₆ : GaugeGroupQuot\n  /-- The element of `GaugeGroupQuot` corresponding to the quotient of the full SM gauge group\n    by the sub-group `ℤ₂`. -/\n  | ℤ₂ : GaugeGroupQuot\n  /-- The element of `GaugeGroupQuot` corresponding to the quotient of the full SM gauge group\n    by the sub-group `ℤ₃`. -/\n  | ℤ₃ : GaugeGroupQuot\n  /-- The element of `GaugeGroupQuot` corresponding to the full SM gauge group. -/\n  | I : GaugeGroupQuot\nderiving Fintype, DecidableEq",
      "sorry": false
@@ -7420,15 +7420,15 @@
     {
      "name": "StandardModel.GaugeGroup",
      "kind": "def",
-     "line": 621,
-     "doc": "The (global) gauge group of the Standard Model given a choice of quotient, i.e., the map from\n`GaugeGroupQuot` to `Type` which gives the gauge group of the Standard Model for a given choice of\nquotient.\n\nSee https://math.ucr.edu/home/baez/guts.pdf [ref: baez_guts_notes]",
+     "line": 646,
+     "doc": "The Standard Model gauge group for a chosen discrete central quotient.\n\nSee Tong, section 1, pp. 1-2. [ref: tong_line_operators_sm]",
      "statement": "def GaugeGroup : GaugeGroupQuot → Type",
      "sorry": false
     },
     {
      "name": "",
      "kind": "instance",
-     "line": 627,
+     "line": 652,
      "doc": "",
      "statement": "noncomputable instance (q : GaugeGroupQuot) : Group (GaugeGroup q)",
      "sorry": false
@@ -7436,7 +7436,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.subgroup",
      "kind": "def",
-     "line": 633,
+     "line": 658,
      "doc": "The central subgroup of `GaugeGroupI` quotiented by a gauge-group quotient choice.",
      "statement": "noncomputable def subgroup : GaugeGroupQuot → Subgroup GaugeGroupI",
      "sorry": false
@@ -7444,7 +7444,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.subgroup_le_center",
      "kind": "lemma",
-     "line": 640,
+     "line": 665,
      "doc": "The subgroup attached to a gauge-group quotient choice lies in the center of `GaugeGroupI`.",
      "statement": "lemma subgroup_le_center (q : GaugeGroupQuot) :\n    subgroup q ≤ Subgroup.center GaugeGroupI",
      "sorry": false
@@ -7452,7 +7452,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.subgroup_normal",
      "kind": "instance",
-     "line": 649,
+     "line": 674,
      "doc": "The subgroup attached to a gauge-group quotient choice is normal in `GaugeGroupI`.",
      "statement": "instance subgroup_normal (q : GaugeGroupQuot) : (subgroup q).Normal",
      "sorry": false
@@ -7460,7 +7460,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.subgroup_le_subgroup_ℤ₆",
      "kind": "lemma",
-     "line": 656,
+     "line": 681,
      "doc": "",
      "statement": "lemma subgroup_le_subgroup_ℤ₆ (q : GaugeGroupQuot) : subgroup q ≤ gaugeGroupℤ₆SubGroup",
      "sorry": false
@@ -7468,7 +7468,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.quotientMap",
      "kind": "def",
-     "line": 667,
+     "line": 692,
      "doc": "The quotient map from `GaugeGroupI` to the gauge group selected by a quotient choice.",
      "statement": "noncomputable def quotientMap (q : GaugeGroupQuot) : GaugeGroupI →* GaugeGroup q",
      "sorry": false
@@ -7476,7 +7476,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.quotientMap_I_apply",
      "kind": "lemma",
-     "line": 675,
+     "line": 700,
      "doc": "",
      "statement": "lemma quotientMap_I_apply (g : GaugeGroupI) :\n    quotientMap .I g = g",
      "sorry": false
@@ -7484,7 +7484,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.quotientMap_ℤ₆_gaugeGroupℤ₆OfRoot",
      "kind": "lemma",
-     "line": 679,
+     "line": 704,
      "doc": "",
      "statement": "lemma quotientMap_ℤ₆_gaugeGroupℤ₆OfRoot (α : rootsOfUnity 6 ℂ) :\n    quotientMap .ℤ₆ (gaugeGroupℤ₆OfRoot α) = 1",
      "sorry": false
@@ -7492,7 +7492,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.quotientMap_ℤ₂_gaugeGroupℤ₂OfRoot",
      "kind": "lemma",
-     "line": 684,
+     "line": 709,
      "doc": "",
      "statement": "lemma quotientMap_ℤ₂_gaugeGroupℤ₂OfRoot (α : rootsOfUnity 2 ℂ) :\n    quotientMap .ℤ₂ (gaugeGroupℤ₂OfRoot α) = 1",
      "sorry": false
@@ -7500,7 +7500,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.quotientMap_ℤ₃_gaugeGroupℤ₃OfRoot",
      "kind": "lemma",
-     "line": 689,
+     "line": 714,
      "doc": "",
      "statement": "lemma quotientMap_ℤ₃_gaugeGroupℤ₃OfRoot (α : rootsOfUnity 3 ℂ) :\n    quotientMap .ℤ₃ (gaugeGroupℤ₃OfRoot α) = 1",
      "sorry": false
@@ -7508,7 +7508,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.mem_subgroup_iff_quotientMap_eq_one",
      "kind": "lemma",
-     "line": 694,
+     "line": 719,
      "doc": "The kernel of the quotient map is the subgroup selected by the quotient choice.",
      "statement": "lemma mem_subgroup_iff_quotientMap_eq_one (q : GaugeGroupQuot) (g : GaugeGroupI) :\n    g ∈ subgroup q ↔ quotientMap q g = 1",
      "sorry": false
@@ -7516,7 +7516,7 @@
     {
      "name": "StandardModel.GaugeGroupQuot.quotientMap_eq_iff",
      "kind": "lemma",
-     "line": 702,
+     "line": 727,
      "doc": "Two representatives have the same image under the selected quotient map exactly when their\nquotient lies in the subgroup selected by the quotient choice.",
      "statement": "lemma quotientMap_eq_iff (q : GaugeGroupQuot) (g h : GaugeGroupI) :\n    quotientMap q g = quotientMap q h ↔ g / h ∈ subgroup q",
      "sorry": false
@@ -7524,7 +7524,111 @@
    ],
    "private": 0,
    "aliases": 0,
-   "informal": 4
+   "informal": 3
+  },
+  {
+   "file": "Physlib/Particles/StandardModel/GaugeGroup/GlobalGaugeGroup.lean",
+   "module": "Physlib.Particles.StandardModel.GaugeGroup.GlobalGaugeGroup",
+   "title": "The Standard Model gauge group as a global gauge group",
+   "doc": "The gauge group `SU(3) × SU(2) × U(1)` as block-diagonal `6 × 6` complex matrices.\n\n## i. Overview\n\nA gauge transformation of the Standard Model is a triple `(g₃, g₂, u)` in\n`SU(3) × SU(2) × U(1)`, acting on `ℂ³ ⊕ ℂ² ⊕ ℂ` by the block-diagonal matrix `diag(g₃, g₂, u)`.\nThese matrices form the global gauge group, whose elements are those of `GaugeGroupI`, the gauge\ngroup with no discrete quotient taken.\n\n## ii. Key results\n\n- `StandardModel.globalGaugeGroup` : the global gauge group `SU(3) × SU(2) × U(1)`.\n- `StandardModel.gaugeGroupEquiv` : its elements are those of `GaugeGroupI`.\n- `StandardModel.gaugeGroupEquiv_val` : an element of `GaugeGroupI` is the block-diagonal\n  matrix of its three components.\n\n## iii. Table of contents\n\n- A. The global gauge group\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Joseph Tooby-Smith",
+   "sections": [
+    {
+     "line": 47,
+     "text": "## A. The global gauge group"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "StandardModel.globalGaugeGroup",
+     "kind": "def",
+     "line": 55,
+     "doc": "The global gauge group of the Standard Model, `SU(3) × SU(2) × U(1)` as the\nblock-diagonal matrices `diag(g₃, g₂, u)` on `ℂ³ ⊕ ℂ² ⊕ ℂ`.",
+     "statement": "def globalGaugeGroup : GlobalGaugeGroup (Fin 3 ⊕ (Fin 2 ⊕ Fin 1))",
+     "sorry": false
+    },
+    {
+     "name": "StandardModel.gaugeGroupEquiv",
+     "kind": "def",
+     "line": 60,
+     "doc": "The gauge group `GaugeGroupI` of the Standard Model is its global gauge group, through the\nblock-diagonal matrices.",
+     "statement": "noncomputable def gaugeGroupEquiv : GaugeGroupI ≃* globalGaugeGroup.toSubgroup",
+     "sorry": false
+    },
+    {
+     "name": "StandardModel.gaugeGroupEquiv_val",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "An element of `GaugeGroupI` is the block-diagonal matrix of its three components.",
+     "statement": "lemma gaugeGroupEquiv_val (g : GaugeGroupI) :\n    (((gaugeGroupEquiv g : globalGaugeGroup.toSubgroup) : GL (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) :\n      Matrix (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) =\n      fromBlocks (g.toSU3 : Matrix (Fin 3) (Fin 3) ℂ) 0 0\n        (fromBlocks (g.toSU2 : Matrix (Fin 2) (Fin 2) ℂ) 0 0 (scalar (Fin 1) (g.toU1 : ℂ)))",
+     "sorry": false
+    },
+    {
+     "name": "StandardModel.gaugeGroupEquiv_inv_val",
+     "kind": "lemma",
+     "line": 79,
+     "doc": "The inverse of an element of `GaugeGroupI` is the block-diagonal matrix of the conjugate\ntransposes of its three components.",
+     "statement": "lemma gaugeGroupEquiv_inv_val (g : GaugeGroupI) :\n    ((gaugeGroupEquiv g).1⁻¹).1 =\n      fromBlocks (star (g.toSU3 : Matrix (Fin 3) (Fin 3) ℂ)) 0 0\n        (fromBlocks (star (g.toSU2 : Matrix (Fin 2) (Fin 2) ℂ)) 0 0\n          (scalar (Fin 1) (star (g.toU1 : ℂ))))",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 1
+  },
+  {
+   "file": "Physlib/Particles/StandardModel/GaugeGroup/Lie.lean",
+   "module": "Physlib.Particles.StandardModel.GaugeGroup.Lie",
+   "title": "Lie group structure of the Standard Model gauge group",
+   "doc": "The real analytic Lie group structure on the unquotiented gauge group.\n\n## i. Overview\n\nThe color, weak isospin and hypercharge transformations form the existing product `GaugeGroupI`.\nIts analytic Lie group structure lets one study spacetime-dependent gauge transformations through\nthe color and weak matrix entries and the complex hypercharge phase.\n\n## ii. Key results\n\n* `StandardModel.gaugeGroupI_lie`: the unquotiented gauge group is a real\n  analytic Lie group.\n* `StandardModel.GaugeGroupI.contMDiffOn_iff_components`: regularity is\n  equivalent to regularity of the three factors in their usual coordinates.\n\n## iii. Table of contents\n\n- A. The Lie group structure\n- B. Regularity in matrix and complex coordinates\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Nikolai Kashcheev",
+   "sections": [
+    {
+     "line": 48,
+     "text": "## A. The Lie group structure\n\nThe special unitary factors use traceless skew-Hermitian generators as local coordinates.\nThe hypercharge factor inherits the unit-circle atlas while retaining its existing complex value.\nTheir product gives the geometry of the original, unquotiented gauge group."
+    },
+    {
+     "line": 64,
+     "text": "## B. Regularity in matrix and complex coordinates\n\nIn a local trivialization, a gauge transformation is represented by a group-valued field.\nThese criteria test its regularity through the matrix entries and complex phase, on the same\nregion and at the same order."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "StandardModel.GaugeGroupI.modelWithCorners",
+     "kind": "abbrev",
+     "line": 57,
+     "doc": "The product model for the color, weak isospin and hypercharge factors.",
+     "statement": "abbrev GaugeGroupI.modelWithCorners",
+     "sorry": false
+    },
+    {
+     "name": "StandardModel.gaugeGroupI_lie",
+     "kind": "lemma",
+     "line": 62,
+     "doc": "The unquotiented Standard Model gauge group is a real analytic Lie group.",
+     "statement": "lemma gaugeGroupI_lie : LieGroup GaugeGroupI.modelWithCorners ω GaugeGroupI",
+     "sorry": false
+    },
+    {
+     "name": "StandardModel.GaugeGroupI.contMDiffOn_iff_components",
+     "kind": "lemma",
+     "line": 78,
+     "doc": "A map into the gauge group is `C^r` on a set exactly when the matrix entries\nof both special unitary factors and the hypercharge phase are `C^r` there.",
+     "statement": "lemma GaugeGroupI.contMDiffOn_iff_components {f : M → GaugeGroupI} {s : Set M} :\n    ContMDiffOn I GaugeGroupI.modelWithCorners r f s ↔\n      (∀ i j, ContMDiffOn I 𝓘(ℝ, ℂ) r (fun x => (toSU3 (f x)).val i j) s) ∧\n      (∀ i j, ContMDiffOn I 𝓘(ℝ, ℂ) r (fun x => (toSU2 (f x)).val i j) s) ∧\n      ContMDiffOn I 𝓘(ℝ, ℂ) r (fun x => (toU1 (f x) : ℂ)) s",
+     "sorry": false
+    },
+    {
+     "name": "StandardModel.GaugeGroupI.contMDiff_iff_components",
+     "kind": "lemma",
+     "line": 90,
+     "doc": "A map into the gauge group is `C^r` exactly when its matrix entries and its\nhypercharge phase are `C^r`.",
+     "statement": "lemma GaugeGroupI.contMDiff_iff_components {f : M → GaugeGroupI} :\n    ContMDiff I GaugeGroupI.modelWithCorners r f ↔\n      (∀ i j, ContMDiff I 𝓘(ℝ, ℂ) r (fun x => (toSU3 (f x)).val i j)) ∧\n      (∀ i j, ContMDiff I 𝓘(ℝ, ℂ) r (fun x => (toSU2 (f x)).val i j)) ∧\n      ContMDiff I 𝓘(ℝ, ℂ) r (fun x => (toU1 (f x) : ℂ))",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
   },
   {
    "file": "Physlib/Particles/StandardModel/GaugeGroup/Unbroken.lean",
@@ -10572,7 +10676,7 @@
     {
      "name": "SUSY.N1.repr_conjChiralCovector",
      "kind": "lemma",
-     "line": 350,
+     "line": 351,
      "doc": "Component formula for the holomorphic covector conjugate: the `![I]` basis component of\n`conjChiralCovector t` is the complex conjugate of the `![I]` component of `t`.",
      "statement": "lemma repr_conjChiralCovector\n    (t : (chiralTensor (ι := ι)).Tensor ![chiralDown]) (I : ι) :\n    (basis (S := (chiralTensor (ι := ι)).toTensorSpecies) ![antiDown]).repr\n        (conjChiralCovector t) ![I] =\n      star ((basis (S := (chiralTensor (ι := ι)).toTensorSpecies) ![chiralDown]).repr t ![I])",
      "sorry": false
@@ -10580,7 +10684,7 @@
     {
      "name": "SUSY.N1.conjChiralCovector_add",
      "kind": "lemma",
-     "line": 368,
+     "line": 370,
      "doc": "Conjugation of a holomorphic covector is additive.",
      "statement": "lemma conjChiralCovector_add\n    (t₁ t₂ : (chiralTensor (ι := ι)).Tensor ![chiralDown]) :\n    conjChiralCovector (t₁ + t₂) = conjChiralCovector t₁ + conjChiralCovector t₂",
      "sorry": false
@@ -10588,7 +10692,7 @@
     {
      "name": "SUSY.N1.conjChiralCovector_smul",
      "kind": "lemma",
-     "line": 376,
+     "line": 378,
      "doc": "Conjugation of a holomorphic covector is conjugate-linear: a scalar `r` pulls out as\n`star r`.",
      "statement": "lemma conjChiralCovector_smul (r : ℂ)\n    (t : (chiralTensor (ι := ι)).Tensor ![chiralDown]) :\n    conjChiralCovector (r • t) = star r • conjChiralCovector t",
      "sorry": false

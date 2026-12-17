@@ -8,7 +8,7 @@ proof: formalized
 
 # Polar decomposition
 
-The module `Physlib.Mathematics.ForMathlib.HilbertSpace.PolarDecomposition`, [Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean): 6 declarations, 6 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.HilbertSpace.PolarDecomposition`, [Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean): 6 declarations, 6 with a docstring.
 
 > Every bounded operator on a Hilbert space is the product of a contraction and its absolute value.
 
@@ -29,7 +29,7 @@ The module `Physlib.Mathematics.ForMathlib.HilbertSpace.PolarDecomposition`, [Ph
 
 ## A. Operators with the same norm on every vector
 
-**`ContinuousLinearMap.exists_contraction_of_norm_eq`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L55).
+**`ContinuousLinearMap.exists_contraction_of_norm_eq`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L55).
 
 > If `‖T x‖ = ‖A x‖` for every `x`, then a contraction `V` maps `A x` to `T x` and its adjoint
 > maps `T x` back to `A x`.
@@ -41,7 +41,7 @@ lemma exists_contraction_of_norm_eq {T : E →L[𝕜] F} {A : E →L[𝕜] G} (h
 
 ## B. The polar factor
 
-**`ContinuousLinearMap.norm_apply_eq_norm_abs_apply`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L78).
+**`ContinuousLinearMap.norm_apply_eq_norm_abs_apply`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L78).
 
 > A bounded operator and its absolute value have the same norm on every vector.
 
@@ -49,7 +49,7 @@ lemma exists_contraction_of_norm_eq {T : E →L[𝕜] F} {A : E →L[𝕜] G} (h
 lemma norm_apply_eq_norm_abs_apply (T : H →L[ℂ] H) (x : H) : ‖T x‖ = ‖CFC.abs T x‖
 ```
 
-**`ContinuousLinearMap.polarFactor`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L85).
+**`ContinuousLinearMap.polarFactor`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L85).
 
 > The polar factor of `T` is a contraction that maps `|T| x` to `T x`.
 
@@ -57,7 +57,7 @@ lemma norm_apply_eq_norm_abs_apply (T : H →L[ℂ] H) (x : H) : ‖T x‖ = ‖
 noncomputable def polarFactor (T : H →L[ℂ] H) : H →L[ℂ] H
 ```
 
-**`ContinuousLinearMap.norm_polarFactor_le`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L89).
+**`ContinuousLinearMap.norm_polarFactor_le`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L89).
 
 > The polar factor is a contraction.
 
@@ -65,7 +65,7 @@ noncomputable def polarFactor (T : H →L[ℂ] H) : H →L[ℂ] H
 lemma norm_polarFactor_le (T : H →L[ℂ] H) : ‖polarFactor T‖ ≤ 1
 ```
 
-**`ContinuousLinearMap.polarFactor_mul_abs`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L93).
+**`ContinuousLinearMap.polarFactor_mul_abs`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L93).
 
 > The polar decomposition of a bounded operator.
 
@@ -73,7 +73,7 @@ lemma norm_polarFactor_le (T : H →L[ℂ] H) : ‖polarFactor T‖ ≤ 1
 lemma polarFactor_mul_abs (T : H →L[ℂ] H) : polarFactor T * CFC.abs T = T
 ```
 
-**`ContinuousLinearMap.star_polarFactor_mul_self`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L97).
+**`ContinuousLinearMap.star_polarFactor_mul_self`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean#L97).
 
 > The adjoint of the polar factor maps `T x` back to `|T| x`.
 
@@ -87,4 +87,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean)
+- [Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean)

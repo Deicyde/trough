@@ -8,7 +8,7 @@ proof: formalized
 
 # Kretschmann scalar of a coordinate metric
 
-The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Kretschmann`, [PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean): 4 declarations, 4 with a docstring.
+The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Kretschmann`, [PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean): 4 declarations, 4 with a docstring.
 
 > The fully contracted square of the Riemann tensor of a spacetime coordinate metric field.
 
@@ -44,7 +44,7 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Kretschmann`, [Phys
 
 > The contraction uses both `ginvComp` and `covariantRiemannComp` of the same coordinate metric.
 
-**`GeneralRelativity.CoordinateMetric.kretschmann`**, a def, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean#L70).
+**`GeneralRelativity.CoordinateMetric.kretschmann`**, a def, [line 70](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean#L70).
 
 > The Kretschmann scalar of a metric on `SpaceTime d`:
 > `K = ∑ ρ σ μ ν, R_{ρσμν} R^{ρσμν}`, the fully contracted square of the covariant Riemann tensor
@@ -54,7 +54,7 @@ The module `PhyslibAlpha.Relativity.General.CoordinateMetric.Kretschmann`, [Phys
 noncomputable def kretschmann {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) : ℝ
 ```
 
-**`GeneralRelativity.CoordinateMetric.kretschmann_def`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean#L79).
+**`GeneralRelativity.CoordinateMetric.kretschmann_def`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean#L79).
 
 > The Kretschmann scalar as the explicit contraction of `covariantRiemannComp` with the inverse
 > metric.
@@ -69,7 +69,7 @@ lemma kretschmann_def {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :
               C.covariantRiemannComp x α β γ δ
 ```
 
-**`GeneralRelativity.CoordinateMetric.kretschmann_eq_kretschmannOfRiemann`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean#L90).
+**`GeneralRelativity.CoordinateMetric.kretschmann_eq_kretschmannOfRiemann`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean#L90).
 
 > The Kretschmann scalar of a coordinate metric is the Kretschmann scalar of its curvature read as
 > a `RiemannTensor`, with the same inverse metric:
@@ -83,7 +83,7 @@ lemma kretschmann_eq_kretschmannOfRiemann {d : ℕ} (C : CoordinateMetric d) {x 
       kretschmannOfRiemann (C.ginvComp x) (C.toRiemannTensorOfC2 hdom hgC2)
 ```
 
-**`GeneralRelativity.CoordinateMetric.kretschmann_const`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean#L104).
+**`GeneralRelativity.CoordinateMetric.kretschmann_const`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean#L104).
 
 > If the metric is constant in a neighbourhood of a spacetime point, its Kretschmann scalar
 > vanishes there.
@@ -96,8 +96,8 @@ lemma kretschmann_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)
 ## Depends on
 
 - [Covariant Riemann tensor of a coordinate metric](coordinatemetric-toriemanntensor.md)
-- [Kretschmann scalar](../part-02/riemann-kretschmann.md)
+- [Kretschmann scalar](../part-03/riemann-kretschmann.md)
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean)
+- [PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean at 3a61c790](https://github.com/leanprover-community/physlib/blob/3a61c790632fbb863b1a9a0f42cb9ff83a46af4f/PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean)
