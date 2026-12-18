@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "0700",
@@ -4987,7 +4987,7 @@
     {
      "name": "TwoSidedIdeal.orderIsoMapIncludeRight",
      "kind": "def",
-     "line": 185,
+     "line": 186,
      "private": false,
      "doc": "This is a generalized version of stacks 074C part 1.",
      "statement": "def orderIsoMapIncludeRight : TwoSidedIdeal B ≃o TwoSidedIdeal (A ⊗[K] B)",
@@ -5001,7 +5001,7 @@
     {
      "name": "Algebra.TensorProduct.isSimpleRing",
      "kind": "instance",
-     "line": 199,
+     "line": 200,
      "private": false,
      "doc": "The tensor product of a central simple algebra and a simple algebra is simple.\nThis is slightly more general than the statement in the stacks project, which requires `A` to be\na skew field rather than merely a simple ring.",
      "statement": "instance Algebra.TensorProduct.isSimpleRing [IsSimpleRing A] [Algebra.IsCentral K A]\n    [IsSimpleRing B] : IsSimpleRing (A ⊗[K] B)",
@@ -5305,7 +5305,7 @@
     {
      "name": "Algebra.TensorProduct.isSimpleRing",
      "kind": "instance",
-     "line": 199,
+     "line": 200,
      "private": false,
      "doc": "The tensor product of a central simple algebra and a simple algebra is simple.\nThis is slightly more general than the statement in the stacks project, which requires `A` to be\na skew field rather than merely a simple ring.",
      "statement": "instance Algebra.TensorProduct.isSimpleRing [IsSimpleRing A] [Algebra.IsCentral K A]\n    [IsSimpleRing B] : IsSimpleRing (A ⊗[K] B)",
@@ -5319,7 +5319,7 @@
     {
      "name": "Algebra.TensorProduct.isSimpleRing'",
      "kind": "instance",
-     "line": 211,
+     "line": 212,
      "private": false,
      "doc": "The tensor product of a simple algebra and a central simple algebra is simple.",
      "statement": "instance Algebra.TensorProduct.isSimpleRing' [IsSimpleRing B] [Algebra.IsCentral K B]\n    [IsSimpleRing A] : IsSimpleRing (A ⊗[K] B)",
@@ -6401,7 +6401,7 @@
     {
      "name": "AlgebraicGeometry.smallEtaleRestrictionPushforwardModules_eq",
      "kind": "theorem",
-     "line": 277,
+     "line": 284,
      "private": false,
      "doc": "Restriction to the small étale site of `S` of the direct image along `f_big` of a sheaf of\n`𝒪`-modules is the direct image along `f_small` of its restriction to the small étale site of\n`T`:\n`(f_{big,*}ℱ)|_{S_étale} = f_{small,*}(ℱ|_{T_étale})`, as an equality of functors.",
      "statement": "public theorem smallEtaleRestrictionPushforwardModules_eq :\n    Stacks.SheafOfModules.inverseImage.{u + 1}\n          (SmallEtale.topology B T.obj T.property)\n          (BigEtaleOver.topology B T.obj T.property)\n          (SmallEtale.inclusion B T.obj T.property)\n          (BigEtaleOver.structureSheaf B T.obj T.property) ⋙\n        smallEtaleModulePushforward B T S f =\n      bigEtaleModulePushforward B T S f ⋙\n        Stacks.SheafOfModules.inverseImage.{u + 1}\n          (SmallEtale.topology B S.obj S.property)\n          (BigEtaleOver.topology B S.obj S.property)\n          (SmallEtale.inclusion B S.obj S.property)\n          (BigEtaleOver.structureSheaf B S.obj S.property)",
@@ -6415,7 +6415,7 @@
     {
      "name": "AlgebraicGeometry.smallEtaleModulePullbackProjectionIso",
      "kind": "def",
-     "line": 350,
+     "line": 357,
      "private": false,
      "doc": "The mate of `AlgebraicGeometry.smallEtaleRestrictionPushforwardModules_eq` on inverse images\nof sheaves of `𝒪`-modules on the big and small étale sites of schemes:\n`π_T^* ∘ f_small^* ≅ f_big^* ∘ π_S^*`, that is `f_big^{-1}(π_S^*K) ≅ π_T^*(f_small^*K)`, where\n`π^*` is the lower shriek of Stacks 0797 along the small étale inclusion and `f_big^*` is the\ninverse image of Stacks 04CC part (2).",
      "statement": "public def smallEtaleModulePullbackProjectionIso :\n    smallEtaleModulePullbackLarge B T S f ⋙\n        Stacks.SheafOfModules.lowerShriek.{u + 1}\n          (SmallEtale.topology B T.obj T.property)\n          (BigEtaleOver.topology B T.obj T.property)\n          (SmallEtale.inclusion B T.obj T.property)\n          (BigEtaleOver.structureSheaf B T.obj T.property) ≅\n      Stacks.SheafOfModules.lowerShriek.{u + 1}\n          (SmallEtale.topology B S.obj S.property)\n          (BigEtaleOver.topology B S.obj S.property)\n          (SmallEtale.inclusion B S.obj S.property)\n          (BigEtaleOver.structureSheaf B S.obj S.property) ⋙\n        bigEtaleInverseImageModules B T S f",
@@ -9006,7 +9006,7 @@
     {
      "name": "integralClosure_carrier_eq",
      "kind": "theorem",
-     "line": 633,
+     "line": 634,
      "private": false,
      "doc": "If the structure map respects the gradings, an element of `S` is integral over `R` exactly\nwhen all of its homogeneous components are.",
      "statement": "theorem integralClosure_carrier_eq\n    (hφ : RespectsGrading ℛ 𝒮) :\n    (integralClosure R S : Set S)\n      = {s : S | ∀ d : ℕ, GradedRing.proj 𝒮 d s ∈ integralClosure R S}",
@@ -11035,7 +11035,7 @@
     {
      "name": "Stacks.SheafOfModules.lowerShriekForget_not_isomorphic",
      "kind": "theorem",
-     "line": 448,
+     "line": 452,
      "private": false,
      "doc": "The lower shriek of modules may differ, even as an abelian sheaf, from lower\nshriek of the underlying abelian sheaf.",
      "statement": "theorem lowerShriekForget_not_isomorphic :\n    ∃ (J : GrothendieckTopology PUnit) (K : GrothendieckTopology Bool)\n      (F : PUnit ⥤ Bool) (R : Sheaf K RingCat.{0})\n      (hF : F.IsContinuous J K) (_hFc : F.IsCocontinuous J K),\n      letI : F.IsContinuous J K := hF\n      let S : Sheaf J RingCat.{0} :=\n        (F.sheafPushforwardContinuous RingCat.{0} J K).obj R\n      let φ : S ⟶ (F.sheafPushforwardContinuous RingCat.{0} J K).obj R := 𝟙 S\n      ∃ (hAb : (F.sheafPushforwardContinuous AddCommGrpCat.{0} J K).IsRightAdjoint)\n        (hMod : (SheafOfModules.pushforward.{0} φ).IsRightAdjoint),\n      letI : (F.sheafPushforwardContinuous AddCommGrpCat.{0} J K).IsRightAdjoint := hAb\n      letI : (SheafOfModules.pushforward.{0} φ).IsRightAdjoint := hMod\n      ∃ M : SheafOfModules.{0} S,\n        ¬ Nonempty\n          (((SheafOfModules.toSheaf.{0} S ⋙\n              F.sheafPullback AddCommGrpCat.{0} J K).obj M) ≅\n            ((SheafOfModules.pullback.{0} φ ⋙\n              SheafOfModules.toSheaf.{0} R).obj M))",
@@ -11049,7 +11049,7 @@
     {
      "name": "Stacks.SheafOfModules.isIso_lowerShriekForgetComparison_iff",
      "kind": "theorem",
-     "line": 653,
+     "line": 657,
      "private": false,
      "doc": "The canonical comparison between lower shriek on sheaves of modules and lower shriek on the\nunderlying abelian sheaves is an isomorphism if and only if it is an isomorphism at the extension\nby zero `j_{U!} O_U` of the structure sheaf for every object `U` of the source site.",
      "statement": "theorem isIso_lowerShriekForgetComparison_iff :\n    IsIso (lowerShriekForgetComparison F phi) ↔\n      ∀ U : C, IsIso ((lowerShriekForgetComparison F phi).app\n        (extensionByZeroUnit.{u₁, v₁, u, max u₂ v₂ t} S U))",
@@ -11063,7 +11063,7 @@
     {
      "name": "Stacks.SheafOfModules.isIso_lowerShriekForgetComparison_iff_of_isos",
      "kind": "theorem",
-     "line": 697,
+     "line": 701,
      "private": false,
      "doc": "If a family `G` of sheaves of modules is isomorphic, object by object, to the extensions by\nzero of the structure sheaf, then the comparison is an isomorphism exactly when it is an\nisomorphism at every `G U`.",
      "statement": "theorem isIso_lowerShriekForgetComparison_iff_of_isos\n    (G : C → _root_.SheafOfModules.{max u₁ v₁ u₂ v₂ u t} S)\n    (e : ∀ U : C, extensionByZeroUnit.{u₁, v₁, u, max u₂ v₂ t} S U ≅ G U) :\n    IsIso (lowerShriekForgetComparison F phi) ↔\n      ∀ U : C, IsIso ((lowerShriekForgetComparison F phi).app (G U))",
@@ -11077,7 +11077,7 @@
     {
      "name": "Stacks.SheafOfModules.isIso_lowerShriekForgetComparison_iff_extensionByZeroUnit",
      "kind": "theorem",
-     "line": 778,
+     "line": 782,
      "private": false,
      "doc": "The canonical comparison between lower shriek on sheaves of modules and lower shriek on the\nunderlying abelian sheaves is an isomorphism if and only if, for every object `U` of the source\nsite, the canonical map\n\n`g_!^{Ab} j_{U!} O_U ⟶ j_{u(U)!} O_{u(U)}`\n\nis an isomorphism.",
      "statement": "theorem isIso_lowerShriekForgetComparison_iff_extensionByZeroUnit :\n    IsIso (lowerShriekForgetComparison u (structureMap J K u O)) ↔\n      ∀ V : C, IsIso ((lowerShriekForgetComparison u (structureMap J K u O)).app\n            (extensionByZeroUnit (inverseImageRing J K u O) V) ≫\n          (_root_.SheafOfModules.toSheaf O).map\n            (pullbackExtensionByZeroUnitIso.{t, u₁, u₂, v₁, v₂} J K u O V).hom)",
@@ -12614,7 +12614,7 @@
     {
      "name": "Stacks.SheafOfModules.lowerShriekForget_not_isomorphic",
      "kind": "theorem",
-     "line": 448,
+     "line": 452,
      "private": false,
      "doc": "The lower shriek of modules may differ, even as an abelian sheaf, from lower\nshriek of the underlying abelian sheaf.",
      "statement": "theorem lowerShriekForget_not_isomorphic :\n    ∃ (J : GrothendieckTopology PUnit) (K : GrothendieckTopology Bool)\n      (F : PUnit ⥤ Bool) (R : Sheaf K RingCat.{0})\n      (hF : F.IsContinuous J K) (_hFc : F.IsCocontinuous J K),\n      letI : F.IsContinuous J K := hF\n      let S : Sheaf J RingCat.{0} :=\n        (F.sheafPushforwardContinuous RingCat.{0} J K).obj R\n      let φ : S ⟶ (F.sheafPushforwardContinuous RingCat.{0} J K).obj R := 𝟙 S\n      ∃ (hAb : (F.sheafPushforwardContinuous AddCommGrpCat.{0} J K).IsRightAdjoint)\n        (hMod : (SheafOfModules.pushforward.{0} φ).IsRightAdjoint),\n      letI : (F.sheafPushforwardContinuous AddCommGrpCat.{0} J K).IsRightAdjoint := hAb\n      letI : (SheafOfModules.pushforward.{0} φ).IsRightAdjoint := hMod\n      ∃ M : SheafOfModules.{0} S,\n        ¬ Nonempty\n          (((SheafOfModules.toSheaf.{0} S ⋙\n              F.sheafPullback AddCommGrpCat.{0} J K).obj M) ≅\n            ((SheafOfModules.pullback.{0} φ ⋙\n              SheafOfModules.toSheaf.{0} R).obj M))",
@@ -15231,7 +15231,7 @@
     {
      "name": "Algebra.Extension.cotangentComplex",
      "file": "StacksFrontier/RingTheory/NaiveCotangent/Defs.lean",
-     "line": 569,
+     "line": 568,
      "tier": "StacksFrontier",
      "comment": "the naive cotangent differential",
      "ega": [
@@ -15410,7 +15410,7 @@
     {
      "name": "Algebra.Generators.finite_and_projective_tensor_cotangent_of_syntomic",
      "kind": "theorem",
-     "line": 917,
+     "line": 927,
      "private": false,
      "doc": "**Stacks 07BT.** Let `S = R[x_1, …, x_n]/I` and let `g ∈ S` be such that `S_g` is syntomic\nover `R`. Then `(I/I²)_g` is a finite projective `S_g`-module.",
      "statement": "theorem Algebra.Generators.finite_and_projective_tensor_cotangent_of_syntomic {R S T : Type*}\n    [CommRing R] [CommRing S] [CommRing T] [Algebra R S] [Algebra R T] [Algebra S T]\n    [IsScalarTower R S T] (g : S) [IsLocalization.Away g T] [Algebra.Syntomic R T] {n : ℕ}\n    (P : Algebra.Generators R S (Fin n)) :\n    Module.Finite T (T ⊗[S] P.toExtension.Cotangent) ∧\n      Module.Projective T (T ⊗[S] P.toExtension.Cotangent)",
@@ -15651,7 +15651,7 @@
     {
      "name": "IsElementaryStandard",
      "kind": "def",
-     "line": 213,
+     "line": 214,
      "private": false,
      "doc": "An element `a ∈ A` is *elementary standard in `A` over `R`* if there exists a presentation\nof `A` over `R` and an integer `c` with `0 ≤ c ≤ min(n, m)` realizing `a` as elementary\nstandard.",
      "statement": "def IsElementaryStandard (a : A) : Prop",
@@ -15665,7 +15665,7 @@
     {
      "name": "IsStrictlyStandard",
      "kind": "def",
-     "line": 223,
+     "line": 224,
      "private": false,
      "doc": "An element `a ∈ A` is *strictly standard in `A` over `R`* if there exists a presentation of\n`A` over `R` and an integer `c` with `0 ≤ c ≤ min(n, m)` realizing `a` as strictly standard.",
      "statement": "def IsStrictlyStandard (a : A) : Prop",
@@ -15767,7 +15767,7 @@
     {
      "name": "isElementaryStandard_basechange",
      "kind": "theorem",
-     "line": 491,
+     "line": 463,
      "private": false,
      "doc": "Let `R → A` be a ring map of finite presentation and `R → R'` a ring map. If `a ∈ A` is\nelementary standard in `A` over `R`, then `a ⊗ 1 ∈ A ⊗_R R'` is elementary standard in\n`A ⊗_R R'` over `R'`. Here `A ⊗_R R'` is modelled as `R' ⊗[R] A` and `a ⊗ 1` as `1 ⊗ a`.",
      "statement": "theorem isElementaryStandard_basechange (a : A) (ha : IsElementaryStandard (R := R) a) :\n    IsElementaryStandard (R := R')\n      (Algebra.TensorProduct.includeRight a : R' ⊗[R] A)",
@@ -15781,7 +15781,7 @@
     {
      "name": "isStrictlyStandard_basechange",
      "kind": "theorem",
-     "line": 505,
+     "line": 477,
      "private": false,
      "doc": "Let `R → A` be a ring map of finite presentation and `R → R'` a ring map. If `a ∈ A` is\nstrictly standard in `A` over `R`, then `a ⊗ 1 ∈ A ⊗_R R'` is strictly standard in `A ⊗_R R'`\nover `R'`.",
      "statement": "theorem isStrictlyStandard_basechange (a : A) (ha : IsStrictlyStandard (R := R) a) :\n    IsStrictlyStandard (R := R')\n      (Algebra.TensorProduct.includeRight a : R' ⊗[R] A)",
@@ -15801,7 +15801,7 @@
     {
      "name": "Stacks.Smoothing.exists_finiteType_retraction_improving_presentation",
      "kind": "theorem",
-     "line": 607,
+     "line": 606,
      "private": false,
      "doc": "A finitely presented algebra admits one finite-type retract satisfying both local\nimprovements of its presentation. The retract is the symmetric algebra of the finite conormal\nmodule of a polynomial presentation, and the retraction is its augmentation. This conormal module\nis projective when the algebra is a local complete intersection over the base.",
      "statement": "theorem exists_finiteType_retraction_improving_presentation\n    (R : Type u) (A : Type v) [CommRing R] [CommRing A] [Algebra R A]\n    [Algebra.FinitePresentation R A] :\n    ∃ (C : Type v) (_ : CommRing C) (_ : Algebra R C) (_ : Algebra A C)\n      (_ : IsScalarTower R A C) (_ : Algebra.FiniteType A C) (g : C →ₐ[R] A)\n      (n : ℕ) (P : Algebra.Generators R A (Fin n))\n      (e : C ≃ₐ[A] SymmetricAlgebra A P.toExtension.Cotangent),\n      Module.Finite A P.toExtension.Cotangent ∧\n        (RingHom.IsLocalCompleteIntersection (algebraMap R A) →\n          Module.Projective A P.toExtension.Cotangent) ∧\n        (∀ c : C, g c = SymmetricAlgebra.algebraMapInv (e c)) ∧\n        g.comp (IsScalarTower.toAlgHom R A C) = AlgHom.id R A ∧\n        (∀ a : A,\n          RingHom.IsLocalCompleteIntersection (algebraMap R (Localization.Away a)) →\n          (letI : Algebra (Localization.Away a)\n                (Localization.Away (algebraMap A C a)) :=\n              (Localization.awayMap (algebraMap A C) a).toAlgebra;\n            Algebra.Smooth (Localization.Away a)\n                (Localization.Away (algebraMap A C a)) ∧\n              HasFreeConormalPresentation R (Localization.Away (algebraMap A C a)))) ∧\n        (∀ a : A, Algebra.Smooth R (Localization.Away a) →\n          Module.Free (Localization.Away (algebraMap A C a))\n            (KaehlerDifferential R (Localization.Away (algebraMap A C a))))",
@@ -15861,7 +15861,7 @@
     {
      "name": "Stacks.Smoothing.exists_smooth_retract_isStandardSmooth_of_smooth",
      "kind": "theorem",
-     "line": 311,
+     "line": 309,
      "private": false,
      "doc": "**A smooth algebra has a standard smooth retract.** For a smooth ring map `R → A` there is a\nsmooth `R`-algebra map `A → B` with a retraction such that `B` is standard smooth over `R`, that\nis, `B ≅ R[x_1, …, x_n]/(f_1, …, f_c)` with `det(∂f_j/∂x_i)_{i, j = 1, …, c}` invertible in `B`.",
      "statement": "theorem exists_smooth_retract_isStandardSmooth_of_smooth :\n    Algebra.Smooth R A →\n      ∃ (B : Type v) (_ : CommRing B) (_ : Algebra A B) (_ : Algebra R B),\n        IsScalarTower R A B ∧ Algebra.Smooth A B ∧\n          Algebra.IsStandardSmooth R B ∧\n          ∃ (r : B →+* A),\n            r.comp (algebraMap A B) = RingHom.id A",
@@ -15895,7 +15895,7 @@
     {
      "name": "Stacks.Smoothing.ind_isStandardSmooth_of_ind_smooth",
      "kind": "theorem",
-     "line": 367,
+     "line": 365,
      "private": false,
      "doc": "**A filtered colimit of smooth algebras is a filtered colimit of standard smooth algebras.**\nLet `R → Λ` be a ring map. If `Λ` is a filtered colimit of smooth `R`-algebras, then `Λ` is a\nfiltered colimit of standard smooth `R`-algebras.",
      "statement": "theorem ind_isStandardSmooth_of_ind_smooth {R Λ : Type u} [CommRing R] [CommRing Λ]\n    (f : R →+* Λ)\n    (h : ObjectProperty.ind.{u}\n      (fun B : Under (CommRingCat.of R) ↦ B.hom.hom.Smooth)\n      (Under.mk (CommRingCat.ofHom f))) :\n    ObjectProperty.ind.{u}\n      (fun B : Under (CommRingCat.of R) ↦ B.hom.hom.IsStandardSmooth)\n      (Under.mk (CommRingCat.ofHom f))",
@@ -15995,7 +15995,7 @@
     {
      "name": "Stacks.Smoothing.exists_finitePresentation_factorization_singularIdeal",
      "kind": "theorem",
-     "line": 956,
+     "line": 957,
      "private": false,
      "doc": "**The desingularization lemma.** Let `R` be Noetherian, let `Λ` be an `R`-algebra in which\nthe annihilators of `π` and of `π²` agree, and let `A` be an `R`-algebra of finite presentation\nwith an `R`-algebra map `f : A → Λ`. If the image of `π` in `A` is strictly standard over `R`,\nand if there is a retraction `ρ : A/π⁴A → R/π⁴R` compatible with the maps to `Λ/π⁴Λ`, then `f`\nfactors through an `R`-algebra `B` of finite presentation with `𝔞 B ⊆ H_{B/R}`, where\n`𝔞 = Ann_R (Ann_R (π²) / Ann_R (π))`.",
      "statement": "theorem exists_finitePresentation_factorization_singularIdeal\n    (R : Type u) (A : Type v) (Λ : Type w) [CommRing R] [CommRing A] [CommRing Λ]\n    [Algebra R A] [Algebra R Λ] [IsNoetherianRing R] [Algebra.FinitePresentation R A]\n    (π : R) (f : A →ₐ[R] Λ)\n    (hAnn : (Submodule.span Λ {algebraMap R Λ π}).annihilator =\n      (Submodule.span Λ {(algebraMap R Λ π) ^ 2}).annihilator)\n    (hstandard : IsStrictlyStandard (R := R) (algebraMap R A π))\n    (ρ : (A ⧸ Ideal.span {(algebraMap R A π) ^ 4}) →ₐ[R] (R ⧸ Ideal.span {π ^ 4}))\n    (hρ : ∀ (x : A) (r : R),\n      ρ (Ideal.Quotient.mk (Ideal.span {(algebraMap R A π) ^ 4}) x) =\n          Ideal.Quotient.mk (Ideal.span {π ^ 4}) r →\n        Ideal.Quotient.mk (Ideal.span {(algebraMap R Λ π) ^ 4}) (f x) =\n          Ideal.Quotient.mk (Ideal.span {(algebraMap R Λ π) ^ 4}) (algebraMap R Λ r)) :\n    ∃ (B : Type u) (_ : CommRing B) (_ : Algebra R B) (_ : Algebra.FinitePresentation R B)\n      (g : A →ₐ[R] B) (h : B →ₐ[R] Λ),\n      h.comp g = f ∧\n        Ideal.map (algebraMap R B) (annihilatorDefectIdeal R π) ≤ singularIdeal R B",
@@ -16111,7 +16111,7 @@
     {
      "name": "Quasiregular.isQuasiregularIdeal_fg",
      "kind": "theorem",
-     "line": 835,
+     "line": 834,
      "private": false,
      "doc": "**Stacks 07CW**.\nA quasi-regular ideal is finitely generated.",
      "statement": "theorem isQuasiregularIdeal_fg {I : Ideal R} (hI : IsQuasiregularIdeal' I) : I.FG",
@@ -16216,7 +16216,7 @@
     {
      "name": "RingHom.isKoszulRegular_relation_of_isRelativeGlobalCompleteIntersection",
      "kind": "theorem",
-     "line": 1296,
+     "line": 1294,
      "private": false,
      "doc": "The relations in a polynomial presentation of a relative global complete intersection form a\nKoszul-regular sequence in the polynomial ring.",
      "statement": "public theorem isKoszulRegular_relation_of_isRelativeGlobalCompleteIntersection\n    {R : Type u} {S : Type v} [CommRing R] [CommRing S] [Algebra R S]\n    {ι : Type w} [_root_.Finite ι] {c : ℕ} (P : Algebra.Presentation R S ι (Fin c))\n    (hP : P.IsRelativeGlobalCompleteIntersection) :\n    Koszul.IsKoszulRegular P.relation",
@@ -16236,7 +16236,7 @@
     {
      "name": "RingHom.syntomic_iff_flat_and_isLocalCompleteIntersection",
      "kind": "theorem",
-     "line": 1690,
+     "line": 1689,
      "private": false,
      "doc": "**Stacks 07D3.** A ring homomorphism is syntomic if and only if it is flat and a local\ncomplete intersection.",
      "statement": "public theorem syntomic_iff_flat_and_isLocalCompleteIntersection\n    {R : Type u} {S : Type v} [CommRing R] [CommRing S] (f : R →+* S) :\n    letI := f.toAlgebra\n    Algebra.Syntomic R S ↔ f.Flat ∧ RingHom.IsLocalCompleteIntersection f",
@@ -16304,7 +16304,7 @@
     {
      "name": "RingHom.cotangentMap_toComp_injective_of_isFilteredColimit_isLocalCompleteIntersection",
      "kind": "theorem",
-     "line": 790,
+     "line": 789,
      "private": false,
      "doc": "Let `A → B → C` be ring maps and suppose that `B → C` is exhibited as a filtered\ncolimit of local complete intersection homomorphisms, with `eB`, `eC`, and `hcomm` identifying\nthe directed system's colimit map with `B → C`. For presentations `α : A[x_s] → B`\nand `β : B[y_t] → C`, the canonical map\n`C ⊗_B (I / I²) → K / K²` from the conormal module of `α` to that of the induced\npresentation `β.comp α` is injective.",
      "statement": "public theorem cotangentMap_toComp_injective_of_isFilteredColimit_isLocalCompleteIntersection\n    {A : Type u₁} {B : Type u₂} [CommRing A] [CommRing B] [Algebra A B]\n    {C : Type u₃} [CommRing C] [Algebra A C] [Algebra B C] [IsScalarTower A B C]\n    {S : Type w} {T : Type w'} (α : Generators A B S) (β : Generators B C T)\n    {J : Type u₄} [Preorder J] [IsDirectedOrder J] [Nonempty J]\n    (sys : RingMapSystemUnbundled.{u₅} J)\n    (eB : sys.Rinf ≃+* B) (eC : sys.Sinf ≃+* C)\n    (hcomm : eC.toRingHom.comp sys.gInf = (algebraMap B C).comp eB.toRingHom)\n    (h : ∀ i : J, RingHom.IsLocalCompleteIntersection (sys.g i)) :\n    Function.Injective\n      ((Extension.Cotangent.map (β.toComp α).toExtensionHom).liftBaseChange C)",
@@ -16937,10 +16937,10 @@
     {
      "name": "flat_localization_and_regular_quotient_of_basis_kaehlerDifferential",
      "kind": "theorem",
-     "line": 1201,
+     "line": 1199,
      "private": false,
      "doc": "Let `A` be a Noetherian local algebra over a field `k` of positive characteristic, and assume\nthat `A` is geometrically regular over `k`. Let `F` be a finitely generated intermediate field of\nthe residue field of `A`. If `yᵢ ∈ F` have differentials forming a basis of `Ω[F⁄k]`, and a\nmap `k[X₁, …, Xₘ] → A` lifts the `yᵢ`, then `A` is flat over its localization at the inverse\nimage of the maximal ideal, and the quotient of `A` by the extended prime is regular local.",
-     "statement": "public theorem flat_localization_and_regular_quotient_of_basis_kaehlerDifferential\n    (p : ℕ) [Fact p.Prime] (k : Type u) (A : Type v)\n    [Field k] [CharP k p] [CommRing A] [Algebra k A] [IsNoetherianRing A] [IsLocalRing A]\n    [Algebra.IsGeometricallyRegular k A] (m : ℕ)\n    (F : IntermediateField k (ResidueField A)) [Algebra.EssFiniteType k F]\n    (y : Fin m → F) (b : Module.Basis (Fin m) F Ω[F⁄k])\n    (hb : ∀ i, b i = KaehlerDifferential.D k F (y i))\n    (φ : MvPolynomial (Fin m) k →ₐ[k] A)\n    (hφ : ∀ i, residue A (φ (MvPolynomial.X i)) = algebraMap F (ResidueField A) (y i)) :\n    letI : Algebra (MvPolynomial (Fin m) k) A := φ.toRingHom.toAlgebra\n    ∀ (A₀ : Type w) [CommRing A₀] [Algebra (MvPolynomial (Fin m) k) A₀]\n      [IsLocalization.AtPrime A₀ ((maximalIdeal A).comap φ)] [Algebra A₀ A]\n      [IsScalarTower (MvPolynomial (Fin m) k) A₀ A],\n      Module.Flat A₀ A ∧\n        IsRegularLocalRing (A ⧸ Ideal.map φ ((maximalIdeal A).comap φ))",
+     "statement": "public theorem flat_localization_and_regular_quotient_of_basis_kaehlerDifferential\n    (p : ℕ) [Fact p.Prime] (k : Type u) (A : Type v)\n    [Field k] [CharP k p] [CommRing A] [Algebra k A] [IsNoetherianRing A] [IsLocalRing A]\n    [Algebra.IsGeometricallyRegular k A] (m : ℕ)\n    (F : IntermediateField k (ResidueField A)) [Algebra.EssFiniteType k F]\n    (y : Fin m → F) (b : Module.Basis (Fin m) F Ω[F⁄k])\n    (hb : ∀ i, b i = KaehlerDifferential.D k F (y i))\n    (φ : MvPolynomial (Fin m) k →ₐ[k] A)\n    (hφ : ∀ i, residue A (φ (MvPolynomial.X i)) = algebraMap F (ResidueField A) (y i)) :\n    letI : Algebra (MvPolynomial (Fin m) k) A := φ.toRingHom.toAlgebra\n    ∀ (A₀ : Type w) [CommRing A₀] [Algebra (MvPolynomial (Fin m) k) A₀]\n      [IsLocalization.AtPrime A₀ ((maximalIdeal A).comap (φ : MvPolynomial (Fin m) k →+* A))]\n      [Algebra A₀ A] [IsScalarTower (MvPolynomial (Fin m) k) A₀ A],\n      Module.Flat A₀ A ∧\n        IsRegularLocalRing (A ⧸ Ideal.map (φ : MvPolynomial (Fin m) k →+* A)\n          ((maximalIdeal A).comap (φ : MvPolynomial (Fin m) k →+* A)))",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -17355,7 +17355,7 @@
     {
      "name": "isFormallySmooth_adic_of_split_baseChange",
      "kind": "theorem",
-     "line": 374,
+     "line": 376,
      "private": false,
      "doc": "If `R → R'` admits an `R`-linear retraction and the base change\n`R' → S ⊗[R] R'` is formally smooth for the topology defined by the\nextension of `n`, then `R → S` is formally smooth for the `n`-adic topology.",
      "statement": "public theorem isFormallySmooth_adic_of_split_baseChange.{u, v, w, z}\n    {R : Type v} {S : Type w} {R' : Type z}\n    [CommRing R] [CommRing S] [CommRing R'] [Algebra R S] [Algebra R R']\n    (n : Ideal S)\n    (hsplit : ∃ p : R' →ₗ[R] R,\n      p.comp (Algebra.linearMap R R') = LinearMap.id)\n    (hsmooth :\n      letI : Algebra R' (S ⊗[R] R') :=\n        Algebra.TensorProduct.rightAlgebra (R := R) (A := S) (B := R')\n      let n' : Ideal (S ⊗[R] R') :=\n        Ideal.map (Algebra.TensorProduct.includeLeft : S →ₐ[R] S ⊗[R] R') n\n      letI : TopologicalSpace R' := ⊥\n      letI : DiscreteTopology R' := ⟨rfl⟩\n      letI : TopologicalSpace (S ⊗[R] R') := n'.adicTopology\n      letI : IsTopologicalRing (S ⊗[R] R') := n'.ringFilterBasis.isTopologicalRing\n      letI : IsLinearTopology (S ⊗[R] R') (S ⊗[R] R') := n'.isLinearTopology\n      IsFormallySmooth.{max u z} (algebraMap R' (S ⊗[R] R'))) :\n    letI : TopologicalSpace R := ⊥\n    letI : DiscreteTopology R := ⟨rfl⟩\n    letI : TopologicalSpace S := n.adicTopology\n    letI : IsTopologicalRing S := n.ringFilterBasis.isTopologicalRing\n    letI : IsLinearTopology S S := n.isLinearTopology\n    IsFormallySmooth.{u} (algebraMap R S)",
@@ -17874,7 +17874,7 @@
     {
      "name": "Stacks.Smoothing.smooth_and_isStablyFree_kaehlerDifferential_of_isStrictlyStandard",
      "kind": "theorem",
-     "line": 284,
+     "line": 283,
      "private": false,
      "doc": "**Stacks 16.3.7, (5) ⇒ (2).** If the distinguished element is strictly standard,\nthen its localization is smooth and its module of differentials is stably free.",
      "statement": "theorem smooth_and_isStablyFree_kaehlerDifferential_of_isStrictlyStandard\n    (S : SixStandardnessConditions)\n    (h : IsStrictlyStandard (R := S.R) S.a) :\n    Algebra.Smooth S.R (Localization.Away S.a) ∧\n      Module.IsStablyFree (Localization.Away S.a)\n        (KaehlerDifferential S.R (Localization.Away S.a))",
@@ -18114,7 +18114,7 @@
     {
      "name": "Stacks.Smoothing.nonempty_coefficientSectionData_of_finite_h1Cotangent",
      "kind": "theorem",
-     "line": 634,
+     "line": 633,
      "private": false,
      "doc": "**Stacks 07FG**, the central claim of its proof: the data of `CoefficientSectionData` exists\nfor every Artinian local algebra over a field of characteristic `p > 0` whose residue field\nextension has `dim_K H₁(L_{K/k}) < ∞`.\n\nNo finiteness is assumed of the residue field extension itself; the transcendence degree of `K`\nover `k` may be infinite.",
      "statement": "theorem nonempty_coefficientSectionData_of_finite_h1Cotangent {k Λ : Type*} [Field k]\n    [CommRing Λ] [Algebra k Λ] [IsArtinianRing Λ] [IsLocalRing Λ] (p : ℕ) [Fact p.Prime]\n    [CharP k p] [Module.Finite (ResidueField Λ) (Algebra.H1Cotangent k (ResidueField Λ))] :\n    Nonempty (CoefficientSectionData k Λ)",
@@ -18128,7 +18128,7 @@
     {
      "name": "Stacks.Smoothing.exists_directedOn_flat_essFiniteType",
      "kind": "theorem",
-     "line": 665,
+     "line": 664,
      "private": false,
      "doc": "**Stacks 07FG**. Let `k` be a field of characteristic `p > 0` and let `(Λ, 𝔪, K)` be an\nArtinian local `k`-algebra with `dim_K H₁(L_{K/k}) < ∞`. Then there is a directed family `𝒜` of\n`k`-subalgebras of `Λ` which covers `Λ` — so that `Λ` is the filtered colimit of `𝒜` — each\nmember `A` of which is Artinian local, is essentially of finite type over `k`, has `Λ` flat over\nit, and satisfies `𝔪_A Λ = 𝔪`.",
      "statement": "theorem exists_directedOn_flat_essFiniteType {k Λ : Type*} [Field k] [CommRing Λ]\n    [Algebra k Λ] [IsArtinianRing Λ] [IsLocalRing Λ] (p : ℕ) [Fact p.Prime] [CharP k p]\n    [Module.Finite (ResidueField Λ) (Algebra.H1Cotangent k (ResidueField Λ))] :\n    ∃ 𝒜 : Set (Subalgebra k Λ), DirectedOn (· ≤ ·) 𝒜 ∧ (∀ y : Λ, ∃ A ∈ 𝒜, y ∈ A) ∧\n      ∀ A ∈ 𝒜, ∃ (_ : IsArtinianRing A) (_ : IsLocalRing A),\n        Module.Flat A Λ ∧ Algebra.EssFiniteType k A ∧\n        Ideal.map A.val.toRingHom (maximalIdeal A) = maximalIdeal Λ",
@@ -18142,7 +18142,7 @@
     {
      "name": "Stacks.Smoothing.exists_directedOn_flat_essFiniteType_of_charP",
      "kind": "alias",
-     "line": 681,
+     "line": 680,
      "private": false,
      "doc": "**Stacks 07FG**, under the name used for it in the documentation of the Stacks 07FH material\nin the second half of this file. The statement is that of\n`exists_directedOn_flat_essFiniteType`.",
      "statement": "alias exists_directedOn_flat_essFiniteType_of_charP",
@@ -19424,7 +19424,7 @@
     {
      "name": "DividedPowers.dividedPowerPolynomialDividedPowers",
      "kind": "def",
-     "line": 1184,
+     "line": 1185,
      "private": false,
      "doc": "The canonical divided power structure on the divided power ideal of a finite-variable\ndivided power polynomial algebra.",
      "statement": "public noncomputable def dividedPowerPolynomialDividedPowers (A : DividedPowerRing.{u})\n    (ι : Type w) [Finite ι] : _root_.DividedPowers (dividedPowerPolynomialIdeal A.ideal ι)",
@@ -19438,7 +19438,7 @@
     {
      "name": "DividedPowers.dividedPowerPolynomialDividedPowers_dpow_variable",
      "kind": "theorem",
-     "line": 1197,
+     "line": 1198,
      "private": false,
      "doc": "The canonical divided powers send `xᵢ` to the distinguished monomial `xᵢ^[n]`.",
      "statement": "public theorem dividedPowerPolynomialDividedPowers_dpow_variable\n    (A : DividedPowerRing.{u}) (ι : Type w) [Finite ι] (i : ι) (n : ℕ) :\n    (dividedPowerPolynomialDividedPowers A ι).dpow n\n        (dividedPowerPolynomialVariable A i) =\n      dividedPowerPolynomialVariableMonomial A i n",
@@ -19452,7 +19452,7 @@
     {
      "name": "DividedPowers.dividedPowerPolynomialCoefficient_isDPMorphism",
      "kind": "theorem",
-     "line": 1207,
+     "line": 1208,
      "private": false,
      "doc": "The coefficient map into the divided power polynomial algebra is a morphism of divided\npower rings.",
      "statement": "public theorem dividedPowerPolynomialCoefficient_isDPMorphism\n    (A : DividedPowerRing.{u}) (ι : Type w) [Finite ι] :\n    _root_.DividedPowers.IsDPMorphism A.dividedPowers\n      (dividedPowerPolynomialDividedPowers A ι)\n      (algebraMap A (DividedPowerAlgebra A (ι →₀ A)))",
@@ -19466,7 +19466,7 @@
     {
      "name": "DividedPowers.dividedPowerPolynomialDividedPowers_unique",
      "kind": "theorem",
-     "line": 1224,
+     "line": 1225,
      "private": false,
      "doc": "The canonical structure is the unique divided power structure which has the prescribed\nvalues on variables and makes the coefficient map a divided power morphism.",
      "statement": "public theorem dividedPowerPolynomialDividedPowers_unique\n    (A : DividedPowerRing.{u}) (ι : Type w) [Finite ι]\n    (δ : _root_.DividedPowers (dividedPowerPolynomialIdeal A.ideal ι))\n    (hvar : ∀ (i : ι) (n : ℕ),\n      δ.dpow n (dividedPowerPolynomialVariable A i) =\n        dividedPowerPolynomialVariableMonomial A i n)\n    (hcoeff : _root_.DividedPowers.IsDPMorphism A.dividedPowers δ\n      (algebraMap A (DividedPowerAlgebra A (ι →₀ A)))) :\n    δ = dividedPowerPolynomialDividedPowers A ι",
@@ -19480,7 +19480,7 @@
     {
      "name": "DividedPowers.existsUnique_dPMorphism_from_dividedPowerPolynomial",
      "kind": "theorem",
-     "line": 1352,
+     "line": 1353,
      "private": false,
      "doc": "A divided power morphism on coefficients and one element of the target divided power ideal\nfor each variable extend uniquely to the divided power polynomial algebra.",
      "statement": "public theorem existsUnique_dPMorphism_from_dividedPowerPolynomial\n    (A : DividedPowerRing.{u}) (ι : Type w) [Finite ι]\n    (C : DividedPowerRing.{v})\n    (f : _root_.DividedPowers.DPMorphism A.dividedPowers C.dividedPowers)\n    (k : ι → C.ideal) :\n    ∃! φ : _root_.DividedPowers.DPMorphism (dividedPowerPolynomialDividedPowers A ι)\n        C.dividedPowers,\n      (φ.comp (dividedPowerPolynomialCoefficientDPMorphism A ι) = f ∧\n        ∀ i : ι, φ (dividedPowerPolynomialVariable A i) = (k i : C))",
@@ -26703,7 +26703,7 @@
     {
      "name": "Crystalline.existsUnique_ringEquiv_pAdicCompletedDividedPowerPolynomial_dpow",
      "kind": "theorem",
-     "line": 1852,
+     "line": 1851,
      "private": false,
      "doc": "**Stacks Project, Lemma 60.17.5, Tag 07L2.** Let `D` and `D(n)` be as in (07J8) and\n(07JF).  The coprojection `P → P ⊗_A … ⊗_A P`, `h ↦ h ⊗ 1 ⊗ … ⊗ 1` induces an isomorphism\n\n`D(n) = lim_e D⟨ξ_i(j)⟩/p^e D⟨ξ_i(j)⟩`\n\nof algebras over `D`, with `ξ_i(j) = x_i ⊗ 1 ⊗ … ⊗ 1 - 1 ⊗ … ⊗ 1 ⊗ x_i ⊗ 1 ⊗ … ⊗ 1` for\n`j = 1, …, n`, where the second `x_i` is placed in the `(j + 1)`-st slot.\n\n`D(n)` is an algebra over `D` through `Crystalline.pAdicCompletedCoprojection`, the `p`-adic\ncompletion of the divided power morphism of envelopes induced by the coprojection, and the right\nhand side through `Crystalline.toPAdicCompletedDividedPowerPolynomial`.  The map induced by the\ncoprojection is the map of algebras over `D` sending each divided power `ξ_i(j)^[k]` of the\nright hand side to the image in `D(n)` of the divided power `ξ_i(j)^[k]` of the envelope of\n`J(n)`; such a map is unique, since these divided power monomials span `D⟨ξ_i(j)⟩` over `D`.\nThe statement is that there is exactly one ring isomorphism `e` whose inverse is that map:\n`e` commutes with the two structure maps from `D`, carries the image of `ξ_i(j)` to `ξ_i(j)`,\nand carries the image of each `ξ_i(j)^[k]` to `ξ_i(j)^[k]`.",
      "statement": "public theorem existsUnique_ringEquiv_pAdicCompletedDividedPowerPolynomial_dpow (n : ℕ) :\n    ∃! e : pAdicCompletedTensorPowerEnvelope s f hf n ≃+*\n        pAdicCompletedDividedPowerPolynomialOverEnvelope s f hf n,\n      (∀ y : pAdicCompletedDividedPowerEnvelope s f hf,\n          e (pAdicCompletedCoprojection s f hf n y) =\n            toPAdicCompletedDividedPowerPolynomial s f hf n y) ∧\n      (∀ q : ι × Fin n,\n          e (toPAdicCompletedDividedPowerEnvelope s (tensorPowerPresentation s f n)\n            (tensorPowerPresentation_surjective s f hf n) (coprojectionDifference s n q)) =\n            coprojectionDifferenceVariable s f hf n q) ∧\n      (∀ (q : ι × Fin n) (k : ℕ),\n          e (algebraMap (polynomialDividedPowerEnvelope s (tensorPowerPresentation s f n)).object\n              (pAdicCompletedTensorPowerEnvelope s f hf n)\n              ((polynomialDividedPowerEnvelope s\n                (tensorPowerPresentation s f n)).object.dividedPowers.dpow k\n                ((polynomialDividedPowerEnvelope s\n                  (tensorPowerPresentation s f n)).algebraMap.toRingHom\n                  (coprojectionDifference s n q)))) =\n            algebraMap (dividedPowerPolynomialOverEnvelope s f hf n)\n              (pAdicCompletedDividedPowerPolynomialOverEnvelope s f hf n)\n              (dividedPowerPolynomialVariableMonomial\n                (pAdicCompletedDividedPowerEnvelope s f hf) q k))",
@@ -26724,14 +26724,14 @@
     {
      "name": "Crystalline.exists_ringEquiv_pAdicCompletedDividedPowerPolynomial_over_coprojection",
      "file": "StacksFrontier/AlgebraicGeometry/Crystalline/TensorPowerEnvelope.lean",
-     "line": 1908,
+     "line": 1907,
      "tier": "StacksFrontier",
      "comment": "equation 60.17.5.1, the display of Lemma 07L2: the isomorphism `e` produced here is `D(n) = lim_e D⟨ξ_i(j)⟩/p^e D⟨ξ_i(j)⟩` as algebras over `D`, for the algebra structure `pAdicCompletedCoprojection` of `D(n)` induced by the coprojection, carrying the image of each `ξ_i(j)` to the divided power variable of the same name",
      "ega": [],
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Crystalline/TensorPowerEnvelope.lean",
-      "line": 1818
+      "line": 1817
      }
     }
    ]
@@ -26776,7 +26776,7 @@
     {
      "name": "Crystalline.exists_presentation_retract_pairEquivalence",
      "kind": "theorem",
-     "line": 312,
+     "line": 311,
      "private": false,
      "doc": "**[Stacks, Lemma 60.17.5, Tag 07L5].**  In Situation [Stacks, Tag 07MD], let `A → P' → C` be\nring maps with `A → P'` smooth and `P' → C` surjective with kernel `J'`, and let `D'` be the\n`p`-adic completion of `D_{P', γ}(J')` (`Crystalline.completedEnvelopeOfPresentation`).  Then\n\n* **(first assertion)** there are a choice of the data `A → P → C` — a polynomial algebra\n  `P = A[x_i]` in finitely many variables with a surjection `q : P ↠ P'`, `P → C` being the\n  composite — and homomorphisms of divided power `A`-algebras `a : D → D'`, `b : D' → D`\n  between the `p`-adic completions of the divided power envelopes, compatible with the\n  augmentations `D → C` and `D' → C`, with `a ∘ b = id_{D'}`;\n* **(second assertion)** these maps induce an equivalence of categories between the pairs\n  `(M, ∇)` over `D` satisfying (07JB)–(07JE) — `Crystalline.Pair` for the completed one-forms\n  `Ω_D` with the coordinates `d x_i` — and the pairs `(M', ∇')` over `D'` satisfying them —\n  `Crystalline.RetractPair` for the completed forms `Ω^*_{D'}`: `p`-adically complete, with a\n  completed connection whose curvature vanishes, and topologically quasi-nilpotent in the sense\n  the proof gives that condition over `D'`, on `G(M', ∇')`.  The functor is the base change `F`\n  along `a` and its quasi-inverse the base change `G` along `b`;\n* **(last sentence)** consequently a functor towards the pairs over `D` — in particular the\n  functor of [Stacks, Proposition 60.17.4, Tag 07JH] — is an equivalence exactly when its\n  composite with `F`, towards the pairs over `D'`, is one.  For the functor of\n  [Stacks, Tag 07JG] on crystals this is\n  `...SmallSite.exists_presentation_retract_crystalPairEquivalence`.\n\nThe proof of the second assertion is the source's: `F ∘ G ≅ 𝟭` because `a ∘ b = id`, and\n`G ∘ F ≅ 𝟭` by the Taylor comparison `c_{id_D, b ∘ a}`, whose horizontality — which the source\nomits — is `Crystalline.coordOp_taylorRoundTrip`.",
      "statement": "theorem exists_presentation_retract_pairEquivalence :\n    ∃ (ι : Type u) (_ : Fintype ι) (_ : DecidableEq ι) (q : MvPolynomial ι s.A →ₐ[s.A] P')\n      (hq : Function.Surjective q)\n      (a : DPMorphism (envelopeCompletion (presentationEnvelope s (f'.comp q)) s.p\n          (presentationEnvelope_prime_nilpotent s (f'.comp q) (hf'.comp hq))).dividedPowers\n        (completedEnvelopeOfPresentation s f' hf').dividedPowers)\n      (b : DPMorphism (completedEnvelopeOfPresentation s f' hf').dividedPowers\n        (envelopeCompletion (presentationEnvelope s (f'.comp q)) s.p\n          (presentationEnvelope_prime_nilpotent s (f'.comp q) (hf'.comp hq))).dividedPowers)\n      (ha : ∀ c : (s.A : Type u), a (algebraMap (s.A : Type u)\n          (envelopeCompletion (presentationEnvelope s (f'.comp q)) s.p\n            (presentationEnvelope_prime_nilpotent s (f'.comp q) (hf'.comp hq)) : Type u) c) =\n          algebraMap (s.A : Type u) (completedEnvelopeOfPresentation s f' hf' : Type u) c)\n      (hb : ∀ c : (s.A : Type u), b (algebraMap (s.A : Type u)\n          (completedEnvelopeOfPresentation s f' hf' : Type u) c) =\n          algebraMap (s.A : Type u) (envelopeCompletion (presentationEnvelope s (f'.comp q)) s.p\n            (presentationEnvelope_prime_nilpotent s (f'.comp q) (hf'.comp hq)) : Type u) c)\n      (hab : ∀ x, a (b x) = x)\n      (hρ : ∀ y, b (a y) - y ∈ (envelopeCompletion (presentationEnvelope s (f'.comp q)) s.p\n          (presentationEnvelope_prime_nilpotent s (f'.comp q) (hf'.comp hq))).ideal),\n      a.comp b = DPMorphism.id _ ∧\n        (completedEnvelopeAugmentation s f' hf').comp a.toRingHom =\n          completedEnvelopeAugmentation s (f'.comp q) (hf'.comp hq) ∧\n        (completedEnvelopeAugmentation s (f'.comp q) (hf'.comp hq)).comp b.toRingHom =\n          completedEnvelopeAugmentation s f' hf' ∧\n        ∃ e : Pair.{u, u, u, u} s.p _\n            (polynomialEnvelopeCoordinates s (f'.comp q) (hf'.comp hq)).forms\n            (polynomialEnvelopeCoordinates s (f'.comp q) (hf'.comp hq)).dx\n            (polynomialEnvelopeCoordinates s (f'.comp q) (hf'.comp hq)).diff ≌\n          RetractPair (polynomialEnvelopeCoordinates s (f'.comp q) (hf'.comp hq))\n            (envelopeRetractData _ s.p _ (completedEnvelopeOfPresentation s f' hf') a b ha hb\n              hab hρ),\n          e.functor = retractForwardFunctor _ (envelopeRetractData _ s.p _\n            (completedEnvelopeOfPresentation s f' hf') a b ha hb hab hρ) ∧\n          e.inverse = retractBackFunctor _ (envelopeRetractData _ s.p _\n            (completedEnvelopeOfPresentation s f' hf') a b ha hb hab hρ) ∧\n          ∀ {𝒞 : Type w} [Category.{w'} 𝒞] (Φ : 𝒞 ⥤ Pair.{u, u, u, u} s.p _\n            (polynomialEnvelopeCoordinates s (f'.comp q) (hf'.comp hq)).forms\n            (polynomialEnvelopeCoordinates s (f'.comp q) (hf'.comp hq)).dx\n            (polynomialEnvelopeCoordinates s (f'.comp q) (hf'.comp hq)).diff),\n            Φ.IsEquivalence ↔ (Φ ⋙ e.functor).IsEquivalence",
@@ -26988,7 +26988,7 @@
     {
      "name": "Crystalline.CompletedPoincare.exists_continuousDividedPowers",
      "kind": "theorem",
-     "line": 698,
+     "line": 696,
      "private": false,
      "doc": "The canonical divided powers of `P` admit a continuous extension to the closure of its\naugmentation ideal in `D`.",
      "statement": "public theorem exists_continuousDividedPowers :\n    Nonempty (ContinuousDividedPowers p A W)",
@@ -27002,7 +27002,7 @@
     {
      "name": "Crystalline.CompletedPoincare.continuousDividedPowers_unique",
      "kind": "theorem",
-     "line": 739,
+     "line": 737,
      "private": false,
      "doc": "The continuous extension of the canonical divided powers is unique.",
      "statement": "public theorem continuousDividedPowers_unique\n    (δ ε : ContinuousDividedPowers p A W) : δ = ε",
@@ -27693,7 +27693,7 @@
     {
      "name": "exists_quotient_eq_one_and_map_mem",
      "kind": "theorem",
-     "line": 285,
+     "line": 286,
      "private": false,
      "doc": "**Stacks Tag 07M3.** If the closure of the image of `V(J)` under `Spec(φ)` is\ndisjoint from `V(I)`, then there is `f ∈ R` mapping to `1` in `R/I` with `φ(f) ∈ J`.",
      "statement": "theorem exists_quotient_eq_one_and_map_mem {R S : Type*} [CommRing R] [CommRing S] (φ : R →+* S)\n    (I : Ideal R) (J : Ideal S)\n    (h : closure ((PrimeSpectrum.comap φ) '' (PrimeSpectrum.zeroLocus (J : Set S)))\n        ∩ PrimeSpectrum.zeroLocus (I : Set R) = ∅) :\n    ∃ f : R, (Ideal.Quotient.mk I) f = 1 ∧ φ f ∈ J",
@@ -29066,7 +29066,7 @@
     {
      "name": "isFormallySmooth_mvPowerSeries",
      "kind": "theorem",
-     "line": 622,
+     "line": 620,
      "private": false,
      "doc": "**Stacks 07NL.** Formal power series rings over a characteristic-zero field,\nover a field of characteristic `p`, and over a Cohen ring are formally smooth\nover `ℚ`, `𝔽_p`, and `ℤ`, respectively, for their maximal-ideal-adic topologies.",
      "statement": "public theorem isFormallySmooth_mvPowerSeries.{u} (n p : ℕ)\n    (K L Λ : Type*) [Field K] [CharZero K] [Field L] [Fact p.Prime] [CharP L p]\n    [CommRing Λ] [IsDomain Λ] [IsCohenRing Λ] :\n    letI : Algebra (ZMod p) L := ZMod.algebra L p\n    @IsFormallySmooth.{u} ℚ (MvPowerSeries (Fin n) K) inferInstance\n        (⊥ : Ideal ℚ).adicTopology (⊥ : Ideal ℚ).ringFilterBasis.isTopologicalRing\n        (Ideal.isLinearTopology ⊥) inferInstance\n        (IsLocalRing.maximalIdeal (MvPowerSeries (Fin n) K)).adicTopology\n        (IsLocalRing.maximalIdeal (MvPowerSeries (Fin n) K)).ringFilterBasis.isTopologicalRing\n        (Ideal.isLinearTopology _) (algebraMap ℚ (MvPowerSeries (Fin n) K)) ∧\n      @IsFormallySmooth.{u} (ZMod p) (MvPowerSeries (Fin n) L) inferInstance\n          (⊥ : Ideal (ZMod p)).adicTopology\n          (⊥ : Ideal (ZMod p)).ringFilterBasis.isTopologicalRing\n          (Ideal.isLinearTopology ⊥) inferInstance\n          (IsLocalRing.maximalIdeal (MvPowerSeries (Fin n) L)).adicTopology\n          (IsLocalRing.maximalIdeal (MvPowerSeries (Fin n) L)).ringFilterBasis.isTopologicalRing\n          (Ideal.isLinearTopology _) (algebraMap (ZMod p) (MvPowerSeries (Fin n) L)) ∧\n        @IsFormallySmooth.{u} ℤ (MvPowerSeries (Fin n) Λ) inferInstance\n          (⊥ : Ideal ℤ).adicTopology (⊥ : Ideal ℤ).ringFilterBasis.isTopologicalRing\n          (Ideal.isLinearTopology ⊥) inferInstance\n          (IsLocalRing.maximalIdeal (MvPowerSeries (Fin n) Λ)).adicTopology\n          (IsLocalRing.maximalIdeal (MvPowerSeries (Fin n) Λ)).ringFilterBasis.isTopologicalRing\n          (Ideal.isLinearTopology _) (algebraMap ℤ (MvPowerSeries (Fin n) Λ))",
@@ -29184,7 +29184,7 @@
     {
      "name": "exists_powerSeries_presentation_of_isLocalHom",
      "kind": "theorem",
-     "line": 1087,
+     "line": 1084,
      "private": false,
      "doc": "**Stacks 07NN.** A local homomorphism `A → B` of Noetherian complete local rings admits\na commutative presentation by surjections from power series rings `R` and `S`. According to the\nresidue characteristic, these are power series rings over fields or over Cohen rings. The map\n`R → S` carries a regular system of parameters to part of one, is flat, and has regular closed\nfibre.",
      "statement": "public theorem exists_powerSeries_presentation_of_isLocalHom\n    {A : Type u} {B : Type v}\n    [CommRing A] [IsNoetherianRing A] [IsLocalRing A]\n    [IsAdicComplete (IsLocalRing.maximalIdeal A) A]\n    [CommRing B] [IsNoetherianRing B] [IsLocalRing B]\n    [IsAdicComplete (IsLocalRing.maximalIdeal B) B]\n    (f : A →+* B) [IsLocalHom f] :\n    ∃ (R S : Type (max u v)) (_ : CommRing R) (_ : IsRegularLocalRing R)\n      (_ : IsAdicComplete (IsLocalRing.maximalIdeal R) R)\n      (_ : CommRing S) (_ : IsRegularLocalRing S)\n      (_ : IsAdicComplete (IsLocalRing.maximalIdeal S) S)\n      (g : R →+* S) (qA : R →+* A) (qB : S →+* B),\n      Function.Surjective qA ∧ Function.Surjective qB ∧\n      IsLocalHom g ∧ IsLocalHom qA ∧ IsLocalHom qB ∧\n      f.comp qA = qB.comp g ∧\n      (∃ (xs : List R) (ys : List S) (zs : List S),\n        Ideal.ofList xs = IsLocalRing.maximalIdeal R ∧\n        xs.length = (IsLocalRing.maximalIdeal R).spanFinrank ∧\n        Ideal.ofList ys = IsLocalRing.maximalIdeal S ∧\n        ys.length = (IsLocalRing.maximalIdeal S).spanFinrank ∧\n        ys = xs.map g ++ zs ∧\n        (ringChar (IsLocalRing.ResidueField A) = 0 →\n          ∃ (nR nS : ℕ) (kR kS : Type (max u v)) (_ : Field kR) (_ : Field kS),\n            Nonempty (R ≃+* MvPowerSeries (Fin nR) kR) ∧\n            Nonempty (S ≃+* MvPowerSeries (Fin nS) kS)) ∧\n        (∀ p : ℕ, 0 < p → ringChar (IsLocalRing.ResidueField A) = p →\n          ∃ (nR nS : ℕ) (ΛR ΛS : Type (max u v))\n            (_ : CommRing ΛR) (_ : IsDomain ΛR) (_ : IsCohenRing ΛR)\n            (_ : CommRing ΛS) (_ : IsDomain ΛS) (_ : IsCohenRing ΛS),\n            Nonempty (R ≃+* MvPowerSeries (Fin nR) ΛR) ∧\n            Nonempty (S ≃+* MvPowerSeries (Fin nS) ΛS) ∧\n            IsLocalRing.maximalIdeal ΛR = Ideal.span {(p : ΛR)} ∧\n            IsLocalRing.maximalIdeal ΛS = Ideal.span {(p : ΛS)} ∧\n            ∃ xs', xs = (p : R) :: xs')) ∧\n      letI : Algebra R S := g.toAlgebra\n      Module.Flat R S ∧\n        IsRegularLocalRing (S ⧸ Ideal.map g (IsLocalRing.maximalIdeal R))",
@@ -30326,7 +30326,7 @@
     {
      "name": "isGRing_basic_examples",
      "kind": "theorem",
-     "line": 756,
+     "line": 758,
      "private": false,
      "doc": "Fields, Noetherian complete local rings, the integers, and Dedekind domains\nwhose fraction fields have characteristic zero are G-rings. Moreover, a finite-type algebra over\nany G-ring is a G-ring.",
      "statement": "public theorem isGRing_basic_examples :\n    (∀ (K : Type u) [Field K], IsGRing K) ∧\n      (∀ (R : Type u) [CommRing R] [IsNoetherianRing R] [IsLocalRing R]\n        [IsPrecomplete (IsLocalRing.maximalIdeal R) R], IsGRing R) ∧\n      IsGRing ℤ ∧\n      (∀ (R : Type u) [CommRing R] [IsDedekindDomain R] [CharZero (FractionRing R)],\n        IsGRing R) ∧\n      (∀ (R : Type u) (S : Type v) [CommRing R] [CommRing S] [Algebra R S]\n        [Algebra.FiniteType R S], IsGRing R → IsGRing S)",
@@ -32877,7 +32877,7 @@
     {
      "name": "AlgebraicGeometry.Space.exists_morphism_after_baseChange",
      "kind": "theorem",
-     "line": 3566,
+     "line": 3548,
      "private": false,
      "doc": "A morphism between base changes of finite-presentation algebraic spaces\nis defined at a sufficiently late stage.",
      "statement": "public theorem exists_morphism_after_baseChange\n    (i : I) (Yᵢ Zᵢ : Over (D.obj i))\n    (hY : AlgebraicGeometry.IsAlgebraicSpace B S hS Yᵢ.left)\n    (hZ' : AlgebraicGeometry.IsAlgebraicSpace B S hS Zᵢ.left)\n    (hYfp : AlgebraicGeometry.Space.IsFinitePresentation B S hS Yᵢ.hom)\n    (hZfp : AlgebraicGeometry.Space.IsFinitePresentation B S hS Zᵢ.hom)\n    (f : (Over.pullback (limit.π D i)).obj Yᵢ ⟶\n      (Over.pullback (limit.π D i)).obj Zᵢ) :\n    ∃ (j : I) (e : j ⟶ i)\n      (g : (Over.pullback (D.map e)).obj Yᵢ ⟶\n        (Over.pullback (D.map e)).obj Zᵢ)\n      (α : (Over.pullback (limit.π D j)).obj\n          ((Over.pullback (D.map e)).obj Yᵢ) ≅\n        (Over.pullback (limit.π D i)).obj Yᵢ)\n      (β : (Over.pullback (limit.π D j)).obj\n          ((Over.pullback (D.map e)).obj Zᵢ) ≅\n        (Over.pullback (limit.π D i)).obj Zᵢ),\n      (α.hom.left ≫ pullback.fst Yᵢ.hom (limit.π D i) =\n        pullback.fst ((Over.pullback (D.map e)).obj Yᵢ).hom (limit.π D j) ≫\n          pullback.fst Yᵢ.hom (D.map e)) ∧\n      (β.hom.left ≫ pullback.fst Zᵢ.hom (limit.π D i) =\n        pullback.fst ((Over.pullback (D.map e)).obj Zᵢ).hom (limit.π D j) ≫\n          pullback.fst Zᵢ.hom (D.map e)) ∧\n      α.hom ≫ f = (Over.pullback (limit.π D j)).map g ≫ β.hom",
@@ -32891,7 +32891,7 @@
     {
      "name": "AlgebraicGeometry.Space.eventually_eq_of_baseChange_eq",
      "kind": "theorem",
-     "line": 3742,
+     "line": 3724,
      "private": false,
      "doc": "Two finite-stage morphisms that agree over the limit agree at a sufficiently\nlate stage.",
      "statement": "public theorem eventually_eq_of_baseChange_eq\n    (i : I) (Yᵢ Zᵢ : Over (D.obj i))\n    (hY : AlgebraicGeometry.IsAlgebraicSpace B S hS Yᵢ.left)\n    (hZ' : AlgebraicGeometry.IsAlgebraicSpace B S hS Zᵢ.left)\n    (hYfp : AlgebraicGeometry.Space.IsFinitePresentation B S hS Yᵢ.hom)\n    (hZfp : AlgebraicGeometry.Space.IsFinitePresentation B S hS Zᵢ.hom)\n    (f g : Yᵢ ⟶ Zᵢ)\n    (hfg : (Over.pullback (limit.π D i)).map f =\n      (Over.pullback (limit.π D i)).map g) :\n    ∃ (j : I) (e : j ⟶ i),\n      (Over.pullback (D.map e)).map f =\n        (Over.pullback (D.map e)).map g",
@@ -32905,7 +32905,7 @@
     {
      "name": "AlgebraicGeometry.Space.exists_model_of_finitePresentation",
      "kind": "theorem",
-     "line": 4614,
+     "line": 4596,
      "private": false,
      "doc": "Every algebraic space of finite presentation over the limit descends to a\nfinite stage.",
      "statement": "public theorem exists_model_of_finitePresentation\n    (Y : Over (limit D))\n    (hY : AlgebraicGeometry.IsAlgebraicSpace B S hS Y.left)\n    (hFp : AlgebraicGeometry.Space.IsFinitePresentation B S hS Y.hom) :\n    ∃ (i : I) (Yᵢ : Over (D.obj i)),\n      AlgebraicGeometry.IsAlgebraicSpace B S hS Yᵢ.left ∧\n        AlgebraicGeometry.Space.IsFinitePresentation B S hS Yᵢ.hom ∧\n        Nonempty (Y ≅ (Over.pullback (limit.π D i)).obj Yᵢ)",
@@ -35825,7 +35825,7 @@
     {
      "name": "NaiveCotangent.towerChainMap_homotopic_zero",
      "kind": "theorem",
-     "line": 216,
+     "line": 214,
      "private": false,
      "doc": "**Stacks 07VC.** The composition `NL_{B/A} ⟶ NL_{C/A} ⟶ NL_{C/B}` of the two\nfunctoriality maps of the naive cotangent complex is homotopic to the zero chain map.",
      "statement": "public theorem towerChainMap_homotopic_zero :\n    Homotopic (towerChainMap A B C)\n      (ChainMap.zero (nlRestrict B (Generators.self A B))\n        (nlRestrict B (Generators.self B C)))",
@@ -35839,7 +35839,7 @@
     {
      "name": "NaiveCotangent.towerNullHomotopy_spec",
      "kind": "theorem",
-     "line": 227,
+     "line": 225,
      "private": false,
      "doc": "The two homotopy relations satisfied by `towerNullHomotopy`: it is a null homotopy of the\ncomposition `NL_{B/A} ⟶ NL_{C/A} ⟶ NL_{C/B}`.",
      "statement": "public theorem towerNullHomotopy_spec :\n    (towerChainMap A B C).f₁ = towerNullHomotopy A B C ∘ₗ\n        (nlRestrict B (Generators.self A B)).d ∧\n      (towerChainMap A B C).f₀ =\n        (nlRestrict B (Generators.self B C)).d ∘ₗ towerNullHomotopy A B C",
@@ -35853,7 +35853,7 @@
     {
      "name": "NaiveCotangent.towerNullHomotopy_cotangentSpaceBasis",
      "kind": "theorem",
-     "line": 259,
+     "line": 257,
      "private": false,
      "doc": "**Stacks 07VC.** The homotopy sends the basis element `d[b]` of\n`Ω_{A[B]/A} ⊗_{A[B]} B` to the class of `[φ(b)] - b` in `J/J²`.",
      "statement": "public theorem towerNullHomotopy_cotangentSpaceBasis (b : B) :\n    towerNullHomotopy A B C ((Generators.self A B).cotangentSpaceBasis b) =\n      Extension.Cotangent.mk\n        ⟨X (algebraMap B C b) - MvPolynomial.C b, X_sub_C_mem_ker B C b⟩",
@@ -35933,7 +35933,7 @@
     {
      "name": "smoothAt_iff_formallySmoothNAdic_localization",
      "kind": "theorem",
-     "line": 670,
+     "line": 667,
      "private": false,
      "doc": "Let `A → B` be a finite type map with `A` Noetherian, and let the prime\n`q ⊆ B` lie over the prime `p ⊆ A`. Then the map is smooth at `q` if and\nonly if the canonical local map `A_p → B_q` is formally smooth for the\nmaximal-ideal-adic topology on `B_q`.",
      "statement": "public theorem smoothAt_iff_formallySmoothNAdic_localization.{u, v}\n    {A : Type u} {B : Type v} [CommRing A] [CommRing B] [Algebra A B]\n    [IsNoetherianRing A] [Algebra.FiniteType A B]\n    (p : Ideal A) (q : Ideal B) [p.IsPrime] [q.IsPrime] [q.LiesOver p] :\n    Algebra.SmoothAt A B q ↔\n      RingHom.FormallySmoothNAdic.{max u v, u, v}\n        (@algebraMap (Localization.AtPrime p) (Localization.AtPrime q) _ _\n          (Localization.AtPrime.algebraOfLiesOver p q))\n        (maximalIdeal (Localization.AtPrime q))",
@@ -39165,7 +39165,7 @@
     {
      "name": "Deformation.Artin.KeyExample.objEquivTuple",
      "kind": "def",
-     "line": 197,
+     "line": 198,
      "private": false,
      "doc": "An object `x` of `𝒳 = (Sch/Spec R)_{fppf}` over `Spec A`, that is a\n`Λ`-algebra map `R → A` with `R = Λ[x_1, …, x_n]/J`, is the same datum as a tuple\n`(a_1, …, a_n)` of elements of `A` with `f(a_1, …, a_n) = 0` in `A` for every `f ∈ J`.",
      "statement": "noncomputable def objEquivTuple :\n    ((MvPolynomial (Fin n) Λ ⧸ J) →ₐ[Λ] A) ≃\n      {a : Fin n → A // ∀ f ∈ J, MvPolynomial.aeval a f = 0}",
@@ -39179,7 +39179,7 @@
     {
      "name": "Deformation.Artin.KeyExample.exists_isHomotopyEquiv_nl_canonical",
      "kind": "theorem",
-     "line": 228,
+     "line": 229,
      "private": false,
      "doc": "The naive cotangent complex `NL_{R/Λ}` is canonically homotopy equivalent to the two-term\ncomplex `J/J² → ⊕_{i = 1, …, n} R dx_i` attached to the presentation `Λ[x_1, …, x_n] → R`:\nthere is a morphism of presentations onto the canonical presentation, and the induced chain map\nis a homotopy equivalence. This is Stacks 00S1(4) read at the presentation of the key example;\n`presentation_ker` identifies the conormal module of `presentation J` with `J/J²`.",
      "statement": "theorem exists_isHomotopyEquiv_nl_canonical :\n    ∃ φ : P.Hom (NaiveCotangent.canonicalGenerators Λ R),\n      NaiveCotangent.IsHomotopyEquiv\n        (NaiveCotangent.nlMap P (NaiveCotangent.canonicalGenerators Λ R) φ)",
@@ -39202,7 +39202,7 @@
     {
      "name": "Deformation.Artin.KeyExample.exists_basis_nl_cotangentSpace",
      "kind": "theorem",
-     "line": 241,
+     "line": 242,
      "private": false,
      "doc": "The degree-`0` term of the two-term complex of the key example is the free `R`-module\n`⊕_{i = 1, …, n} R dx_i` on the classes `dx_i` of the variables.",
      "statement": "theorem exists_basis_nl_cotangentSpace :\n    ∃ b : Module.Basis (Fin n) R (NaiveCotangent.NL P).X₀,\n      ∀ i, b i = 1 ⊗ₜ[P.toExtension.Ring]\n        (KaehlerDifferential.D Λ P.toExtension.Ring) (MvPolynomial.X i)",
@@ -39216,7 +39216,7 @@
     {
      "name": "Deformation.Artin.KeyExample.Situation.Lift.obsHom",
      "kind": "def",
-     "line": 410,
+     "line": 411,
      "private": false,
      "doc": "**The obstruction map**: the `R`-linear map `J/J² → I` sending the class\nof `f ∈ J` to `f(a'_1, …, a'_n)`, where `a'_i` are the chosen lifts. It is the map induced\non conormal modules by the morphism of extensions `Lift.hom`; its target is `I/I²`, which is\n`I` because `I² = 0` (see `Situation.cotangentEquivKernel`).",
      "statement": "noncomputable def Lift.obsHom (l : t.Lift) :\n    P.toExtension.Cotangent →ₗ[R] t.ext.Cotangent",
@@ -39230,7 +39230,7 @@
     {
      "name": "Deformation.Artin.KeyExample.Situation.Lift.obsHom_mk",
      "kind": "theorem",
-     "line": 417,
+     "line": 418,
      "private": false,
      "doc": "**The obstruction map sends the class of `f ∈ J` to `f(a'_1, …, a'_n) ∈ I`**, through the\nidentification `I/I² = I` of `Situation.cotangentEquivKernel`.",
      "statement": "theorem Lift.obsHom_mk (l : t.Lift) (f : P.ker) :\n    l.obsHom (Algebra.Extension.Cotangent.mk f) =\n      t.cotangentEquivKernel\n        ⟨MvPolynomial.aeval l.val (f : MvPolynomial (Fin n) Λ), l.aeval_mem_kernel f⟩",
@@ -39244,7 +39244,7 @@
     {
      "name": "Deformation.Artin.KeyExample.obstructionModule",
      "kind": "abbrev",
-     "line": 474,
+     "line": 475,
      "private": false,
      "doc": "**The obstruction module**,\n`𝒪_x(M) = Hom_R(J/J², M)/Hom_R(R^{⊕n}, M)`: the `R`-linear maps out of the conormal module\n`J/J²` of the presentation, modulo those that factor through the differential\n`J/J² → ⊕_i R dx_i` of the naive cotangent complex. The quotient is taken by the range of\nprecomposition with that differential; since `⊕_i R dx_i` is free on the `dx_i`, the\nsubmodule divided out is the image of `Hom_R(R^{⊕n}, M)`.",
      "statement": "abbrev obstructionModule (P : Algebra.Generators Λ R (Fin n)) (M : Type v) [AddCommGroup M]\n    [Module R M]",
@@ -39258,7 +39258,7 @@
     {
      "name": "Deformation.Artin.KeyExample.obstructionModuleAddEquivExtOne",
      "kind": "def",
-     "line": 491,
+     "line": 492,
      "private": false,
      "doc": "The obstruction module `Hom_R(J/J², M)/Hom_R(R^{⊕n}, M)` is\n`Ext¹_R(NL_{R/Λ}, M)`: the comparison of Stacks 0GPU,\n`NaiveCotangent.extOne_naiveCotangentComplex_addEquiv_cokernel`, read at the presentation of\nthe key example.",
      "statement": "noncomputable def obstructionModuleAddEquivExtOne\n    (P : Algebra.Generators Λ R (Fin n)) (M : Type v) [AddCommGroup M] [Module R M]",
@@ -39272,7 +39272,7 @@
     {
      "name": "Deformation.Artin.KeyExample.Situation.obsClass",
      "kind": "def",
-     "line": 502,
+     "line": 503,
      "private": false,
      "doc": "**The obstruction element `o_x(A')`**: the class in the obstruction module\nof the map `J/J² → I`, `f ↦ f(a'_1, …, a'_n)`.",
      "statement": "noncomputable def obsClass (l : t.Lift) : obstructionModule P t.ext.Cotangent",
@@ -39286,7 +39286,7 @@
     {
      "name": "Deformation.Artin.KeyExample.Situation.obsClass_eq",
      "kind": "theorem",
-     "line": 510,
+     "line": 511,
      "private": false,
      "doc": "**`o_x(A')` does not depend on the choice of the lifts `a'_i`.** Two\nfamilies of lifts induce morphisms of extensions whose maps on conormal modules differ by\nprecomposition with the differential of the naive cotangent complex, so their classes in\n`Hom_R(J/J², I)/Hom_R(R^{⊕n}, I)` agree.",
      "statement": "theorem obsClass_eq (l l' : t.Lift) : obsClass l = obsClass l'",
@@ -39300,7 +39300,7 @@
     {
      "name": "Deformation.Artin.KeyExample.Situation.obsClass_eq_zero_iff",
      "kind": "theorem",
-     "line": 607,
+     "line": 609,
      "private": false,
      "doc": "**`o_x(A') = 0` if and only if `x` lifts.** This is condition (iii) of\nStacks 07YG for the key example.",
      "statement": "theorem obsClass_eq_zero_iff (l : t.Lift) : obsClass l = 0 ↔ HasLift t",
@@ -39314,7 +39314,7 @@
     {
      "name": "Deformation.Artin.KeyExample.Situation.coe_cotangentEquivKernel_symm_obsHom_pushforward",
      "kind": "theorem",
-     "line": 631,
+     "line": 633,
      "private": false,
      "doc": "**Functoriality of the obstruction element.** For a morphism of deformation\nsituations `(x, A' → A) → (y, B' → B)` the obstruction map of `x` is carried to the\nobstruction map of `y` by the map `I → I₂` induced on kernels by `A' → B'`, so `o_x(A')`\nmaps to `o_y(B')`.",
      "statement": "theorem coe_cotangentEquivKernel_symm_obsHom_pushforward {t₂ : Situation P}\n    (ι : t.thick →ₐ[Λ] t₂.thick) (κ : t.base →ₐ[Λ] t₂.base)\n    (hcomm : t₂.proj.comp ι = κ.comp t.proj) (hobj : κ.comp t.obj = t₂.obj) (l : t.Lift)\n    (f : P.ker) :\n    ((t₂.cotangentEquivKernel.symm\n          ((l.pushforward ι κ hcomm hobj).obsHom\n            (Algebra.Extension.Cotangent.mk f))).val : t₂.thick) =\n      ι (((t.cotangentEquivKernel.symm\n        (l.obsHom (Algebra.Extension.Cotangent.mk f))).val : t.thick))",
@@ -39794,7 +39794,7 @@
     {
      "name": "Deformation.Artin.exists_algHom_section_of_surjective_derivedTensorFibre_neg_one",
      "kind": "theorem",
-     "line": 404,
+     "line": 406,
      "private": false,
      "doc": "**Stacks 07YM, the obstruction step of `(2) ⇒ (1)`.** Let `A' → A` be a square-zero\nsurjection of `Λ`-algebras whose kernel `I` is one-dimensional over an `A`-algebra field `k`,\nand let `ξ : E ⟶ NL_{A/Λ}` be a morphism of `D⁻(A)` with `H^{-1}(ξ ⊗ᴸ_A k)` surjective. If\n`ξ` composed with `NL_{A/Λ} ⟶ NL_{A/A'}` vanishes, then `A' → A` admits a `Λ`-algebra\nsection.\n\nCondition (2) in degree `-1` kills the extension class `NL_{A/Λ} ⟶ I[1]` of the thickening\n(`Deformation.Artin.cotangentExtensionClass_eq_zero_of_surjective_derivedTensorFibre_neg_one`).\nComputed through the canonical presentation of `A` over `Λ`\n(`Deformation.Artin.derivedNaiveCotangentComplexIso_hom_comp_cotangentExtensionClass`), that\nclass is the map `J/J² → I`, `f ↦ f(a'_1, …)`, read in the derived category, and its\nvanishing makes that map factor through the differential `J/J² → ⊕_i A dx_i`\n(`Deformation.Artin.exists_comp_eq_of_Q_map_twoTermProjection_comp_eq_zero`). Correcting the\nchosen lifts of the generators by the factorization produces lifts at which every element of\n`J` vanishes, hence the section\n(`Deformation.Artin.exists_algHom_section_of_cotangentComplex_comp_eq`).",
      "statement": "public theorem exists_algHom_section_of_surjective_derivedTensorFibre_neg_one\n    (hq : Function.Surjective (algebraMap A' A))\n    (hsq : RingHom.ker (algebraMap A' A) ^ 2 = ⊥)\n    (eI : letI := Stacks.Smooth.kerModule hq hsq\n      RingHom.ker (algebraMap A' A) ≃ₗ[A] k)\n    (T : DerivedTensorProduct A) (E : DerivedCategory (ModuleCat.{u} A))\n    (hE : (DerivedCategory.TStructure.t (C := ModuleCat.{u} A)).minus E)\n    (ξ : E ⟶ derivedNaiveCotangentComplex Λ A)\n    (hsurj : Function.Surjective\n      ((DerivedCategory.homologyFunctor (ModuleCat.{u} A) (-1)).map\n        ((T.tensor.flip.obj\n          ((DerivedCategory.singleFunctor (ModuleCat.{u} A) 0).obj\n            (ModuleCat.of A k))).map ξ)))\n    (hkill : ξ ≫ naiveCotangentBaseMap Λ A' A = 0) :\n    ∃ σ : A →ₐ[Λ] A', (algebraMap A' A).comp (σ : A →+* A') = RingHom.id A",

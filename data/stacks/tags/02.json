@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "0200",
@@ -230,7 +230,7 @@
     {
      "name": "AlgebraicGeometry.isSeparated_tfae_of_locallyOfFiniteType",
      "kind": "theorem",
-     "line": 626,
+     "line": 618,
      "private": false,
      "doc": "**Stacks Project, Tag 0207.** For a morphism locally of finite type over a locally\nNoetherian scheme, separatedness is equivalent to uniqueness in the valuative criterion; it\nsuffices to use discrete valuation rings, and even the discrete valuation subrings of the\nfunction fields of the irreducible components of the source.",
      "statement": "theorem isSeparated_tfae_of_locallyOfFiniteType {X S : Scheme.{u}} (f : X ⟶ S)\n    [IsLocallyNoetherian S] [LocallyOfFiniteType f] :\n    List.TFAE\n      [ IsSeparated f,\n        ValuativeCriterion.Uniqueness f,\n        ∀ (D : ValuativeCommSq f),\n          IsDiscreteValuationRing D.R → Subsingleton D.commSq.LiftStruct,\n        ∀ (η : X), η ∈ genericPoints X →\n          ∀ (A : Subring (X.residueField η)),\n            IsDiscreteValuationRing A →\n              IsFractionRing A (X.residueField η) →\n                ∀ (i₂ : Spec (.of A) ⟶ S)\n                  (sq : CommSq (X.fromSpecResidueField η)\n                    (Spec.map (CommRingCat.ofHom A.subtype)) f i₂),\n                  Subsingleton sq.LiftStruct ]",
@@ -338,10 +338,10 @@
     {
      "name": "AlgebraicGeometry.IsVariety",
      "kind": "class",
-     "line": 50,
+     "line": 55,
      "private": false,
-     "doc": "A scheme over a field is a variety when it is integral and its structure morphism is\nseparated and of finite type.",
-     "statement": "class IsVariety (k : Type u) [Field k] {X : Scheme.{u}} (f : X ⟶ Spec (.of k)) : Prop\n    extends IsIntegral X, IsSeparated f, LocallyOfFiniteType f, QuasiCompact f",
+     "doc": "A scheme over a field is a variety when it is integral and its structure morphism is\nseparated and of finite type.\n\nIntegrality is a field, not a parent, as for Mathlib's `IsAlgClosure`. As a parent it would\nbe an instance `IsVariety k f → IsIntegral X` whose field `k` and morphism `f` the goal\n`IsIntegral X` does not determine, so a failing `IsIntegral X` search would try every field.\nProofs that need integrality take it from the hypothesis, `have := hX.toIsIntegral`.",
+     "statement": "class IsVariety (k : Type u) [Field k] {X : Scheme.{u}} (f : X ⟶ Spec (.of k)) : Prop\n    extends IsSeparated f, LocallyOfFiniteType f, QuasiCompact f",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -420,7 +420,7 @@
     {
      "name": "AlgebraicGeometry.gaussianRationals_isVariety",
      "kind": "theorem",
-     "line": 296,
+     "line": 298,
      "private": false,
      "doc": "`Spec ℚ(i)` is a variety over `ℚ`.",
      "statement": "public theorem gaussianRationals_isVariety :\n    IsVariety ℚ gaussianRationalsToRat",
@@ -434,7 +434,7 @@
     {
      "name": "AlgebraicGeometry.gaussianRationals_product_reducible",
      "kind": "theorem",
-     "line": 308,
+     "line": 310,
      "private": false,
      "doc": "The product `Spec ℚ(i) ×_{Spec ℚ} Spec ℚ(i)` is reducible.",
      "statement": "public theorem gaussianRationals_product_reducible :\n    ¬ IrreducibleSpace\n      (pullback gaussianRationalsToRat gaussianRationalsToRat : Scheme)",
@@ -448,7 +448,7 @@
     {
      "name": "AlgebraicGeometry.gaussianRationals_product_not_isVariety",
      "kind": "theorem",
-     "line": 341,
+     "line": 343,
      "private": false,
      "doc": "The product of these two varieties is not a variety.",
      "statement": "public theorem gaussianRationals_product_not_isVariety :\n    ¬ IsVariety ℚ\n      (pullback.fst gaussianRationalsToRat gaussianRationalsToRat ≫\n        gaussianRationalsToRat)",
@@ -462,7 +462,7 @@
     {
      "name": "AlgebraicGeometry.gaussianRationals_product_iso_coprod",
      "kind": "theorem",
-     "line": 349,
+     "line": 351,
      "private": false,
      "doc": "The product is isomorphic to two disjoint copies of `Spec ℚ(i)`.",
      "statement": "public theorem gaussianRationals_product_iso_coprod :\n    Nonempty ((pullback gaussianRationalsToRat gaussianRationalsToRat) ≅\n      (Spec (.of GaussianRationals) ⨿ Spec (.of GaussianRationals)))",
@@ -6322,7 +6322,7 @@
     {
      "name": "Stacks.Descent.isEffective_zariski",
      "kind": "theorem",
-     "line": 1215,
+     "line": 1208,
      "private": false,
      "doc": "**The effectivity half of Stacks 023E.**  Every quasi-coherent descent datum for a family\nof open immersions whose images cover the target is effective.  This is\n`Stacks.Descent.isEffective_of_essSurj_zariski` with its standing essential-surjectivity\nhypothesis discharged by `Stacks.Descent.essSurj_toDescentData_zariski`; the full faithfulness\nhalf is `Stacks.Descent.nonempty_fullyFaithful_canonicalDescentFunctor_zariski`.",
      "statement": "theorem isEffective_zariski {S : Scheme.{u}} {I : Type v} {Y : I → Scheme.{u}}\n    (f : ∀ i, Y i ⟶ S) [∀ i, IsOpenImmersion (f i)] (hf : ⨆ i, (f i).opensRange = ⊤)\n    (D : QuasicoherentDescentData f) : D.IsEffective",
@@ -6551,7 +6551,7 @@
     {
      "name": "AlgebraicTopology.amitsurExtendedCochainComplex_acyclic_of_faithfullyFlat",
      "kind": "theorem",
-     "line": 1252,
+     "line": 1265,
      "private": false,
      "doc": "**Stacks Lemma 023M**, and **Stacks Lemma 03OA**.  The extended Amitsur cochain complex of a\nfaithfully flat algebra is exact for every module of coefficients.  Exactness of the extended\ncomplex `M → A ⊗[R] M → A ⊗[R] A ⊗[R] M → ⋯` says both that the unaugmented complex is exact in\npositive degrees and that its degree-zero cohomology is `M`, which is the form 03OA states.",
      "statement": "theorem amitsurExtendedCochainComplex_acyclic_of_faithfullyFlat\n    (R : Type u) (A : Type v) (M : Type w) [CommRing R] [CommRing A] [Algebra R A]\n    [AddCommGroup M] [Module R M] [Module.FaithfullyFlat R A] :\n    (amitsurExtendedCochainComplex R A M).Acyclic",
@@ -9139,7 +9139,7 @@
     {
      "name": "Stacks.Etale.bijective_pullbackHom_of_etale",
      "kind": "theorem",
-     "line": 345,
+     "line": 341,
      "private": false,
      "doc": "Base change along a closed immersion with the same underlying space induces a bijection on\nmorphisms into an étale scheme.",
      "statement": "theorem bijective_pullbackHom_of_etale\n    {S S₀ : Scheme.{u}} (i : S₀ ⟶ S) [IsClosedImmersion i]\n    (hi : Function.Surjective i.base) (X Y : Over S) [Etale X.hom] :\n    Function.Bijective (fun f : Y ⟶ X => (Over.pullback i).map f)",
@@ -14846,7 +14846,7 @@
     {
      "name": "height_add_trdeg_residue_le",
      "kind": "theorem",
-     "line": 790,
+     "line": 789,
      "private": false,
      "doc": "**Stacks 02IJ**.\nFor `R` Noetherian, `S` a finite-type domain extension of the domain `R`, and `q` a prime of `S`\nlying over `p`, `q.height + trdeg_{κ(p)} κ(q) ≤ p.height + trdeg_R S`.",
      "statement": "theorem height_add_trdeg_residue_le\n    [IsNoetherianRing R] [Algebra.FiniteType R S] [IsDomain R] [IsDomain S]\n    (hinj : Function.Injective (algebraMap R S))\n    (p : Ideal R) (q : Ideal S) [p.IsPrime] [q.IsPrime] [q.LiesOver p] :\n    letI := Ideal.ResidueField.algebraOfLiesOver p q\n    q.height + (Cardinal.toNat (Algebra.trdeg p.ResidueField q.ResidueField) : ℕ∞)\n      ≤ p.height + (Cardinal.toNat (Algebra.trdeg R S) : ℕ∞)",
@@ -14881,7 +14881,7 @@
     {
      "name": "height_add_trdeg_residue_eq",
      "kind": "theorem",
-     "line": 810,
+     "line": 809,
      "private": false,
      "doc": "**Stacks 02IJ**.\nIf in addition `R` is universally catenary, the dimension formula is an equality:\n`q.height + trdeg_{κ(p)} κ(q) = p.height + trdeg_R S`.",
      "statement": "theorem height_add_trdeg_residue_eq\n    [IsNoetherianRing R] [Algebra.FiniteType R S] [IsDomain R] [IsDomain S]\n    (hinj : Function.Injective (algebraMap R S)) (hcat : IsUniversallyCatenary R)\n    (p : Ideal R) (q : Ideal S) [p.IsPrime] [q.IsPrime] [q.LiesOver p] :\n    letI := Ideal.ResidueField.algebraOfLiesOver p q\n    q.height + (Cardinal.toNat (Algebra.trdeg p.ResidueField q.ResidueField) : ℕ∞)\n      = p.height + (Cardinal.toNat (Algebra.trdeg R S) : ℕ∞)",
@@ -23615,7 +23615,7 @@
     {
      "name": "Module.FiniteLength.span_symbol_eq_top",
      "kind": "theorem",
-     "line": 150,
+     "line": 145,
      "private": false,
      "doc": "**Stacks Project, Tags 02P7 and 02P9.** The symbol of every admissible sequence that\nspans a finite-length module generates its determinant over the residue field.",
      "statement": "public theorem span_symbol_eq_top (_hM : IsFiniteLength R M)\n    (e : AdmissibleSequence R M) (he : Submodule.span R (Set.range e.val) = ⊤) :\n    (IsLocalRing.ResidueField R) ∙ symbol e = ⊤",
@@ -23629,7 +23629,7 @@
     {
      "name": "Module.FiniteLength.finrank_determinant_le_one",
      "kind": "theorem",
-     "line": 160,
+     "line": 155,
      "private": false,
      "doc": "**Stacks Project, Tag 02P7.** The determinant of a finite-length module over a local\nring has dimension at most one over the residue field.",
      "statement": "public theorem finrank_determinant_le_one\n    (R : Type u) (M : Type v) [CommRing R] [IsLocalRing R]\n    [AddCommGroup M] [Module R M] (hM : IsFiniteLength R M) :\n    Module.finrank (IsLocalRing.ResidueField R) (determinant R M) ≤ 1",
@@ -23711,7 +23711,7 @@
     {
      "name": "Module.FiniteLength.span_symbol_eq_top",
      "kind": "theorem",
-     "line": 150,
+     "line": 145,
      "private": false,
      "doc": "**Stacks Project, Tags 02P7 and 02P9.** The symbol of every admissible sequence that\nspans a finite-length module generates its determinant over the residue field.",
      "statement": "public theorem span_symbol_eq_top (_hM : IsFiniteLength R M)\n    (e : AdmissibleSequence R M) (he : Submodule.span R (Set.range e.val) = ⊤) :\n    (IsLocalRing.ResidueField R) ∙ symbol e = ⊤",
@@ -26616,7 +26616,7 @@
     {
      "name": "Stacks.Chow.principalDivisorDegree_eq_zero",
      "kind": "theorem",
-     "line": 163,
+     "line": 167,
      "private": false,
      "doc": "**Stacks Project, Tag 02RU.** Let `X` be an integral scheme of dimension one, proper over a\nfield `k`. Then the degree of the principal divisor of a nonzero rational function `f` on `X`\nvanishes:\n\n  `∑_{x ∈ X} ord_x(f) · [κ(x) : k] = 0`.\n\nThe normalization `ν : X^ν ⟶ X` is a proper dominant birational morphism from a normal curve, so\nthe normal case applies to the image `F` of `f` in `R(X^ν)`, and the norm formula of Stacks 02RT\nidentifies `deg div_{X^ν}(F)` with `deg div_X(Nm(F)) = deg div_X(f)`.",
      "statement": "theorem principalDivisorDegree_eq_zero (k : Type u) [Field k] (X : Scheme.{u})\n    [X.Over (AlgebraicGeometry.Spec (.of k))]\n    [IsCurve k (X ↘ AlgebraicGeometry.Spec (.of k))]\n    [IsProper (X ↘ AlgebraicGeometry.Spec (.of k))] [IsLocallyNoetherian X]\n    (f : X.functionField) (hf : f ≠ 0) :\n    principalDivisorDegree (X ↘ AlgebraicGeometry.Spec (.of k)) f = 0",
@@ -26630,7 +26630,7 @@
     {
      "name": "Stacks.Chow.properPushforward_principalDivisorCycle_eq_zero_of_isCurve",
      "kind": "theorem",
-     "line": 219,
+     "line": 223,
      "private": false,
      "doc": "**Stacks Project, Tag 02RU**, in its cycle form: the proper pushforward to `Spec k` of the\nprincipal divisor of a nonzero rational function on a proper integral curve vanishes.",
      "statement": "theorem properPushforward_principalDivisorCycle_eq_zero_of_isCurve (k : Type u) [Field k]\n    (X : Scheme.{u}) [X.Over (AlgebraicGeometry.Spec (.of k))]\n    [IsCurve k (X ↘ AlgebraicGeometry.Spec (.of k))]\n    [IsProper (X ↘ AlgebraicGeometry.Spec (.of k))] [IsLocallyNoetherian X]\n    (c : X ⟶ (fieldChowSituation k).S) [IsProper c]\n    (hc : c = X ↘ AlgebraicGeometry.Spec (.of k))\n    (hdim : schemeDeltaDimension (fieldChowSituation k) c = ((1 : ℤ) : EInt))\n    (f : X.functionField) (hf : f ≠ 0) :\n    properPushforward (fieldChowSituation k) c (𝟙 (fieldChowSituation k).S) c\n        (Category.comp_id c) 0\n      (principalDivisorCycle (fieldChowSituation k) c hdim f) = 0",
@@ -29807,7 +29807,7 @@
     {
      "name": "Stacks.Sheaf.canonicalComplementSequence_shortExact",
      "kind": "theorem",
-     "line": 239,
+     "line": 237,
      "private": false,
      "doc": "**Stacks Project, Tag 02UT.** The canonical sequence associated to an open subset and its\nclosed complement is short exact for every sheaf of abelian groups.",
      "statement": "theorem canonicalComplementSequence_shortExact\n    (F : TopCat.Sheaf AddCommGrpCat.{u} X) :\n    ((canonicalComplementSequence U).obj F).ShortExact",
@@ -29866,7 +29866,7 @@
     {
      "name": "Stacks.CohomologyVanishing.subsingleton_sheafH_constantSheaf_of_irreducibleSpace",
      "kind": "theorem",
-     "line": 480,
+     "line": 456,
      "private": false,
      "doc": "**Stacks 02UW.** Let `X` be an irreducible topological space and `A` an abelian group. Then\n`H^p(X, A) = 0` for every `p > 0`, where `A` also denotes the constant sheaf with value `A`.",
      "statement": "theorem subsingleton_sheafH_constantSheaf_of_irreducibleSpace (A : AddCommGrpCat.{v}) (p : ℕ)\n    (hp : 0 < p) :\n    Subsingleton\n      (Sheaf.H\n        ((constantSheaf (Opens.grothendieckTopology X) AddCommGrpCat.{v}).obj A) p)",
@@ -36866,14 +36866,14 @@
     {
      "name": "Stacks.Descent.isImmersion_isLocalAtTarget_fppf",
      "file": "StacksFrontier/AlgebraicGeometry/Descent/MorphismPropertyTopology/FppfLocalAtTarget.lean",
-     "line": 345,
+     "line": 338,
      "tier": "StacksFrontier",
      "comment": "",
      "ega": [],
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Descent/MorphismPropertyTopology/FppfLocalAtTarget.lean",
-      "line": 339
+      "line": 332
      }
     }
    ]

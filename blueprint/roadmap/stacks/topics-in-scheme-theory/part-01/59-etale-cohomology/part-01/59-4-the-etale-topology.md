@@ -8,7 +8,7 @@ proof: formalized
 
 # 59.4 The étale topology
 
-Section 59.4 of the Stacks Project, [Tag 03N4](https://stacks.math.columbia.edu/tag/03N4). 1 tag here is carried by 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 59.4 of the Stacks Project, [Tag 03N4](https://stacks.math.columbia.edu/tag/03N4). 1 tag here is carried by 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 03N5, a definition
 
@@ -16,7 +16,7 @@ Section 59.4 of the Stacks Project, [Tag 03N4](https://stacks.math.columbia.edu/
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Scheme.etalePrecoverage`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=AlgebraicGeometry.Scheme.etalePrecoverage#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch59.lean, line 139](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch59.lean#L139) (StacksFrontier). References: SGA 4 VII (1.2); SGA 4 XVII (0.10), “partial”.
+- [`AlgebraicGeometry.Scheme.etalePrecoverage`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=AlgebraicGeometry.Scheme.etalePrecoverage#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch59.lean, line 139](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/MathlibRegistrations/Ch59.lean#L139) (StacksFrontier). References: SGA 4 VII (1.2); SGA 4 XVII (0.10), “partial”.
 
 ## Depends on
 
@@ -25,4 +25,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 59.4, Tag 03N4](https://stacks.math.columbia.edu/tag/03N4)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

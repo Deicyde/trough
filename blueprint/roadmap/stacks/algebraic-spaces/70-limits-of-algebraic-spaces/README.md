@@ -1,6 +1,6 @@
 # 70 Limits of Algebraic Spaces
 
-Chapter 70 of the Stacks Project, *Limits of Algebraic Spaces*, [Tag 07SB](https://stacks.math.columbia.edu/tag/07SB): the 21 sections of its 23 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 128 tags are carried by 228 declarations of the repository (all in StacksFrontier) and 16 registered declarations.
+Chapter 70 of the Stacks Project, *Limits of Algebraic Spaces*, [Tag 07SB](https://stacks.math.columbia.edu/tag/07SB): the 21 sections of its 24 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 128 tags are carried by 228 declarations of the repository (all in StacksFrontier) and 16 registered declarations.
 
 ## [70.3 Morphisms of finite… to 70.16 Finite cover by a scheme](part-01/README.md)
 

@@ -8,13 +8,13 @@ proof: formalized
 
 # 18.38 Localization and points
 
-Section 18.38 of the Stacks Project, [Tag 070Z](https://stacks.math.columbia.edu/tag/070Z). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 18.38 of the Stacks Project, [Tag 070Z](https://stacks.math.columbia.edu/tag/070Z). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0710, a lemma
 
 [Tag 0710](https://stacks.math.columbia.edu/tag/0710) in the Stacks Project.
 
-**`Stacks.Sites.ExtensionByZero.stalkExtensionByZeroIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Gate18/StalkOfExtensionByZero.lean, line 611](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Modules/Gate18/StalkOfExtensionByZero.lean#L611).
+**`Stacks.Sites.ExtensionByZero.stalkExtensionByZeroIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Gate18/StalkOfExtensionByZero.lean, line 611](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/CategoryTheory/Sites/Modules/Gate18/StalkOfExtensionByZero.lean#L611).
 
 > The stalk of extension by zero from `C/U` is the direct sum of the stalks
 > at the points of `C/U` above the given point.
@@ -31,7 +31,7 @@ noncomputable def stalkExtensionByZeroIso
       ∐ fun x : p.fiber.obj U => (p.over x).presheafFiber.obj G.val.presheaf
 ```
 
-**`Stacks.Sites.ExtensionByZero.OfEssentiallySmall.stalkExtensionByZeroIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Gate18/StalkOfExtensionByZeroEssentiallySmall.lean, line 602](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Modules/Gate18/StalkOfExtensionByZeroEssentiallySmall.lean#L602).
+**`Stacks.Sites.ExtensionByZero.OfEssentiallySmall.stalkExtensionByZeroIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Gate18/StalkOfExtensionByZeroEssentiallySmall.lean, line 602](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/CategoryTheory/Sites/Modules/Gate18/StalkOfExtensionByZeroEssentiallySmall.lean#L602).
 
 > The stalk of extension by zero from `C/U` is the direct sum of the stalks
 > at the points of `C/U` above the given point, for a ringed site whose objects may live in a
@@ -57,4 +57,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 18.38, Tag 070Z](https://stacks.math.columbia.edu/tag/070Z)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

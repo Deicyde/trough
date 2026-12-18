@@ -8,13 +8,13 @@ proof: formalized
 
 # 53.21 Étale local structure of nodal families
 
-Section 53.21 of the Stacks Project, [Tag 0H8M](https://stacks.math.columbia.edu/tag/0H8M). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 53.21 of the Stacks Project, [Tag 0H8M](https://stacks.math.columbia.edu/tag/0H8M). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0CBY, a lemma
 
 [Tag 0CBY](https://stacks.math.columbia.edu/tag/0CBY) in the Stacks Project.
 
-**`Stacks.NodalEtaleLocalStructure.nonempty_standardNodalDiagram_of_isAtWorstNodal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalEtaleLocalStructureAssembly.lean, line 352](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Curves/NodalEtaleLocalStructureAssembly.lean#L352). The attribute's comment: “the whole statement. The diagram is the structure `Stacks.NodalEtaleLocalStructure.StandardNodalDiagram`, whose fields are the tag's four morphisms with the three etaleness assertions, the commutativity of the left and the middle square, the cartesianness of the right-hand square over the standard nodal family `Spec Z[u,v,a]/(uv-a) -> Spec Z[a]`, and the point of `U` over `x`. The singular point of the fibre is spelled as the failure of smoothness of the fibre `X_s` over `kappa(s)` at `x`; the equivalent spelling as a point of the relative singular subscheme `Sing(f)`, which is the one the source's own first step carries, is `nonempty_standardNodalDiagram_of_mem_relativeSingular`, and the two agree by `mem_relativeSingular_iff_not_smoothAt_fiber` ([Stacks, Tags 0C3I and 0C3K])”.
+**`Stacks.NodalEtaleLocalStructure.nonempty_standardNodalDiagram_of_isAtWorstNodal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalEtaleLocalStructureAssembly.lean, line 353](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Curves/NodalEtaleLocalStructureAssembly.lean#L353). The attribute's comment: “the whole statement. The diagram is the structure `Stacks.NodalEtaleLocalStructure.StandardNodalDiagram`, whose fields are the tag's four morphisms with the three etaleness assertions, the commutativity of the left and the middle square, the cartesianness of the right-hand square over the standard nodal family `Spec Z[u,v,a]/(uv-a) -> Spec Z[a]`, and the point of `U` over `x`. The singular point of the fibre is spelled as the failure of smoothness of the fibre `X_s` over `kappa(s)` at `x`; the equivalent spelling as a point of the relative singular subscheme `Sing(f)`, which is the one the source's own first step carries, is `nonempty_standardNodalDiagram_of_mem_relativeSingular`, and the two agree by `mem_relativeSingular_iff_not_smoothAt_fiber` ([Stacks, Tags 0C3I and 0C3K])”.
 
 > **Stacks Project, Tag 0CBY.** Let `f : X ⟶ S` be at-worst-nodal of relative dimension one
 > and let `x` be a point of `X` at which the fibre `X_s` through it is *singular*. Then there is a
@@ -52,4 +52,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 53.21, Tag 0H8M](https://stacks.math.columbia.edu/tag/0H8M)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

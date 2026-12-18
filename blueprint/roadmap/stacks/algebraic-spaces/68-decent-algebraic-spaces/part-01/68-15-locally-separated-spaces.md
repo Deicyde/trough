@@ -8,13 +8,13 @@ proof: formalized
 
 # 68.15 Locally separated spaces
 
-Section 68.15 of the Stacks Project, [Tag 088H](https://stacks.math.columbia.edu/tag/088H). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 68.15 of the Stacks Project, [Tag 088H](https://stacks.math.columbia.edu/tag/088H). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 088I, a lemma
 
 [Tag 088I](https://stacks.math.columbia.edu/tag/088I) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.Decent.closure_iUnion_range_residuePairMap_meets_diagonal`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Decent/InfiniteResidueFields.lean, line 224](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Decent/InfiniteResidueFields.lean#L224).
+**`AlgebraicGeometry.Space.Decent.closure_iUnion_range_residuePairMap_meets_diagonal`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Decent/InfiniteResidueFields.lean, line 224](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/Decent/InfiniteResidueFields.lean#L224).
 
 > The closure of the union of the off-diagonal products of residue-field spectra
 > meets the diagonal in `Spec(A ⊗ℤ A)`.
@@ -30,7 +30,7 @@ lemma closure_iUnion_range_residuePairMap_meets_diagonal (_hp : Function.Injecti
 
 [Tag 088J](https://stacks.math.columbia.edu/tag/088J) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isDecentSpace_of_isAbsolutelyLocallySeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Decent/LocallySeparated.lean, line 1015](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Decent/LocallySeparated.lean#L1015).
+**`AlgebraicGeometry.Space.isDecentSpace_of_isAbsolutelyLocallySeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Decent/LocallySeparated.lean, line 1015](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/Decent/LocallySeparated.lean#L1015).
 
 > **Stacks 088J.** A locally separated algebraic space is decent.
 
@@ -47,4 +47,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 68.15, Tag 088H](https://stacks.math.columbia.edu/tag/088H)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

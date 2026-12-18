@@ -8,13 +8,13 @@ proof: formalized
 
 # 10.73 Functorialities for Ext
 
-Section 10.73 of the Stacks Project, [Tag 087M](https://stacks.math.columbia.edu/tag/087M). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 10.73 of the Stacks Project, [Tag 087M](https://stacks.math.columbia.edu/tag/087M). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 087N, a lemma
 
 [Tag 087N](https://stacks.math.columbia.edu/tag/087N) in the Stacks Project.
 
-**`extendScalarsExtComparison_bijective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Ext/BaseChange.lean, line 381](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Ext/BaseChange.lean#L381).
+**`extendScalarsExtComparison_bijective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Ext/BaseChange.lean, line 381](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Ext/BaseChange.lean#L381).
 
 > **Flat base change for Ext.**
 > For a flat ring map `f : R → R'`, an `R`-module `M`, an `R'`-module `N'`, and
@@ -43,4 +43,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 10.73, Tag 087M](https://stacks.math.columbia.edu/tag/087M)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

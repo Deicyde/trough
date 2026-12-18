@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.18 Characterizing pseudo-coherent complexes, I
 
-Section 75.18 of the Stacks Project, [Tag 0DKA](https://stacks.math.columbia.edu/tag/0DKA). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 75.18 of the Stacks Project, [Tag 0DKA](https://stacks.math.columbia.edu/tag/0DKA). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0DKB, a lemma
 
 [Tag 0DKB](https://stacks.math.columbia.edu/tag/0DKB) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isPseudoCoherent_iff_exists_isHomotopyColimitWith`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PseudoCoherentHomotopyColimit.lean, line 396](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PseudoCoherentHomotopyColimit.lean#L396).
+**`AlgebraicGeometry.Space.isPseudoCoherent_iff_exists_isHomotopyColimitWith`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PseudoCoherentHomotopyColimit.lean, line 396](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PseudoCoherentHomotopyColimit.lean#L396).
 
 > **Stacks 0DKB.**  Let `S` be a scheme, let `X` be a quasi-compact and quasi-separated
 > algebraic space over `S` and let `K ∈ D(𝒪_X)`.  The following are equivalent:
@@ -46,7 +46,7 @@ theorem isPseudoCoherent_iff_exists_isHomotopyColimitWith
 
 [Tag 0DKC](https://stacks.math.columbia.edu/tag/0DKC) in the Stacks Project.
 
-**`AlgebraicGeometry.PerfectApproximation.isPseudoCoherent_iff_exists_isHomotopyColimitWith`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Perfect/PseudoCoherentComplex/HomotopyColimitSupported.lean, line 360](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Perfect/PseudoCoherentComplex/HomotopyColimitSupported.lean#L360).
+**`AlgebraicGeometry.PerfectApproximation.isPseudoCoherent_iff_exists_isHomotopyColimitWith`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Perfect/PseudoCoherentComplex/HomotopyColimitSupported.lean, line 360](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Perfect/PseudoCoherentComplex/HomotopyColimitSupported.lean#L360).
 
 > **[Stacks, Tag 0DKC].** Let `X` be a quasi-compact and quasi-separated scheme, let `T ⊆ X`
 > be a closed subset such that `X \ T` is quasi-compact, and let `K ∈ D(𝒪_X)` be supported on `T`.
@@ -83,4 +83,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.18, Tag 0DKA](https://stacks.math.columbia.edu/tag/0DKA)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

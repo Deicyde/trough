@@ -8,13 +8,13 @@ proof: formalized
 
 # 21.21 Localization and cohomology
 
-Section 21.21 of the Stacks Project, [Tag 0EYZ](https://stacks.math.columbia.edu/tag/0EYZ). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 21.21 of the Stacks Project, [Tag 0EYZ](https://stacks.math.columbia.edu/tag/0EYZ). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0EZ0, a lemma
 
 [Tag 0EZ0](https://stacks.math.columbia.edu/tag/0EZ0) in the Stacks Project.
 
-**`Stacks.Cohomology.Localization.derivedOverPushforwardBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/Localization/AbelianSheavesOnALocalizedSite.lean, line 707](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Cohomology/Localization/AbelianSheavesOnALocalizedSite.lean#L707).
+**`Stacks.Cohomology.Localization.derivedOverPushforwardBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/Localization/AbelianSheavesOnALocalizedSite.lean, line 707](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/CategoryTheory/Sites/Cohomology/Localization/AbelianSheavesOnALocalizedSite.lean#L707).
 
 > **Stacks 0EZ0.** For a Cartesian square
 > ```
@@ -65,7 +65,7 @@ noncomputable def derivedOverPushforwardBaseChangeIso
 
 [Tag 0FN5](https://stacks.math.columbia.edu/tag/0FN5) in the Stacks Project.
 
-**`Stacks.Cohomology.Localization.derivedModulesPushforwardBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/Localization/DerivedBaseChangeOfModules.lean, line 127](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/CategoryTheory/Sites/Cohomology/Localization/DerivedBaseChangeOfModules.lean#L127).
+**`Stacks.Cohomology.Localization.derivedModulesPushforwardBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Cohomology/Localization/DerivedBaseChangeOfModules.lean, line 127](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/CategoryTheory/Sites/Cohomology/Localization/DerivedBaseChangeOfModules.lean#L127).
 
 > **Stacks 0FN5.** For a cartesian square
 > ```
@@ -121,4 +121,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 21.21, Tag 0EYZ](https://stacks.math.columbia.edu/tag/0EYZ)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 35.16 Properties of schemes local in the fppf topology
 
-Section 35.16 of the Stacks Project, [Tag 034B](https://stacks.math.columbia.edu/tag/034B). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 35.16 of the Stacks Project, [Tag 034B](https://stacks.math.columbia.edu/tag/034B). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 034C, a lemma
 
 [Tag 034C](https://stacks.math.columbia.edu/tag/034C) in the Stacks Project.
 
-**`AlgebraicGeometry.isLocallyNoetherian_isLocal_fppf`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/Noetherian.lean, line 68](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/Noetherian.lean#L68).
+**`AlgebraicGeometry.isLocallyNoetherian_isLocal_fppf`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/Noetherian.lean, line 68](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/Noetherian.lean#L68).
 
 > **Stacks Project, Tag 034C.** Being locally Noetherian is local for fppf coverings of
 > schemes.
@@ -29,7 +29,7 @@ instance isLocallyNoetherian_isLocal_fppf :
 
 [Tag 0368](https://stacks.math.columbia.edu/tag/0368) in the Stacks Project.
 
-**`AlgebraicGeometry.jacobsonSpace_isLocal_fppf`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/Jacobson.lean, line 119](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/Jacobson.lean#L119).
+**`AlgebraicGeometry.jacobsonSpace_isLocal_fppf`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/Jacobson.lean, line 119](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/Jacobson.lean#L119).
 
 > **Stacks Project, Tag 0368.** Being Jacobson is local for fppf coverings of schemes.
 
@@ -43,7 +43,7 @@ instance jacobsonSpace_isLocal_fppf :
 
 [Tag 0BAL](https://stacks.math.columbia.edu/tag/0BAL) in the Stacks Project.
 
-**`AlgebraicGeometry.finiteIrreducibleComponents_isLocal_fppf`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/IrreducibleComponents.lean, line 163](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/IrreducibleComponents.lean#L163).
+**`AlgebraicGeometry.finiteIrreducibleComponents_isLocal_fppf`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/IrreducibleComponents.lean, line 163](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Descent/LocalProperties/IrreducibleComponents.lean#L163).
 
 > Having finitely many irreducible components on every quasi-compact open is local in the
 > fppf topology.
@@ -63,4 +63,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 35.16, Tag 034B](https://stacks.math.columbia.edu/tag/034B)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 66.33 Morphisms towards schemes
 
-Section 66.33 of the Stacks Project, [Tag 05Z0](https://stacks.math.columbia.edu/tag/05Z0). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 66.33 of the Stacks Project, [Tag 05Z0](https://stacks.math.columbia.edu/tag/05Z0). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 05Z1, a lemma
 
 [Tag 05Z1](https://stacks.math.columbia.edu/tag/05Z1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.morphismToAffineEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/MorphismToAffineScheme.lean, line 522](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/MorphismToAffineScheme.lean#L522). References: EGA II (1.2.7), “absolute case S=Spec ℤ”; EGA I (2.2.4).
+**`AlgebraicGeometry.Space.morphismToAffineEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/MorphismToAffineScheme.lean, line 522](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/MorphismToAffineScheme.lean#L522). References: EGA II (1.2.7), “absolute case S=Spec ℤ”; EGA I (2.2.4).
 
 > **Stacks 05Z1.** Pullback of regular functions is a bijection between morphisms of
 > algebraic spaces `X ⟶ T` into an affine object of the site and ring homomorphisms
@@ -41,4 +41,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 66.33, Tag 05Z0](https://stacks.math.columbia.edu/tag/05Z0)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

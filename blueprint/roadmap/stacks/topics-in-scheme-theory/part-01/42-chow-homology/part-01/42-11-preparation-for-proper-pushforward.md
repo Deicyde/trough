@@ -8,13 +8,13 @@ proof: formalized
 
 # 42.11 Preparation for proper pushforward
 
-Section 42.11 of the Stacks Project, [Tag 02R0](https://stacks.math.columbia.edu/tag/02R0). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 42.11 of the Stacks Project, [Tag 02R0](https://stacks.math.columbia.edu/tag/02R0). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 02R1, a lemma
 
 [Tag 02R1](https://stacks.math.columbia.edu/tag/02R1) in the Stacks Project.
 
-**`Stacks.Chow.exists_properClosedSubscheme_or_finiteDimensional_functionField`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/PreparationProperPushforward/FiniteFunctionFieldExtension.lean, line 142](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Chow/PreparationProperPushforward/FiniteFunctionFieldExtension.lean#L142).
+**`Stacks.Chow.exists_properClosedSubscheme_or_finiteDimensional_functionField`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/PreparationProperPushforward/FiniteFunctionFieldExtension.lean, line 142](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Chow/PreparationProperPushforward/FiniteFunctionFieldExtension.lean#L142).
 
 > **Stacks Project, Tag 02R1.** Let `X` and `Y` be integral schemes locally of finite type
 > over a Chow base `(S, δ)` and let `f : X ⟶ Y` be a morphism over `S` with
@@ -40,7 +40,7 @@ theorem exists_properClosedSubscheme_or_finiteDimensional_functionField
 
 [Tag 02R2](https://stacks.math.columbia.edu/tag/02R2) in the Stacks Project.
 
-**`Stacks.Chow.locallyFinite_closure_image_of_isSpectralMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/ProperPushforwardChow/LocallyFiniteImage.lean, line 39](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Chow/ProperPushforwardChow/LocallyFiniteImage.lean#L39).
+**`Stacks.Chow.locallyFinite_closure_image_of_isSpectralMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/ProperPushforwardChow/LocallyFiniteImage.lean, line 39](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Chow/ProperPushforwardChow/LocallyFiniteImage.lean#L39).
 
 > **Stacks 02R2.** Under a spectral map to a prespectral space, the closures of the images of
 > a locally finite family of subsets form a locally finite family.
@@ -59,4 +59,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 42.11, Tag 02R0](https://stacks.math.columbia.edu/tag/02R0)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

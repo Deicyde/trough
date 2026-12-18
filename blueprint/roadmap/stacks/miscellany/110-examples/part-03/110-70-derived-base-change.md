@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.70 Derived base change
 
-Section 110.70 of the Stacks Project, [Tag 08J2](https://stacks.math.columbia.edu/tag/08J2). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 110.70 of the Stacks Project, [Tag 08J2](https://stacks.math.columbia.edu/tag/08J2). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 08J3, a lemma
 
 [Tag 08J3](https://stacks.math.columbia.edu/tag/08J3) in the Stacks Project.
 
-**`Stacks.Examples.no_derived_base_change`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Algebra/NoDerivedBaseChange.lean, line 811](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Algebra/NoDerivedBaseChange.lean#L811).
+**`Stacks.Examples.no_derived_base_change`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Algebra/NoDerivedBaseChange.lean, line 811](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/Algebra/NoDerivedBaseChange.lean#L811).
 
 > In general, derived base change of `A`-modules to `R'` does not factor
 > through the derived category of the ordinary tensor-product algebra.
@@ -50,4 +50,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.70, Tag 08J2](https://stacks.math.columbia.edu/tag/08J2)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

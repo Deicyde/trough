@@ -8,13 +8,13 @@ proof: formalized
 
 # 40.5 Local structure
 
-Section 40.5 of the Stacks Project, [Tag 0CK3](https://stacks.math.columbia.edu/tag/0CK3). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 40.5 of the Stacks Project, [Tag 0CK3](https://stacks.math.columbia.edu/tag/0CK3). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0CK4, a lemma
 
 [Tag 0CK4](https://stacks.math.columbia.edu/tag/0CK4) in the Stacks Project.
 
-**`Stacks.Groupoids.GroupoidScheme.cotangent_composition`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Groupoids/More/LocalStructure/Cotangent.lean, line 539](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Groupoids/More/LocalStructure/Cotangent.lean#L539). The attribute's comment: “composition on I/I²”.
+**`Stacks.Groupoids.GroupoidScheme.cotangent_composition`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Groupoids/More/LocalStructure/Cotangent.lean, line 539](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Groupoids/More/LocalStructure/Cotangent.lean#L539). The attribute's comment: “composition on I/I²”.
 
 > At an identity of a groupoid scheme, the map `I/I² → J/J²` induced by composition is the
 > diagonal followed by the two maps induced by the projections.
@@ -26,7 +26,7 @@ theorem cotangent_composition :
         (LinearMap.id.prod LinearMap.id)
 ```
 
-**`Stacks.Groupoids.GroupoidScheme.cotangent_inverse`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Groupoids/More/LocalStructure/Cotangent.lean, line 559](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Groupoids/More/LocalStructure/Cotangent.lean#L559). The attribute's comment: “inversion on I/I²”.
+**`Stacks.Groupoids.GroupoidScheme.cotangent_inverse`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Groupoids/More/LocalStructure/Cotangent.lean, line 559](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Groupoids/More/LocalStructure/Cotangent.lean#L559). The attribute's comment: “inversion on I/I²”.
 
 > At an identity of a groupoid scheme, inversion acts by `-1` on `I/I²`.
 
@@ -41,4 +41,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 40.5, Tag 0CK3](https://stacks.math.columbia.edu/tag/0CK3)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

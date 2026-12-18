@@ -8,13 +8,13 @@ proof: formalized
 
 # 49.3 Discriminant of a finite locally free morphism
 
-Section 49.3 of the Stacks Project, [Tag 0BVH](https://stacks.math.columbia.edu/tag/0BVH). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 49.3 of the Stacks Project, [Tag 0BVH](https://stacks.math.columbia.edu/tag/0BVH). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0BJF, a lemma
 
 [Tag 0BJF](https://stacks.math.columbia.edu/tag/0BJF) in the Stacks Project.
 
-**`Stacks.Discriminant.discriminantIdeal_properties`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/DiscriminantSheaf.lean, line 518](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Discriminant/DiscriminantSheaf.lean#L518). The attribute's comment: “discriminant properties”.
+**`Stacks.Discriminant.discriminantIdeal_properties`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/DiscriminantSheaf.lean, line 518](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Discriminant/DiscriminantSheaf.lean#L518). The attribute's comment: “discriminant properties”.
 
 > **Stacks Project, Tag 0BJF.** The discriminant of a finite locally free morphism is locally
 > principal, its support consists of the images of the ramified points, and it is the unit ideal
@@ -28,7 +28,7 @@ theorem discriminantIdeal_properties :
       (Etale f ↔ discriminantIdeal f = ⊤)
 ```
 
-**`Stacks.Discriminant.etale_iff_discriminantIdeal_eq_top`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/DiscriminantSheaf.lean, line 536](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Discriminant/DiscriminantSheaf.lean#L536).
+**`Stacks.Discriminant.etale_iff_discriminantIdeal_eq_top`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/DiscriminantSheaf.lean, line 536](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Discriminant/DiscriminantSheaf.lean#L536).
 
 > **Stacks Project, Tag 0BJF.** A finite locally free morphism is étale if and only if its
 > discriminant is empty.
@@ -44,4 +44,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 49.3, Tag 0BVH](https://stacks.math.columbia.edu/tag/0BVH)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

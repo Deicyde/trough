@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.52 A torsor which is not an fppf torsor
 
-Section 110.52 of the Stacks Project, [Tag 04AF](https://stacks.math.columbia.edu/tag/04AF). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 110.52 of the Stacks Project, [Tag 04AF](https://stacks.math.columbia.edu/tag/04AF). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 077B, a lemma
 
 [Tag 077B](https://stacks.math.columbia.edu/tag/077B) in the Stacks Project.
 
-**`Stacks.Examples.RadicalTower.exists_not_isEquivalence_fppfTorsors_toPrincipal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/GroupSchemes/PrincipalNotFppf/StackComparison.lean, line 301](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/GroupSchemes/PrincipalNotFppf/StackComparison.lean#L301). The attribute's comment: “G-Principal and G-Torsors are not equivalent in general: for S = Spec ℚ and the group scheme G = ∏ᵢ μ\_\{i+2} the canonical functor G-Torsors ⥤ G-Principal is not essentially surjective, hence not an equivalence, over every big fppf site”.
+**`Stacks.Examples.RadicalTower.exists_not_isEquivalence_fppfTorsors_toPrincipal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/GroupSchemes/PrincipalNotFppf/StackComparison.lean, line 301](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/GroupSchemes/PrincipalNotFppf/StackComparison.lean#L301). The attribute's comment: “G-Principal and G-Torsors are not equivalent in general: for S = Spec ℚ and the group scheme G = ∏ᵢ μ\_\{i+2} the canonical functor G-Torsors ⥤ G-Principal is not essentially surjective, hence not an equivalence, over every big fppf site”.
 
 > **Stacks Project, Tag 077B.**  The stack `G-Principal` of principal homogeneous `G`-spaces
 > (Stacks 04UN) and the stack `G-Torsors` of fppf `G`-torsors (Stacks 04UR) are not equivalent in
@@ -41,4 +41,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.52, Tag 04AF](https://stacks.math.columbia.edu/tag/04AF)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

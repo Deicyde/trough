@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "0B00",
@@ -306,7 +306,7 @@
     {
      "name": "Stacks.Chow.tag_0B07",
      "kind": "theorem",
-     "line": 99,
+     "line": 103,
      "private": false,
      "doc": "**Stacks Project, Tag 0B07.** Let `X` be a nonsingular variety over an algebraically closed\nfield, let `a ≠ b` be closed points of `ℙ¹` and let `k` be an integer. Writing `X × a` for the\nimage of the section of `X ×_S ℙ¹_S ⟶ X` at `a`:\n\n0. that section is constant at `a` — its second projection sends every point of `X` to `a` — so\n   `X × a` is the fibre of `X ×_S ℙ¹_S ⟶ ℙ¹_S` over `a`, and likewise at `b`;\n1. if `W ⊆ X ×_S ℙ¹_S` is a closed subvariety of delta-dimension `k + 1` meeting `X × a`\n   properly, then (a) `[W_a]_k = W · (X × a)` as cycles on `X ×_S ℙ¹_S`, and (b)\n   `[W_a]_k = pr_{X,*}(W · X × a)` as cycles on `X`;\n2. for every `(k + 1)`-cycle `α` on `X ×_S ℙ¹_S` meeting `X × a` and `X × b` properly,\n   `pr_{X,*}(α · X × a - α · X × b)` is rationally equivalent to zero;\n3. conversely, every `k`-cycle rationally equivalent to zero is of that form.\n\nThe intersection products are the Section 43.14 products of Tag 0AZR, read on cycles by the Tag\n0B08 product; rational equivalence is `Stacks.Chow.rationalEquivalences`, the group of Tag 02RW;\nand \"of that form\" is `Stacks.Chow.PointCycle.IsSectionPairFibreIntersectionDifference`, which\nspells out the conclusion of (2). Nothing is assumed about the ambient family `X ×_S ℙ¹_S`.",
      "statement": "theorem tag_0B07 (C : ChowSituation.{u}) {X : Scheme.{u}} (p : X ⟶ C.S)\n    [LocallyOfFiniteType p] (Kf : Type u) [Field Kf] [IsAlgClosed Kf]\n    (hC : C.S = AlgebraicGeometry.Spec (CommRingCat.of Kf))\n    [AlgebraicGeometry.IsVariety Kf (p ≫ eqToHom hC)] (hX : IsRegular X) (k : ℤ)\n    (a b : relativeProjectiveLine C.S) (ha : IsClosed {a}) (hb : IsClosed {b}) (hab : a ≠ b) :\n    haveI : IsLocallyNoetherian (projectiveLineProduct p) :=\n      LocallyOfFiniteType.isLocallyNoetherian\n        (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p)\n    ((∀ x : X, (closedPointSection Kf hC a ha p ≫\n            pullback.snd p (relativeProjectiveLine C.S ↘ C.S)) x = a) ∧\n        ∀ x : X, (closedPointSection Kf hC b hb p ≫\n          pullback.snd p (relativeProjectiveLine C.S ↘ C.S)) x = b) ∧\n      (∀ W : (projectiveLineProduct p).IdealSheafData, IsIntegral W.subscheme →\n        (∀ ξ : genericPoints W.subscheme,\n          relativeDimension C.dimensionFunction (familyBase p W) ξ.val = k + 1) →\n        ∀ hWD : schemeDeltaDimension C\n            ((W ⊔ (closedPointSection Kf hC a ha p).ker).subschemeι ≫\n              (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p)) ≤ (k : EInt),\n          (cycleAssociatedToClosedSubscheme C\n              (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p)\n              (W ⊔ (closedPointSection Kf hC a ha p).ker).subschemeι k).val =\n            intersectionProductCycle C (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p)\n              (isRegular_projectiveLineProduct_of_eq p hC hX)\n              (subschemeStructureSheaf W)\n              (subschemeStructureSheaf (closedPointSection Kf hC a ha p).ker)\n              (isCoherent_subschemeStructureSheaf W)\n              (isCoherent_subschemeStructureSheaf (closedPointSection Kf hC a ha p).ker) k\n              (schemeDeltaDimension_reducedSupport_torSheaf_le C\n                (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p)\n                (isRegular_projectiveLineProduct_of_eq p hC hX) W\n                (closedPointSection Kf hC a ha p).ker k hWD) ∧\n          properPushforward C (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p) p\n              (pullback.fst p (relativeProjectiveLine C.S ↘ C.S)) rfl k\n              ⟨intersectionProductCycle C\n                  (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p)\n                  (isRegular_projectiveLineProduct_of_eq p hC hX)\n                  (subschemeStructureSheaf W)\n                  (subschemeStructureSheaf (closedPointSection Kf hC a ha p).ker)\n                  (isCoherent_subschemeStructureSheaf W)\n                  (isCoherent_subschemeStructureSheaf (closedPointSection Kf hC a ha p).ker) k\n                  (schemeDeltaDimension_reducedSupport_torSheaf_le C\n                    (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p)\n                    (isRegular_projectiveLineProduct_of_eq p hC hX) W\n                    (closedPointSection Kf hC a ha p).ker k hWD),\n                intersectionProductCycle_mem_cyclesOfDimension C\n                  (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p)\n                  (isRegular_projectiveLineProduct_of_eq p hC hX) W\n                  (closedPointSection Kf hC a ha p).ker k hWD⟩ =\n            cycleAssociatedToClosedSubscheme C p\n              (W.comap (closedPointSection Kf hC a ha p)).subschemeι k) ∧\n      (∀ α : CycleGroup C (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p) (k + 1),\n          ∀ hT₁ : ∀ x ∈ Function.support α.val, ¬ Set.range (integralComponentAt x).subschemeι ⊆\n            Set.range (closedPointSection Kf hC a ha p),\n          ∀ hT₂ : ∀ x ∈ Function.support α.val, ¬ Set.range (integralComponentAt x).subschemeι ⊆\n            Set.range (closedPointSection Kf hC b hb p),\n            properPushforward C (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p) p\n                (pullback.fst p (relativeProjectiveLine C.S ↘ C.S)) rfl k\n                ⟨torFormulaCycleIntersectionProduct C\n                    (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p)\n                    (isRegular_projectiveLineProduct_of_eq p hC hX) k α.val\n                    (@Function.locallyFinsuppWithin.single (projectiveLineProduct p) _ ℤ\n                      (Classical.decEq _) _\n                      ((closedPointSection Kf hC a ha p) (genericPoint X)) (1 : ℤ)),\n                  torFormulaCycleIntersectionProduct_section_mem_cyclesOfDimension C p Kf hC\n                    (isRegular_projectiveLineProduct_of_eq p hC hX) k\n                    (exists_closedPointSection_eq_pointSection_or_eq_infinitySection Kf hC a ha p)\n                    α hT₁⟩ -\n              properPushforward C (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p) p\n                (pullback.fst p (relativeProjectiveLine C.S ↘ C.S)) rfl k\n                ⟨torFormulaCycleIntersectionProduct C\n                    (pullback.fst p (relativeProjectiveLine C.S ↘ C.S) ≫ p)\n                    (isRegular_projectiveLineProduct_of_eq p hC hX) k α.val\n                    (@Function.locallyFinsuppWithin.single (projectiveLineProduct p) _ ℤ\n                      (Classical.decEq _) _\n                      ((closedPointSection Kf hC b hb p) (genericPoint X)) (1 : ℤ)),\n                  torFormulaCycleIntersectionProduct_section_mem_cyclesOfDimension C p Kf hC\n                    (isRegular_projectiveLineProduct_of_eq p hC hX) k\n                    (exists_closedPointSection_eq_pointSection_or_eq_infinitySection Kf hC b hb p)\n                    α hT₂⟩ ∈\n            rationalEquivalences C p k) ∧\n      (∀ β : CycleGroup C p k, β ∈ rationalEquivalences C p k →\n        PointCycle.IsSectionPairFibreIntersectionDifference C p\n          (isRegular_projectiveLineProduct_of_eq p hC hX) k\n          (closedPointSection Kf hC a ha p) (closedPointSection Kf hC b hb p) β)",
@@ -544,7 +544,7 @@
     {
      "name": "Stacks.Chow.flat_comp_and_flatPullback_comp_of_isVariety",
      "kind": "theorem",
-     "line": 446,
+     "line": 449,
      "private": false,
      "doc": "**Stacks Project, Tag 0B0P.** Let `f : X ⟶ Y` and `g : Y ⟶ Z` be flat morphisms of varieties\nover a field `k`. Then `g ∘ f` is flat and\n\n`f^* ∘ g^* = (g ∘ f)^*`   as maps `Z_j(Z) ⟶ Z_{j + dim X - dim Z}(X)`.\n\n`WithBot ℕ∞` has no subtraction, so `r = dim X - dim Y` and `s = dim Y - dim Z` are natural\nnumbers together with the relations `dim X = dim Y + r` and `dim Y = dim Z + s`, and the degree\n`dim X - dim Z` of the composite is `r + s`. Pulling back first along `g` and then along `f`\nlands in degree `(j + s) + r`, so the left-hand side is transported along the equality `hcast`\nof that degree with `j + (r + s)`, exactly as `Stacks.Chow.flatPullback_comp` does.",
      "statement": "theorem flat_comp_and_flatPullback_comp_of_isVariety (k : Type u) [Field k] {X Y Z : Scheme.{u}}\n    (sX : X ⟶ Spec (.of k)) (sY : Y ⟶ Spec (.of k)) (sZ : Z ⟶ Spec (.of k))\n    [IsVariety k sX] [IsVariety k sY] [IsVariety k sZ]\n    (f : X ⟶ Y) [Flat f] (g : Y ⟶ Z) [Flat g] (hfbase : f ≫ sY = sX) (hgbase : g ≫ sZ = sY)\n    (r s : ℕ)\n    (hr : topologicalKrullDim X = topologicalKrullDim Y + (r : WithBot ℕ∞))\n    (hs : topologicalKrullDim Y = topologicalKrullDim Z + (s : WithBot ℕ∞))\n    (j : ℤ) (hcast : j + (s : ℤ) + (r : ℤ) = j + ((r + s : ℕ) : ℤ))\n    (c : CycleGroup (fieldChowSituation k) sZ j) :\n    letI : LocallyOfFiniteType f := locallyOfFiniteType_of_isVariety_comp k sX sY f hfbase\n    letI : LocallyOfFiniteType g := locallyOfFiniteType_of_isVariety_comp k sY sZ g hgbase\n    Flat (f ≫ g) ∧\n      (hcast ▸ flatPullback (fieldChowSituation k) sX sY f hfbase r\n            (relativeDimension_of_flat_of_isVariety k sX sY f hfbase r hr) (j + (s : ℤ))\n            (flatPullback (fieldChowSituation k) sY sZ g hgbase s\n              (relativeDimension_of_flat_of_isVariety k sY sZ g hgbase s hs) j c) :\n          CycleGroup (fieldChowSituation k) sX (j + ((r + s : ℕ) : ℤ))) =\n        flatPullback (fieldChowSituation k) sX sZ (f ≫ g)\n          (by rw [Category.assoc, hgbase, hfbase]) (r + s)\n          (relativeDimension_comp_of_flat_of_isVariety k sX sY sZ f g hfbase hgbase r s hr hs)\n          j c",
@@ -583,7 +583,7 @@
     {
      "name": "Stacks.Intersection.isFiniteLocallyFreeOfRank_conormalSheaf_diagonal",
      "kind": "theorem",
-     "line": 114,
+     "line": 115,
      "private": false,
      "doc": "The conormal sheaf of the diagonal of a nonsingular variety over a perfect field is finite\nlocally free of rank the dimension of the variety: the diagonal is a regular immersion of\ncodimension `dim X`.",
      "statement": "theorem isFiniteLocallyFreeOfRank_conormalSheaf_diagonal [IsVariety k f] (hX : IsRegular X)\n    (n : ℕ) (hdim : topologicalKrullDim X = (n : WithBot ℕ∞)) :\n    SheafOfModules.IsFiniteLocallyFreeOfRank.{u, u, u}\n      (Stacks.Conormal.conormalSheaf (pullback.diagonal f)) n",
@@ -597,7 +597,7 @@
     {
      "name": "Stacks.Intersection.codimension_diagonal_eq_topologicalKrullDim",
      "kind": "theorem",
-     "line": 233,
+     "line": 239,
      "private": false,
      "doc": "The image of the diagonal of a variety has codimension the dimension of the variety inside\nthe product `X ×ₖ X`: the codimension of the closure of the image of the generic point is\n`dim X`.",
      "statement": "theorem codimension_diagonal_eq_topologicalKrullDim [IsVariety k f] :\n    (codimension (IrreducibleCloseds.closureSingleton\n      (pullback.diagonal f (genericPoint X))) : WithBot ℕ∞) = topologicalKrullDim X",
@@ -617,7 +617,7 @@
     {
      "name": "Stacks.Intersection.ExteriorProductProjections.exteriorProduct_projections",
      "kind": "theorem",
-     "line": 935,
+     "line": 939,
      "private": false,
      "doc": "**Stacks Project, Tag 0B0R.** Let `X` and `Y` be nonsingular varieties over an algebraically\nclosed field `k`, let `α ∈ Z_r(X)` and `β ∈ Z_s(Y)`. Then\n\n1. `pr_Y^*(β) = [X] × β` and `pr_X^*(α) = α × [Y]`,\n2. `α × [Y]` and `[X] × β` intersect properly on `X × Y`, and\n3. `α × β = (α × [Y]) · ([X] × β) = pr_X^*(α) · pr_Y^*(β)` in `Z_{r+s}(X × Y)`.\n\nA variety is `AlgebraicGeometry.IsVariety` over `Spec k` and nonsingular is\n`AlgebraicGeometry.IsRegular`, as in Section 43.3; `dX`, `dY` are the dimensions of `X` and `Y`.\nThe product `X × Y` is `pullback sX sY` with structure morphism `pullback.fst sX sY ≫ sX`, and\n`pr_X = pullback.fst sX sY`, `pr_Y = pullback.snd sX sY`; `pr_X^*` and `pr_Y^*` are the flat\npullbacks of cycles of Tag 02RB along these flat morphisms of relative dimension `dY` and `dX`.\n`[X]` and `[Y]` are the fundamental cycles, `×` is the exterior product of Section 43.16, and\n`·` is the intersection product of Section 43.17 on the nonsingular variety `X × Y`. The cycle\ngroups `Z_{dX+s}`, `Z_{s+dX}` (and their analogues) are distinct types carrying the same cycles,\nso the identities are equalities of the underlying algebraic cycles.",
      "statement": "theorem exteriorProduct_projections (hX : IsRegular X) (hY : IsRegular Y) (dX dY : ℕ)\n    (hdX : topologicalKrullDim X = (dX : WithBot ℕ∞))\n    (hdY : topologicalKrullDim Y = (dY : WithBot ℕ∞)) (r s : ℕ)\n    (α : CycleGroup (fieldChowSituation k) sX (r : ℤ))\n    (β : CycleGroup (fieldChowSituation k) sY (s : ℤ)) :\n    -- (1)\n    ((flatPullback (fieldChowSituation k) (pullback.fst sX sY ≫ sX) sY (pullback.snd sX sY)\n        pullback.condition.symm dX (relativeDimension_pullbackSnd sX sY dX hdX) (s : ℤ) β).val =\n      (exteriorProduct (fieldChowSituation k) sX sY (dX : ℤ) (s : ℤ)\n        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sX (𝟙 X) (dX : ℤ)) β).val ∧\n    (flatPullback (fieldChowSituation k) (pullback.fst sX sY ≫ sX) sX (pullback.fst sX sY) rfl dY\n        (relativeDimension_pullbackFst sX sY dY hdY) (r : ℤ) α).val =\n      (exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (dY : ℤ) α\n        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sY (𝟙 Y) (dY : ℤ))).val) ∧\n    -- (2)\n    AlgebraicCycle.IntersectProperly\n      (exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (dY : ℤ) α\n        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sY (𝟙 Y) (dY : ℤ))).val\n      (exteriorProduct (fieldChowSituation k) sX sY (dX : ℤ) (s : ℤ)\n        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sX (𝟙 X) (dX : ℤ)) β).val ∧\n    -- (3)\n    ((exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (s : ℤ) α β).val =\n      torFormulaCycleIntersectionProduct (fieldChowSituation k) (pullback.fst sX sY ≫ sX)\n        (isRegular_pullback_of_isRegular sX sY hX hY) ((r : ℤ) + (s : ℤ))\n        (exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (dY : ℤ) α\n          (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sY (𝟙 Y) (dY : ℤ))).val\n        (exteriorProduct (fieldChowSituation k) sX sY (dX : ℤ) (s : ℤ)\n          (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sX (𝟙 X) (dX : ℤ)) β).val ∧\n    (exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (s : ℤ) α β).val =\n      torFormulaCycleIntersectionProduct (fieldChowSituation k) (pullback.fst sX sY ≫ sX)\n        (isRegular_pullback_of_isRegular sX sY hX hY) ((r : ℤ) + (s : ℤ))\n        (flatPullback (fieldChowSituation k) (pullback.fst sX sY ≫ sX) sX (pullback.fst sX sY)\n          rfl dY (relativeDimension_pullbackFst sX sY dY hdY) (r : ℤ) α).val\n        (flatPullback (fieldChowSituation k) (pullback.fst sX sY ≫ sX) sY (pullback.snd sX sY)\n          pullback.condition.symm dX (relativeDimension_pullbackSnd sX sY dX hdX) (s : ℤ) β).val)",
@@ -691,7 +691,7 @@
     {
      "name": "Stacks.Intersection.ReductionToDiagonal.intersectProperly_exteriorProduct_diagonalCycle",
      "kind": "theorem",
-     "line": 176,
+     "line": 180,
      "private": false,
      "doc": "Let `X` be a variety, let `α` be an `r`-cycle and `β` an `s`-cycle on `X`, and assume `α` and\n`β` intersect properly. Then the exterior product `α × β` and the diagonal cycle `[Δ]` intersect\nproperly on `X ×_k X`.",
      "statement": "theorem intersectProperly_exteriorProduct_diagonalCycle (k : Type u) [Field k] {X : Scheme.{u}}\n    (f : X ⟶ Spec (.of k)) [IsVariety k f] (r s : ℕ)\n    (α : CycleGroup (fieldChowSituation k) f (r : ℤ))\n    (β : CycleGroup (fieldChowSituation k) f (s : ℤ))\n    (hαβ : AlgebraicCycle.IntersectProperly α.val β.val) :\n    AlgebraicCycle.IntersectProperly\n      (exteriorProduct (fieldChowSituation k) f f (r : ℤ) (s : ℤ) α β).val\n      (diagonalCycle f)",
@@ -705,7 +705,7 @@
     {
      "name": "Stacks.Intersection.ReductionToDiagonal.reductionToDiagonal",
      "kind": "theorem",
-     "line": 424,
+     "line": 425,
      "private": false,
      "doc": "**Stacks Project, Tag 0B0U: reduction to the diagonal.** Let `X` be a nonsingular variety\nover an algebraically closed field `k`. Let `α` be an `r`-cycle and `β` an `s`-cycle on `X`, and\nassume `α` and `β` intersect properly. Then\n\n1. the exterior product `α × β` and the cycle `[Δ]` of the diagonal intersect properly on\n   `X ×_k X`;\n2. `Δ_*(α · β) = [Δ] · α × β` as cycles on `X ×_k X`;\n3. if `X` is proper over `k` then `pr_{1,*}([Δ] · α × β) = α · β`, for `pr₁` the first\n   projection.\n\nThe intersection products are the ones of Section 43.17 computed by the Tor formula of Section\n43.14, `AlgebraicGeometry.TorFormula.torFormulaCycleIntersectionProduct` (Tag 0B08), in the\nexpected dimension `r + s - dim X`. Everything beyond the source's hypotheses is asserted among\nthe conclusions rather than assumed: the natural number `dX` carrying the dimension of `X`, which\nexists by `AlgebraicGeometry.exists_topologicalKrullDim_eq_natCast_of_isVariety` and is unique,\nso that the index `r + s - dX` is the source's `r + s - dim X`; the regularity of `X ×_k X`; and\nthe delta-dimension of each of the two intersection products, which the two pushforwards need of\ntheir argument.",
      "statement": "theorem reductionToDiagonal (k : Type u) [Field k] [IsAlgClosed k] {X : Scheme.{u}}\n    (f : X ⟶ Spec (CommRingCat.of k)) [IsVariety k f] (hX : IsRegular X) (r s : ℕ)\n    (α : CycleGroup (fieldChowSituation k) f (r : ℤ))\n    (β : CycleGroup (fieldChowSituation k) f (s : ℤ))\n    (hαβ : AlgebraicCycle.IntersectProperly α.val β.val) :\n    haveI : IsLocallyNoetherian X := LocallyOfFiniteType.isLocallyNoetherian f\n    haveI : IsLocallyNoetherian (pullback f f : Scheme.{u}) :=\n      LocallyOfFiniteType.isLocallyNoetherian (pullback.fst f f ≫ f)\n    letI : IsClosedImmersion (pullback.diagonal f) := IsSeparated.isClosedImmersion_diagonal\n    AlgebraicCycle.IntersectProperly\n        (exteriorProduct (fieldChowSituation k) f f (r : ℤ) (s : ℤ) α β).val (diagonalCycle f) ∧\n      ∃ dX : ℕ, topologicalKrullDim X = (dX : WithBot ℕ∞) ∧\n        ∃ hP : IsRegular (pullback f f : Scheme.{u}),\n          ∃ hprod : torFormulaCycleIntersectionProduct (fieldChowSituation k) f hX\n              ((r : ℤ) + (s : ℤ) - (dX : ℤ)) α.val β.val ∈\n              cyclesOfDimension (fieldChowSituation k) f ((r : ℤ) + (s : ℤ) - (dX : ℤ)),\n            (properPushforward (fieldChowSituation k) f (pullback.fst f f ≫ f)\n                  (pullback.diagonal f) (diagonal_comp_fst_comp f)\n                  ((r : ℤ) + (s : ℤ) - (dX : ℤ)) ⟨_, hprod⟩).val =\n                torFormulaCycleIntersectionProduct (fieldChowSituation k) (pullback.fst f f ≫ f)\n                  hP ((r : ℤ) + (s : ℤ) - (dX : ℤ)) (diagonalCycle f)\n                  (exteriorProduct (fieldChowSituation k) f f (r : ℤ) (s : ℤ) α β).val ∧\n              ∀ [IsProper f],\n                ∃ hdiag : torFormulaCycleIntersectionProduct (fieldChowSituation k)\n                    (pullback.fst f f ≫ f) hP ((r : ℤ) + (s : ℤ) - (dX : ℤ)) (diagonalCycle f)\n                    (exteriorProduct (fieldChowSituation k) f f (r : ℤ) (s : ℤ) α β).val ∈\n                    cyclesOfDimension (fieldChowSituation k) (pullback.fst f f ≫ f)\n                      ((r : ℤ) + (s : ℤ) - (dX : ℤ)),\n                  (properPushforward (fieldChowSituation k) (pullback.fst f f ≫ f) f\n                      (pullback.fst f f) rfl ((r : ℤ) + (s : ℤ) - (dX : ℤ)) ⟨_, hdiag⟩).val =\n                    torFormulaCycleIntersectionProduct (fieldChowSituation k) f hX\n                      ((r : ℤ) + (s : ℤ) - (dX : ℤ)) α.val β.val",
@@ -849,7 +849,7 @@
     {
      "name": "Stacks.SerreIntersection.supportDim_add_supportDim_le",
      "kind": "theorem",
-     "line": 320,
+     "line": 321,
      "private": false,
      "doc": "**Serre's dimension inequality** [Serre, *Algèbre locale*, V.B.6]. Let `A` be a regular local\nring and let `M`, `N` be nonzero finite `A`-modules with `M ⊗_A N` supported in the closed point.\nThen `dim Supp M + dim Supp N ≤ dim A`.\n\nThe statement passes to the completion; a complete regular local ring either contains a field\n(`supportDim_add_supportDim_le_of_field`) or has a Cohen coefficient ring\n(`supportDim_add_supportDim_le_of_isCohenRing`), by the Cohen structure theorem (Stacks 032A).",
      "statement": "theorem supportDim_add_supportDim_le {A : Type u} [CommRing A] [IsRegularLocalRing A]\n    (M N : Type u) [AddCommGroup M] [Module A M] [Module.Finite A M] [Nontrivial M]\n    [AddCommGroup N] [Module A N] [Module.Finite A N] [Nontrivial N]\n    (hMN : Module.support A (M ⊗[A] N) ⊆ {closedPoint A}) :\n    Module.supportDim A M + Module.supportDim A N ≤ ringKrullDim A",
@@ -1147,7 +1147,7 @@
     {
      "name": "Stacks.Intersection.intersectionProduct_zeroFibre_eq_properPushforward_zeroSection",
      "kind": "theorem",
-     "line": 502,
+     "line": 506,
      "private": false,
      "doc": "**Stacks Project, Tag 0B1M.** Let `X ⟶ P` be a closed immersion of nonsingular varieties over\nan algebraically closed field `K`, of dimensions `d` and `p`, and let `C' ⊆ P × 𝐏¹` be a closed\nsubvariety of dimension `r + 1` such that\n\n1. the zero fibre `C = C'_0` (the scheme-theoretic fibre `zeroFiber sP C'`) has dimension `r`,\n2. `C'` intersects `X × 𝐏¹` properly,\n3. `[C]_r` intersects `X` properly.\n\nThen `[C]_r · X`, an `(r + d - p)`-cycle on `P`, is the pushforward of a cycle `α` on `X`, and\n`C' · X × 𝐏¹`, an `(r + d - p + 1)`-cycle on `P × 𝐏¹`, is the pushforward of a cycle `β` on\n`X × 𝐏¹`; and for any such `α` and `β`, the cycle `β` intersects `X × 0` properly and\n\n`α = pr_{X,*}(β · X × 0)`.\n\nThe intersection products are those of Tag 0B08, `X × 𝐏¹ ⟶ P × 𝐏¹` is the base change of `ι`,\n`X × 0` is the image of the zero section, and `pr_X` is the first projection.",
      "statement": "theorem intersectionProduct_zeroFibre_eq_properPushforward_zeroSection\n    [IsAlgClosed K] {X P : Scheme.{u}} (sP : P ⟶ Spec (.of K)) [IsVariety K sP]\n    (ι : X ⟶ P) [IsClosedImmersion ι] [IsVariety K (ι ≫ sP)] (hX : IsRegular X)\n    (hP : IsRegular P) (d p r : ℕ) (hd : topologicalKrullDim X = (d : WithBot ℕ∞))\n    (hp : topologicalKrullDim P = (p : WithBot ℕ∞))\n    (C' : (projectiveLineProduct sP).IdealSheafData) [IsIntegral C'.subscheme]\n    (hC' : topologicalKrullDim (C'.support : Set (projectiveLineProduct sP)) =\n      ((r + 1 : ℕ) : WithBot ℕ∞))\n    (h1 : topologicalKrullDim ((zeroFiber sP C').support : Set P) = (r : WithBot ℕ∞))\n    (h2 : topologicalKrullDim ↥((C'.support : Set (projectiveLineProduct sP)) ∩\n          Set.range (familyBaseChange sP ι).base) +\n        topologicalKrullDim (projectiveLineProduct sP) ≤\n      topologicalKrullDim (C'.support : Set (projectiveLineProduct sP)) +\n        topologicalKrullDim (Set.range (familyBaseChange sP ι).base))\n    (h3 : AlgebraicCycle.IntersectProperly\n      (cycleAssociatedToClosedSubscheme (fieldChowSituation K) sP\n        (zeroFiber sP C').subschemeι (r : ℤ)).val\n      (Function.locallyFinsuppWithin.single (ι.base (genericPoint X)) (1 : ℤ))) :\n    letI : IsLocallyNoetherian P := isLocallyNoetherian_of_isRegular hP\n    letI : IsLocallyNoetherian (projectiveLineProduct sP) :=\n      isLocallyNoetherian_of_isRegular (isRegular_projectiveLineProduct sP hP)\n    letI : IsLocallyNoetherian (projectiveLineProduct (ι ≫ sP)) :=\n      isLocallyNoetherian_of_isRegular (isRegular_projectiveLineProduct (ι ≫ sP) hX)\n    (∃ α : CycleGroup (fieldChowSituation K) (ι ≫ sP) ((r : ℤ) + d - p),\n        (properPushforward (fieldChowSituation K) (ι ≫ sP) sP ι rfl _ α).val =\n          torFormulaCycleIntersectionProduct (fieldChowSituation K) sP hP ((r : ℤ) + d - p)\n            (cycleAssociatedToClosedSubscheme (fieldChowSituation K) sP\n              (zeroFiber sP C').subschemeι (r : ℤ)).val\n            (Function.locallyFinsuppWithin.single (ι.base (genericPoint X)) 1)) ∧\n      (∃ β : CycleGroup (fieldChowSituation K)\n          (pullback.fst (ι ≫ sP) (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ ι ≫ sP)\n          ((r : ℤ) + d - p + 1),\n        (properPushforward (fieldChowSituation K) _\n            (pullback.fst sP (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ sP)\n            (familyBaseChange sP ι) (familyBaseChange_comp_structure K sP ι) _ β).val =\n          torFormulaCycleIntersectionProduct (fieldChowSituation K)\n            (pullback.fst sP (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ sP)\n            (isRegular_projectiveLineProduct sP hP) ((r : ℤ) + d - p + 1)\n            (Function.locallyFinsuppWithin.single\n              (C'.subschemeι.base (genericPoint C'.subscheme)) 1)\n            (Function.locallyFinsuppWithin.single\n              ((familyBaseChange sP ι).base (genericPoint (projectiveLineProduct (ι ≫ sP)))) 1))\n        ∧\n      ∀ (α : CycleGroup (fieldChowSituation K) (ι ≫ sP) ((r : ℤ) + d - p))\n        (β : CycleGroup (fieldChowSituation K)\n          (pullback.fst (ι ≫ sP) (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ ι ≫ sP)\n          ((r : ℤ) + d - p + 1)),\n        (properPushforward (fieldChowSituation K) (ι ≫ sP) sP ι rfl _ α).val =\n          torFormulaCycleIntersectionProduct (fieldChowSituation K) sP hP ((r : ℤ) + d - p)\n            (cycleAssociatedToClosedSubscheme (fieldChowSituation K) sP\n              (zeroFiber sP C').subschemeι (r : ℤ)).val\n            (Function.locallyFinsuppWithin.single (ι.base (genericPoint X)) 1) →\n        (properPushforward (fieldChowSituation K) _\n            (pullback.fst sP (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ sP)\n            (familyBaseChange sP ι) (familyBaseChange_comp_structure K sP ι) _ β).val =\n          torFormulaCycleIntersectionProduct (fieldChowSituation K)\n            (pullback.fst sP (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ sP)\n            (isRegular_projectiveLineProduct sP hP) ((r : ℤ) + d - p + 1)\n            (Function.locallyFinsuppWithin.single\n              (C'.subschemeι.base (genericPoint C'.subscheme)) 1)\n            (Function.locallyFinsuppWithin.single\n              ((familyBaseChange sP ι).base (genericPoint (projectiveLineProduct (ι ≫ sP)))) 1) →\n        AlgebraicCycle.IntersectProperly β.val\n            (Function.locallyFinsuppWithin.single\n              ((zeroSection (ι ≫ sP)).base (genericPoint X)) 1) ∧\n          α = properPushforward (fieldChowSituation K)\n            (pullback.fst (ι ≫ sP) (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ ι ≫ sP)\n            (ι ≫ sP) (pullback.fst (ι ≫ sP) (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)))\n            rfl ((r : ℤ) + d - p)\n            ⟨torFormulaCycleIntersectionProduct (fieldChowSituation K)\n                (pullback.fst (ι ≫ sP) (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫\n                  ι ≫ sP)\n                (isRegular_projectiveLineProduct (ι ≫ sP) hX) ((r : ℤ) + d - p) β.val\n                (Function.locallyFinsuppWithin.single\n                  ((zeroSection (ι ≫ sP)).base (genericPoint X)) 1),\n              torFormulaCycleIntersectionProduct_mem_cyclesOfDimension _ _ _ _ _ _⟩",
@@ -1229,7 +1229,7 @@
     {
      "name": "AlgebraicGeometry.ProjectiveSpaceOfModule.exists_isOpen_projection_isClosedImmersion_and_etaleAt",
      "kind": "theorem",
-     "line": 638,
+     "line": 640,
      "private": false,
      "doc": "**Stacks Project, Tag 0B1Q.** Let `V` be a vector space of dimension `n + 1` over an\nalgebraically closed field, let `X ⊆ 𝐏(V)` be a closed subvariety and let `x` be a nonsingular\npoint of `X`. Then\n\n1. if `dim X < n - 1`, there is a nonempty Zariski open `U ⊆ 𝐏(V)` such that for every closed\n   point `p ∈ U` the projection `r_p` is defined on `X` and `r_p|_X : X → r_p(X)` is an\n   isomorphism over an open neighbourhood of `r_p(x)`;\n2. if `dim X = n - 1`, there is a nonempty Zariski open `U ⊆ 𝐏(V)` such that for every closed\n   point `p ∈ U` the projection `r_p` is defined on `X` and `r_p|_X : X ⟶ 𝐏(W_p)` is étale\n   at `x`.\n\nEach part keeps its own dimension condition as the hypothesis of its clause, as the source\nstates them. That `r_p` is defined on `X` is the morphism `j` lifting the closed immersion `i`\nthrough the domain of definition of the projection away from `p`. In part (1) the isomorphism\nonto the image over a neighbourhood `R` of `r_p(x)` is spelled as `r_p|_X` restricted over `R`\nbeing a closed immersion, which is the same thing: a closed immersion over `R` is an\nisomorphism of its source onto its scheme-theoretic image, and that image is `r_p(X) ∩ R`.\n`WithBot ℕ∞` has no subtraction, so `dim X < n - 1` and `dim X = n - 1` are written\n`dim X + 1 < n` and `dim X + 1 = n`.",
      "statement": "public theorem exists_isOpen_projection_isClosedImmersion_and_etaleAt (n : ℕ)\n    (hV : Module.finrank k V = n + 1)\n    {X : Scheme.{u}} (i : X ⟶ projectiveSpaceOfModule k V) [IsClosedImmersion i]\n    [IsVariety k (i ≫ projectiveSpaceOfModuleToSpec k V)]\n    (x : X) (hxreg : x ∈ regularLocus X) :\n    (topologicalKrullDim X + 1 < (n : WithBot ℕ∞) →\n        ∃ U : (projectiveSpaceOfModule k V).Opens,\n          (U : Set (projectiveSpaceOfModule k V)).Nonempty ∧\n          ∀ p ∈ U, IsClosed ({p} : Set (projectiveSpaceOfModule k V)) →\n            ∃ j : X ⟶ (projectionDomain k V (pointSubmodule k V p)).toScheme,\n              j ≫ (projectionDomain k V (pointSubmodule k V p)).ι = i ∧\n                ∃ R : (projectiveSpaceOfModule k ↥(pointSubmodule k V p)).Opens,\n                  (j ≫ projection k V (pointSubmodule k V p)).base x ∈ R ∧\n                  IsClosedImmersion ((j ≫ projection k V (pointSubmodule k V p)) ∣_ R)) ∧\n      (topologicalKrullDim X + 1 = (n : WithBot ℕ∞) →\n        ∃ U : (projectiveSpaceOfModule k V).Opens,\n          (U : Set (projectiveSpaceOfModule k V)).Nonempty ∧\n          ∀ p ∈ U, IsClosed ({p} : Set (projectiveSpaceOfModule k V)) →\n            ∃ j : X ⟶ (projectionDomain k V (pointSubmodule k V p)).toScheme,\n              j ≫ (projectionDomain k V (pointSubmodule k V p)).ι = i ∧\n                EtaleAt (j ≫ projection k V (pointSubmodule k V p)) x)",
@@ -1399,7 +1399,7 @@
     {
      "name": "AlgebraicGeometry.TorFormula.torFormulaCycleIntersectionProduct_mem_rationalEquivalences",
      "kind": "theorem",
-     "line": 161,
+     "line": 163,
      "private": false,
      "doc": "**Stacks Project, Tag 0B1V.** Let `X` be a nonsingular projective variety of dimension `n` over\nan algebraically closed field `k`. Let `α` be an `r`-cycle and `β` an `s`-cycle on `X` which\nintersect properly, so that `α · β` is defined, and assume `α ∼_rat 0`. Then `α · β ∼_rat 0`.\n\nThe product is the intersection product of Tag 0B08, an `(r + s - n)`-cycle.",
      "statement": "theorem torFormulaCycleIntersectionProduct_mem_rationalEquivalences (k : Type u) [Field k]\n    [IsAlgClosed k] {X : Scheme.{u}} (p : X ⟶ Spec (.of k)) [IsProjectiveVariety k p]\n    (hX : IsRegular X) {n : ℕ} (hn : topologicalKrullDim X = (n : WithBot ℕ∞)) {r s : ℤ}\n    (α : CycleGroup (fieldChowSituation k) p r) (β : CycleGroup (fieldChowSituation k) p s)\n    (hαβ : AlgebraicCycle.IntersectProperly α.val β.val)\n    (hα : α ∈ rationalEquivalences (fieldChowSituation k) p r) :\n    haveI : IsLocallyNoetherian X := isLocallyNoetherian_of_isRegular hX\n    (⟨torFormulaCycleIntersectionProduct (fieldChowSituation k) p hX (r + s - n) α.val β.val,\n        torFormulaCycleIntersectionProduct_mem_cyclesOfDimension (fieldChowSituation k) p hX\n          (r + s - n) α.val β.val⟩ :\n      CycleGroup (fieldChowSituation k) p (r + s - n)) ∈\n      rationalEquivalences (fieldChowSituation k) p (r + s - n)",
@@ -2561,10 +2561,10 @@
     {
      "name": "Stacks.Intersection.TwoPlanes.exists_isSmoothVariety_closedPoint_subvarieties_completion",
      "kind": "theorem",
-     "line": 189,
+     "line": 190,
      "private": false,
      "doc": "**Tag 0B2S, \"To make an actual example\": the situation of the example exists.** There are a\nsmooth (that is, nonsingular) variety `X` of dimension `4` over `ℂ`, a closed point `p ∈ X`, and\nintegral closed subschemes (closed subvarieties) `V, W ⊂ X`, with a ring isomorphism\n`e : 𝒪_{X, p}^∧ ≅ ℂ[[x, y, z, w]]` carrying the ideal of `V` to `(xz, xw, yz, yw)` and the ideal of\n`W` to `(x - z, y - w)`; for them `length_{𝒪_{X, p}} 𝒪_{X, p} ⧸ (I_V + I_W) = 3` and\n`e(X, V · W, p) = 2`.\n\nThe instance is `X = 𝔸⁴_ℂ`, `p` the origin, `V` the image of `𝔸² → 𝔸⁴`,\n`(s, t) ↦ (s² - 1, t, s (s² - 1), s t)`, which identifies `(1, 0)` and `(-1, 0)` and has two\ntransverse smooth branches at `p`, and `W` the plane `c = d = 0` through `p`.",
-     "statement": "theorem exists_isSmoothVariety_closedPoint_subvarieties_completion :\n    ∃ (X : Scheme.{0}) (f : X ⟶ Spec (CommRingCat.of ℂ)), IsSmoothVariety ℂ f ∧\n      topologicalKrullDim X = 4 ∧\n      ∃ (p : X) (V W : X.IdealSheafData), IsClosed ({p} : Set X) ∧\n        IsIntegral V.subscheme ∧ IsIntegral W.subscheme ∧\n        (∃ e : AdicCompletion (maximalIdeal (X.presheaf.stalk p)) (X.presheaf.stalk p) ≃+*\n            MvPowerSeries (Fin 4) ℂ,\n          ((IdealSheafData.stalk V p).map (algebraMap _ (AdicCompletion _ _))).map e =\n              unionOfPlanes ∧\n            ((IdealSheafData.stalk W p).map (algebraMap _ (AdicCompletion _ _))).map e =\n              diagonalPlane) ∧\n        Module.length (X.presheaf.stalk p)\n            ((X.presheaf.stalk p) ⧸ IdealSheafData.stalk (V ⊔ W) p) = 3 ∧\n          Stacks.Intersection.intersectionMultiplicity V W p = 2",
+     "statement": "theorem exists_isSmoothVariety_closedPoint_subvarieties_completion :\n    ∃ (X : Scheme.{0}) (f : X ⟶ Spec (CommRingCat.of ℂ)), IsSmoothVariety ℂ f ∧\n      topologicalKrullDim X = 4 ∧\n      ∃ (p : X) (V W : X.IdealSheafData), IsClosed ({p} : Set X) ∧\n        IsIntegral V.subscheme ∧ IsIntegral W.subscheme ∧\n        (∃ e : AdicCompletion (maximalIdeal (X.presheaf.stalk p)) (X.presheaf.stalk p) ≃+*\n            MvPowerSeries (Fin 4) ℂ,\n          ((IdealSheafData.stalk V p).map (algebraMap _ (AdicCompletion _ _))).map\n                (RingHomClass.toRingHom e) = unionOfPlanes ∧\n            ((IdealSheafData.stalk W p).map (algebraMap _ (AdicCompletion _ _))).map\n                (RingHomClass.toRingHom e) = diagonalPlane) ∧\n        Module.length (X.presheaf.stalk p)\n            ((X.presheaf.stalk p) ⧸ IdealSheafData.stalk (V ⊔ W) p) = 3 ∧\n          Stacks.Intersection.intersectionMultiplicity V W p = 2",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -3768,7 +3768,7 @@
     {
      "name": "Stacks.SheafOfModules.kernelTensorGeneratingSections",
      "kind": "def",
-     "line": 670,
+     "line": 668,
      "private": false,
      "doc": "**Stacks 0B3B.** Let `L` be an invertible sheaf of modules on a locally ringed space, let\n`s : I → Γ(X, L)` be global sections generating `L`, and let `F` be the kernel of the induced map\n`O_X^{⊕I} ⟶ L`. Then `F ⊗ L` is generated by global sections, by the Koszul sections\n`e_i ⊗ s_j − e_j ⊗ s_i`.",
      "statement": "noncomputable def kernelTensorGeneratingSections (g : L.GeneratingSections) :\n    ((((Stacks.SheafOfModules.Tensor.sheafTensor.{u, u, u, u, u}\n        (⟨X.presheaf, X.IsSheaf⟩ : Sheaf (JX X) CommRingCat.{u})).obj ((kernel g.π))).obj\n        (L))).GeneratingSections",
@@ -4475,7 +4475,7 @@
     {
      "name": "AlgebraicGeometry.isIso_of_invertibleCurveDegree_eq_of_hom_ne_zero",
      "kind": "theorem",
-     "line": 721,
+     "line": 722,
      "private": false,
      "doc": "**A nonzero morphism of invertible modules of equal degree is an isomorphism**, on a proper\ncurve over a field.",
      "statement": "theorem isIso_of_invertibleCurveDegree_eq_of_hom_ne_zero [IsCurve k f] [IsProper f]\n    (hdim : topologicalKrullDim X ≤ 1) (N L : X.Modules)\n    [hN : SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property N]\n    [hL : SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property L]\n    (φ : N ⟶ L) (hφ : φ ≠ 0)\n    (heq : invertibleCurveDegree k f hdim N = invertibleCurveDegree k f hdim L) : IsIso φ",
@@ -4489,7 +4489,7 @@
     {
      "name": "AlgebraicGeometry.invertibleCurveDegree_eq_of_isIso",
      "kind": "theorem",
-     "line": 747,
+     "line": 749,
      "private": false,
      "doc": "**An isomorphism of invertible modules preserves the degree**, on a proper scheme of\ndimension at most one over a field.",
      "statement": "theorem invertibleCurveDegree_eq_of_isIso [IsProper f] (hdim : topologicalKrullDim X ≤ 1)\n    (N L : X.Modules)\n    [hN : SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property N]\n    [hL : SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property L]\n    (φ : N ⟶ L) [IsIso φ] :\n    invertibleCurveDegree k f hdim N = invertibleCurveDegree k f hdim L",
@@ -6968,7 +6968,7 @@
     {
      "name": "AlgebraicGeometry.isAmple_iff_invertibleCurveDegree_pos",
      "kind": "theorem",
-     "line": 154,
+     "line": 155,
      "private": false,
      "doc": "**[Stacks, Tag 0B5X].** Let `k` be a field, `X` a proper curve over `k` and `𝓛` an invertible\n`𝒪_X`-module. Then `𝓛` is ample if and only if `deg(𝓛) > 0`.\n\nThe forward direction is `AlgebraicGeometry.invertibleCurveDegree_pos_of_isAmple_of_isCurve` of\n`./CurveInputs.lean`. The converse composes the source's second paragraph,\n`AlgebraicGeometry.hasAffinePowerOfDegreePos_of_isCurve` of `./CurveSection.lean`, with its third,\nwhich enters through `AlgebraicGeometry.isAmple_of_exists_tensorPower_section_of_isCurve` above.\n\n`hdim` is an explicit argument because `AlgebraicGeometry.invertibleCurveDegree` takes the\ndimension bound as one; on a curve it is `le_of_eq (IsCurve.topologicalKrullDim_eq_one f)`, and it\nis an unused argument of that definition, so any two proofs of it give the same degree.",
      "statement": "public theorem isAmple_iff_invertibleCurveDegree_pos [IsCurve k f] [IsProper f]\n    (hdim : topologicalKrullDim X ≤ 1) (L : X.Modules)\n    [SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property L] :\n    Scheme.Modules.IsAmple X L ↔ 0 < invertibleCurveDegree k f hdim L",
@@ -6982,7 +6982,7 @@
     {
      "name": "AlgebraicGeometry.invertibleCurveDegree_pos_of_isAmple_of_isCurve",
      "kind": "theorem",
-     "line": 241,
+     "line": 243,
      "private": false,
      "doc": "**The forward direction of [Stacks, Tag 0B5X], at the source's hypotheses.** On a proper\ncurve over a field an ample invertible module has positive degree.\n\nThis is `AlgebraicGeometry.invertibleCurveDegree_pos_of_isAmple_of_devissage` with each of its\nfour inputs supplied by the theorems above.\n\nThe converse implication is `AlgebraicGeometry.isAmple_iff_invertibleCurveDegree_pos` of\n`CurveAmple.lean`, which states both directions.",
      "statement": "public theorem invertibleCurveDegree_pos_of_isAmple_of_isCurve [IsCurve k f] [IsProper f]\n    (hdim : topologicalKrullDim X ≤ 1) (L : X.Modules)\n    [SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property L]\n    (hL : Scheme.Modules.IsAmple X L) :\n    0 < invertibleCurveDegree k f hdim L",
@@ -7098,7 +7098,7 @@
     {
      "name": "AlgebraicGeometry.TorFormula.torFormulaCycleIntersectionProduct_mem_rationalEquivalences_of_isQuasiProjectiveVariety",
      "kind": "theorem",
-     "line": 197,
+     "line": 199,
      "private": false,
      "doc": "**Stacks Project, Tag 0B61 for Theorem 0B1V.** Let `X` be a nonsingular quasi-projective\nvariety of dimension `n` over an algebraically closed field `k`. Let `α` be an `r`-cycle and `β`\nan `s`-cycle on `X` which intersect properly, and assume `α ∼_rat 0`. Then `α · β ∼_rat 0`.\n\n`X` is an open subscheme of a closed subvariety `X̄ ⊆ 𝐏^N` of the same dimension, inside the\nnonsingular locus of `X̄`, and the proof of Tag 0B1V runs on such an open subscheme.",
      "statement": "theorem torFormulaCycleIntersectionProduct_mem_rationalEquivalences_of_isQuasiProjectiveVariety\n    (k : Type u) [Field k] [IsAlgClosed k] {X : Scheme.{u}} (p : X ⟶ Spec (.of k))\n    [IsQuasiProjectiveVariety k p] (hX : IsRegular X) {n : ℕ}\n    (hn : topologicalKrullDim X = (n : WithBot ℕ∞)) {r s : ℤ}\n    (α : CycleGroup (fieldChowSituation k) p r) (β : CycleGroup (fieldChowSituation k) p s)\n    (hαβ : AlgebraicCycle.IntersectProperly α.val β.val)\n    (hα : α ∈ rationalEquivalences (fieldChowSituation k) p r) :\n    haveI : IsLocallyNoetherian X := isLocallyNoetherian_of_isRegular hX\n    (⟨torFormulaCycleIntersectionProduct (fieldChowSituation k) p hX (r + s - n) α.val β.val,\n        torFormulaCycleIntersectionProduct_mem_cyclesOfDimension (fieldChowSituation k) p hX\n          (r + s - n) α.val β.val⟩ :\n      CycleGroup (fieldChowSituation k) p (r + s - n)) ∈\n      rationalEquivalences (fieldChowSituation k) p (r + s - n)",
@@ -10190,7 +10190,7 @@
     {
      "name": "AlgebraicGeometry.compactSpace_of_irreducibleSpace_grpObj",
      "kind": "instance",
-     "line": 278,
+     "line": 268,
      "private": false,
      "doc": "**Stacks Project, Tag 0B7P.** An irreducible group scheme over a field is quasi-compact.",
      "statement": "instance compactSpace_of_irreducibleSpace_grpObj\n    (k : Type u) [Field k] (G : Over (Spec (.of k))) [GrpObj G]\n    [IrreducibleSpace G.left] : CompactSpace G.left",
@@ -11021,7 +11021,7 @@
     {
      "name": "Stacks.SheafOfModules.LocallyFiniteFree.isLocallyFiniteFreeSummand_of_isInvertible",
      "kind": "theorem",
-     "line": 1188,
+     "line": 1182,
      "private": false,
      "doc": "**Stacks Project, Tag 0B8K.** An invertible sheaf of modules is locally a direct\nsummand of a finite free sheaf.",
      "statement": "theorem isLocallyFiniteFreeSummand_of_isInvertible\n    (X : RingedSpace.{u, w}) (L : _root_.SheafOfModules.{u} (ringSheaf X))\n    [HasWeakSheafify (Opens.grothendieckTopology X.carrier) AddCommGrpCat.{u}]\n    [(Opens.grothendieckTopology X.carrier).WEqualsLocallyBijective AddCommGrpCat.{u}]\n    [∀ U : Opens X,\n      HasWeakSheafify (Opens.grothendieckTopology (X.restrict U.isOpenEmbedding).carrier)\n        AddCommGrpCat.{u}]\n    [∀ U : Opens X,\n      (Opens.grothendieckTopology\n        (X.restrict U.isOpenEmbedding).carrier).WEqualsLocallyBijective\n        AddCommGrpCat.{u}]\n    (hL : AlgebraicGeometry.SheafOfModules.IsInvertible X.presheaf\n      (Presheaf.isSheaf_comp_of_isSheaf _ X.presheaf\n        (forget₂ CommRingCat.{u} RingCat.{u}) X.IsSheaf) L) :\n    ∀ x : X, ∃ (U : Opens X) (_ : x ∈ U) (n : ℕ),\n      Nonempty (Retract ((modulePullback (X.ofRestrict U.isOpenEmbedding)).obj L)\n        (_root_.SheafOfModules.free (ULift.{u} (Fin n))))",
@@ -11473,7 +11473,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Topology/Sheaves/Cohomology/CechToCohomology/DegreeOneComparison.lean",
-      "line": 853
+      "line": 849
      }
     }
    ]
@@ -11817,7 +11817,7 @@
     {
      "name": "AlgebraicGeometry.isDiscreteValuationRing_stalk_tfae_of_isCurve",
      "kind": "theorem",
-     "line": 145,
+     "line": 150,
      "private": false,
      "doc": "**Items (1), (2) and (3) of [Stacks, Tag 0B8Y].** At a closed point `x` of a curve over a\nfield the local ring `𝒪_{X,x}` is regular if and only if it is normal if and only if it is a\ndiscrete valuation ring.",
      "statement": "public theorem isDiscreteValuationRing_stalk_tfae_of_isCurve [IsCurve k f] {x : X}\n    (hx : IsClosed ({x} : Set X)) :\n    List.TFAE [IsRegularLocalRing (X.presheaf.stalk x), IsNormalRing (X.presheaf.stalk x),\n      IsDiscreteValuationRing (X.presheaf.stalk x)]",
@@ -11849,7 +11849,7 @@
     {
      "name": "AlgebraicGeometry.isEffectiveCartierDivisor_closedPoint_tfae_of_isCurve",
      "kind": "theorem",
-     "line": 132,
+     "line": 136,
      "private": false,
      "doc": "At a closed point `x` of a curve over a field the following are equivalent: `𝒪_{X,x}` is\nregular; `𝒪_{X,x}` is normal; `𝒪_{X,x}` is a discrete valuation ring; and the sheaf of ideals of\nthe reduced closed subscheme `{x}` is an invertible `𝒪_X`-module, which is to say that `x` is an\neffective Cartier divisor on `X`.",
      "statement": "public theorem isEffectiveCartierDivisor_closedPoint_tfae_of_isCurve [IsCurve k f] {x : X}\n    (hx : IsClosed ({x} : Set X)) :\n    List.TFAE [IsRegularLocalRing (X.presheaf.stalk x), IsNormalRing (X.presheaf.stalk x),\n      IsDiscreteValuationRing (X.presheaf.stalk x),\n      Stacks.Divisors.IsEffectiveCartierDivisor\n        (Scheme.IdealSheafData.vanishingIdeal (⟨{x}, hx⟩ : Closeds X))]",
@@ -11876,7 +11876,7 @@
     {
      "name": "AlgebraicGeometry.smoothAt_closedPoint_tfae_of_isCurve_of_isSeparable",
      "kind": "theorem",
-     "line": 49,
+     "line": 53,
      "private": false,
      "doc": "**Smoothness at a closed point of a curve, for a separable residue field.** Let `k` be a field,\nlet `X` be a curve over `k` and let `x` be a closed point of `X` whose residue field is separable\nover `k`. Then the following are equivalent: `𝒪_{X,x}` is regular; `𝒪_{X,x}` is normal; `𝒪_{X,x}`\nis a discrete valuation ring; the sheaf of ideals of the reduced closed subscheme `{x}` is an\ninvertible `𝒪_X`-module, which is to say that `x` is an effective Cartier divisor on `X`; and\n`X → Spec k` is smooth at `x`.",
      "statement": "public theorem smoothAt_closedPoint_tfae_of_isCurve_of_isSeparable [IsCurve k f] {x : X}\n    (hx : IsClosed ({x} : Set X))\n    (hsep : letI : Algebra k (X.residueField x) :=\n        ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop ≫ X.Γevaluation x).hom.toAlgebra\n      Algebra.IsTranscendentalSeparable k (X.residueField x)) :\n    List.TFAE [IsRegularLocalRing (X.presheaf.stalk x), IsNormalRing (X.presheaf.stalk x),\n      IsDiscreteValuationRing (X.presheaf.stalk x),\n      Stacks.Divisors.IsEffectiveCartierDivisor\n        (Scheme.IdealSheafData.vanishingIdeal (⟨{x}, hx⟩ : Closeds X)),\n      InfinitesimalLifting.SmoothAt f x]",
@@ -11900,7 +11900,7 @@
     {
      "name": "AlgebraicGeometry.smoothAt_closedPoint_tfae_of_isCurve_of_perfectField",
      "kind": "theorem",
-     "line": 73,
+     "line": 77,
      "private": false,
      "doc": "**Smoothness at a closed point of a curve, over a perfect field.** Let `k` be a perfect field,\nlet `X` be a curve over `k` and let `x` be a closed point of `X`. Then the following are\nequivalent: `𝒪_{X,x}` is regular; `𝒪_{X,x}` is normal; `𝒪_{X,x}` is a discrete valuation ring; the\nsheaf of ideals of the reduced closed subscheme `{x}` is an invertible `𝒪_X`-module, which is to\nsay that `x` is an effective Cartier divisor on `X`; and `X → Spec k` is smooth at `x`.",
      "statement": "public theorem smoothAt_closedPoint_tfae_of_isCurve_of_perfectField [PerfectField k] [IsCurve k f]\n    {x : X} (hx : IsClosed ({x} : Set X)) :\n    List.TFAE [IsRegularLocalRing (X.presheaf.stalk x), IsNormalRing (X.presheaf.stalk x),\n      IsDiscreteValuationRing (X.presheaf.stalk x),\n      Stacks.Divisors.IsEffectiveCartierDivisor\n        (Scheme.IdealSheafData.vanishingIdeal (⟨{x}, hx⟩ : Closeds X)),\n      InfinitesimalLifting.SmoothAt f x]",
@@ -11968,7 +11968,7 @@
     {
      "name": "AlgebraicGeometry.isZero_cohomologyOverField_one_of_two_mul_genus_sub_one_le_invertibleCurveDegree",
      "kind": "theorem",
-     "line": 641,
+     "line": 642,
      "private": false,
      "doc": "**[Stacks, Tag 0B90].** Let `k` be an algebraically closed field, let `X` be a proper curve\nover `k` and let `g = dim_k H¹(X, 𝒪_X)`. Then `H¹(X, ℒ) = 0` for every invertible\n`𝒪_X`-module `ℒ` with `deg(ℒ) ≥ 2g - 1`.\n\nLet `𝒩` be the invertible module of [Stacks, Tag 0B8Z] (2), of degree `g - dim_k H⁰(X, 𝒪_X)`.\nThen `ℒ ⊗ 𝒩^{⊗ -1}` has degree `deg(ℒ) - g + dim_k H⁰(X, 𝒪_X)`, so\n\n`dim_k H⁰(ℒ ⊗ 𝒩^{⊗ -1}) - dim_k H¹(ℒ ⊗ 𝒩^{⊗ -1}) = deg(ℒ) - 2g + 2 dim_k H⁰(X, 𝒪_X) ≥ 1`\n\nbecause `dim_k H⁰(X, 𝒪_X) ≥ 1` on a proper integral scheme; hence `ℒ ⊗ 𝒩^{⊗ -1}` has a nonzero\nglobal section and `isZero_cohomologyOverField_one_of_tensorInverse_section` applies.",
      "statement": "public theorem isZero_cohomologyOverField_one_of_two_mul_genus_sub_one_le_invertibleCurveDegree\n    [IsAlgClosed k] [IsProper f] [IsCurve k f] (L : X.Modules)\n    (hL : SheafOfModules.IsInvertible X.sheaf.obj X.ringCatSheaf.property L)\n    (hdeg : 2 * (genus f : ℤ) - 1 ≤ @invertibleCurveDegree k _ X f _\n      (IsCurve.topologicalKrullDim_eq_one (k := k) (f := f)).le L hL) :\n    IsZero (cohomologyOverField k f L 1)",
@@ -12642,7 +12642,7 @@
     {
      "name": "Stacks.Hilbert.smoothOfRelativeDimension_and_isProper_of_isCurve",
      "kind": "theorem",
-     "line": 134,
+     "line": 135,
      "private": false,
      "doc": "**Stacks Project, Tag 0B9I, (1), smoothness and properness.** Let `X` be a smooth proper\ncurve over a field `k`. Every scheme representing the degree-`d` Hilbert functor of `X` is smooth\nof relative dimension `d` and proper over `k`.\n\nSmoothness is Tag 0B9H; properness follows by induction on `d` from the point-addition morphisms\n`H^d ×_k X ⟶ H^{d+1}` of Tag 0B9G, which are finite locally free of degree `d + 1`, hence\nsurjective, so that `H^{d+1}` is universally closed over `k` (Tag 03GN), and separated by Tag\n0B98.",
      "statement": "theorem smoothOfRelativeDimension_and_isProper_of_isCurve [IsProper f] [IsCurve k f] [Smooth f]\n    (d : ℕ) (H : Over (Spec (.of k))) (hH : RepresentsHilbertFunctorOfRank (Over.mk f) H d) :\n    SmoothOfRelativeDimension d H.hom ∧ IsProper H.hom",
@@ -12656,7 +12656,7 @@
     {
      "name": "Stacks.Hilbert.isVariety_and_topologicalKrullDim_of_isCurve",
      "kind": "theorem",
-     "line": 189,
+     "line": 190,
      "private": false,
      "doc": "**Stacks Project, Tag 0B9I, (1), the varieties.** Let `X` be a geometrically irreducible\nsmooth proper curve over a field `k`. Every scheme representing the degree-`d` Hilbert functor of\n`X` is a variety of dimension `d` over `k`.\n\nBy induction on `d`: `H^0` is a point, and `H^{d+1}` is the image of the irreducible scheme\n`H^d ×_k X` (Tag 038F) under the surjective point-addition morphism of Tag 0B9G; smooth and\nconnected over a field it is integral, and its dimension is its relative dimension `d`.",
      "statement": "theorem isVariety_and_topologicalKrullDim_of_isCurve [IsProper f] [IsCurve k f] [Smooth f]\n    [GeometricallyIrreducible f] (d : ℕ) (H : Over (Spec (.of k)))\n    (hH : RepresentsHilbertFunctorOfRank (Over.mk f) H d) :\n    IsVariety k H.hom ∧ topologicalKrullDim H.left = d",
@@ -12670,7 +12670,7 @@
     {
      "name": "Stacks.Hilbert.rationalPointsEquivEffectiveCartierDivisors",
      "kind": "def",
-     "line": 232,
+     "line": 234,
      "private": false,
      "doc": "**Stacks Project, Tag 0B9I, (2).** Let `X` be a smooth proper curve over a field `k` and `H`\na scheme representing the degree-`d` Hilbert functor of `X`. For a field extension `k'/k`, the\n`k'`-rational points of `H` correspond bijectively to the effective Cartier divisors of degree\n`d` on `X_{k'}`: the closed subschemes of `X_{k'}` which are effective Cartier divisors, finite\nlocally free of rank `d` over `k'`.\n\nThe correspondence is representability; every degree-`d` family over `k'` is an effective\nCartier divisor by Tag 0B9D.",
      "statement": "def rationalPointsEquivEffectiveCartierDivisors [IsProper f] [IsCurve k f] [Smooth f] (d : ℕ)\n    (H : Over (Spec (.of k))) (hH : RepresentsHilbertFunctorOfRank (Over.mk f) H d)\n    (k' : Type u) [Field k'] [Algebra k k'] :\n    (fieldExtOver k k' ⟶ H) ≃\n      {I : ((Over.pullback (fieldExtOver k k').hom).obj (Over.mk f)).left.IdealSheafData //\n        Stacks.Divisors.IsEffectiveCartierDivisor I ∧\n          Stacks.Morphisms.IsFiniteLocallyFreeOfRank\n            (I.subschemeι ≫ ((Over.pullback (fieldExtOver k k').hom).obj (Over.mk f)).hom) d}",
@@ -12703,7 +12703,7 @@
     {
      "name": "Stacks.Hilbert.Curve.rationalPointsEquiv",
      "kind": "def",
-     "line": 156,
+     "line": 157,
      "private": false,
      "doc": "**Stacks Project, Tag 0B9I, part (2).** Let `X` be a geometrically irreducible smooth proper\ncurve over a field `k`, let `H` represent its degree-`d` Hilbert functor and let `k'/k` be a field\nextension. The `k'`-rational points of `H` are in bijection with the effective Cartier divisors of\ndegree `d` on `X_{k'}`: the closed subschemes of `X_{k'}` which are effective Cartier divisors and\nfinite locally free of degree `d` over `k'`.",
      "statement": "def rationalPointsEquiv {k' : Type u} [Field k'] [Algebra k k'] [IsCurve k f]\n    [GeometricallyIrreducible f] [Smooth f] [IsProper f] (d : ℕ) (H : Over (Spec (.of k)))\n    (hH : RepresentsHilbertFunctorOfRank (Over.mk f) H d) :\n    (Over.mk (Spec.map (CommRingCat.ofHom (algebraMap k k'))) ⟶ H) ≃\n    {I : ((Over.pullback (Over.mk (Spec.map (CommRingCat.ofHom (algebraMap k k')))).hom).obj\n          (Over.mk f)).left.IdealSheafData //\n      Stacks.Divisors.IsEffectiveCartierDivisor I ∧\n        Stacks.Morphisms.IsFiniteLocallyFreeOfRank (I.subschemeι ≫\n          ((Over.pullback (Over.mk (Spec.map (CommRingCat.ofHom (algebraMap k k')))).hom).obj\n            (Over.mk f)).hom) d}",
@@ -12765,7 +12765,7 @@
     {
      "name": "Stacks.Hilbert.isRelativeEffectiveCartierDivisor_univ_iso_prod_and_restrict_picardClass",
      "kind": "theorem",
-     "line": 303,
+     "line": 305,
      "private": false,
      "doc": "**Stacks Project, Tag 0B9J.** Let `X` be a smooth proper curve over a field `k`, let `d ≥ 0`,\nand let `H` and `H'` be schemes representing the Hilbert functors `Hilb^d_{X/k}` and\n`Hilb^{d+1}_{X/k}` (they exist by Tag 0B9I). Write `D_univ ⊆ X ×_k H'` for the universal closed\nsubscheme. Then\n\n* `D_univ` is a relative effective Cartier divisor over `H'` (Tag 0B9D);\n* `D_univ` is isomorphic as a scheme to `H ×_k X`, by an isomorphism under which the inclusion\n  `D_univ ⊆ X ×_k H'` becomes `(D, x) ↦ (x, D + x)`, the point and point addition\n  `Stacks.Hilbert.addPoint` of Tag 0B9G (see the proof of Tag 0B9G);\n* in particular `D_univ` is an effective Cartier divisor on `X ×_k H'` and its sheaf\n  `𝒪(D_univ)` is invertible;\n* for a `k`-rational point `[D]` of `H'`, classifying the effective Cartier divisor `D` of degree\n  `d + 1` on the fibre `[D] × X = X ×_k k`, the restriction of `𝒪(D_univ)` to that fibre is\n  `𝒪_X(D)`, as classes in the Picard group of the fibre.\n\nThe source assumes `X` geometrically irreducible, as in Tag 0B9I; that hypothesis is not used, and\nis dropped.",
      "statement": "theorem isRelativeEffectiveCartierDivisor_univ_iso_prod_and_restrict_picardClass [IsProper f]\n    [IsCurve k f] [Smooth f] (d : ℕ) (H H' : Over (Spec (.of k)))\n    (hH : RepresentsHilbertFunctorOfRank (Over.mk f) H d)\n    (hH' : RepresentsHilbertFunctorOfRank (Over.mk f) H' (d + 1)) :\n    haveI : SmoothOfRelativeDimension 1 (Over.mk f).hom :=\n      smoothOfRelativeDimension_one_of_isCurve k f\n    haveI : IsSeparated (Over.mk f).hom := inferInstanceAs (IsSeparated f)\n    Stacks.Divisors.IsRelativeEffectiveCartierDivisor ((Over.pullback H'.hom).obj (Over.mk f)).hom\n        (hH'.family (𝟙 H')).ideal ∧\n      (∃ e : (H ⨯ Over.mk f).left ≅ (hH'.family (𝟙 H')).ideal.subscheme,\n        e.hom ≫ (hH'.family (𝟙 H')).ideal.subschemeι ≫ pullback.fst f H'.hom =\n            (prod.snd : H ⨯ Over.mk f ⟶ Over.mk f).left ∧\n          e.hom ≫ (hH'.family (𝟙 H')).ideal.subschemeι ≫ pullback.snd f H'.hom =\n            (addPoint hH hH').left) ∧\n      Stacks.Divisors.IsEffectiveCartierDivisor (hH'.family (𝟙 H')).ideal ∧\n      AlgebraicGeometry.SheafOfModules.IsInvertible _\n        (_root_.structureSheafRing\n          ((Over.pullback H'.hom).obj (Over.mk f)).left.toRingedSpace).property\n        (Stacks.Divisors.invertibleSheaf' (hH'.family (𝟙 H')).ideal) ∧\n      ∀ x : Over.mk (𝟙 (Spec (.of k))) ⟶ H',\n        Stacks.Picard.schemePullbackClass (familyBaseChangeMap (Over.mk f) x)\n          (hH'.family (𝟙 H')).picardClass = (hH'.family x).picardClass",
@@ -13142,7 +13142,7 @@
     {
      "name": "Stacks.RigidifiedPicard.exists_representableBy_cohomologyLocus",
      "kind": "theorem",
-     "line": 282,
+     "line": 283,
      "private": false,
      "doc": "**[Stacks, Tag 0B9X].** Let `k` be a field and `X` a smooth projective curve of genus `g` over\n`k` with a rational point `σ`. The open subfunctor `F ⊆ Pic_{X/k,σ}` of [Stacks, Tag 0B9V] is\nrepresentable by an open subscheme of `Hilb^g_{X/k}`.",
      "statement": "theorem exists_representableBy_cohomologyLocus (k : Type u) [Field k] {X : Scheme.{u}}\n    (f : X ⟶ Spec (.of k)) [IsCurve k f] [Smooth f] (hproj : IsProjectiveMorphism f)\n    (σ : Spec (.of k) ⟶ X) (hσ : σ ≫ f = 𝟙 _) :\n    haveI : IsProper f := isProper_of_isProjectiveMorphism f hproj\n    haveI : GeometricallyIrreducible f := geometricallyIrreducible_of_isCurve_of_section k f σ hσ\n    haveI : SmoothOfRelativeDimension 1 f := smoothOfRelativeDimension_one_of_isCurve k f\n    ∀ (H : Over (Spec (.of k)))\n      (_ : Stacks.Hilbert.RepresentsHilbertFunctorOfRank (Over.mk f) H (genus f)),\n      ∃ W : H.left.Opens, Nonempty ((cohomologyLocus f σ hσ).toFunctor.RepresentableBy\n        (Over.mk (W.ι ≫ H.hom)))",
@@ -13162,7 +13162,7 @@
     {
      "name": "AlgebraicGeometry.exists_invertible_baseChangeTwist_finrank_eq_one_of_isSepClosed",
      "kind": "theorem",
-     "line": 438,
+     "line": 439,
      "private": false,
      "doc": "**Stacks Project, Tag 0B9Y.** Let `k` be a separably closed field, `X` a smooth projective\ncurve over `k`, `K/k` a field extension and `X' = X_K` the base change, given as any pullback\nsquare with `X ⟶ Spec k ⟵ Spec K`. For every invertible sheaf `L` on `X'` there is an invertible\nsheaf `L₀` on `X` with\n\n`dim_K H⁰(X', L ⊗ p^*L₀) = 1` and `dim_K H¹(X', L ⊗ p^*L₀) = 0`.\n\nThe proof is the source's: the start of the descending induction is\n`AlgebraicGeometry.ampleTwistStart`, its step is `AlgebraicGeometry.pointIdealTwistStep`, and the\ninduction joining them is `AlgebraicGeometry.exists_hasPrescribedLowCohomology_one`, whose\ncohomology is Tag 0B8Z's step lemma. The genus `g` of the source occurs in neither the assertion\nnor the proof and is not a parameter. This form, for an arbitrary pullback square, is the one\n`Stacks.PicardFunctor.TwistToNormalized` quantifies over.",
      "statement": "theorem exists_invertible_baseChangeTwist_finrank_eq_one_of_isSepClosed\n    (k K : Type u) [Field k] [IsSepClosed k] [Field K] [Algebra k K]\n    {X X' : Scheme.{u}} (f : X ⟶ Spec (.of k)) (f' : X' ⟶ Spec (.of K)) (p : X' ⟶ X)\n    (hp : IsPullback p f' f (Spec.map (CommRingCat.ofHom (algebraMap k K))))\n    [IsCurve k f] [Smooth f] (hproj : IsProjective f)\n    (L : X'.Modules) [Stacks.Ample.IsInvertibleModule X' L] :\n    ∃ L₀ : X.Modules, Stacks.Ample.IsInvertibleModule X L₀ ∧\n      Module.finrank K (cohomologyOverField K f' (baseChangeTwist p L L₀) 0) = 1 ∧\n      Module.finrank K (cohomologyOverField K f' (baseChangeTwist p L L₀) 1) = 0",
@@ -13176,7 +13176,7 @@
     {
      "name": "AlgebraicGeometry.exists_finrank_cohomologyOverField_add_schemePullbackClass_eq_one",
      "kind": "theorem",
-     "line": 501,
+     "line": 504,
      "private": false,
      "doc": "Let `k` be a separably closed field, `X` a smooth proper curve over `k`, `K/k` a field\nextension and `p : X_K ⟶ X` the projection of the base change. For every Picard class `c` on\n`X_K` (the class of an invertible `𝓛`) there is a Picard class `c₀` on `X` (the class of an\ninvertible `𝓛₀`) such that the class `c + p^*c₀` (that of `𝓛 ⊗ 𝓛₀|_{X_K}`) has\n\n`dim_K H⁰(X_K, c + p^*c₀) = 1` and `H¹(X_K, c + p^*c₀) = 0`.",
      "statement": "theorem exists_finrank_cohomologyOverField_add_schemePullbackClass_eq_one\n    [IsSepClosed k] [IsProper f] [IsCurve k f] [Smooth f] (c : Stacks.Picard.ofScheme 𝔛) :\n    ∃ c₀ : Stacks.Picard.ofScheme X,\n      Module.finrank K (cohomologyOverField K 𝔣\n        (Stacks.Picard.picardRepresentative (𝔛).toRingedSpace\n          (c + Stacks.Picard.schemePullbackClass 𝔭 c₀)).obj 0) = 1 ∧\n      IsZero (cohomologyOverField K 𝔣\n        (Stacks.Picard.picardRepresentative (𝔛).toRingedSpace\n          (c + Stacks.Picard.schemePullbackClass 𝔭 c₀)).obj 1)",
@@ -13190,7 +13190,7 @@
     {
      "name": "AlgebraicGeometry.exists_invertible_baseChangeTwist_finrank_cohomologyOverField_eq_one_of_isSepClosed",
      "kind": "theorem",
-     "line": 522,
+     "line": 526,
      "private": false,
      "doc": "Let `k` be a separably closed field, `X` a smooth proper curve over `k`, `K/k` a field\nextension and `p : X_K ⟶ X` the projection of the base change. For every invertible\n`𝒪_{X_K}`-module `𝓛` there is an invertible `𝒪_X`-module `𝓛₀` with\n\n`dim_K H⁰(X_K, 𝓛 ⊗ p^*𝓛₀) = 1` and `dim_K H¹(X_K, 𝓛 ⊗ p^*𝓛₀) = 0`.",
      "statement": "theorem exists_invertible_baseChangeTwist_finrank_cohomologyOverField_eq_one_of_isSepClosed\n    [IsSepClosed k] [IsProper f] [IsCurve k f] [Smooth f]\n    (L : (𝔛).Modules) [hL : Stacks.Ample.IsInvertibleModule 𝔛 L] :\n    ∃ L₀ : X.Modules, Stacks.Ample.IsInvertibleModule X L₀ ∧\n      Module.finrank K (cohomologyOverField K 𝔣 (baseChangeTwist 𝔭 L L₀) 0) = 1 ∧\n      Module.finrank K (cohomologyOverField K 𝔣 (baseChangeTwist 𝔭 L L₀) 1) = 0",
@@ -13238,7 +13238,7 @@
     {
      "name": "Stacks.RigidifiedPicard.exists_grp_iso_functor_of_isSepClosed",
      "kind": "theorem",
-     "line": 301,
+     "line": 302,
      "private": false,
      "doc": "**[Stacks, Tag 0B9Z].** The Picard functor of a smooth projective curve `X` over a separably\nclosed field `k` is representable: for a rational point `σ`, the rigidified Picard functor\n`Pic_{X/k,σ} ≅ Pic_{X/k}` is represented by a group scheme over `k`.",
      "statement": "theorem exists_grp_iso_functor_of_isSepClosed (k : Type u) [Field k] [IsSepClosed k]\n    {X : Scheme.{u}} (f : X ⟶ Spec (.of k)) [IsCurve k f] [Smooth f]\n    (hproj : IsProjectiveMorphism f) :\n    haveI : IsProper f := isProper_of_isProjectiveMorphism f hproj\n    ∃ (σ : Spec (.of k) ⟶ X) (hσ : σ ≫ f = 𝟙 _) (P : Grp (Over (Spec (.of k)))),\n      Nonempty (yonedaGrp.obj P ≅ functor f σ hσ)",
@@ -13471,12 +13471,12 @@
    "tag": "0BAA",
    "declarations": [
     {
-     "name": "AlgebraicGeometry.Scheme.dominantBirational_iff_exists_nonempty_open_iso",
+     "name": "AlgebraicGeometry.Scheme.nonempty_birationalMap_iff_exists_nonempty_open_iso",
      "kind": "theorem",
-     "line": 381,
+     "line": 86,
      "private": false,
-     "doc": "Two irreducible schemes are birational, in the sense of being isomorphic in the category of\nirreducible schemes and dominant rational maps, if and only if they have isomorphic nonempty\nopen subschemes.",
-     "statement": "theorem dominantBirational_iff_exists_nonempty_open_iso [IrreducibleSpace X]\n    [IrreducibleSpace Y] :\n    DominantBirational X Y ↔\n      ∃ (U : X.Opens) (V : Y.Opens),\n        (U : Set X).Nonempty ∧ (V : Set Y).Nonempty ∧ Nonempty (U.toScheme ≅ V.toScheme)",
+     "doc": "Two irreducible schemes are birational in the sense of [Stacks, Tag 0A20] (1), that is, there\nis a birational map between them (an isomorphism in the category of irreducible schemes and\ndominant rational maps), if and only if they have isomorphic nonempty open subschemes.",
+     "statement": "theorem nonempty_birationalMap_iff_exists_nonempty_open_iso [IrreducibleSpace X]\n    [IrreducibleSpace Y] :\n    Nonempty (X.BirationalMap Y) ↔\n      ∃ (U : X.Opens) (V : Y.Opens),\n        (U : Set X).Nonempty ∧ (V : Set Y).Nonempty ∧ Nonempty (U.toScheme ≅ V.toScheme)",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -13485,12 +13485,12 @@
      "comment": "(1)"
     },
     {
-     "name": "AlgebraicGeometry.Scheme.dominantBirationalOver_iff_exists_nonempty_open_iso",
+     "name": "AlgebraicGeometry.Scheme.exists_birationalMap_isOver_iff_exists_nonempty_open_iso",
      "kind": "theorem",
-     "line": 392,
+     "line": 98,
      "private": false,
-     "doc": "Two irreducible schemes over `S` are `S`-birational, in the sense of being isomorphic in the\ncategory of irreducible schemes over `S` and dominant `S`-rational maps, if and only if there are\nnonempty opens `U ⊆ X` and `V ⊆ Y` which are isomorphic over `S`.",
-     "statement": "theorem dominantBirationalOver_iff_exists_nonempty_open_iso [X.Over S] [Y.Over S]\n    [IrreducibleSpace X] [IrreducibleSpace Y] :\n    DominantBirationalOver S X Y ↔\n      ∃ (U : X.Opens) (V : Y.Opens),\n        (U : Set X).Nonempty ∧ (V : Set Y).Nonempty ∧\n          ∃ e : U.toScheme ≅ V.toScheme, e.hom ≫ V.ι ≫ Y ↘ S = U.ι ≫ X ↘ S",
+     "doc": "Two irreducible schemes over `S` are `S`-birational in the sense of [Stacks, Tag 0A20] (2),\nthat is, there is a birational map between them defined over `S` (an isomorphism in the category\nof irreducible schemes over `S` and dominant `S`-rational maps), if and only if there are\nnonempty opens `U ⊆ X` and `V ⊆ Y` which are isomorphic over `S`.",
+     "statement": "theorem exists_birationalMap_isOver_iff_exists_nonempty_open_iso [X.Over S] [Y.Over S]\n    [IrreducibleSpace X] [IrreducibleSpace Y] :\n    (∃ f : X.BirationalMap Y, f.IsOver (X ↘ S) (Y ↘ S)) ↔\n      ∃ (U : X.Opens) (V : Y.Opens),\n        (U : Set X).Nonempty ∧ (V : Set Y).Nonempty ∧\n          ∃ e : U.toScheme ≅ V.toScheme, e.hom ≫ V.ι ≫ Y ↘ S = U.ι ≫ X ↘ S",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -13539,12 +13539,12 @@
      "comment": "dense open isomorphism"
     },
     {
-     "name": "AlgebraicGeometry.Scheme.dominantBirationalOver_of_isBirational",
+     "name": "AlgebraicGeometry.Scheme.exists_birationalMap_isOver_of_isBirational",
      "kind": "theorem",
-     "line": 223,
+     "line": 113,
      "private": false,
-     "doc": "**Stacks 0BAC**, the final assertion: a birational morphism `f : X ⟶ Y` over `S` between\nirreducible schemes, locally of finite type with `Y` reduced or locally of finite presentation,\nmakes `X` and `Y` `S`-birational in the sense of [Stacks, Tag 0A20] (2), i.e. isomorphic in the\ncategory of irreducible schemes over `S` and dominant `S`-rational maps.",
-     "statement": "theorem dominantBirationalOver_of_isBirational [X.Over S] [Y.Over S] (f : X ⟶ Y) [f.IsOver S]\n    [Finite (irreducibleComponents X)] [Finite (irreducibleComponents Y)]\n    [IrreducibleSpace X] [IrreducibleSpace Y] (hf : IsBirational f)\n    (hfin : (LocallyOfFiniteType f ∧ IsReduced Y) ∨ LocallyOfFinitePresentation f) :\n    DominantBirationalOver S X Y",
+     "doc": "**Stacks 0BAC**, the final assertion: a birational morphism `f : X ⟶ Y` over `S` between\nirreducible schemes, locally of finite type with `Y` reduced or locally of finite presentation,\nmakes `X` and `Y` `S`-birational in the sense of [Stacks, Tag 0A20] (2): there is a birational\nmap from `X` to `Y` defined over `S`, that is, an isomorphism in the category of irreducible\nschemes over `S` and dominant `S`-rational maps.",
+     "statement": "theorem exists_birationalMap_isOver_of_isBirational [X.Over S] [Y.Over S] (f : X ⟶ Y)\n    [f.IsOver S] [Finite (irreducibleComponents X)] [Finite (irreducibleComponents Y)]\n    [IrreducibleSpace X] [IrreducibleSpace Y] (hf : IsBirational f)\n    (hfin : (LocallyOfFiniteType f ∧ IsReduced Y) ∨ LocallyOfFinitePresentation f) :\n    ∃ g : X.BirationalMap Y, g.IsOver (X ↘ S) (Y ↘ S)",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -13559,12 +13559,12 @@
    "tag": "0BAD",
    "declarations": [
     {
-     "name": "AlgebraicGeometry.Scheme.dominantBirationalOver_tfae_generic_stalk_iso",
+     "name": "AlgebraicGeometry.Scheme.exists_birationalMap_isOver_tfae_generic_stalk_iso",
      "kind": "theorem",
-     "line": 54,
+     "line": 59,
      "private": false,
-     "doc": "For irreducible schemes `X` and `Y` locally of finite presentation over `S`, with generic\npoints `x` and `y`, the following are equivalent: `X` and `Y` are `S`-birational (isomorphic in\nthe category of irreducible schemes over `S` and dominant `S`-rational maps); there are nonempty\nopens of `X` and `Y` which are isomorphic over `S`; `x` and `y` map to the same point `s` of `S`\nand the local rings `𝒪_{X, x}` and `𝒪_{Y, y}` are isomorphic as `𝒪_{S, s}`-algebras.",
-     "statement": "theorem dominantBirationalOver_tfae_generic_stalk_iso {S X Y : Scheme.{u}} [X.Over S] [Y.Over S]\n    [IrreducibleSpace X] [IrreducibleSpace Y]\n    [LocallyOfFinitePresentation (X ↘ S)] [LocallyOfFinitePresentation (Y ↘ S)] :\n    List.TFAE\n      [DominantBirationalOver S X Y,\n        ∃ (U : X.Opens) (V : Y.Opens),\n          (U : Set X).Nonempty ∧ (V : Set Y).Nonempty ∧\n            ∃ e : U.toScheme ≅ V.toScheme, e.hom ≫ V.ι ≫ Y ↘ S = U.ι ≫ X ↘ S,\n        ∃ (h : (X ↘ S) (genericPoint X) = (Y ↘ S) (genericPoint Y))\n          (e : X.presheaf.stalk (genericPoint X) ≅ Y.presheaf.stalk (genericPoint Y)),\n            h ▸ ((X ↘ S).stalkMap (genericPoint X) ≫ e.hom) =\n              (Y ↘ S).stalkMap (genericPoint Y)]",
+     "doc": "**Stacks 0BAD.** For irreducible schemes `X` and `Y` locally of finite presentation over `S`,\nwith generic points `x` and `y`, the following are equivalent: `X` and `Y` are `S`-birational\n(there is a birational map from `X` to `Y` defined over `S`, an isomorphism in the category of\nirreducible schemes over `S` and dominant `S`-rational maps); there are nonempty opens of `X` and\n`Y` which are isomorphic over `S`; `x` and `y` map to the same point `s` of `S` and the local\nrings `𝒪_{X, x}` and `𝒪_{Y, y}` are isomorphic as `𝒪_{S, s}`-algebras.",
+     "statement": "theorem exists_birationalMap_isOver_tfae_generic_stalk_iso {S X Y : Scheme.{u}} [X.Over S]\n    [Y.Over S] [IrreducibleSpace X] [IrreducibleSpace Y]\n    [LocallyOfFinitePresentation (X ↘ S)] [LocallyOfFinitePresentation (Y ↘ S)] :\n    List.TFAE\n      [∃ f : X.BirationalMap Y, f.IsOver (X ↘ S) (Y ↘ S),\n        ∃ (U : X.Opens) (V : Y.Opens),\n          (U : Set X).Nonempty ∧ (V : Set Y).Nonempty ∧\n            ∃ e : U.toScheme ≅ V.toScheme, e.hom ≫ V.ι ≫ Y ↘ S = U.ι ≫ X ↘ S,\n        ∃ (h : (X ↘ S) (genericPoint X) = (Y ↘ S) (genericPoint Y))\n          (e : X.presheaf.stalk (genericPoint X) ≅ Y.presheaf.stalk (genericPoint Y)),\n            (X ↘ S).stalkMap (genericPoint X) ≫ e.hom =\n              (S.presheaf.stalkCongr (.of_eq h)).hom ≫ (Y ↘ S).stalkMap (genericPoint Y)]",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -17801,7 +17801,7 @@
     {
      "name": "Stacks.PicardGroup.nonempty_iso_pullback_sectionOfPoint_of_finite",
      "kind": "theorem",
-     "line": 260,
+     "line": 264,
      "private": false,
      "doc": "**Stacks Project, Tag 0BEH.** Let `k` be a field, `X` a normal variety over `k`, and\n`U ⊆ 𝔸^n_k` an open subscheme with `k`-rational points `p, q ∈ U(k)`. For every invertible module\n`ℒ` on `X ×_{Spec k} U` the restrictions `ℒ|_{X × p}` and `ℒ|_{X × q}` are isomorphic.\n\nNothing is assumed beyond the source's hypotheses. The appeal to [Stacks, Tag 0BD7] at the\nprojection `pr : X ×_{Spec k} U → X` is made through\n`Stacks.InvertiblePullback.exists_isInvertible_pullback_iso_of_isTrivial_genericFiber_of_flat`,\nwhose hypotheses hold here: `pr` is the base change of `U → Spec k`, which is flat (an open\nimmersion followed by the structure morphism of affine space) and, `n` being finite, locally of\nfinite type; `X` is integral, normal and — being of finite type over a field — locally\nNoetherian, and so is `X ×_{Spec k} U`; and every fibre of `pr` is integral by\n`Stacks.PicardGroup.isIntegral_fiber_fst`. Its remaining hypothesis, triviality of `ℒ` on the\ngeneric fibre, is the one `Stacks.PicardGroup.nonempty_iso_pullback_sectionOfPoint` discharges\nfrom [Stacks, Tag 0BDA].",
      "statement": "theorem nonempty_iso_pullback_sectionOfPoint_of_finite (k : Type u) [Field k] {X : Scheme.{u}}\n    (f : X ⟶ Spec (.of k)) [IsVariety k f] [IsNormal X] {n : Type u} [Finite n]\n    (U : (𝔸(n; Spec (.of k))).Opens) (p q : Spec (.of k) ⟶ U.toScheme)\n    (hp : p ≫ openAffineSpaceOver k U = 𝟙 (Spec (.of k)))\n    (hq : q ≫ openAffineSpaceOver k U = 𝟙 (Spec (.of k)))\n    (L : (Limits.pullback f (openAffineSpaceOver k U)).Modules)\n    [hL : IsInvertible (Limits.pullback f (openAffineSpaceOver k U)).presheaf\n      (structureSheafRing\n        (Limits.pullback f (openAffineSpaceOver k U)).toRingedSpace).property L] :\n    Nonempty ((Scheme.Modules.pullback (sectionOfPoint f p hp)).obj L ≅\n      (Scheme.Modules.pullback (sectionOfPoint f q hq)).obj L)",
@@ -18201,7 +18201,7 @@
     {
      "name": "AlgebraicGeometry.selfIntersectionNumber_pullback_of_isFinite",
      "kind": "theorem",
-     "line": 227,
+     "line": 231,
      "private": false,
      "doc": "**[Stacks, Tag 0BEX].** Let `k` be a field, let `f : Y ⟶ X` be a finite dominant morphism of\nproper varieties over `k` of dimension `d` and let `𝓛` be an invertible `𝒪_X`-module.  Then\n\n`(f^*𝓛^d · Y) = deg(f) (𝓛^d · X)`,\n\nthe degree `deg(f) = [R(Y) : R(X)]` being `AlgebraicGeometry.degreeOver` of\n[Stacks, Morphisms, Definition 02NY].  For `𝓛` ample both sides are the degrees\n`deg_{f^*𝓛}(Y)` and `deg_𝓛(X)` of [Stacks, Tag 0BEW], which is the source's statement; see\n`AlgebraicGeometry.degreeWithRespectTo_pullback_of_isFinite`.\n\nAmpleness is not assumed: it is not used by the source's proof and neither side needs it to be\nformed.",
      "statement": "public theorem selfIntersectionNumber_pullback_of_isFinite (k : Type u) [Field k]\n    {Y X : Scheme.{u}} (p : X ⟶ Spec (.of k)) [IsVariety k p] [IsProper p] (f : Y ⟶ X)\n    [IsFinite f] [IsDominant f] [IsVariety k (f ≫ p)] (d : ℕ)\n    (hd : topologicalKrullDim X = (d : WithBot ℕ∞)) (L : X.Modules)\n    [SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property L] :\n    selfIntersectionNumber k (f ≫ p) (𝟙 Y) d\n          (((topologicalKrullDim_eq_of_isFinite_of_isDominant f).trans hd).le)\n          ((Scheme.Modules.pullback f).obj L) =\n      (degreeOver f : ℤ) * selfIntersectionNumber k p (𝟙 X) d hd.le L",
@@ -18215,7 +18215,7 @@
     {
      "name": "AlgebraicGeometry.degreeWithRespectTo_pullback_of_isFinite",
      "kind": "theorem",
-     "line": 298,
+     "line": 302,
      "private": false,
      "doc": "**[Stacks, Tag 0BEX].** Let `k` be a field, let `f : Y ⟶ X` be a finite dominant morphism of\nproper varieties over `k` and let `𝓛` be an ample invertible `𝒪_X`-module.  Then\n\n`deg_{f^*𝓛}(Y) = deg(f) deg_𝓛(X)`,\n\nthe degrees being those of [Stacks, Tag 0BEW] and `deg(f) = [R(Y) : R(X)]` that of\n[Stacks, Morphisms, Definition 02NY].\n\nThe dimension of `X` is passed as a natural number `d` together with\n`topologicalKrullDim X = d`, as `AlgebraicGeometry.degreeWithRespectTo` asks; the dimension of\n`Y` is then `d` too and is not a hypothesis.  Neither is the ampleness of `f^*𝓛` that the\nleft-hand side needs: it is `AlgebraicGeometry.isAmple_pullback_of_isFinite`.\n\nThe content is `AlgebraicGeometry.selfIntersectionNumber_pullback_of_isFinite`, which does not\nmention ampleness; `AlgebraicGeometry.degreeWithRespectTo` is by definition the\nself-intersection number, so this is that statement read at the source's notation.",
      "statement": "public theorem degreeWithRespectTo_pullback_of_isFinite (k : Type u) [Field k]\n    {Y X : Scheme.{u}} (p : X ⟶ Spec (.of k)) [IsVariety k p] [IsProper p] (f : Y ⟶ X)\n    [IsFinite f] [IsDominant f] [IsVariety k (f ≫ p)] (d : ℕ)\n    (hd : topologicalKrullDim X = (d : WithBot ℕ∞)) (L : X.Modules)\n    [SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property L]\n    (hL : Scheme.Modules.IsAmple X L) :\n    degreeWithRespectTo k (f ≫ p) (𝟙 Y) d\n          ((topologicalKrullDim_eq_of_isFinite_of_isDominant f).trans hd)\n          ((Scheme.Modules.pullback f).obj L) (isAmple_pullback_of_isFinite f L hL) =\n      (degreeOver f : ℤ) * degreeWithRespectTo k p (𝟙 X) d hd L hL",
@@ -18559,7 +18559,7 @@
     {
      "name": "Stacks.Groupoids.nonempty_cubeRelation_of_isAbelianVariety",
      "kind": "theorem",
-     "line": 602,
+     "line": 603,
      "private": false,
      "doc": "**Stacks Project, Tag 0BFE.** Let `k` be a field, let `A` be an abelian variety over `k`\nand let `L` be an invertible `𝒪_A`-module. Then\n\n`m₁₂₃^*L ⊗ m₁^*L ⊗ m₂^*L ⊗ m₃^*L ≅ m₁₂^*L ⊗ m₁₃^*L ⊗ m₂₃^*L`\n\nas invertible modules on `A × A × A`, where `m_I` is the sum of the coordinates indexed by\n`I`, written as the product of the corresponding coordinates in the group `A × A × A ⟶ A`. The\ntheorem of the cube is `Stacks.Groupoids.hasTheoremOfTheCube`.",
      "statement": "theorem nonempty_cubeRelation_of_isAbelianVariety [IsAbelianVariety k A]\n    (L : SheafOfModules.{u} (structureSheafRing A.left.toRingedSpace))\n    (hL : Stacks.SheafOfModules.IsInvertible A.left.presheaf A.left.ringCatIsSheaf L) :\n    Nonempty\n      (Stacks.SheafOfModules.schemeTensor (cubeObj A).left\n          (Stacks.SheafOfModules.schemeTensor (cubeObj A).left\n            (Stacks.SheafOfModules.schemeTensor (cubeObj A).left\n              (pullbackOver (cubeProj₁ A * cubeProj₂ A * cubeProj₃ A) L)\n              (pullbackOver (cubeProj₁ A) L))\n            (pullbackOver (cubeProj₂ A) L))\n          (pullbackOver (cubeProj₃ A) L) ≅\n        Stacks.SheafOfModules.schemeTensor (cubeObj A).left\n          (Stacks.SheafOfModules.schemeTensor (cubeObj A).left\n            (pullbackOver (cubeProj₁ A * cubeProj₂ A) L)\n            (pullbackOver (cubeProj₁ A * cubeProj₃ A) L))\n          (pullbackOver (cubeProj₂ A * cubeProj₃ A) L))",
@@ -21619,7 +21619,7 @@
     {
      "name": "AlgebraicGeometry.strictTransform_intersectionMultiplicity_lt",
      "kind": "theorem",
-     "line": 1168,
+     "line": 1169,
      "private": false,
      "doc": "Part (3): an intersection surviving the blowup has smaller multiplicity.",
      "statement": "public theorem\n    strictTransform_intersectionMultiplicity_lt\n    (S : AlgebraicGeometry.IntersectionMultiplicityContext.{u})\n    (yPoint : S.y.subscheme) (hyPoint : S.y.subschemeι yPoint = S.p)\n    (hregular : IsRegularLocalRing (S.y.subscheme.presheaf.stalk yPoint))\n    (q : (AlgebraicGeometry.blowUp (centerIdeal S.p S.p_isClosed)))\n    (hqExceptional : q ∈\n      (AlgebraicGeometry.exceptionalIdeal (centerIdeal S.p S.p_isClosed)).support)\n    (hq : q ∈ ((transformIdeal S.y S.p S.p_isClosed) ⊔\n      (transformIdeal S.z S.p S.p_isClosed)).support) :\n    intersectionLength (transformIdeal S.y S.p S.p_isClosed)\n      (transformIdeal S.z S.p S.p_isClosed) q hq <\n      S.intersectionMultiplicity",
@@ -21704,7 +21704,7 @@
     {
      "name": "Stacks.ResolutionOfSurfaces.exists_pointBlowupChain_comap_isEffectiveCartierDivisor_of_isRegular",
      "kind": "theorem",
-     "line": 403,
+     "line": 402,
      "private": false,
      "doc": "**Stacks Project, Tag 0BIB.** Let `X` be a regular scheme of dimension (at most) two which is\nquasi-compact, and let `Z ⊆ X` be a closed subscheme containing no irreducible component of `X` of\npositive dimension: every point in the interior of `Z` is an isolated closed point of `X`. Then\nthere is a finite sequence `Xₙ → … → X₁ → X` of blowups at closed points, each lying over a point\nof `Z`, such that the inverse image `Zₙ` of `Z` in `Xₙ` is an effective Cartier divisor.\n\nOn a locally Noetherian scheme the condition says exactly that every irreducible component of `X`\ncontained in `Z` is a single point; it holds in particular when `Z` contains no irreducible\ncomponent of `X` at all (`IsNowhereDense`). The isolated points of `X` inside `Z` are blown up\nfirst, which removes them (`isOpenImmersion_blowUpToBase_of_isClopen`); what is left of `Z` then\ncontains no irreducible component, and\n`exists_pointBlowupChain_comap_isEffectiveCartierDivisor_of_isNowhereDense` applies.\n\nBoth deviations from the literal source are forced. Without quasi-compactness the statement is\nfalse: `Stacks.ResolutionOfSurfaces.not_forall_isEffectiveCartierDivisor_comap_of_isNowhereDense`\n(countably many copies of `𝔸²_ℚ`, `Z` one closed point in each). \"Proper closed subscheme\" cannot\nbe read literally as `Z ≠ X`, even for Noetherian `X`:\n`Stacks.ResolutionOfSurfaces.not_forall_isEffectiveCartierDivisor_comap_of_ne_bot`\n(`X = 𝔸²_ℚ ⊔ 𝔸²_ℚ`, `Z` one copy, a component of dimension two). On an irreducible `X` the literal\nreading implies the one used here (`isNowhereDense_support_of_ne_bot`). Both counterexamples are in\nthe sibling module `CartierInverseImageCounterexamples` (same directory).",
      "statement": "public theorem exists_pointBlowupChain_comap_isEffectiveCartierDivisor_of_isRegular\n    (X : Scheme.{u}) [CompactSpace X] (hX : AlgebraicGeometry.IsRegular X)\n    (hdim : topologicalKrullDim X ≤ 2) (Z : X.IdealSheafData)\n    (hZ : ∀ x ∈ interior (Z.support : Set X), IsClopen ({x} : Set X)) :\n    ∃ (Y : Scheme.{u}) (f : Y ⟶ X), PointBlowupChain X (Z.support : Set X) Y f ∧\n      Stacks.Divisors.IsEffectiveCartierDivisor (Z.comap f)",
@@ -21962,7 +21962,7 @@
     {
      "name": "Algebra.IsQuadraticExtension.of_field_char_two",
      "kind": "theorem",
-     "line": 182,
+     "line": 177,
      "private": false,
      "doc": "**Stacks 0BIN** (characteristic two case).\nA quadratic field extension `L/K` of a field of characteristic two is either purely inseparable\nof the form `K[√a]` for a non-square `a` (with `discr' K L = 0`), or separable of the form\n`K[X]/(X^2 + X - a)` for some `a ∈ K` not of the form `x(x+1)` (with `discr' K L = 1`).",
      "statement": "theorem of_field_char_two (K L : Type*) [Field K] [Field L] [Algebra K L]\n    [CharP K 2] [IsQuadraticExtension K L] :\n    (discr' K L = 0 ∧ IsPurelyInseparable K L ∧\n      ∃ a : K, ¬IsSquare a ∧ Nonempty (L ≃ₐ[K] QuadraticAlgebra K a 0)) ∨\n    (discr' K L = 1 ∧ Algebra.IsSeparable K L ∧\n      ∃ a : K, (∀ x : K, x * (x + 1) ≠ a) ∧ Nonempty (L ≃ₐ[K] QuadraticAlgebra K a 1))",
@@ -21976,7 +21976,7 @@
     {
      "name": "Algebra.IsQuadraticExtension.of_field_two_ne_zero",
      "kind": "theorem",
-     "line": 219,
+     "line": 214,
      "private": false,
      "doc": "**Stacks 0BIN** (characteristic not two case).\nA quadratic field extension `L/K` over a field with `2 ≠ 0` is automatically separable,\nits discriminant class is neither `0` nor `1`, and `L` is `K`-isomorphic to `K[√a]` for some\nnon-square `a ∈ K`.",
      "statement": "theorem of_field_two_ne_zero (K L : Type*) [Field K] [Field L] [Algebra K L]\n    [NeZero (2 : K)] [IsQuadraticExtension K L] :\n    discr' K L ≠ 0 ∧ discr' K L ≠ 1 ∧ Algebra.IsSeparable K L ∧\n      ∃ a : K, ¬IsSquare a ∧ Nonempty (L ≃ₐ[K] QuadraticAlgebra K a 0)",
@@ -22303,7 +22303,7 @@
      "line": 339,
      "private": false,
      "doc": "**Stacks 0BJ3.** A surjection `B → A` of flat finite-type `R`-algebras presents the blowup\nof `A` at `𝔭`: it is the blowup of `B` at the preimage of `𝔭`, modulo the extended kernel and\nthen modulo the `π`-power torsion.",
-     "statement": "lemma blowup_quotient_by_surjection (S : NeronSituation) (π : S.R)\n    (hπ : Ideal.span ({π} : Set S.R) = IsLocalRing.maximalIdeal S.R)\n    (B : Type*) [CommRing B] [Algebra S.R B] [Module.Flat S.R B]\n    [Algebra.FiniteType S.R B]\n    (f : B →ₐ[S.R] S.A) (hf : Function.Surjective f) :\n    Nonempty <|\n      let pB : Ideal B := Ideal.comap f.toRingHom S.maximalIdealPreimage\n      let B' := affineBlowupAlgebra pB (algebraMap S.R B π)\n        (Localization.Away (algebraMap S.R B π))\n      let I : Ideal B := RingHom.ker f.toRingHom\n      let IB' : Ideal B' := Ideal.map (algebraMap B B') I\n      let T := B' ⧸ IB'\n      let A' := affineBlowupAlgebra S.maximalIdealPreimage\n        (algebraMap S.R S.A π) (Localization.Away (algebraMap S.R S.A π))\n      (T ⧸ torsionIdeal T (algebraMap S.R T π)) ≃ₐ[S.R] A'",
+     "statement": "lemma blowup_quotient_by_surjection (S : NeronSituation.{u, v, w}) (π : S.R)\n    (hπ : Ideal.span ({π} : Set S.R) = IsLocalRing.maximalIdeal S.R)\n    (B : Type*) [CommRing B] [Algebra S.R B] [Module.Flat S.R B]\n    [Algebra.FiniteType S.R B]\n    (f : B →ₐ[S.R] S.A) (hf : Function.Surjective f) :\n    Nonempty <|\n      let pB : Ideal B := Ideal.comap f.toRingHom S.maximalIdealPreimage\n      let B' := affineBlowupAlgebra pB (algebraMap S.R B π)\n        (Localization.Away (algebraMap S.R B π))\n      let I : Ideal B := RingHom.ker f.toRingHom\n      let IB' : Ideal B' := Ideal.map (algebraMap B B') I\n      let T := B' ⧸ IB'\n      let A' := affineBlowupAlgebra S.maximalIdealPreimage\n        (algebraMap S.R S.A π) (Localization.Away (algebraMap S.R S.A π))\n      (T ⧸ torsionIdeal T (algebraMap S.R T π)) ≃ₐ[S.R] A'",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -22334,7 +22334,7 @@
     {
      "name": "Stacks.Smoothing.affineBlowup_differentials_shortExact",
      "kind": "theorem",
-     "line": 781,
+     "line": 778,
      "private": false,
      "doc": "**Stacks 0BJ4, the differential sequence.** In a Néron situation with uniformizer `π`, if `A`\nis smooth over `R` at `𝔭` and the residue-field extension `κ(R) → κ(Λ)` is separable, then for\n`c = dim (A/πA)_𝔭` the relative differentials of the affine blowup `A'` at its prime `𝔭'` sit in a\nshort exact sequence\n`0 → Ω_{A/R} ⊗_A A'_{𝔭'} → Ω_{A'/R} ⊗_{A'} A'_{𝔭'} → ((A'/πA')_{𝔭'})^c → 0`,\nwhose first map is the base change of `Ω_{A/R} → Ω_{A'/R}`.",
      "statement": "theorem affineBlowup_differentials_shortExact\n    (S : NeronSituation.{u, v, w}) (π : S.R)\n    (hπ : IsLocalRing.maximalIdeal S.R = Ideal.span ({π} : Set S.R))\n    (hsep : @Algebra.IsTranscendentalSeparable\n      (IsLocalRing.maximalIdeal S.R).ResidueField\n      (IsLocalRing.maximalIdeal S.Λ).ResidueField _ _ S.residueFieldExtension)\n    (hsm : Algebra.SmoothAt S.R S.A S.maximalIdealPreimage)\n    (c : ℕ)\n    (hc : ringKrullDim\n      ((Localization.AtPrime S.maximalIdealPreimage) ⧸\n        Ideal.span ({algebraMap S.R (Localization.AtPrime S.maximalIdealPreimage) π} :\n          Set (Localization.AtPrime S.maximalIdealPreimage))) = c) :\n    let A' := affineBlowupAlgebra S.maximalIdealPreimage (algebraMap S.R S.A π)\n      (Localization.Away (algebraMap S.R S.A π))\n    ∀ (p' : Ideal A') [p'.IsPrime],\n      p' = Ideal.comap (canonicalNeronBlowupMap S π hπ).val (IsLocalRing.maximalIdeal S.Λ) →\n      ∀ (B : Type w) [CommRing B] [Algebra A' B] [IsLocalization.AtPrime B p']\n        [Algebra S.A B] [IsScalarTower S.A A' B],\n        let Q := B ⧸ Ideal.span ({algebraMap A' B (algebraMap S.R A' π)} : Set B)\n        ∃ (f : B ⊗[S.A] Ω[S.A⁄S.R] →ₗ[B] B ⊗[A'] Ω[A'⁄S.R])\n          (_ : ∀ (x : B) (y : Ω[S.A⁄S.R]),\n            f (x ⊗ₜ[S.A] y) = x ⊗ₜ[A'] KaehlerDifferential.map S.R S.R S.A A' y)\n          (g : B ⊗[A'] Ω[A'⁄S.R] →ₗ[B] (Fin c → Q))\n          (hzero : ModuleCat.ofHom f ≫ ModuleCat.ofHom g = 0),\n          (ShortComplex.mk (ModuleCat.ofHom f) (ModuleCat.ofHom g) hzero).ShortExact",
@@ -23048,7 +23048,7 @@
     {
      "name": "Stacks.LocalCohomology.min_succ_le_localCohomologyCutoff_adicCompletion",
      "kind": "lemma",
-     "line": 312,
+     "line": 310,
      "private": false,
      "doc": "If the formal fibres of a universally catenary Noetherian local ring\nsatisfy `(Sₙ)`, the cutoff after completion is at least the minimum of the\noriginal cutoff and `n + 1`.",
      "statement": "public lemma min_succ_le_localCohomologyCutoff_adicCompletion\n    (A : Type u) [CommRing A] [IsNoetherianRing A] [IsLocalRing A]\n    (I : Ideal A) (M : Type v) [AddCommGroup M] [Module A M] [Module.Finite A M]\n    (n : ℕ) (hcatenary : Ring.IsUniversallyCatenary A)\n    (hformal : FormalFibersHavePropertySk A n) :\n    min ((n + 1 : ℕ) : ℕ∞) (localCohomologyCutoff A I M) ≤\n      localCohomologyCutoff\n        (AdicCompletion (IsLocalRing.maximalIdeal A) A)\n        (I.map (algebraMap A (AdicCompletion (IsLocalRing.maximalIdeal A) A)))\n        (AdicCompletion (IsLocalRing.maximalIdeal A) M)",
@@ -23678,7 +23678,7 @@
     {
      "name": "Module.depth_le_ringKrullDim_quotient_of_mem_associatedPrimes",
      "kind": "theorem",
-     "line": 866,
+     "line": 858,
      "private": false,
      "doc": "**Stacks 0BK4**. Let `(R, 𝔪)` be a Noetherian local ring and `M` a finite `R`-module. If `𝔭`\nis an associated prime of `M`, then `depth(M) ≤ dim(R/𝔭)`, the depth being taken along `𝔪`.\n\nThe source states this as `dim(R/𝔭) ≥ depth(M)`.",
      "statement": "public theorem depth_le_ringKrullDim_quotient_of_mem_associatedPrimes {R : Type*} [CommRing R]\n    [IsNoetherianRing R] [IsLocalRing R] {M : Type*} [AddCommGroup M] [Module R M]\n    [Module.Finite R M] {p : Ideal R} (hp : p ∈ associatedPrimes R M) :\n    (depth R (IsLocalRing.maximalIdeal R) M : WithBot ℕ∞) ≤ ringKrullDim (R ⧸ p)",
@@ -23782,7 +23782,7 @@
     {
      "name": "fibersHaveProperty_iff_localizations_at_primes_and_maximals",
      "kind": "theorem",
-     "line": 620,
+     "line": 621,
      "private": false,
      "doc": "A fibre property which is local for localization may be checked on all maps of localizations\nat primes lying over one another, or only on those obtained from maximal ideals of the target.",
      "statement": "public theorem fibersHaveProperty_iff_localizations_at_primes_and_maximals\n    (P : ∀ {k : Type u} {S : Type (max u v)} [Field k] [CommRing S], (k →+* S) → Prop)\n    (hPiso : RespectsIsomorphisms P)\n    (hP : IsLocalForLocalization P)\n    (A : Type u) (B : Type v) [CommRing A] [CommRing B] [Algebra A B]\n    [IsNoetherianRing B] :\n    (FibersHaveProperty P A B ↔\n      ∀ (q : Ideal B) [q.IsPrime],\n        letI : Algebra (Localization.AtPrime (q.under A)) (Localization.AtPrime q) :=\n          Localization.AtPrime.algebraOfLiesOver (q.under A) q\n        FibersHaveProperty P (Localization.AtPrime (q.under A)) (Localization.AtPrime q)) ∧\n    ((∀ (q : Ideal B) [q.IsPrime],\n        letI : Algebra (Localization.AtPrime (q.under A)) (Localization.AtPrime q) :=\n          Localization.AtPrime.algebraOfLiesOver (q.under A) q\n        FibersHaveProperty P (Localization.AtPrime (q.under A)) (Localization.AtPrime q)) ↔\n      ∀ (m : Ideal B) [m.IsMaximal],\n        letI : Algebra (Localization.AtPrime (m.under A)) (Localization.AtPrime m) :=\n          Localization.AtPrime.algebraOfLiesOver (m.under A) m\n        FibersHaveProperty P (Localization.AtPrime (m.under A)) (Localization.AtPrime m))",
@@ -26448,7 +26448,7 @@
     {
      "name": "AlgebraicGeometry.isColimit_of_fpqc",
      "kind": "theorem",
-     "line": 195,
+     "line": 194,
      "private": false,
      "doc": "**Stacks Project, Tag 0BMP.** The colimit property for a cocone of schemes can be checked\non an fpqc covering of its vertex and on all pairwise overlaps.",
      "statement": "public theorem isColimit_of_fpqc {J : Type v} [Category.{w} J]\n    {F : J ⥤ Scheme.{u}} (c : Cocone F) {I : Type*}\n    (W' : I → Scheme.{u}) (f : ∀ i, W' i ⟶ c.pt)\n    (hfpqc : Presieve.ofArrows W' f ∈ Scheme.fpqcPrecoverage c.pt)\n    (hlocal : ∀ i, Nonempty (IsColimit (baseChangeCocone c (f i))))\n    (hoverlap : ∀ i j, Nonempty (IsColimit\n      (baseChangeCocone c (pullback.fst (f i) (f j) ≫ f i)))) :\n    Nonempty (IsColimit c)",
@@ -27621,7 +27621,7 @@
     {
      "name": "tensorProduct_mk_bijective_of_ideal_power_torsion",
      "kind": "theorem",
-     "line": 280,
+     "line": 281,
      "private": false,
      "doc": "The canonical map from an ideal-power torsion module to its scalar extension is an\nisomorphism when the scalar extension is unchanged modulo every positive power of the ideal. In\nparticular this holds for the adic completion of a finitely generated ideal; this is a slight\ngeneralization of Beauville--Laszlo, Lemme 1.",
      "statement": "public theorem tensorProduct_mk_bijective_of_ideal_power_torsion\n    (R : Type u) [CommRing R] (I : Ideal R)\n    (M : Type w) [AddCommGroup M] [Module R M]\n    (hM : ∀ m : M, ∃ n : ℕ, ∀ r ∈ I ^ n, r • m = 0) :\n    (∀ (S : Type v) [CommRing S] [Algebra R S],\n      (∀ n : ℕ, 0 < n →\n        Function.Bijective\n          (Ideal.quotientMap (Ideal.map (algebraMap R S) (I ^ n))\n            (algebraMap R S) Ideal.le_comap_map)) →\n      Function.Bijective (fun m : M => TensorProduct.mk R M S m (1 : S))) ∧\n    (I.FG →\n      Function.Bijective\n        (fun m : M => TensorProduct.mk R M (AdicCompletion I R) m 1))",
@@ -29470,7 +29470,7 @@
     {
      "name": "AlgebraicGeometry.isGeometricallyUnibranch_of_isNormal",
      "kind": "theorem",
-     "line": 571,
+     "line": 575,
      "private": false,
      "doc": "A normal scheme is geometrically unibranch.",
      "statement": "public theorem isGeometricallyUnibranch_of_isNormal {X : Scheme.{u}}\n    [IsNormal X] : IsGeometricallyUnibranch X",
@@ -30731,7 +30731,7 @@
     {
      "name": "FixedPoints.exists_monic_polynomial_and_pow_eq_of_invariant_tensorProduct",
      "kind": "theorem",
-     "line": 397,
+     "line": 393,
      "private": false,
      "doc": "**Stacks 0BRG.** Invariants in `A ⊗[R^G] R` lift to monic degree-`|G|` polynomial\nrelations over `A`; moreover, an element in the kernel of the canonical map from `A` to those\ninvariants satisfies `(X - C a) ^ |G| = X ^ |G|`.\n\nPresent `A` as a quotient of `MvPolynomial A R^G`.  Base change along `R^G → R` presents\n`A ⊗[R^G] R` as the corresponding quotient of `MvPolynomial A R`, whose invariant subring is\n`MvPolynomial A R^G` (`fixedPolynomialEquiv`), and the kernel of the base-changed presentation\nis the extension `JR` of the kernel `J` of the original one\n(`baseChangePresentation_ker_eq_JRideal`).  Both assertions are therefore the corresponding\nassertions of Stacks 0H35 for `J`, transported along the presentation.",
      "statement": "theorem exists_monic_polynomial_and_pow_eq_of_invariant_tensorProduct\n    (R : Type u) [CommRing R]\n    (G : Type v) [Group G] [Finite G] [MulSemiringAction G R]\n    (A : Type w) [CommRing A] [Algebra (FixedPoints.subring R G) A]\n    [MulSemiringAction G (A ⊗[(FixedPoints.subring R G)] R)]\n    (smul_tmul : ∀ (g : G) (a : A) (r : R),\n      g • (a ⊗ₜ[(FixedPoints.subring R G)] r) = a ⊗ₜ[(FixedPoints.subring R G)] (g • r)) :\n    let ι : A →+* FixedPoints.subring (A ⊗[(FixedPoints.subring R G)] R) G :=\n      RingHom.codRestrict\n        (Algebra.TensorProduct.includeLeftRingHom (R := FixedPoints.subring R G))\n        (FixedPoints.subring (A ⊗[(FixedPoints.subring R G)] R) G)\n        (fun a g => by\n          simpa [Algebra.TensorProduct.includeLeftRingHom_apply] using smul_tmul g a 1)\n    (∀ b : FixedPoints.subring (A ⊗[(FixedPoints.subring R G)] R) G,\n      ∃ P : Polynomial A, P.Monic ∧\n        Polynomial.map ι P = (Polynomial.X - Polynomial.C b) ^ Nat.card G) ∧\n    ∀ a : A, a ∈ RingHom.ker ι →\n      (Polynomial.X - Polynomial.C a) ^ Nat.card G =\n        (Polynomial.X : Polynomial A) ^ Nat.card G",
@@ -30751,7 +30751,7 @@
     {
      "name": "FixedPoints.canonicalMap_to_invariants_bijective_of_flat_and_isIntegral_isHomeomorph",
      "kind": "theorem",
-     "line": 498,
+     "line": 494,
      "private": false,
      "doc": "**Stacks 0BRH.** The canonical map from a flat algebra over an invariant ring to the\ninvariants after extension of scalars is bijective.  In general, the map is integral, is a\nhomeomorphism on prime spectra, and induces purely inseparable residue field extensions.\n\nThe unconditional half follows from Stacks 0BRG: the monic witnesses generate the target over\n`A`, and the kernel is nil, so\n`PrimeSpectrum.isHomeomorph_comap_and_isPurelyInseparable_and_baseChange_of_adjoin_eq_top`\napplies.  In the flat case `A ⊗[R^G] R → ∏_{g ∈ G} (A ⊗[R^G] R)` has `A` as the equalizer of\nthe two maps `r ↦ (g • r)` and `r ↦ r`, because taking equalizers commutes with a flat base\nchange.",
      "statement": "theorem canonicalMap_to_invariants_bijective_of_flat_and_isIntegral_isHomeomorph\n    (R : Type u) [CommRing R]\n    (G : Type v) [Group G] [Finite G] [MulSemiringAction G R]\n    (A : Type w) [CommRing A] [Algebra (FixedPoints.subring R G) A]\n    [MulSemiringAction G (A ⊗[(FixedPoints.subring R G)] R)]\n    (smul_tmul : ∀ (g : G) (a : A) (r : R),\n      g • (a ⊗ₜ[(FixedPoints.subring R G)] r) =\n        a ⊗ₜ[(FixedPoints.subring R G)] (g • r)) :\n    let ι : A →+* FixedPoints.subring (A ⊗[(FixedPoints.subring R G)] R) G :=\n      RingHom.codRestrict\n        (Algebra.TensorProduct.includeLeftRingHom (R := FixedPoints.subring R G))\n        (FixedPoints.subring (A ⊗[(FixedPoints.subring R G)] R) G)\n        (fun a g => by\n          simpa [Algebra.TensorProduct.includeLeftRingHom_apply] using smul_tmul g a 1)\n    (Module.Flat (FixedPoints.subring R G) A → Function.Bijective ι) ∧\n      ι.IsIntegral ∧\n      IsHomeomorph (PrimeSpectrum.comap ι) ∧\n      ∀ (p : Ideal A) [p.IsPrime]\n        (q : Ideal (FixedPoints.subring (A ⊗[(FixedPoints.subring R G)] R) G)) [q.IsPrime]\n        (hpq : p = q.comap ι),\n        (Ideal.ResidueField.map p q ι hpq).IsPurelyInseparable",
@@ -30888,7 +30888,7 @@
     {
      "name": "IsDiscreteValuationRing.exists_isSeparableSolution_of_exists_isSolution",
      "kind": "theorem",
-     "line": 784,
+     "line": 786,
      "private": false,
      "doc": "Let `A → B` be an extension of discrete valuation rings with separable fraction-field\nextension `L/K`. If `B` is Nagata and there is a solution for `A → B`, then there is a\nseparable solution for `A → B`.",
      "statement": "theorem exists_isSeparableSolution_of_exists_isSolution\n    (A : Type uA) (B : Type uB) (K : Type uK) (L : Type uL)\n    [CommRing A] [IsDomain A] [IsDiscreteValuationRing A]\n    [CommRing B] [IsDomain B] [IsDiscreteValuationRing B]\n    [Field K] [Field L]\n    [Algebra A B] [Algebra A K] [Algebra A L] [Algebra B L] [Algebra K L]\n    [IsScalarTower A B L] [IsScalarTower A K L]\n    [IsExtension A B]\n    [IsFractionRing A K] [IsFractionRing B L]\n    (hsep : Algebra.IsTranscendentalSeparable K L)\n    (hB : IsNagataRing B)\n    (hsolution :\n      ∃ (K₂ : Type uE) (_ : Field K₂) (_ : Algebra K K₂) (_ : Algebra A K₂)\n      (_ : IsScalarTower A K K₂) (_ : Module.Finite K K₂),\n      ∃ D₂ : IntegralClosureBaseChange.{uA, uB, uK, uL, uE,\n          max uL uE, uE, max uL uE} A B K L K₂,\n        D₂.IsSolution.{uA, uB, uK, uL, uE,\n          max uL uE, uE, max uL uE, max uL uE}) :\n    ∃ (K₁ : Type uE) (_ : Field K₁) (_ : Algebra K K₁) (_ : Algebra A K₁)\n      (_ : IsScalarTower A K K₁) (_ : Module.Finite K K₁),\n      ∃ D₁ : IntegralClosureBaseChange.{uA, uB, uK, uL, uE,\n          max uL uE, uE, max uL uE} A B K L K₁,\n        D₁.IsSeparableSolution.{uA, uB, uK, uL, uE,\n          max uL uE, uE, max uL uE, max uL uE}",
@@ -31912,7 +31912,7 @@
     {
      "name": "IsLocalRing.IsHenselization.exists_strictHenselization_iUnion_finiteEtale",
      "kind": "theorem",
-     "line": 604,
+     "line": 602,
      "private": false,
      "doc": "**The strict henselization as a union of finite étale extensions of the henselization**\n(Stacks 0BSL). Let `R → Rh` be a henselization of the local ring `R` and let `κsep` be a separable\nalgebraic closure of the residue field `κ` of `R`, identified with that of `Rh` by `e`. For every\nfinite subextension `κ ⊆ κ' ⊆ κsep` there is a finite étale local extension `Rh ⊆ Rh(κ')` with\nresidue field extension `κ ⊆ κ'`, unique up to unique isomorphism; for `κ' ⊆ κ''` there is exactly\none map `Rh(κ') → Rh(κ'')` compatible with `κ' ⊆ κ''`; and the union `Rsh` of the resulting\ndirected system is strictly henselian, and is a strict henselization of `Rh` and of `R`.",
      "statement": "theorem IsLocalRing.IsHenselization.exists_strictHenselization_iUnion_finiteEtale\n    (R : Type u) [CommRing R] [IsLocalRing R] (Rh : Type u) [CommRing Rh] [IsLocalRing Rh]\n    [Algebra R Rh] [IsHenselization R (ResidueField R) Rh] (κsep : Type u) [Field κsep]\n    [Algebra (ResidueField R) κsep] [IsSepClosure (ResidueField R) κsep] :\n    ∃ e : ResidueField R ≃+* ResidueField Rh,\n      (∀ x : R, e (residue R x) = residue Rh (algebraMap R Rh x)) ∧\n      letI : Algebra (ResidueField Rh) κsep :=\n        ((algebraMap (ResidueField R) κsep).comp e.symm.toRingHom).toAlgebra\n      IsSepClosure (ResidueField Rh) κsep ∧\n      ∃ (Rsh : Type u) (_ : CommRing Rsh) (_ : IsLocalRing Rsh) (_ : Algebra R Rsh)\n        (_ : Algebra Rh Rsh) (_ : IsScalarTower R Rh Rsh)\n        (A : ∀ L, FiniteEtaleLocalResidueLift.{u, u, u} R Rh κsep e L)\n        (map : ∀ {L L'}, L ≤ L' → A L →ₐ[Rh] A L') (ι : ∀ L, A L →ₐ[Rh] Rsh),\n        (∀ L L' (h : L ≤ L') (f : A L →ₐ[Rh] A L'), f = map h ↔\n          ∀ a, residue _ (f a) = residueMap (A L) (A L') (IntermediateField.inclusion h)\n            (residue _ a)) ∧\n        (∀ L, map (le_refl L) = AlgHom.id Rh (A L)) ∧\n        (∀ L₁ L₂ L₃ (h₁₂ : L₁ ≤ L₂) (h₂₃ : L₂ ≤ L₃),\n          (map h₂₃).comp (map h₁₂) = map (h₁₂.trans h₂₃)) ∧\n        (∀ L (B : FiniteEtaleLocalResidueLift.{u, u, t} R Rh κsep e L),\n          ∃! f : A L ≃ₐ[Rh] B,\n            ∀ a, residue B (f a) = residueMap (A L) B (RingHom.id L) (residue _ a)) ∧\n        (∀ L L' (h : L ≤ L') a, ι L' (map h a) = ι L a) ∧\n        (∀ L, Function.Injective (ι L)) ∧ (∀ x, ∃ L a, ι L a = x) ∧\n        HenselianLocalRing Rsh ∧ IsSepClosed (ResidueField Rsh) ∧\n        IsHenselization Rh κsep Rsh ∧ IsHenselization R κsep Rsh",
@@ -32014,7 +32014,7 @@
      "line": 103,
      "private": false,
      "doc": "The inertia group of an ideal is unchanged after arbitrary base change from the invariant\nsubring, for any ideal of the base change lying above it.",
-     "statement": "public theorem inertia_eq_inertia_baseChange\n    (q : Ideal R)\n    (q' : Ideal (TensorProduct (FixedPoints.subring R G) A R))\n    (hq' : q = q'.comap Algebra.TensorProduct.includeRight) :\n    let := baseChangeMulSemiringAction (G := G) (R := R) (A := A)\n    q.inertia G = q'.inertia G",
+     "statement": "public theorem inertia_eq_inertia_baseChange\n    (q : Ideal R)\n    (q' : Ideal (TensorProduct (FixedPoints.subring R G) A R))\n    (hq' : q = q'.comap (RingHomClass.toRingHom Algebra.TensorProduct.includeRight)) :\n    let := baseChangeMulSemiringAction (G := G) (R := R) (A := A)\n    q.inertia G = q'.inertia G",
      "sorry": false,
      "ega": [],
      "sga": [
@@ -32059,7 +32059,7 @@
      "line": 509,
      "private": false,
      "doc": "**Stacks 0BSU.** Let `A` be a normal domain with fraction field `K`, let `L / K` be a\npossibly infinite Galois extension with group `G = Gal(L/K)`, and let `B` be the integral\nclosure of `A` in `L`. For a prime `q` of `B` with inertia subgroup\n`I = {σ ∈ G | σ q = q and σ ≡ id modulo q}`, the localization of `B ^ I` at the prime below `q`\nis a filtered colimit of étale `A`-algebras.",
-     "statement": "public theorem isFilteredColimitOfEtale_localization_fixedPoints_inertia\n    (q : Ideal (integralClosure A L)) (hq : q.IsPrime) :\n    let C := FixedPoints.subalgebra A (integralClosure A L)\n      (q.inertia Gal(L/K))\n    let p := q.comap C.val\n    IsFilteredColimitOfEtaleHom (A := Localization.AtPrime p)\n      ((algebraMap C (Localization.AtPrime p)).comp (algebraMap A C))",
+     "statement": "public theorem isFilteredColimitOfEtale_localization_fixedPoints_inertia\n    (q : Ideal (integralClosure A L)) (hq : q.IsPrime) :\n    let C := FixedPoints.subalgebra A (integralClosure A L)\n      (q.inertia Gal(L/K))\n    let p := q.comap (C.val : C →+* integralClosure A L)\n    IsFilteredColimitOfEtaleHom (A := Localization.AtPrime p)\n      ((algebraMap C (Localization.AtPrime p)).comp (algebraMap A C))",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -32658,7 +32658,7 @@
     {
      "name": "Stacks.Discriminant.isTraceElement_localization",
      "kind": "theorem",
-     "line": 260,
+     "line": 261,
      "private": false,
      "doc": "**Stacks Project, Tag 0BT9.** A trace element of the relative dualizing module of a flat\nquasi-finite map of Noetherian rings remains a trace element after an away localization of the\ntarget, under the identification of Tag 0BT2, part (2).",
      "statement": "theorem isTraceElement_localization\n    {A : Type u} {B : Type v} {Bg : Type w} {M : Type x}\n    [CommRing A] [CommRing B] [CommRing Bg]\n    [Algebra A B] [Algebra B Bg] [Algebra A Bg] [IsScalarTower A B Bg]\n    [IsNoetherianRing A] [IsNoetherianRing B]\n    [Module.Flat A B] [Algebra.QuasiFinite A B]\n    (g : B) [IsLocalization.Away g Bg]\n    (F : FiniteOpenFactorization.{u, v, y} A B)\n    (G : FiniteOpenFactorization.{u, w, z} A Bg)\n    [AddCommGroup M] [Module B M] [Module Bg M] [IsScalarTower B Bg M]\n    (localizationMap : dualizingModule F →ₗ[B] M)\n    (hM : IsLocalizedModule (Submonoid.powers g) localizationMap)\n    {τ : dualizingModule F} (hτ : IsTraceElement.{u, v, y, s, t, max s v} F τ) :\n    letI : IsNoetherianRing Bg :=\n      IsLocalization.isNoetherianRing (Submonoid.powers g) Bg inferInstance\n    letI : Module.Flat B Bg := IsLocalization.flat Bg (Submonoid.powers g)\n    letI : Module.Flat A Bg := Module.Flat.trans A B Bg\n    letI : Algebra.QuasiFinite A Bg :=\n      Algebra.QuasiFinite.of_isLocalization (Submonoid.powers g)\n    IsTraceElement.{u, w, z, s, t, r} G\n      (localizedModule_dualizingModule_equiv g F G localizationMap hM\n        (localizationMap τ))",
@@ -34675,7 +34675,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/RingTheory/Depth/Criteria.lean",
-      "line": 613
+      "line": 605
      }
     }
    ]
@@ -35089,7 +35089,7 @@
     {
      "name": "Stacks.Discriminant.mem_associatedPrimes_dualizingModule_iff",
      "kind": "theorem",
-     "line": 494,
+     "line": 492,
      "private": false,
      "doc": "**Stacks Project, Tag 0BVD.** A prime of an algebra with a finite-open factorization\nis associated to its relative dualizing module if and only if it lies over an associated\nprime of the base.",
      "statement": "public theorem mem_associatedPrimes_dualizingModule_iff\n    {A : Type u} {B : Type v} [CommRing A] [CommRing B] [Algebra A B]\n    [IsNoetherianRing A] [IsNoetherianRing B]\n    (F : FiniteOpenFactorization.{u, v, w} A B) (q : PrimeSpectrum B) :\n    q.asIdeal ∈ associatedPrimes B (dualizingModule F) ↔\n      q.asIdeal.comap (algebraMap A B) ∈ associatedPrimes A A",
@@ -35319,7 +35319,7 @@
     {
      "name": "Stacks.Discriminant.diagonalAnnihilatorBaseChange_injective",
      "kind": "theorem",
-     "line": 367,
+     "line": 369,
      "private": false,
      "doc": "The canonical base-change map on diagonal annihilators is injective under the open\nlocalization hypotheses. This is the injectivity implicit in the identification in part (1).",
      "statement": "theorem diagonalAnnihilatorBaseChange_injective\n    [Algebra.FiniteType A B']\n    (h : AlgebraicGeometry.IsOpenImmersion\n      (AlgebraicGeometry.Spec.map\n        (CommRingCat.ofHom (algebraMap B' B).ulift.{max v w, max v w}))) :\n    Function.Injective (diagonalAnnihilatorBaseChange A B' B)",
@@ -35333,7 +35333,7 @@
     {
      "name": "Stacks.Discriminant.range_diagonalAnnihilatorBaseChange",
      "kind": "theorem",
-     "line": 385,
+     "line": 387,
      "private": false,
      "doc": "Under the open localization hypotheses, the image of `B ⊗[B'] J'` under the canonical\nmap is exactly the diagonal annihilator `J` for `B/A`.",
      "statement": "theorem range_diagonalAnnihilatorBaseChange\n    [Algebra.FiniteType A B']\n    (h : AlgebraicGeometry.IsOpenImmersion\n      (AlgebraicGeometry.Spec.map\n        (CommRingCat.ofHom (algebraMap B' B).ulift.{max v w, max v w}))) :\n    LinearMap.range (diagonalAnnihilatorBaseChange A B' B) =\n      (diagonalAnnihilator A B).restrictScalars B",
@@ -35347,7 +35347,7 @@
     {
      "name": "Stacks.Discriminant.noetherDifferent_eq_map",
      "kind": "theorem",
-     "line": 439,
+     "line": 441,
      "private": false,
      "doc": "Under the open localization hypotheses, the Noether different of `B/A` is the extension\nto `B` of the Noether different of `B'/A`.",
      "statement": "theorem noetherDifferent_eq_map\n    [Algebra.FiniteType A B']\n    (h : AlgebraicGeometry.IsOpenImmersion\n      (AlgebraicGeometry.Spec.map\n        (CommRingCat.ofHom (algebraMap B' B).ulift.{max v w, max v w}))) :\n    noetherDifferent A B =\n      Ideal.map (algebraMap B' B)\n        (noetherDifferent A B')",
@@ -36021,7 +36021,7 @@
      "line": 610,
      "private": false,
      "doc": "**Stacks Project, Tag 0BWC**, the \"more precisely\" claim. For a flat quotient\n`B = P/(f_1, …, f_n)` by a Koszul-regular sequence, if a Koszul-regular sequence `g` generates\nthe kernel of the multiplication map `P ⊗_A B → B` and `f_i ⊗ 1 = ∑_j g_{ij} g_j`, then\nmultiplication by the image of `det(g_{ij})` is a `B`-linear isomorphism from `B` onto the\nannihilator of `Ker(B ⊗_A B → B)`, where `B` acts on `B ⊗_A B` through the left tensor factor.",
-     "statement": "theorem exists_linearEquiv_annihilator_ker_lmul\n    {A : Type u} {P : Type v} {B : Type w}\n    [CommRing A] [CommRing P] [CommRing B]\n    [Algebra A P] [Algebra A B] [Module.Flat A B]\n    {n : ℕ} (f : Fin n → P) (g : Fin n → P ⊗[A] B)\n    (gij : Matrix (Fin n) (Fin n) (P ⊗[A] B)) (q : P →ₐ[A] B)\n    (hf : Koszul.IsKoszulRegular f)\n    (hq : Function.Surjective q)\n    (hkerq : RingHom.ker q.toRingHom = Ideal.span (Set.range f))\n    (hg : Koszul.IsKoszulRegular g)\n    (hkerg : RingHom.ker\n      (Algebra.TensorProduct.productLeftAlgHom q (AlgHom.id A B)).toRingHom =\n        Ideal.span (Set.range g))\n    (hcoeff : ∀ i, f i ⊗ₜ[A] (1 : B) = ∑ j, gij i j * g j) :\n    ∃ e : B ≃ₗ[B] (RingHom.ker\n      (Algebra.TensorProduct.lmul' A : B ⊗[A] B →ₐ[A] B).toRingHom).annihilator,\n      ∀ b, (e b : B ⊗[A] B) =\n        b • Algebra.TensorProduct.map q (AlgHom.id A B) (Matrix.det gij)",
+     "statement": "theorem exists_linearEquiv_annihilator_ker_lmul\n    {A : Type u} {P : Type v} {B : Type w}\n    [CommRing A] [CommRing P] [CommRing B]\n    [Algebra A P] [Algebra A B] [Module.Flat A B]\n    {n : ℕ} (f : Fin n → P) (g : Fin n → P ⊗[A] B)\n    (gij : Matrix (Fin n) (Fin n) (P ⊗[A] B)) (q : P →ₐ[A] B)\n    (hf : Koszul.IsKoszulRegular f)\n    (hq : Function.Surjective q)\n    (hkerq : RingHom.ker (q : P →+* B) = Ideal.span (Set.range f))\n    (hg : Koszul.IsKoszulRegular g)\n    (hkerg : RingHom.ker\n      (Algebra.TensorProduct.productLeftAlgHom q (AlgHom.id A B) : P ⊗[A] B →+* B) =\n        Ideal.span (Set.range g))\n    (hcoeff : ∀ i, f i ⊗ₜ[A] (1 : B) = ∑ j, gij i j * g j) :\n    ∃ e : B ≃ₗ[B] (RingHom.ker\n      ((Algebra.TensorProduct.lmul' A : B ⊗[A] B →ₐ[A] B) : B ⊗[A] B →+* B)).annihilator,\n      ∀ b, (e b : B ⊗[A] B) =\n        b • Algebra.TensorProduct.map q (AlgHom.id A B) (Matrix.det gij)",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -36032,10 +36032,10 @@
     {
      "name": "Stacks.Discriminant.annihilator_ker_lmul_eq_span_det",
      "kind": "theorem",
-     "line": 712,
+     "line": 709,
      "private": false,
      "doc": "**Stacks Project, Tag 0BWC.** Let `f_1, …, f_n` be a Koszul-regular sequence in a ring `P`\nover `A` with `B = P/(f_1, …, f_n)` flat over `A`, let `g_1, …, g_n` be a Koszul-regular sequence\ngenerating the kernel of `P ⊗_A B → B`, and write `f_i ⊗ 1 = ∑_j g_{ij} g_j`. The annihilator of\n`Ker(B ⊗_A B → B)` is the principal ideal generated by the image of `det(g_{ij})`. The \"more\nprecisely\" claim of the tag, that multiplication by this image is a `B`-linear isomorphism from\n`B` onto the annihilator, is `exists_linearEquiv_annihilator_ker_lmul`.",
-     "statement": "theorem annihilator_ker_lmul_eq_span_det\n    {A : Type u} {P : Type v} {B : Type w}\n    [CommRing A] [CommRing P] [CommRing B]\n    [Algebra A P] [Algebra A B] [Module.Flat A B]\n    {n : ℕ} (f : Fin n → P) (g : Fin n → P ⊗[A] B)\n    (gij : Matrix (Fin n) (Fin n) (P ⊗[A] B)) (q : P →ₐ[A] B)\n    (hf : Koszul.IsKoszulRegular f)\n    (hq : Function.Surjective q)\n    (hkerq : RingHom.ker q.toRingHom = Ideal.span (Set.range f))\n    (hg : Koszul.IsKoszulRegular g)\n    (hkerg : RingHom.ker\n      (Algebra.TensorProduct.productLeftAlgHom q (AlgHom.id A B)).toRingHom =\n        Ideal.span (Set.range g))\n    (hcoeff : ∀ i, f i ⊗ₜ[A] (1 : B) = ∑ j, gij i j * g j) :\n    (RingHom.ker\n      (Algebra.TensorProduct.lmul' A : B ⊗[A] B →ₐ[A] B).toRingHom).annihilator =\n      Ideal.span {Algebra.TensorProduct.map q (AlgHom.id A B) (Matrix.det gij)}",
+     "statement": "theorem annihilator_ker_lmul_eq_span_det\n    {A : Type u} {P : Type v} {B : Type w}\n    [CommRing A] [CommRing P] [CommRing B]\n    [Algebra A P] [Algebra A B] [Module.Flat A B]\n    {n : ℕ} (f : Fin n → P) (g : Fin n → P ⊗[A] B)\n    (gij : Matrix (Fin n) (Fin n) (P ⊗[A] B)) (q : P →ₐ[A] B)\n    (hf : Koszul.IsKoszulRegular f)\n    (hq : Function.Surjective q)\n    (hkerq : RingHom.ker (q : P →+* B) = Ideal.span (Set.range f))\n    (hg : Koszul.IsKoszulRegular g)\n    (hkerg : RingHom.ker\n      (Algebra.TensorProduct.productLeftAlgHom q (AlgHom.id A B) : P ⊗[A] B →+* B) =\n        Ideal.span (Set.range g))\n    (hcoeff : ∀ i, f i ⊗ₜ[A] (1 : B) = ∑ j, gij i j * g j) :\n    (RingHom.ker\n      ((Algebra.TensorProduct.lmul' A : B ⊗[A] B →ₐ[A] B) : B ⊗[A] B →+* B)).annihilator =\n      Ideal.span {Algebra.TensorProduct.map q (AlgHom.id A B) (Matrix.det gij)}",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -36080,7 +36080,7 @@
     {
      "name": "Stacks.Discriminant.free_rank_eq_one_diagonalAnnihilator_localizedCompleteIntersection",
      "kind": "theorem",
-     "line": 261,
+     "line": 262,
      "private": false,
      "doc": "**Stacks Project, Tag 0BWD (2).** For a quasi-finite quotient `B = A[x_1, …, x_n, 1/h]/(f_1,\n…, f_n)`, the annihilator `J` of `Ker(B ⊗_A B → B)` is free of rank `1` over `B`.",
      "statement": "theorem free_rank_eq_one_diagonalAnnihilator_localizedCompleteIntersection :\n    Module.Free (localizedCompleteIntersection A n h f)\n        (diagonalAnnihilator A (localizedCompleteIntersection A n h f)) ∧\n      Module.rank (localizedCompleteIntersection A n h f)\n        (diagonalAnnihilator A (localizedCompleteIntersection A n h f)) = 1",
@@ -36094,7 +36094,7 @@
     {
      "name": "Stacks.Discriminant.noetherDifferent_localizedCompleteIntersection",
      "kind": "theorem",
-     "line": 273,
+     "line": 274,
      "private": false,
      "doc": "**Stacks Project, Tag 0BWD (3).** For a quasi-finite quotient `B = A[x_1, …, x_n, 1/h]/(f_1,\n…, f_n)`, the Noether different of `B/A` is generated by the Jacobian determinant\n`det(∂f_i/∂x_j)`.",
      "statement": "theorem noetherDifferent_localizedCompleteIntersection :\n    noetherDifferent A (localizedCompleteIntersection A n h f) =\n      Ideal.span ({\n        Matrix.det fun i j : Fin n ↦\n          algebraMap (MvPolynomial (Fin n) A) (localizedCompleteIntersection A n h f)\n            (MvPolynomial.pderiv j (f i))} : Set _)",
@@ -38279,7 +38279,7 @@
     {
      "name": "AlgebraicGeometry.Variety.nonempty_iso_tfae",
      "kind": "theorem",
-     "line": 140,
+     "line": 144,
      "private": false,
      "doc": "**Stacks Project, Tag 0BXP.** Let `X` and `Y` be varieties over a field `k`. The following\nare equivalent:\n1. `X` and `Y` are birational varieties, that is, isomorphic in the category of varieties over\n   `k` and dominant rational maps;\n2. the function fields `k(X)` and `k(Y)` are isomorphic as extensions of `k`;\n3. there exist nonempty opens of `X` and `Y` which are isomorphic as varieties over `k`;\n4. there exist an open `U ⊆ X` and a birational morphism `U → Y` of varieties over `k`.",
      "statement": "theorem Variety.nonempty_iso_tfae (X Y : Variety k) :\n    List.TFAE [\n      Nonempty (X ≅ Y),\n      Nonempty (X.toScheme.functionField ≃ₐ[k] Y.toScheme.functionField),\n      ∃ (U : X.toScheme.Opens) (V : Y.toScheme.Opens),\n        (U : Set X.toScheme).Nonempty ∧ (V : Set Y.toScheme).Nonempty ∧\n          ∃ e : U.toScheme ≅ V.toScheme,\n            e.hom ≫ V.ι ≫ Y.structureMap = U.ι ≫ X.structureMap,\n      ∃ (U : X.toScheme.Opens), (U : Set X.toScheme).Nonempty ∧\n        ∃ f : U.toScheme ⟶ Y.toScheme,\n          IsBirational f ∧ f ≫ Y.structureMap = U.ι ≫ X.structureMap]",
@@ -38386,7 +38386,7 @@
     {
      "name": "AlgebraicGeometry.isFinite_fromNormalization_of_locallyOfFiniteType_over_field",
      "kind": "theorem",
-     "line": 145,
+     "line": 146,
      "private": false,
      "doc": "**Stacks Project, Tag 0BXS.** The relative normalization of a scheme locally of finite type\nover a field in a reduced scheme locally of finite type over the same field is finite, as soon as\nthe morphism between them is quasi-compact.",
      "statement": "public theorem isFinite_fromNormalization_of_locallyOfFiniteType_over_field\n    (k : Type u) [Field k] {X Y : Scheme.{u}}\n    (pX : X ⟶ Spec (.of k)) (pY : Y ⟶ Spec (.of k))\n    (f : Y ⟶ X) (hf : f ≫ pX = pY)\n    [LocallyOfFiniteType pX] [LocallyOfFiniteType pY]\n    [QuasiCompact f] [IsReduced Y] :\n    letI : IsLocallyNoetherian Y := LocallyOfFiniteType.isLocallyNoetherian pY\n    letI : QuasiSeparated f := QuasiSeparated.of_comp f (terminal.from X)\n    IsFinite f.fromNormalization",
@@ -38514,7 +38514,7 @@
     {
      "name": "AlgebraicGeometry.NonsingularProjectiveModel.existsUnique_iso",
      "kind": "theorem",
-     "line": 144,
+     "line": 148,
      "private": false,
      "doc": "**The nonsingular projective model is unique up to unique isomorphism** (Section 0BXX). For two\nnonsingular projective models `(Y₁, φ₁)` and `(Y₂, φ₂)` of a curve `X` over `k`, there is exactly\none isomorphism `e : Y₁ ≅ Y₂` over `k` whose map of function fields `k(Y₂) ⟶ k(Y₁)` carries\n`φ₂` to `φ₁`.",
      "statement": "theorem NonsingularProjectiveModel.existsUnique_iso (M₁ M₂ : NonsingularProjectiveModel k X sX) :\n    letI : IsCurve k M₁.structureMap := M₁.isCurve\n    letI : IsCurve k M₂.structureMap := M₂.isCurve\n    ∃! e : M₁.Y ≅ M₂.Y, e.hom ≫ M₂.structureMap = M₁.structureMap ∧\n      ∀ a : X.functionField,\n        functionFieldMap e.hom (M₂.functionFieldRingEquiv a) = M₁.functionFieldRingEquiv a",
@@ -38528,7 +38528,7 @@
     {
      "name": "AlgebraicGeometry.exists_forall_not_smooth_nonsingularProjectiveModel",
      "kind": "theorem",
-     "line": 314,
+     "line": 318,
      "private": false,
      "doc": "**The nonsingular projective model need not be smooth** (the warning after Definition 0BY2,\nSection 0BXX). There is a curve `X` over a field `k` which has a nonsingular projective model, and\nno nonsingular projective model of `X` is smooth over `k`.\n\nHere `k = 𝔽₂(t)` and `X` is the nonsingular projective model `Y` of the affine line over\n`𝔽₂(√t)`, which is its own model. The affine line is an open subscheme of `Y`, and it is not smooth\nover `k`, because `𝔽₂(√t)/𝔽₂(t)` is not separable; so `Y` is not smooth over `k`, and neither is\nany other model, all models being isomorphic over `k`.",
      "statement": "theorem exists_forall_not_smooth_nonsingularProjectiveModel :\n    ∃ (k : Type u) (_ : Field k) (X : Scheme.{u}) (sX : X ⟶ Spec (.of k)) (_ : IsCurve k sX),\n      Nonempty (NonsingularProjectiveModel k X sX) ∧\n        ∀ M : NonsingularProjectiveModel k X sX, ¬ Smooth M.structureMap",
@@ -38544,7 +38544,7 @@
     {
      "name": "AlgebraicGeometry.exists_open_extension_of_valuationRing_stalk",
      "file": "StacksFrontier/AlgebraicGeometry/Curves/NonsingularProjectiveModelUnique.lean",
-     "line": 104,
+     "line": 108,
      "tier": "StacksFrontier",
      "comment": "Lemma 0BXY of the section: a morphism from a nonempty open of a curve to a proper variety extends across a closed point whose local ring is a discrete valuation ring",
      "ega": [],
@@ -38557,20 +38557,20 @@
     {
      "name": "AlgebraicGeometry.toRationalMap_bijective",
      "file": "StacksFrontier/AlgebraicGeometry/Curves/NonsingularProjectiveModelUnique.lean",
-     "line": 108,
+     "line": 112,
      "tier": "StacksFrontier",
      "comment": "Lemma 0BXZ of the section: rational maps from a normal curve to a proper variety are morphisms",
      "ega": [],
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Curves/RationalMapExtension.lean",
-      "line": 165
+      "line": 166
      }
     },
     {
      "name": "AlgebraicGeometry.isFlat_of_nonconstant_of_isNormal",
      "file": "StacksFrontier/AlgebraicGeometry/Curves/NonsingularProjectiveModelUnique.lean",
-     "line": 111,
+     "line": 115,
      "tier": "StacksFrontier",
      "comment": "Lemma 0CCK of the section: a nonconstant morphism of curves with normal target is flat",
      "ega": [],
@@ -38583,7 +38583,7 @@
     {
      "name": "AlgebraicGeometry.isFinite_of_isProper_dimension_le_one_of_nontrivial_image_components",
      "file": "StacksFrontier/AlgebraicGeometry/Curves/NonsingularProjectiveModelUnique.lean",
-     "line": 114,
+     "line": 118,
      "tier": "StacksFrontier",
      "comment": "Lemma 0CCL of the section: a morphism from a proper scheme of dimension at most one which is nonconstant on every one-dimensional component is finite",
      "ega": [],
@@ -38596,59 +38596,59 @@
     {
      "name": "AlgebraicGeometry.isIso_globalSections_of_smooth_model_reducedBaseChange",
      "file": "StacksFrontier/AlgebraicGeometry/Curves/NonsingularProjectiveModelUnique.lean",
-     "line": 118,
+     "line": 122,
      "tier": "StacksFrontier",
      "comment": "Lemma 0BY4 of the section, part (3): a smooth nonsingular projective model of a reduced base change has the base field as global regular functions",
      "ega": [],
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Curves/ModelGlobalSections.lean",
-      "line": 212
+      "line": 216
      }
     },
     {
      "name": "AlgebraicGeometry.curveEquivalenceFinitelyGeneratedFieldExtensionTrdegOneOpposite",
      "file": "StacksFrontier/AlgebraicGeometry/Curves/NonsingularProjectiveModelUnique.lean",
-     "line": 122,
+     "line": 126,
      "tier": "StacksFrontier",
      "comment": "the main theorem of the section, Theorem 0BY1: the category of curves and dominant rational maps is anti-equivalent to that of finitely generated field extensions of transcendence degree one",
      "ega": [],
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Curves/FunctionFieldCategories.lean",
-      "line": 270
+      "line": 274
      }
     },
     {
      "name": "AlgebraicGeometry.normalProjectiveCurveEquivalenceCurve",
      "file": "StacksFrontier/AlgebraicGeometry/Curves/NonsingularProjectiveModelUnique.lean",
-     "line": 127,
+     "line": 131,
      "tier": "StacksFrontier",
      "comment": "the main theorem of the section, Theorem 0BY1: normal projective curves and nonconstant morphisms are equivalent to curves and dominant rational maps",
      "ega": [],
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Curves/FunctionFieldCategories.lean",
-      "line": 724
+      "line": 728
      }
     },
     {
      "name": "AlgebraicGeometry.NonsingularProjectiveModel",
      "file": "StacksFrontier/AlgebraicGeometry/Curves/NonsingularProjectiveModelUnique.lean",
-     "line": 131,
+     "line": 135,
      "tier": "StacksFrontier",
      "comment": "Definition 0BY2 of the section: a nonsingular projective model of a curve",
      "ega": [],
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Curves/NonsingularProjectiveModel.lean",
-      "line": 66
+      "line": 70
      }
     },
     {
      "name": "AlgebraicGeometry.NonsingularProjectiveModel.isSmoothProjectiveCurve",
      "file": "StacksFrontier/AlgebraicGeometry/Curves/NonsingularProjectiveModelUnique.lean",
-     "line": 134,
+     "line": 138,
      "tier": "StacksFrontier",
      "comment": "the warning after Definition 0BY2, its second half: a nonsingular projective model fails to be smooth only over an imperfect field, hence only in positive characteristic (Lemma 0BY3)",
      "ega": [],
@@ -38686,7 +38686,7 @@
     {
      "name": "AlgebraicGeometry.toRationalMap_bijective",
      "kind": "theorem",
-     "line": 165,
+     "line": 166,
      "private": false,
      "doc": "**Stacks Project, Tag 0BXZ.** Morphisms from a normal curve to a proper variety are in\ncanonical bijection with the rational maps over the base field.",
      "statement": "theorem toRationalMap_bijective\n    (k : Type u) [Field k] (X Y : Over (Spec (.of k)))\n    [IsCurve k X.hom] [IsNormal X.left] [IsProperVariety k Y.hom] :\n    Function.Bijective\n      (fun f : X ⟶ Y ↦\n        (⟨f.left.toRationalMap, ⟨_, Scheme.Hom.isOver_toPartialMap (Over.w f), rfl⟩⟩ :\n          {g : Scheme.RationalMap X.left Y.left // g.IsOver X.hom Y.hom}))",
@@ -38731,7 +38731,7 @@
     {
      "name": "AlgebraicGeometry.curveEquivalenceFinitelyGeneratedFieldExtensionTrdegOneOpposite",
      "kind": "def",
-     "line": 270,
+     "line": 274,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY1, categories (1) and (2).** Over a field `k`, the category of\ncurves over `k` and dominant rational maps is anti-equivalent to the category of finitely\ngenerated field extensions of `k` of transcendence degree one.\n\nThis is the restriction of the anti-equivalence of Stacks 0BXN,\n`AlgebraicGeometry.varietyEquivalenceFinitelyGeneratedFieldExtensionOpposite`, to the varieties\nwhose function field has transcendence degree one; those are exactly the curves, by\n`AlgebraicGeometry.isCurve_iff_trdeg_functionField_eq_one`.",
      "statement": "noncomputable def curveEquivalenceFinitelyGeneratedFieldExtensionTrdegOneOpposite\n    (k : Type u) [Field k] :\n    Curve k ≌ (FinitelyGeneratedFieldExtensionTrdegOne k)ᵒᵖ",
@@ -38745,7 +38745,7 @@
     {
      "name": "AlgebraicGeometry.normalProjectiveCurveEquivalenceRegularProjectiveCurve",
      "kind": "def",
-     "line": 367,
+     "line": 371,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY1, categories (3) and (5).** The category of normal projective\ncurves over `k` and nonconstant morphisms and the category of regular projective curves over `k`\nand nonconstant morphisms are the same: the equivalence is the inclusion of full subcategories,\nwhich is the identity on underlying schemes and on morphisms, and it is an equivalence because\nnormality and regularity are the same condition on a curve, Stacks 0BX2\n(`AlgebraicGeometry.isRegular_iff_isNormal_of_isCurve`).",
      "statement": "noncomputable def normalProjectiveCurveEquivalenceRegularProjectiveCurve\n    (k : Type u) [Field k] : NormalProjectiveCurve k ≌ RegularProjectiveCurve k",
@@ -38759,7 +38759,7 @@
     {
      "name": "AlgebraicGeometry.nonsingularProjectiveCurveEquivalenceRegularProjectiveCurve",
      "kind": "def",
-     "line": 388,
+     "line": 392,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY1, categories (4) and (5).** The category of nonsingular projective\ncurves over `k` and nonconstant morphisms is the category of regular projective curves over `k`\nand nonconstant morphisms.\n\n\"Nonsingular\" and \"regular\" are synonyms, Stacks 02IS: this library has one predicate,\n`AlgebraicGeometry.IsRegular`, formalizing both, so `AlgebraicGeometry.NonsingularProjectiveCurve`\nand `AlgebraicGeometry.RegularProjectiveCurve` are the same type and the comparison is the\nidentity equivalence. The content of the source's claim is the synonymy of the two words, which\nis a matter of terminology and not a mathematical statement that can be formalized separately.",
      "statement": "noncomputable def nonsingularProjectiveCurveEquivalenceRegularProjectiveCurve\n    (k : Type u) [Field k] :\n    NonsingularProjectiveCurve k ≌ RegularProjectiveCurve k",
@@ -38773,7 +38773,7 @@
     {
      "name": "AlgebraicGeometry.normalProjectiveCurveEquivalenceNormalProperCurve",
      "kind": "def",
-     "line": 439,
+     "line": 443,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY1, categories (3) and (6).** The category of normal projective\ncurves over `k` and nonconstant morphisms and the category of normal proper curves over `k` and\nnonconstant morphisms are the same: the equivalence is the inclusion of full subcategories,\nwhich is the identity on underlying schemes and on morphisms, and it is an equivalence because a\nproper curve is projective, the case of Stacks 0A26 proved outright in\n`AlgebraicGeometry.isProjectiveMorphism_of_isProper_of_isCurve`.",
      "statement": "noncomputable def normalProjectiveCurveEquivalenceNormalProperCurve\n    (k : Type u) [Field k] : NormalProjectiveCurve k ≌ NormalProperCurve k",
@@ -38787,7 +38787,7 @@
     {
      "name": "AlgebraicGeometry.normalProjectiveCurveToCurveFullyFaithful",
      "kind": "def",
-     "line": 547,
+     "line": 551,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY1, the fully faithful functor from category (3) to category (2).**\nOver a field `k`, passing from a normal projective curve and its nonconstant morphisms to the\nsame curve and the rational maps of those morphisms is a fully faithful functor from category (3)\nto category (2).\n\nThis is the source's step \"there is a fully faithful functor (5) → (1)\", transported along the\nidentification of category (3) with category (5) and along the anti-equivalence of categories (1)\nand (2); both halves are Stacks 0BXZ,\n`AlgebraicGeometry.toRationalMap_bijective` — morphisms from a normal curve to a proper variety\nare exactly the rational maps over the base field — applied to the normal curve `X` and the\nprojective, hence proper, curve `Y`.\n\nEssential surjectivity of this functor is `AlgebraicGeometry.normalProjectiveCurveToCurve_essSurj`\nbelow, and the two together are the equivalence\n`AlgebraicGeometry.normalProjectiveCurveEquivalenceCurve`; this declaration is the fully faithful\nhalf alone.",
      "statement": "noncomputable def normalProjectiveCurveToCurveFullyFaithful (k : Type u) [Field k] :\n    (normalProjectiveCurveToCurve k).FullyFaithful",
@@ -38801,7 +38801,7 @@
     {
      "name": "AlgebraicGeometry.normalProjectiveCurveEquivalenceCurve",
      "kind": "def",
-     "line": 724,
+     "line": 728,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY1, categories (2) and (3).** Over a field `k`, the category of\nnormal projective curves over `k` and nonconstant morphisms is equivalent to the category of\ncurves over `k` and dominant rational maps.\n\nThe functor is the one of `AlgebraicGeometry.normalProjectiveCurveToCurve`; it is fully faithful\nby [Stacks, Tag 0BXZ] and essentially surjective by\n`AlgebraicGeometry.normalProjectiveCurveToCurve_essSurj`. Together with the anti-equivalence of\ncategories (1) and (2) and the identifications of categories (3), (4), (5) and (6), all six\ncategories of the source are equivalent.",
      "statement": "noncomputable def normalProjectiveCurveEquivalenceCurve (k : Type u) [Field k] :\n    NormalProjectiveCurve k ≌ Curve k",
@@ -38821,7 +38821,7 @@
     {
      "name": "AlgebraicGeometry.NonsingularProjectiveModel",
      "kind": "structure",
-     "line": 66,
+     "line": 70,
      "private": false,
      "doc": "A nonsingular projective model of a curve `X` over a field `k` is a regular projective curve\nover `k` together with a `k`-algebra isomorphism from the function field of `X` to its own function\nfield.",
      "statement": "structure NonsingularProjectiveModel (k : Type u) [Field k]\n    (X : Scheme.{u}) (sX : X ⟶ Spec (.of k)) [IsCurve k sX]",
@@ -38861,7 +38861,7 @@
     {
      "name": "AlgebraicGeometry.exists_iso_pullback_of_smooth_models",
      "kind": "theorem",
-     "line": 507,
+     "line": 511,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY4, part (4).** Let `k` be a field and let `X` be a geometrically\nirreducible curve over `k`. For a field extension `K/k` write `Y_K` for a nonsingular projective\nmodel of `(X_K)_red`. Given a commutative diagram of fields\n\n```\nΩ  ←  K'\n↑     ↑\nK  ←  k\n```\n\nsuch that `Y_K` and `Y_{K'}` are smooth, we have `Y_Ω = (Y_K)_Ω = (Y_{K'})_Ω`: both base changes\nare isomorphic to `Y_Ω` as schemes over `Ω`, and hence to each other.\n\nThe commuting square of fields is the two scalar towers `k ⊆ K ⊆ Ω` and `k ⊆ K' ⊆ Ω`. The\nequality of the source is a canonical isomorphism of schemes over `Ω`: the isomorphism is\ncompatible with the structure morphisms, which is part of the conclusion, and it is the only such\nisomorphism matching the birational identifications, by\n`AlgebraicGeometry.NonsingularProjectiveModel.hom_ext`.\n\nThe three instance binders `[IsCurve K (reducedBaseChangeStructureMap k K sX)]` and its analogues\nfor `K'` and `Ω` are not added hypotheses: each follows from `[IsCurve k sX]` and\n`[GeometricallyIrreducible sX]` by the instance\n`AlgebraicGeometry.isCurve_reducedBaseChangeStructureMap'`, which lives in\n`StacksFrontier/AlgebraicGeometry/Curves/ModelNormalization.lean` and is not in this file's import\nclosure, so the facts are named instead.",
      "statement": "public theorem exists_iso_pullback_of_smooth_models\n    (k K K' Ω : Type u) [Field k] [Field K] [Field K'] [Field Ω]\n    [Algebra k K] [Algebra k K'] [Algebra K Ω] [Algebra K' Ω] [Algebra k Ω]\n    [IsScalarTower k K Ω] [IsScalarTower k K' Ω]\n    {X : Scheme.{u}} (sX : X ⟶ Spec (.of k))\n    [IsCurve k sX] [GeometricallyIrreducible sX]\n    [IsCurve K (reducedBaseChangeStructureMap k K sX)]\n    [IsCurve K' (reducedBaseChangeStructureMap k K' sX)]\n    [IsCurve Ω (reducedBaseChangeStructureMap k Ω sX)]\n    (M_K : NonsingularProjectiveModel K (reducedBaseChange k K sX)\n      (reducedBaseChangeStructureMap k K sX))\n    (M_K' : NonsingularProjectiveModel K' (reducedBaseChange k K' sX)\n      (reducedBaseChangeStructureMap k K' sX))\n    (M_Ω : NonsingularProjectiveModel Ω (reducedBaseChange k Ω sX)\n      (reducedBaseChangeStructureMap k Ω sX))\n    (hK : Smooth M_K.structureMap) (hK' : Smooth M_K'.structureMap) :\n    (∃ e : M_Ω.Y ≅ pullback M_K.structureMap\n        (Spec.map (CommRingCat.ofHom (algebraMap K Ω))),\n      e.hom ≫ pullback.snd M_K.structureMap\n        (Spec.map (CommRingCat.ofHom (algebraMap K Ω))) = M_Ω.structureMap) ∧\n    (∃ e : M_Ω.Y ≅ pullback M_K'.structureMap\n        (Spec.map (CommRingCat.ofHom (algebraMap K' Ω))),\n      e.hom ≫ pullback.snd M_K'.structureMap\n        (Spec.map (CommRingCat.ofHom (algebraMap K' Ω))) = M_Ω.structureMap)",
@@ -38875,7 +38875,7 @@
     {
      "name": "AlgebraicGeometry.exists_isPurelyInseparable_smooth_nonsingularProjectiveModel_of_isCurve",
      "kind": "theorem",
-     "line": 338,
+     "line": 342,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY4, part (2).** Let `k` be a field and let `X` be a geometrically\nirreducible curve over `k`. There is a finite purely inseparable extension `K/k` for which\n`(X_K)_red` has a smooth nonsingular projective model.\n\nNothing is carried and `X` is not assumed proper. The general case is reduced to the proper one\nexactly as in the source: `X` is a dense open subscheme of a projective curve `X̄` over `k`\n(`AlgebraicGeometry.exists_isCurve_isProjectiveMorphism_isOpenImmersion`, the compactification\nbehind the essential surjectivity half of [Stacks, Tag 0BY1]), which is again geometrically\nirreducible; the proper case,\n`AlgebraicGeometry.exists_isPurelyInseparable_smooth_nonsingularProjectiveModel'`, applied to `X̄`\nsupplies `K` and a smooth model of `(X̄_K)_red`; and that is a model of `(X_K)_red` as well,\nbecause the reduced base change of a dense open immersion is a dominant open immersion, so the\ntwo have the same function field over `K`, and a nonsingular projective model depends only on\nthe function field.",
      "statement": "public theorem exists_isPurelyInseparable_smooth_nonsingularProjectiveModel_of_isCurve\n    (k : Type u) [Field k] {X : Scheme.{u}} (sX : X ⟶ Spec (.of k))\n    [IsCurve k sX] [GeometricallyIrreducible sX] :\n    ∃ (K : Type u) (_ : Field K) (_ : Algebra k K) (_ : Module.Finite k K)\n      (_ : IsPurelyInseparable k K),\n      ∃ M : NonsingularProjectiveModel K (reducedBaseChange k K sX)\n          (reducedBaseChangeStructureMap k K sX),\n        Smooth M.structureMap",
@@ -38889,7 +38889,7 @@
     {
      "name": "AlgebraicGeometry.isIso_globalSections_of_geometricallyReduced_model_reducedBaseChange",
      "kind": "theorem",
-     "line": 183,
+     "line": 187,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY4, part (3).** Let `k` be a field, let `X` be a geometrically\nirreducible curve over `k`, let `K/k` be a field extension and let `Y_K` be a nonsingular\nprojective model of `(X_K)_red`. If `Y_K` is geometrically reduced over `K`, then `K` is the\nring of global regular functions on `Y_K`.\n\nThe instance binder `[IsCurve K (reducedBaseChangeStructureMap k K sX)]` is not an added\nhypothesis: it is a consequence of `[IsCurve k sX]` and `[GeometricallyIrreducible sX]`, proved\nas the instance `AlgebraicGeometry.isCurve_reducedBaseChangeStructureMap'`. That instance lives in\n`StacksFrontier/AlgebraicGeometry/Curves/ModelNormalization.lean`, which imports this file, so it\ncannot be used here and the fact is named instead.",
      "statement": "public theorem isIso_globalSections_of_geometricallyReduced_model_reducedBaseChange\n    (k K : Type u) [Field k] [Field K] [Algebra k K] {X : Scheme.{u}}\n    (sX : X ⟶ Spec (.of k)) [IsCurve k sX] [GeometricallyIrreducible sX]\n    [IsCurve K (reducedBaseChangeStructureMap k K sX)]\n    (M : NonsingularProjectiveModel K (reducedBaseChange k K sX)\n      (reducedBaseChangeStructureMap k K sX))\n    (hred : GeometricallyReduced M.structureMap) :\n    IsIso ((Scheme.ΓSpecIso (.of K)).inv ≫ M.structureMap.appTop)",
@@ -38903,7 +38903,7 @@
     {
      "name": "AlgebraicGeometry.isIso_globalSections_of_smooth_model_reducedBaseChange",
      "kind": "theorem",
-     "line": 212,
+     "line": 216,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY4, part (3).** Let `k` be a field, let `X` be a geometrically\nirreducible curve over `k`, let `K/k` be a field extension and let `Y_K` be a nonsingular\nprojective model of `(X_K)_red`. If `Y_K` is smooth over `K`, then `K` is the ring of global\nregular functions on `Y_K`.\n\nThe instance binder `[IsCurve K (reducedBaseChangeStructureMap k K sX)]` adds nothing, for the\nreason given on\n`AlgebraicGeometry.isIso_globalSections_of_geometricallyReduced_model_reducedBaseChange`.",
      "statement": "public theorem isIso_globalSections_of_smooth_model_reducedBaseChange\n    (k K : Type u) [Field k] [Field K] [Algebra k K] {X : Scheme.{u}}\n    (sX : X ⟶ Spec (.of k)) [IsCurve k sX] [GeometricallyIrreducible sX]\n    [IsCurve K (reducedBaseChangeStructureMap k K sX)]\n    (M : NonsingularProjectiveModel K (reducedBaseChange k K sX)\n      (reducedBaseChangeStructureMap k K sX))\n    (hsm : Smooth M.structureMap) :\n    IsIso ((Scheme.ΓSpecIso (.of K)).inv ≫ M.structureMap.appTop)",
@@ -38917,7 +38917,7 @@
     {
      "name": "AlgebraicGeometry.exists_nonsingularProjectiveModel_iso_normalization_reducedBaseChange'",
      "kind": "theorem",
-     "line": 469,
+     "line": 473,
      "private": false,
      "doc": "**Stacks Project, Tag 0BY4, part (1).** Let `k` be a field, let `X` be a proper\ngeometrically irreducible curve over `k` and let `K/k` be a field extension. Then `(X_K)_red` has\na nonsingular projective model whose underlying scheme is the normalization of `X_K` over `K`.\n\nNothing is carried: the model is `AlgebraicGeometry.normalizationModel'`, whose projectivity is\nthe step \"a proper curve is projective\" applied to a normalization. This is\n`AlgebraicGeometry.exists_nonsingularProjectiveModel_iso_normalization_reducedBaseChange`, proved\nanother way.",
      "statement": "public theorem exists_nonsingularProjectiveModel_iso_normalization_reducedBaseChange'\n    (k K : Type u) [Field k] [Field K] [Algebra k K] {X : Scheme.{u}}\n    (sX : X ⟶ Spec (.of k)) [IsCurve k sX] [GeometricallyIrreducible sX] [IsProper sX] :\n    ∃ M : NonsingularProjectiveModel K (reducedBaseChange k K sX)\n        (reducedBaseChangeStructureMap k K sX),\n      ∃ e : normalizationSchemeOverField K\n          (pullback.snd sX (Spec.map (CommRingCat.ofHom (algebraMap k K)))) ≅ M.Y,\n        normalizationOverField K\n            (pullback.snd sX (Spec.map (CommRingCat.ofHom (algebraMap k K)))) ≫\n          pullback.snd sX (Spec.map (CommRingCat.ofHom (algebraMap k K))) =\n            e.hom ≫ M.structureMap",
@@ -39253,7 +39253,7 @@
     {
      "name": "AlgebraicGeometry.geometricGenusOfCurve",
      "kind": "def",
-     "line": 307,
+     "line": 311,
      "private": false,
      "doc": "**Stacks Project, Tag 0BYF.** The *geometric genus* of a geometrically irreducible curve `X`\nover a field `k`: the genus of a smooth projective model of `X` possibly defined over an\nextension field of `k`, as in Tag 0BY4 — for an extension `K/k` such that the nonsingular\nprojective model `Y_K` of `(X_K)_red` is smooth over `K`, the genus `dim_K H¹(Y_K, 𝒪_{Y_K})`.\n\nIt does not depend on the choice of `K` or of the model, by\n`AlgebraicGeometry.geometricGenusOfCurve_eq_genus`. Such a model exists by Tag 0BY4 (2)\n(`AlgebraicGeometry.nonempty_smoothModelOverExtension_of_isProper` for proper `X`); the value\n`0` is a junk value for the case where none is supplied.",
      "statement": "def geometricGenusOfCurve : ℕ",
@@ -39267,7 +39267,7 @@
     {
      "name": "AlgebraicGeometry.geometricGenusOfCurve_eq_genus",
      "kind": "theorem",
-     "line": 313,
+     "line": 317,
      "private": false,
      "doc": "**Stacks Project, Tag 0BYF, well-definedness.** The geometric genus of `X` is the genus of\nevery smooth projective model of `X` over every extension field of `k`.",
      "statement": "theorem geometricGenusOfCurve_eq_genus (N : SmoothModelOverExtension k sX) :\n    geometricGenusOfCurve k sX = genus N.model.structureMap",

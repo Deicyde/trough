@@ -2,7 +2,7 @@
 
 The 16 chapters of the Stacks Project's part *Schemes* with a tag that a declaration carries, a page each, numbered as the Stacks Project numbers them.
 
-The docstrings and Lean statements are quoted from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e), under its Apache-2.0 license.
+The docstrings and Lean statements are quoted from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e), under its Apache-2.0 license.
 
 - [26 Schemes](26-schemes/README.md)
 - [27 Constructions of Schemes](27-constructions-of-schemes/README.md)

@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "0600",
@@ -4740,7 +4740,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.RegularIdealSheaf.mono_conormalLeftMap",
      "kind": "theorem",
-     "line": 400,
+     "line": 394,
      "private": false,
      "doc": "**[Stacks Project, Tag 063N]: the conormal sequence of an `H1`-regular immersion is exact at\nits left-hand term.** For immersions `Z --i--→ Y --j--→ X` with `i` an `H1`-regular immersion,\nthe canonical map `i^* C_{Y/X} ⟶ C_{Z/X}` of [Stacks Project, Tag 01R4] is a monomorphism.",
      "statement": "theorem mono_conormalLeftMap (i : Z ⟶ Y) (j : Y ⟶ X) [IsImmersion i] [IsImmersion j]\n    (hi : IsH1RegularImmersion i) : Mono (conormalLeftMap i j)",
@@ -4754,7 +4754,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.RegularIdealSheaf.conormalSequence_shortExact",
      "kind": "theorem",
-     "line": 554,
+     "line": 548,
      "private": false,
      "doc": "**[Stacks Project, Tag 063N]: the conormal sequence of an `H1`-regular immersion is short\nexact.** For immersions `Z --i--→ Y --j--→ X` with `i` an `H1`-regular immersion, the canonical\nsequence `0 ⟶ i^* C_{Y/X} ⟶ C_{Z/X} ⟶ C_{Z/Y} ⟶ 0` of [Stacks Project, Tag 062S] is a short\nexact sequence of `O_Z`-modules.\n\nExactness in the middle and surjectivity on the right are [Stacks Project, Tag 062S]; what\n`H1`-regularity of `i` adds is injectivity on the left,\n`Stacks.AlgebraicGeometry.RegularIdealSheaf.mono_conormalLeftMap`.",
      "statement": "theorem conormalSequence_shortExact (i : Z ⟶ Y) (j : Y ⟶ X) [IsImmersion i] [IsImmersion j]\n    (hi : IsH1RegularImmersion i) : (conormalSequenceShortComplex i j).ShortExact",
@@ -4768,7 +4768,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.RegularIdealSheaf.conormalSequence_locallySplit",
      "kind": "theorem",
-     "line": 566,
+     "line": 560,
      "private": false,
      "doc": "**[Stacks Project, Tag 063N]: the conormal sequence of an `H1`-regular immersion is locally\nsplit.** Every point of `Z` has an open neighbourhood over which the short exact sequence\n`0 ⟶ i^* C_{Y/X} ⟶ C_{Z/X} ⟶ C_{Z/Y} ⟶ 0` splits, the restriction to an open being the slice\nrestriction `SheafOfModules.over`.",
      "statement": "theorem conormalSequence_locallySplit (i : Z ⟶ Y) (j : Y ⟶ X) [IsImmersion i] [IsImmersion j]\n    (hi : IsH1RegularImmersion i) (z : Z) :\n    ∃ V : Z.Opens, z ∈ V ∧ Nonempty (((conormalSequenceShortComplex i j).map\n      (_root_.SheafOfModules.overFunctor\n        (structureSheafRing Z.toLocallyRingedSpace.toRingedSpace) V)).Splitting)",
@@ -7256,7 +7256,7 @@
     {
      "name": "RingTheory.TorIndependence.derivedBaseChangeComparison_isIso_of_torIndependent",
      "kind": "theorem",
-     "line": 770,
+     "line": 769,
      "private": false,
      "doc": "**Stacks 0661.** If `A` and `R'` are Tor independent over `R`, then the canonical comparison\nfrom derived base change over `R` to derived base change over `A` is an isomorphism, for every\npushout square with upper-right corner `A'`.",
      "statement": "public theorem derivedBaseChangeComparison_isIso_of_torIndependent\n    {R : Type uR} {A : Type uA} {R' : Type uRp} {A' : Type uAp}\n    [CommRing R] [CommRing A] [CommRing R'] [CommRing A']\n    [Algebra R A] [Algebra R R'] [Algebra R A'] [Algebra A A'] [Algebra R' A']\n    [IsScalarTower R A A'] [IsScalarTower R R' A'] [Algebra.IsPushout R A R' A']\n    [HasDerivedCategory (ModuleCat.{max v uR uA uRp uAp} R)]\n    [HasDerivedCategory (ModuleCat.{max v uR uA uRp uAp} A)]\n    [HasDerivedCategory (ModuleCat.{max v uR uA uRp uAp} R')]\n    [HasDerivedCategory (ModuleCat.{max v uR uA uRp uAp} A')]\n    (hTor : TorIndependent R A R') :\n    let f : R →+* A := algebraMap R A\n    let g : R →+* R' := algebraMap R R'\n    let h : A →+* A' := algebraMap A A'\n    let i : R' →+* A' := algebraMap R' A'\n    let sq : h.comp f = i.comp g := by\n      exact (IsScalarTower.algebraMap_eq R A A').symm.trans\n        (IsScalarTower.algebraMap_eq R R' A')\n    let Ext_g := ModuleCat.extendScalars.{uR, uRp, max v uR uA uRp uAp} g\n    let Ext_h := ModuleCat.extendScalars.{uA, uAp, max v uR uA uRp uAp} h\n    letI : Ext_g.IsLeftAdjoint :=\n      (ModuleCat.extendRestrictScalarsAdj.{max v uR uA uRp uAp, uR, uRp}\n        g).isLeftAdjoint\n    letI : Ext_h.IsLeftAdjoint :=\n      (ModuleCat.extendRestrictScalarsAdj.{max v uR uA uRp uAp, uA, uAp}\n        h).isLeftAdjoint\n    let U_g := Ext_g.mapHomologicalComplex (ComplexShape.up ℤ) ⋙\n      DerivedCategory.Q (C := ModuleCat.{max v uR uA uRp uAp} R')\n    let U_h := Ext_h.mapHomologicalComplex (ComplexShape.up ℤ) ⋙\n      DerivedCategory.Q (C := ModuleCat.{max v uR uA uRp uAp} A')\n    ∀ (L_g : DerivedCategory (ModuleCat.{max v uR uA uRp uAp} R) ⥤\n          DerivedCategory (ModuleCat.{max v uR uA uRp uAp} R'))\n      (L_h : DerivedCategory (ModuleCat.{max v uR uA uRp uAp} A) ⥤\n          DerivedCategory (ModuleCat.{max v uR uA uRp uAp} A'))\n      (alpha_g : DerivedCategory.Q (C := ModuleCat.{max v uR uA uRp uAp} R) ⋙ L_g ⟶ U_g)\n      (alpha_h : DerivedCategory.Q (C := ModuleCat.{max v uR uA uRp uAp} A) ⋙ L_h ⟶ U_h),\n      [L_g.IsLeftDerivedFunctor alpha_g\n        (HomologicalComplex.quasiIso (ModuleCat.{max v uR uA uRp uAp} R)\n          (ComplexShape.up ℤ))] →\n      [L_h.IsLeftDerivedFunctor alpha_h\n        (HomologicalComplex.quasiIso (ModuleCat.{max v uR uA uRp uAp} A)\n          (ComplexShape.up ℤ))] →\n      let comparison := derivedBaseChangeComparison f g h i sq\n        L_g L_h alpha_g alpha_h\n      IsIso comparison.2.val",
@@ -7993,7 +7993,7 @@
     {
      "name": "Module.finitePresentationRel_two_of_three",
      "kind": "theorem",
-     "line": 230,
+     "line": 229,
      "private": false,
      "doc": "Stacks 0671, part (1). Given a short exact sequence of `A`-modules\n`0 → M' →[i] M →[p] M'' → 0` (so `i` is injective, `p` is surjective and\n`range i = ker p`), if `M'` and `M''` are finitely presented relative to `R`, then `M` is\nfinitely presented relative to `R`.\n\nBy Stacks 05GY, `M'` and `M''` are finitely presented over `R[x_1, …, x_n]` for *every*\npresentation `α`, so one may pick a single presentation and apply two-out-of-three over the\npolynomial ring `R[x_1, …, x_n]`.",
      "statement": "theorem Module.finitePresentationRel_two_of_three (i : M' →ₗ[A] M) (p : M →ₗ[A] M'')\n    (hi : Function.Injective i) (hp : Function.Surjective p)\n    (hex : LinearMap.range i = LinearMap.ker p)\n    (hM' : Module.FinitePresentationRel R A M')\n    (hM'' : Module.FinitePresentationRel R A M'') :\n    Module.FinitePresentationRel R A M",
@@ -8007,7 +8007,7 @@
     {
      "name": "Module.finitePresentationRel_of_surjective_of_finite",
      "kind": "theorem",
-     "line": 261,
+     "line": 260,
      "private": false,
      "doc": "Stacks 0671, part (2). Given a short exact sequence of `A`-modules\n`0 → M' →[i] M →[p] M'' → 0`, if `M'` is a finite type (finitely generated) `A`-module and `M`\nis finitely presented relative to `R`, then `M''` is finitely presented relative to `R`.",
      "statement": "theorem Module.finitePresentationRel_of_surjective_of_finite {R A : Type*} [CommRing R]\n    [CommRing A] [Algebra R A] {M' M M'' : Type*} [AddCommGroup M'] [Module A M']\n    [AddCommGroup M] [Module A M] [AddCommGroup M''] [Module A M'']\n    (i : M' →ₗ[A] M) (p : M →ₗ[A] M'')\n    (hp : Function.Surjective p)\n    (hex : LinearMap.range i = LinearMap.ker p)\n    (hM' : Module.Finite A M') (hM : Module.FinitePresentationRel R A M) :\n    Module.FinitePresentationRel R A M''",
@@ -8027,7 +8027,7 @@
     {
      "name": "Module.finitePresentationRel_of_prod",
      "kind": "theorem",
-     "line": 305,
+     "line": 304,
      "private": false,
      "doc": "Stacks 0672 (Lemma 15.82.10).\n\nLet `R → A` be a ring map (in Stacks, of finite type — the hypothesis is not needed here) and\nlet `M`, `M'` be `A`-modules. If the direct sum `M × M'` is finitely presented relative to `R`,\nthen both `M` and `M'` are finitely presented relative to `R`.",
      "statement": "theorem Module.finitePresentationRel_of_prod {R A : Type*} [CommRing R] [CommRing A]\n    [Algebra R A] {M M' : Type*} [AddCommGroup M] [Module A M] [AddCommGroup M'] [Module A M']\n    (h : Module.FinitePresentationRel R A (M × M')) :\n    Module.FinitePresentationRel R A M ∧ Module.FinitePresentationRel R A M'",
@@ -8457,7 +8457,7 @@
     {
      "name": "Stacks.ConormalSequenceTwoImmersions.conormalDifferentialModules",
      "kind": "def",
-     "line": 1167,
+     "line": 1168,
      "private": false,
      "doc": "**The second arrow `𝒞_{Z/X} ⟶ i^*Ω_{X/Y}` of [Stacks, Tag 067L]**, with its source in the\nspelling the first arrow uses. The conormal differential of [Stacks, Tag 01UZ] is built on the\npullback of a *sectionwise* kernel and the first arrow on the pullback of the *categorical*\nkernel; `Stacks.ConormalSequenceUnramifiedPair.conormalSheafComparisonIso` identifies the two\npresentations, and this arrow is the conormal differential read through it.",
      "statement": "def conormalDifferentialModules :\n    immersionConormalSheafModules i ⟶\n      (Scheme.Modules.pullback i).obj (Scheme.Hom.relativeDifferentials p)",
@@ -8471,7 +8471,7 @@
     {
      "name": "Stacks.ConormalSequenceTwoImmersions.conormalTransitivityMapModules_comp_eq_zero",
      "kind": "theorem",
-     "line": 1178,
+     "line": 1179,
      "private": false,
      "doc": "**[Stacks, Tag 067L]: the two arrows of the conormal sequence form a complex.** The composite\n`𝒞_{Z/Y} ⟶ 𝒞_{Z/X} ⟶ i^*Ω_{X/Y}` vanishes, for immersions `i : Z ⟶ X` and `j : Z ⟶ Y` in a\ncommutative triangle `i ≫ p = j` and with no hypothesis on `p`.",
      "statement": "theorem conormalTransitivityMapModules_comp_eq_zero (h : i ≫ p = j) :\n    conormalTransitivityMapModules i j p h ≫ conormalDifferentialModules i p = 0",
@@ -8485,7 +8485,7 @@
     {
      "name": "Stacks.ConormalSequenceTwoImmersions.conormalShortComplexModules_exact",
      "kind": "theorem",
-     "line": 1189,
+     "line": 1190,
      "private": false,
      "doc": "**[Stacks, Tag 067L]: the conormal sequence of two immersions is exact at `𝒞_{Z/X}`.** The\nkernel of the second arrow `𝒞_{Z/X} ⟶ i^*Ω_{X/Y}` is exactly the image of the first arrow\n`𝒞_{Z/Y} ⟶ 𝒞_{Z/X}`, for immersions `i : Z ⟶ X` and `j : Z ⟶ Y` in a commutative triangle\n`i ≫ p = j` and with no hypothesis on `p`.",
      "statement": "theorem conormalShortComplexModules_exact (h : i ≫ p = j) :\n    (ShortComplex.mk _ _\n      (conormalTransitivityMapModules_comp_eq_zero i j p h)).Exact",
@@ -8988,7 +8988,7 @@
     {
      "name": "Stacks.ConormalSequenceUnramifiedPair.conormalSequenceComp_eq_zero",
      "kind": "theorem",
-     "line": 1082,
+     "line": 1083,
      "private": false,
      "doc": "**[Stacks, Tag 067V]: the two arrows form a complex.** The composite\n`𝒞_{Z/Y} ⟶ 𝒞_{Z/X} ⟶ i^*Ω_{X/Y}` vanishes.",
      "statement": "theorem conormalSequenceComp_eq_zero (h : i ≫ p = j) :\n    conormalSequenceFirstArrow i j p h ≫ conormalSequenceSecondArrow i j p h = 0",
@@ -9002,7 +9002,7 @@
     {
      "name": "Stacks.ConormalSequenceUnramifiedPair.epi_conormalSequenceSecondArrow",
      "kind": "theorem",
-     "line": 1094,
+     "line": 1095,
      "private": false,
      "doc": "**[Stacks, Tag 067V]: the second arrow is an epimorphism.** This is the `⟶ 0` at the\nright-hand end of the sequence.",
      "statement": "theorem epi_conormalSequenceSecondArrow (h : i ≫ p = j) :\n    Epi (conormalSequenceSecondArrow i j p h)",
@@ -9016,7 +9016,7 @@
     {
      "name": "Stacks.ConormalSequenceUnramifiedPair.conormalSequenceShortComplex_exact",
      "kind": "theorem",
-     "line": 1111,
+     "line": 1112,
      "private": false,
      "doc": "**[Stacks, Tag 067V]: the sequence is exact at `𝒞_{Z/X}`.** The kernel of the second arrow is\nthe image of the first.",
      "statement": "theorem conormalSequenceShortComplex_exact (h : i ≫ p = j) :\n    (ShortComplex.mk _ _ (conormalSequenceComp_eq_zero i j p h)).Exact",
@@ -9078,7 +9078,7 @@
     {
      "name": "Stacks.ConormalSequenceUnramifiedPair.shortExact_of_comp_eq_zero_of_exact",
      "kind": "theorem",
-     "line": 1131,
+     "line": 1132,
      "private": false,
      "doc": "**[Stacks, Tag 067W]: the conormal sequence is short exact.** For formally unramified\n`i : Z ⟶ X` and `j : Z ⟶ Y` in a commutative triangle `i ≫ p = j` with `p` formally smooth, the\nsequence `0 ⟶ 𝒞_{Z/Y} ⟶ 𝒞_{Z/X} ⟶ i^*Ω_{X/Y} ⟶ 0` of [Stacks, Tag 067V] is short exact.\n\nExactness at the middle term and surjectivity of the second arrow are the assertions of\n[Stacks, Tag 067V]; what this tag adds is injectivity of the first arrow.",
      "statement": "theorem shortExact_of_comp_eq_zero_of_exact (h : i ≫ p = j) (hp : FormallySmooth p) :\n    (ShortComplex.mk _ _ (conormalSequenceComp_eq_zero i j p h)).ShortExact",
@@ -10448,7 +10448,7 @@
     {
      "name": "Stacks.Descent.not_isLocalAtTarget_koszulRegularImmersion_fpqc",
      "kind": "theorem",
-     "line": 224,
+     "line": 226,
      "private": false,
      "doc": "**Stacks Project, Tag 0694, the Koszul-regular clause, is false for the fpqc topology.**\nBeing a Koszul-regular immersion is not local on the target for the fpqc precoverage.",
      "statement": "theorem not_isLocalAtTarget_koszulRegularImmersion_fpqc :\n    ¬ MorphismProperty.IsLocalAtTarget\n      (fun _ _ f => ∃ hf : IsImmersion f, @IsKoszulRegularImmersion _ _ f hf)\n      Scheme.fpqcPrecoverage.{0}",
@@ -10462,7 +10462,7 @@
     {
      "name": "Stacks.Descent.not_isLocalAtTarget_h1RegularImmersion_fpqc",
      "kind": "theorem",
-     "line": 241,
+     "line": 243,
      "private": false,
      "doc": "**Stacks Project, Tag 0694, the `H₁`-regular clause, is false for the fpqc topology.**\nBeing an `H₁`-regular immersion is not local on the target for the fpqc precoverage.",
      "statement": "theorem not_isLocalAtTarget_h1RegularImmersion_fpqc :\n    ¬ MorphismProperty.IsLocalAtTarget\n      (fun _ _ f => ∃ hf : IsImmersion f, @IsH1RegularImmersion _ _ f hf)\n      Scheme.fpqcPrecoverage.{0}",
@@ -10476,7 +10476,7 @@
     {
      "name": "Stacks.Descent.not_isLocalAtTarget_quasiRegularImmersion_fpqc",
      "kind": "theorem",
-     "line": 258,
+     "line": 260,
      "private": false,
      "doc": "**Stacks Project, Tag 0694, the quasi-regular clause, is false for the fpqc topology.**\nBeing a quasi-regular immersion is not local on the target for the fpqc precoverage.",
      "statement": "theorem not_isLocalAtTarget_quasiRegularImmersion_fpqc :\n    ¬ MorphismProperty.IsLocalAtTarget\n      (fun _ _ f => ∃ hf : IsImmersion f, @RegularIdealSheaf.IsQuasiRegularImmersion _ _ f hf)\n      Scheme.fpqcPrecoverage.{0}",
@@ -11060,7 +11060,7 @@
     {
      "name": "KaehlerDifferential.exists_retraction_kerCotangentToTensor",
      "kind": "theorem",
-     "line": 1106,
+     "line": 1131,
      "private": false,
      "doc": "**Stacks 06A6.** If `S` is a formally smooth `R`-algebra and `P → S` is surjective with kernel\n`J`, then the canonical map `J/J² → S ⊗[P] Ω[P⁄R]` of Stacks 00RU admits a retraction, so that the\nsequence `0 → J/J² → S ⊗[P] Ω[P⁄R] → Ω[S⁄R] → 0` is split exact. Nothing is required of `P`.",
      "statement": "public theorem KaehlerDifferential.exists_retraction_kerCotangentToTensor (R P S : Type*)\n    [CommRing R] [CommRing P] [CommRing S] [Algebra R P] [Algebra P S] [Algebra R S]\n    [IsScalarTower R P S] [Algebra.FormallySmooth R S]\n    (hf : Function.Surjective (algebraMap P S)) :\n    ∃ l : S ⊗[P] Ω[P⁄R] →ₗ[P] (RingHom.ker (algebraMap P S)).Cotangent,\n      l ∘ₗ kerCotangentToTensor R P S = LinearMap.id",
@@ -11102,7 +11102,7 @@
     {
      "name": "Algebra.FormallySmooth.exists_retraction_mapCotangent",
      "kind": "theorem",
-     "line": 1598,
+     "line": 1624,
      "private": false,
      "doc": "**Stacks 06A7.** Let `A → B → C` be ring maps with `A → C` surjective and `A → B` formally\nsmooth, and put `I = ker (A → C)` and `J = ker (B → C)`. Then the map `ι : I/I² → J/J²` of\nStacks 065V admits a retraction; in particular `ι` is injective, so that the sequence\n`0 → I/I² → J/J² → Ω[B⁄A] ⊗[B] B/J → 0` of Stacks 065V is split short exact.",
      "statement": "public theorem Algebra.FormallySmooth.exists_retraction_mapCotangent\n    (A B C : Type*) [CommRing A] [CommRing B] [CommRing C] [Algebra A B] [Algebra B C]\n    [Algebra A C] [IsScalarTower A B C] [Algebra.FormallySmooth A B]\n    (h : Function.Surjective (algebraMap A C)) :\n    ∃ ρ : (RingHom.ker (algebraMap B C)).Cotangent →ₗ[A]\n        (RingHom.ker (algebraMap A C)).Cotangent,\n      ρ ∘ₗ Ideal.mapCotangent (RingHom.ker (algebraMap A C))\n        (RingHom.ker (algebraMap B C)) (Algebra.ofId A B)\n        (((RingHom.comap_ker (algebraMap B C) (algebraMap A B)).trans\n          (congrArg RingHom.ker (IsScalarTower.algebraMap_eq A B C).symm)).ge) =\n        LinearMap.id",
@@ -11122,7 +11122,7 @@
     {
      "name": "KaehlerDifferential.split_exact_kerCotangentToTensor_mapBaseChange",
      "kind": "theorem",
-     "line": 1156,
+     "line": 1181,
      "private": false,
      "doc": "**Stacks 06A8.** Let `R → P → S` be ring maps with `R → S` smooth and `P → S` surjective with\nkernel `J`. Then the exact sequence `0 → J/J² → S ⊗[P] Ω[P⁄R] → Ω[S⁄R] → 0` of Stacks 00RU is\nsplit short exact: its left hand map `J/J² → S ⊗[P] Ω[P⁄R]` is injective and its right hand map\n`S ⊗[P] Ω[P⁄R] → Ω[S⁄R]` admits an `S`-linear section. Only formal smoothness of `R → S` is used,\nand nothing is required of `P`.",
      "statement": "theorem KaehlerDifferential.split_exact_kerCotangentToTensor_mapBaseChange\n    (R P S : Type*) [CommRing R] [CommRing P] [CommRing S] [Algebra R P] [Algebra P S]\n    [Algebra R S] [IsScalarTower R P S] [Algebra.FormallySmooth R S]\n    (hf : Function.Surjective (algebraMap P S)) :\n    Function.Injective (kerCotangentToTensor R P S) ∧\n      ∃ σ : Ω[S⁄R] →ₗ[S] S ⊗[P] Ω[P⁄R], mapBaseChange R P S ∘ₗ σ = LinearMap.id",
@@ -11164,7 +11164,7 @@
     {
      "name": "Algebra.FormallySmooth.exists_leftInverse_mapCotangent",
      "kind": "theorem",
-     "line": 1221,
+     "line": 1246,
      "private": false,
      "doc": "**Stacks 06A9.** Let `A → B → C` be ring maps with `A → C` surjective and `A → B` smooth, and\nput `I = ker (A → C)` and `J = ker (B → C)`. Then the map `I/I² → J/J²` of Stacks 065V admits an\n`A`-linear left inverse; in particular it is injective, so that the sequence\n`0 → I/I² → J/J² → Ω[B⁄A] ⊗[B] B/J → 0` of Stacks 065V is exact, indeed split exact. Only formal\nsmoothness of `A → B` is used.",
      "statement": "theorem Algebra.FormallySmooth.exists_leftInverse_mapCotangent\n    (A B C : Type*) [CommRing A] [CommRing B] [CommRing C] [Algebra A B] [Algebra B C]\n    [Algebra A C] [IsScalarTower A B C] [Algebra.FormallySmooth A B]\n    (h : Function.Surjective (algebraMap A C)) :\n    ∃ ρ : (RingHom.ker (algebraMap B C)).Cotangent →ₗ[A]\n        (RingHom.ker (algebraMap A C)).Cotangent,\n      ρ ∘ₗ Ideal.mapCotangent (RingHom.ker (algebraMap A C))\n        (RingHom.ker (algebraMap B C)) (Algebra.ofId A B)\n        (((RingHom.comap_ker (algebraMap B C) (algebraMap A B)).trans\n          (congrArg RingHom.ker (IsScalarTower.algebraMap_eq A B C).symm)).ge) =\n        LinearMap.id",
@@ -12136,7 +12136,7 @@
     {
      "name": "AlgebraicGeometry.Space.exact_conormalShortComplex",
      "kind": "theorem",
-     "line": 678,
+     "line": 665,
      "private": false,
      "doc": "**Exactness in the middle of [Stacks Project, Tag 06BD].**  Let `Y` and `Z` be closed\nsubspaces of an algebraic space `X` with `Z ⊆ Y`, let `j : Y ⟶ X` be the inclusion and let\n`p : j⁻¹(Z) ⟶ Z` be the projection.  The conormal sequence of the pair,\n\n`p^*(i^*𝒞_{Y/X}) ⟶ p^*𝒞_{Z/X} ⟶ 𝒞_{j⁻¹(Z)/Y}`,\n\nis exact in the middle.\n\nThe sequence is the inverse image along `j`, and then along the inclusion of `j⁻¹(Z)`, of the\nsequence of defining ideal sheaves `(𝟙 X)^*𝓘_Y ⟶ 𝓘_Z ⟶ j_*𝓘_{j⁻¹(Z)}`, which is exact in the\nmiddle and whose second map is an epimorphism, so exactness in the middle survives both inverse\nimages (`AlgebraicGeometry.Space.exact_map_idealSheafSequence`, written out as\n`AlgebraicGeometry.Space.exact_mk_map_idealSheafSequence`).  The identification of the two\nsequences is the pair of squares\n`AlgebraicGeometry.Space.conormalSequence_comparison_square₁₂` and\n`AlgebraicGeometry.Space.conormalSequence_comparison_square₂₃`, whose vertical maps are\nisomorphisms — the inverse image along `p` of\n`AlgebraicGeometry.Space.conormalPullbackComparison` followed by a component of\n`AlgebraicGeometry.Space.conormalPullbackCompIso`, that component at the defining ideal sheaf of\n`Z`, and the identity — and the transport along them is\n`CategoryTheory.Limits.exact_mk_of_squares`.\n\nThe companion clauses of the tag are\n`AlgebraicGeometry.Space.conormalMap_comp_conormalMap_eq_zero`, which says that the two arrows\ncompose to zero, and `AlgebraicGeometry.Space.epi_conormalMap_closedSubspaces`, which says the\nsecond is an epimorphism; with this clause the tag carries all three.\n\nThe source and target of the inverse-image functor along `p` are supplied explicitly, as the\nprojections of the two subspaces, and the vanishing is taken from\n`AlgebraicGeometry.Space.conormalMap_comp_conormalMap_eq_zero_chain` rather than from the\nclause-one instance; the implementation notes record why.",
      "statement": "theorem exact_conormalShortComplex :\n    (ShortComplex.mk\n      ((@modulePullback B S hS\n          (⟨(preimageSubspace B S hS (subspaceInclusion B S hS X Y) Z).val.toFunctor,\n              (preimageSubspace B S hS (subspaceInclusion B S hS X Y) Z).property.1⟩ :\n            AlgebraicSpaces B S hS)\n          (⟨Z.val.toFunctor, Z.property.1⟩ : AlgebraicSpaces B S hS)\n          (preimageProjection B S hS (subspaceInclusion B S hS X Y) Z)).map\n        (conormalMap B S hS Z Y (𝟙 X) (ObjectProperty.homMk (Subfunctor.homOfLe hZY))\n          (subspaceInclusion_homOfLe_square B S hS Y Z hZY)))\n      (conormalMap B S hS (preimageSubspace B S hS (subspaceInclusion B S hS X Y) Z) Z\n        (subspaceInclusion B S hS X Y)\n        (preimageProjection B S hS (subspaceInclusion B S hS X Y) Z)\n        (conormalEtaleRestrictionSquare B S hS (subspaceInclusion B S hS X Y) Z))\n      (conormalMap_comp_conormalMap_eq_zero_chain B S hS Y Z hZY\n        (preimageSubspace B S hS (subspaceInclusion B S hS X Y) Z)\n        (preimageProjection B S hS (subspaceInclusion B S hS X Y) Z)\n        (conormalEtaleRestrictionSquare B S hS (subspaceInclusion B S hS X Y) Z))).Exact",
@@ -13953,7 +13953,7 @@
     {
      "name": "exists_prod_local_purelyInseparable_not_quasiFiniteAt",
      "kind": "theorem",
-     "line": 766,
+     "line": 751,
      "private": false,
      "doc": "Let `(R, m, κ)` be a strictly henselian local ring (a\nhenselian local ring whose residue field is separably closed) and let `S` be a\nfinite type `R`-algebra. Then `S` decomposes as an `R`-algebra isomorphism\n`S ≃ₐ[R] (∏ i, A i) × B`, where:\n* each `A i` is a local ring, finite over `R`, with `R → A i` a local\n  homomorphism;\n* for each `i`, the induced residue field extension `κ → κ(m_{A i})` is finite\n  and purely inseparable;\n* `R → B` is not quasi-finite at any prime of `B` lying over `m`.",
      "statement": "theorem exists_prod_local_purelyInseparable_not_quasiFiniteAt (R : Type) [CommRing R]\n    [HenselianLocalRing R] [IsSepClosed (ResidueField R)]\n    (S : Type) [CommRing S] [Algebra R S] [Algebra.FiniteType R S] :\n    ∃ (n : ℕ) (A : Fin n → Type) (_ : ∀ i, CommRing (A i)) (_ : ∀ i, Algebra R (A i)) (_ :\n      ∀ i, IsLocalRing (A i)) (_ : ∀ i, IsLocalHom (algebraMap R (A i))) (B : Type) (_ :\n      CommRing B) (_ : Algebra R B),\n      -- the `R`-algebra decomposition `S ≅ (∏ i, A i) × B`\n      Nonempty (S ≃ₐ[R] ((Π i, A i) × B)) ∧\n        -- (1) each `A i` is finite over `R` (locality and local-hom are recorded\n        --     by the instance binders above)\n        (∀ i, Module.Finite R (A i)) ∧\n          -- (2) each residue extension `κ → κ(m_{A i})` is purely inseparable and\n          --     finite, where the `κ`-algebra structure on `κ(m_{A i})` comes from\n          --     the residue field map of the local homomorphism `R → A i`\n          (∀ i,\n              letI : Algebra (ResidueField R) (ResidueField (A i)) :=\n                (ResidueField.map (algebraMap R (A i))).toAlgebra\n              IsPurelyInseparable (ResidueField R) (ResidueField (A i)) ∧\n                Module.Finite (ResidueField R) (ResidueField (A i))) ∧\n            -- (3) `R → B` is not quasi-finite at any prime of `B` lying over `m`\n            (∀ (q : Ideal B) (hq : q.IsPrime),\n              q.LiesOver (maximalIdeal R) → ¬@Algebra.QuasiFiniteAt R B _ _ _ q hq)",
@@ -14109,7 +14109,7 @@
     {
      "name": "AlgebraicGeometry.Space.uniqueBranch_tfae",
      "kind": "theorem",
-     "line": 483,
+     "line": 476,
      "private": false,
      "doc": "**Stacks 06DK.** For a point `x` of an algebraic space `F` the five branch criteria are\nequivalent: a unique minimal prime in the local rings of the étale charts above `x`, a unique\nirreducible component of those charts through those points, unibranchness and geometric\nunibranchness of those local rings, and a unique minimal prime in the étale local ring at\nevery geometric point above `x`.",
      "statement": "theorem uniqueBranch_tfae (hF : IsAlgebraicSpace B S hS F) (x : points B S hS F) :\n    List.TFAE [HasUniqueMinimalPrimeOnEtaleCharts B S hS F x,\n      HasUniqueIrreducibleComponentOnEtaleCharts B S hS F x,\n      IsUnibranchOnEtaleCharts B S hS F x,\n      IsGeometricallyUnibranchAt B S hS F x,\n      HasUniqueMinimalPrimeAtGeometricPoints B S hS F x]",
@@ -14242,7 +14242,7 @@
     {
      "name": "minimalPrimes_strictHenselization_tensorProduct_bijOn",
      "kind": "theorem",
-     "line": 907,
+     "line": 901,
      "private": false,
      "doc": "The minimal primes of the strict henselization of the localization of `A ⊗[k] B` at the\nmaximal ideal induced by the residue maps correspond bijectively, by contraction, to pairs of\nminimal primes of `A` and `B`.",
      "statement": "theorem minimalPrimes_strictHenselization_tensorProduct_bijOn\n    (k A B : Type u) [Field k] [IsAlgClosed k]\n    [CommRing A] [Algebra k A] [HenselianLocalRing A] [IsSepClosed (ResidueField A)]\n    [CommRing B] [Algebra k B] [HenselianLocalRing B] [IsSepClosed (ResidueField B)]\n    (resA : A →ₐ[k] k) (resB : B →ₐ[k] k)\n    (hresA : RingHom.ker resA.toRingHom = maximalIdeal A)\n    (hresB : RingHom.ker resB.toRingHom = maximalIdeal B)\n    (R C : Type u) [CommRing R] [IsLocalRing R] [CommRing C] [IsLocalRing C]\n    [Algebra (A ⊗[k] B) R]\n    [IsLocalization\n      (Submonoid.comap\n        (Algebra.TensorProduct.lift resA resB (fun _ _ ↦ Commute.all _ _)).toRingHom\n        (nonZeroDivisors k)) R]\n    [Algebra R C]\n    (ksep : Type v) [Field ksep] [Algebra (ResidueField R) ksep]\n    [IsSepClosure (ResidueField R) ksep]\n    [IsLocalRing.IsHenselization R ksep C] :\n    Set.BijOn\n      (fun q : Ideal C ↦\n        (q.comap ((algebraMap R C).comp\n          ((algebraMap (A ⊗[k] B) R).comp\n            (Algebra.TensorProduct.includeLeft : A →ₐ[k] A ⊗[k] B).toRingHom)),\n         q.comap ((algebraMap R C).comp\n          ((algebraMap (A ⊗[k] B) R).comp\n            (Algebra.TensorProduct.includeRight : B →ₐ[k] A ⊗[k] B).toRingHom))))\n      (minimalPrimes C) ((minimalPrimes A) ×ˢ (minimalPrimes B))",
@@ -16769,7 +16769,7 @@
     {
      "name": "Deformation.isCofiberedInGroupoids_ofSetFunctor",
      "kind": "theorem",
-     "line": 138,
+     "line": 134,
      "private": false,
      "doc": "**Stacks 06GK (11).** The category attached to a functor to sets is cofibered in groupoids.",
      "statement": "theorem isCofiberedInGroupoids_ofSetFunctor (F : C ⥤ Type w) :\n    IsCofiberedInGroupoids (ofSetFunctor F).p",
@@ -16783,7 +16783,7 @@
     {
      "name": "Deformation.isDiscrete_fiber_ofSetFunctor",
      "kind": "theorem",
-     "line": 146,
+     "line": 142,
      "private": false,
      "doc": "**Stacks 06GK (11).** The fibre categories of the category attached to a functor to sets are\ndiscrete, so it is a category cofibered in sets.",
      "statement": "theorem isDiscrete_fiber_ofSetFunctor (F : C ⥤ Type w) (U : C) :\n    IsDiscrete ((ofSetFunctor F).p.Fiber U)",
@@ -16797,7 +16797,7 @@
     {
      "name": "Deformation.ofSetFunctorFunctor",
      "kind": "def",
-     "line": 181,
+     "line": 177,
      "private": false,
      "doc": "**Stacks 06GK (11).** The functor from functors `C ⥤ Type` to the `(2, 1)`-category `Cof(C)`\nsending `F` to its category cofibered in sets.",
      "statement": "def ofSetFunctorFunctor : (C ⥤ Type w) ⥤\n    Bicategory.InducedBicategory (BasedCategory.{max v₁ w, max u₁ w} C)\n      (Subtype.val (p := IsCofiberedBased (C := C)))",
@@ -16811,7 +16811,7 @@
     {
      "name": "Deformation.ofSetFunctorFullyFaithful",
      "kind": "def",
-     "line": 233,
+     "line": 229,
      "private": false,
      "doc": "**Stacks 06GK (11).** The embedding of the category of functors `C ⥤ Type` into the category\nof categories cofibered in groupoids over `C` is fully faithful.",
      "statement": "def ofSetFunctorFullyFaithful : (ofSetFunctorFunctor (C := C)).FullyFaithful",
@@ -16825,7 +16825,7 @@
     {
      "name": "Deformation.subsingleton_twoHom_ofSetFunctor",
      "kind": "instance",
-     "line": 242,
+     "line": 238,
      "private": false,
      "doc": "**Stacks 06GK (11).** Between two morphisms into a category cofibered in sets there is at\nmost one 2-morphism.",
      "statement": "instance subsingleton_twoHom_ofSetFunctor {𝒳 : Bicategory.InducedBicategory\n    (BasedCategory.{max v₁ w, max u₁ w} C) (Subtype.val (p := IsCofiberedBased (C := C)))}\n    {G : C ⥤ Type w} (φ ψ : 𝒳 ⟶ ofSetFunctorFunctor.obj G) : Subsingleton (φ ⟶ ψ)",
@@ -16839,7 +16839,7 @@
     {
      "name": "Deformation.eq_of_twoHom_ofSetFunctor",
      "kind": "theorem",
-     "line": 260,
+     "line": 256,
      "private": false,
      "doc": "**Stacks 06GK (11).** A 2-morphism between two morphisms into a category cofibered in sets\nexists only when they are equal; together with `subsingleton_twoHom_ofSetFunctor` the\nhom-categories into the image of the embedding are discrete.",
      "statement": "theorem eq_of_twoHom_ofSetFunctor {𝒳 : Bicategory.InducedBicategory\n    (BasedCategory.{max v₁ w, max u₁ w} C) (Subtype.val (p := IsCofiberedBased (C := C)))}\n    {G : C ⥤ Type w} {φ ψ : 𝒳 ⟶ ofSetFunctorFunctor.obj G} (t : φ ⟶ ψ) : φ = ψ",
@@ -16853,7 +16853,7 @@
     {
      "name": "Deformation.underlineFullyFaithful",
      "kind": "def",
-     "line": 277,
+     "line": 273,
      "private": false,
      "doc": "**Stacks 06GK (12).** For `U : C` the functor `Mor_C(U, -) : C ⥤ Type` (written `U` underlined\nin Stacks) is `coyoneda.obj (op U)`, and `U ↦ Mor_C(U, -)` is a fully faithful embedding of `Cᵒᵖ`\ninto the category of functors `C ⥤ Type`: a morphism `f : U ⟶ V` induces\n`coyoneda.map f.op : Mor_C(V, -) ⟶ Mor_C(U, -)`, and every morphism of functors arises so from a\nunique `f`. This is Mathlib's `Coyoneda.fullyFaithful`.",
      "statement": "def underlineFullyFaithful : (coyoneda : Cᵒᵖ ⥤ C ⥤ Type v₁).FullyFaithful",
@@ -17480,7 +17480,7 @@
     {
      "name": "Deformation.instHasBinaryCoproducts",
      "kind": "instance",
-     "line": 556,
+     "line": 551,
      "private": false,
      "doc": "The category of Noetherian complete local `Λ`-algebras with residue field `k`\nadmits coproducts of pairs of objects.",
      "statement": "instance instHasBinaryCoproducts {Λ : Type u} {k : Type w}\n    [CommRing Λ] [Field k] [Algebra Λ k] [Algebra.FiniteType Λ k] :\n    HasBinaryCoproducts (CompleteLocalAlgCat.{u, v, w} Λ k)",
@@ -19313,7 +19313,7 @@
     {
      "name": "Deformation.squareZeroPointsDerivationsEquivHom",
      "kind": "def",
-     "line": 431,
+     "line": 432,
      "private": false,
      "doc": "The identification for the actual morphism type of the category of complete local\n`Λ`-algebras. The equivalence `e` identifies the chosen object `A` with `k[V]`, and\n`he` says that its residue map is the square-zero augmentation.",
      "statement": "noncomputable def squareZeroPointsDerivationsEquivHom\n    (S A : CompleteLocalAlgCat.{u, v, w} Λ k)\n    (V : Type x) [AddCommGroup V] [Module k V]\n    (e : A ≃+* TrivSqZeroExt k V)\n    (hΛ : ∀ r : Λ, e (algebraMap Λ A r) = (algebraMap Λ k r, 0))\n    (he : ∀ a : A, (e a).fst = residueHom A a) :\n    (S ⟶ A) ≃ Derivations S V",
@@ -19327,7 +19327,7 @@
     {
      "name": "Deformation.squareZeroPointsDerivationsEquivHom_apply",
      "kind": "theorem",
-     "line": 444,
+     "line": 445,
      "private": false,
      "doc": "A categorical morphism `f : S ⟶ k[V]` determines the derivation given by its\nsquare-zero component.",
      "statement": "theorem squareZeroPointsDerivationsEquivHom_apply\n    (S A : CompleteLocalAlgCat.{u, v, w} Λ k)\n    (V : Type x) [AddCommGroup V] [Module k V]\n    (e : A ≃+* TrivSqZeroExt k V)\n    (hΛ : ∀ r : Λ, e (algebraMap Λ A r) = (algebraMap Λ k r, 0))\n    (he : ∀ a : A, (e a).fst = residueHom A a)\n    (f : S ⟶ A) (s : S) :\n    squareZeroPointsDerivationsEquivHom S A V e hΛ he f s =\n      (e (f.hom s)).snd",
@@ -19341,7 +19341,7 @@
     {
      "name": "Deformation.squareZeroPointsDerivationsEquivHom_symm_apply",
      "kind": "theorem",
-     "line": 458,
+     "line": 459,
      "private": false,
      "doc": "Conversely, the categorical morphism determined by `D` is `s ↦ q(s) + D(s)`\nin square-zero coordinates.",
      "statement": "theorem squareZeroPointsDerivationsEquivHom_symm_apply\n    (S A : CompleteLocalAlgCat.{u, v, w} Λ k)\n    (V : Type x) [AddCommGroup V] [Module k V]\n    (e : A ≃+* TrivSqZeroExt k V)\n    (hΛ : ∀ r : Λ, e (algebraMap Λ A r) = (algebraMap Λ k r, 0))\n    (he : ∀ a : A, (e a).fst = residueHom A a)\n    (D : Derivations S V) (s : S) :\n    e (((squareZeroPointsDerivationsEquivHom S A V e hΛ he).symm D).hom s) =\n      (residueHom S s, D s)",
@@ -19355,7 +19355,7 @@
     {
      "name": "Deformation.squareZeroPointsDerivationsEquivHom_naturality",
      "kind": "theorem",
-     "line": 476,
+     "line": 477,
      "private": false,
      "doc": "The categorical identification commutes with maps between square-zero extensions.",
      "statement": "theorem squareZeroPointsDerivationsEquivHom_naturality\n    (S A B : CompleteLocalAlgCat.{u, v, w} Λ k)\n    (V : Type x) (W : Type y)\n    [AddCommGroup V] [Module k V] [AddCommGroup W] [Module k W]\n    (eA : A ≃+* TrivSqZeroExt k V)\n    (hΛA : ∀ r : Λ, eA (algebraMap Λ A r) = (algebraMap Λ k r, 0))\n    (heA : ∀ a : A, (eA a).fst = residueHom A a)\n    (eB : B ≃+* TrivSqZeroExt k W)\n    (hΛB : ∀ r : Λ, eB (algebraMap Λ B r) = (algebraMap Λ k r, 0))\n    (heB : ∀ b : B, (eB b).fst = residueHom B b)\n    (g : A ⟶ B) (l : V →ₗ[k] W)\n    (hg : ∀ a : A, (eB (g.hom a)).snd = l (eA a).snd)\n    (f : S ⟶ A) (s : S) :\n    squareZeroPointsDerivationsEquivHom S B W eB hΛB heB (f ≫ g) s =\n      l (squareZeroPointsDerivationsEquivHom S A V eA hΛA heA f s)",
@@ -19369,7 +19369,7 @@
     {
      "name": "Deformation.squareZeroPointsDerivationsEquivHom_precomp",
      "kind": "theorem",
-     "line": 497,
+     "line": 498,
      "private": false,
      "doc": "The categorical identification is natural in the representing algebra.",
      "statement": "theorem squareZeroPointsDerivationsEquivHom_precomp\n    (T S A : CompleteLocalAlgCat.{u, v, w} Λ k)\n    (V : Type x) [AddCommGroup V] [Module k V]\n    (e : A ≃+* TrivSqZeroExt k V)\n    (hΛ : ∀ r : Λ, e (algebraMap Λ A r) = (algebraMap Λ k r, 0))\n    (he : ∀ a : A, (e a).fst = residueHom A a)\n    (g : T ⟶ S) (f : S ⟶ A) (t : T) :\n    squareZeroPointsDerivationsEquivHom T A V e hΛ he (g ≫ f) t =\n      squareZeroPointsDerivationsEquivHom S A V e hΛ he f (g.hom t)",
@@ -22717,7 +22717,7 @@
     {
      "name": "isNoetherianRing_iff_henselizations_and_completion_properties",
      "kind": "theorem",
-     "line": 640,
+     "line": 641,
      "private": false,
      "doc": "A local ring is Noetherian if and only if its henselization is, if and only if its strict\nhenselization is. In that case the latter two rings have complete Noetherian local completions;\ncompletion does not change the henselization, both completion maps are flat, the map from the\ncompleted ring to the completed strict henselization is formally smooth, strict henselization\ncommutes with base change to the completion, and completing once more gives the completed strict\nhenselization.",
      "statement": "public theorem isNoetherianRing_iff_henselizations_and_completion_properties.{u, v, w}\n    (R Rh Rsh : Type u)\n    [CommRing R] [IsLocalRing R]\n    [CommRing Rh] [IsLocalRing Rh] [Algebra R Rh]\n    [CommRing Rsh] [IsLocalRing Rsh] [Algebra R Rsh]\n    (κsep : Type v) [Field κsep] [Algebra (ResidueField R) κsep]\n    [IsSepClosure (ResidueField R) κsep]\n    [IsHenselization R (ResidueField R) Rh]\n    [IsHenselization R κsep Rsh] :\n    let Rhat := AdicCompletion (maximalIdeal R) R\n    let Rhhat := AdicCompletion (maximalIdeal Rh) Rh\n    let Rshhat := AdicCompletion (maximalIdeal Rsh) Rsh\n    ((IsNoetherianRing R ↔ IsNoetherianRing Rh) ∧\n      (IsNoetherianRing R ↔ IsNoetherianRing Rsh)) ∧\n    (∀ [Algebra Rh Rsh] [IsScalarTower R Rh Rsh]\n      [IsLocalHom (algebraMap Rh Rsh)], IsNoetherianRing R →\n      ∃ (hRhatLocal : IsLocalRing Rhat)\n        (hRhhatLocal : IsLocalRing Rhhat)\n        (hRshhatLocal : IsLocalRing Rshhat),\n      letI : IsLocalRing Rhat := hRhatLocal\n      letI : IsLocalRing Rhhat := hRhhatLocal\n      letI : IsLocalRing Rshhat := hRshhatLocal\n      IsNoetherianRing Rhhat ∧ IsNoetherianRing Rshhat ∧\n      IsAdicComplete (maximalIdeal Rhhat) Rhhat ∧\n      IsAdicComplete (maximalIdeal Rshhat) Rshhat ∧\n      ∃ e : Rhat ≃+* Rhhat,\n        (∀ x : R, e (algebraMap R Rhat x) =\n          algebraMap Rh Rhhat (algebraMap R Rh x)) ∧\n        RingHom.Flat (algebraMap Rh Rhhat) ∧\n        RingHom.Flat (algebraMap Rsh Rshhat) ∧\n        (∃ f : Rhat →+* Rshhat,\n          (∀ x : R, f (algebraMap R Rhat x) =\n            algebraMap Rsh Rshhat (algebraMap R Rsh x)) ∧\n          (letI : TopologicalSpace Rhat := (maximalIdeal Rhat).adicTopology\n           letI : IsTopologicalRing Rhat :=\n             (maximalIdeal Rhat).nonarchimedean.toIsTopologicalRing\n           letI : IsLinearTopology Rhat Rhat := (maximalIdeal Rhat).isLinearTopology\n           letI : TopologicalSpace Rshhat := (maximalIdeal Rshhat).adicTopology\n           letI : IsTopologicalRing Rshhat :=\n             (maximalIdeal Rshhat).nonarchimedean.toIsTopologicalRing\n           letI : IsLinearTopology Rshhat Rshhat := (maximalIdeal Rshhat).isLinearTopology\n           IsFormallySmooth.{w} f)) ∧\n        (let algRhRhat : Algebra Rh Rhat :=\n            (e.symm.toRingHom.comp (algebraMap Rh Rhhat)).toAlgebra\n         letI : Algebra Rh Rhat := algRhRhat\n         ∃ hRhatMapLocal : IsLocalHom (algebraMap R Rhat),\n           letI : IsLocalHom (algebraMap R Rhat) := hRhatMapLocal\n           ∃ algKhat : Algebra (ResidueField Rhat) κsep,\n           letI : Algebra (ResidueField Rhat) κsep := algKhat\n           (∀ x : ResidueField R,\n             algebraMap (ResidueField Rhat) κsep\n                 (ResidueField.map (algebraMap R Rhat) x) =\n               algebraMap (ResidueField R) κsep x) ∧\n           IsSepClosure (ResidueField Rhat) κsep ∧\n           ∃ hTensorLocal : IsLocalRing (Rhat ⊗[Rh] Rsh),\n           letI : IsLocalRing (Rhat ⊗[Rh] Rsh) := hTensorLocal\n           IsHenselization Rhat κsep (Rhat ⊗[Rh] Rsh) ∧\n           ∃ ef : AdicCompletion (maximalIdeal (Rhat ⊗[Rh] Rsh))\n               (Rhat ⊗[Rh] Rsh) ≃+* Rshhat,\n             ∀ x : Rsh,\n               ef (algebraMap (Rhat ⊗[Rh] Rsh)\n                   (AdicCompletion (maximalIdeal (Rhat ⊗[Rh] Rsh))\n                     (Rhat ⊗[Rh] Rsh))\n                   (Algebra.TensorProduct.includeRight x)) =\n                 algebraMap Rsh Rshhat x))",
@@ -29138,7 +29138,7 @@
     {
      "name": "Deformation.ArtinianLocalAlgCat.essentialSurjection_iff_mod_maximalIdeal_sq",
      "kind": "theorem",
-     "line": 265,
+     "line": 266,
      "private": false,
      "doc": "Essential surjectivity is detected modulo the maximal-ideal squares.",
      "statement": "theorem essentialSurjection_iff_mod_maximalIdeal_sq\n    {B A : ArtinianLocalAlgCat.{u, v, w} Λ k} (f : B ⟶ A) :\n    let IB := maximalIdeal B ^ 2\n    let IA := maximalIdeal A ^ 2\n    let hB : IB ≤ maximalIdeal B := Ideal.pow_le_self (by omega : 2 ≠ 0)\n    let hA : IA ≤ maximalIdeal A := Ideal.pow_le_self (by omega : 2 ≠ 0)\n    let hmap : IB ≤ IA.comap f.hom := by\n      let _ : IsLocalHom f.hom.toRingHom := f.isLocal\n      rw [← Ideal.map_le_iff_le_comap, Ideal.map_pow]\n      exact Ideal.pow_right_mono (map_maximalIdeal_le f.hom.toRingHom) _\n    IsEssentialSurjection f ↔\n    IsEssentialSurjection (idealQuotientMap f IB IA hB hA hmap)",
@@ -29152,7 +29152,7 @@
     {
      "name": "Deformation.ArtinianLocalAlgCat.essentialSurjection_iff_mod_relative_maximalIdeal_sq",
      "kind": "theorem",
-     "line": 285,
+     "line": 286,
      "private": false,
      "doc": "Essential surjectivity is detected on the relative cotangent quotient.",
      "statement": "theorem essentialSurjection_iff_mod_relative_maximalIdeal_sq\n    {B A : ArtinianLocalAlgCat.{u, v, w} Λ k} (f : B ⟶ A) :\n    IsEssentialSurjection f ↔\n      IsEssentialSurjection\n        (idealQuotientMap f\n          ((RingHom.ker (algebraMap Λ k)).map (algebraMap Λ B) + maximalIdeal B ^ 2)\n          ((RingHom.ker (algebraMap Λ k)).map (algebraMap Λ A) + maximalIdeal A ^ 2)\n          (relativeCotangentIdeal_le_maximalIdeal B)\n          (relativeCotangentIdeal_le_maximalIdeal A)\n          (relativeCotangentIdeal_le_comap f))",
@@ -29512,7 +29512,7 @@
     {
      "name": "Deformation.inverseLimit_isObjectOfCompleteLocalAlgCat",
      "kind": "theorem",
-     "line": 1069,
+     "line": 1066,
      "private": false,
      "doc": "**Stacks Project, Tag 06SF (first assertion).** If the transition maps in a tower of\nArtinian local `Λ`-algebras are surjective and the dimensions of the cotangent spaces are\nbounded, then its inverse limit is a Noetherian complete local algebra whose residue field is\nthe specified field `k`.",
      "statement": "theorem inverseLimit_isObjectOfCompleteLocalAlgCat\n    (A : ℕ → ArtinianLocalAlgCat.{u, v, w} Λ k)\n    (f : ∀ n, A (n + 1) ⟶ A n)\n    (hsurj : ∀ n, Function.Surjective (f n).hom)\n    (hbounded : ∃ d : ℕ,\n      ∀ n, Module.finrank (ResidueField (A n)) (CotangentSpace (A n)) ≤ d) :\n    ∃ h : IsNoetherianCompleteLocalRing (inverseLimit A f),\n      letI : IsLocalRing (inverseLimit A f) := h.isLocal\n      Nonempty (ResidueField (inverseLimit A f) ≃ₐ[Λ] k)",
@@ -29526,10 +29526,10 @@
     {
      "name": "Deformation.kernel_projections_define_maximalIdeal_adicTopology",
      "kind": "theorem",
-     "line": 1096,
+     "line": 1093,
      "private": false,
      "doc": "**Stacks Project, Tag 06SF (second assertion).** Under the same hypotheses, the kernels of\nthe projections from the inverse limit are cofinal with the powers of its maximal ideal, and\nhence define its maximal-ideal-adic topology.",
-     "statement": "theorem kernel_projections_define_maximalIdeal_adicTopology\n    (A : ℕ → ArtinianLocalAlgCat.{u, v, w} Λ k)\n    (f : ∀ n, A (n + 1) ⟶ A n)\n    (hsurj : ∀ n, Function.Surjective (f n).hom)\n    (h : IsNoetherianCompleteLocalRing (inverseLimit A f)) :\n    letI : IsLocalRing (inverseLimit A f) := h.isLocal\n    Ideal.IsAdicFiltration (maximalIdeal (inverseLimit A f))\n      (fun n ↦ RingHom.ker (inverseLimitProj A f n))",
+     "statement": "theorem kernel_projections_define_maximalIdeal_adicTopology\n    (A : ℕ → ArtinianLocalAlgCat.{u, v, w} Λ k)\n    (f : ∀ n, A (n + 1) ⟶ A n)\n    (hsurj : ∀ n, Function.Surjective (f n).hom)\n    (h : IsNoetherianCompleteLocalRing (inverseLimit A f)) :\n    letI : IsLocalRing (inverseLimit A f) := h.isLocal\n    Ideal.IsAdicFiltration (maximalIdeal (inverseLimit A f))\n      (fun n ↦ RingHom.ker (inverseLimitProj A f n : inverseLimit A f →+* A n))",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -29645,7 +29645,7 @@
     {
      "name": "Deformation.smoothModel",
      "kind": "def",
-     "line": 944,
+     "line": 946,
      "private": false,
      "doc": "A complete local algebra realizing the smooth deformation base.",
      "statement": "public noncomputable def smoothModel : CompleteLocalAlgCat.{u, max u w, w} Λ k",
@@ -29659,7 +29659,7 @@
     {
      "name": "Deformation.smoothModel_formallySmooth",
      "kind": "theorem",
-     "line": 957,
+     "line": 959,
      "private": false,
      "doc": "The chosen complete local algebra is formally smooth over `Λ` for the maximal-ideal-adic\ntopology.",
      "statement": "public theorem smoothModel_formallySmooth :\n    RingHom.FormallySmoothNAdic.{max u w}\n      (algebraMap Λ (smoothModel (Λ := Λ) (k := k)))\n      (maximalIdeal (smoothModel (Λ := Λ) (k := k)))",
@@ -29673,7 +29673,7 @@
     {
      "name": "Deformation.smoothModel_h1Cotangent_bijective",
      "kind": "theorem",
-     "line": 968,
+     "line": 970,
      "private": false,
      "doc": "For the chosen complete local algebra `R`, the canonical map\n`H₁(L_{k/Λ}) → H₁(L_{k/R})` is bijective. Since `R → k` is surjective the target is\ncanonically the conormal module `𝔪_R/𝔪_R²`, so this is the conormal description of\n`H₁(L_{k/Λ})`.",
      "statement": "public theorem smoothModel_h1Cotangent_bijective :\n    let R := smoothModel (Λ := Λ) (k := k)\n    letI : Algebra R k := (smoothModelResidue (Λ := Λ) (k := k)).toRingHom.toAlgebra\n    letI : IsScalarTower Λ R k :=\n      IsScalarTower.of_algebraMap_eq'\n        (smoothModelResidue (Λ := Λ) (k := k)).comp_algebraMap.symm\n    Function.Bijective (Algebra.H1Cotangent.map Λ R k k)",
@@ -29687,7 +29687,7 @@
     {
      "name": "Deformation.smoothModel_mapBaseChange_bijective",
      "kind": "theorem",
-     "line": 985,
+     "line": 987,
      "private": false,
      "doc": "For the chosen complete local algebra `R`, the canonical base-change map\n`k ⊗_R Ω[R⁄Λ] → Ω[k⁄Λ]` is bijective.",
      "statement": "public theorem smoothModel_mapBaseChange_bijective :\n    let R := smoothModel (Λ := Λ) (k := k)\n    letI : Algebra R k := (smoothModelResidue (Λ := Λ) (k := k)).toRingHom.toAlgebra\n    letI : IsScalarTower Λ R k :=\n      IsScalarTower.of_algebraMap_eq'\n        (smoothModelResidue (Λ := Λ) (k := k)).comp_algebraMap.symm\n    Function.Bijective (KaehlerDifferential.mapBaseChange Λ R k)",
@@ -29964,7 +29964,7 @@
     {
      "name": "Deformation.action_eq_add_gamma",
      "kind": "theorem",
-     "line": 78,
+     "line": 71,
      "private": false,
      "doc": "**Stacks Project, Tag 06SU.** The derivation action on deformations over `k[V]` is\ntranslation by the image of the derivation under the canonical derivation map.",
      "statement": "theorem action_eq_add_gamma\n    (𝓕 : BasedCategory.{v₁, u₁} (ArtinianLocalAlgCat.{u, w, w} Λ k))\n    (h𝓕 : IsPredeformationCategory 𝓕.p)\n    (hS2 : SchlessingerConditionS2\n      (Functor.Elements.π (isomorphismClasses 𝓕 h𝓕.cofibered)))\n    (V : FGModuleCat.{w} k)\n    (A₀ : ArtinianLocalAlgCat.{u, w, w} Λ k)\n    (i₀ : A₀ ≃ₐ[Λ] k)\n    (hi₀ : ∀ a : A₀, A₀.residueEquiv (IsLocalRing.residue A₀ a) = i₀ a)\n    (x₀ : 𝓕.obj) (hx₀ : 𝓕.p.obj x₀ = A₀)\n    (hiV : ∀ a : (squareZeroExtensionArtinian.{u, w, w} Λ k).obj V,\n      ((squareZeroExtensionArtinian.{u, w, w} Λ k).obj V).residueEquiv\n        (IsLocalRing.residue ((squareZeroExtensionArtinian.{u, w, w} Λ k).obj V) a) =\n          (TrivSqZeroExt.fstHom Λ k V) (squareZeroCoordinates.{u, w, w} V a))\n    (a : DerivationMapAndAction 𝓕.p A₀\n      ((squareZeroExtensionArtinian.{u, w, w} Λ k).obj V) i₀\n      (squareZeroCoordinates.{u, w, w} V) hi₀ hiV x₀ hx₀)\n    (D : Derivation Λ k V)\n    (x : Skeleton (𝓕.p.Fiber ((squareZeroExtensionArtinian.{u, w, w} Λ k).obj V))) :\n    let L := associatedTangentSpaceModuleStructureUnlifted 𝓕 h𝓕 hS2\n    let e : Skeleton (𝓕.p.Fiber ((squareZeroExtensionArtinian.{u, w, w} Λ k).obj V)) ≃\n        ((L.functor.obj V : ModuleCat.{u₁} k) : Type u₁) :=\n      Equiv.cast (by\n        calc\n          Skeleton (𝓕.p.Fiber ((squareZeroExtensionArtinian.{u, w, w} Λ k).obj V)) =\n              (isomorphismClasses 𝓕 h𝓕.cofibered).obj\n                ((squareZeroExtensionArtinian.{u, w, w} Λ k).obj V) :=\n            (isomorphismClasses_obj 𝓕 h𝓕.cofibered _).symm\n          _ = ((L.functor.obj V : ModuleCat.{u₁} k) : Type u₁) :=\n            (congrArg (fun H : FGModuleCat.{w} k ⥤ Type u₁ => H.obj V) L.forget_comp).symm)\n    e (a.action D x) = e x + e (a.gamma D)",
@@ -30179,7 +30179,7 @@
     {
      "name": "Deformation.exists_mvPowerSeries_algEquiv_of_smallestDescent",
      "kind": "theorem",
-     "line": 519,
+     "line": 520,
      "private": false,
      "doc": "**Stacks Project, Tag 06T3.** The base of a versal formal object is a power series algebra\nover the base of a smallest descent of it, compatibly with the descended-base inclusion: the\nisomorphism carries a constant to the image of its coefficient.",
      "statement": "public theorem exists_mvPowerSeries_algEquiv_of_smallestDescent\n    (hp : IsCofiberedInGroupoids p) (ξ : FormalObject p) (hξ : IsVersal hp ξ)\n    (d : SmallestDescent ξ) :\n    ∃ r : ℕ, ∃ e : MvPowerSeries (Fin r) d.object.base ≃ₐ[Λ] ξ.base,\n      ∀ a : d.object.base, e (MvPowerSeries.C a) = d.inclusion.base.hom a",
@@ -36907,7 +36907,7 @@
     {
      "name": "CochainComplex.DerivedTensor.canonicalDerivedTensorChangeOfRings",
      "kind": "def",
-     "line": 1045,
+     "line": 1044,
      "private": false,
      "doc": "The derived tensor product `- ⊗ᴸ_R N` from `D(R)` to `D(A)`, with derived extension of\nscalars, derived tensoring over `A` and the change-of-rings isomorphism normalized by their\ncounits.",
      "statement": "public noncomputable def canonicalDerivedTensorChangeOfRings\n    {R : Type uR} {A : Type uA} [CommRing R] [CommRing A] (f : R →+* A)\n    (N : CochainComplex (ModuleCat.{max v uR uA} A) ℤ)\n    [HasDerivedCategory.{wR} (ModuleCat.{max v uR uA} R)]\n    [HasDerivedCategory.{wA} (ModuleCat.{max v uR uA} A)] :\n    DerivedTensorChangeOfRings f N",

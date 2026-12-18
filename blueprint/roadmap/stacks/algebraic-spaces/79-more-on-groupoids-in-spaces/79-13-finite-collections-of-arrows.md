@@ -8,13 +8,13 @@ proof: formalized
 
 # 79.13 Finite collections of arrows
 
-Section 79.13 of the Stacks Project, [Tag 04RS](https://stacks.math.columbia.edu/tag/04RS). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 79.13 of the Stacks Project, [Tag 04RS](https://stacks.math.columbia.edu/tag/04RS). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 04RS, the section
 
 [Tag 04RS](https://stacks.math.columbia.edu/tag/04RS) in the Stacks Project.
 
-**`Deformation.PointwiseGroupoid.finiteArrows`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/More/FiniteArrows.lean, line 622](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/More/FiniteArrows.lean#L622). The attribute's comment: “the groupoid of finite collections of arrows”.
+**`Deformation.PointwiseGroupoid.finiteArrows`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/More/FiniteArrows.lean, line 622](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/More/FiniteArrows.lean#L622). The attribute's comment: “the groupoid of finite collections of arrows”.
 
 > **Stacks 04RS.** The septuple of finite collections of arrows of a groupoid is a groupoid:
 > its objects are the finite subsets `Z` of the arrows with `s(Z)` a singleton `{u}` and
@@ -37,4 +37,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 79.13, Tag 04RS](https://stacks.math.columbia.edu/tag/04RS)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 98.16 Algebraic spaces
 
-Section 98.16 of the Stacks Project, [Tag 07Y0](https://stacks.math.columbia.edu/tag/07Y0). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 98.16 of the Stacks Project, [Tag 07Y0](https://stacks.math.columbia.edu/tag/07Y0). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 07Y1, a proposition
 
 [Tag 07Y1](https://stacks.math.columbia.edu/tag/07Y1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isAlgebraicSpace_of_artinAxioms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ArtinAxiomsAlgebraicSpace.lean, line 443](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/ArtinAxiomsAlgebraicSpace.lean#L443).
+**`AlgebraicGeometry.Space.isAlgebraicSpace_of_artinAxioms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ArtinAxiomsAlgebraicSpace.lean, line 443](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/ArtinAxiomsAlgebraicSpace.lean#L443).
 
 > **Stacks 07Y1 (Artin's axioms for algebraic spaces).** Let `S` be a locally Noetherian scheme
 > and `F` a set-valued functor on the big fppf site of `S`. Assume that
@@ -74,7 +74,7 @@ theorem isAlgebraicSpace_of_artinAxioms [IsLocallyNoetherian S]
 
 [Tag 07Y2](https://stacks.math.columbia.edu/tag/07Y2) in the Stacks Project.
 
-**`Deformation.Artin.isAlgebraicSpace_of_injective_of_artinAxioms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/AlgebraicSpaceCriterionInjective.lean, line 358](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Deformation/Artin/AlgebraicSpaceCriterionInjective.lean#L358).
+**`Deformation.Artin.isAlgebraicSpace_of_injective_of_artinAxioms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/AlgebraicSpaceCriterionInjective.lean, line 358](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Deformation/Artin/AlgebraicSpaceCriterionInjective.lean#L358).
 
 > **Stacks 07Y2.** Let `S` be a locally Noetherian scheme and `a : F ⟶ G` a transformation of
 > functors `(Sch/S)_{fppf}^{opp} ⟶ Sets`. Assume that
@@ -124,4 +124,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 98.16, Tag 07Y0](https://stacks.math.columbia.edu/tag/07Y0)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.69 Spectral sequences for Ext
 
-Section 15.69 of the Stacks Project, [Tag 0AVG](https://stacks.math.columbia.edu/tag/0AVG). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 15.69 of the Stacks Project, [Tag 0AVG](https://stacks.math.columbia.edu/tag/0AVG). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0AVH, an equation
 
 [Tag 0AVH](https://stacks.math.columbia.edu/tag/0AVH) in the Stacks Project.
 
-**`StacksDraft.ExtSpectralSequence.exists_ext_homology_spectralSequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Ext/SpectralSequence.lean, line 773](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Homology/Ext/SpectralSequence.lean#L773).
+**`StacksDraft.ExtSpectralSequence.exists_ext_homology_spectralSequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Ext/SpectralSequence.lean, line 773](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Homology/Ext/SpectralSequence.lean#L773).
 
 > **Stacks 0AVH.** For `M` in an abelian category with enough injectives and `K` in its bounded
 > below derived category, there is a filtered complex `T` of abelian groups, together with the
@@ -107,7 +107,7 @@ public theorem exists_ext_homology_spectralSequence
 
 [Tag 0AVI](https://stacks.math.columbia.edu/tag/0AVI) in the Stacks Project.
 
-**`StacksDraft.ExtSpectralSequence.exists_ext_complex_spectralSequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Ext/SpectralSequence.lean, line 612](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Homology/Ext/SpectralSequence.lean#L612).
+**`StacksDraft.ExtSpectralSequence.exists_ext_complex_spectralSequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Ext/SpectralSequence.lean, line 612](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Homology/Ext/SpectralSequence.lean#L612).
 
 > **Stacks 0AVI.** If a bounded below complex `K` represents an object of the bounded below
 > derived category, there is a cohomological spectral sequence
@@ -143,4 +143,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.69, Tag 0AVG](https://stacks.math.columbia.edu/tag/0AVG)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

@@ -8,7 +8,7 @@ proof: formalized
 
 # 102.4 Descending properties
 
-Section 102.4 of the Stacks Project, [Tag 0CPX](https://stacks.math.columbia.edu/tag/0CPX). 2 tags here are carried by 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 102.4 of the Stacks Project, [Tag 0CPX](https://stacks.math.columbia.edu/tag/0CPX). 2 tags here are carried by 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0CPY, a situation
 
@@ -16,7 +16,7 @@ Section 102.4 of the Stacks Project, [Tag 0CPX](https://stacks.math.columbia.edu
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.DescentSituation`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/Limits.lean#L53), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/DescendingProperties.lean, line 32](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/DescendingProperties.lean#L32) (StacksFrontier).
+- [`AlgebraicGeometry.Space.DescentSituation`](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/Limits.lean#L53), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/DescendingProperties.lean, line 32](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/DescendingProperties.lean#L32) (StacksFrontier).
 
 ## Tag 0CPZ, a lemma
 
@@ -24,7 +24,7 @@ Declarations registered for the tag:
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.DescentSituation.exists_isSeparated_stage_of_siteContainsBaseChangeLimits`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/SeparatedAtFiniteStageConvention.lean#L85), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Stacks/SeparatedAtFiniteStageRegistration.lean, line 27](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/SeparatedAtFiniteStageRegistration.lean#L27) (StacksFrontier): “under the chapter's standing convention of Section 70.2 (tag 07SD) on the system, as for 0851 and 07SQ; without it the statement fails in this bounded site (SiteConventionCounterexample)”.
+- [`AlgebraicGeometry.Space.DescentSituation.exists_isSeparated_stage_of_siteContainsBaseChangeLimits`](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Stacks/SeparatedAtFiniteStageConvention.lean#L85), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Stacks/SeparatedAtFiniteStageRegistration.lean, line 27](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Stacks/SeparatedAtFiniteStageRegistration.lean#L27) (StacksFrontier): “under the chapter's standing convention of Section 70.2 (tag 07SD) on the system, as for 0851 and 07SQ; without it the statement fails in this bounded site (SiteConventionCounterexample)”.
 
 ## Depends on
 
@@ -33,4 +33,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 102.4, Tag 0CPX](https://stacks.math.columbia.edu/tag/0CPX)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

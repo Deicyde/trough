@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "0900",
@@ -78,7 +78,7 @@
     {
      "name": "specializes_and_isClosed_and_isOpen_of_constructible",
      "kind": "theorem",
-     "line": 162,
+     "line": 153,
      "private": false,
      "doc": "**Stacks 0903**.\nFor a spectral space `X`: a point of the closure of a constructibly closed set is a specialization\nof a point of that set; a constructibly closed set stable under specialization is closed; and a\nconstructibly open set stable under generalization is open.",
      "statement": "theorem specializes_and_isClosed_and_isOpen_of_constructible [SpectralSpace X] :\n    (∀ {E : Set X}, IsClosed[constructibleTopology X] E →\n        ∀ {x : X}, x ∈ closure E → ∃ y ∈ E, y ⤳ x) ∧\n      (∀ {E : Set X}, IsClosed[constructibleTopology X] E →\n        StableUnderSpecialization E → IsClosed E) ∧\n      (∀ {E' : Set X}, IsOpen[constructibleTopology X] E' →\n        StableUnderGeneralization E' → IsOpen E')",
@@ -198,7 +198,7 @@
     {
      "name": "exists_compactification_and_isOpenEmbedding_stoneCechUnit",
      "kind": "theorem",
-     "line": 220,
+     "line": 216,
      "private": false,
      "doc": "**Stacks 090A.**  For a Hausdorff, locally quasi-compact space `X`:\n(1) there exists a compact Hausdorff space `X*` and an open embedding\n    `f : X → X*` whose range has singleton complement, and\n(2) the canonical map `X → StoneCech X` is also an open embedding.",
      "statement": "theorem exists_compactification_and_isOpenEmbedding_stoneCechUnit [WeaklyLocallyCompactSpace X]\n  [T2Space X] :\n    (∃ (Xstar : Type u) (_ : TopologicalSpace Xstar)\n      (_ : CompactSpace Xstar) (_ : T2Space Xstar)\n      (f : X → Xstar) (p : Xstar),\n        IsOpenEmbedding f ∧ (range f)ᶜ = {p}) ∧\n    IsOpenEmbedding (stoneCechUnit : X → StoneCech X)",
@@ -665,7 +665,7 @@
     {
      "name": "Module.depth_quotSMulTop_succ_eq_depth_and_exists_isRegular_append",
      "kind": "theorem",
-     "line": 613,
+     "line": 605,
      "private": false,
      "doc": "**Depth drops by one modulo a nonzerodivisor, and regular sequences extend to length equal\nto the depth.** Let `R` be a Noetherian ring, `I ⊆ R` an ideal and `M` a finite `R`-module.\n\n1. If `x ∈ I` is a nonzerodivisor on `M`, then `depth_I(M/xM) + 1 = depth_I(M)`.\n2. If `I • M ≠ M`, then every `M`-regular sequence `rs` with all terms in `I` extends to an\n   `M`-regular sequence `rs ++ ss` with all terms in `I` and `(rs ++ ss).length = depth_I(M)`.\n\nThe source states this for `I` the maximal ideal of a Noetherian local ring and `M` nonzero,\nand writes (1) as `depth(M/xM) = depth(M) - 1`; the equality with `+ 1` on the left is the\nsharper form in `ℕ∞`, where subtraction is truncated.",
      "statement": "public theorem depth_quotSMulTop_succ_eq_depth_and_exists_isRegular_append {R : Type*}\n    [CommRing R] [IsNoetherianRing R] (I : Ideal R) (M : Type*) [AddCommGroup M] [Module R M]\n    [Module.Finite R M] :\n    (∀ x ∈ I, IsSMulRegular M x → depth R I (QuotSMulTop x M) + 1 = depth R I M) ∧\n      (I • (⊤ : Submodule R M) ≠ ⊤ → ∀ rs : List R, (∀ r ∈ rs, r ∈ I) →\n        RingTheory.Sequence.IsRegular M rs →\n          ∃ ss : List R, (∀ s ∈ ss, s ∈ I) ∧ RingTheory.Sequence.IsRegular M (rs ++ ss) ∧\n            ((rs ++ ss).length : ℕ∞) = depth R I M)",
@@ -1553,7 +1553,7 @@
     {
      "name": "NoetherianKoszulProIso.koszulPowerSystem_proIso_quotientPowerSystem",
      "kind": "theorem",
-     "line": 748,
+     "line": 747,
      "private": false,
      "doc": "**Stacks Project, Tag 0921.** Over a Noetherian ring, the inverse systems in the derived\ncategory formed by the Koszul complexes on the positive powers of a finite sequence and by the\ncorresponding quotients are isomorphic as pro-objects. Concretely, the comparison is a natural\ntransformation, and at every level it admits an inverse after passing to a later level. The first\nof the two displayed identities is precisely the factorization through the quotient asserted in\nthe source.",
      "statement": "public theorem koszulPowerSystem_proIso_quotientPowerSystem\n    {A : Type u} [CommRing A] [IsNoetherianRing A] {r : ℕ} (f : Fin r → A) :\n    ∀ n : ℕ, ∃ (m : ℕ) (h : n ≤ m)\n      (s : (quotientPowerSystem f).obj (op m) ⟶\n        (koszulPowerSystem f).obj (op n)),\n      (koszulQuotientComparison f).app (op m) ≫ s =\n          (koszulPowerSystem f).map (homOfLE h).op ∧\n        s ≫ (koszulQuotientComparison f).app (op n) =\n          (quotientPowerSystem f).map (homOfLE h).op",
@@ -1573,7 +1573,7 @@
     {
      "name": "NoetherianAdicCompletion.idealPowerDerivedLimit_isLeftAdjoint",
      "kind": "theorem",
-     "line": 1145,
+     "line": 1144,
      "private": false,
      "doc": "**Stacks 0922.** Over a Noetherian ring, derived completion is left adjoint to the\ninclusion of derived-complete objects and is computed by `R lim (K ⊗ᴸ[A] A/Iⁿ)`.\nThe adjunction unit induces the canonical reduction map at every level of the tower.\nThe projections are natural in `K` and are the actual projections of the derived limit.\n\nThe reflector acts on `ModuleCat.{v} A` for an independent module universe `v`. In the\ntensor formula only, the exact functor `U` lifts to modules over `ULift.{v} A`; `J` is the\nsame ideal transported along `ULift.ringEquiv`.",
      "statement": "public theorem idealPowerDerivedLimit_isLeftAdjoint\n    (A : Type u) [CommRing A] [IsNoetherianRing A] (I : Ideal A)\n    (T : CochainComplex.DerivedTensor.DerivedTensorProduct (ULift.{v} A)) :\n    let P : ObjectProperty (DerivedCategory (ModuleCat.{v} A)) :=\n      fun K ↦ IsDerivedComplete I K\n    let U := AdicKoszul.derivedUniverseLift.{u, v} A\n    let J := I.comap ULift.ringEquiv.toRingHom\n    ∃ L : DerivedCategory (ModuleCat.{v} A) ⥤ P.FullSubcategory,\n      ∃ adj : L ⊣ P.ι,\n        ∃ π : ∀ n : ℕ, (L ⋙ P.ι) ⋙ U ⟶\n            U ⋙ T.tensor.flip.obj ((idealPowerQuotientSystem J).obj ⟨n⟩),\n          (∀ K, IsDerivedLimitWithProjections\n            (idealPowerQuotientSystem J ⋙ T.tensor.obj (U.obj K))\n            (U.obj ((L ⋙ P.ι).obj K)) (fun n ↦ (π n).app K)) ∧\n          ∀ K n, U.map (adj.unit.app K) ≫ (π n).app K =\n            (derivedReductionMap J T n).app (U.obj K)",
@@ -1593,7 +1593,7 @@
     {
      "name": "PrincipalNaiveCompletion.derivedCompletionToNaive_isIso_iff_torsionBounded",
      "kind": "theorem",
-     "line": 4045,
+     "line": 4044,
      "private": false,
      "doc": "**Stacks 0923.** For `f ∈ A`, the canonical natural transformation from derived completion\nat `(f)` to the naive derived completion formed from the quotients `A/(f^(n+1))` is an\nisomorphism if and only if the `f`-power torsion of `A` is bounded.",
      "statement": "public theorem derivedCompletionToNaive_isIso_iff_torsionBounded\n    (A : Type u) [CommRing A] (f : A)\n    (T : CochainComplex.DerivedTensor.DerivedTensorProduct A)\n    [HasProductsOfShape ℕ (DerivedCategory (ModuleCat.{u} A))] :\n    let D := DerivedCategory (ModuleCat.{u} A)\n    let generators : Fin 1 → A := fun _ ↦ f\n    let P : ObjectProperty D :=\n      fun K ↦ IsDerivedComplete (Ideal.span (Set.range generators)) K\n    ∃ (completion : D ⥤ P.FullSubcategory) (naiveCompletion : D ⥤ D)\n      (comparison : completion ⋙ P.ι ⟶ naiveCompletion),\n      Nonempty (completion ⊣ P.ι) ∧\n        (∀ K : D,\n          let koszulTower := NoetherianKoszulProIso.koszulPowerSystem generators ⋙ T.tensor.obj K\n          let quotientTower := NoetherianKoszulProIso.quotientPowerSystem generators ⋙ T.tensor.obj\n            K\n          ∃ (p : (completion ⋙ P.ι).obj K ⟶\n                ∏ᶜ fun n : ℕ ↦ koszulTower.obj (op n))\n            (δ : (∏ᶜ fun n : ℕ ↦ koszulTower.obj (op n)) ⟶\n                ((completion ⋙ P.ι).obj K)⟦(1 : ℤ)⟧)\n            (q : naiveCompletion.obj K ⟶\n                ∏ᶜ fun n : ℕ ↦ quotientTower.obj (op n))\n            (ε : (∏ᶜ fun n : ℕ ↦ quotientTower.obj (op n)) ⟶\n                (naiveCompletion.obj K)⟦(1 : ℤ)⟧),\n            Triangle.mk p\n                (Pi.lift fun n : ℕ ↦\n                  Pi.π (fun n : ℕ ↦ koszulTower.obj (op n)) n -\n                    Pi.π (fun n : ℕ ↦ koszulTower.obj (op n)) (n + 1) ≫\n                      koszulTower.map (homOfLE (Nat.le_succ n)).op)\n                δ ∈ distTriang D ∧\n              Triangle.mk q\n                (Pi.lift fun n : ℕ ↦\n                  Pi.π (fun n : ℕ ↦ quotientTower.obj (op n)) n -\n                    Pi.π (fun n : ℕ ↦ quotientTower.obj (op n)) (n + 1) ≫\n                      quotientTower.map (homOfLE (Nat.le_succ n)).op)\n                ε ∈ distTriang D ∧\n              ∀ n : ℕ,\n                comparison.app K ≫ q ≫\n                    Pi.π (fun n : ℕ ↦ quotientTower.obj (op n)) n =\n                  p ≫ Pi.π (fun n : ℕ ↦ koszulTower.obj (op n)) n ≫\n                    (T.tensor.obj K).map\n                      ((NoetherianKoszulProIso.koszulQuotientComparison generators).app (op n))) ∧\n        (IsIso comparison ↔ ProTorsion.TorsionBounded A f)",
@@ -2153,7 +2153,7 @@
     {
      "name": "isLocalRing_tensorProduct_of_isIntegral",
      "kind": "theorem",
-     "line": 494,
+     "line": 495,
      "private": false,
      "doc": "**Stacks Tag 092Y.** Let `A → B` and `A → C` be local homomorphisms of local\nrings, with `A → C` integral and at least one of the induced residue field\nextensions `κ(m_C)/κ(m_A)`, `κ(m_B)/κ(m_A)` purely inseparable. Then\n`D = B ⊗_A C` is a local ring and the canonical maps `B → D`, `C → D` are\nlocal homomorphisms.",
      "statement": "theorem isLocalRing_tensorProduct_of_isIntegral\n    (A B C : Type*) [CommRing A] [CommRing B] [CommRing C]\n    [IsLocalRing A] [IsLocalRing B] [IsLocalRing C]\n    [Algebra A B] [Algebra A C]\n    [IsLocalHom (algebraMap A B)] [IsLocalHom (algebraMap A C)]\n    [Algebra.IsIntegral A C]\n    (hins :\n      @IsPurelyInseparable (ResidueField A) (ResidueField C) _ _\n        (IsLocalRing.ResidueField.map (algebraMap A C)).toAlgebra ∨\n      @IsPurelyInseparable (ResidueField A) (ResidueField B) _ _\n        (IsLocalRing.ResidueField.map (algebraMap A B)).toAlgebra) :\n    IsLocalRing (TensorProduct A B C) ∧\n      IsLocalHom (Algebra.TensorProduct.includeLeftRingHom : B →+* TensorProduct A B C) ∧\n      IsLocalHom ((Algebra.TensorProduct.includeRight : C →ₐ[A] TensorProduct A B\n          C).toRingHom)",
@@ -4638,7 +4638,7 @@
     {
      "name": "AlgebraicGeometry.WeaklyEtale.of_flat_of_mono",
      "kind": "instance",
-     "line": 50,
+     "line": 51,
      "private": false,
      "doc": "A flat monomorphism of schemes is weakly étale: its diagonal is an isomorphism.",
      "statement": "instance (priority := 900) of_flat_of_mono [Flat f] [Mono f] : WeaklyEtale f",
@@ -4652,7 +4652,7 @@
     {
      "name": "AlgebraicGeometry.WeaklyEtale.of_isOpenImmersion",
      "kind": "theorem",
-     "line": 54,
+     "line": 55,
      "private": false,
      "doc": "An open immersion of schemes is weakly étale.",
      "statement": "theorem of_isOpenImmersion [IsOpenImmersion f] : WeaklyEtale f",
@@ -4666,7 +4666,7 @@
     {
      "name": "AlgebraicGeometry.WeaklyEtale.of_flat_of_formallyUnramified",
      "kind": "instance",
-     "line": 59,
+     "line": 60,
      "private": false,
      "doc": "A flat unramified morphism of schemes is weakly étale: its diagonal is an open immersion.",
      "statement": "instance (priority := 900) of_flat_of_formallyUnramified [Flat f] [FormallyUnramified f]\n    [LocallyOfFiniteType f] : WeaklyEtale f",
@@ -4676,23 +4676,29 @@
      "file": "StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/Examples.lean",
      "tier": "StacksFrontier",
      "comment": "(3) flat and unramified"
-    },
-    {
-     "name": "AlgebraicGeometry.WeaklyEtale.of_etale",
-     "kind": "theorem",
-     "line": 64,
-     "private": false,
-     "doc": "An étale morphism of schemes is weakly étale.",
-     "statement": "theorem of_etale [Etale f] : WeaklyEtale f",
-     "sorry": false,
-     "ega": [],
-     "sga": [],
-     "file": "StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/Examples.lean",
-     "tier": "StacksFrontier",
-     "comment": "(4) étale"
     }
    ],
-   "registrations": []
+   "registrations": [
+    {
+     "name": "AlgebraicGeometry.WeaklyEtale.instOfEtale",
+     "file": "StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/Examples.lean",
+     "line": 65,
+     "tier": "StacksFrontier",
+     "comment": "(4) étale",
+     "ega": [
+      {
+       "ref": "IV 18.4.12",
+       "comment": "(ii) necessity: flatness"
+      }
+     ],
+     "sga": [
+      {
+       "ref": "1 IX 1.2",
+       "comment": "special case"
+      }
+     ]
+    }
+   ]
   },
   {
    "tag": "094Y",
@@ -12134,7 +12140,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.exists_singleton_weaklyContractible_hypercovering_finiteDisjointUnions",
      "kind": "theorem",
-     "line": 389,
+     "line": 376,
      "private": false,
      "doc": "**Stacks Project, Tag 09A1 (1).** On a site with fibre products in which every object has a\none-element covering by a weakly contractible object, every object `X` admits a hypercovering\neach of whose terms is a single weakly contractible object covering `X`.\n\nThe disjoint unions taken degreewise are governed by the hypotheses of Tag 0DB2 and by the fact\nthat a finite disjoint union of weakly contractible objects is weakly contractible.",
      "statement": "theorem exists_singleton_weaklyContractible_hypercovering_finiteDisjointUnions\n    (hunions : TakeUnionsFinPreservesCoverings.{w} T X)\n    (sum_weaklyContractible : SumMemFin.{w} {V : C | T.IsWeaklyContractible V} X)\n    (exists_singleton_cover : ∀ Y : C, ∃ (V : C) (f : V ⟶ Y),\n      T.IsWeaklyContractible V ∧ Presieve.singleton f ∈ T.toPretopology Y) :\n    ∃ K : SimplicialObject (FormalCoproduct.{w} (Over X)),\n      IsHypercovering T.toPretopology K ∧\n        ∀ n : ℕ, ∃ i : (K.obj (op ⦋n⦌)).I,\n          (∀ j : (K.obj (op ⦋n⦌)).I, j = i) ∧\n            T.IsWeaklyContractible ((K.obj (op ⦋n⦌)).obj i).left ∧\n            Presieve.singleton ((K.obj (op ⦋n⦌)).obj i).hom ∈ T.toPretopology X",
@@ -12148,7 +12154,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.exists_singleton_weaklyContractible_hypercovering_of_prop_finiteDisjointUnions",
      "kind": "theorem",
-     "line": 419,
+     "line": 406,
      "private": false,
      "doc": "**Stacks Project, Tag 09A1 (2).** The same construction run with a further property `P` of\nobjects stable under the disjoint unions taken, such as affineness on the site of quasi-compact\nand quasi-separated objects: every object `X` admits a hypercovering each of whose terms is a\nsingle object satisfying `P`, weakly contractible, and covering `X`.",
      "statement": "theorem exists_singleton_weaklyContractible_hypercovering_of_prop_finiteDisjointUnions (P : Set C)\n    (hunions : TakeUnionsFinPreservesCoverings.{w} T X)\n    (sum_mem : SumMemFin.{w} {V : C | V ∈ P ∧ T.IsWeaklyContractible V} X)\n    (exists_singleton_cover : ∀ Y : C, ∃ (V : C) (f : V ⟶ Y),\n      V ∈ P ∧ T.IsWeaklyContractible V ∧ Presieve.singleton f ∈ T.toPretopology Y) :\n    ∃ K : SimplicialObject (FormalCoproduct.{w} (Over X)),\n      IsHypercovering T.toPretopology K ∧\n        ∀ n : ℕ, ∃ i : (K.obj (op ⦋n⦌)).I,\n          (∀ j : (K.obj (op ⦋n⦌)).I, j = i) ∧\n            ((K.obj (op ⦋n⦌)).obj i).left ∈ P ∧\n            T.IsWeaklyContractible ((K.obj (op ⦋n⦌)).obj i).left ∧\n            Presieve.singleton ((K.obj (op ⦋n⦌)).obj i).hom ∈ T.toPretopology X",
@@ -13207,7 +13213,7 @@
     {
      "name": "AlgebraicGeometry.GaloisSheaf.rightDerivedAdicSheafLinearEquiv",
      "kind": "def",
-     "line": 373,
+     "line": 372,
      "private": false,
      "doc": "**Stacks Project, Tag 09B4, case (2), as `Λ`-modules.** In the situation of\n`rightDerivedAdicSheafIso`, the pro-étale cohomology `Hⁱ(Spec(K)_proét, M^∧)`, a `Λ`-module\nthrough the action of `Λ` on `M^∧`, is isomorphic as a `Λ`-module to the continuous cohomology\n`Hⁱ_cont(G, M)`, by the identification `rightDerivedAdicSheafIso`.",
      "statement": "def rightDerivedAdicSheafLinearEquiv\n    (ρ : Representation Λ (galoisGroup K) M)\n    (hρ : letI := I.adicModuleTopology M\n      Continuous fun p : galoisGroup K × M ↦ ρ p.1 p.2) (i : ℕ) :\n    letI : TopologicalSpace Λ := I.adicTopology\n    letI := I.adicModuleTopology M\n    rightDerivedAdicSheafModule K Λ I M ρ hρ i ≃ₗ[Λ]\n      ULift.{max (u + 1) r} (continuousCohomology i (uliftRep.{u} ρ hρ))",
@@ -16600,7 +16606,7 @@
     {
      "name": "Algebra.PolynomialPresentationWithKernelGenerators.DegreeOne.facePair_surjective",
      "kind": "theorem",
-     "line": 606,
+     "line": 607,
      "private": false,
      "doc": "Every compatible pair of degree-zero simplices lifts to degree one.",
      "statement": "theorem facePair_surjective :\n    ∀ a b : p.P0,\n      augmentationZero p a = augmentationZero p b →\n        ∃ z : P1 p, faceZero p z = a ∧ faceOne p z = b",
@@ -16614,7 +16620,7 @@
     {
      "name": "Algebra.PolynomialPresentationWithKernelGenerators.DegreeOne.coskeleton_trivialKanFibration",
      "kind": "theorem",
-     "line": 700,
+     "line": 701,
      "private": false,
      "doc": "The augmentation of this degree-one coskeleton is a trivial Kan fibration.",
      "statement": "theorem coskeleton_trivialKanFibration :\n    SSet.trivialKanFibrations\n      (Functor.whiskerRight (degreeOneCoskeleton p).augmentation\n        (forget (AlgCat.{max u v w x} p.A)))",
@@ -16698,7 +16704,7 @@
     {
      "name": "Algebra.PolynomialPresentationWithKernelGenerators.DegreeTwo.degreeTwoToCoskeleton_surjective",
      "kind": "theorem",
-     "line": 1518,
+     "line": 1511,
      "private": false,
      "doc": "The displayed algebra map onto the actual second coskeleton degree is\nsurjective.",
      "statement": "theorem degreeTwoToCoskeleton_surjective :\n    Function.Surjective (degreeTwoToCoskeleton p)",
@@ -16718,7 +16724,7 @@
     {
      "name": "Stacks.Cotangent.isIso_conormalTorOneDifferential",
      "kind": "theorem",
-     "line": 746,
+     "line": 747,
      "private": false,
      "doc": "**Stacks 09D5: the differential `H₂(C_{B/A}, 𝒥/𝒥²) → H₀(C_{B/A}, Tor₁^𝒪(𝒥, B̲))` of the\nspectral sequence of Remark 08R7 is an isomorphism.** The differential is modelled as the\ncomposite of the two connecting maps, which is `d₂` of that spectral sequence up to sign by the\ninformal argument of the module docstring (the spectral sequence is not built in Lean, so this\nidentification is not proved); each connecting map is an isomorphism because `H₁` and `H₂` of\n`𝒥`, and `H₀` and `H₁` of `𝒥 ⊗_𝒪 𝒥`, vanish.",
      "statement": "theorem isIso_conormalTorOneDifferential : IsIso (conormalTorOneDifferential.{u, v} A B)",
@@ -18965,7 +18971,7 @@
     {
      "name": "main_statement",
      "kind": "theorem",
-     "line": 767,
+     "line": 766,
      "private": false,
      "doc": "**Lemma 15.117.13 (Stacks tag 09F2).**\nLet `p` be prime, `A` a commutative ring containing a primitive `p`-th root of unity `ζ`\n(encoded by `f : ℤ[ζ_p] → A`), and `w = 1 - ζ`. Then there is ONE common polynomial\n`P ∈ A[z]` such that:\n\n* (Statement 1, integrality) `P` *is* the quotient `((1 + w z)^p - 1)/w^p` over `A`:\n  `w^p · P = (1 + wz)^p - 1` in `A[z]`, `P = ∑_{0 < i ≤ p} c_i z^i`, and\n  `w^{p-i} · c_i = (p choose i)` for `0 < i ≤ p` (predicate `intProp`). In particular `P` is\n  monic of degree `p`. The corresponding statement in `(A[w⁻¹])[z]` (predicate `quotChar`) is\n  recorded too, but it is weaker — vacuous when `w` is nilpotent, see\n  `quotChar_of_isNilpotent` — so it is `intProp` that carries the assertion \"`P ∈ A[z]`\";\n* (Statement 1, shape) `P(z) = z^p - z + ∑_{0 < i < p} a_i z^i` with `a_i ∈ (w)`\n  (predicate `shapeProp`);\n* (Statement 2, functional equation)\n  `P(z_1 + z_2 + w z_1 z_2) = P(z_1) + P(z_2) + w^p P(z_1) P(z_2)` in `A[z_1, z_2]`\n  (predicate `funcEq`).\n\nBundling all of them into a single existential guarantees they hold for the same `P`.",
      "statement": "theorem main_statement :\n    ∃ P : A[X], intProp f P ∧ quotChar f P ∧ shapeProp f P ∧ funcEq f P",
@@ -26895,7 +26901,7 @@
     {
      "name": "AlgebraicGeometry.exists_invertible_with_sections_of_closed_cover_discrete_intersections",
      "kind": "theorem",
-     "line": 982,
+     "line": 974,
      "private": false,
      "doc": "Sections nonvanishing along the pairwise intersections can be glued along\nwith the invertible sheaves.",
      "statement": "public theorem exists_invertible_with_sections_of_closed_cover_discrete_intersections\n    {ι : Type v} [Finite ι] (X : Scheme.{u}) [IsReduced X]\n    (Z : ι → Scheme.{u}) (f : ∀ i, Z i ⟶ X)\n    [∀ i, IsClosedImmersion (f i)]\n    (hcover : ∀ x : X, ∃ i z, f i z = x)\n    (_hdiscrete : ∀ i j, i ≠ j → DiscreteTopology\n      (↥(Set.range (f i) ∩ Set.range (f j) : Set X)))\n    (L : ∀ i, (Z i).Modules)\n    [∀ i, IsInvertible (Z i).presheaf (Z i).ringCatSheaf.property (L i)]\n    (s : ∀ i, (L i).sections)\n    (hs : ∀ i j, i ≠ j → ∀ z : Z i,\n      (f i) z ∈ Set.range (f j) →\n        z ∈ Stacks.NonvanishingTrivialize.nonvanishingLocus (Z i).toRingedSpace (L i) (s i)) :\n    ∃ (M : X.Modules)\n      (_ : IsInvertible X.presheaf X.ringCatSheaf.property M)\n      (t : M.sections),\n      ∀ i, ∃ e : (modulePullback (f i).toLRSHom.toShHom).obj M ≅ L i,\n        e.hom.val.app (op ⊤)\n          (((modulePullbackPushforwardAdjunction (f i).toLRSHom.toShHom).unit.app M).val.app\n            (op ⊤) (t.eval (op ⊤))) = (s i).eval (op ⊤)",
@@ -28329,7 +28335,7 @@
      "line": 524,
      "private": false,
      "doc": "**Tate's resolution with finitely many generators in each degree, for a prescribed\npresentation.** Let `φ : R[xᵢ] → S` be a surjection from a polynomial ring whose coefficient ring\nis Noetherian, and let `s₀` be a finite generating family of `ker φ`. Then `φ` extends to a divided\npower differential graded algebra over `R`, free over `R` in every degree, which is a graded\ndivided power polynomial algebra over `R[xᵢ]` on **finitely many variables in each degree**, and\nwhose augmentation to `S` is a quasi-isomorphism.\n\nThe algebra is the colimit of the degreewise finite tower over `R[xᵢ]` with `s₀` as the family of\ndegree-zero cycles to be killed. Exactness in degree zero is `s₀` generating `ker φ`; exactness in\npositive degrees is that the finite family killed at each stage spans the cycles of its degree,\nwhich is `DividedPowers.TateResolution.hasFiniteSpanningCycles_finiteTateStage`. The finiteness of\nthe index sets is `DividedPowers.TateResolution.finite_finiteTateIndex`.",
-     "statement": "public noncomputable def finiteTateResolution (φ : MvPolynomial σ R →ₐ[R] S)\n    (hφ : Function.Surjective φ) (s₀ : Finset (resolutionCoefficientRing R S σ))\n    (hs₀ : Ideal.span (↑s₀ : Set (resolutionCoefficientRing R S σ)) =\n      RingHom.ker (resolutionPresentation φ))\n    [IsNoetherianRing (resolutionCoefficientRing R S σ)] :\n    Resolution R S σ φ",
+     "statement": "public noncomputable def finiteTateResolution (φ : MvPolynomial σ R →ₐ[R] S)\n    (hφ : Function.Surjective φ) (s₀ : Finset (resolutionCoefficientRing R S σ))\n    (hs₀ : Ideal.span (↑s₀ : Set (resolutionCoefficientRing R S σ)) =\n      RingHom.ker (resolutionPresentation φ : resolutionCoefficientRing R S σ →+* S))\n    [IsNoetherianRing (resolutionCoefficientRing R S σ)] :\n    Resolution R S σ φ",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -28343,7 +28349,7 @@
      "line": 582,
      "private": false,
      "doc": "The degreewise finite Tate resolution really is degreewise finite: it has finitely many\nvariables in each degree, which is the finiteness assertion of Tag 09PN. The variables of degree\n`i + 1` are the family chosen at the stage `i` of the tower, which is finite by construction.",
-     "statement": "public theorem finite_finiteTateResolution_polynomialIndices (φ : MvPolynomial σ R →ₐ[R] S)\n    (hφ : Function.Surjective φ) (s₀ : Finset (resolutionCoefficientRing R S σ))\n    (hs₀ : Ideal.span (↑s₀ : Set (resolutionCoefficientRing R S σ)) =\n      RingHom.ker (resolutionPresentation φ))\n    [IsNoetherianRing (resolutionCoefficientRing R S σ)] (i : ℕ) :\n    Finite ((finiteTateResolution φ hφ s₀ hs₀).polynomialIndices i)",
+     "statement": "public theorem finite_finiteTateResolution_polynomialIndices (φ : MvPolynomial σ R →ₐ[R] S)\n    (hφ : Function.Surjective φ) (s₀ : Finset (resolutionCoefficientRing R S σ))\n    (hs₀ : Ideal.span (↑s₀ : Set (resolutionCoefficientRing R S σ)) =\n      RingHom.ker (resolutionPresentation φ : resolutionCoefficientRing R S σ →+* S))\n    [IsNoetherianRing (resolutionCoefficientRing R S σ)] (i : ℕ) :\n    Finite ((finiteTateResolution φ hφ s₀ hs₀).polynomialIndices i)",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -28536,7 +28542,7 @@
     {
      "name": "DividedPowers.TateResolution.tateResolution",
      "kind": "def",
-     "line": 499,
+     "line": 500,
      "private": false,
      "doc": "**Tate's resolution of a prescribed polynomial presentation.** Every surjection\n`φ : R[xᵢ] → S` from a polynomial ring extends to a divided power differential graded algebra\nover `R`, free over `R` in every degree, whose degree-zero algebra is `R[xᵢ]` along `φ`, which is\na graded divided power polynomial algebra over `R[xᵢ]`, and whose augmentation to `S` is a\nquasi-isomorphism: it kills the positive-degree part and every boundary, it is surjective, its\ndegree-zero kernel is exactly the boundaries from degree one, and the complex is exact in every\npositive degree.\n\nThe algebra is the colimit of Tate's tower over `R[xᵢ]` with `ker φ` as the ideal to be killed in\ndegree one. Acyclicity is not a homology computation: the variables adjoined in degree `n + 1`\nare indexed by **all** cycles of degree `n`, with the boundary of a variable being the cycle\nindexing it, so a cycle of degree `n` is the boundary of its own variable by construction.",
      "statement": "public noncomputable def tateResolution (φ : MvPolynomial σ R →ₐ[R] S)\n    (hφ : Function.Surjective φ) : Resolution R S σ φ",
@@ -28968,7 +28974,7 @@
     {
      "name": "isNoetherianCompleteLocalRing_pullback",
      "kind": "theorem",
-     "line": 1415,
+     "line": 1412,
      "private": false,
      "doc": "**Stacks 09Q8.** The pullback of two surjective maps of complete Noetherian local rings is\nagain a complete Noetherian local ring.",
      "statement": "public theorem isNoetherianCompleteLocalRing_pullback.{u, v, w}\n    {R : Type u} {S : Type v} {S' : Type w}\n    [CommRing R] [IsLocalRing R] [IsNoetherianRing R]\n    [IsAdicComplete (IsLocalRing.maximalIdeal R) R]\n    [CommRing S] [IsLocalRing S] [IsNoetherianRing S]\n    [IsAdicComplete (IsLocalRing.maximalIdeal S) S]\n    [CommRing S'] [IsLocalRing S'] [IsNoetherianRing S']\n    [IsAdicComplete (IsLocalRing.maximalIdeal S') S']\n    (f : S →+* R) (f' : S' →+* R)\n    (hf : Function.Surjective f) (hf' : Function.Surjective f') :\n    ∃ hlocal : IsLocalRing (f.pullback f'),\n      letI := hlocal\n      IsNoetherianRing (f.pullback f') ∧\n        IsAdicComplete (IsLocalRing.maximalIdeal (f.pullback f')) (f.pullback f')",
@@ -29505,7 +29511,7 @@
     {
      "name": "DGCategory.admissibleMonomorphisms_octahedron",
      "kind": "theorem",
-     "line": 761,
+     "line": 756,
      "private": false,
      "doc": "The octahedral diagram associated to two composable admissible monomorphisms.\nThe input exact sequences witness admissibility and fix the two quotient objects.",
      "statement": "theorem admissibleMonomorphisms_octahedron\n    (S : ConeSituation A)\n    {x y z q₁ q₃ : A.Obj}\n    (E₁ : GradedSplitShortExact (A := A) x y q₁)\n    (E₃ : GradedSplitShortExact (A := A) y z q₃) :\n    letI : HasShift A.K ℤ := S.shift.kShift\n    let T₁ := GradedSplitShortExact.associatedKTriangle S.shift E₁\n    let T₃ := GradedSplitShortExact.associatedKTriangle S.shift E₃\n    ∃ (q₂ : A.Obj)\n      (E₂ : GradedSplitShortExact (A := A) x z q₂)\n      (E₄ : GradedSplitShortExact (A := A) q₁ q₂ q₃),\n      let T₂ := GradedSplitShortExact.associatedKTriangle S.shift E₂\n      let T₄ := GradedSplitShortExact.associatedKTriangle S.shift E₄\n      (E₂.a.val = A.comp (by rfl : (0 : ℤ) + 0 = 0) E₃.a.val E₁.a.val) ∧\n      (T₁.mor₁ ≫ T₃.mor₁ = T₂.mor₁) ∧\n      (T₁.mor₂ ≫ T₄.mor₁ = T₃.mor₁ ≫ T₂.mor₂) ∧\n      (T₄.mor₁ ≫ T₂.mor₃ = T₁.mor₃) ∧\n      (T₂.mor₂ ≫ T₄.mor₂ = T₃.mor₂) ∧\n      (T₂.mor₃ ≫ T₁.mor₁⟦1⟧' = T₄.mor₂ ≫ T₃.mor₃) ∧\n      (T₄.mor₃ = T₃.mor₃ ≫ T₁.mor₂⟦1⟧')",
@@ -32915,7 +32921,7 @@
     {
      "name": "AlgebraicGeometry.existsUnique_isDivisorOfRationalDifferential",
      "kind": "theorem",
-     "line": 518,
+     "line": 522,
      "private": false,
      "doc": "**Stacks 09U0.** A nonzero rational differential `ω` on a normal curve over a perfect field\nhas a unique divisor of zeros and poles: there is exactly one Weil divisor whose coefficient at\nevery prime divisor `Z` is the order of vanishing at `Z` of `g`, for every presentation\n`ω = g · dt` with `t` of order one at `Z`.",
      "statement": "theorem existsUnique_isDivisorOfRationalDifferential\n    (k : Type u) [Field k] [PerfectField k] {X : Scheme.{u}} (sX : X ⟶ Spec (.of k))\n    [IsCurve k sX] [IsNormal X] [IsLocallyNoetherian X]\n    {K : Type u} [Field K] [Algebra k K] (e : K ≃+* X.functionField)\n    (he : ∀ a : k,\n      e (algebraMap k K a) = @algebraMap k X.functionField _ _ (functionFieldAlgebra k sX) a)\n    (ω : Ω[K⁄k]) (hω : ω ≠ 0) :\n    ∃! D : WeilDivisor X, IsDivisorOfRationalDifferential X e ω D",
@@ -32929,7 +32935,7 @@
     {
      "name": "AlgebraicGeometry.exists_isDivisorOfRationalDifferential_of_isCurve",
      "kind": "theorem",
-     "line": 540,
+     "line": 544,
      "private": false,
      "doc": "**Stacks 09U0.** A nonzero rational differential on a normal curve over a perfect field has\na divisor of zeros and poles.",
      "statement": "theorem exists_isDivisorOfRationalDifferential_of_isCurve\n    (k : Type u) [Field k] [PerfectField k] {X : Scheme.{u}} (sX : X ⟶ Spec (.of k))\n    [IsCurve k sX] [IsNormal X] [IsLocallyNoetherian X]\n    {K : Type u} [Field K] [Algebra k K] (e : K ≃+* X.functionField)\n    (he : ∀ a : k,\n      e (algebraMap k K a) = @algebraMap k X.functionField _ _ (functionFieldAlgebra k sX) a)\n    (ω : Ω[K⁄k]) (hω : ω ≠ 0) :\n    ∃ D : WeilDivisor X, IsDivisorOfRationalDifferential X e ω D",
@@ -33083,7 +33089,7 @@
     {
      "name": "AlgebraicGeometry.ProjectivePlaneCurve.situation",
      "kind": "theorem",
-     "line": 549,
+     "line": 553,
      "private": false,
      "doc": "**Stacks Project, Tag 09U0** (Situation: notation for a plane curve). Let `k` be a perfect\nfield (the source takes `k` algebraically closed; perfect suffices), `F ∈ k[T₀, T₁, T₂]`\nirreducible and homogeneous of degree `d` with `T₀ ∤ F`, `D = V(F) ⊆ 𝐏²_k`,\n`f = F(1, x, y)`, and `K` the fraction field of `k[x, y]/(f)`. Then:\n\n* `D` is a projective curve over `k`;\n* the abstract curve `C` of `K` (`abstractCurve`, the normalization of `D`) is a nonsingular\n  projective curve over `k` whose function field is `K` (`functionFieldEquivAbstractCurve`);\n* the map `C ⟶ D` (`abstractCurveMap`) is a surjective morphism over `k`, bijective over the\n  nonsingular locus of `D`, and an isomorphism if `D` is nonsingular;\n* `ω = dx/f_y = -dy/f_x ∈ Ω_{K/k}` (`differential`) is well defined and nonzero;\n* `K_C` (`canonicalDivisor`) is the unique divisor of zeros and poles of `ω` on `C`.\n\nAll of these are proved here; nothing about `C`, the map `C ⟶ D` or `K_C` is assumed.",
      "statement": "theorem situation :\n    IsCurve k D.toSpec ∧ IsProper D.toSpec ∧\n    IsCurve k D.abstractCurveToSpec ∧ IsProjectiveVariety k D.abstractCurveToSpec ∧\n    IsRegular D.abstractCurve ∧\n    D.abstractCurveMap ≫ D.toSpec = D.abstractCurveToSpec ∧\n    Function.Surjective D.abstractCurveMap ∧\n    (∀ x ∈ regularLocus D.curve, ∃! c : D.abstractCurve, D.abstractCurveMap c = x) ∧\n    (IsRegular D.curve → IsIso D.abstractCurveMap) ∧\n    (D.affineChart.partialY ≠ 0 →\n      D.differential = D.affineChart.partialY⁻¹ •\n        KaehlerDifferential.D k D.affineChart.FunctionField D.affineChart.x) ∧\n    (D.affineChart.partialX ≠ 0 →\n      D.differential = -(D.affineChart.partialX⁻¹ •\n        KaehlerDifferential.D k D.affineChart.FunctionField D.affineChart.y)) ∧\n    D.differential ≠ 0 ∧\n    ∃! KC : AlgebraicGeometry.WeilDivisor D.abstractCurve,\n      Stacks.Divisors.IsDivisorOfRationalDifferential D.abstractCurve\n        D.functionFieldRingEquivAbstractCurve D.differential KC",
@@ -35938,7 +35944,7 @@
     {
      "name": "Stacks.Topology.Simplicial.cohomologySpectralSequence_abutment",
      "kind": "def",
-     "line": 1271,
+     "line": 1263,
      "private": false,
      "doc": "**Stacks 09W6, the convergence.**  The spectral sequence of a simplicial topological space,\nwith first page `E_1^{p,q} = H^q(X_p, F_p)`, converges to `H^{p+q}(X_Zar, F)`, functorially in the\nabelian sheaf `F`: for every `n` there is a finite decreasing filtration of\n`H^n(X_Zar, F) = R^nΓ(X_Zar, F)`, natural in `F`, which is the whole group in step `0` and zero in\nstep `n + 1`, and whose graded pieces are naturally the terms `E_∞^{p,n-p}` of the infinity page.\n\nThe filtration is the one the filtration of the total complex of `A^{q,p} = I^q(X_p)` by the\nsimplicial degree induces on its cohomology (`simplicialFunctorialAbutment`); that cohomology is\n`H^n(X_Zar, F)` by `cohomologySpectralSequence_abutmentIso`.",
      "statement": "def cohomologySpectralSequence_abutment :\n    FunctorialFirstQuadrantAbutsTo (cohomologySpectralSequence.{u, w} X)\n      (fun n => (Sheaf.Γ (SimplicialOpen.grothendieckTopology X) Ab.{w}).rightDerived n)",
@@ -39467,7 +39473,7 @@
     {
      "name": "CategoryTheory.Sites.InverseSystem.InverseSystemOfSites.sections_colimit_pullback_of_colimit",
      "kind": "theorem",
-     "line": 2793,
+     "line": 2784,
      "private": false,
      "doc": "**Sections of a colimit of sheaves on a colimit of sites.** In the situation of Stacks 0A34,\nlet the functors `u i : D.C i ⥤ C` exhibit the small category `C` as the colimit of the `D.C i`\n(`hu`, `hobj`, `hhom`, `hhom_inj`) and let `K` be the collection of coverings of `C` of\nStacks 09YL (`hK`), so that each `u i` defines a morphism of sites `f_i : C → C_i`\n(Stacks 0A35).\n\nLet `F i` be a sheaf of sets on `(D.C i, D.J i)` for every `i`, and for `a : j ⟶ i` let\n`ψ a : F i ⟶ f_{a,*}F j` be the adjoint of a map `φ_a : f_a^{-1}F_i → F_j` of sheaves on `D.C j`,\nsubject to the cocycle condition `hψ`. Let `G` be the colimit `colim_i f_i^{-1}F_i`, presented by\nits universal property: `ι i` is the adjoint of the structure map `f_i^{-1}F_i ⟶ G` (`hι`) and\nevery compatible family of maps to a sheaf `H` on `C` factors uniquely through it (`hG`).\n\nThen for every object `X` of `D.C i` the sections of `G` over `u_i(X)` are the filtered colimit\nover the arrows `a : j ⟶ i` of the sections of `F j` over `u_a(X)`: the canonical maps `ρ a`\n(`hρ`) are jointly surjective, and two sections of `F j` over `u_a(X)` with the same image under\n`ρ a` agree after applying `ψ b` for some `b : k ⟶ j`.",
      "statement": "public theorem InverseSystemOfSites.sections_colimit_pullback_of_colimit {C : Type w}\n    [SmallCategory C] (D : InverseSystemOfSites.{u₁, u₂, w}) (u : ∀ i, D.C i ⥤ C)\n    (hu : ∀ {i j : D.I} (a : i ⟶ j), D.u a ⋙ u i = u j)\n    (hobj : ∀ X : C, ∃ (i : D.I) (Y : D.C i), (u i).obj Y = X)\n    (hhom :\n      ∀ (i : D.I) (X Y : D.C i) (f : (u i).obj X ⟶ (u i).obj Y),\n        ∃ (j : D.I) (a : j ⟶ i) (g : (D.u a).obj X ⟶ (D.u a).obj Y),\n          (u j).map g =\n            eqToHom (Functor.congr_obj (hu a) X) ≫ f ≫ eqToHom (Functor.congr_obj (hu a) Y).symm)\n    (hhom_inj :\n      ∀ (i : D.I) (X Y : D.C i) (g₁ g₂ : X ⟶ Y),\n        (u i).map g₁ = (u i).map g₂ → ∃ (j : D.I) (a : j ⟶ i), (D.u a).map g₁ = (D.u a).map g₂)\n    (K : Precoverage C)\n    (hK :\n      ∀ (X : C) (R : Presieve X),\n        R ∈ K X ↔\n          ∃ (i : D.I) (Y : D.C i) (h : (u i).obj Y = X) (S : Presieve Y),\n            S ∈ (D.J i).toPrecoverage Y ∧ S ∈ Precoverage.finite (D.C i) Y ∧ R = h ▸ S.map (u i))\n    -- the sheaves `F i` and, in adjoint form, the maps `φ_a : f_a^{-1}F_i → F_j`\n    (F : ∀ i, Sheaf (D.J i) (Type w))\n    (ψ : ∀ {i j : D.I} (a : j ⟶ i), (F i).obj ⟶ (D.u a).op ⋙ (F j).obj)\n    -- the cocycle condition `φ_{b ∘ a} = φ_b ∘ f_b^{-1}φ_a`\n    (hψ :\n      ∀ {i j k : D.I} (a : j ⟶ i) (b : k ⟶ j) (V : D.C i) (x : (F i).obj.obj (op V)),\n        (ψ (b ≫ a)).app (op V) x =\n          (F k).obj.map (eqToHom (congrArg op (Functor.congr_obj (D.comp b a) V).symm))\n            ((ψ b).app (op ((D.u a).obj V)) ((ψ a).app (op V) x)))\n    -- `G = colim_i f_i^{-1}F_i`, presented by its universal property\n    (G : Sheaf K.toGrothendieck (Type w)) (ι : ∀ i, (F i).obj ⟶ (u i).op ⋙ G.obj)\n    (hι :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : (F i).obj.obj (op V)),\n        (ι i).app (op V) x =\n          G.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V)))\n            ((ι j).app (op ((D.u a).obj V)) ((ψ a).app (op V) x)))\n    (hG :\n      ∀ (H : Sheaf K.toGrothendieck (Type w)) (g : ∀ i, (F i).obj ⟶ (u i).op ⋙ H.obj),\n        (∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : (F i).obj.obj (op V)),\n            (g i).app (op V) x =\n              H.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V)))\n                ((g j).app (op ((D.u a).obj V)) ((ψ a).app (op V) x))) →\n          ∃! h : G ⟶ H,\n            ∀ (i : D.I) (V : D.C i) (x : (F i).obj.obj (op V)),\n              (g i).app (op V) x = h.hom.app (op ((u i).obj V)) ((ι i).app (op V) x))\n    (i : D.I) (X : D.C i)\n    -- the canonical maps `F_j(u_a(X)) → G(u_i(X))`\n    (ρ :\n      ∀ {j : D.I} (a : j ⟶ i), (F j).obj.obj (op ((D.u a).obj X)) → G.obj.obj (op ((u i).obj X)))\n    (hρ :\n      ∀ {j : D.I} (a : j ⟶ i) (t : (F j).obj.obj (op ((D.u a).obj X))),\n        ρ a t =\n          G.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) X)))\n            ((ι j).app (op ((D.u a).obj X)) t)) :\n    -- every section of `G` over `u_i(X)` comes from some level below `i`\n    (∀ s : G.obj.obj (op ((u i).obj X)),\n        ∃ (j : D.I) (a : j ⟶ i) (t : (F j).obj.obj (op ((D.u a).obj X))), ρ a t = s) ∧\n      -- two sections with the same image agree at a further level\n      ∀ (j : D.I) (a : j ⟶ i) (t t' : (F j).obj.obj (op ((D.u a).obj X))),\n        ρ a t = ρ a t' →\n          ∃ (k : D.I) (b : k ⟶ j),\n            (ψ b).app (op ((D.u a).obj X)) t = (ψ b).app (op ((D.u a).obj X)) t'",
@@ -39487,7 +39493,7 @@
     {
      "name": "Stacks.WeakSites.ColimitSiteCohomology.cohomologyCocone",
      "kind": "def",
-     "line": 2385,
+     "line": 2384,
      "private": false,
      "doc": "**Stacks 09YP, the canonical cohomology diagram and its cocone.** In the situation of\nStacks 0EXZ, with the functors `uC i` exhibiting `C` as the colimit of the sites of the system\n(Stacks 09YL and 0A35) and with `𝒢 = colim fᵢ⁻¹Fᵢ`, the cohomology groups `Hᵖ(u_a(X), F_j)`\nover the arrows `a : j ⟶ i` form a diagram whose arrows are the canonical cohomology maps,\ntogether with the canonical cocone at `Hᵖ(uᵢ(X), 𝒢)`.",
      "statement": "public def cohomologyCocone : CohomologyCocone.{v, u, max u v w, max u v w} D uC hu K F 𝒢 ι i X p",
@@ -39501,7 +39507,7 @@
     {
      "name": "Stacks.WeakSites.ColimitSiteCohomology.isColimitCohomologyCocone",
      "kind": "def",
-     "line": 2463,
+     "line": 2462,
      "private": false,
      "doc": "**Stacks 09YP.** In the situation of Stacks 0EXZ, set `𝒢 = colim fᵢ⁻¹Fᵢ`. For every index\n`i`, every object `X` of the site at `i` and every `p`, the cohomology `Hᵖ(uᵢ(X), 𝒢)` is the\nfiltered colimit, over the arrows `a : j ⟶ i`, of the cohomology groups `Hᵖ(u_a(X), F_j)`: the\ncanonical cocone is a colimit cocone. The case `p = 0` is Stacks 09YN.\n\nThe colimit structure is a choice; it is unique, `CategoryTheory.Limits.IsColimit` being a\nsubsingleton.",
      "statement": "public def isColimitCohomologyCocone\n    (E : CohomologyCocone.{v, u, max u v w, max u v w} D uC hu K F 𝒢 ι i X p :=\n      cohomologyCocone.{v, u, w} D uC hu hobj hhom hhom_inj K hK F 𝒢 ι hcolim\n        i X p) :\n    IsColimit E.cocone",
@@ -40578,7 +40584,7 @@
     {
      "name": "AlgebraicGeometry.exists_finite_coproduct_open_immersions",
      "kind": "theorem",
-     "line": 282,
+     "line": 281,
      "private": false,
      "doc": "**Stacks Project, Tag 09ZA, first assertion.** An affine etale scheme over a closed\nsubscheme of an integral normal affine scheme with separably closed function field is a finite\ndisjoint union of open subschemes of the closed subscheme.",
      "statement": "theorem exists_finite_coproduct_open_immersions\n    (X : Scheme.{u}) [IsAffine X] [IsIntegral X] [IsNormal X]\n    [IsSepClosed X.functionField]\n    (Z : Scheme.{u}) (i : Z ⟶ X) [IsClosedImmersion i]\n    (V : Scheme.{u}) [IsAffine V] (f : V ⟶ Z) [Etale f] :\n    ∃ (n : ℕ) (U : Fin n → Scheme.{u}) (j : ∀ a, U a ⟶ Z)\n      (_ : ∀ a, IsOpenImmersion (j a)) (e : V ≅ ∐ U),\n      e.hom ≫ Sigma.desc j = f",
@@ -40592,7 +40598,7 @@
     {
      "name": "AlgebraicGeometry.exists_section_of_surjective_finite_etale",
      "kind": "theorem",
-     "line": 455,
+     "line": 454,
      "private": false,
      "doc": "**Stacks Project, Tag 09ZA, final assertion.** A surjective finite etale morphism over a\nclosed subscheme of an integral normal affine scheme with separably closed function field has a\nsection.",
      "statement": "theorem exists_section_of_surjective_finite_etale\n    (X : Scheme.{u}) [IsAffine X] [IsIntegral X] [IsNormal X]\n    [IsSepClosed X.functionField]\n    (Z : Scheme.{u}) (i : Z ⟶ X) [IsClosedImmersion i]\n    (V : Scheme.{u}) [IsAffine V] (f : V ⟶ Z)\n    [Surjective f] [IsFinite f] [Etale f] :\n    ∃ s : Z ⟶ V, s ≫ f = 𝟙 Z",
@@ -40612,7 +40618,7 @@
     {
      "name": "AlgebraicGeometry.subsingleton_smallEtaleH1_constantSheaf'",
      "kind": "theorem",
-     "line": 897,
+     "line": 896,
      "private": false,
      "doc": "**Stacks Project, Tag 09ZB.** The first cohomology of the small étale site of a closed\nsubscheme of an integral normal affine scheme with separably closed function field, with\ncoefficients in a finite constant abelian group, vanishes.\n\nThis is `AlgebraicGeometry.subsingleton_smallEtaleH1_constantSheaf` with its descent hypothesis\ndischarged: a torsor under the constant sheaf is finite locally constant, hence representable by\na scheme finite étale over `Z` by the unconditional\n`Stacks.EtaleCohomology.isFiniteLocallyConstant_iff_finiteEtaleRepresentable`, and that scheme\nhas a section because `Z` is a closed subscheme of a normal integral affine scheme with\nseparably closed function field.",
      "statement": "theorem subsingleton_smallEtaleH1_constantSheaf'\n    (B : BigEtaleSite.{u})\n    (X : Scheme.{u}) [IsAffine X] [IsIntegral X] [IsNormal X]\n    [IsSepClosed X.functionField]\n    (Z : Scheme.{u}) (i : Z ⟶ X) [IsClosedImmersion i] (hZ : B.Contains Z)\n    (M : AddCommGrpCat.{u + 1}) [Finite M]\n    [HasSheafify (SmallEtale.topology B Z hZ) AddCommGrpCat.{u + 1}]\n    [HasExt.{w} (Sheaf (SmallEtale.topology B Z hZ) AddCommGrpCat.{u + 1})] :\n    Subsingleton (Sheaf.H ((constantSheaf (SmallEtale.topology B Z hZ)\n      AddCommGrpCat.{u + 1}).obj M) 1)",
@@ -40632,7 +40638,7 @@
     {
      "name": "AlgebraicGeometry.subsingleton_smallEtaleH_constantSheaf'",
      "kind": "theorem",
-     "line": 1084,
+     "line": 1083,
      "private": false,
      "doc": "**Stacks Project, Tag 09ZC.** The étale cohomology of a closed subscheme of a normal\nintegral affine scheme with separably closed function field, with coefficients in a finite\nconstant abelian group, vanishes in every positive degree.\n\nThis is `AlgebraicGeometry.subsingleton_smallEtaleH_constantSheaf` with its descent hypothesis\ndischarged: the degree-one input is the unconditional\n`AlgebraicGeometry.subsingleton_smallEtaleH1_constantSheaf'` on the basic opens of `Z`, and the\npassage to all positive degrees is the vanishing criterion of Stacks 0GY0.",
      "statement": "theorem subsingleton_smallEtaleH_constantSheaf'\n    (B : BigEtaleSite.{u})\n    (X : Scheme.{u}) [IsAffine X] [IsIntegral X] [IsNormal X]\n    [IsSepClosed X.functionField]\n    (Z : Scheme.{u}) (i : Z ⟶ X) [IsClosedImmersion i] (hZ : B.Contains Z)\n    (M : AddCommGrpCat.{u + 1}) [Finite M]\n    [HasSheafify (SmallEtale.topology B Z hZ) AddCommGrpCat.{u + 1}]\n    [HasExt.{w} (Sheaf (SmallEtale.topology B Z hZ) AddCommGrpCat.{u + 1})]\n    (q : ℕ) (hq : 0 < q) :\n    Subsingleton (Sheaf.H ((constantSheaf (SmallEtale.topology B Z hZ)\n      AddCommGrpCat.{u + 1}).obj M) q)",

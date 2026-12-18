@@ -8,7 +8,7 @@ proof: formalized
 
 # 9.23 The complex numbers
 
-Section 9.23 of the Stacks Project, [Tag 09I4](https://stacks.math.columbia.edu/tag/09I4). 1 tag here is carried by 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 9.23 of the Stacks Project, [Tag 09I4](https://stacks.math.columbia.edu/tag/09I4). 1 tag here is carried by 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 09I5, a lemma
 
@@ -16,7 +16,7 @@ Section 9.23 of the Stacks Project, [Tag 09I4](https://stacks.math.columbia.edu/
 
 Declarations registered for the tag:
 
-- [`Complex.isAlgClosed`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Complex.isAlgClosed#doc) registered with `add_to_stacks` in [StacksCore/Analysis/Complex/Polynomial/Basic.lean, line 13](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/Analysis/Complex/Polynomial/Basic.lean#L13) (StacksCore).
+- [`Complex.isAlgClosed`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=Complex.isAlgClosed#doc) registered with `add_to_stacks` in [StacksCore/Analysis/Complex/Polynomial/Basic.lean, line 13](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksCore/Analysis/Complex/Polynomial/Basic.lean#L13) (StacksCore).
 
 ## Depends on
 
@@ -25,4 +25,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 9.23, Tag 09I4](https://stacks.math.columbia.edu/tag/09I4)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

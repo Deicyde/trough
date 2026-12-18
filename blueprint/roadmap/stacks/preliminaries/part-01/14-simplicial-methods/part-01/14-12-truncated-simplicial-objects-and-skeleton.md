@@ -8,7 +8,7 @@ proof: formalized
 
 # 14.12 Truncated simplicial objects and skeleton functors
 
-Section 14.12 of the Stacks Project, [Tag 017Z](https://stacks.math.columbia.edu/tag/017Z). 1 tag here is carried by 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 14.12 of the Stacks Project, [Tag 017Z](https://stacks.math.columbia.edu/tag/017Z). 1 tag here is carried by 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0180, a definition
 
@@ -16,8 +16,8 @@ Section 14.12 of the Stacks Project, [Tag 017Z](https://stacks.math.columbia.edu
 
 Declarations registered for the tag:
 
-- [`CategoryTheory.SimplicialObject.Truncated`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CategoryTheory.SimplicialObject.Truncated#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch14.lean, line 116](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch14.lean#L116) (StacksFrontier): “Simp\_n(C), functors Δ\_\{≤n}ᵒᵖ ⥤ C (morphisms are natural transformations)”. References: SGA 4 V (7.1.0).
-- [`SimplexCategory.Truncated`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=SimplexCategory.Truncated#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch14.lean, line 118](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch14.lean#L118) (StacksFrontier): “Δ\_\{≤n}”. References: SGA 4 V (7.1.0); SGA 4 Vbis (3.0.1).
+- [`CategoryTheory.SimplicialObject.Truncated`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CategoryTheory.SimplicialObject.Truncated#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch14.lean, line 116](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/MathlibRegistrations/Ch14.lean#L116) (StacksFrontier): “Simp\_n(C), functors Δ\_\{≤n}ᵒᵖ ⥤ C (morphisms are natural transformations)”. References: SGA 4 V (7.1.0).
+- [`SimplexCategory.Truncated`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=SimplexCategory.Truncated#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch14.lean, line 118](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/MathlibRegistrations/Ch14.lean#L118) (StacksFrontier): “Δ\_\{≤n}”. References: SGA 4 V (7.1.0); SGA 4 Vbis (3.0.1).
 
 ## Depends on
 
@@ -26,4 +26,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 14.12, Tag 017Z](https://stacks.math.columbia.edu/tag/017Z)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

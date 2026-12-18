@@ -8,7 +8,7 @@ proof: formalized
 
 # 14.6 Products of simplicial objects
 
-Section 14.6 of the Stacks Project, [Tag 016P](https://stacks.math.columbia.edu/tag/016P). 2 tags here are carried by 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 14.6 of the Stacks Project, [Tag 016P](https://stacks.math.columbia.edu/tag/016P). 2 tags here are carried by 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 016Q, a definition
 
@@ -16,7 +16,7 @@ Section 14.6 of the Stacks Project, [Tag 016P](https://stacks.math.columbia.edu/
 
 Declarations registered for the tag:
 
-- [`CategoryTheory.Limits.combineCones`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CategoryTheory.Limits.combineCones#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch14.lean, line 94](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch14.lean#L94) (StacksFrontier): “(1)–(3), for J = the pair and K = Δᵒᵖ: the termwise product U\_n × V\_n with induced d\_i, s\_i”.
+- [`CategoryTheory.Limits.combineCones`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CategoryTheory.Limits.combineCones#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch14.lean, line 94](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/MathlibRegistrations/Ch14.lean#L94) (StacksFrontier): “(1)–(3), for J = the pair and K = Δᵒᵖ: the termwise product U\_n × V\_n with induced d\_i, s\_i”.
 
 ## Tag 016R, a lemma
 
@@ -24,7 +24,7 @@ Declarations registered for the tag:
 
 Declarations registered for the tag:
 
-- [`CategoryTheory.Limits.combinedIsLimit`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CategoryTheory.Limits.combinedIsLimit#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch14.lean, line 97](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch14.lean#L97) (StacksFrontier): “the termwise product is the product in Simp(C)”.
+- [`CategoryTheory.Limits.combinedIsLimit`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CategoryTheory.Limits.combinedIsLimit#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch14.lean, line 97](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/MathlibRegistrations/Ch14.lean#L97) (StacksFrontier): “the termwise product is the product in Simp(C)”.
 
 ## Depends on
 
@@ -33,4 +33,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 14.6, Tag 016P](https://stacks.math.columbia.edu/tag/016P)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

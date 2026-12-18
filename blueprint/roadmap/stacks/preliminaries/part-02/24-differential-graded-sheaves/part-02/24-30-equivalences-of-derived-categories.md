@@ -8,13 +8,13 @@ proof: formalized
 
 # 24.30 Equivalences of derived categories
 
-Section 24.30 of the Stacks Project, [Tag 0FTY](https://stacks.math.columbia.edu/tag/0FTY). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 24.30 of the Stacks Project, [Tag 0FTY](https://stacks.math.columbia.edu/tag/0FTY). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0FTZ, a lemma
 
 [Tag 0FTZ](https://stacks.math.columbia.edu/tag/0FTZ) in the Stacks Project.
 
-**`SheafOfModules.DifferentialGradedModule.isEquivalence_derivedExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/DifferentialGradedQuasiIsoDerivedEquivalence.lean, line 307](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/DifferentialGradedQuasiIsoDerivedEquivalence.lean#L307).
+**`SheafOfModules.DifferentialGradedModule.isEquivalence_derivedExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/DifferentialGradedQuasiIsoDerivedEquivalence.lean, line 307](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/DifferentialGradedQuasiIsoDerivedEquivalence.lean#L307).
 
 > Let `(C, O)` be a ringed site and let `φ : A ⟶ B` be a homomorphism of sheaves of
 > differential graded `O`-algebras which induces an isomorphism on cohomology sheaves. Then derived
@@ -42,4 +42,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 24.30, Tag 0FTY](https://stacks.math.columbia.edu/tag/0FTY)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

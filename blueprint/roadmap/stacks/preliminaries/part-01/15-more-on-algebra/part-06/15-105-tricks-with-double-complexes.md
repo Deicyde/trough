@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.105 Tricks with double complexes
 
-Section 15.105 of the Stacks Project, [Tag 0EYW](https://stacks.math.columbia.edu/tag/0EYW). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 15.105 of the Stacks Project, [Tag 0EYW](https://stacks.math.columbia.edu/tag/0EYW). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0H0Q, a lemma
 
 [Tag 0H0Q](https://stacks.math.columbia.edu/tag/0H0Q) in the Stacks Project.
 
-**`CplxCplx.total_H0_eq_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/ProductTotalComplex.lean, line 382](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Homology/ProductTotalComplex.lean#L382).
+**`CplxCplx.total_H0_eq_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/ProductTotalComplex.lean, line 382](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Homology/ProductTotalComplex.lean#L382).
 
 > **Stacks Tag 0H0Q (Lemma 15.105.1).**
 > Let `A_0^• → A_1^• → ⋯` be a complex of complexes of abelian groups such that
@@ -57,7 +57,7 @@ theorem total_H0_eq_zero (c : CplxCplx)
 
 [Tag 0EYX](https://stacks.math.columbia.edu/tag/0EYX) in the Stacks Project.
 
-**`CplxCplx.Hom.isTotalQuasiIso_of_isInternalQuasiIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/ProductTotalComplex/Rowwise.lean, line 608](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Homology/ProductTotalComplex/Rowwise.lean#L608).
+**`CplxCplx.Hom.isTotalQuasiIso_of_isInternalQuasiIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/ProductTotalComplex/Rowwise.lean, line 608](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Homology/ProductTotalComplex/Rowwise.lean#L608).
 
 > A morphism between complexes of cochain complexes
 > which is a quasi-isomorphism on every internal complex induces a quasi-isomorphism between
@@ -75,4 +75,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.105, Tag 0EYW](https://stacks.math.columbia.edu/tag/0EYW)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

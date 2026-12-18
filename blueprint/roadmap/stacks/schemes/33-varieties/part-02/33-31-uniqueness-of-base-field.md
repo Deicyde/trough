@@ -8,13 +8,13 @@ proof: formalized
 
 # 33.31 Uniqueness of base field
 
-Section 33.31 of the Stacks Project, [Tag 04MJ](https://stacks.math.columbia.edu/tag/04MJ). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 33.31 of the Stacks Project, [Tag 04MJ](https://stacks.math.columbia.edu/tag/04MJ). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 04MK, a proposition
 
 [Tag 04MK](https://stacks.math.columbia.edu/tag/04MK) in the Stacks Project.
 
-**`AlgebraicGeometry.integralClosure_baseField_toSubring_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/Defs/BaseFieldUniqueness.lean, line 478](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Variety/Defs/BaseFieldUniqueness.lean#L478).
+**`AlgebraicGeometry.integralClosure_baseField_toSubring_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/Defs/BaseFieldUniqueness.lean, line 478](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Variety/Defs/BaseFieldUniqueness.lean#L478).
 
 > **Stacks Project, Tag 04MK (Uniqueness of base field).**  Let `X` be a reduced connected
 > scheme which is locally of finite type over a field `k₁` and also over a field `k₂`.  Then the
@@ -45,4 +45,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 33.31, Tag 04MJ](https://stacks.math.columbia.edu/tag/04MJ)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

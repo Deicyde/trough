@@ -6,15 +6,15 @@ statement: formalized
 proof: formalized
 ---
 
-# 115.27 Tangent spaces of module-valued functors
+# 115.28 Tangent spaces of module-valued functors
 
-Section 115.27 of the Stacks Project. 6 tags here are carried by 23 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 115.28 of the Stacks Project, [Tag 0HC9](https://stacks.math.columbia.edu/tag/0HC9). 6 tags here are carried by 23 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 06Z8, a lemma
 
 [Tag 06Z8](https://stacks.math.columbia.edu/tag/06Z8) in the Stacks Project.
 
-**`AdequateFunctor.tangentKernel`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 213](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L213). The attribute's comment: “parts (1) and (2): the kernel with its restricted module structure”.
+**`AdequateFunctor.tangentKernel`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 213](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L213). The attribute's comment: “parts (1) and (2): the kernel with its restricted module structure”.
 
 > The tangent kernel, with scalars restricted along the zero section `B → B[N]`.
 
@@ -23,7 +23,7 @@ noncomputable def tangentKernel (X : AlgebraModulePair.{v} A) :
     Submodule X.algebra (extensionValue A F X)
 ```
 
-**`AdequateFunctor.tangentFunctor`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 269](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L269). The attribute's comment: “part (3): the canonical tangent functor”.
+**`AdequateFunctor.tangentFunctor`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 269](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L269). The attribute's comment: “part (3): the canonical tangent functor”.
 
 > The canonical tangent functor on pairs of algebras and modules.
 
@@ -31,7 +31,7 @@ noncomputable def tangentKernel (X : AlgebraModulePair.{v} A) :
 noncomputable def tangentFunctor : TangentFunctorData A F
 ```
 
-**`AdequateFunctor.tangentDecompositionData`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 327](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L327). The attribute's comment: “the canonical direct-sum decomposition”.
+**`AdequateFunctor.tangentDecompositionData`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 327](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L327). The attribute's comment: “the canonical direct-sum decomposition”.
 
 > The canonical decomposition, specified by the sum of the zero section and the kernel
 > inclusion as its inverse.
@@ -41,7 +41,7 @@ noncomputable def tangentDecompositionData (X : AlgebraModulePair.{v} A) :
     TangentDecompositionData A F X
 ```
 
-**`AdequateFunctor.tangentMultiplicationData`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 404](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L404). The attribute's comment: “part (4): the canonical multiplication map”.
+**`AdequateFunctor.tangentMultiplicationData`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 404](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L404). The attribute's comment: “part (4): the canonical multiplication map”.
 
 > Multiplication by the square-zero ideal, specified on pure tensors.
 
@@ -55,7 +55,7 @@ noncomputable def tangentMultiplicationData (X : AlgebraModulePair.{v} A) :
             moduleValueMap A F (squareZeroSection A X) y}
 ```
 
-**`AdequateFunctor.tangentDecomposition_fst`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 478](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L478). The attribute's comment: “the augmentation coordinate of the decomposition”.
+**`AdequateFunctor.tangentDecomposition_fst`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 478](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L478). The attribute's comment: “the augmentation coordinate of the decomposition”.
 
 > The first coordinate of the canonical decomposition is the augmentation.
 
@@ -65,7 +65,7 @@ lemma tangentDecomposition_fst (X : AlgebraModulePair.{v} A) (x : extensionValue
       moduleValueMap A F (squareZeroAugmentation A X) x
 ```
 
-**`AdequateFunctor.tangentDecomposition_naturality`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 493](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L493). The attribute's comment: “naturality of the decomposition”.
+**`AdequateFunctor.tangentDecomposition_naturality`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 493](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L493). The attribute's comment: “naturality of the decomposition”.
 
 > The decomposition is natural for morphisms of pairs, including changes of base algebra.
 
@@ -77,7 +77,7 @@ lemma tangentDecomposition_naturality {X Y : AlgebraModulePair.{v} A} (f : X ⟶
         (tangentFunctor A F).map f (tangentDecomposition A F X x).2)
 ```
 
-**`AdequateFunctor.tangentMultiplication_naturality`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 520](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L520). The attribute's comment: “part (4): naturality of multiplication”.
+**`AdequateFunctor.tangentMultiplication_naturality`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 520](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L520). The attribute's comment: “part (4): naturality of multiplication”.
 
 > The multiplication maps form a natural transformation on the category of pairs.
 
@@ -89,7 +89,7 @@ lemma tangentMultiplication_naturality {X Y : AlgebraModulePair.{v} A} (f : X �
         (TensorProduct.map f.linear (moduleValueMap A F f.base) t)
 ```
 
-**`AdequateFunctor.tangentModule_subsingleton`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 546](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L546). The attribute's comment: “part (5): vanishing at the zero module”.
+**`AdequateFunctor.tangentModule_subsingleton`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 546](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L546). The attribute's comment: “part (5): vanishing at the zero module”.
 
 > The tangent module of a zero module is zero.
 
@@ -98,7 +98,7 @@ lemma tangentModule_subsingleton (X : AlgebraModulePair.{v} A) [Subsingleton X.m
     Subsingleton (tangentModule A F X)
 ```
 
-**`AdequateFunctor.tangentFunctor_map_eq_zero`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 581](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L581). The attribute's comment: “part (5): zero module maps induce zero tangent maps”.
+**`AdequateFunctor.tangentFunctor_map_eq_zero`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 581](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L581). The attribute's comment: “part (5): zero module maps induce zero tangent maps”.
 
 > A morphism of pairs whose module map is zero induces the zero tangent map.
 
@@ -111,7 +111,7 @@ lemma tangentFunctor_map_eq_zero {X Y : AlgebraModulePair.{v} A} (f : X ⟶ Y)
 
 [Tag 06ZA](https://stacks.math.columbia.edu/tag/06ZA) in the Stacks Project.
 
-**`AdequateFunctor.map_comp_eq_zero_and_epi_tangentFunctorAt_map_of_injective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/InjectiveTangentSurjective.lean, line 236](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/InjectiveTangentSurjective.lean#L236). The attribute's comment: “Stacks erratum, corrected statement: the tangent sequence `TI(B,N₁) → TI(B,N) → TI(B,N₂) → 0` of an injective module-valued functor is a complex and is exact at `TI(B,N₂)`. Exactness at `TI(B,N)`, also asserted by the source, is false: its negation is `AdequateFunctor.not_forall_exact_map_tangentFunctorAt_of_injective`. The module universe of `I` is the universe of the algebras.”.
+**`AdequateFunctor.map_comp_eq_zero_and_epi_tangentFunctorAt_map_of_injective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/InjectiveTangentSurjective.lean, line 236](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/InjectiveTangentSurjective.lean#L236). The attribute's comment: “Stacks erratum, corrected statement: the tangent sequence `TI(B,N₁) → TI(B,N) → TI(B,N₂) → 0` of an injective module-valued functor is a complex and is exact at `TI(B,N₂)`. Exactness at `TI(B,N)`, also asserted by the source, is false: its negation is `AdequateFunctor.not_forall_exact_map_tangentFunctorAt_of_injective`. The module universe of `I` is the universe of the algebras.”.
 
 > **Tag 06ZA, corrected.  Stacks erratum.**  Let `I` be an injective object of the category
 > of module-valued functors on `Alg_A`.  For every `A`-algebra `B` and every short exact
@@ -140,7 +140,7 @@ theorem map_comp_eq_zero_and_epi_tangentFunctorAt_map_of_injective
       Epi ((tangentFunctorAt A I B).map S.g)
 ```
 
-**`AdequateFunctor.not_forall_exact_map_tangentFunctorAt_of_injective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Algebra/InjectiveTangentNotRightExact.lean, line 441](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Algebra/InjectiveTangentNotRightExact.lean#L441). The attribute's comment: “Stacks erratum: the negation of the exactness at `TI(B,N)` asserted by the source, witnessed by the injective functor coinduced from `ℚ[ε]` and the sequence `0 → ℚ → ℚ² → ℚ → 0`. The corrected statement is `AdequateFunctor.map_comp_eq_zero_and_epi_tangentFunctorAt_map_of_injective`.”.
+**`AdequateFunctor.not_forall_exact_map_tangentFunctorAt_of_injective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Algebra/InjectiveTangentNotRightExact.lean, line 441](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/Algebra/InjectiveTangentNotRightExact.lean#L441). The attribute's comment: “Stacks erratum: the negation of the exactness at `TI(B,N)` asserted by the source, witnessed by the injective functor coinduced from `ℚ[ε]` and the sequence `0 → ℚ → ℚ² → ℚ → 0`. The corrected statement is `AdequateFunctor.map_comp_eq_zero_and_epi_tangentFunctorAt_map_of_injective`.”.
 
 > **Exactness at `TI(B, N)` in Tag 06ZA is false.  Stacks erratum.**
 > The source asserts that for every ring `A`, every injective object `I` of the category of
@@ -168,7 +168,7 @@ theorem not_forall_exact_map_tangentFunctorAt_of_injective :
 
 [Tag 06ZB](https://stacks.math.columbia.edu/tag/06ZB) in the Stacks Project.
 
-**`AdequateFunctor.tangentTensorEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/FinitelyPresentedTangent.lean, line 761](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/FinitelyPresentedTangent.lean#L761). The attribute's comment: “tensor\_finitely\_presented”.
+**`AdequateFunctor.tangentTensorEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/FinitelyPresentedTangent.lean, line 761](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/FinitelyPresentedTangent.lean#L761). The attribute's comment: “tensor\_finitely\_presented”.
 
 > The canonical tensor-product description of the tangent module of a
 > finitely presented module, using the second action on both tangent modules.
@@ -194,7 +194,7 @@ noncomputable def tangentTensorEquiv
                linear := (LinearMap.id : B →ₗ[B] B).smulRight n } : X ⟶ Y) x }
 ```
 
-**`AdequateFunctor.tangentModule_prod_bijective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean, line 62](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean#L62). The attribute's comment: “direct\_sum”.
+**`AdequateFunctor.tangentModule_prod_bijective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean, line 62](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean#L62). The attribute's comment: “direct\_sum”.
 
 > A right exact tangent functor carries a binary direct sum of modules to
 > the direct sum of their tangent modules, via the two projections.
@@ -220,7 +220,7 @@ theorem tangentModule_prod_bijective
               ({ algebra := B, module := N₂ } : AlgebraModulePair.{v} T.A)) x))
 ```
 
-**`AdequateFunctor.secondModuleStructure`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean, line 299](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean#L299). The attribute's comment: “second\_module\_structure”.
+**`AdequateFunctor.secondModuleStructure`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean, line 299](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean#L299). The attribute's comment: “second\_module\_structure”.
 
 > The second module structure on a tangent module, characterized by the
 > action induced by multiplication on the module variable.
@@ -233,7 +233,7 @@ noncomputable def secondModuleStructure (X : AlgebraModulePair.{v} S.A) :
           secondScalarAction S.A S.F X x b }
 ```
 
-**`AdequateFunctor.secondScalarAction_naturality`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean, line 403](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean#L403). The attribute's comment: “second\_module\_structure”.
+**`AdequateFunctor.secondScalarAction_naturality`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean, line 403](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean#L403). The attribute's comment: “second\_module\_structure”.
 
 > Tangent maps commute with the second scalar action, semilinearly over
 > their maps of base algebras.
@@ -245,7 +245,7 @@ theorem secondScalarAction_naturality {X Y : AlgebraModulePair.{v} S.A}
       secondScalarAction S.A S.F Y ((tangentFunctor S.A S.F).map f x) (f.base b)
 ```
 
-**`AdequateFunctor.tangentMultiplication_smul_second`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean, line 455](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean#L455). The attribute's comment: “multiplication\_map\_linear”.
+**`AdequateFunctor.tangentMultiplication_smul_second`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean, line 455](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean#L455). The attribute's comment: “multiplication\_map\_linear”.
 
 > The canonical tangent multiplication map is linear for the second
 > `B`-module structure on the tangent module.
@@ -259,7 +259,7 @@ theorem tangentMultiplication_smul_second (S : RightExactTangentFunctor.{u, v, w
       tangentMultiplication S.A S.F X (b • t)
 ```
 
-**`AdequateFunctor.secondScalarAction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 616](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L616). The attribute's comment: “second\_scalar\_action”.
+**`AdequateFunctor.secondScalarAction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 616](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L616). The attribute's comment: “second\_scalar\_action”.
 
 > The second scalar operation on a tangent module, induced by multiplication
 > on the module variable.
@@ -273,7 +273,7 @@ noncomputable def secondScalarAction (X : AlgebraModulePair.{v} A)
 
 [Tag 06ZC](https://stacks.math.columbia.edu/tag/06ZC) in the Stacks Project.
 
-**`AdequateFunctor.tangentMultiplication_smul_second`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean, line 455](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean#L455).
+**`AdequateFunctor.tangentMultiplication_smul_second`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean, line 455](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/SecondModuleStructure.lean#L455).
 
 > The canonical tangent multiplication map is linear for the second
 > `B`-module structure on the tangent module.
@@ -291,7 +291,7 @@ theorem tangentMultiplication_smul_second (S : RightExactTangentFunctor.{u, v, w
 
 [Tag 06ZD](https://stacks.math.columbia.edu/tag/06ZD) in the Stacks Project.
 
-**`AdequateFunctor.tangentTensorEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/FinitelyPresentedTangent.lean, line 761](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/FinitelyPresentedTangent.lean#L761).
+**`AdequateFunctor.tangentTensorEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/FinitelyPresentedTangent.lean, line 761](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/FinitelyPresentedTangent.lean#L761).
 
 > The canonical tensor-product description of the tangent module of a
 > finitely presented module, using the second action on both tangent modules.
@@ -321,7 +321,7 @@ noncomputable def tangentTensorEquiv
 
 [Tag 06ZF](https://stacks.math.columbia.edu/tag/06ZF) in the Stacks Project.
 
-**`AdequateFunctor.rightExactTangentFunctor_of_shortExact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean, line 260](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean#L260). The attribute's comment: “extension\_permanence”.
+**`AdequateFunctor.rightExactTangentFunctor_of_shortExact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean, line 260](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean#L260). The attribute's comment: “extension\_permanence”.
 
 > Property `(*)` is stable under extensions of module-valued functors.
 
@@ -334,7 +334,7 @@ theorem rightExactTangentFunctor_of_shortExact
     HasRightExactTangentFunctor A S.X₂
 ```
 
-**`AdequateFunctor.hasRightExactTangentFunctor_of_shortExact`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean, line 372](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean#L372). The attribute's comment: “quotient\_permanence”.
+**`AdequateFunctor.hasRightExactTangentFunctor_of_shortExact`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean, line 372](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean#L372). The attribute's comment: “quotient\_permanence”.
 
 > Property `(*)` passes to the quotient in a short exact sequence of
 > module-valued functors.
@@ -349,7 +349,7 @@ public lemma hasRightExactTangentFunctor_of_shortExact
     AdequateFunctor.HasRightExactTangentFunctor A S.X₃
 ```
 
-**`AdequateFunctor.hasRightExactTangentFunctor_pullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean, line 508](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean#L508). The attribute's comment: “pullback\_permanence”.
+**`AdequateFunctor.hasRightExactTangentFunctor_pullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean, line 508](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/RightExactPermanence.lean#L508). The attribute's comment: “pullback\_permanence”.
 
 > Property `(*)` passes to a pullback of a short exact sequence of
 > module-valued functors.
@@ -366,7 +366,7 @@ public theorem hasRightExactTangentFunctor_pullback
     HasRightExactTangentFunctor A (pullback S.g f)
 ```
 
-**`AdequateFunctor.HasRightExactTangentFunctor`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 680](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L680). The attribute's comment: “property”.
+**`AdequateFunctor.HasRightExactTangentFunctor`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean, line 680](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Module/Adequate/Tangent/TangentFunctor.lean#L680). The attribute's comment: “property”.
 
 > Property `(*)`: over every `A`-algebra, the tangent functor sends a short exact
 > sequence of modules to an exact sequence ending in an epimorphism.
@@ -381,5 +381,5 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 
 ## Sources
 
-- [Chapter 115, Tag 073T](https://stacks.math.columbia.edu/tag/073T)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [Section 115.28, Tag 0HC9](https://stacks.math.columbia.edu/tag/0HC9)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

@@ -8,7 +8,7 @@ proof: formalized
 
 # 29.12 Families of ample invertible modules
 
-Section 29.12 of the Stacks Project, [Tag 0FXQ](https://stacks.math.columbia.edu/tag/0FXQ). 2 tags here are carried by 1 declaration of the repository (in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 29.12 of the Stacks Project, [Tag 0FXQ](https://stacks.math.columbia.edu/tag/0FXQ). 2 tags here are carried by 1 declaration of the repository (in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0FXR, a definition
 
@@ -16,13 +16,13 @@ Section 29.12 of the Stacks Project, [Tag 0FXQ](https://stacks.math.columbia.edu
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Scheme.IsAmpleFamily`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Perfect/ResolutionPropertyAmpleFamily.lean#L112), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Perfect/ResolutionPropertyAmpleFamily.lean, line 163](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Perfect/ResolutionPropertyAmpleFamily.lean#L163) (StacksFrontier). References: SGA 6 II (2.2.4).
+- [`AlgebraicGeometry.Scheme.IsAmpleFamily`](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Perfect/ResolutionPropertyAmpleFamily.lean#L112), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Perfect/ResolutionPropertyAmpleFamily.lean, line 163](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Perfect/ResolutionPropertyAmpleFamily.lean#L163) (StacksFrontier). References: SGA 6 II (2.2.4).
 
 ## Tag 0FXS, a lemma
 
 [Tag 0FXS](https://stacks.math.columbia.edu/tag/0FXS) in the Stacks Project.
 
-**`AlgebraicGeometry.Scheme.Modules.isAffineHom_diagonal_of_affine_nonvanishingOpen_cover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/AffineNonvanishing/AffineDiagonal.lean, line 67](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/AffineNonvanishing/AffineDiagonal.lean#L67).
+**`AlgebraicGeometry.Scheme.Modules.isAffineHom_diagonal_of_affine_nonvanishingOpen_cover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/AffineNonvanishing/AffineDiagonal.lean, line 67](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/AffineNonvanishing/AffineDiagonal.lean#L67).
 
 > **Stacks Project, Tag 0FXS.** A cover by affine nonvanishing loci of sections of invertible
 > modules implies that the diagonal is affine.
@@ -44,4 +44,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 29.12, Tag 0FXQ](https://stacks.math.columbia.edu/tag/0FXQ)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

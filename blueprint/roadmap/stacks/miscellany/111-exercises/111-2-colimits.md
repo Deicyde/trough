@@ -8,7 +8,7 @@ proof: formalized
 
 # 111.2 Colimits
 
-Section 111.2 of the Stacks Project, [Tag 0277](https://stacks.math.columbia.edu/tag/0277). 1 tag here is carried by 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 111.2 of the Stacks Project, [Tag 0277](https://stacks.math.columbia.edu/tag/0277). 1 tag here is carried by 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 078I, a definition
 
@@ -16,8 +16,8 @@ Section 111.2 of the Stacks Project, [Tag 0277](https://stacks.math.columbia.edu
 
 Declarations registered for the tag:
 
-- [`IsDirected`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=IsDirected#doc) registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Etale/Morphisms/DirectedSystems.lean, line 38](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Etale/Morphisms/DirectedSystems.lean#L38) (StacksFrontier): “directed sets”.
-- [`DirectedSystem`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=DirectedSystem#doc) registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Etale/Morphisms/DirectedSystems.lean, line 39](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Etale/Morphisms/DirectedSystems.lean#L39) (StacksFrontier): “systems of rings; the exercise text omits the identity law φ\_ii = id, which `DirectedSystem.map_self` includes, as does the definition of systems of modules in Tag 00D4”.
+- [`IsDirected`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=IsDirected#doc) registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Etale/Morphisms/DirectedSystems.lean, line 38](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Etale/Morphisms/DirectedSystems.lean#L38) (StacksFrontier): “directed sets”.
+- [`DirectedSystem`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=DirectedSystem#doc) registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Etale/Morphisms/DirectedSystems.lean, line 39](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Etale/Morphisms/DirectedSystems.lean#L39) (StacksFrontier): “systems of rings; the exercise text omits the identity law φ\_ii = id, which `DirectedSystem.map_self` includes, as does the definition of systems of modules in Tag 00D4”.
 
 ## Depends on
 
@@ -26,4 +26,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 111.2, Tag 0277](https://stacks.math.columbia.edu/tag/0277)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

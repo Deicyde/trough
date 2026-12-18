@@ -8,13 +8,13 @@ proof: formalized
 
 # 47.10 Local cohomology for Noetherian rings
 
-Section 47.10 of the Stacks Project, [Tag 0BJD](https://stacks.math.columbia.edu/tag/0BJD). 5 tags here are carried by 23 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 47.10 of the Stacks Project, [Tag 0BJD](https://stacks.math.columbia.edu/tag/0BJD). 5 tags here are carried by 23 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0A6U, an equation
 
 [Tag 0A6U](https://stacks.math.columbia.edu/tag/0A6U) in the Stacks Project.
 
-**`Dualizing.compareTorsionFunctors`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/LocalCohomologyDualizing/Basic.lean, line 159](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/LocalCohomologyDualizing/Basic.lean#L159).
+**`Dualizing.compareTorsionFunctors`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/LocalCohomologyDualizing/Basic.lean, line 159](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/LocalCohomologyDualizing/Basic.lean#L159).
 
 > **Stacks 0A6U.** The canonical natural transformation from derived power torsion followed
 > by the comparison functor to local cohomology with support in `V(I)`.
@@ -31,7 +31,7 @@ noncomputable def compareTorsionFunctors
 
 [Tag 0955](https://stacks.math.columbia.edu/tag/0955) in the Stacks Project.
 
-**`Dualizing.TorsionCounit.isIso_derivedPowerTorsionCounit_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean, line 430](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean#L430). The attribute's comment: “part (1)”.
+**`Dualizing.TorsionCounit.isIso_derivedPowerTorsionCounit_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean, line 430](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean#L430). The attribute's comment: “part (1)”.
 
 > **Stacks 0955, part (1).** Let `A` be a Noetherian ring and `I ⊆ A` a finitely generated
 > ideal. The counit `RΓ_I(K) ⟶ K` of [Stacks, Tag 0A6L] is an isomorphism at every object `K` of
@@ -46,7 +46,7 @@ theorem isIso_derivedPowerTorsionCounit_app
     IsIso ((derivedPowerTorsionCounit.{u, v} A I hI).app K.obj)
 ```
 
-**`Dualizing.TorsionCounit.isEquivalence_powerTorsionComparison`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean, line 458](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean#L458). The attribute's comment: “part (2)”.
+**`Dualizing.TorsionCounit.isEquivalence_powerTorsionComparison`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean, line 458](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean#L458). The attribute's comment: “part (2)”.
 
 > **Stacks 0955, part (2).** For a Noetherian ring the comparison functor
 > `D(I^∞-torsion) ⥤ D_{I^∞-torsion}(A)` of [Stacks, Tag 0A6N] is an equivalence.
@@ -56,7 +56,7 @@ theorem isEquivalence_powerTorsionComparison :
     (powerTorsionComparison.{u, max u v} A I hI).IsEquivalence
 ```
 
-**`Dualizing.TorsionCounit.isIso_compareTorsionFunctors_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean, line 549](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean#L549). The attribute's comment: “part (3)”.
+**`Dualizing.TorsionCounit.isIso_compareTorsionFunctors_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean, line 549](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/LocalCohomology/ModelComparison/Noetherian.lean#L549). The attribute's comment: “part (3)”.
 
 > **Stacks 0955, part (3).** Let `A` be a Noetherian ring and `I ⊆ A` a finitely generated
 > ideal. The comparison `RΓ_I ⟶ RΓ_Z` of [Stacks, Tag 0A6U] is an isomorphism at every object of
@@ -77,7 +77,7 @@ theorem isIso_compareTorsionFunctors_app
 
 [Tag 0AW0](https://stacks.math.columbia.edu/tag/0AW0) in the Stacks Project.
 
-**`Stacks.Duality.supportLocalCohomology_torsion_higher`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/DivideByTorsion.lean, line 155](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Duality/DivideByTorsion.lean#L155). The attribute's comment: “part (2), higher cohomology of the torsion submodule”.
+**`Stacks.Duality.supportLocalCohomology_torsion_higher`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/DivideByTorsion.lean, line 155](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Duality/DivideByTorsion.lean#L155). The attribute's comment: “part (2), higher cohomology of the torsion submodule”.
 
 > **Stacks 0AW0, part (2).** Higher local cohomology with support in `V(I)` of torsion
 > vanishes: `H^p_Z(M[I^∞]) = 0` for `p > 0`.
@@ -91,7 +91,7 @@ theorem supportLocalCohomology_torsion_higher
       (ModuleCat.of A (Ideal.primaryComponent M I)))
 ```
 
-**`Stacks.Duality.supportLocalCohomology_quotient_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/DivideByTorsion.lean, line 325](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Duality/DivideByTorsion.lean#L325). The attribute's comment: “part (2), degree zero”.
+**`Stacks.Duality.supportLocalCohomology_quotient_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/DivideByTorsion.lean, line 325](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Duality/DivideByTorsion.lean#L325). The attribute's comment: “part (2), degree zero”.
 
 > **Stacks 0AW0, part (2).** Quotienting by `I`-power torsion kills zeroth local cohomology
 > with support in `V(I)`: `H^0_Z(M/M[I^∞]) = 0`.
@@ -104,7 +104,7 @@ theorem supportLocalCohomology_quotient_zero
       (ModuleCat.of A (M ⧸ Ideal.primaryComponent M I)))
 ```
 
-**`Stacks.Duality.idealLocalCohomology_zero_iso_torsion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 299](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L299). The attribute's comment: “H^0\_I is the torsion submodule”.
+**`Stacks.Duality.idealLocalCohomology_zero_iso_torsion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 299](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L299). The attribute's comment: “H^0\_I is the torsion submodule”.
 
 > **Stacks 0AW0.** The zeroth local cohomology `H^0_I(M)` of `M` for the `I`-power torsion
 > theory is the `I`-power-torsion submodule `M[I^∞]` of `M`, by an isomorphism compatible with
@@ -120,7 +120,7 @@ theorem idealLocalCohomology_zero_iso_torsion
         idealLocalCohomologyToModule.{u, v} A I hI M
 ```
 
-**`Stacks.Duality.idealLocalCohomology_quotient_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 326](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L326). The attribute's comment: “part (1), degree zero”.
+**`Stacks.Duality.idealLocalCohomology_quotient_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 326](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L326). The attribute's comment: “part (1), degree zero”.
 
 > **Stacks 0AW0, part (1).** Quotienting by the `I`-power-torsion submodule kills the zeroth
 > local cohomology for the `I`-power torsion theory: `H^0_I(M/M[I^∞]) = 0`.
@@ -133,7 +133,7 @@ theorem idealLocalCohomology_quotient_zero
       (ModuleCat.of A (M ⧸ Ideal.primaryComponent M I)))
 ```
 
-**`Stacks.Duality.idealLocalCohomology_torsion_higher`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 346](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L346). The attribute's comment: “part (1), higher cohomology of the torsion submodule”.
+**`Stacks.Duality.idealLocalCohomology_torsion_higher`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 346](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L346). The attribute's comment: “part (1), higher cohomology of the torsion submodule”.
 
 > **Stacks 0AW0, part (1).** Over a Noetherian ring the higher local cohomology of the
 > `I`-power-torsion submodule vanishes for the `I`-power torsion theory:
@@ -153,7 +153,7 @@ theorem idealLocalCohomology_torsion_higher
       (ModuleCat.of A (Ideal.primaryComponent M I)))
 ```
 
-**`Stacks.Duality.idealLocalCohomology_quotient_map_higher`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 376](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L376). The attribute's comment: “part (1), higher cohomology of the quotient”.
+**`Stacks.Duality.idealLocalCohomology_quotient_map_higher`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 376](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L376). The attribute's comment: “part (1), higher cohomology of the quotient”.
 
 > **Stacks 0AW0, part (1).** Over a Noetherian ring the quotient map `M ⟶ M/M[I^∞]` induces
 > an isomorphism `H^p_I(M) ≅ H^p_I(M/M[I^∞])` in every positive degree.
@@ -173,7 +173,7 @@ theorem idealLocalCohomology_quotient_map_higher
       (ModuleCat.ofHom (Ideal.primaryComponent M I).mkQ))
 ```
 
-**`Stacks.Duality.supportLocalCohomology_quotient_map_higher`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 423](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L423). The attribute's comment: “part (2), higher cohomology of the quotient”.
+**`Stacks.Duality.supportLocalCohomology_quotient_map_higher`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 423](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L423). The attribute's comment: “part (2), higher cohomology of the quotient”.
 
 > **Stacks 0AW0, part (2).** The quotient map `M ⟶ M/M[I^∞]` induces an isomorphism
 > `H^p_Z(M) ≅ H^p_Z(M/M[I^∞])` in every positive degree.
@@ -186,7 +186,7 @@ theorem supportLocalCohomology_quotient_map_higher
       (ModuleCat.ofHom (Ideal.primaryComponent M I).mkQ))
 ```
 
-**`Stacks.Duality.idealLocalCohomology_zero_iso_supportLocalCohomology_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 442](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L442). The attribute's comment: “H^0\_I = H^0\_Z”.
+**`Stacks.Duality.idealLocalCohomology_zero_iso_supportLocalCohomology_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 442](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L442). The attribute's comment: “H^0\_I = H^0\_Z”.
 
 > **Stacks 0AW0.** For a finitely generated ideal `I` and `Z = V(I)` the two zeroth local
 > cohomology modules agree, `H^0_I(M) = H^0_Z(M)`, compatibly with their canonical maps down
@@ -202,7 +202,7 @@ theorem idealLocalCohomology_zero_iso_supportLocalCohomology_zero
         idealLocalCohomologyToModule.{u, v} A I hI M
 ```
 
-**`Stacks.Duality.localCohomology_divide_by_torsion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 477](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L477). The attribute's comment: “the preamble and both parts conjoined, over a Noetherian ring”.
+**`Stacks.Duality.localCohomology_divide_by_torsion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean, line 477](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/TorsionQuotient.lean#L477). The attribute's comment: “the preamble and both parts conjoined, over a Noetherian ring”.
 
 > **Stacks 0AW0, the preamble and both parts.** Let `A` be a ring, let `I ⊆ A` be a finitely
 > generated ideal, let `M` be an `A`-module and let `Z = V(I)`. Then `H^0_I(M) = H^0_Z(M)`; the
@@ -250,7 +250,7 @@ theorem localCohomology_divide_by_torsion
           (ModuleCat.of A (Ideal.primaryComponent M I))))
 ```
 
-**`Stacks.Duality.exists_not_isZero_idealLocalCohomology_primaryComponent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean, line 330](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean#L330). The attribute's comment: “counterexample to part (1), higher cohomology of the torsion submodule, over a non-Noetherian ring”.
+**`Stacks.Duality.exists_not_isZero_idealLocalCohomology_primaryComponent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean, line 330](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean#L330). The attribute's comment: “counterexample to part (1), higher cohomology of the torsion submodule, over a non-Noetherian ring”.
 
 > **Stacks 0AW0, part (1), the printed clause `H^p_I(N) = 0` is false.** There are a ring `A`,
 > a finitely generated (indeed principal) ideal `I`, a module `M` and a degree `p > 0` with
@@ -264,7 +264,7 @@ theorem exists_not_isZero_idealLocalCohomology_primaryComponent :
         (ModuleCat.of A (Ideal.primaryComponent M I)))
 ```
 
-**`Stacks.Duality.exists_not_isIso_idealLocalCohomology_map_mkQ`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean, line 350](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean#L350). The attribute's comment: “counterexample to part (1), higher cohomology of the quotient, over a non-Noetherian ring”.
+**`Stacks.Duality.exists_not_isIso_idealLocalCohomology_map_mkQ`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean, line 350](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean#L350). The attribute's comment: “counterexample to part (1), higher cohomology of the quotient, over a non-Noetherian ring”.
 
 > **Stacks 0AW0, part (1), the printed clause `H^p_I(M) = H^p_I(M/M[I^∞])` is false.** There
 > are a ring `A`, a finitely generated (indeed principal) ideal `I`, a module `M` and a degree
@@ -279,7 +279,7 @@ theorem exists_not_isIso_idealLocalCohomology_map_mkQ :
         (ModuleCat.ofHom (Ideal.primaryComponent M I).mkQ))
 ```
 
-**`Stacks.Duality.localCohomology_divide_by_torsion_corrected_and_counterexample`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean, line 394](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean#L394). The attribute's comment: “the statement with part (1) in positive degrees over a Noetherian ring, and counterexamples to part (1) in positive degrees over a non-Noetherian ring”.
+**`Stacks.Duality.localCohomology_divide_by_torsion_corrected_and_counterexample`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean, line 394](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/TorsionQuotientCounterexample.lean#L394). The attribute's comment: “the statement with part (1) in positive degrees over a Noetherian ring, and counterexamples to part (1) in positive degrees over a non-Noetherian ring”.
 
 > **Stacks 0AW0, corrected, with the counterexample to the printed form.** Let `A` be a ring,
 > `I ⊆ A` a finitely generated ideal, `M` an `A`-module and `Z = V(I)`. Then
@@ -333,7 +333,7 @@ theorem localCohomology_divide_by_torsion_corrected_and_counterexample :
 
 [Tag 0956](https://stacks.math.columbia.edu/tag/0956) in the Stacks Project.
 
-**`Stacks.LocalCohomology.extendedCechComparison`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/LocalCohomology/ModelComparison/ExtendedCech.lean, line 157](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/LocalCohomology/ModelComparison/ExtendedCech.lean#L157).
+**`Stacks.LocalCohomology.extendedCechComparison`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/LocalCohomology/ModelComparison/ExtendedCech.lean, line 157](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/LocalCohomology/ModelComparison/ExtendedCech.lean#L157).
 
 > **Stacks 0956.** Let `A` be a Noetherian ring, let `I = (f₁, …, f_r)` be an ideal of `A` and
 > let `Z = V(I)`. For every `A`-module `M` there are canonical isomorphisms
@@ -363,7 +363,7 @@ def extendedCechComparison (A : Type u) [CommRing A] [IsNoetherianRing A] (I : I
 
 [Tag 0957](https://stacks.math.columbia.edu/tag/0957) in the Stacks Project.
 
-**`Dualizing.localCohomologyOfRingBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRings.lean, line 86](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRings.lean#L86). The attribute's comment: “base change on regular modules”.
+**`Dualizing.localCohomologyOfRingBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRings.lean, line 86](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRings.lean#L86). The attribute's comment: “base change on regular modules”.
 
 > **Stacks 0957.** Local cohomology of the regular module commutes with derived extension of
 > scalars along a homomorphism of commutative rings, for a finitely generated ideal.
@@ -375,7 +375,7 @@ def localCohomologyOfRingBaseChangeIso (A B : Type uA) [CommRing A] [CommRing B]
       localCohomologyOfRing B (I.map f) (hI.map f)
 ```
 
-**`Dualizing.localCohomologyOfRingLiftedBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRings.lean, line 129](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRings.lean#L129). The attribute's comment: “base change across universes”.
+**`Dualizing.localCohomologyOfRingLiftedBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRings.lean, line 129](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRings.lean#L129). The attribute's comment: “base change across universes”.
 
 > **Stacks 0957.** The change-of-rings isomorphism for local cohomology of the regular module,
 > for two rings in independent universes, after transporting both regular modules into a common
@@ -389,7 +389,7 @@ def localCohomologyOfRingLiftedBaseChangeIso (A : Type uA) (B : Type uB) [CommRi
       localCohomologyOfRingLifted.{uB, max uA uB} B (I.map f) (hI.map f)
 ```
 
-**`Dualizing.derivedPowerTorsionOfRingBaseChangeIsoLocalCohomology`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean, line 142](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean#L142). The attribute's comment: “first equality: RΓ\_I(A) ⊗ᴸ B = RΓ\_Z(A) ⊗ᴸ B”.
+**`Dualizing.derivedPowerTorsionOfRingBaseChangeIsoLocalCohomology`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean, line 142](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean#L142). The attribute's comment: “first equality: RΓ\_I(A) ⊗ᴸ B = RΓ\_Z(A) ⊗ᴸ B”.
 
 > **Stacks 0957, the first equality.** `RΓ_I(A) ⊗ᴸ_A B ≅ RΓ_Z(A) ⊗ᴸ_A B`: derived extension of
 > scalars applied to the identification of the two torsion models over the Noetherian ring `A`.
@@ -403,7 +403,7 @@ def derivedPowerTorsionOfRingBaseChangeIsoLocalCohomology (A B : Type uA) [CommR
         (localCohomologyOfRing A I hI)
 ```
 
-**`Dualizing.localCohomologyOfRingIsoDerivedPowerTorsionOfRing`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean, line 155](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean#L155). The attribute's comment: “last equality: RΓ\_Y(B) = RΓ\_\{IB}(B)”.
+**`Dualizing.localCohomologyOfRingIsoDerivedPowerTorsionOfRing`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean, line 155](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean#L155). The attribute's comment: “last equality: RΓ\_Y(B) = RΓ\_\{IB}(B)”.
 
 > **Stacks 0957, the last equality.** `RΓ_Y(B) ≅ RΓ_{IB}(B)` for `Y = V(IB)`: the
 > identification of the two torsion models over the Noetherian ring `B`, read backwards at the
@@ -416,7 +416,7 @@ def localCohomologyOfRingIsoDerivedPowerTorsionOfRing (A B : Type uA) [CommRing 
       derivedPowerTorsionOfRing B (I.map f) (hI.map f)
 ```
 
-**`Dualizing.derivedPowerTorsionOfRingBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean, line 169](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean#L169). The attribute's comment: “the four-term chain, composed, for two rings in one universe”.
+**`Dualizing.derivedPowerTorsionOfRingBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean, line 169](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean#L169). The attribute's comment: “the four-term chain, composed, for two rings in one universe”.
 
 > **Stacks 0957, the whole chain.** For a homomorphism `f : A → B` of Noetherian rings and a
 > finitely generated ideal `I ⊆ A`, there is an isomorphism
@@ -432,7 +432,7 @@ def derivedPowerTorsionOfRingBaseChangeIso (A B : Type uA) [CommRing A] [CommRin
       derivedPowerTorsionOfRing B (I.map f) (hI.map f)
 ```
 
-**`Dualizing.derivedPowerTorsionOfRingLiftedBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean, line 181](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean#L181). The attribute's comment: “the four-term chain, composed, across universes”.
+**`Dualizing.derivedPowerTorsionOfRingLiftedBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean, line 181](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/Dualizing/LocalCohomologyNoetherian/ChangeOfRingsTorsion.lean#L181). The attribute's comment: “the four-term chain, composed, across universes”.
 
 > **Stacks 0957, the whole chain, for two rings in independent universes**, after transporting
 > both regular modules into a common module universe.
@@ -453,4 +453,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 47.10, Tag 0BJD](https://stacks.math.columbia.edu/tag/0BJD)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

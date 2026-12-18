@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.82 The spectrum of the integers is not quasi-compact
 
-Section 110.82 of the Stacks Project, [Tag 0EUE](https://stacks.math.columbia.edu/tag/0EUE). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 110.82 of the Stacks Project, [Tag 0EUE](https://stacks.math.columbia.edu/tag/0EUE). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0EUF, a lemma
 
 [Tag 0EUF](https://stacks.math.columbia.edu/tag/0EUF) in the Stacks Project.
 
-**`Stacks.Examples.exists_infinite_flat_family_moduleDescentEqualizer`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Algebra/NonFpqcDescent.lean, line 558](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Algebra/NonFpqcDescent.lean#L558).
+**`Stacks.Examples.exists_infinite_flat_family_moduleDescentEqualizer`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Algebra/NonFpqcDescent.lean, line 558](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/Algebra/NonFpqcDescent.lean#L558).
 
 > An infinite family of flat algebra maps satisfies module descent, but no finite subfamily
 > satisfies it.
@@ -32,7 +32,7 @@ public theorem exists_infinite_flat_family_moduleDescentEqualizer :
 
 [Tag 0EUG](https://stacks.math.columbia.edu/tag/0EUG) in the Stacks Project.
 
-**`Stacks.AlgebraicGeometry.SpecIntQuasiCompactCounterexample.specInt_not_isQuasiCompactObject_canonicalTopology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/SpecIntQuasiCompactCounterexample.lean, line 982](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/SpecIntQuasiCompactCounterexample.lean#L982).
+**`Stacks.AlgebraicGeometry.SpecIntQuasiCompactCounterexample.specInt_not_isQuasiCompactObject_canonicalTopology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/SpecIntQuasiCompactCounterexample.lean, line 982](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/SpecIntQuasiCompactCounterexample.lean#L982).
 
 > The spectrum of the integers is not quasi-compact in the canonical topology
 > on the category of schemes.
@@ -50,4 +50,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.82, Tag 0EUE](https://stacks.math.columbia.edu/tag/0EUE)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

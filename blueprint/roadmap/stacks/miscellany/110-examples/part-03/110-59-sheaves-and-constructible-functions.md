@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.59 Sheaves and constructible functions
 
-Section 110.59 of the Stacks Project, [Tag 05LG](https://stacks.math.columbia.edu/tag/05LG). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 110.59 of the Stacks Project, [Tag 05LG](https://stacks.math.columbia.edu/tag/05LG). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 05LH, a lemma
 
 [Tag 05LH](https://stacks.math.columbia.edu/tag/05LH) in the Stacks Project.
 
-**`Stacks.Examples.ConstructibleFunctionSheaf.exists_nonzero_limitPreserving_sheaf_vanishing_on_fields`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Schemes/ConstructibleFunctionSheaf.lean, line 1423](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Schemes/ConstructibleFunctionSheaf.lean#L1423).
+**`Stacks.Examples.ConstructibleFunctionSheaf.exists_nonzero_limitPreserving_sheaf_vanishing_on_fields`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Schemes/ConstructibleFunctionSheaf.lean, line 1423](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/Schemes/ConstructibleFunctionSheaf.lean#L1423).
 
 > A nonzero limit-preserving étale sheaf of abelian groups which vanishes on fields
 > and whose restriction maps along thickenings are isomorphisms.
@@ -41,4 +41,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.59, Tag 05LG](https://stacks.math.columbia.edu/tag/05LG)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

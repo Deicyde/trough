@@ -8,13 +8,13 @@ proof: formalized
 
 # 27.7 Cones
 
-Section 27.7 of the Stacks Project, [Tag 062P](https://stacks.math.columbia.edu/tag/062P). 2 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 27.7 of the Stacks Project, [Tag 062P](https://stacks.math.columbia.edu/tag/062P). 2 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 062Q, a definition
 
 [Tag 062Q](https://stacks.math.columbia.edu/tag/062Q) in the Stacks Project.
 
-**`AlgebraicGeometry.GradedConeAlgebra.cone`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/ConeOfGradedAlgebra.lean, line 153](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Constructions/ConeOfGradedAlgebra.lean#L153). References: EGA II (8.3.1), “affine cone C=Spec(S)”; EGA II (8.6.1), “partial”; SGA 7 XV (2.1.1), “more general”.
+**`AlgebraicGeometry.GradedConeAlgebra.cone`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/ConeOfGradedAlgebra.lean, line 153](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Constructions/ConeOfGradedAlgebra.lean#L153). References: EGA II (8.3.1), “affine cone C=Spec(S)”; EGA II (8.6.1), “partial”; SGA 7 XV (2.1.1), “more general”.
 
 > The cone, or affine cone, associated to a quasi-coherent graded `𝒪_S`-algebra `𝒜` whose
 > degree-zero part is `𝒪_S`: the relative spectrum `C(𝒜) = Spec_S(𝒜)`.
@@ -27,7 +27,7 @@ public noncomputable def cone : Scheme.{u}
 
 [Tag 062R](https://stacks.math.columbia.edu/tag/062R) in the Stacks Project.
 
-**`AlgebraicGeometry.AbstractCone`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/Cone.lean, line 65](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Constructions/Cone.lean#L65). The attribute's comment: “cones”.
+**`AlgebraicGeometry.AbstractCone`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/Cone.lean, line 65](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Constructions/Cone.lean#L65). The attribute's comment: “cones”.
 
 > A cone over `S`: an affine morphism whose direct-image algebra is nonnegatively graded and
 > has degree-zero part `𝒪_S`.
@@ -36,7 +36,7 @@ public noncomputable def cone : Scheme.{u}
 public structure AbstractCone (S : Scheme.{u})
 ```
 
-**`AlgebraicGeometry.AbstractCone.Hom`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/Cone.lean, line 117](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Constructions/Cone.lean#L117). The attribute's comment: “morphisms of cones”.
+**`AlgebraicGeometry.AbstractCone.Hom`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/Cone.lean, line 117](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Constructions/Cone.lean#L117). The attribute's comment: “morphisms of cones”.
 
 > A morphism of cones.  The map on direct images is the pullback on functions induced by the
 > displayed morphism of total spaces.
@@ -52,4 +52,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 27.7, Tag 062P](https://stacks.math.columbia.edu/tag/062P)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

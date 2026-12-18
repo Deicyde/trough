@@ -8,13 +8,13 @@ proof: formalized
 
 # 22.6 Cones
 
-Section 22.6 of the Stacks Project, [Tag 09K9](https://stacks.math.columbia.edu/tag/09K9). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 22.6 of the Stacks Project, [Tag 09K9](https://stacks.math.columbia.edu/tag/09K9). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 09KA, a definition
 
 [Tag 09KA](https://stacks.math.columbia.edu/tag/09KA) in the Stacks Project.
 
-**`DifferentialGradedModule.cone`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DGA/Cone.lean, line 218](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/DGA/Cone.lean#L218).
+**`DifferentialGradedModule.cone`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DGA/Cone.lean, line 218](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/DGA/Cone.lean#L218).
 
 > The mapping cone, with its direct-sum coordinates and canonical maps.
 
@@ -26,7 +26,7 @@ noncomputable def cone (f : K ⟶ L) : Cone f
 
 [Tag 09KD](https://stacks.math.columbia.edu/tag/09KD) in the Stacks Project.
 
-**`DifferentialGradedModule.exists_mappingConeMap_of_homotopic_square`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DifferentialGraded/Module/MappingConeFunctorial.lean, line 48](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/DifferentialGraded/Module/MappingConeFunctorial.lean#L48).
+**`DifferentialGradedModule.exists_mappingConeMap_of_homotopic_square`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/DifferentialGraded/Module/MappingConeFunctorial.lean, line 48](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/DifferentialGraded/Module/MappingConeFunctorial.lean#L48).
 
 > A square of homomorphisms of differential graded modules commuting up to homotopy extends to
 > their mapping cones. The inclusion square and the shifted-projection square commute already
@@ -49,4 +49,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 22.6, Tag 09K9](https://stacks.math.columbia.edu/tag/09K9)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

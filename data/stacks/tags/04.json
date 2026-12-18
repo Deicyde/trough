@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "0402",
@@ -7092,7 +7092,7 @@
     {
      "name": "AlgebraicGeometry.Stack.isRepresentableFromSchemes_iff_hasAlgebraicSpaceSchemePointProducts",
      "kind": "theorem",
-     "line": 79,
+     "line": 78,
      "private": false,
      "doc": "Every 1-morphism to `𝒳` from the category represented by a scheme over `S` is representable\nby algebraic spaces if and only if the 2-fibre product over `𝒳` of any two such 1-morphisms is\nrepresentable by an algebraic space.",
      "statement": "theorem isRepresentableFromSchemes_iff_hasAlgebraicSpaceSchemePointProducts :\n    IsRepresentableFromSchemes B S hS 𝒳 ↔ HasAlgebraicSpaceSchemePointProducts B S hS 𝒳",
@@ -7315,7 +7315,7 @@
     {
      "name": "Algebra.TensorProduct.isMaximalCohenMacaulay_self_iff_of_essFiniteType",
      "kind": "theorem",
-     "line": 783,
+     "line": 784,
      "private": false,
      "doc": "**Stacks 045N.** Let `k` be a field, `S` a Noetherian `k`-algebra and `K/k` a finitely\ngenerated field extension. Let `𝔮 ⊆ S` be a prime and let `𝔮_K ⊆ K ⊗[k] S` be a prime lying over\nit along `s ↦ 1 ⊗ s`. Then the local ring `S_𝔮` is Cohen–Macaulay, that is\n`depth_{𝔪}(S_𝔮) = dim S_𝔮`, if and only if the local ring `(K ⊗[k] S)_{𝔮_K}` is.",
      "statement": "public theorem Algebra.TensorProduct.isMaximalCohenMacaulay_self_iff_of_essFiniteType\n    {k S : Type*} [Field k] [CommRing S] [Algebra k S] [IsNoetherianRing S]\n    {K : Type*} [Field K] [Algebra k K] [Algebra.EssFiniteType k K]\n    (q : Ideal S) [q.IsPrime] (qK : Ideal (K ⊗[k] S)) [qK.IsPrime]\n    (hqK : q = qK.comap Algebra.TensorProduct.includeRight.toRingHom)\n    (Sq : Type*) [CommRing Sq] [Algebra S Sq] [IsLocalization.AtPrime Sq q] [IsLocalRing Sq]\n    (SKqK : Type*) [CommRing SKqK] [Algebra (K ⊗[k] S) SKqK]\n    [IsLocalization.AtPrime SKqK qK] [IsLocalRing SKqK] :\n    Module.IsMaximalCohenMacaulay Sq Sq ↔ Module.IsMaximalCohenMacaulay SKqK SKqK",
@@ -7344,7 +7344,7 @@
     {
      "name": "AlgebraicGeometry.isCohenMacaulayLocalRing_stalk_iff_of_finiteType_fieldExtension",
      "kind": "theorem",
-     "line": 374,
+     "line": 371,
      "private": false,
      "doc": "**Stacks Project, Tag 045P.** Cohen-Macaulayness of local rings is unchanged after a\nfinitely generated extension of the ground field of a locally Noetherian scheme.\n\nThe extension may be transcendental: `K = k(x₁, …, xₙ)` is finitely generated as a field\nextension, which is `Algebra.EssFiniteType k K` by `IntermediateField.fg_top_iff`, and not\nfinitely generated as a `k`-algebra. The base change is again locally Noetherian, by Tag 038R;\nthat is what makes the local ring on the right a Noetherian local ring.",
      "statement": "public theorem isCohenMacaulayLocalRing_stalk_iff_of_finiteType_fieldExtension\n    (k K : Type u) [Field k] [Field K] [Algebra k K] [Algebra.EssFiniteType k K]\n    (X : Scheme.{u}) (f : X ⟶ Spec (.of k)) [IsLocallyNoetherian X] (x : X)\n    (x' : (pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K))) : Scheme))\n    (hx' : (pullback.fst f (Spec.map (CommRingCat.ofHom (algebraMap k K)))).base x' = x) :\n    letI : IsLocallyNoetherian\n        (pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K))) : Scheme) :=\n      (isLocallyNoetherian_baseChange_iff k K X f).mp inferInstance\n    IsCohenMacaulayLocalRing (X.presheaf.stalk x) ↔\n      IsCohenMacaulayLocalRing\n        ((pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K)))).presheaf.stalk x')",
@@ -7376,7 +7376,7 @@
     {
      "name": "AlgebraicGeometry.isCohenMacaulayLocalRing_stalk_iff_of_locallyOfFiniteType",
      "kind": "theorem",
-     "line": 398,
+     "line": 395,
      "private": false,
      "doc": "**Stacks Project, Tag 045P.** Cohen-Macaulayness of local rings is unchanged after an\narbitrary extension of the ground field when the scheme is locally of finite type over that\nfield.",
      "statement": "public theorem isCohenMacaulayLocalRing_stalk_iff_of_locallyOfFiniteType\n    (k K : Type u) [Field k] [Field K] [Algebra k K]\n    (X : Scheme.{u}) (f : X ⟶ Spec (.of k)) [LocallyOfFiniteType f] (x : X)\n    (x' : (pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K))) : Scheme))\n    (hx' : (pullback.fst f (Spec.map (CommRingCat.ofHom (algebraMap k K)))).base x' = x) :\n    letI : IsLocallyNoetherian X := LocallyOfFiniteType.isLocallyNoetherian f\n    IsCohenMacaulayLocalRing (X.presheaf.stalk x) ↔\n      IsCohenMacaulayLocalRing\n        ((pullback f (Spec.map (CommRingCat.ofHom (algebraMap k K)))).presheaf.stalk x')",
@@ -12541,7 +12541,7 @@
     {
      "name": "AlgebraicGeometry.eventually_familyHom_eq_of_baseChange_eq",
      "kind": "theorem",
-     "line": 99,
+     "line": 97,
      "private": false,
      "doc": "Equality of morphisms of finite families of affine, flat, finitely presented\nschemes over a limit holds already at some finite stage.",
      "statement": "theorem eventually_familyHom_eq_of_baseChange_eq\n    {I : Type v} [Category.{a} I] [IsCofiltered I] [EssentiallySmall.{u} I]\n    (D : I ⥤ Scheme.{u}) (c : Cone D) (hc : IsLimit c)\n    (hD : ∀ i, IsAffine (D.obj i)) (i : I)\n    (E : PreZeroHypercover.{w} (D.obj i))\n    (F : PreZeroHypercover.{w'} (D.obj i)) [Finite E.I₀]\n    (hE : ∀ j, IsAffineFlatOfFinitePresentation (Over.mk (E.f j)))\n    (hF : ∀ j, IsAffineFlatOfFinitePresentation (Over.mk (F.f j)))\n    (f g : E.Hom F) (hfg : FamilyHom.BaseChangeEq (c.π.app i) E F f g) :\n    ∃ (j : I) (e : j ⟶ i), FamilyHom.BaseChangeEq (D.map e) E F f g",
@@ -12564,7 +12564,7 @@
     {
      "name": "AlgebraicGeometry.exists_familyHom_after_baseChange",
      "kind": "theorem",
-     "line": 263,
+     "line": 261,
      "private": false,
      "doc": "A morphism of finite standard covering families of an affine inverse limit\ndescends to a morphism at a finite stage, with its given index map unchanged.",
      "statement": "theorem exists_familyHom_after_baseChange\n    {I : Type v} [Category.{a} I] [IsCofiltered I] [EssentiallySmall.{u} I]\n    (D : I ⥤ Scheme.{u}) (c : Cone D) (hc : IsLimit c)\n    (hD : ∀ i, IsAffine (D.obj i)) (i : I)\n    (E : PreZeroHypercover.{w} (D.obj i))\n    (F : PreZeroHypercover.{w'} (D.obj i))\n    [Finite E.I₀]\n    (hE : ∀ k, IsAffineFlatOfFinitePresentation (Over.mk (E.f k)))\n    (hF : ∀ k, IsAffineFlatOfFinitePresentation (Over.mk (F.f k)))\n    (f : (E.pullback₂ (c.π.app i)).Hom (F.pullback₂ (c.π.app i))) :\n    ∃ (j : I) (e : j ⟶ i)\n      (g : (E.pullback₂ (D.map e)).Hom (F.pullback₂ (D.map e))),\n      g.s₀ = f.s₀ ∧ ∀ k : E.I₀,\n        ∃ (α : (Over.pullback (c.π.app j)).obj\n            ((Over.pullback (D.map e)).obj (Over.mk (E.f k))) ≅\n              (Over.pullback (c.π.app i)).obj (Over.mk (E.f k)))\n          (β : (Over.pullback (c.π.app j)).obj\n            ((Over.pullback (D.map e)).obj (Over.mk (F.f (g.s₀ k)))) ≅\n              (Over.pullback (c.π.app i)).obj (Over.mk (F.f (g.s₀ k)))),\n          (α.hom.left ≫ pullback.fst (E.f k) (c.π.app i) =\n            pullback.fst ((Over.pullback (D.map e)).obj (Over.mk (E.f k))).hom\n              (c.π.app j) ≫ pullback.fst (E.f k) (D.map e)) ∧\n          (β.hom.left ≫ pullback.fst (F.f (g.s₀ k)) (c.π.app i) =\n            pullback.fst ((Over.pullback (D.map e)).obj\n              (Over.mk (F.f (g.s₀ k)))).hom (c.π.app j) ≫\n                pullback.fst (F.f (g.s₀ k)) (D.map e)) ∧\n          HEq (α.hom.left ≫ f.h₀ k)\n            (((Over.pullback (c.π.app j)).map\n              (show Over.mk ((E.pullback₂ (D.map e)).f k) ⟶\n                  Over.mk ((F.pullback₂ (D.map e)).f (g.s₀ k)) from\n                Over.homMk (g.h₀ k) (g.w₀ k))).left ≫ β.hom.left)",
@@ -12618,7 +12618,7 @@
     {
      "name": "AlgebraicGeometry.limitPreserving_of_fppfCover",
      "kind": "theorem",
-     "line": 532,
+     "line": 531,
      "private": false,
      "doc": "Limit preservation for an fppf sheaf can be checked on an fppf cover of\nthe base scheme.",
      "statement": "public theorem limitPreserving_of_fppfCover\n    (B : BigFppfSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)\n    (F : (BigFppfOver B S hS)ᵒᵖ ⥤ Type v)\n    (hF : Presheaf.IsSheaf (BigFppfOver.topology B S hS) F)\n    (E : PreZeroHypercover.{u + 1} (B.obj hS))\n    (hE : IsFppfCovering ⟨B.obj hS, E⟩)\n    (hlocal : ∀ i : E.I₀,\n      LimitPreserving.{u, v, w, w', u + 1}\n        (Over.forget (E.X i) ⋙ B.inclusion)\n        ((Over.map (E.f i)).op ⋙ F)) :\n    LimitPreserving.{u, v, w, w', u + 1}\n      (BigFppfOver.toScheme B S hS) F",
@@ -18145,7 +18145,7 @@
     {
      "name": "Stacks.Topos.AbelianPushforward.abelianPushforward_exact",
      "kind": "theorem",
-     "line": 255,
+     "line": 243,
      "private": false,
      "doc": "**Stacks 04DB.** Let `f : Sh(C) ⟶ Sh(D)` be a morphism of topoi and assume at least one of\n\n1. `f_*` takes surjections of sheaves of sets to surjections,\n2. `f_*` takes surjections of abelian sheaves to surjections,\n3. `f_*` commutes with coequalizers of sheaves of sets,\n4. `f_*` commutes with pushouts of sheaves of sets.\n\nThen `f_* : Ab(C) ⟶ Ab(D)` is exact.\n\nEach of (1), (3) and (4) is reduced to (2): (3) and (4) give (1) because every epimorphism of\nsheaves of sets is a regular epimorphism, and (1) gives (2) through the identification of the\nunderlying sheaf of sets of a direct image with the direct image of the underlying sheaf.",
      "statement": "theorem abelianPushforward_exact [HasSheafify J (Type w)]\n    (h : f.pushforward.PreservesEpimorphisms ∨\n      (abelianPushforward J f).PreservesEpimorphisms ∨\n      PreservesColimitsOfShape WalkingParallelPair f.pushforward ∨\n      PreservesColimitsOfShape WalkingSpan f.pushforward) :\n    exactFunctor (Sheaf J AddCommGrpCat.{w}) (Sheaf K AddCommGrpCat.{w'})\n      (abelianPushforward J f)",
@@ -20396,7 +20396,7 @@
     {
      "name": "Stacks.Thickenings.isIso_thickeningRelativeDifferentialsMap",
      "kind": "theorem",
-     "line": 572,
+     "line": 570,
      "private": false,
      "doc": "Let `h : Z ⟶ X` be a morphism of schemes over `S` and let `i : Z ⟶ Z'` with structure\nmorphism `h' : Z' ⟶ X` be a universal first-order thickening of `Z` over `X`. The canonical map\n`c_{h'} : (h')^* Ω_{X/S} ⟶ Ω_{Z'/S}` induces an isomorphism `h^* Ω_{X/S} ⟶ Ω_{Z'/S} ⊗ 𝒪_Z`,\nnamely its restriction along `i`.\n\nFormal unramifiedness of `h`, a hypothesis of the source, is not needed here: it is what makes a\nuniversal first-order thickening exist, and one is given.",
      "statement": "public theorem isIso_thickeningRelativeDifferentialsMap {Z X Z' S : Scheme.{u}} {h : Z ⟶ X}\n    {i : Z ⟶ Z'} {h' : Z' ⟶ X} (hi : IsUniversalFirstOrderThickening h i h') (p : X ⟶ S) :\n    IsIso (Scheme.Hom.thickeningRelativeDifferentialsMap i h' p)",
@@ -21772,7 +21772,7 @@
     {
      "name": "AlgebraicGeometry.Space.conormalModuleOfImmersionRepresentedIso_naturality",
      "kind": "theorem",
-     "line": 658,
+     "line": 683,
      "private": false,
      "doc": "**Part (2) of [Stacks Project, Tag 04G2] at immersion generality.**\n\nFor a commutative square of the big fppf category over `S` whose horizontal morphisms are\nimmersions of schemes — the generality at which [Stacks Project, Tag 04CP] states its hypothesis,\nand so the generality of the clause — the comparison of part (1)\n(`AlgebraicGeometry.Space.conormalModuleOfImmersionRepresentedIso`) carries the canonical map of\nconormal modules of [Stacks Project, Tag 04CP] to the associated module of\n`Stacks.Immersion.immersionConormalSheafMap`, the canonical map of Morphisms, Lemma\n[Stacks Project, Tag 01R4].\n\n`AlgebraicGeometry.Space.conormalMapOfImmersions_conormalModuleOfImmersionRepresentedIso` with its\nhypothesis `hnat` supplied by\n`AlgebraicGeometry.Space.conormalMapOfImmersions_naturality_of_immersions`.",
      "statement": "theorem conormalModuleOfImmersionRepresentedIso_naturality (hsq : j ≫ a = b ≫ j') :\n    conormalMapOfImmersions B S hS (representedSpaceMap B S hS j)\n          (representedSpaceMap B S hS j') (representedSpaceMap B S hS b)\n          (representedSpaceMap B S hS a) (isImmersion_representedSpaceMap B S hS j)\n          (isImmersion_representedSpaceMap B S hS j')\n          (representedSpaceMap_square_of_comp_eq B S hS j j' b a hsq) ≫\n        (conormalModuleOfImmersionRepresentedIso B S hS j).hom =\n      (modulePullback B S hS (representedSpaceMap B S hS b)).map\n          (conormalModuleOfImmersionRepresentedIso B S hS j').hom ≫\n        (representedAssociatedModulePullbackIso B S hS b\n              (relativelyRepresentable_yoneda_map B S hS b)\n              (Stacks.Conormal.conormalSheaf\n                ((BigFppfOver.toScheme B S hS).map j'))).hom ≫\n          (representedSmallEtaleModuleEquivalence B S hS R).functor.map\n            ((_root_.AlgebraicGeometry.SmallEtale.associatedModule (associatedBigEtaleSite B)\n                ((BigFppfOver.toScheme B S hS).obj R) R.left.property).map\n              (Stacks.Immersion.immersionConormalSheafMap\n                ((BigFppfOver.toScheme B S hS).map j)\n                ((BigFppfOver.toScheme B S hS).map j')\n                ((BigFppfOver.toScheme B S hS).map b)\n                ((BigFppfOver.toScheme B S hS).map a)\n                (toShHom_square_of_comp_eq B S hS j j' b a hsq)))",
@@ -22447,7 +22447,7 @@
     {
      "name": "IsLocalRing.exists_henselization",
      "kind": "theorem",
-     "line": 709,
+     "line": 710,
      "private": false,
      "doc": "**Existence of the henselization of a local ring** (Stacks 04GN). For a local ring\n`(R, 𝔪, κ)` there is a local ring map `R → Rh` such that (1) `Rh` is henselian, (2) `Rh` is a\nfiltered colimit of étale `R`-algebras, (3) `𝔪 Rh` is the maximal ideal of `Rh`, and (4) the\nresidue field of `Rh` is `κ`.",
      "statement": "public theorem IsLocalRing.exists_henselization (R : Type u) [CommRing R] [IsLocalRing R] :\n    ∃ (Rh : Type u) (_ : CommRing Rh) (_ : Algebra R Rh) (_ : IsLocalRing Rh)\n      (_ : IsLocalHom (algebraMap R Rh)),\n      HenselianLocalRing Rh ∧\n      (CommAlgCat.etale.{u} R).ind.{u} (CommAlgCat.of R Rh) ∧\n      (maximalIdeal R).map (algebraMap R Rh) = maximalIdeal Rh ∧\n      Function.Bijective (ResidueField.map (algebraMap R Rh))",
@@ -22536,7 +22536,7 @@
     {
      "name": "existsUnique_ringHom_to_henselian_of_etale",
      "kind": "theorem",
-     "line": 543,
+     "line": 533,
      "private": false,
      "doc": "**Stacks Tag 04GR.**\nLet `R, S, Sh` be local rings, `R → S` (`rs`) a local ring homomorphism, and\n`S → Sh` (`ssh`) a local ring homomorphism into a henselian local ring `Sh`.\nLet `R → A` be étale and let `q ⊆ A` be a prime lying over the maximal ideal of\n`R` whose induced residue-field map `R/𝔪_R → κ(q)` is bijective. Then there is a\nunique ring homomorphism `f : A → Sh` that is `R`-linear (`f ∘ algebraMap R A =\nssh ∘ rs`) and satisfies `(maximalIdeal Sh).comap f = q`.",
      "statement": "theorem existsUnique_ringHom_to_henselian_of_etale\n    (R S Sh A : Type*)\n    [CommRing R] [CommRing S] [CommRing Sh] [CommRing A]\n    [IsLocalRing R] [IsLocalRing S]\n    [Algebra R A] [Algebra.Etale R A]\n    (rs : R →+* S) [IsLocalHom rs]\n    (ssh : S →+* Sh) [IsLocalHom ssh] [HenselianLocalRing Sh]\n    (q : Ideal A) [q.IsPrime] [q.LiesOver (maximalIdeal R)]\n    (hres : Function.Bijective\n      (Ideal.ResidueField.map (maximalIdeal R) q (algebraMap R A)\n        Ideal.LiesOver.over)) :\n    ∃! f : A →+* Sh,\n      f.comp (algebraMap R A) = ssh.comp rs ∧ (maximalIdeal Sh).comap f = q",
@@ -22594,7 +22594,7 @@
     {
      "name": "HenselianLocalRing.indEtaleAlgHom",
      "kind": "def",
-     "line": 376,
+     "line": 375,
      "private": false,
      "doc": "**The map given by the universal property of the henselization** (Stacks 04GS). Let\n`(R, 𝔪, κ)` be a local ring, let `Rh` be a local `R`-algebra with `R → Rh` local which is a\nfiltered colimit of étale `R`-algebras and has residue field `κ`, and let `Sh` be a henselian\nlocal ring with `R → Sh` local. This is the `R`-algebra map `Rh → Sh` that is a local ring map,\nunique as such by `indEtaleAlgHom_unique`. Applied to the henselizations `Rh = R^h` and\n`Sh = S^h` of a local map of local rings `R → S`, it is the local ring map `R^h → S^h` over\n`R → S` that makes the henselization a functor.",
      "statement": "noncomputable def HenselianLocalRing.indEtaleAlgHom\n    {R : Type u} {Rh : Type v} {Sh : Type w} [CommRing R] [CommRing Rh] [CommRing Sh]\n    [IsLocalRing R]\n    [IsLocalRing Rh] [HenselianLocalRing Sh] [Algebra R Rh] [Algebra R Sh]\n    [IsLocalHom (algebraMap R Rh)] [IsLocalHom (algebraMap R Sh)]\n    (hind : (CommAlgCat.etale.{max u v} R).ind.{max u v}\n      (CommAlgCat.of R (ULift.{u} Rh)))\n    (hres : Function.Surjective (ResidueField.map (algebraMap R Rh))) :\n    Rh →ₐ[R] Sh",
@@ -22608,7 +22608,7 @@
     {
      "name": "HenselianLocalRing.isLocalHom_indEtaleAlgHom",
      "kind": "theorem",
-     "line": 390,
+     "line": 389,
      "private": false,
      "doc": "`HenselianLocalRing.indEtaleAlgHom` is a local ring map.",
      "statement": "public theorem HenselianLocalRing.isLocalHom_indEtaleAlgHom\n    {R : Type u} {Rh : Type v} {Sh : Type w} [CommRing R] [CommRing Rh] [CommRing Sh]\n    [IsLocalRing R]\n    [IsLocalRing Rh] [HenselianLocalRing Sh] [Algebra R Rh] [Algebra R Sh]\n    [IsLocalHom (algebraMap R Rh)] [IsLocalHom (algebraMap R Sh)]\n    (hind : (CommAlgCat.etale.{max u v} R).ind.{max u v}\n      (CommAlgCat.of R (ULift.{u} Rh)))\n    (hres : Function.Surjective (ResidueField.map (algebraMap R Rh))) :\n    IsLocalHom (HenselianLocalRing.indEtaleAlgHom (Sh := Sh) hind hres)",
@@ -22622,7 +22622,7 @@
     {
      "name": "HenselianLocalRing.indEtaleAlgHom_unique",
      "kind": "theorem",
-     "line": 404,
+     "line": 403,
      "private": false,
      "doc": "`HenselianLocalRing.indEtaleAlgHom` is the only local `R`-algebra map `Rh → Sh`.",
      "statement": "public theorem HenselianLocalRing.indEtaleAlgHom_unique\n    {R : Type u} {Rh : Type v} {Sh : Type w} [CommRing R] [CommRing Rh] [CommRing Sh]\n    [IsLocalRing R]\n    [IsLocalRing Rh] [HenselianLocalRing Sh] [Algebra R Rh] [Algebra R Sh]\n    [IsLocalHom (algebraMap R Rh)] [IsLocalHom (algebraMap R Sh)]\n    (hind : (CommAlgCat.etale.{max u v} R).ind.{max u v}\n      (CommAlgCat.of R (ULift.{u} Rh)))\n    (hres : Function.Surjective (ResidueField.map (algebraMap R Rh)))\n    (f : Rh →ₐ[R] Sh) (hf : IsLocalHom f) :\n    f = HenselianLocalRing.indEtaleAlgHom hind hres",
@@ -22642,7 +22642,7 @@
     {
      "name": "Stacks.StrictHenselization.strict_henselization_universal_property",
      "kind": "theorem",
-     "line": 1098,
+     "line": 1092,
      "private": false,
      "doc": "**Theorem (Stacks Tag 04GT).** Let `φ : R → S` be a local ring map of local rings,\nlet `κ(S) ⊂ κsep` be a separable algebraic closure of the residue field of `S`, and let\n`S → Ssh` be a strict henselization of `S` with respect to it. Let `R → A` be an étale\nring map and `q` a prime of `A` lying over `m_R`. Given a residue field point\n`φbar : κ(q) → κsep` making the residue field square commute, there is a unique ring map\n`f : A → Ssh` compatible over the base, with `f⁻¹(m_{Ssh}) = q`, and inducing `φbar` on\nresidue fields (via the identification `κ(Ssh) ≅ κsep`).",
      "statement": "theorem strict_henselization_universal_property\n    -- Local rings and the local base map `φ : R → S`.\n    {R S : Type*} [CommRing R] [CommRing S] [IsLocalRing R] [IsLocalRing S]\n    (φ : R →+* S) [IsLocalHom φ]\n    -- A separable algebraic closure `κ(S) ⊂ κsep` of the residue field of `S` (Definition 2).\n    (κsep : Type*) [Field κsep] [Algebra (maximalIdeal S).ResidueField κsep]\n      [IsSepClosure (maximalIdeal S).ResidueField κsep]\n    -- The strict henselization `S → Ssh` (Definition 3).\n    {Ssh : Type*} [CommRing Ssh] [IsLocalRing Ssh] [Algebra S Ssh]\n    (hsh : IsStrictHenselization S κsep Ssh)\n    -- An étale `R`-algebra `A` and a prime `q` lying over `m_R`.\n    {A : Type*} [CommRing A] [Algebra R A] [Algebra.Etale R A]\n    (q : Ideal A) [q.IsPrime] (hq : maximalIdeal R = q.comap (algebraMap R A))\n    -- The given residue field point `φbar : κ(q) → κsep`.\n    (φbar : q.ResidueField →+* κsep)\n    -- Compatibility of the residue square:\n    --   `φbar ∘ (κ(R) → κ(q)) = (κ(S) → κsep) ∘ (κ(R) → κ(S))`.\n    (hsquare :\n      φbar.comp (Ideal.ResidueField.map (maximalIdeal R) q (algebraMap R A) hq)\n        =\n      (algebraMap (maximalIdeal S).ResidueField κsep).comp\n        (Ideal.ResidueField.map (maximalIdeal R) (maximalIdeal S) φ\n          (maximalIdeal_comap φ).symm)) :\n    ∃! f : A →+* Ssh,\n      -- (1) Compatibility over the base.\n      (f.comp (algebraMap R A) = (algebraMap S Ssh).comp φ) ∧\n      -- (2) Prime condition: `f⁻¹(m_{Ssh}) = q`.\n      (∃ hf : q = (maximalIdeal Ssh).comap f,\n        -- (3) Residue field condition: the induced `κ(q) → κ(Ssh)` equals\n        --     `κ(q) --φbar--> κsep ≃ κ(Ssh)`.\n        Ideal.ResidueField.map q (maximalIdeal Ssh) f hf\n          = (hsh.residueFieldEquiv : κsep →+* (maximalIdeal Ssh).ResidueField).comp φbar)",
@@ -22662,7 +22662,7 @@
     {
      "name": "HenselianLocalRing.indEtaleAlgHomOfResidue",
      "kind": "def",
-     "line": 392,
+     "line": 386,
      "private": false,
      "doc": "**The map given by functoriality of the strict henselization** (Stacks 04GU). Let `R` be a\nring, let `Rsh` be a local `R`-algebra which is a filtered colimit of étale `R`-algebras, let\n`Ssh` be a henselian local `R`-algebra, and let `φ : ResidueField Rsh →+* ResidueField Ssh` be\ncompatible with the residue maps of `R → Rsh` and `R → Ssh`. This is the `R`-algebra map\n`f : Rsh → Ssh` inducing `φ` on residue fields; it is a local ring map, and is the only such map.\nApplied to strict henselizations `Rsh = R^sh` and `Ssh = S^sh` of a local map of local rings\n`R → S`, and to a map `φ : κ₁^sep → κ₂^sep` of separable algebraic closures over the residue field\nmap of `R → S`, it is the local ring map `R^sh → S^sh` over `R → S` inducing `φ`.",
      "statement": "noncomputable def HenselianLocalRing.indEtaleAlgHomOfResidue\n    (hind : (CommAlgCat.etale.{max u v} R).ind.{max u v}\n      (CommAlgCat.of R (ULift.{u} Rsh)))\n    (φ : ResidueField Rsh →+* ResidueField Ssh)\n    (hφ : φ.comp ((residue Rsh).comp (algebraMap R Rsh))\n      = (residue Ssh).comp (algebraMap R Ssh)) :\n    Rsh →ₐ[R] Ssh",
@@ -22685,7 +22685,7 @@
     {
      "name": "HenselianLocalRing.comp_residue_indEtaleAlgHomOfResidue",
      "kind": "theorem",
-     "line": 405,
+     "line": 399,
      "private": false,
      "doc": "`HenselianLocalRing.indEtaleAlgHomOfResidue` induces `φ` on residue fields.",
      "statement": "public theorem HenselianLocalRing.comp_residue_indEtaleAlgHomOfResidue\n    (hind : (CommAlgCat.etale.{max u v} R).ind.{max u v}\n      (CommAlgCat.of R (ULift.{u} Rsh)))\n    (φ : ResidueField Rsh →+* ResidueField Ssh)\n    (hφ : φ.comp ((residue Rsh).comp (algebraMap R Rsh))\n      = (residue Ssh).comp (algebraMap R Ssh)) :\n    (residue Ssh).comp\n        (HenselianLocalRing.indEtaleAlgHomOfResidue hind φ hφ : Rsh →+* Ssh)\n      = φ.comp (residue Rsh)",
@@ -22708,7 +22708,7 @@
     {
      "name": "HenselianLocalRing.isLocalHom_indEtaleAlgHomOfResidue",
      "kind": "theorem",
-     "line": 420,
+     "line": 414,
      "private": false,
      "doc": "`HenselianLocalRing.indEtaleAlgHomOfResidue` is a local ring map.",
      "statement": "public theorem HenselianLocalRing.isLocalHom_indEtaleAlgHomOfResidue\n    (hind : (CommAlgCat.etale.{max u v} R).ind.{max u v}\n      (CommAlgCat.of R (ULift.{u} Rsh)))\n    (φ : ResidueField Rsh →+* ResidueField Ssh)\n    (hφ : φ.comp ((residue Rsh).comp (algebraMap R Rsh))\n      = (residue Ssh).comp (algebraMap R Ssh)) :\n    IsLocalHom (HenselianLocalRing.indEtaleAlgHomOfResidue hind φ hφ)",
@@ -22727,7 +22727,7 @@
     {
      "name": "HenselianLocalRing.indEtaleAlgHomOfResidue_unique",
      "kind": "theorem",
-     "line": 433,
+     "line": 427,
      "private": false,
      "doc": "`HenselianLocalRing.indEtaleAlgHomOfResidue` is the only local `R`-algebra map `Rsh → Ssh`\ninducing `φ` on residue fields.",
      "statement": "public theorem HenselianLocalRing.indEtaleAlgHomOfResidue_unique\n    (hind : (CommAlgCat.etale.{max u v} R).ind.{max u v}\n      (CommAlgCat.of R (ULift.{u} Rsh)))\n    (φ : ResidueField Rsh →+* ResidueField Ssh)\n    (hφ : φ.comp ((residue Rsh).comp (algebraMap R Rsh))\n      = (residue Ssh).comp (algebraMap R Ssh))\n    (f : Rsh →ₐ[R] Ssh) (hfloc : IsLocalHom f)\n    (hf : (residue Ssh).comp (f : Rsh →+* Ssh) = φ.comp (residue Rsh)) :\n    f = HenselianLocalRing.indEtaleAlgHomOfResidue hind φ hφ",
@@ -22844,7 +22844,7 @@
     {
      "name": "bijOn_solutions_of_etale",
      "kind": "theorem",
-     "line": 475,
+     "line": 476,
      "private": false,
      "doc": "**Stacks Tag 04GX.**\nLet `φ : R → S` be a local homomorphism of strictly henselian local rings and let\n`P_1, …, P_n ∈ R[x_1, …, x_n]` be polynomials such that `R[x_1, …, x_n]/(P_1, …, P_n)` is\nétale over `R`. Then the coordinatewise map `r ↦ (fun i => φ (r i))` induces a bijection\nbetween the solutions of the `P_i` over `R` and the solutions of their images `P_i^φ` over\n`S`.",
      "statement": "theorem bijOn_solutions_of_etale\n    {R S : Type*} [CommRing R] [CommRing S]\n    [HenselianLocalRing R] [HenselianLocalRing S]\n    [IsSepClosed (IsLocalRing.ResidueField R)] [IsSepClosed (IsLocalRing.ResidueField S)]\n    (φ : R →+* S) (hφ : IsLocalHom φ)\n    (n : ℕ) (P : Fin n → MvPolynomial (Fin n) R)\n    [Algebra.Etale R (MvPolynomial (Fin n) R ⧸ Ideal.span (Set.range P))] :\n    Set.BijOn (fun r : Fin n → R => (fun i => φ (r i) : Fin n → S))\n      {r : Fin n → R | ∀ i, MvPolynomial.eval r (P i) = 0}\n      {s : Fin n → S | ∀ i, MvPolynomial.eval s (MvPolynomial.map φ (P i)) = 0}",
@@ -24433,7 +24433,7 @@
     {
      "name": "AlgebraicGeometry.etaleLocalRing_strictHenselization_canonical",
      "kind": "def",
-     "line": 982,
+     "line": 980,
      "private": false,
      "doc": "The étale stalk is canonically the strict henselization of the ordinary\nlocal ring, with its residue field identified with the separable subextension\nof the geometric point's field.",
      "statement": "public noncomputable def etaleLocalRing_strictHenselization_canonical\n    (B : BigEtaleSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)\n    (s : GeometricPoint S)\n    (T : IsLocalRing.HenselizationTower\n        (S.presheaf.stalk (s.hom (closedPoint s.residueField)))\n        (separableClosure (ResidueField\n          (S.presheaf.stalk (s.hom (closedPoint s.residueField))))\n          s.residueField)) :\n    { e : T.strictHenselization ≃+*\n        ↥(etaleStalk B S hS s\n          (SmallEtale.structureSheaf B S hS).obj) //\n      (∀ r, e (algebraMap\n        (S.presheaf.stalk (s.hom (closedPoint s.residueField)))\n        T.strictHenselization r) = structureSheafStalkFromLocalRing B S hS s r) ∧\n      (∀ a, structureSheafStalkToGeometricField B S hS s (e a) =\n        ((T.strictHenselizationResidueEquiv.symm\n          (residue T.strictHenselization a) :\n            separableClosure (ResidueField\n              (S.presheaf.stalk (s.hom (closedPoint s.residueField))))\n              s.residueField) : s.residueField)) }",
@@ -24447,7 +24447,7 @@
     {
      "name": "AlgebraicGeometry.etaleLocalRing_strictHenselization_unique",
      "kind": "theorem",
-     "line": 1058,
+     "line": 1056,
      "private": false,
      "doc": "The comparison is uniquely determined by the map from the ordinary local\nring and by the inclusion of the relative separable closure in the geometric\npoint's field.",
      "statement": "public theorem etaleLocalRing_strictHenselization_unique\n    (B : BigEtaleSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)\n    (s : GeometricPoint S)\n    (T : IsLocalRing.HenselizationTower\n      (S.presheaf.stalk (s.hom (closedPoint s.residueField)))\n      (separableClosure (ResidueField\n        (S.presheaf.stalk (s.hom (closedPoint s.residueField)))) s.residueField))\n    (e : T.strictHenselization ≃+*\n      ↥(etaleStalk B S hS s\n        (SmallEtale.structureSheaf B S hS).obj))\n    (hbase : ∀ r, e (algebraMap\n      (S.presheaf.stalk (s.hom (closedPoint s.residueField)))\n      T.strictHenselization r) = structureSheafStalkFromLocalRing B S hS s r)\n    (hres : ∀ a, structureSheafStalkToGeometricField B S hS s (e a) =\n      ((T.strictHenselizationResidueEquiv.symm\n        (residue T.strictHenselization a) :\n          separableClosure (ResidueField\n            (S.presheaf.stalk (s.hom (closedPoint s.residueField))))\n            s.residueField) : s.residueField)) :\n    e = (etaleLocalRing_strictHenselization_canonical B S hS s T).val",
@@ -25753,7 +25753,7 @@
     {
      "name": "CategoryTheory.OverShriek.left_inverseImageCompSheafFunctorToOverIso_inv_app_comp_counit",
      "kind": "theorem",
-     "line": 848,
+     "line": 841,
      "private": false,
      "doc": "**Stacks 04IL (1) carries the counit of `j_{V!} ⊣ j_V^{-1}` to that of\n`j_{U!} ⊣ j_U^{-1}`.**  The inverse of Stacks 04IL (1) at a restricted sheaf `j_U^{-1}A`, read\nthrough `Over.forget h_V^#` and followed by Stacks 00Y1's identification at `V` and the counit\n`ε^V`, is the first projection of the base change along `h_f^#` followed by Stacks 00Y1's\nidentification at `U` and the counit `ε^U`.\n\nThe two counits belong to two different localizations of the site, and Stacks 04IL (1) is what\nrelates them.",
      "statement": "theorem left_inverseImageCompSheafFunctorToOverIso_inv_app_comp_counit\n    (A : Sheaf J (Type v)) :\n    ((inverseImageCompSheafFunctorToOverIso f J).inv.app\n            ((J.overPullback (Type v) U).obj A)).left ≫\n        (sheafFunctorToOverForgetIso (U := V) J).hom.app ((J.overPullback (Type v) V).obj A) ≫\n          ((Over.forget V).sheafAdjunctionContinuous (Type v) (J.over V) J).counit.app A =\n      pullback.fst\n            ((sheafFunctorToOver (U := U) J).obj ((J.overPullback (Type v) U).obj A)).hom\n            ((presheafToSheaf J (Type v)).map (yoneda.map f)) ≫\n          (sheafFunctorToOverForgetIso (U := U) J).hom.app ((J.overPullback (Type v) U).obj A) ≫\n            ((Over.forget U).sheafAdjunctionContinuous (Type v) (J.over U) J).counit.app A",
@@ -27308,7 +27308,7 @@
     {
      "name": "Stacks.SheafOfModules.InternalHom.preservesFiniteLimits_ringedSitePullback_of_isFlat",
      "kind": "theorem",
-     "line": 1150,
+     "line": 1142,
      "private": false,
      "doc": "**Stacks 04JC for a morphism of ringed sites.** If `f` is flat — that is, if `O_C` is flat\nas an `f⁻¹O_D`-module — then the pullback `f^* : Mod(O_D) ⥤ Mod(O_C)` of sheaves of modules\npreserves finite limits.\n\nThis is `Stacks.Sheaves.RingedToposModules.pullbackModules_exact_of_isFlatMap` at the morphism\nof ringed topoi of `f`. That result is stated for the pullback built over the four-field\nmorphism of ringed topoi of the modules development, whereas `ringedSitePullback` is built over\nthe two-field morphism of Stacks 01D3; the two are left adjoints of one and the same direct\nimage, by `AlgebraicGeometry.RingedToposHom.pullbackAdjPushforwardModulesViaComparison` and\n`AlgebraicGeometry.RingedToposHom.pullbackAdjPushforwardModules`, so they are identified by\nuniqueness of left adjoints and left exactness transfers along that isomorphism.",
      "statement": "theorem preservesFiniteLimits_ringedSitePullback_of_isFlat\n    (hf : AlgebraicGeometry.SheafOfModules.IsFlatMapULift\n      f.ringedToposHom.fSharpInverseImage) :\n    Limits.PreservesFiniteLimits (ringedSitePullback f)",
@@ -29454,7 +29454,7 @@
     {
      "name": "AlgebraicGeometry.IsProperVariety",
      "kind": "class",
-     "line": 59,
+     "line": 66,
      "private": false,
      "doc": "A variety over a field is proper when its structure morphism to the spectrum of the field\nis proper.",
      "statement": "class IsProperVariety (k : Type u) [Field k] {X : Scheme.{u}}\n    (f : X ⟶ Spec (.of k)) : Prop\n    extends IsVariety k f, IsProper f",
@@ -29468,7 +29468,7 @@
     {
      "name": "AlgebraicGeometry.IsSmoothVariety",
      "kind": "class",
-     "line": 81,
+     "line": 88,
      "private": false,
      "doc": "A variety over a field is smooth when its structure morphism to the spectrum of the field\nis smooth.",
      "statement": "class IsSmoothVariety (k : Type u) [Field k] {X : Scheme.{u}}\n    (f : X ⟶ Spec (.of k)) : Prop extends IsVariety k f, Smooth f",
@@ -29554,7 +29554,7 @@
     {
      "name": "AlgebraicGeometry.IsAffine",
      "file": "StacksFrontier/AlgebraicGeometry/Variety/Defs/Basic.lean",
-     "line": 53,
+     "line": 60,
      "tier": "StacksFrontier",
      "comment": "affine_variety_2",
      "ega": [
@@ -29573,7 +29573,7 @@
     {
      "name": "AlgebraicGeometry.isSeparable_globalSections_of_isProperVariety",
      "kind": "theorem",
-     "line": 76,
+     "line": 77,
      "private": false,
      "doc": "**Stacks Project, Tag 04L2, part (2).** For a geometrically reduced proper variety over a\nfield `k`, the field of global functions is separable over `k`.",
      "statement": "theorem isSeparable_globalSections_of_isProperVariety\n    (k : Type u) [Field k] {X : Scheme.{u}} (f : X ⟶ Spec (.of k))\n    [IsProperVariety k f] [GeometricallyReduced f] :\n    letI : Algebra k Γ(X, ⊤) := ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop).hom.toAlgebra\n    Algebra.IsSeparable k Γ(X, ⊤)",
@@ -29587,7 +29587,7 @@
     {
      "name": "AlgebraicGeometry.isPurelyInseparable_globalSections_of_isProperVariety",
      "kind": "theorem",
-     "line": 94,
+     "line": 96,
      "private": false,
      "doc": "**Stacks Project, Tag 04L2, part (3).** For a geometrically irreducible proper variety over a\nfield `k`, the field of global functions is purely inseparable over `k`.",
      "statement": "theorem isPurelyInseparable_globalSections_of_isProperVariety\n    (k : Type u) [Field k] {X : Scheme.{u}} (f : X ⟶ Spec (.of k))\n    [IsProperVariety k f] [GeometricallyIrreducible f] :\n    letI : Algebra k Γ(X, ⊤) := ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop).hom.toAlgebra\n    IsPurelyInseparable k Γ(X, ⊤)",
@@ -29621,7 +29621,7 @@
     {
      "name": "AlgebraicGeometry.isIso_globalSections_of_geometricallyIntegral",
      "file": "StacksFrontier/AlgebraicGeometry/Variety/SmoothOverField/ProperVarietyGlobalSections.lean",
-     "line": 108,
+     "line": 111,
      "tier": "StacksFrontier",
      "comment": "part (4)",
      "ega": [],
@@ -29789,7 +29789,7 @@
     {
      "name": "AlgebraicGeometry.fg_units_quotient_of_isVariety_of_field_conditions",
      "kind": "theorem",
-     "line": 279,
+     "line": 283,
      "private": false,
      "doc": "**Stacks Project, Tag 04L8.** Let `k` be a field and let `X` be a variety over `k`.  Then the\ngroup of invertible global functions on `X` modulo the constants coming from `k` is finitely\ngenerated as soon as one of the following holds: the integral closure of `k` in `Γ(X, 𝒪_X)` is\n`k`; `k` is algebraically closed in the function field of `X`; `X` is geometrically integral over\n`k`; or no field extension of `k` other than `k` itself admits at every closed point a map to the\nresidue field there compatible with the maps out of `k`.\n\nA variety is integral, hence connected and reduced with a single irreducible component, and its\nstructure morphism is locally of finite type, so Proposition 04L7 under its condition (1) —\n`AlgebraicGeometry.fg_units_quotient_of_integrallyClosed` — applies.  Each of the other three\nconditions is turned into condition (1) by the three lemmas above.",
      "statement": "theorem fg_units_quotient_of_isVariety_of_field_conditions\n    (k : Type u) [Field k] {X : Scheme.{u}} (f : X ⟶ Spec (.of k)) [IsVariety k f] :\n    letI : Algebra k Γ(X, ⊤) := ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop).hom.toAlgebra\n    (integralClosure k Γ(X, ⊤) = ⊥ ∨\n      (letI : Algebra k X.functionField :=\n        ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop ≫\n          X.presheaf.germ ⊤ (genericPoint X) trivial).hom.toAlgebra\n       IsAlgClosedIn k X.functionField) ∨\n      GeometricallyIntegral f ∨\n      (∀ (L : Type u) [Field L] [Algebra k L],\n        (∀ x ∈ closedPoints X, ∃ ι : L →+* X.residueField x,\n          ∀ a : k, ι (algebraMap k L a) = X.Γevaluation x (algebraMap k Γ(X, ⊤) a)) →\n        Function.Surjective (algebraMap k L))) →\n    Group.FG (Γ(X, ⊤)ˣ ⧸ (Units.map\n      (((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop).hom).toMonoidHom).range)",
@@ -30157,7 +30157,7 @@
     {
      "name": "AlgebraicGeometry.GroupoidScheme.translationByPoint_isIso",
      "kind": "lemma",
-     "line": 459,
+     "line": 423,
      "private": false,
      "doc": "**Stacks Project, Tag 04LS.** Translation by a point whose source and target induce\nisomorphisms on residue fields is an automorphism of the arrow scheme.",
      "statement": "public lemma translationByPoint_isIso {S : Scheme.{u}} (G : GroupoidScheme S)\n    (k : Type u) [Field k] (hU : G.objects.left = Spec (.of k))\n    (r : G.arrows.left) [IsIso (G.source.left.residueFieldMap r)]\n    [IsIso (G.target.left.residueFieldMap r)] :\n    IsIso (translationByPoint G k hU r)",
@@ -30171,7 +30171,7 @@
     {
      "name": "AlgebraicGeometry.GroupoidScheme.identity_image_translationByPoint",
      "kind": "lemma",
-     "line": 472,
+     "line": 436,
      "private": false,
      "doc": "**Stacks Project, Tag 04LS.** Translation by `r` maps the identity arrow at the source of\n`r` to `r`.",
      "statement": "public lemma identity_image_translationByPoint {S : Scheme.{u}} (G : GroupoidScheme S)\n    (k : Type u) [Field k] (hU : G.objects.left = Spec (.of k))\n    (r : G.arrows.left) [IsIso (G.source.left.residueFieldMap r)] :\n    (G.identity ≫ translationByPoint G k hU r).left (G.source.left r) = r",
@@ -30824,7 +30824,7 @@
     {
      "name": "TopologicalSpace.IsLocallyNoetherianSpace.locallyConnectedSpace",
      "kind": "theorem",
-     "line": 105,
+     "line": 100,
      "private": false,
      "doc": "**Stacks 04MF.** A locally Noetherian topological space is locally connected.",
      "statement": "theorem IsLocallyNoetherianSpace.locallyConnectedSpace\n    (α : Type*) [TopologicalSpace α] (hα : IsLocallyNoetherianSpace α) :\n    LocallyConnectedSpace α",
@@ -36653,7 +36653,7 @@
     {
      "name": "AlgebraicGeometry.Bootstrap04S6.isAlgebraicSpace_quotientSheaf_groupoidScheme",
      "kind": "theorem",
-     "line": 3606,
+     "line": 3596,
      "private": false,
      "doc": "**Stacks 04S6, condition (2).** Let `(U, R, s, t, c)` be a groupoid scheme over `S` whose\nobject scheme belongs to the big fppf site, such that `s, t` are flat and locally of finite\npresentation and `j = (t, s) : R ⟶ U ×_S U` is an equivalence relation. Then the fppf quotient\nsheaf `U/R` is an algebraic space.",
      "statement": "theorem isAlgebraicSpace_quotientSheaf_groupoidScheme\n    (site : AlgebraicGeometry.BigFppfSite.{u}) (S : Scheme.{u}) (hS : site.Contains S)\n    [HasSheafify (AlgebraicGeometry.BigFppfOver.topology site S hS) (Type u)]\n    (G : Stacks.Groupoids.GroupoidScheme S) (hU : site.Contains G.objects.left)\n    [IsEquivalenceRelation G.target G.source]\n    [Flat G.source.left] [Flat G.target.left]\n    [LocallyOfFinitePresentation G.source.left]\n    [LocallyOfFinitePresentation G.target.left] :\n    AlgebraicGeometry.IsAlgebraicSpace site S hS\n      (Stacks.Groupoids.quotientSheaf (AlgebraicGeometry.BigFppfOver.topology site S hS)\n        (Over.post site.inclusion) (AlgebraicGeometry.groupoidPreRelation G)).obj",
@@ -36667,7 +36667,7 @@
     {
      "name": "AlgebraicGeometry.Space.bootstrap04S6QuotientSheaf",
      "kind": "theorem",
-     "line": 3731,
+     "line": 3721,
      "private": false,
      "doc": "**Stacks 04S6, condition (1).** Let `j : R ⟶ U ×_Z U` be an equivalence relation of\nalgebraic spaces over a presheaf `Z` on the big fppf site of `S`, whose target and source\n`t, s : R ⟶ U` are flat and locally of finite presentation. Then the fppf quotient sheaf `U/R`\nis an algebraic space.\n\nThe proof is the source's: `U` is replaced by an étale atlas `h_{U₀} ⟶ U` (Groupoids in Spaces,\nLemma 046P, `AlgebraicGeometry.Space.isIso_restrictQuotientSheafMap_chartInSliceMap`); the\nrestricted relation `R₀ = U₀ ×_U R ×_U U₀` is then an algebraic space with a monomorphism,\nlocally of finite type, to `U₀ ×_S U₀`, hence representable by Morphisms of Spaces,\nProposition 03XX; and the resulting relation of schemes in the site is condition (2),\n`AlgebraicGeometry.Bootstrap04S6.isAlgebraicSpace_quotientSheaf_of_flat_preRelation`.",
      "statement": "theorem bootstrap04S6QuotientSheaf (site : BigFppfSite.{u}) (S : Scheme.{u})\n    (hS : site.Contains S) : Bootstrap04S6QuotientSheaf site S hS",
@@ -38582,7 +38582,7 @@
     {
      "name": "Stacks.QCoh.exists_categoryData",
      "kind": "theorem",
-     "line": 184,
+     "line": 183,
      "private": false,
      "doc": "**Stacks 04U2.** The category of quasi-coherent pairs over `S` exists together with its\nprojection to the big fppf slice, and its morphisms are the pairs of a morphism of schemes over\n`S` and an `f`-map of modules: each hom-set is identified with these pairs, the identity with the\nidentity `f`-map and composition with the composition of `f`-maps. The description of a hom-set\nas a disjoint union of pullback homs then follows by the pullback–pushforward adjunction.",
      "statement": "public theorem exists_categoryData : Nonempty (CategoryData B S hS)",
@@ -38596,7 +38596,7 @@
     {
      "name": "Stacks.QCoh.homEquivPullbackHom",
      "kind": "def",
-     "line": 240,
+     "line": 239,
      "private": false,
      "doc": "**Stacks 04U2.** A hom-set of the category of quasi-coherent pairs is the disjoint union,\nover the morphisms `f` of the base, of the morphisms from the pullback of the target module\nalong `f` to the source module.",
      "statement": "public noncomputable def homEquivPullbackHom (A C : Object B S hS) :\n    (A ⟶ C) ≃\n      Σ f : A.base ⟶ C.base,\n        (Scheme.Modules.pullback (Object.schemeMap f)).obj C.module ⟶ A.module",
@@ -38616,7 +38616,7 @@
     {
      "name": "Stacks.QCoh.isStronglyCartesian_iff",
      "kind": "theorem",
-     "line": 294,
+     "line": 293,
      "private": false,
      "doc": "**Stacks 04U3.** An arrow of quasi-coherent modules is strongly cartesian if and only if\nits canonical pullback comparison map is an isomorphism.",
      "statement": "public theorem isStronglyCartesian_iff :\n    (projection (B := B) (S := S) (hS := hS)).IsStronglyCartesian\n      ((projection (B := B) (S := S) (hS := hS)).map m) m ↔\n      IsIso ((homEquivPullbackHom A C m).2)",
@@ -40295,7 +40295,7 @@
     {
      "name": "tmul_one_eq_one_tmul_iff",
      "kind": "theorem",
-     "line": 1126,
+     "line": 1122,
      "private": false,
      "doc": "For `g : S`, the identity `g ⊗ 1 = 1 ⊗ g` in `S ⊗[R] S` holds if and only if\n`g = ∑ i, ∑ j, φ (xᵢⱼ) * yᵢ * zⱼ` for some `yᵢ, zⱼ : S` and `xᵢⱼ : R` whose column sums\n`∑ i, φ (xᵢⱼ) * yᵢ` and row sums `∑ j, φ (xᵢⱼ) * zⱼ` all lie in the image of `φ`.",
      "statement": "theorem tmul_one_eq_one_tmul_iff (R S : Type*) [CommRing R] [CommRing S] [Algebra R S] (g : S) :\n    (g ⊗ₜ[R] (1 : S) = (1 : S) ⊗ₜ[R] g) ↔\n    (∃ (n : ℕ) (y z : Fin n → S) (x : Fin n → Fin n → R),\n      g = ∑ i, ∑ j, (algebraMap R S (x i j)) * y i * z j ∧\n      (∀ j, ∃ r : R, ∑ i, (algebraMap R S (x i j)) * y i = algebraMap R S r) ∧\n      (∀ i, ∃ r : R, ∑ j, (algebraMap R S (x i j)) * z j = algebraMap R S r))",
@@ -40315,7 +40315,7 @@
     {
      "name": "epi_card_le",
      "kind": "theorem",
-     "line": 829,
+     "line": 827,
      "private": false,
      "doc": "If `f : R → S` is an epimorphism of commutative rings, then `|S| ≤ |R|`.",
      "statement": "theorem epi_card_le (R S : Type u) [CommRing R] [CommRing S] (f : R →+* S)\n    (hf : Epi (CommRingCat.ofHom f)) :\n    Cardinal.mk S ≤ Cardinal.mk R",
@@ -44593,7 +44593,7 @@
     {
      "name": "AlgebraicGeometry.Stack.isTwoFibreProduct_functorialitySquare_of_isPullback",
      "kind": "def",
-     "line": 523,
+     "line": 514,
      "private": false,
      "doc": "**Stacks 04ZN.** Let `φ : (U, R, s, t, c) ⟶ (U', R', s', t', c')` be a morphism of groupoids in\nalgebraic spaces over an algebraic space `B` over a scheme `S` of a big fppf site, and suppose the\nsquare formed by the two **source** maps,\n\n```\nR ---f---> R'\n|          |\ns          s'\nv          v\nU ---f---> U'\n```\n\nis cartesian. Then the square\n\n```\n𝒮_U ----π----> [U/R]\n |              |\n𝒮_f            [φ]\n v              v\n𝒮_{U'} --π'--> [U'/R']\n```\n\nof the projections of Stacks 044R, the induced 1-morphism of Stacks 046Q and the 1-morphism of\nStacks 0458 **is a 2-fibre product** in the 2-category of stacks in groupoids over the big fppf\nsite.\n\nBoth halves of the proof consume the cartesian source square and nothing else:\n`AlgebraicGeometry.Stack.functorialityComparison_full` for fullness of the comparison\n1-morphism — and faithfulness is free — and\n`AlgebraicGeometry.Stack.locallyEssSurjOnFibers_functorialityComparison` for local essential\nsurjectivity on fibres. The reduction of the 2-fibre product property to those two is\n`AlgebraicGeometry.Stack.isTwoFibreProduct_functorialitySquare`.",
      "statement": "noncomputable def isTwoFibreProduct_functorialitySquare_of_isPullback (φ : Hom G G')\n    (hφ : IsPullback φ.toGroupoidHom.mapArrows G.source.hom G'.source.hom\n      φ.toGroupoidHom.mapObjects) :\n    Bicategory.IsTwoFibreProduct (functorialitySquare φ)",
@@ -44964,7 +44964,7 @@
     {
      "name": "AlgebraicGeometry.Stack.AlgebraicStacks.full_and_faithful_homFunctor_of_isMonomorphism",
      "kind": "theorem",
-     "line": 335,
+     "line": 336,
      "private": false,
      "doc": "**The implication (1) ⟹ (2) of Stacks 04ZZ: a monomorphism of algebraic stacks is fully\nfaithful.** A 1-morphism of algebraic stacks over `S` which is a monomorphism in the sense of\n**Stacks 04ZW** has fully faithful underlying functor.\n\nThis is `AlgebraicGeometry.Stack.full_and_faithful_homFunctor_of_mono_representingMaps`\n(**Stacks 05UK** with Stacks 003Z) read in the 2-category of algebraic stacks of Stacks 03YP. The\nrepresentability witness is the first conjunct of Stacks 04ZW, and its second conjunct gives the\nmonomorphy of each representing structural morphism in the category of algebraic spaces over `S`,\nwhich **Stacks 042M** turns into monomorphy of the underlying morphism of presheaves.",
      "statement": "theorem full_and_faithful_homFunctor_of_isMonomorphism (f : 𝒳 ⟶ 𝒴)\n    (hf : IsMonomorphism B S hS f) :\n    (CatFiberedInGroupoids.homFunctor f.hom).Full ∧\n      (CatFiberedInGroupoids.homFunctor f.hom).Faithful",

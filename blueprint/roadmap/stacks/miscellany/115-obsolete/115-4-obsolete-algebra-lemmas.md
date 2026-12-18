@@ -8,13 +8,13 @@ proof: formalized
 
 # 115.4 Obsolete algebra lemmas
 
-Section 115.4 of the Stacks Project, [Tag 088X](https://stacks.math.columbia.edu/tag/088X). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 115.4 of the Stacks Project, [Tag 088X](https://stacks.math.columbia.edu/tag/088X). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0GAC, a lemma
 
 [Tag 0GAC](https://stacks.math.columbia.edu/tag/0GAC) in the Stacks Project.
 
-**`Stacks.LocalCohomology.UniformityIII.DualSituation.exists_sum_powQuotSmul`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/LocalCohomology/BitUniformityIII/DivisibleMaps.lean, line 355](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/LocalCohomology/BitUniformityIII/DivisibleMaps.lean#L355). The attribute's comment: “with max(d, 1) in place of d, since at d = 0 the source's own argument reaches only level n - 2c while the source states n - c; its one open input is the level-(n-2c) section σ' of p^*(M^∨) produced by factoring through can, hypothesis `hσ`”.
+**`Stacks.LocalCohomology.UniformityIII.DualSituation.exists_sum_powQuotSmul`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/LocalCohomology/BitUniformityIII/DivisibleMaps.lean, line 355](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/LocalCohomology/BitUniformityIII/DivisibleMaps.lean#L355). The attribute's comment: “with max(d, 1) in place of d, since at d = 0 the source's own argument reaches only level n - 2c while the source states n - c; its one open input is the level-(n-2c) section σ' of p^*(M^∨) produced by factoring through can, hypothesis `hσ`”.
 
 > **Stacks Project, Tag 0GAC.** With `q₀ = q(S)` and `d = d(S)`, let `M` be an
 > `(A, n, c)`-module and `φ : M → Iⁿ/I^{2n}` an `A`-linear map. Write `D = max(d, 1)` and assume
@@ -65,7 +65,7 @@ theorem exists_sum_powQuotSmul (M : ANCModule I n c)
         ∑ i, (powQuotSmul I (ha i) hgf).comp (ψ i)
 ```
 
-**`Stacks.LocalCohomology.UniformityIII.exists_sum_powQuotSmul_blowup`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/LocalCohomology/BitUniformityIII/DivisibleMapsBlowup.lean, line 66](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/LocalCohomology/BitUniformityIII/DivisibleMapsBlowup.lean#L66).
+**`Stacks.LocalCohomology.UniformityIII.exists_sum_powQuotSmul_blowup`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/LocalCohomology/BitUniformityIII/DivisibleMapsBlowup.lean, line 66](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/LocalCohomology/BitUniformityIII/DivisibleMapsBlowup.lean#L66).
 
 > Let `A` be a Noetherian ring, `I ⊆ A` an ideal, `q₀ = q(S)` and `d = d(S)` the integers
 > attached to the blowing up of `Spec(A)` in `I` (`qS I` and `fibreDim I`), `M` an
@@ -93,4 +93,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 115.4, Tag 088X](https://stacks.math.columbia.edu/tag/088X)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

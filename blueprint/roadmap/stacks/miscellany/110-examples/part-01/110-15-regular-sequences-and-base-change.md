@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.15 Regular sequences and base change
 
-Section 110.15 of the Stacks Project, [Tag 063Z](https://stacks.math.columbia.edu/tag/063Z). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 110.15 of the Stacks Project, [Tag 063Z](https://stacks.math.columbia.edu/tag/063Z). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0640, a lemma
 
 [Tag 0640](https://stacks.math.columbia.edu/tag/0640) in the Stacks Project.
 
-**`Stacks.Examples.exists_regularSequence_with_common_annihilator_mod_last`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Flatness/StrangeRegularSequence.lean, line 922](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Flatness/StrangeRegularSequence.lean#L922).
+**`Stacks.Examples.exists_regularSequence_with_common_annihilator_mod_last`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Flatness/StrangeRegularSequence.lean, line 922](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/Flatness/StrangeRegularSequence.lean#L922).
 
 > A regular sequence in a local ring can have its first two terms annihilate a common nonzero
 > element modulo its last term.
@@ -34,7 +34,7 @@ theorem exists_regularSequence_with_common_annihilator_mod_last :
 
 [Tag 0641](https://stacks.math.columbia.edu/tag/0641) in the Stacks Project.
 
-**`Stacks.Examples.exists_regular_sequence_flat_quotient_not_koszulRegular_fiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Flatness/RegularSequenceClosedFibre.lean, line 65](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Flatness/RegularSequenceClosedFibre.lean#L65).
+**`Stacks.Examples.exists_regular_sequence_flat_quotient_not_koszulRegular_fiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Flatness/RegularSequenceClosedFibre.lean, line 65](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/Flatness/RegularSequenceClosedFibre.lean#L65).
 
 > A regular sequence in a local ring can give a flat quotient over a local
 > base while its closed-fiber sequence fails even Koszul regularity.
@@ -63,4 +63,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.15, Tag 063Z](https://stacks.math.columbia.edu/tag/063Z)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

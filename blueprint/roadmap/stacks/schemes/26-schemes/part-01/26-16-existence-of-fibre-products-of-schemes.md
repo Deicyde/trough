@@ -8,7 +8,7 @@ proof: formalized
 
 # 26.16 Existence of fibre products of schemes
 
-Section 26.16 of the Stacks Project, [Tag 01JL](https://stacks.math.columbia.edu/tag/01JL). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier) and 3 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 26.16 of the Stacks Project, [Tag 01JL](https://stacks.math.columbia.edu/tag/01JL). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier) and 3 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 01JM, a lemma
 
@@ -16,15 +16,15 @@ Section 26.16 of the Stacks Project, [Tag 01JL](https://stacks.math.columbia.edu
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.instHasFiniteLimitsScheme`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=AlgebraicGeometry.instHasFiniteLimitsScheme#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch26.lean, line 331](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch26.lean#L331) (StacksFrontier): “finite limits”. References: EGA I (3.2.6), “more general”; EGA I (3.3.5), “more general”.
-- [`AlgebraicGeometry.specZIsTerminal`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=AlgebraicGeometry.specZIsTerminal#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch26.lean, line 332](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch26.lean#L332) (StacksFrontier): “the final object `Spec ℤ`”. References: EGA I (3.3.15).
-- [`AlgebraicGeometry.Scheme.Pullback.instHasPullbacks`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=AlgebraicGeometry.Scheme.Pullback.instHasPullbacks#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch26.lean, line 333](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/MathlibRegistrations/Ch26.lean#L333) (StacksFrontier): “fibre products”. References: EGA I (3.2.6); EGA I (3.3.5), “existence for n = 2”.
+- [`AlgebraicGeometry.instHasFiniteLimitsScheme`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=AlgebraicGeometry.instHasFiniteLimitsScheme#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch26.lean, line 333](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/MathlibRegistrations/Ch26.lean#L333) (StacksFrontier): “finite limits”. References: EGA I (3.2.6), “more general”; EGA I (3.3.5), “more general”.
+- [`AlgebraicGeometry.specZIsTerminal`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=AlgebraicGeometry.specZIsTerminal#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch26.lean, line 334](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/MathlibRegistrations/Ch26.lean#L334) (StacksFrontier): “the final object `Spec ℤ`”. References: EGA I (3.3.15).
+- [`AlgebraicGeometry.Scheme.Pullback.instHasPullbacks`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=AlgebraicGeometry.Scheme.Pullback.instHasPullbacks#doc) registered with `add_to_stacks` in [StacksFrontier/MathlibRegistrations/Ch26.lean, line 335](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/MathlibRegistrations/Ch26.lean#L335) (StacksFrontier): “fibre products”. References: EGA I (3.2.6); EGA I (3.3.5), “existence for n = 2”.
 
 ## Tag 01JN, a remark
 
 [Tag 01JN](https://stacks.math.columbia.edu/tag/01JN) in the Stacks Project.
 
-**`AlgebraicGeometry.Scheme.isPullback_toLRSHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/LocallyRingedSpaceFibreProduct.lean, line 477](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Limits/LocallyRingedSpaceFibreProduct.lean#L477).
+**`AlgebraicGeometry.Scheme.isPullback_toLRSHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/LocallyRingedSpaceFibreProduct.lean, line 477](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Limits/LocallyRingedSpaceFibreProduct.lean#L477).
 
 > The fibre product of two morphisms of schemes, formed in `Scheme`, is already the fibre
 > product in locally ringed spaces. Neither leg of the cospan is assumed to be
@@ -35,7 +35,7 @@ theorem isPullback_toLRSHom {X Y S : Scheme.{u}} (f : X ⟶ S) (g : Y ⟶ S) :
     IsPullback (pullback.fst f g).toLRSHom (pullback.snd f g).toLRSHom f.toLRSHom g.toLRSHom
 ```
 
-**`AlgebraicGeometry.LocallyRingedSpace.hasPullback_of_scheme`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/LocallyRingedSpaceFibreProduct.lean, line 518](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Limits/LocallyRingedSpaceFibreProduct.lean#L518).
+**`AlgebraicGeometry.LocallyRingedSpace.hasPullback_of_scheme`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Limits/LocallyRingedSpaceFibreProduct.lean, line 518](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Limits/LocallyRingedSpaceFibreProduct.lean#L518).
 
 > The fibre product of two morphisms of schemes exists in the category of locally ringed
 > spaces.
@@ -52,4 +52,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 26.16, Tag 01JL](https://stacks.math.columbia.edu/tag/01JL)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

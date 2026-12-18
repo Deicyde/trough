@@ -8,13 +8,13 @@ proof: formalized
 
 # 31.37 Modifications
 
-Section 31.37 of the Stacks Project, [Tag 0AYN](https://stacks.math.columbia.edu/tag/0AYN). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 31.37 of the Stacks Project, [Tag 0AYN](https://stacks.math.columbia.edu/tag/0AYN). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0AYP, a lemma
 
 [Tag 0AYP](https://stacks.math.columbia.edu/tag/0AYP) in the Stacks Project.
 
-**`Stacks.ProjectiveBundleSplitting.exists_modification_hasInvertibleFiltration'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProjectiveBundleSplitting/InvertibleFiltration.lean, line 47](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ProjectiveBundleSplitting/InvertibleFiltration.lean#L47).
+**`Stacks.ProjectiveBundleSplitting.exists_modification_hasInvertibleFiltration'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProjectiveBundleSplitting/InvertibleFiltration.lean, line 47](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/ProjectiveBundleSplitting/InvertibleFiltration.lean#L47).
 
 > **Stacks Project, Tag 0AYP.** Let `X` be an integral scheme and `ℰ` a finite locally free
 > `𝒪_X`-module of rank `r`. There is a modification `f : X' ⟶ X` such that `f^*ℰ` has a filtration
@@ -36,7 +36,7 @@ theorem exists_modification_hasInvertibleFiltration' (r : ℕ) (X : Scheme.{u}) 
 
 [Tag 0C4V](https://stacks.math.columbia.edu/tag/0C4V) in the Stacks Project.
 
-**`Stacks.Divisors.exists_proper_modification_resolving_partialMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/Modification/RationalMap.lean, line 63](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Divisors/Modification/RationalMap.lean#L63).
+**`Stacks.Divisors.exists_proper_modification_resolving_partialMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/Modification/RationalMap.lean, line 63](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Divisors/Modification/RationalMap.lean#L63).
 
 > **Stacks Project, Tag 0C4V.** An `S`-rational map from a Noetherian scheme `X` to a scheme
 > `Y` proper over `S` (with structure morphisms `sX` and `sY`) extends to an `S`-morphism after a
@@ -60,4 +60,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 31.37, Tag 0AYN](https://stacks.math.columbia.edu/tag/0AYN)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

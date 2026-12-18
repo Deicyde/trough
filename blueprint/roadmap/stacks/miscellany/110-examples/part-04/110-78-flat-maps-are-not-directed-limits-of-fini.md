@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.78 Flat maps are not directed limits of finitely presented flat maps
 
-Section 110.78 of the Stacks Project, [Tag 0ATE](https://stacks.math.columbia.edu/tag/0ATE). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 110.78 of the Stacks Project, [Tag 0ATE](https://stacks.math.columbia.edu/tag/0ATE). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0ATF, a lemma
 
 [Tag 0ATF](https://stacks.math.columbia.edu/tag/0ATF) in the Stacks Project.
 
-**`Stacks.Examples.exists_flat_algebra_not_filteredColimit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Flatness/FlatAlgebraNotFilteredColimitAlternatives.lean, line 43](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Flatness/FlatAlgebraNotFilteredColimitAlternatives.lean#L43).
+**`Stacks.Examples.exists_flat_algebra_not_filteredColimit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Flatness/FlatAlgebraNotFilteredColimitAlternatives.lean, line 43](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/Flatness/FlatAlgebraNotFilteredColimitAlternatives.lean#L43).
 
 > There is a commutative ring with a flat algebra which is the colimit of no filtered diagram of
 > finitely presented flat algebras; the ring may be chosen to be a finite type algebra over `𝔽_p`
@@ -51,4 +51,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.78, Tag 0ATE](https://stacks.math.columbia.edu/tag/0ATE)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

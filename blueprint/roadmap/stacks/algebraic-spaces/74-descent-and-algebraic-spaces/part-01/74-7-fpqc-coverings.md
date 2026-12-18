@@ -8,13 +8,13 @@ proof: formalized
 
 # 74.7 Fpqc coverings
 
-Section 74.7 of the Stacks Project, [Tag 04P0](https://stacks.math.columbia.edu/tag/04P0). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 74.7 of the Stacks Project, [Tag 04P0](https://stacks.math.columbia.edu/tag/04P0). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 04P1, a lemma
 
 [Tag 04P1](https://stacks.math.columbia.edu/tag/04P1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.existsUnique_openSubspace_of_fpqcCovering`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FpqcOpenSubspaceDescent.lean, line 420](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FpqcOpenSubspaceDescent.lean#L420).
+**`AlgebraicGeometry.Space.existsUnique_openSubspace_of_fpqcCovering`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FpqcOpenSubspaceDescent.lean, line 420](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/FpqcOpenSubspaceDescent.lean#L420).
 
 > A family of open subspaces `Wᵢ i` of the members of an fpqc covering `f i : Tᵢ i ⟶ T` whose
 > two pullbacks to each `Tᵢ i ×_T Tᵢ j` agree is the family of preimages of a unique open subspace
@@ -39,7 +39,7 @@ public theorem existsUnique_openSubspace_of_fpqcCovering
 
 [Tag 04P2](https://stacks.math.columbia.edu/tag/04P2) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.existsUnique_desc_of_fpqcCovering`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FpqcMorphismDescent.lean, line 486](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/FpqcMorphismDescent.lean#L486).
+**`AlgebraicGeometry.Space.existsUnique_desc_of_fpqcCovering`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FpqcMorphismDescent.lean, line 486](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/FpqcMorphismDescent.lean#L486).
 
 > **Stacks 04P2.** For an fpqc covering `{X i ⟶ Y}` of algebraic spaces over `S` and an
 > algebraic space `Z` over `S`, the diagram
@@ -73,4 +73,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 74.7, Tag 04P0](https://stacks.math.columbia.edu/tag/04P0)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

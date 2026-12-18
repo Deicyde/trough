@@ -8,13 +8,13 @@ proof: formalized
 
 # 67.29 Constructible sets
 
-Section 67.29 of the Stacks Project, [Tag 0ECV](https://stacks.math.columbia.edu/tag/0ECV). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 67.29 of the Stacks Project, [Tag 0ECV](https://stacks.math.columbia.edu/tag/0ECV). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0ECW, a lemma
 
 [Tag 0ECW](https://stacks.math.columbia.edu/tag/0ECW) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEtaleLocallyConstructible_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/ConstructibleSets.lean, line 176](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/ConstructibleSets.lean#L176).
+**`AlgebraicGeometry.Space.isEtaleLocallyConstructible_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/ConstructibleSets.lean, line 176](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/ConstructibleSets.lean#L176).
 
 > **Stacks 0ECW.** The inverse image of an étale-locally constructible subset of the points
 > of an algebraic space over `S` under a morphism of algebraic spaces is étale locally
@@ -37,7 +37,7 @@ theorem isEtaleLocallyConstructible_preimage
 
 [Tag 0ECX](https://stacks.math.columbia.edu/tag/0ECX) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEtaleLocallyConstructible_image`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/ConstructibleSets.lean, line 217](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/ConstructibleSets.lean#L217). References: EGA IV (1.8.4); EGA IV (1.8.4.1); EGA IV (9.5.1); SGA 1 IV (6.2).
+**`AlgebraicGeometry.Space.isEtaleLocallyConstructible_image`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/ConstructibleSets.lean, line 217](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/ConstructibleSets.lean#L217). References: EGA IV (1.8.4); EGA IV (1.8.4.1); EGA IV (9.5.1); SGA 1 IV (6.2).
 
 > **Stacks 0ECX, Chevalley's theorem for algebraic spaces.** The image of an étale-locally
 > constructible subset of the points of an algebraic space over `S` under a quasi-compact
@@ -68,4 +68,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 67.29, Tag 0ECV](https://stacks.math.columbia.edu/tag/0ECV)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

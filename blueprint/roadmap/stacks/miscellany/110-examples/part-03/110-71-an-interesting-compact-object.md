@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.71 An interesting compact object
 
-Section 110.71 of the Stacks Project, [Tag 09R4](https://stacks.math.columbia.edu/tag/09R4). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 110.71 of the Stacks Project, [Tag 09R4](https://stacks.math.columbia.edu/tag/09R4). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 09R5, a lemma
 
 [Tag 09R5](https://stacks.math.columbia.edu/tag/09R5) in the Stacks Project.
 
-**`Stacks.Examples.exists_isCompactObject_not_representable_by_finite_gradedProjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Algebra/CompactObjectNoFiniteProjectiveModel.lean, line 1082](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Algebra/CompactObjectNoFiniteProjectiveModel.lean#L1082).
+**`Stacks.Examples.exists_isCompactObject_not_representable_by_finite_gradedProjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Algebra/CompactObjectNoFiniteProjectiveModel.lean, line 1082](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/Algebra/CompactObjectNoFiniteProjectiveModel.lean#L1082).
 
 > **[Stacks, Tag 09R5].** *"There exists a differential graded algebra `(A, d)` and a compact
 > object `E` of `D(A, d)` such that `E` cannot be represented by a finite and graded projective
@@ -43,4 +43,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.71, Tag 09R4](https://stacks.math.columbia.edu/tag/09R4)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

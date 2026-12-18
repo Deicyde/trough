@@ -8,13 +8,13 @@ proof: formalized
 
 # 85.30 Descent data give equivalence relations
 
-Section 85.30 of the Stacks Project, [Tag 024D](https://stacks.math.columbia.edu/tag/024D). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 85.30 of the Stacks Project, [Tag 024D](https://stacks.math.columbia.edu/tag/024D). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 024E, a lemma
 
 [Tag 024E](https://stacks.math.columbia.edu/tag/024E) in the Stacks Project.
 
-**`CategoryTheory.SimplicialObject.isEquivalenceRelation_faceMaps_of_equifibered`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Simplicial/CechNerveEquivalenceRelation.lean, line 583](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Simplicial/CechNerveEquivalenceRelation.lean#L583). References: SGA 4 I (10.9), “special case”.
+**`CategoryTheory.SimplicialObject.isEquivalenceRelation_faceMaps_of_equifibered`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Simplicial/CechNerveEquivalenceRelation.lean, line 583](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Simplicial/CechNerveEquivalenceRelation.lean#L583). References: SGA 4 I (10.9), “special case”.
 
 > If a simplicial object maps cartesianly to the Čech nerve of `f`, its two
 > face maps from degree one form an internal equivalence relation.
@@ -33,4 +33,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 85.30, Tag 024D](https://stacks.math.columbia.edu/tag/024D)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

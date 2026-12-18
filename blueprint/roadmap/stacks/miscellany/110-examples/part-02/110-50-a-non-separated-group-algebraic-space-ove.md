@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.50 A non-separated group algebraic space over a field
 
-Section 110.50 of the Stacks Project, [Tag 06E9](https://stacks.math.columbia.edu/tag/06E9). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 110.50 of the Stacks Project, [Tag 06E9](https://stacks.math.columbia.edu/tag/06E9). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 06EA, a lemma
 
 [Tag 06EA](https://stacks.math.columbia.edu/tag/06EA) in the Stacks Project.
 
-**`Stacks.Examples.NonSeparatedGroupSpace.exists_isFiniteType_groupAlgebraicSpace_not_isSeparatedOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Spaces/NonSeparatedGroupSpace.lean, line 823](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Spaces/NonSeparatedGroupSpace.lean#L823).
+**`Stacks.Examples.NonSeparatedGroupSpace.exists_isFiniteType_groupAlgebraicSpace_not_isSeparatedOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Spaces/NonSeparatedGroupSpace.lean, line 823](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/Spaces/NonSeparatedGroupSpace.lean#L823).
 
 > **Stacks Project, Tag 06EA.** Over a field of characteristic zero there is a group
 > algebraic space of finite type over the field which is neither separated, nor quasi-separated,
@@ -45,4 +45,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.50, Tag 06E9](https://stacks.math.columbia.edu/tag/06E9)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

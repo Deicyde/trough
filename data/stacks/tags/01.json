@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "0100",
@@ -794,6 +794,10 @@
       },
       {
        "ref": "7 VII 3.2",
+       "comment": "special case"
+      },
+      {
+       "ref": "7 VII 3.4",
        "comment": "special case"
       }
      ]
@@ -6643,7 +6647,7 @@
     {
      "name": "CategoryTheory.Functor.rightDerivedK",
      "kind": "def",
-     "line": 263,
+     "line": 253,
      "private": false,
      "doc": "**Stacks 0157(1), case (1) of Situation 05T4.** A right derived functor of the additive\nfunctor `F : A ⥤ B`: the partial functor `RF` of `F : K(A) ⥤ D(B)` relative to the\nquasi-isomorphisms `Qis(A)`, defined on the full subcategory of the objects of `K(A)` at which it\nis defined.",
      "statement": "noncomputable def rightDerivedK :\n    ((Fbig F).rightDerivedDomain (qisBig A)).FullSubcategory ⥤ DerivedCategory B",
@@ -6657,7 +6661,7 @@
     {
      "name": "CategoryTheory.Functor.rightDerivedKPlus",
      "kind": "def",
-     "line": 274,
+     "line": 263,
      "private": false,
      "doc": "**Stacks 0157(1), case (2) of Situation 05T4.** A right derived functor of the additive\nfunctor `F : A ⥤ B`: the partial functor `RF` of `F⁺ : K⁺(A) ⥤ D⁺(B)` relative to the\nquasi-isomorphisms `Qis⁺(A)`, defined on the full subcategory of the objects of `K⁺(A)` at which\nit is defined.",
      "statement": "noncomputable def rightDerivedKPlus :\n    ((Fplus F).rightDerivedDomain (qisPlus A)).FullSubcategory ⥤ Dplus B",
@@ -6671,7 +6675,7 @@
     {
      "name": "CategoryTheory.Functor.leftDerivedK",
      "kind": "def",
-     "line": 285,
+     "line": 274,
      "private": false,
      "doc": "**Stacks 0157(2), case (3) of Situation 05T4.** A left derived functor of the additive\nfunctor `F : A ⥤ B`: the partial functor `LF` of `F : K(A) ⥤ D(B)` relative to the\nquasi-isomorphisms `Qis(A)`, defined on the full subcategory of the objects of `K(A)` at which it\nis defined.",
      "statement": "noncomputable def leftDerivedK :\n    ((Fbig F).leftDerivedDomain (qisBig A)).FullSubcategory ⥤ DerivedCategory B",
@@ -6685,7 +6689,7 @@
     {
      "name": "CategoryTheory.Functor.leftDerivedKMinus",
      "kind": "def",
-     "line": 296,
+     "line": 284,
      "private": false,
      "doc": "**Stacks 0157(2), case (4) of Situation 05T4.** A left derived functor of the additive\nfunctor `F : A ⥤ B`: the partial functor `LF` of `F⁻ : K⁻(A) ⥤ D⁻(B)` relative to the\nquasi-isomorphisms `Qis⁻(A)`, defined on the full subcategory of the objects of `K⁻(A)` at which\nit is defined.",
      "statement": "noncomputable def leftDerivedKMinus :\n    ((Fminus F).leftDerivedDomain (qisMinus A)).FullSubcategory ⥤ Dminus B",
@@ -6699,7 +6703,7 @@
     {
      "name": "CategoryTheory.Functor.IsRightAcyclic",
      "kind": "def",
-     "line": 307,
+     "line": 295,
      "private": false,
      "doc": "**Stacks 0157(3).** An object `X` of `A` is *right acyclic for `F`*, or *acyclic for `RF`*,\nif `X[0]` computes `RF`: the right derived functor of `F⁺ : K⁺(A) ⥤ D⁺(B)` relative to\n`Qis⁺(A)` is defined at `X[0]` and the canonical map `F(X[0]) ⟶ RF(X[0])` is an isomorphism\n(Stacks 05SX).",
      "statement": "def IsRightAcyclic : ObjectProperty A",
@@ -6713,7 +6717,7 @@
     {
      "name": "CategoryTheory.Functor.isRightAcyclic_iff_computesRightDerived_K",
      "kind": "theorem",
-     "line": 313,
+     "line": 301,
      "private": false,
      "doc": "**Stacks 0157(3), the two right derived functors.** `X` is right acyclic for `F` exactly\nwhen `X[0]` computes the right derived functor of `F : K(A) ⥤ D(B)` relative to `Qis(A)`.",
      "statement": "theorem isRightAcyclic_iff_computesRightDerived_K (X : A) :\n    F.IsRightAcyclic X ↔\n      (Fbig F).ComputesRightDerived (qisBig A) ((HomotopyCategory.singleFunctor A 0).obj X)",
@@ -6727,7 +6731,7 @@
     {
      "name": "CategoryTheory.Functor.IsLeftAcyclic",
      "kind": "def",
-     "line": 324,
+     "line": 312,
      "private": false,
      "doc": "**Stacks 0157(4).** An object `X` of `A` is *left acyclic for `F`*, or *acyclic for `LF`*,\nif `X[0]` computes `LF`: the left derived functor of `F⁻ : K⁻(A) ⥤ D⁻(B)` relative to\n`Qis⁻(A)` is defined at `X[0]` and the canonical map `LF(X[0]) ⟶ F(X[0])` is an isomorphism\n(Stacks 05SX).",
      "statement": "def IsLeftAcyclic : ObjectProperty A",
@@ -6741,7 +6745,7 @@
     {
      "name": "CategoryTheory.Functor.isLeftAcyclic_iff_computesLeftDerived_K",
      "kind": "theorem",
-     "line": 330,
+     "line": 318,
      "private": false,
      "doc": "**Stacks 0157(4), the two left derived functors.** `X` is left acyclic for `F` exactly when\n`X[0]` computes the left derived functor of `F : K(A) ⥤ D(B)` relative to `Qis(A)`.",
      "statement": "theorem isLeftAcyclic_iff_computesLeftDerived_K (X : A) :\n    F.IsLeftAcyclic X ↔\n      (Fbig F).ComputesLeftDerived (qisBig A) ((HomotopyCategory.singleFunctor A 0).obj X)",
@@ -8564,7 +8568,7 @@
     {
      "name": "SSet.skeleton_obj_eq_top_and_hasDimensionLE",
      "kind": "theorem",
-     "line": 970,
+     "line": 971,
      "private": false,
      "doc": "**Stacks 017T**.\nThe sub-simplicial set generated by the simplices of `X` in degrees at most `n` is\n`X.skeleton (n + 1)`. It agrees with `X` through degree `n`, and every simplex in a higher degree\nis degenerate.",
      "statement": "public theorem skeleton_obj_eq_top_and_hasDimensionLE (X : SSet.{u}) (n : ℕ) :\n    (∀ i : ℕ, i ≤ n → (X.skeleton (n + 1)).obj (op (SimplexCategory.mk i)) = ⊤) ∧\n      HasDimensionLE (X.skeleton (n + 1) : SSet) n",
@@ -9176,7 +9180,7 @@
     {
      "name": "CategoryTheory.SimplicialObject.Truncated.underCocone_isColimit",
      "kind": "theorem",
-     "line": 876,
+     "line": 877,
      "private": false,
      "doc": "**Stacks 018M**.\nLet `C` be a category and let `U` be an `m`-truncated simplicial object of `C`. For an object\n`[n]` of `Δ_{≤ m}` the cocone `underCocone`, with apex `U_n` and leg `U(α) : U_k → U_n` at an\nobject `α : [n] → [k]`, exhibits `U_n` as the colimit of the diagram `U(n)`.",
      "statement": "theorem underCocone_isColimit : Nonempty (IsColimit (underCocone U n))",
@@ -9216,7 +9220,7 @@
     {
      "name": "SSet.Truncated.mem_degenerate_sk_obj",
      "kind": "theorem",
-     "line": 936,
+     "line": 937,
      "private": false,
      "doc": "**Stacks 018O**.\nFor an `m`-truncated simplicial set `U` and `n > m`, every `n`-simplex of\n`i_{m!} U = (SSet.Truncated.sk m).obj U` is degenerate.",
      "statement": "theorem mem_degenerate_sk_obj (m : ℕ) (U : SSet.Truncated m) (n : ℕ) (hn : m < n)\n    (x : ((Truncated.sk m).obj U).obj (op (SimplexCategory.mk n))) :\n    x ∈ ((Truncated.sk m).obj U).degenerate n",
@@ -9336,7 +9340,7 @@
     {
      "name": "CategoryTheory.SimplicialObject.nonempty_representableBy_hom_sk_stdSimplex",
      "kind": "theorem",
-     "line": 798,
+     "line": 799,
      "private": false,
      "doc": "**Stacks 018V**.\nLet `V` be a simplicial object of a category `C` and let `n m : ℕ`, and assume the `n`-th\ncoskeleton of `C` exists pointwise, as it does when `C` has finite limits. Then the object of\n`m`-simplices of `cosk_n sk_n V` represents the presheaf\n`X ↦ Mor_{Simp(C)}(X × i_{n!} sk_n Δ[m], V)` on `C`, equally\n`X ↦ Mor_{SSet}(i_{n!} sk_n Δ[m], V ⋙ coyoneda.obj (op X))`; that is,\n`(cosk_n sk_n V)_m = Hom(i_{n!} sk_n Δ[m], V)₀`. For `m = n + 1` the simplicial\nset `i_{n!} sk_n Δ[n + 1]` is the boundary `∂Δ[n + 1]`, and a morphism\n`X ⟶ (cosk_n sk_n V)_{n + 1}` is a matching family of `(n + 1)`-simplices of `V` with values in\n`X`.",
      "statement": "public theorem nonempty_representableBy_hom_sk_stdSimplex {C : Type u} [Category.{v} C] (n : ℕ)\n    [∀ F : (SimplexCategory.Truncated n)ᵒᵖ ⥤ C,\n      (SimplexCategory.Truncated.inclusion n).op.HasPointwiseRightKanExtension F]\n    (V : SimplicialObject C) (m : ℕ) :\n    Nonempty ((coyoneda ⋙ (Functor.whiskeringLeft SimplexCategoryᵒᵖ C (Type v)).obj V ⋙\n      coyoneda.obj (op ((sk n).obj Δ[m]))).RepresentableBy (((cosk n).obj V) _⦋m⦌))",
@@ -9976,7 +9980,7 @@
     {
      "name": "CategoryTheory.SimplicialObject.homotopyEquivalence_proj_cylinder",
      "kind": "theorem",
-     "line": 486,
+     "line": 481,
      "private": false,
      "doc": "The projection from the cylinder `U × Δ[1]` is a homotopy equivalence, with either vertex\ninclusion as a homotopy inverse. Let `U` be a simplicial object of a category `C`, and let `X`\nbe a cylinder on `U`: a simplicial object together with morphisms `ι m α : U_m ⟶ X_m`, one for\neach `m`-simplex `α` of `Δ[1]`, which exhibit `X_m` as the coproduct `∐_{α ∈ Δ[1]_m} U_m` and\nsatisfy `ι m α ≫ X(φ) = U(φ) ≫ ι m' (Δ[1](φ) α)`; this is the product `U × Δ[1]` of\n[Stacks, Tag 017C]. Let `π : X ⟶ U` be the projection, the identity on each summand, and let\n`e₀, e₁ : U ⟶ X` be the two vertex inclusions, in degree `m` the inclusions of the summands\nindexed by the constant `m`-simplices `SSet.stdSimplex.const 1 0 m` and\n`SSet.stdSimplex.const 1 1 m` of `Δ[1]`. Then `π ∘ e₀ = π ∘ e₁ = id_U`, the composite `e₀ ∘ π`\nadmits a homotopy to `id_X`, and `id_X` admits a homotopy to `e₁ ∘ π`. In particular `π` is a\nhomotopy equivalence ([Stacks, Tag 019N]), so `U × Δ[1]` is homotopy equivalent to `U`.",
      "statement": "public theorem homotopyEquivalence_proj_cylinder\n    (ι : ∀ m : SimplexCategoryᵒᵖ, (Δ[1] : SSet.{w}).obj m → (U.obj m ⟶ X.obj m))\n    (hX : ∀ m : SimplexCategoryᵒᵖ,\n      IsColimit (Cofan.mk (f := fun _ : (Δ[1] : SSet.{w}).obj m => U.obj m) (X.obj m) (ι m)))\n    (hι : ∀ {m m' : SimplexCategoryᵒᵖ} (φ : m ⟶ m') (α : (Δ[1] : SSet.{w}).obj m),\n      ι m α ≫ X.map φ = U.map φ ≫ ι m' ((Δ[1] : SSet.{w}).map φ α))\n    (π : X ⟶ U) (e₀ e₁ : U ⟶ X)\n    (hπ : ∀ (m : SimplexCategoryᵒᵖ) (α : (Δ[1] : SSet.{w}).obj m),\n      ι m α ≫ π.app m = 𝟙 (U.obj m))\n    (he₀ : ∀ m : SimplexCategoryᵒᵖ, e₀.app m = ι m (stdSimplex.const 1 0 m))\n    (he₁ : ∀ m : SimplexCategoryᵒᵖ, e₁.app m = ι m (stdSimplex.const 1 1 m)) :\n    (e₀ ≫ π = 𝟙 U ∧ e₁ ≫ π = 𝟙 U) ∧\n      Nonempty (Homotopy (π ≫ e₀) (𝟙 X)) ∧ Nonempty (Homotopy (𝟙 X) (π ≫ e₁))",
@@ -9996,7 +10000,7 @@
     {
      "name": "CategoryTheory.Arrow.nonempty_homotopy_mapCechNerve_id",
      "kind": "theorem",
-     "line": 725,
+     "line": 720,
      "private": false,
      "doc": "A self map of a Čech nerve which is the identity on the base is homotopic to the identity. Let\n`f : Y ⟶ X` be an arrow of a category `C` whose iterated fibre products `Y ×_X ⋯ ×_X Y` exist, let\n`U = f.cechNerve` be the simplicial object of [Stacks, Tag 016E] built from `f`, and let `F` be an\nendomorphism of the arrow `f` with `f ≫ F.right = f`, so that the induced self map\n`Arrow.mapCechNerve F` of `U`, given by `F.left` on each factor `Y`, is the identity on the base\n`X`. Then there is a simplicial homotopy from that self map to `𝟙 U` in the sense of\n[Stacks, Tag 019M]; in particular the two are homotopic.",
      "statement": "public theorem nonempty_homotopy_mapCechNerve_id {f : Arrow C}\n    [∀ n : ℕ, HasWidePullback f.right (fun _ : Fin (n + 1) => f.left) fun _ => f.hom]\n    (F : f ⟶ f) (hF : f.hom ≫ F.right = f.hom) :\n    Nonempty (SimplicialObject.Homotopy (mapCechNerve F) (𝟙 f.cechNerve))",
@@ -10010,7 +10014,7 @@
     {
      "name": "CategoryTheory.Arrow.nonempty_homotopy_mapCechNerve_id_and_homotopyEquivalences",
      "kind": "theorem",
-     "line": 751,
+     "line": 746,
      "private": false,
      "doc": "**Stacks 019P.** Let `f : Y ⟶ X` be an arrow of a category `C` whose iterated fibre products\n`Y ×_X ⋯ ×_X Y` exist, with a section `s : X ⟶ Y`, so `s ≫ f = 𝟙 X`, and let `U = f.cechNerve` be\nthe simplicial object of [Stacks, Tag 016E] built from `f`. The self map `Arrow.mapCechNerve` of\nthe arrow endomorphism `(f ≫ s, 𝟙 X)` is in degree `n` the map `(s ∘ f)^{n + 1}` of\n`Y ×_X ⋯ ×_X Y`, given by `s ∘ f` on each factor (first conjunct); there is a simplicial homotopy\nfrom it to `𝟙 U`, so the two are homotopic (second conjunct); and the augmentation\n`U ⟶ X`, to the constant simplicial object at `X`, is a homotopy equivalence ([Stacks, Tag 019N]),\nso `U` is homotopy equivalent to the constant simplicial object `X` (third conjunct). The homotopy\ninverse is the section of the augmentation induced by `s`, and the homotopy is Mathlib's\n`SimplicialObject.Augmented.ExtraDegeneracy.homotopy` for the extra degeneracy\n`Arrow.AugmentedCechNerve.extraDegeneracy` of the split epimorphism `f`.",
      "statement": "public theorem nonempty_homotopy_mapCechNerve_id_and_homotopyEquivalences {f : Arrow C}\n    [∀ n : ℕ, HasWidePullback f.right (fun _ : Fin (n + 1) => f.left) fun _ => f.hom]\n    (s : f.right ⟶ f.left) (hs : s ≫ f.hom = 𝟙 f.right) :\n    (∀ (n : ℕ) (i : Fin (n + 1)),\n      (mapCechNerve (homMk (f.hom ≫ s) (𝟙 f.right) (by simp [hs]))).app (op ⦋n⦌) ≫\n          WidePullback.π (fun _ : Fin (n + 1) => f.hom) i =\n        WidePullback.π (fun _ : Fin (n + 1) => f.hom) i ≫ f.hom ≫ s) ∧\n      Nonempty (SimplicialObject.Homotopy\n        (mapCechNerve (homMk (f.hom ≫ s) (𝟙 f.right) (by simp [hs]))) (𝟙 f.cechNerve)) ∧\n      SimplicialObject.homotopyEquivalences C f.augmentedCechNerve.hom",
@@ -11349,7 +11353,7 @@
     {
      "name": "AlgebraicGeometry.SheafOfModules.pullback_isFiniteType",
      "kind": "instance",
-     "line": 305,
+     "line": 301,
      "private": false,
      "doc": "**Stacks Project, Tag 01B6.** The pullback of a finite type module along a morphism of\nringed spaces is of finite type.",
      "statement": "noncomputable instance pullback_isFiniteType {X Y : RingedSpace.{u}} (f : X ⟶ Y)\n    (G : _root_.Modules Y) [G.IsFiniteType] :\n    ((_root_.pullback f).obj G).IsFiniteType",
@@ -11478,7 +11482,7 @@
     {
      "name": "Stacks.SheafOfModules.exists_epi_to_colimit_of_isFiniteType",
      "kind": "lemma",
-     "line": 493,
+     "line": 489,
      "private": false,
      "doc": "A finite type directed colimit of sheaves of modules on a quasi-compact space is the\nquotient of one of its stages.",
      "statement": "lemma exists_epi_to_colimit_of_isFiniteType [CompactSpace X]\n    (F : I ⥤ SheafOfModules.{u} R)\n    [SheafOfModules.IsFiniteType (colimit F)] :\n    ∃ i : I, Epi (colimit.ι F i)",
@@ -11492,7 +11496,7 @@
     {
      "name": "Stacks.SheafOfModules.exists_isIso_to_colimit_of_isFiniteType",
      "kind": "lemma",
-     "line": 530,
+     "line": 526,
      "private": false,
      "doc": "If the transition maps of a directed system of sheaves of modules on a quasi-compact space\nare injective, a finite type colimit is already one of its stages.",
      "statement": "lemma exists_isIso_to_colimit_of_isFiniteType [CompactSpace X]\n    (F : I ⥤ SheafOfModules.{u} R)\n    [∀ (i j : I) (f : i ⟶ j), Mono (F.map f)]\n    [SheafOfModules.IsFiniteType (colimit F)] :\n    ∃ i : I, IsIso (colimit.ι F i)",
@@ -11961,7 +11965,7 @@
     {
      "name": "Stacks.SheafOfModules.SliceFinite.isFiniteType_kernel_of_epi_from_finite_free",
      "kind": "theorem",
-     "line": 253,
+     "line": 246,
      "private": false,
      "doc": "On a site with no products and no pullbacks assumed, the kernel of a surjection from a\nfinite-rank free sheaf of modules onto a sheaf of modules of finite presentation is of finite\ntype.",
      "statement": "theorem isFiniteType_kernel_of_epi_from_finite_free {I : Type u} [Finite I]\n    {F : SheafOfModules.{u} R} [F.IsFinitePresentation] (psi : free I ⟶ F) [Epi psi] :\n    (kernel psi).IsFiniteType",
@@ -12199,7 +12203,7 @@
     {
      "name": "Stacks.SheafOfModules.isFiniteType_kernel_of_isCoherent",
      "kind": "theorem",
-     "line": 522,
+     "line": 532,
      "private": false,
      "doc": "The kernel of a morphism from a sheaf of modules of finite type to a coherent sheaf of modules\nis of finite type.",
      "statement": "theorem isFiniteType_kernel_of_isCoherent {M N : SheafOfModules.{u} R} [M.IsFiniteType]\n    [IsCoherent N] (φ : M ⟶ N) : (kernel φ).IsFiniteType",
@@ -12213,7 +12217,7 @@
     {
      "name": "Stacks.SheafOfModules.isCoherent_kernel",
      "kind": "theorem",
-     "line": 583,
+     "line": 593,
      "private": false,
      "doc": "The kernel of a morphism of coherent sheaves of modules is coherent.",
      "statement": "theorem isCoherent_kernel {M N : SheafOfModules.{u} R} [IsCoherent M] [IsCoherent N]\n    (φ : M ⟶ N) : IsCoherent (kernel φ)",
@@ -12227,7 +12231,7 @@
     {
      "name": "Stacks.SheafOfModules.isCoherent_X₂_of_shortExact",
      "kind": "theorem",
-     "line": 591,
+     "line": 601,
      "private": false,
      "doc": "The middle term of a short exact sequence of sheaves of modules whose outer terms are coherent\nis coherent.",
      "statement": "theorem isCoherent_X₂_of_shortExact {S : ShortComplex (SheafOfModules.{u} R)} (hS : S.ShortExact)\n    (h₁ : IsCoherent S.X₁) (h₃ : IsCoherent S.X₃) : IsCoherent S.X₂",
@@ -12246,7 +12250,7 @@
     {
      "name": "Stacks.SheafOfModules.isCoherent_X₃_of_shortExact",
      "kind": "theorem",
-     "line": 623,
+     "line": 633,
      "private": false,
      "doc": "The third term of a short exact sequence of sheaves of modules whose first two terms are\ncoherent is coherent.",
      "statement": "theorem isCoherent_X₃_of_shortExact {S : ShortComplex (SheafOfModules.{u} R)} (hS : S.ShortExact)\n    (h₁ : IsCoherent S.X₁) (h₂ : IsCoherent S.X₂) : IsCoherent S.X₃",
@@ -12265,7 +12269,7 @@
     {
      "name": "Stacks.SheafOfModules.coherentModules_isWeakSerreClass",
      "kind": "instance",
-     "line": 684,
+     "line": 694,
      "private": false,
      "doc": "On a ringed space, the coherent sheaves of modules form a weak Serre subcategory of the\ncategory of all sheaves of modules: they contain the zero object, are closed under isomorphisms,\nand are closed under kernels, cokernels and extensions.",
      "statement": "instance coherentModules_isWeakSerreClass :\n    ObjectProperty.IsWeakSerreClass (fun M : SheafOfModules.{u} R => IsCoherent M)",
@@ -15482,10 +15486,10 @@
     {
      "name": "AddCommGrpCat.injective_iff_divisible",
      "kind": "theorem",
-     "line": 114,
+     "line": 113,
      "private": false,
-     "doc": "**Stacks 01D7.** An abelian group is an injective object in the category of abelian groups\nif and only if it is divisible.\n\nDivisibility is Baer's criterion over `ℤ`: an injective group is Baer, and dividing `x` by `n`\nis extending to `ℤ` the map `nℤ → J` determined by `n ↦ x`. Conversely a divisible group is\ninjective, which is Mathlib's `AddCommGrpCat.injective_of_divisible`.",
-     "statement": "theorem AddCommGrpCat.injective_iff_divisible (J : Type u) [AddCommGroup J] :\n    Injective (C := AddCommGrpCat) (AddCommGrpCat.of J) ↔ Nonempty (DivisibleBy J ℕ)",
+     "doc": "**Stacks 01D7.** An abelian group is an injective object in the category of abelian groups\nif and only if it is divisible.\n\nDivisibility is Baer's criterion over `ℤ`: an injective group is Baer, and dividing `x` by `n`\nis extending to `ℤ` the map `nℤ → J` determined by `n ↦ x`. Conversely a divisible group is\ninjective, which is Mathlib's `AddCommGrpCat.injective_of_isDivisibleBy`.",
+     "statement": "theorem AddCommGrpCat.injective_iff_divisible (J : Type u) [AddCommGroup J] :\n    Injective (C := AddCommGrpCat) (AddCommGrpCat.of J) ↔ IsDivisibleBy J ℕ",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -15773,7 +15777,7 @@
     {
      "name": "Stacks.Injectives.SheafificationTowerFactorization.exists_extension_towerIota_succ",
      "kind": "theorem",
-     "line": 431,
+     "line": 428,
      "private": false,
      "doc": "Let `F` be an abelian sheaf and `α ≤ β` a non-maximal stage of the tower, so that\n`α + 1 ≤ β` as well. Let `ι : G₁ ⟶ G₂` be an injective (i.e. monomorphic) map of abelian sheaves\nand let `f : G₁ ⟶ J_α(F)` be a morphism. Then there is a morphism `g : G₂ ⟶ J_{α+1}(F)` making\nthe square with the transition map `ι_{α,α+1} : J_α(F) ⟶ J_{α+1}(F)` commute, i.e.\n`ι ≫ g = f ≫ ι_{α,α+1}`.",
      "statement": "theorem exists_extension_towerIota_succ (β : Ordinal.{u}) (α : Set.Iic β) (hα : ¬ IsMax α)\n    (F : AbSheaf J) {G₁ G₂ : AbSheaf J} (ι : G₁ ⟶ G₂) [Mono ι]\n    (f : G₁ ⟶ towerObj J β α F) :\n    ∃ g : G₂ ⟶ towerObj J β (Order.succ α) F,\n      ι ≫ g = f ≫ towerIota J β (Order.le_succ α) F",
@@ -15793,7 +15797,7 @@
     {
      "name": "Stacks.Injectives.SheafificationTowerFactorization.exists_ordinal_towerFactorsThrough",
      "kind": "theorem",
-     "line": 836,
+     "line": 833,
      "private": false,
      "doc": "Let `{G i}_{i : I}` be a set of abelian sheaves on `C`. There is an ordinal `β`, depending\nonly on `J` and the family `{G i}`, such that for every abelian sheaf `F`, every index `i`, and\nevery morphism `φ : G i → J_β(F)`, there is an ordinal `α < β` such that `φ` factors through\n`J_α(F)`.",
      "statement": "theorem exists_ordinal_towerFactorsThrough {I : Type u} (G : I → AbSheaf J) :\n    ∃ β : Ordinal.{u},\n      ∀ (F : AbSheaf J) (i : I) (φ : G i ⟶ towerTop J β F),\n        ∃ (α : Set.Iic β) (h : (α : Ordinal) < β),\n          TowerFactorsThrough J β\n            (le_of_lt (show α < (⟨β, le_refl β⟩ : Set.Iic β) from h)) F (G i) φ",
@@ -17108,7 +17112,7 @@
     {
      "name": "Stacks.Cohomology.CechOne.cechH1ToRightDerivedSections",
      "kind": "def",
-     "line": 853,
+     "line": 849,
      "private": false,
      "doc": "The canonical additive comparison from the Čech quotient to the first\nright-derived functor of sections, for an arbitrary abelian sheaf.",
      "statement": "noncomputable def cechH1ToRightDerivedSections\n    {I : Type w}\n    (U : Opens X) (Ui : I → Opens X) (hUi : U = ⨆ i, Ui i)\n    (H : TopCat.Sheaf AddCommGrpCat.{max uX v} X) :\n    CechCochains.CechH1 Ui H.presheaf →+\n      (((sheafSections (Opens.grothendieckTopology X) AddCommGrpCat.{max uX v}).obj\n        (op U)).rightDerived 1).obj H",
@@ -17122,7 +17126,7 @@
     {
      "name": "Stacks.Cohomology.CechOne.exists_cechOneResolutionRepresentative",
      "kind": "theorem",
-     "line": 875,
+     "line": 871,
      "private": false,
      "doc": "Every Čech cocycle admits the representative prescribed by the total-complex\nconstruction, in every injective resolution, and its class is the comparison image.",
      "statement": "theorem exists_cechOneResolutionRepresentative\n    {I : Type w}\n    (U : Opens X) (Ui : I → Opens X) (hUi : U = ⨆ i, Ui i)\n    (H : TopCat.Sheaf AddCommGrpCat.{max uX v} X) (J : InjectiveResolution H)\n    (z : CechCochains.cocycles1 Ui H.presheaf) :\n    ∃ r : CechOneResolutionRepresentative X U Ui hUi H J z,\n      cechH1ToRightDerivedSections X U Ui hUi H (CechCochains.cls Ui H.presheaf z) =\n        (@InjectiveResolution.isoRightDerivedObj _ _ AddCommGrpCat.{max uX v} _ _ _ _ H J\n          ((sheafSections (Opens.grothendieckTopology X) AddCommGrpCat.{max uX v}).obj\n            (op U)) (inferInstanceAs\n              (sheafToPresheaf (Opens.grothendieckTopology X) AddCommGrpCat.{max uX v} ⋙\n                (evaluation (Opens X)ᵒᵖ AddCommGrpCat.{max uX v}).obj (op U)).Additive) 1).inv\n          ((abelianResolutionSections X U J).homologyπ 1 r.cycle)",
@@ -17136,7 +17140,7 @@
     {
      "name": "Stacks.Cohomology.CechOne.cechH1ToRightDerivedSections_apply",
      "kind": "theorem",
-     "line": 896,
+     "line": 892,
      "private": false,
      "doc": "Any injective-resolution representative computes the canonical comparison;\nneither the chosen zero-cochain nor the chosen resolution changes its value.",
      "statement": "theorem cechH1ToRightDerivedSections_apply\n    {I : Type w} (U : Opens X) (Ui : I → Opens X) (hUi : U = ⨆ i, Ui i)\n    (H : TopCat.Sheaf AddCommGrpCat.{max uX v} X) (J : InjectiveResolution H)\n    (z : CechCochains.cocycles1 Ui H.presheaf)\n    (r : CechOneResolutionRepresentative X U Ui hUi H J z) :\n    cechH1ToRightDerivedSections X U Ui hUi H (CechCochains.cls Ui H.presheaf z) =\n      (@InjectiveResolution.isoRightDerivedObj _ _ AddCommGrpCat.{max uX v} _ _ _ _ H J\n        ((sheafSections (Opens.grothendieckTopology X) AddCommGrpCat.{max uX v}).obj\n          (op U)) (inferInstanceAs\n              (sheafToPresheaf (Opens.grothendieckTopology X) AddCommGrpCat.{max uX v} ⋙\n                (evaluation (Opens X)ᵒᵖ AddCommGrpCat.{max uX v}).obj (op U)).Additive) 1).inv\n        ((abelianResolutionSections X U J).homologyπ 1 r.cycle)",
@@ -17150,7 +17154,7 @@
     {
      "name": "Stacks.Cohomology.CechOne.cechH1ToRightDerivedSections_naturality",
      "kind": "theorem",
-     "line": 913,
+     "line": 909,
      "private": false,
      "doc": "Naturality of the additive-sheaf comparison, expressed on Čech cocycles.",
      "statement": "theorem cechH1ToRightDerivedSections_naturality\n    {I : Type w}\n    (U : Opens X) (Ui : I → Opens X) (hUi : U = ⨆ i, Ui i)\n    {H G : TopCat.Sheaf AddCommGrpCat.{max uX v} X} (f : H ⟶ G)\n    (z : CechCochains.cocycles1 Ui H.presheaf) (z' : CechCochains.cocycles1 Ui G.presheaf)\n    (hz : ∀ i : Fin 2 → I,\n      z'.val i = (f.hom.app (op (CechCochains.inter Ui i))) (z.val i)) :\n    (((sheafSections (Opens.grothendieckTopology X) AddCommGrpCat.{max uX v}).obj\n      (op U)).rightDerived 1).map f\n        (cechH1ToRightDerivedSections X U Ui hUi H (CechCochains.cls Ui H.presheaf z)) =\n      cechH1ToRightDerivedSections X U Ui hUi G (CechCochains.cls Ui G.presheaf z')",
@@ -18068,7 +18072,7 @@
     {
      "name": "Stacks.Cohomology.Vanishing.isIso_colimit_post_Hfunctor_of_isCompact",
      "kind": "theorem",
-     "line": 318,
+     "line": 307,
      "private": false,
      "doc": "**Stacks 01FF.**  Let `X` be a topological space with a basis of quasi-compact opens whose\npairwise intersections are quasi-compact, let `O_X` be a sheaf of rings on `X` and let `U` be a\nquasi-compact open of `X`.  Then for every filtered system `F` of `O_X`-modules and every degree\n`q` the canonical map `colimᵢ Hᑫ(U, Fᵢ) ⟶ Hᑫ(U, colimᵢ Fᵢ)` is an isomorphism.\n\nThe proof is the induction of the source on `q`, carried out for an arbitrary cohomological\nδ-functor in `CategoryTheory.DeltaFunctor.isIso_colimit_post_of_isIso_zero` and specialized to\nthe cohomology δ-functor in\n`Stacks.Cohomology.Colimit.isIso_colimit_post_Hfunctor_of_preservesColimitsOfShape`.  Its two\ninputs are Stacks 009F for sheaves of modules\n(`Stacks.Cohomology.Sections.preservesColimitsOfShape_secF_of_isCompact`) and the vanishing\n`isZero_Hfunctor_succ_obj_colimit_of_injective` above.\n\nThe hypotheses are exactly the tag's: sheafification of abelian presheaves on the site of opens,\nits characterization by local bijectivity, and enough injectives in `SheafOfModules.{u} R` are\nall instances at these universes, so none of them is assumed.",
      "statement": "theorem isIso_colimit_post_Hfunctor_of_isCompact\n    {X : Type u} [TopologicalSpace X]\n    (R : Sheaf (Opens.grothendieckTopology X) RingCat.{u})\n    (hBasis : PrespectralSpace X) (hInter : QuasiSeparatedSpace X)\n    {I : Type u} [SmallCategory I] [IsFiltered I]\n    (F : I ⥤ SheafOfModules.{u} R)\n    (U : Opens X) (hU : IsCompact (U : Set X)) (q : ℕ) :\n    IsIso (colimit.post F (Hfunctor R U q))",
@@ -18661,7 +18665,7 @@
     {
      "name": "CategoryTheory.Limits.FormalCoproduct.hasCoproducts_formalCoproduct",
      "kind": "theorem",
-     "line": 81,
+     "line": 82,
      "private": false,
      "doc": "**Stacks Project, Tag 01G2**, coproducts clause, first half. The category of formal\ncoproducts of `C` — equivalently, the category `SR(C)` of semi-representable objects of `C` — has\narbitrary coproducts, indexed by types in the index universe `w`. The coproduct of a family of\nfamilies of objects is obtained by concatenating the index types.",
      "statement": "theorem hasCoproducts_formalCoproduct : HasCoproducts.{w} (FormalCoproduct.{w} C)",
@@ -18675,7 +18679,7 @@
     {
      "name": "CategoryTheory.Limits.FormalCoproduct.preservesColimitsOfShape_yoneda",
      "kind": "theorem",
-     "line": 88,
+     "line": 89,
      "private": false,
      "doc": "**Stacks Project, Tag 01G2**, coproducts clause, second half. The functor\n`F : SR(C) ⥤ PSh(C)`, sending a family `{U_i}` of objects of `C` to the coproduct `∐ h_{U_i}` of\nthe representable presheaves, commutes with coproducts.",
      "statement": "theorem preservesColimitsOfShape_yoneda (J : Type v) :\n    PreservesColimitsOfShape (Discrete J) (FormalCoproduct.yoneda (C := C))",
@@ -18689,7 +18693,7 @@
     {
      "name": "CategoryTheory.Limits.FormalCoproduct.preservesLimitsOfSize_yoneda",
      "kind": "instance",
-     "line": 133,
+     "line": 134,
      "private": false,
      "doc": "**Stacks Project, Tag 01G2**, limits clause. The functor `F : SR(C) ⥤ PSh(C)`, sending a\nfamily `{U_i}` of objects of `C` to the coproduct `∐ h_{U_i}` of the representable presheaves,\ncommutes with limits — of any shape, and for an arbitrary category `C`.\n\nLimits of presheaves are computed sectionwise, and each section functor of `F` is corepresentable\nby `yonedaCompEvaluationIso`.",
      "statement": "noncomputable instance preservesLimitsOfSize_yoneda :\n    PreservesLimitsOfSize.{w, w'} (FormalCoproduct.yoneda (C := C))",
@@ -18701,37 +18705,9 @@
      "comment": "F : SR(C) → PSh(C) commutes with limits"
     },
     {
-     "name": "CategoryTheory.Limits.FormalCoproduct.hasPullbacks_formalCoproduct",
-     "kind": "theorem",
-     "line": 149,
-     "private": false,
-     "doc": "**Stacks Project, Tag 01G2**, fibre products clause. If `C` has fibre products, then so does\nits category of formal coproducts — equivalently, the category `SR(C)` of semi-representable\nobjects of `C` has fibre products. They are computed componentwise, the index type of\n`{U_i} ×_{{V_j}} {W_k}` being the set of triples `(i, j, k)` with `j` the common image of `i` and\nof `k`.",
-     "statement": "theorem hasPullbacks_formalCoproduct [HasPullbacks C] :\n    HasPullbacks (FormalCoproduct.{w} C)",
-     "sorry": false,
-     "ega": [],
-     "sga": [],
-     "file": "StacksFrontier/CategoryTheory/Limits/FormalCoproductLimits.lean",
-     "tier": "StacksFrontier",
-     "comment": "fibre products in SR(C)"
-    },
-    {
-     "name": "CategoryTheory.Limits.FormalCoproduct.hasTerminal_formalCoproduct",
-     "kind": "theorem",
-     "line": 162,
-     "private": false,
-     "doc": "**Stacks Project, Tag 01G2**, final object clause. If `C` has a final object `X`, then the\none-member family `{X}` is a final object of the category of formal coproducts of `C` —\nequivalently, of the category `SR(C)` of semi-representable objects of `C`.",
-     "statement": "theorem hasTerminal_formalCoproduct [HasTerminal C] :\n    HasTerminal (FormalCoproduct.{w} C)",
-     "sorry": false,
-     "ega": [],
-     "sga": [],
-     "file": "StacksFrontier/CategoryTheory/Limits/FormalCoproductLimits.lean",
-     "tier": "StacksFrontier",
-     "comment": "final object in SR(C)"
-    },
-    {
      "name": "Stacks.CategoryTheory.Hypercovering.hasFiniteLimits_formalCoproductOver",
      "kind": "instance",
-     "line": 925,
+     "line": 926,
      "private": false,
      "doc": "**Stacks Project, Tag 01G2**, finite limits clause for `SR(C, X)`, first half. If `C` has\nfibre products then `SR(C, X)` has finite limits: it has a terminal object, namely `{X → X}`, and\nit has fibre products, computed componentwise.\n\nThe second half of the clause, that `F : SR(C, X) ⥤ PSh(C)/h_X` commutes with those finite\nlimits, is the instance `CategoryTheory.Limits.FormalCoproduct.preservesLimitsOfSize_yonedaOver`\nin `StacksFrontier.CategoryTheory.Sites.Localization.SemiRepresentableOver`, for limits of every\nshape.",
      "statement": "instance hasFiniteLimits_formalCoproductOver {X : C} :\n    HasFiniteLimits (FormalCoproduct.{w} (Over X))",
@@ -18799,7 +18775,26 @@
      "comment": "F : SR(C, X) → PSh(C)/h_X commutes with finite limits"
     }
    ],
-   "registrations": []
+   "registrations": [
+    {
+     "name": "CategoryTheory.Limits.FormalCoproduct.instHasPullbacks",
+     "file": "StacksFrontier/CategoryTheory/Limits/FormalCoproductLimits.lean",
+     "line": 146,
+     "tier": "StacksFrontier",
+     "comment": "fibre products in SR(C)",
+     "ega": [],
+     "sga": []
+    },
+    {
+     "name": "CategoryTheory.Limits.FormalCoproduct.instHasTerminal",
+     "file": "StacksFrontier/CategoryTheory/Limits/FormalCoproductLimits.lean",
+     "line": 153,
+     "tier": "StacksFrontier",
+     "comment": "final object in SR(C)",
+     "ega": [],
+     "sga": []
+    }
+   ]
   },
   {
    "tag": "01G3",
@@ -18956,7 +18951,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.isCoveringOver_terminal_from_power",
      "kind": "theorem",
-     "line": 287,
+     "line": 281,
      "private": false,
      "doc": "**Stacks Project, Tag 01G6**, condition (1) of Definition 01G5 for the Čech construction.\nIf the family `U` covers `X` then so does its `α`-fold power for a one-element index type `α`,\nwhich is the degree-zero term of the Čech object of `U`: that term is `U` again, its component\nat `i` being a product of one copy of the component of `U` at `i default`.",
      "statement": "theorem isCoveringOver_terminal_from_power (J : Pretopology C) {X : C}\n    (U : FormalCoproduct.{w} (Over X)) (α : Type) [Unique α] [HasProductsOfShape α (Over X)]\n    (hU : IsCoveringOver J (terminal.from U)) :\n    IsCoveringOver J (terminal.from (U.power α))",
@@ -18970,7 +18965,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.IsCechHypercovering",
      "kind": "abbrev",
-     "line": 329,
+     "line": 323,
      "private": false,
      "doc": "**Stacks Project, Tag 01G6.** A simplicial object `K` of `SR(C, X)` is a *Čech\nhypercovering* of `X` when its degree-zero family `K_0` covers `X` and `K` is the zeroth\ncoskeleton of `K_0`, that is, when `K` is isomorphic to `cosk₀ U` for a zero-truncated\nsimplicial object `U` of `SR(C, X)`.",
      "statement": "abbrev IsCechHypercovering (J : Pretopology C) {X : C}\n    (K : SimplicialObject (FormalCoproduct.{w} (Over X))) : Prop",
@@ -18984,7 +18979,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.IsCechHypercovering.isHypercovering",
      "kind": "theorem",
-     "line": 340,
+     "line": 334,
      "private": false,
      "doc": "**Stacks Project, Tag 01G6**, condition (2) of Definition 01G5 and the hypercovering\nproperty. A Čech hypercovering of `X` is a hypercovering of `X`: its degree-zero family covers\n`X` by definition, and each of its matching morphisms is an isomorphism, hence covering, because\n`cosk₀ U` is `n`-coskeletal for every `n` (Tag 018B).",
      "statement": "theorem IsCechHypercovering.isHypercovering {J : Pretopology C} {X : C}\n    {K : SimplicialObject (FormalCoproduct.{w} (Over X))} (hK : IsCechHypercovering J K) :\n    IsHypercovering J K",
@@ -18998,7 +18993,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.isCechHypercovering_cech",
      "kind": "theorem",
-     "line": 364,
+     "line": 358,
      "private": false,
      "doc": "**Stacks Project, Tag 01G6.** The Čech object of a covering family of `X` is a Čech\nhypercovering of `X`: its degree-zero term is the covering family again, and it is\n`0`-coskeletal, hence isomorphic to the zeroth coskeleton of that term.",
      "statement": "theorem isCechHypercovering_cech (J : Pretopology C) {X : C}\n    (A : FormalCoproduct.{w} (Over X)) (hA : IsCoveringOver J (terminal.from A)) :\n    let : HasTerminal (Over X) := Over.over_hasTerminal X\n    let : HasBinaryProducts (Over X) :=\n      Over.ConstructProducts.over_binaryProduct_of_pullback\n    let : HasFiniteProducts (Over X) := hasFiniteProducts_of_has_binary_and_terminal\n    IsCechHypercovering J A.cech",
@@ -19012,7 +19007,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.isHypercovering_cech_of_isCoveringOver",
      "kind": "theorem",
-     "line": 384,
+     "line": 378,
      "private": false,
      "doc": "**Stacks Project, Tag 01G6.** The Čech object of a covering family `{U_i → X}_{i ∈ I}` of `X`\nis a hypercovering of `X`. Its degree-`n` term is the family of the `(n + 1)`-fold fibre products\n`U_{i_0} ×_X ⋯ ×_X U_{i_n}` over `X`, indexed by `I^{n + 1}`; see `FormalCoproduct.cech_obj`,\n`FormalCoproduct.power_I` and `FormalCoproduct.power_obj`. The one-member case is\n`isHypercovering_cech`, Tag 0GMA.",
      "statement": "theorem isHypercovering_cech_of_isCoveringOver (J : Pretopology C) {X : C}\n    (A : FormalCoproduct.{w} (Over X)) (hA : IsCoveringOver J (terminal.from A)) :\n    let : HasTerminal (Over X) := Over.over_hasTerminal X\n    let : HasBinaryProducts (Over X) :=\n      Over.ConstructProducts.over_binaryProduct_of_pullback\n    let : HasFiniteProducts (Over X) := hasFiniteProducts_of_has_binary_and_terminal\n    IsHypercovering J A.cech",
@@ -19026,7 +19021,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.isHypercovering_cosk_zero",
      "kind": "theorem",
-     "line": 410,
+     "line": 404,
      "private": false,
      "doc": "**Stacks Project, Tag 01G6**, in the `cosk₀` shape in which the source states it: the zeroth\ncoskeleton of a zero-truncated simplicial object of `SR(C, X)` is a hypercovering of `X` as soon\nas its degree-zero family covers `X`. The degree-zero family of `cosk₀ U` is `U` up to the\nisomorphism given by the counit of the coskeletal adjunction; the covering hypothesis is stated\nfor `cosk₀ U` itself because a covering family of a pretopology need not stay covering under an\narbitrary isomorphism of `SR(C, X)` — see the implementation notes.\n\nThis is a convenience restatement, not the tag's assertion, and its hypothesis placement is not\nclaimed to be optimal: the counit comparison at level `0` is a limit over a one-object,\none-morphism indexing category, so it is of the objectwise shape that\n`isCoveringOver_terminal_from_of_objFun` transports, and stating the hypothesis on `U` itself is\nexpected to be reachable by that route — it would need an explicit description of the pointwise\nright Kan extension at degree `0`, which is not developed here. For the covering family itself\nas the hypothesis, use `isHypercovering_cech_of_isCoveringOver`, which carries the source's own\nhypothesis and whose Čech object is `0`-coskeletal and therefore of this form.",
      "statement": "theorem isHypercovering_cosk_zero (J : Pretopology C) {X : C}\n    (U : SimplicialObject.Truncated (FormalCoproduct.{w} (Over X)) 0)\n    (hU : IsCoveringOver J\n      (terminal.from (((SimplicialObject.Truncated.cosk 0).obj U).obj (op ⦋0⦌)))) :\n    IsHypercovering J ((SimplicialObject.Truncated.cosk 0).obj U)",
@@ -19040,7 +19035,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.isLimitWidePullbackConePowerObj",
      "kind": "def",
-     "line": 428,
+     "line": 422,
      "private": false,
      "doc": "**Stacks Project, Tag 01G6**, the terms clause read in `C`. The component at `i : α → I` of\nthe `α`-fold power of the family `A = {U_i → X}` is a product taken in `Over X`; its underlying\nobject of `C` is the fibre product over `X` of the `U_{i a}`. Precisely, the cone in `C` with\napex that underlying object, projections the underlying morphisms of the product projections of\n`Over X` and base the structure morphism to `X`, is a limit of the wide cospan of the structure\nmorphisms `U_{i a} → X`.\n\nTogether with `FormalCoproduct.cech_obj`, `FormalCoproduct.power_I` and\n`FormalCoproduct.power_obj` this is the source's formula\n`K_n = {U_{i_0} ×_X ⋯ ×_X U_{i_n} → X}` indexed by `I^{n + 1}`: take `α = Fin (n + 1)`.",
      "statement": "noncomputable def isLimitWidePullbackConePowerObj {X : C} (A : FormalCoproduct.{w} (Over X))\n    (α : Type) [Finite α] :\n    let : HasTerminal (Over X) := Over.over_hasTerminal X\n    let : HasBinaryProducts (Over X) :=\n      Over.ConstructProducts.over_binaryProduct_of_pullback\n    let : HasFiniteProducts (Over X) := hasFiniteProducts_of_has_binary_and_terminal\n    ∀ i : α → A.I, IsLimit (WidePullbackCone.mk (f := fun a ↦ (A.obj (i a)).hom)\n      ((A.power α).obj i).hom (fun a ↦ (Pi.π (A.obj ∘ i) a).left)\n      fun a ↦ Over.w (Pi.π (A.obj ∘ i) a))",
@@ -19056,7 +19051,7 @@
     {
      "name": "FormalCoproduct.cech_obj",
      "file": "StacksFrontier/CategoryTheory/Sites/Hypercovering/Cech.lean",
-     "line": 452,
+     "line": 446,
      "tier": "StacksFrontier",
      "comment": "the terms: the degree-`n` term is the `(n + 1)`-fold power",
      "ega": [],
@@ -19065,7 +19060,7 @@
     {
      "name": "FormalCoproduct.power_I",
      "file": "StacksFrontier/CategoryTheory/Sites/Hypercovering/Cech.lean",
-     "line": 454,
+     "line": 448,
      "tier": "StacksFrontier",
      "comment": "the terms: the index set `I^{n + 1}`",
      "ega": [],
@@ -19074,7 +19069,7 @@
     {
      "name": "FormalCoproduct.power_obj",
      "file": "StacksFrontier/CategoryTheory/Sites/Hypercovering/Cech.lean",
-     "line": 455,
+     "line": 449,
      "tier": "StacksFrontier",
      "comment": "the terms: the fibre product over `X` of the indexed components",
      "ega": [],
@@ -19382,7 +19377,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.exists_hypercovering_map_factoring_through_locallySurjective",
      "kind": "theorem",
-     "line": 224,
+     "line": 223,
      "private": false,
      "doc": "**Stacks Project, Tag 01GK.** A locally surjective map onto the presheaf represented by one\nterm of a hypercovering can be factored through after refining the hypercovering.",
      "statement": "public theorem exists_hypercovering_map_factoring_through_locallySurjective\n    (J : Pretopology C) [Precoverage.IsStableUnderComposition J.toPrecoverage] {X : C}\n    (K : SimplicialObject (FormalCoproduct.{max u v w} (Over X)))\n    (hK : IsHypercovering J K) (n : ℕ)\n    (F : Cᵒᵖ ⥤ Type (max u v w))\n    (u : F ⟶ (associatedPresheafFunctorOver (X := X)).obj\n      (K.obj (Opposite.op (SimplexCategory.mk n))))\n    [Presheaf.IsLocallySurjective J.toGrothendieck u] :\n    ∃ (L : SimplicialObject (FormalCoproduct.{max u v w} (Over X))),\n      IsHypercovering J L ∧\n        ∃ (f : L ⟶ K)\n          (g : (associatedPresheafFunctorOver (X := X)).obj\n            (L.obj (Opposite.op (SimplexCategory.mk n))) ⟶ F),\n            g ≫ u = (associatedPresheafFunctorOver (X := X)).map\n              (f.app (Opposite.op (SimplexCategory.mk n)))",
@@ -19407,7 +19402,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.isCoveringOver_homFromSSetMap_app_zero_of_oneMoreSimplex",
      "kind": "theorem",
-     "line": 850,
+     "line": 851,
      "private": false,
      "doc": "**Stacks Project, Tag 01GM.** Let `K` be a hypercovering of `X`. If the finite simplicial\nset `V` is obtained from a subcomplex `U` by adjoining a single `n`-simplex `x`, with every\nsimplex of `V` outside `U` in degree above `n` degenerate, then the restriction morphism\n`Hom(V, K)₀ ⟶ Hom(U, K)₀` is a covering in `SR(C, X)`.",
      "statement": "theorem isCoveringOver_homFromSSetMap_app_zero_of_oneMoreSimplex (J : Pretopology C)\n    [Precoverage.IsStableUnderComposition J.toPrecoverage] {X : C}\n    (K : SimplicialObject (FormalCoproduct.{w} (Over X)))\n    (hK : IsHypercovering J K)\n    (V : SSet.{max w v}) (U : V.Subcomplex)\n    [SSet.Finite (U : SSet.{max w v})]\n    (_hUnonempty : ∀ m : ℕ, Nonempty (U.obj (op ⦋m⦌)))\n    (_hVfinite : ∀ m : ℕ, Finite (V.obj (op ⦋m⦌)))\n    (_hVnonempty : ∀ m : ℕ, Nonempty (V.obj (op ⦋m⦌)))\n    (n : ℕ) (x : V.obj (op ⦋n⦌))\n    (hx : x ∉ Set.range (U.ι.app (op ⦋n⦌)))\n    (hbelow : ∀ m < n, Function.Bijective (U.ι.app (op ⦋m⦌)))\n    (hat : ∀ y : V.obj (op ⦋n⦌), y ∈ Set.range (U.ι.app (op ⦋n⦌)) ∨ y = x)\n    (habove : ∀ m, n < m → ∀ y : V.obj (op ⦋m⦌),\n      y ∉ Set.range (U.ι.app (op ⦋m⦌)) → y ∈ V.degenerate m)\n    (HV HU : SimplicialObject (FormalCoproduct.{w} (Over X)))\n    (hV : SimplicialObject.IsHomFromSSet V K HV)\n    (hU : SimplicialObject.IsHomFromSSet U K HU) :\n    IsCoveringOver J ((homFromSSetMap hV hU U.ι).app (op ⦋0⦌))",
@@ -19427,7 +19422,7 @@
     {
      "name": "Stacks.CategoryTheory.Hypercovering.isCoveringOver_homFromSSetRestriction_app_zero",
      "kind": "theorem",
-     "line": 1287,
+     "line": 1288,
      "private": false,
      "doc": "**Stacks Project, Tag 01GN.** Let `K` be a hypercovering of `X` and let `U ⊆ V` be finite\nnonempty simplicial sets. Then restriction `Hom(V, K)₀ ⟶ Hom(U, K)₀` is a covering morphism in\n`SR(C, X)`.",
      "statement": "theorem isCoveringOver_homFromSSetRestriction_app_zero (J : Pretopology C)\n    [Precoverage.IsStableUnderComposition J.toPrecoverage] (X : C)\n    (K : SimplicialObject (FormalCoproduct.{w} (Over X))) (hK : IsHypercovering J K)\n    (V : SSet.{max w v}) [V.Finite] [V.Nonempty]\n    (U : V.Subcomplex) [SSet.Finite (U : SSet)] [SSet.Nonempty (U : SSet)] :\n    IsCoveringOver J ((homFromSSetRestriction U.ι K).app (op ⦋0⦌))",
@@ -21626,7 +21621,7 @@
     {
      "name": "Deformation.Artin.SectionsSheaf.tildePullbackIso_id_hom_app",
      "kind": "theorem",
-     "line": 516,
+     "line": 510,
      "private": false,
      "doc": "**The affine base-change comparison of [Stacks, Tag 01I9] at the identity ring map.** The\nisomorphism `(Spec (𝟙 A))^* M̃ ≅ (A ⊗_A M)~` is the identity law for pullback followed by the\nassociated sheaf of the unit `m ↦ 1 ⊗ m` of extension of scalars.\n\nNeither factor is an identity: `A ⊗_A M` is not `M` and `(Spec (𝟙 A))^*` is an abstract left\nadjoint. What the statement says is that the comparison, which is built by uniqueness of left\nadjoints and so has no formula, *is* the composite of the two canonical maps that are available.\n\nThe proof is the uniqueness itself:\n`CategoryTheory.Adjunction.unit_leftAdjointUniq_hom_app` evaluates the comparison after the unit\nof `tildePullbackAdjunction (𝟙 A)`, and `Stacks.Conormal.eq_of_unit_comp_map` says that this\ndetermines a morphism out of `(tilde.functor A ⋙ (Spec (𝟙 A))^*).obj M`. Both steps are taken\nfor an arbitrary ring map in `tildePullbackIso_hom_app_eq_comp_of_unit`, of which this is the\ninstance at `𝟙 A`; the three lemmas above evaluate the transpose of the right-hand side.",
      "statement": "theorem tildePullbackIso_id_hom_app (M : ModuleCat.{u} A) :\n    (tildePullbackIso (𝟙 A)).hom.app M =\n      ((Scheme.Modules.pullbackCongr (Spec.map_id A)).hom.app ((tilde.functor A).obj M) ≫\n          (Scheme.Modules.pullbackId (Spec A)).hom.app ((tilde.functor A).obj M)) ≫\n        (tilde.functor A).map (extendUnitId M)",
@@ -23016,7 +23011,7 @@
     {
      "name": "AlgebraicGeometry.affine_isReduced_iff",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 312,
+     "line": 314,
      "tier": "StacksFrontier",
      "comment": "",
      "ega": [
@@ -23181,7 +23176,7 @@
     {
      "name": "AlgebraicGeometry.SpecToEquivOfLocalRing",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 316,
+     "line": 318,
      "tier": "StacksFrontier",
      "comment": "",
      "ega": [
@@ -23569,7 +23564,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.GlueData.glued",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 318,
+     "line": 320,
      "tier": "StacksFrontier",
      "comment": "the glued scheme",
      "ega": [
@@ -23596,7 +23591,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.GlueData.isoLocallyRingedSpace",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 319,
+     "line": 321,
      "tier": "StacksFrontier",
      "comment": "its locally ringed space is the gluing of locally ringed spaces of Stacks 01JB",
      "ega": [
@@ -24169,7 +24164,7 @@
     {
      "name": "CategoryTheory.Functor.IsRepresentable",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 323,
+     "line": 325,
      "tier": "StacksFrontier",
      "comment": "representable presheaf, on any category; here the category of schemes",
      "ega": [
@@ -24206,7 +24201,7 @@
     {
      "name": "AlgebraicGeometry.AffineSpace.toSpecMvPolyIntEquiv",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 326,
+     "line": 328,
      "tier": "StacksFrontier",
      "comment": "for `n = Unit`, `Spec ℤ[x]` represents `T ↦ Γ(T, 𝒪_T)`; the universal family is the image of `x`",
      "ega": [
@@ -24229,7 +24224,7 @@
     {
      "name": "AlgebraicGeometry.AffineSpace.toSpecMvPolyIntEquiv_comp",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 328,
+     "line": 330,
      "tier": "StacksFrontier",
      "comment": "naturality of the identification in `T`",
      "ega": [
@@ -24392,7 +24387,7 @@
     {
      "name": "AlgebraicGeometry.instHasFiniteLimitsScheme",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 331,
+     "line": 333,
      "tier": "StacksFrontier",
      "comment": "finite limits",
      "ega": [
@@ -24410,7 +24405,7 @@
     {
      "name": "AlgebraicGeometry.specZIsTerminal",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 332,
+     "line": 334,
      "tier": "StacksFrontier",
      "comment": "the final object `Spec ℤ`",
      "ega": [
@@ -24424,7 +24419,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.Pullback.instHasPullbacks",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 333,
+     "line": 335,
      "tier": "StacksFrontier",
      "comment": "fibre products",
      "ega": [
@@ -24482,7 +24477,7 @@
     {
      "name": "CategoryTheory.Limits.pullback",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 335,
+     "line": 337,
      "tier": "StacksFrontier",
      "comment": "the fibre product `X ×_S Y`",
      "ega": [
@@ -24597,7 +24592,7 @@
     {
      "name": "CategoryTheory.Limits.pullback.fst",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 336,
+     "line": 338,
      "tier": "StacksFrontier",
      "comment": "the projection `p`",
      "ega": [
@@ -24616,7 +24611,7 @@
     {
      "name": "CategoryTheory.Limits.pullback.snd",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 337,
+     "line": 339,
      "tier": "StacksFrontier",
      "comment": "the projection `q`",
      "ega": [
@@ -24639,7 +24634,7 @@
     {
      "name": "CategoryTheory.Limits.pullbackIsPullback",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 338,
+     "line": 340,
      "tier": "StacksFrontier",
      "comment": "the square is universal",
      "ega": [],
@@ -24654,7 +24649,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.Pullback.isAffine_of_isAffine_isAffine_isAffine",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 340,
+     "line": 342,
      "tier": "StacksFrontier",
      "comment": "",
      "ega": [
@@ -24698,7 +24693,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.pullback_map_isOpenImmersion",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 342,
+     "line": 344,
      "tier": "StacksFrontier",
      "comment": "the canonical morphism `V ×_U W ⟶ X ×_S Y` is an open immersion",
      "ega": [
@@ -24712,7 +24707,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.Pullback.range_map",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 344,
+     "line": 346,
      "tier": "StacksFrontier",
      "comment": "its image is `p⁻¹(V) ∩ q⁻¹(W)`",
      "ega": [],
@@ -24950,7 +24945,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.IdealSheafData.comap",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 346,
+     "line": 348,
      "tier": "StacksFrontier",
      "comment": "the inverse image of a closed subscheme, as an ideal sheaf",
      "ega": [],
@@ -24959,7 +24954,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.IdealSheafData.comapIso",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 348,
+     "line": 350,
      "tier": "StacksFrontier",
      "comment": "the closed subscheme it cuts out is `Z ×_Y X`",
      "ega": [
@@ -25943,7 +25938,7 @@
     {
      "name": "AlgebraicGeometry.ValuativeCriterion.Existence",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 248,
+     "line": 250,
      "tier": "StacksFrontier",
      "comment": "existence part of the valuative criterion",
      "ega": [],
@@ -25952,7 +25947,7 @@
     {
      "name": "AlgebraicGeometry.ValuativeCriterion.Uniqueness",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 250,
+     "line": 252,
      "tier": "StacksFrontier",
      "comment": "uniqueness part of the valuative criterion",
      "ega": [],
@@ -26015,7 +26010,7 @@
     {
      "name": "AlgebraicGeometry.IsSeparated.instMap",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 253,
+     "line": 255,
      "tier": "StacksFrontier",
      "comment": "the diagonal of Spec S ⟶ Spec R is a closed immersion",
      "ega": [
@@ -26044,7 +26039,7 @@
     {
      "name": "AlgebraicGeometry.IsSeparated",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 256,
+     "line": 258,
      "tier": "StacksFrontier",
      "comment": "(1) separated morphism: the diagonal is a closed immersion",
      "ega": [
@@ -26062,7 +26057,7 @@
     {
      "name": "AlgebraicGeometry.QuasiSeparated",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 258,
+     "line": 260,
      "tier": "StacksFrontier",
      "comment": "(2) quasi-separated morphism: the diagonal is quasi-compact",
      "ega": [
@@ -26097,7 +26092,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.IsSeparated",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 260,
+     "line": 262,
      "tier": "StacksFrontier",
      "comment": "(3) separated scheme: separated over the terminal scheme Spec ℤ",
      "ega": [
@@ -26124,7 +26119,7 @@
     {
      "name": "AlgebraicGeometry.quasiSeparatedSpace_iff_quasiSeparated",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 262,
+     "line": 264,
      "tier": "StacksFrontier",
      "comment": "(4) quasi-separated scheme: QuasiSeparatedSpace X is equivalent to X ⟶ Spec ℤ being quasi-separated",
      "ega": [
@@ -26286,7 +26281,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.instIsSeparatedOfIsAffine",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 266,
+     "line": 268,
      "tier": "StacksFrontier",
      "comment": "an affine scheme is separated",
      "ega": [
@@ -26304,7 +26299,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.instIsSeparatedOfIsSeparated",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 268,
+     "line": 270,
      "tier": "StacksFrontier",
      "comment": "a morphism from an affine scheme is separated: more general, every morphism out of a separated scheme is separated",
      "ega": [
@@ -26500,37 +26495,9 @@
    "tag": "01KR",
    "declarations": [
     {
-     "name": "AlgebraicGeometry.isImmersion_pullbackMapDesc",
-     "kind": "theorem",
-     "line": 48,
-     "private": false,
-     "doc": "The canonical morphism `X ×[T] Y ⟶ X ×[S] Y` is an immersion.",
-     "statement": "theorem isImmersion_pullbackMapDesc : IsImmersion (pullback.mapDesc f g h)",
-     "sorry": false,
-     "ega": [],
-     "sga": [],
-     "file": "StacksFrontier/AlgebraicGeometry/Morphisms/MapDescImmersion.lean",
-     "tier": "StacksFrontier",
-     "comment": "immersion"
-    },
-    {
-     "name": "AlgebraicGeometry.isClosedImmersion_pullbackMapDesc",
-     "kind": "theorem",
-     "line": 54,
-     "private": false,
-     "doc": "If `h : T ⟶ S` is separated, the canonical morphism `X ×[T] Y ⟶ X ×[S] Y` is a closed\nimmersion.",
-     "statement": "theorem isClosedImmersion_pullbackMapDesc [IsSeparated h] :\n    IsClosedImmersion (pullback.mapDesc f g h)",
-     "sorry": false,
-     "ega": [],
-     "sga": [],
-     "file": "StacksFrontier/AlgebraicGeometry/Morphisms/MapDescImmersion.lean",
-     "tier": "StacksFrontier",
-     "comment": "closed immersion if T → S is separated"
-    },
-    {
      "name": "AlgebraicGeometry.quasiCompact_pullbackMapDesc",
      "kind": "theorem",
-     "line": 61,
+     "line": 59,
      "private": false,
      "doc": "If `h : T ⟶ S` is quasi-separated, the canonical morphism `X ×[T] Y ⟶ X ×[S] Y` is\nquasi-compact, being a base change of the quasi-compact diagonal of `h`.",
      "statement": "theorem quasiCompact_pullbackMapDesc [QuasiSeparated h] :\n    QuasiCompact (pullback.mapDesc f g h)",
@@ -26542,7 +26509,61 @@
      "comment": "quasi-compact if T → S is quasi-separated"
     }
    ],
-   "registrations": []
+   "registrations": [
+    {
+     "name": "AlgebraicGeometry.IsImmersion.instMapDescScheme",
+     "file": "StacksFrontier/AlgebraicGeometry/Morphisms/MapDescImmersion.lean",
+     "line": 52,
+     "tier": "StacksFrontier",
+     "comment": "immersion",
+     "ega": [
+      {
+       "ref": "I 5.3.9",
+       "comment": "more general"
+      },
+      {
+       "ref": "I 5.3.10",
+       "comment": ""
+      },
+      {
+       "ref": "I 5.3.11",
+       "comment": "more general"
+      },
+      {
+       "ref": "IV 16.3.1",
+       "comment": "more general"
+      },
+      {
+       "ref": "IV 2.3.13",
+       "comment": "more general"
+      }
+     ],
+     "sga": []
+    },
+    {
+     "name": "AlgebraicGeometry.IsSeparated.instIsClosedImmersionMapDescScheme",
+     "file": "StacksFrontier/AlgebraicGeometry/Morphisms/MapDescImmersion.lean",
+     "line": 53,
+     "tier": "StacksFrontier",
+     "comment": "closed immersion if T → S is separated",
+     "ega": [
+      {
+       "ref": "I 5.4.2",
+       "comment": ""
+      },
+      {
+       "ref": "I 5.4.3",
+       "comment": "more general"
+      }
+     ],
+     "sga": [
+      {
+       "ref": "3 VIB 9.2.1",
+       "comment": "more general"
+      }
+     ]
+    }
+   ]
   },
   {
    "tag": "01KS",
@@ -26551,7 +26572,7 @@
     {
      "name": "AlgebraicGeometry.IsImmersion.of_comp",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 272,
+     "line": 274,
      "tier": "StacksFrontier",
      "comment": "the graph X ⟶ X ×_S Y is an immersion: more general, cancellation for immersions, applied to the graph followed by the first projection, which is 𝟙 X",
      "ega": [
@@ -26590,7 +26611,7 @@
     {
      "name": "AlgebraicGeometry.IsSeparated.instIsClosedImmersionLiftSchemeId",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 275,
+     "line": 277,
      "tier": "StacksFrontier",
      "comment": "the graph is a closed immersion if Y is separated over S",
      "ega": [
@@ -26612,7 +26633,7 @@
     {
      "name": "AlgebraicGeometry.QuasiCompact.of_comp",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 277,
+     "line": 279,
      "tier": "StacksFrontier",
      "comment": "the graph is quasi-compact if Y is quasi-separated over S: more general, cancellation of quasi-compactness against a quasi-separated map, applied to the graph followed by the first projection (quasi-separated as a base change of Y ⟶ S)",
      "ega": [
@@ -26673,7 +26694,7 @@
     {
      "name": "AlgebraicGeometry.IsImmersion.of_comp",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 282,
+     "line": 284,
      "tier": "StacksFrontier",
      "comment": "a section s of f is an immersion: more general, cancellation for immersions, applied to s ≫ f = 𝟙 S",
      "ega": [
@@ -26712,7 +26733,7 @@
     {
      "name": "AlgebraicGeometry.IsClosedImmersion.of_comp",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 285,
+     "line": 287,
      "tier": "StacksFrontier",
      "comment": "s is a closed immersion if f is separated: more general, cancellation for closed immersions against a separated map, applied to s ≫ f = 𝟙 S",
      "ega": [
@@ -26751,7 +26772,7 @@
     {
      "name": "AlgebraicGeometry.QuasiCompact.of_comp",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 288,
+     "line": 290,
      "tier": "StacksFrontier",
      "comment": "s is quasi-compact if f is quasi-separated: more general, cancellation of quasi-compactness against a quasi-separated map, applied to s ≫ f = 𝟙 S",
      "ega": [
@@ -26812,7 +26833,7 @@
     {
      "name": "AlgebraicGeometry.IsSeparated.stableUnderComposition",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 292,
+     "line": 294,
      "tier": "StacksFrontier",
      "comment": "(1) a composition of separated morphisms is separated",
      "ega": [
@@ -26830,7 +26851,7 @@
     {
      "name": "AlgebraicGeometry.quasiSeparated_isStableUnderComposition",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 294,
+     "line": 296,
      "tier": "StacksFrontier",
      "comment": "(2) a composition of quasi-separated morphisms is quasi-separated",
      "ega": [
@@ -26853,7 +26874,7 @@
     {
      "name": "AlgebraicGeometry.IsSeparated.isStableUnderBaseChange",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 296,
+     "line": 298,
      "tier": "StacksFrontier",
      "comment": "(3) the base change of a separated morphism is separated",
      "ega": [
@@ -26904,7 +26925,7 @@
     {
      "name": "AlgebraicGeometry.quasiSeparated_isStableUnderBaseChange",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 298,
+     "line": 300,
      "tier": "StacksFrontier",
      "comment": "(4) the base change of a quasi-separated morphism is quasi-separated",
      "ega": [
@@ -26939,7 +26960,7 @@
     {
      "name": "CategoryTheory.MorphismProperty.pullbackMap",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 300,
+     "line": 302,
      "tier": "StacksFrontier",
      "comment": "(5), (6) a fibre product of (quasi-)separated morphisms is (quasi-)separated: more general, for any morphism property stable under base change and composition",
      "ega": [],
@@ -26954,7 +26975,7 @@
     {
      "name": "AlgebraicGeometry.IsSeparated.of_comp",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 304,
+     "line": 306,
      "tier": "StacksFrontier",
      "comment": "if g ∘ f is separated then so is f",
      "ega": [
@@ -26988,7 +27009,7 @@
     {
      "name": "AlgebraicGeometry.QuasiSeparated.of_comp",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 306,
+     "line": 308,
      "tier": "StacksFrontier",
      "comment": "if g ∘ f is quasi-separated then so is f",
      "ega": [
@@ -27164,7 +27185,7 @@
     {
      "name": "CategoryTheory.Mono",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 309,
+     "line": 311,
      "tier": "StacksFrontier",
      "comment": "a monomorphism of schemes is a monomorphism in the category of schemes",
      "ega": [
@@ -27205,7 +27226,7 @@
     {
      "name": "CategoryTheory.Limits.pullback.isIso_diagonal_iff",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 235,
+     "line": 237,
      "tier": "StacksFrontier",
      "comment": "",
      "ega": [
@@ -27246,7 +27267,7 @@
     {
      "name": "AlgebraicGeometry.IsSeparated.isSeparated_of_mono",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 236,
+     "line": 238,
      "tier": "StacksFrontier",
      "comment": "",
      "ega": [
@@ -27283,7 +27304,7 @@
     {
      "name": "CategoryTheory.mono_comp",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 237,
+     "line": 239,
      "tier": "StacksFrontier",
      "comment": "",
      "ega": [],
@@ -27298,7 +27319,7 @@
     {
      "name": "AlgebraicGeometry.SurjectiveOnStalks.mono_of_injective",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 238,
+     "line": 240,
      "tier": "StacksFrontier",
      "comment": "",
      "ega": [],
@@ -27313,7 +27334,7 @@
     {
      "name": "AlgebraicGeometry.IsPreimmersion.instMonoScheme",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 239,
+     "line": 241,
      "tier": "StacksFrontier",
      "comment": "an immersion is a monomorphism: `IsImmersion` extends `IsPreimmersion`, and preimmersions are monomorphisms",
      "ega": [],
@@ -27331,7 +27352,7 @@
     {
      "name": "AlgebraicGeometry.IsSeparated.isSeparated_of_mono",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 241,
+     "line": 243,
      "tier": "StacksFrontier",
      "comment": "in particular any immersion is separated (monomorphisms are separated)",
      "ega": [
@@ -27368,7 +27389,7 @@
     {
      "name": "AlgebraicGeometry.instIsPreimmersionFromSpecStalk",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 243,
+     "line": 245,
      "tier": "StacksFrontier",
      "comment": "the general statement: Spec(O_{S,s}) → S is a preimmersion, hence a monomorphism",
      "ega": [
@@ -27382,7 +27403,7 @@
     {
      "name": "AlgebraicGeometry.IsPreimmersion.of_isLocalization",
      "file": "StacksFrontier/MathlibRegistrations/Ch26.lean",
-     "line": 245,
+     "line": 247,
      "tier": "StacksFrontier",
      "comment": "Spec(Q) → Spec(Z), and Spec of any localization: a preimmersion, hence a monomorphism",
      "ega": [],
@@ -30283,7 +30304,7 @@
     {
      "name": "AlgebraicGeometry.projectiveSpaceOver",
      "kind": "abbrev",
-     "line": 138,
+     "line": 137,
      "private": false,
      "doc": "Projective `n`-space over `S`, by base change from the integers.",
      "statement": "public noncomputable abbrev projectiveSpaceOver (n : ℕ) (S : Scheme.{u}) : Scheme.{u}",
@@ -30297,7 +30318,7 @@
     {
      "name": "AlgebraicGeometry.projectiveSpaceOverRing",
      "kind": "abbrev",
-     "line": 181,
+     "line": 180,
      "private": false,
      "doc": "Projective `n`-space over a commutative ring `R`.",
      "statement": "public noncomputable abbrev projectiveSpaceOverRing (n : ℕ) (R : CommRingCat.{u}) : Scheme.{u}",
@@ -31640,7 +31661,7 @@
     {
      "name": "Stacks.RelativeProj.Situation.degreeZeroSheafMap",
      "kind": "def",
-     "line": 448,
+     "line": 439,
      "private": false,
      "doc": "**Stacks Project, Tag 01O7, property (3).** The canonical map\n\n`π^*ℳ_0 ⟶ ℳ̃`\n\non the relative projective spectrum `π : Proj_S(𝒜) ⟶ S`, for a graded `𝒜`-module `ℳ` with\nquasi-coherent homogeneous pieces. It is the transpose, across the adjunction `π^* ⊣ π_*`, of\n`Stacks.RelativeProj.Situation.degreeZeroPushforwardHom`, the morphism `ℳ_0 ⟶ π_* ℳ̃` which on\nthe sections over an affine open `W` of the base carries `m` to the section `m / 1` of `ℳ̃` over\n`π⁻¹(W)`: under the identification of `ℳ̃` over `π⁻¹(W)` with the sheaf of the graded module of\nsections of `ℳ` over `W` on `Proj 𝒜(W)`, this is the global section `m / 1` of Tag 01M7.",
      "statement": "public def degreeZeroSheafMap :\n    (Scheme.Modules.pullback (relativeProjToBase s)).obj (ℳ.piece 0) ⟶ moduleSheaf ℳ",
@@ -31936,7 +31957,7 @@
     {
      "name": "Stacks.ProjectiveBundle.Noninjective.counterexampleSection_ne_zero",
      "kind": "theorem",
-     "line": 259,
+     "line": 260,
      "private": false,
      "doc": "For a nontrivial ring `R`, the element `m = ū s̄₁ x + v̄ t̄₂ y` of `M` is nonzero.",
      "statement": "public theorem counterexampleSection_ne_zero : counterexampleSection R ≠ 0",
@@ -31950,7 +31971,7 @@
     {
      "name": "Stacks.ProjectiveBundle.Noninjective.X_zero_mul_counterexampleForm",
      "kind": "theorem",
-     "line": 318,
+     "line": 319,
      "private": false,
      "doc": "In `A[x, y]`, `x (ū s̄₁ x + v̄ t̄₂ y) = (s̄₁ x + s̄₂ y)(ū x + v̄ y)`.",
      "statement": "public theorem X_zero_mul_counterexampleForm :\n    X 0 * counterexampleForm R =\n      (C (coefficient R 2) * X 0 + C (coefficient R 3) * X 1) * relationForm R",
@@ -31964,7 +31985,7 @@
     {
      "name": "Stacks.ProjectiveBundle.Noninjective.X_one_mul_counterexampleForm",
      "kind": "theorem",
-     "line": 327,
+     "line": 328,
      "private": false,
      "doc": "In `A[x, y]`, `y (ū s̄₁ x + v̄ t̄₂ y) = (t̄₁ x + t̄₂ y)(ū x + v̄ y)`.",
      "statement": "public theorem X_one_mul_counterexampleForm :\n    X 1 * counterexampleForm R =\n      (C (coefficient R 4) * X 0 + C (coefficient R 5) * X 1) * relationForm R",
@@ -33554,7 +33575,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.TwoGeneratorCounterexample.gluedFractionSection",
      "kind": "def",
-     "line": 548,
+     "line": 549,
      "private": false,
      "doc": "The section on `D(f) ∪ D(g)` to which the fractions `x/f` and `y/g` glue.",
      "statement": "noncomputable def gluedFractionSection :\n    sectionsOnComplement (counterexampleRing k) (twoGeneratorIdeal k)\n      (counterexampleRing k)",
@@ -33568,7 +33589,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.TwoGeneratorCounterexample.gluedFractionSection_f",
      "kind": "theorem",
-     "line": 554,
+     "line": 555,
      "private": false,
      "doc": "`f` times the glued section is `x`, i.e. the section restricts to `x/f` on `D(f)`.",
      "statement": "theorem gluedFractionSection_f :\n    f k • gluedFractionSection k =\n      toComplement (counterexampleRing k) (twoGeneratorIdeal k)\n        (counterexampleRing k) (x k)",
@@ -33582,7 +33603,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.TwoGeneratorCounterexample.gluedFractionSection_g",
      "kind": "theorem",
-     "line": 561,
+     "line": 562,
      "private": false,
      "doc": "`g` times the glued section is `y`, i.e. the section restricts to `y/g` on `D(g)`.",
      "statement": "theorem gluedFractionSection_g :\n    g k • gluedFractionSection k =\n      toComplement (counterexampleRing k) (twoGeneratorIdeal k)\n        (counterexampleRing k) (y k)",
@@ -33596,7 +33617,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.TwoGeneratorCounterexample.gluedFractionSection_not_mem_range",
      "kind": "theorem",
-     "line": 672,
+     "line": 673,
      "private": false,
      "doc": "The glued fraction section is not obtained from a map out of any power of `(f,g)`.",
      "statement": "theorem gluedFractionSection_not_mem_range :\n    gluedFractionSection k ∉ Set.range (canonicalMapToSections (counterexampleRing k)\n      (twoGeneratorIdeal k) (counterexampleRing k))",
@@ -33610,7 +33631,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.TwoGeneratorCounterexample.canonicalMapToSections_not_isIso",
      "kind": "theorem",
-     "line": 743,
+     "line": 744,
      "private": false,
      "doc": "The canonical map is not an isomorphism for the ideal `(f,g)`.",
      "statement": "theorem canonicalMapToSections_not_isIso :\n    ¬ IsIso (canonicalMapToSections (counterexampleRing k)\n      (twoGeneratorIdeal k) (counterexampleRing k))",
@@ -42208,7 +42229,7 @@
     {
      "name": "Stacks.RelativeAmpleRestrictBase.isRelativelyAmple_morphismRestrict",
      "kind": "theorem",
-     "line": 214,
+     "line": 207,
      "private": false,
      "doc": "**Stacks Tag 01VJ, clause (1) implies clause (2).** If `L` is ample relative to `f : X ⟶ S`\nthen, for *every* open `V ⊆ S`, the restriction `L|_{f⁻¹V}` is ample relative to the restricted\nmorphism `f ∣_ V : f⁻¹V ⟶ V`. In particular every open covering of `S` — for instance the\none-member covering `{S}` — witnesses clause (2) of [Stacks, Tag 01VJ].\n\nQuasi-compactness of `f ∣_ V` holds because quasi-compactness of a morphism is local on the\ntarget. For an affine open `A ⊆ V` the image `W = V.ι ''ᵁ A` is an affine open of `S`, where\nclause (1) gives ampleness of `L|_{f⁻¹W}`, and\n`Stacks.RelativeAmpleRestrictBase.isAmple_preimage_morphismRestrict_iff` moves it onto\n`(f ∣_ V)⁻¹A`.\n\nThis also records that `Stacks.RelativeAmple.IsRelativelyAmple` restricts to an open of the\nbase.",
      "statement": "theorem isRelativelyAmple_morphismRestrict\n    (hL : Stacks.RelativeAmple.IsRelativelyAmple f L) (V : S.Opens) :\n    Stacks.RelativeAmple.IsRelativelyAmple (f ∣_ V) (pullbackModule (f ⁻¹ᵁ V).ι L)",
@@ -42227,7 +42248,7 @@
     {
      "name": "Stacks.RelativeAmpleRestrictBase.isRelativelyAmple_of_forall_exists_isRelativelyAmple",
      "kind": "theorem",
-     "line": 235,
+     "line": 228,
      "private": false,
      "doc": "**Stacks Tag 01VJ, clause (2) implies clause (1).** Let `f : X ⟶ S` be quasi-compact and `L`\ninvertible. If every point of `S` has an open neighbourhood `V` such that `L|_{f⁻¹V}` is ample\nrelative to `f ∣_ V : f⁻¹V ⟶ V`, then `L` is ample relative to `f`.\n\nThe affine opens of `S` are a basis, so each `V` contains an affine open `W` around the given\npoint, and `V.ι⁻¹W` is then an affine open of `V`. Relative ampleness over `V` gives ampleness\non `(f ∣_ V)⁻¹(V.ι⁻¹W)`, which\n`Stacks.RelativeAmpleRestrictBase.isAmple_preimage_morphismRestrict_iff` turns into ampleness of\n`L|_{f⁻¹W}`. That is an affine open covering of the kind\n`Stacks.RelativeAmpleLocalOnBase.isRelativelyAmple_of_forall_exists_isAmple` — clause (3) implies\nclause (1) — consumes.",
      "statement": "theorem isRelativelyAmple_of_forall_exists_isRelativelyAmple (hf : QuasiCompact f)\n    (hcov : ∀ x : S, ∃ V : S.Opens, x ∈ V ∧ Stacks.RelativeAmple.IsRelativelyAmple (f ∣_ V)\n      (pullbackModule (f ⁻¹ᵁ V).ι L)) :\n    Stacks.RelativeAmple.IsRelativelyAmple f L",
@@ -45277,7 +45298,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.RelativeCech.relativeCechPresheaf",
      "kind": "def",
-     "line": 329,
+     "line": 312,
      "private": false,
      "doc": "The coefficient presheaf of the relative Čech complex of Tag 01XL: the functor sending a\nquasi-coherent `𝒪_X`-module `F` to the presheaf on `Over X` whose value at `A`, with structure\nmorphism `a`, is `(a ≫ f)_* a^* F`, with the canonical restriction maps.",
      "statement": "public noncomputable def relativeCechPresheaf (f : X ⟶ S) :\n    (SheafOfModules.isQuasicoherent X.ringCatSheaf).FullSubcategory ⥤\n      ((Over X)ᵒᵖ ⥤ S.Modules)",
@@ -46063,7 +46084,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.CoherentKernel.coherent_tfae",
      "kind": "theorem",
-     "line": 618,
+     "line": 627,
      "private": false,
      "doc": "**The five equivalent conditions of [Stacks, Tag 01XZ]** for a module on a locally Noetherian\nscheme: coherence, quasi-coherence together with finite type, finite presentation, and the two\nforms — at every affine open and on some affine open covering — of being the sheaf associated to\na finite module.\n\nEvery implication but the two into (1) was available beforehand; the new one is\n`isCoherent_of_isQuasicoherent_isFiniteType`.",
      "statement": "theorem coherent_tfae (F : X.Modules) :\n    List.TFAE [\n      F.IsCoherent,\n      F.IsQuasicoherent ∧ F.IsFiniteType,\n      F.IsFinitePresentation,\n      ∀ (U : X.Opens) (hU : IsAffineOpen U), IsFiniteTildeOn F U hU,\n      ∃ (ι : Type u) (U : ι → X.Opens),\n        IsOpenCover U ∧ ∀ i, ∃ hU : IsAffineOpen (U i), IsFiniteTildeOn F (U i) hU\n    ]",
@@ -46077,7 +46098,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.CoherentKernel.structureSheaf_isCoherent",
      "kind": "theorem",
-     "line": 640,
+     "line": 649,
      "private": false,
      "doc": "**On a locally Noetherian scheme the structure sheaf is coherent.**",
      "statement": "theorem structureSheaf_isCoherent : (SheafOfModules.unit X.ringCatSheaf).IsCoherent",
@@ -46091,7 +46112,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.CoherentKernel.isCoherent_of_isFiniteLocallyFree",
      "kind": "theorem",
-     "line": 653,
+     "line": 662,
      "private": false,
      "doc": "**A finite locally free module on a locally Noetherian scheme is coherent.**",
      "statement": "theorem isCoherent_of_isFiniteLocallyFree (F : X.Modules)\n    [AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFree (R := X.ringCatSheaf) F] :\n    F.IsCoherent",
@@ -46105,7 +46126,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.CoherentKernel.isCoherent_of_isInvertible",
      "kind": "theorem",
-     "line": 663,
+     "line": 672,
      "private": false,
      "doc": "**An invertible module on a locally Noetherian scheme is coherent.** An invertible module on\na scheme is finite locally free of rank one, by\n`Stacks.SheafRankOne.isFiniteLocallyFreeOfRank_one_of_isInvertible_scheme`.",
      "statement": "theorem isCoherent_of_isInvertible (F : X.Modules)\n    [AlgebraicGeometry.SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property F] :\n    F.IsCoherent",
@@ -46259,7 +46280,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Algebra/Category/ModuleCat/Sheaf/CoherentWeakSerre.lean",
-      "line": 583
+      "line": 593
      }
     },
     {
@@ -46272,7 +46293,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Algebra/Category/ModuleCat/Sheaf/CoherentWeakSerre.lean",
-      "line": 647
+      "line": 657
      }
     },
     {
@@ -46285,7 +46306,7 @@
      "sga": [],
      "declared": {
       "file": "StacksFrontier/Algebra/Category/ModuleCat/Sheaf/CoherentWeakSerre.lean",
-      "line": 591
+      "line": 601
      }
     }
    ]
@@ -46963,7 +46984,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.HigherRankIrreducibleDevissage.property_irreducible_higher_rank",
      "kind": "theorem",
-     "line": 1085,
+     "line": 1084,
      "private": false,
      "doc": "**[Stacks, Tag 01YL], in the corrected form.** Let `X` be a Noetherian scheme, `Z₀` an\nirreducible closed subset with generic point `ξ`, and `P` a property of coherent modules which\nholds for the zero module, is stable under extensions of coherent modules, descends from a\nnonempty finite direct sum, holds for the direct image of every quasi-coherent sheaf of ideals on\nevery integral closed subscheme strictly inside `Z₀`, and admits one coherent `G` of support\nexactly `Z₀` whose stalk at `ξ` is annihilated by the maximal ideal there and which has, inside\nevery ideal multiple `J·G` with `J_ξ` the whole local ring, a quasi-coherent subsheaf agreeing\nwith `G` at `ξ` for which `P` holds. Then `P` holds for every coherent module whose support is\ncontained in `Z₀`.\n\nThe correction is the hypothesis `hzero`: the source's four conditions do not list `P` for the\nzero module and do not imply it, and without it the statement is false. See this file's\nimplementation notes for the counterexample.",
      "statement": "public theorem property_irreducible_higher_rank\n    (X : Scheme.{u}) [IsNoetherian X]\n    (Z₀ : Set X) (hZ₀ : IsClosed Z₀)\n    (ξ : X) (hξ : IsGenericPoint ξ Z₀)\n    (P : X.Modules → Prop)\n    (hzero : P (⊤_ X.Modules))\n    (hext : ∀ (S : ShortComplex X.Modules), S.ShortExact →\n      S.X₁.IsCoherent → S.X₂.IsCoherent → S.X₃.IsCoherent →\n      P S.X₁ → P S.X₃ → P S.X₂)\n    (hsum : ∀ (F : X.Modules), F.IsCoherent →\n      (∃ n : ℕ, P (∏ᶜ (fun _ : Fin (n + 1) => F))) → P F)\n    (hproper : ∀ (I : X.IdealSheafData) [IsIntegral I.subscheme],\n      (I.support : Set X) ⊆ Z₀ → (I.support : Set X) ≠ Z₀ →\n      ∀ (H : (SheafOfModules.unit I.subscheme.ringCatSheaf).Submodule)\n        [H.toSheafOfModules.IsQuasicoherent],\n        P ((Scheme.Modules.pushforward I.subschemeι).obj H.toSheafOfModules))\n    (hgeneric : ∃ (G : X.Modules), G.IsCoherent ∧\n      (∀ x : X, x ∈ Z₀ ↔ Nontrivial (G.presheaf.stalk x)) ∧\n      Tag01YEStalkBridge.IsMaximalIdealAnnihilated G ξ ∧\n      (∀ (J : X.IdealSheafData), ξ ∉ J.support →\n        ∃ (G' : G.Submodule),\n          G'.toSheafOfModules.IsQuasicoherent ∧\n          (∀ (U : X.affineOpens) (s : Γ(G'.toSheafOfModules, U.val)),\n            (Scheme.Modules.Hom.app G'.ι U.val s : Γ(G, U.val)) ∈\n              J.ideal U • (⊤ : Submodule Γ(X, U.val) Γ(G, U.val))) ∧\n          Function.Surjective\n            (((TopCat.Presheaf.stalkFunctor Ab ξ).map\n              (Scheme.Modules.Hom.mapPresheaf G'.ι)).hom) ∧\n          P G'.toSheafOfModules)) :\n    ∀ (F : X.Modules), F.IsCoherent →\n      (∀ x : X, Nontrivial (F.presheaf.stalk x) → x ∈ Z₀) → P F",
@@ -47825,7 +47846,7 @@
     {
      "name": "AlgebraicGeometry.eventually_isSeparated_app",
      "kind": "theorem",
-     "line": 240,
+     "line": 234,
      "private": false,
      "doc": "**Stacks Project, Tag 01ZH.** Let `S` be a quasi-separated scheme and let `X = lim X_i` be a\ndirected inverse limit of quasi-compact and quasi-separated schemes over `S` with affine\ntransition morphisms. If `X ⟶ S` is separated, then `X_i ⟶ S` is separated for all sufficiently\nlarge `i`.",
      "statement": "theorem eventually_isSeparated_app {I : Type v} [Preorder I] [IsDirected I (· ≤ ·)]\n    [EssentiallySmall.{u} I] (d : DescentSituation.{v, u} I) {S : Scheme.{u}}\n    [QuasiSeparatedSpace S] (t : d.system ⟶ (Functor.const Iᵒᵖ).obj S)\n    (hsep : IsSeparated (d.limitCone.π.app (op d.base) ≫ t.app (op d.base))) :\n    ∃ i₀ : I, ∀ i : I, i₀ ≤ i → IsSeparated (t.app (op i))",
@@ -48014,7 +48035,7 @@
     {
      "name": "AlgebraicGeometry.exists_isAffineHom_of_isLimit",
      "kind": "theorem",
-     "line": 177,
+     "line": 169,
      "private": false,
      "doc": "If a morphism over one stage of a cofiltered inverse system becomes affine\nafter base change to the limit, it becomes affine at some later stage.",
      "statement": "theorem exists_isAffineHom_of_isLimit\n    {I : Type v} [Category.{w} I] [IsCofiltered I] [EssentiallySmall.{u} I]\n    (D : I ⥤ Scheme.{u})\n    [∀ {i j : I} (g : i ⟶ j), IsAffineHom (D.map g)]\n    (c : Cone D) (hc : IsLimit c) (i₀ : I)\n    (X₀ Y₀ : Over (D.obj i₀)) (f₀ : X₀ ⟶ Y₀)\n    [CompactSpace (D.obj i₀)] [QuasiSeparatedSpace (D.obj i₀)]\n    [CompactSpace X₀.left] [QuasiSeparatedSpace X₀.left]\n    [CompactSpace Y₀.left] [QuasiSeparatedSpace Y₀.left]\n    [IsAffineHom ((Over.pullback (c.π.app i₀)).map f₀).left] :\n    ∃ (i : I) (hi : i ⟶ i₀),\n      IsAffineHom ((Over.pullback (D.map hi)).map f₀).left",

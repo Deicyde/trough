@@ -8,13 +8,13 @@ proof: formalized
 
 # 19.15 Brown representability and Grothendieck abelian categories
 
-Section 19.15 of the Stacks Project, [Tag 0F5W](https://stacks.math.columbia.edu/tag/0F5W). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 19.15 of the Stacks Project, [Tag 0F5W](https://stacks.math.columbia.edu/tag/0F5W). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0F5X, a lemma
 
 [Tag 0F5X](https://stacks.math.columbia.edu/tag/0F5X) in the Stacks Project.
 
-**`Stacks.Injectives.isRepresentable_of_isHomological_of_isGrothendieckAbelian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Injectives/BrownRepresentability.lean, line 469](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Homology/Injectives/BrownRepresentability.lean#L469). The attribute's comment: “Brown representability: a contravariant cohomological functor D(A) → Ab, A a Grothendieck abelian category, which transforms direct sums into products is representable”.
+**`Stacks.Injectives.isRepresentable_of_isHomological_of_isGrothendieckAbelian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Injectives/BrownRepresentability.lean, line 462](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Homology/Injectives/BrownRepresentability.lean#L462). The attribute's comment: “Brown representability: a contravariant cohomological functor D(A) → Ab, A a Grothendieck abelian category, which transforms direct sums into products is representable”.
 
 > **Brown representability for Grothendieck abelian categories**, with the Grothendieck
 > condition `IsGrothendieckAbelian.{v} A` in the universe `v` of the morphisms of `A`: for a
@@ -39,7 +39,7 @@ public theorem isRepresentable_of_isHomological_of_isGrothendieckAbelian (A : Ty
 
 [Tag 0F5Y](https://stacks.math.columbia.edu/tag/0F5Y) in the Stacks Project.
 
-**`Stacks.Injectives.exists_exact_rightAdjoint_of_isGrothendieckAbelian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Injectives/BrownRepresentabilityRightAdjoint.lean, line 121](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Homology/Injectives/BrownRepresentabilityRightAdjoint.lean#L121). The attribute's comment: “A Grothendieck abelian relative to its morphism universe v, direct sums indexed by Type v, Hom(F W, Y) Type v-small (the source's convention that morphisms form sets); D may be any pretriangulated category”.
+**`Stacks.Injectives.exists_exact_rightAdjoint_of_isGrothendieckAbelian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Injectives/BrownRepresentabilityRightAdjoint.lean, line 121](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Homology/Injectives/BrownRepresentabilityRightAdjoint.lean#L121). The attribute's comment: “A Grothendieck abelian relative to its morphism universe v, direct sums indexed by Type v, Hom(F W, Y) Type v-small (the source's convention that morphisms form sets); D may be any pretriangulated category”.
 
 > **[Stacks, Tag 0F5Y].** Let `A` be a Grothendieck abelian category and `D` a pretriangulated
 > category. An exact functor `F : D(A) ⥤ D` which transforms direct sums into direct sums, and whose
@@ -66,4 +66,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 19.15, Tag 0F5W](https://stacks.math.columbia.edu/tag/0F5W)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

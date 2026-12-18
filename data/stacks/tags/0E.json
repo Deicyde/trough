@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "0E00",
@@ -4303,7 +4303,7 @@
     {
      "name": "AlgebraicGeometry.IsIteratedContractionOfRationalBridges.isStableContraction",
      "kind": "theorem",
-     "line": 270,
+     "line": 272,
      "private": false,
      "doc": "**Stacks Project, Tag 0E3Q: `ω_{X'}` is ample.** Let `X` be a proper scheme over a field `k`\nof dimension one with `H⁰(X, 𝒪_X) = k`, genus `g ≥ 2`, at-worst-nodal singularities and no\nrational tails, and let `c : X ⟶ X'` be the composite of a sequence of contractions of rational\nbridges (Tag 0E3M) such that `X'` has no rational bridge. Then `ω_{X'}` is invertible and ample;\nmore precisely `c` satisfies the conditions of Tag 0E7Q: `X'` is proper of dimension one with\nat-worst-nodal singularities, `𝒪_{X'} = c_* 𝒪_X`, `R¹ c_* 𝒪_X = 0`, and `ω_{X'}` is ample.\n\nThe target has no rational tails\n(`Stacks.Curves.forall_not_isRationalTail_of_pullback_dualizingSheafOverField_iso`, from\n`c^* ω_{X'} ≅ ω_X`), so Tag 0E3P applies to it.",
      "statement": "theorem isStableContraction\n    (htail : letI : X.Over (Spec (.of k)) := ⟨fX⟩\n      ∀ C : X.IdealSheafData, ¬ IsRationalTail k X C)\n    (hg : 2 ≤ genus fX)\n    (hterminal : ∀ C : Y.IdealSheafData,\n      letI : Y.Over (Spec (.of k)) := ⟨fY⟩\n      ∀ _ : IsProper (Y ↘ Spec (.of k)), ¬ IsRationalBridge k Y C) :\n    Stacks.Curves.StableModel.IsStableContraction fX fY c",
@@ -4317,7 +4317,7 @@
     {
      "name": "AlgebraicGeometry.IsIteratedContractionOfRationalBridges.existsUnique_iso",
      "kind": "theorem",
-     "line": 309,
+     "line": 311,
      "private": false,
      "doc": "**Stacks Project, Tag 0E3Q: the morphism `X ⟶ X'` is independent of choices.** Under the\nhypotheses of `AlgebraicGeometry.IsIteratedContractionOfRationalBridges.isStableContraction`, if\n`c₂ : X ⟶ X'₂` is the composite of a second sequence of contractions of rational bridges such that\n`X'₂` has no rational bridge, then there is a unique isomorphism `e : X' ≅ X'₂` with\n`c ≫ e.hom = c₂`. Both composites are stable contractions pulling the dualizing sheaves back to\n`ω_X` (Tag 0E3N along each chain), so\n`Stacks.Curves.StableModel.existsUnique_iso_of_pullback_dualizingSheafOverField_iso` applies.",
      "statement": "theorem existsUnique_iso\n    (htail : letI : X.Over (Spec (.of k)) := ⟨fX⟩\n      ∀ C : X.IdealSheafData, ¬ IsRationalTail k X C)\n    (hg : 2 ≤ genus fX)\n    (hterminal : ∀ C : Y.IdealSheafData,\n      letI : Y.Over (Spec (.of k)) := ⟨fY⟩\n      ∀ _ : IsProper (Y ↘ Spec (.of k)), ¬ IsRationalBridge k Y C)\n    {Y₂ : Scheme.{u}} {fY₂ : Y₂ ⟶ Spec (.of k)} {c₂ : X ⟶ Y₂}\n    (hseq₂ : IsIteratedContractionOfRationalBridges k fX fY₂ c₂)\n    (hterminal₂ : ∀ C : Y₂.IdealSheafData,\n      letI : Y₂.Over (Spec (.of k)) := ⟨fY₂⟩\n      ∀ _ : IsProper (Y₂ ↘ Spec (.of k)), ¬ IsRationalBridge k Y₂ C) :\n    ∃! e : Y ≅ Y₂, c ≫ e.hom = c₂",
@@ -5603,7 +5603,7 @@
     {
      "name": "Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_syntomic",
      "kind": "theorem",
-     "line": 502,
+     "line": 501,
      "private": false,
      "doc": "**Stacks Project, Tag 0E4N, case (1).** Let `f : X ⟶ Y` be a syntomic surjection of locally\nNoetherian schemes and let `K` be an object of `D_QCoh(𝒪_Y)`. Then `K` is a dualizing complex on\n`Y` if and only if `Lf^*K` is a dualizing complex on `X`.\n\nOver an affine open `U ⊆ Y` and an affine open `V ⊆ f⁻¹(U)` on which `f` is still surjective the\ncondition becomes the ring-level statement [Stacks, Tag 0E4D] for `f.appLE U V`, which is\nsyntomic and surjective on spectra; the two sides are compared by the affine comparison square of\n[Stacks, Tag 08DW] and the globalisation is [Stacks, Tag 0A86].",
      "statement": "theorem isDualizingComplex_iff_derivedPullback_of_syntomic [IsLocallyNoetherian X]\n    [IsLocallyNoetherian Y] (f : X ⟶ Y) [Surjective f] (hf : Syntomic f)\n    (p : ∀ (U : Y.affineOpens) (V : X.affineOpens) (hVU : V.val ≤ f ⁻¹ᵁ U.val),\n      Dualizing.PolynomialPresentation (f.appLE U.val V.val hVU).hom)\n    (hInv : ∀ (U : Y.affineOpens) (V : X.affineOpens) (hVU : V.val ≤ f ⁻¹ᵁ U.val),\n      letI : IsNoetherianRing Γ(Y, U.val) := IsLocallyNoetherian.component_noetherian U\n      letI : IsNoetherianRing Γ(X, V.val) := IsLocallyNoetherian.component_noetherian V\n      letI := (DerivedCategory.Invertible.derivedCategory_symmetricMonoidalCategory\n        Γ(X, V.val)).choose\n      MonoidalCategory.IsInvertible (Dualizing.relativeDualizingUnit (p U V hVU)))\n    (hTensor : ∀ (U : Y.affineOpens) (V : X.affineOpens) (hVU : V.val ≤ f ⁻¹ᵁ U.val)\n      (M : DerivedCategory (ModuleCat.{u} Γ(Y, U.val))),\n      letI : IsNoetherianRing Γ(Y, U.val) := IsLocallyNoetherian.component_noetherian U\n      letI : IsNoetherianRing Γ(X, V.val) := IsLocallyNoetherian.component_noetherian V\n      letI := (DerivedCategory.Invertible.derivedCategory_symmetricMonoidalCategory\n        Γ(X, V.val)).choose\n      Nonempty ((p U V hVU).upperShriekFunctor.{u, u}.obj M ≅\n        ((derivedExtensionScalarsGeneral.{u, u, u}\n            (f.appLE U.val V.val hVU).hom).functor.obj M) ⊗\n          Dualizing.relativeDualizingUnit (p U V hVU)))\n    (K : DerivedCategory Y.Modules)\n    (hK : ∀ i : ℤ, ((DerivedCategory.homologyFunctor Y.Modules i).obj K).IsQuasicoherent) :\n    IsDualizingComplex K ↔\n      IsDualizingComplex ((derivedPullback f.toLRSHom.toShHom).obj K)",
@@ -5617,7 +5617,7 @@
     {
      "name": "Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_flat_lci",
      "kind": "theorem",
-     "line": 550,
+     "line": 549,
      "private": false,
      "doc": "**Stacks Project, Tag 0E4N, case (2).** Let `f : X ⟶ Y` be a surjective flat local complete\nintersection morphism of locally Noetherian schemes and let `K` be an object of `D_QCoh(𝒪_Y)`.\nThen `K` is a dualizing complex on `Y` if and only if `Lf^*K` is a dualizing complex on `X`.\n\nA flat local complete intersection morphism is syntomic by [Stacks, Tag 069K], so this is\ncase (1).",
      "statement": "theorem isDualizingComplex_iff_derivedPullback_of_flat_lci [IsLocallyNoetherian X]\n    [IsLocallyNoetherian Y] (f : X ⟶ Y) [Surjective f] [Flat f]\n    (hlci : IsLocalCompleteIntersectionMorphism f)\n    (p : ∀ (U : Y.affineOpens) (V : X.affineOpens) (hVU : V.val ≤ f ⁻¹ᵁ U.val),\n      Dualizing.PolynomialPresentation (f.appLE U.val V.val hVU).hom)\n    (hInv : ∀ (U : Y.affineOpens) (V : X.affineOpens) (hVU : V.val ≤ f ⁻¹ᵁ U.val),\n      letI : IsNoetherianRing Γ(Y, U.val) := IsLocallyNoetherian.component_noetherian U\n      letI : IsNoetherianRing Γ(X, V.val) := IsLocallyNoetherian.component_noetherian V\n      letI := (DerivedCategory.Invertible.derivedCategory_symmetricMonoidalCategory\n        Γ(X, V.val)).choose\n      MonoidalCategory.IsInvertible (Dualizing.relativeDualizingUnit (p U V hVU)))\n    (hTensor : ∀ (U : Y.affineOpens) (V : X.affineOpens) (hVU : V.val ≤ f ⁻¹ᵁ U.val)\n      (M : DerivedCategory (ModuleCat.{u} Γ(Y, U.val))),\n      letI : IsNoetherianRing Γ(Y, U.val) := IsLocallyNoetherian.component_noetherian U\n      letI : IsNoetherianRing Γ(X, V.val) := IsLocallyNoetherian.component_noetherian V\n      letI := (DerivedCategory.Invertible.derivedCategory_symmetricMonoidalCategory\n        Γ(X, V.val)).choose\n      Nonempty ((p U V hVU).upperShriekFunctor.{u, u}.obj M ≅\n        ((derivedExtensionScalarsGeneral.{u, u, u}\n            (f.appLE U.val V.val hVU).hom).functor.obj M) ⊗\n          Dualizing.relativeDualizingUnit (p U V hVU)))\n    (K : DerivedCategory Y.Modules)\n    (hK : ∀ i : ℤ, ((DerivedCategory.homologyFunctor Y.Modules i).obj K).IsQuasicoherent) :\n    IsDualizingComplex K ↔\n      IsDualizingComplex ((derivedPullback f.toLRSHom.toShHom).obj K)",
@@ -5631,7 +5631,7 @@
     {
      "name": "Stacks.Duality.isDualizingComplex_iff_derivedPullback_of_gorenstein",
      "kind": "theorem",
-     "line": 590,
+     "line": 589,
      "private": false,
      "doc": "**Stacks Project, Tag 0E4N, case (3).** Let `f : X ⟶ Y` be a surjective Gorenstein morphism\nof finite type of locally Noetherian schemes and let `K` be an object of `D_QCoh(𝒪_Y)`. Then `K`\nis a dualizing complex on `Y` if and only if `Lf^*K` is a dualizing complex on `X`.\n\nA Gorenstein morphism is flat, and of finite type over a locally Noetherian target it is of\nfinite presentation, so the reduction to affine pairs of case (1) applies verbatim; at an affine\npair the ring-level statement is [Stacks, Tag 0E4D] case (3).",
      "statement": "theorem isDualizingComplex_iff_derivedPullback_of_gorenstein [IsLocallyNoetherian X]\n    [IsLocallyNoetherian Y] (f : X ⟶ Y) [Surjective f] [QuasiCompact f] [LocallyOfFiniteType f]\n    (hF : ∀ y : Y, IsLocallyNoetherian (f.fiber y)) (hGor : Scheme.Hom.IsGorenstein f hF)\n    (p : ∀ (U : Y.affineOpens) (V : X.affineOpens) (hVU : V.val ≤ f ⁻¹ᵁ U.val),\n      letI : Algebra Γ(Y, U.val) Γ(X, V.val) := (f.appLE U.val V.val hVU).hom.toAlgebra\n      Dualizing.PolynomialPresentation (algebraMap Γ(Y, U.val) Γ(X, V.val)))\n    (hGorRing : ∀ (U : Y.affineOpens) (V : X.affineOpens) (hVU : V.val ≤ f ⁻¹ᵁ U.val)\n      (q : Ideal Γ(Y, U.val)) [q.IsPrime],\n      letI : Algebra Γ(Y, U.val) Γ(X, V.val) := (f.appLE U.val V.val hVU).hom.toAlgebra\n      letI := Dualizing.isNoetherianRing_baseChange q.ResidueField (p U V hVU)\n      Dualizing.IsGorensteinRing (q.Fiber Γ(X, V.val)))\n    (hTensor : ∀ (U : Y.affineOpens) (V : X.affineOpens) (hVU : V.val ≤ f ⁻¹ᵁ U.val)\n      (M : DerivedCategory (ModuleCat.{u} Γ(Y, U.val))),\n      letI : IsNoetherianRing Γ(Y, U.val) := IsLocallyNoetherian.component_noetherian U\n      letI : IsNoetherianRing Γ(X, V.val) := IsLocallyNoetherian.component_noetherian V\n      letI : Algebra Γ(Y, U.val) Γ(X, V.val) := (f.appLE U.val V.val hVU).hom.toAlgebra\n      letI := (DerivedCategory.Invertible.derivedCategory_symmetricMonoidalCategory\n        Γ(X, V.val)).choose\n      Nonempty ((p U V hVU).upperShriekFunctor.{u, u}.obj M ≅\n        ((derivedExtensionScalarsGeneral.{u, u, u}\n            (algebraMap Γ(Y, U.val) Γ(X, V.val))).functor.obj M) ⊗\n          Dualizing.relativeDualizingUnit (p U V hVU)))\n    (K : DerivedCategory Y.Modules)\n    (hK : ∀ i : ℤ, ((DerivedCategory.homologyFunctor Y.Modules i).obj K).IsQuasicoherent) :\n    IsDualizingComplex K ↔\n      IsDualizingComplex ((derivedPullback f.toLRSHom.toShHom).obj K)",
@@ -5909,7 +5909,7 @@
     {
      "name": "AlgebraicGeometry.AffineEtaleDuality.isIso_comparison_app",
      "kind": "theorem",
-     "line": 371,
+     "line": 367,
      "private": false,
      "doc": "**Stacks 0E50.** Let `A` be a Noetherian ring and `X = Spec A`, let `𝒪_étale` be the\nstructure sheaf of the small étale site of `X`, and let `ε : (X_étale, 𝒪_étale) ⟶ (X, 𝒪_X)` be\nthe comparison morphism. For `K, L ∈ D(A)` with `K ∈ D_Coh(A)` and `L` of finite injective\ndimension, the canonical map\n`ε^* (R Hom_A(K, L))~ ⟶ R SheafHom_{𝒪_étale}(ε^* K̃, ε^* L̃)` is an isomorphism in `D(𝒪_étale)`.\n\nThe source is lifted to the module universe of the derived internal Hom, which on the small étale\nsite lands one universe up (`AlgebraicGeometry.SmallEtale.derivedSheafHomBifunctor`).",
      "statement": "theorem isIso_comparison_app [IsNoetherianRing A] (K L : DerivedCategory (ModuleCat.{u} A))\n    (hK : ∀ n : ℤ, Module.Finite A ((DerivedCategory.homologyFunctor (ModuleCat.{u} A) n).obj K))\n    (hL : StacksDraft.InjectiveDimension.HasFiniteInjectiveDimension L) :\n    IsIso ((comparison A B hX).app (op K, L))",
@@ -8168,7 +8168,7 @@
     {
      "name": "Deformation.Examples.Smoothing.exists_flat_powerSeries_specialFiber_smooth_genericFiber",
      "kind": "theorem",
-     "line": 661,
+     "line": 638,
      "private": false,
      "doc": "**Stacks 0E7V.** A global complete intersection `A` over a field `k` is the special fibre\n`B/XB` of a flat finite type `k⟦X⟧`-algebra `B` whose generic fibre `k⸨X⸩ ⊗[k⟦X⟧] B` is smooth\nover `k⸨X⸩`, and `B` carries a relative global complete intersection presentation whose number\nof variables minus number of relations is the Krull dimension of `A` when `A` is nonzero.",
      "statement": "public theorem exists_flat_powerSeries_specialFiber_smooth_genericFiber\n    (k : Type u) [Field k] (A : Type v) [CommRing A] [Algebra k A]\n    (hA : IsGlobalCompleteIntersection k A) :\n    ∃ (B : Type u) (_ : CommRing B) (_ : Algebra (PowerSeries k) B)\n      (_ : Algebra k B) (_ : IsScalarTower k (PowerSeries k) B)\n      (_ : Module.Flat (PowerSeries k) B) (_ : Algebra.FiniteType (PowerSeries k) B),\n      Nonempty\n          ((B ⧸ Ideal.span ({algebraMap (PowerSeries k) B PowerSeries.X} : Set B)) ≃ₐ[k] A) ∧\n        Algebra.Smooth (LaurentSeries k)\n          (TensorProduct (PowerSeries k) (LaurentSeries k) B) ∧\n        ∃ (n c : ℕ) (P : Algebra.Presentation (PowerSeries k) B (Fin n) (Fin c)),\n          P.IsRelativeGlobalCompleteIntersection ∧\n            (Nontrivial A → ringKrullDim A = ((n - c : ℕ) : WithBot ℕ∞))",
@@ -8188,7 +8188,7 @@
     {
      "name": "Deformation.Examples.Smoothing.exists_finite_powerSeries_specialFiber_etale_genericFiber",
      "kind": "theorem",
-     "line": 378,
+     "line": 377,
      "private": false,
      "doc": "**Stacks 0E7W.** A finite-dimensional local complete intersection `A` over a field `k` is\nthe special fibre `B/XB` of a finite flat `k⟦X⟧`-algebra `B` whose generic fibre\n`k⸨X⸩ ⊗[k⟦X⟧] B` is étale over `k⸨X⸩`.",
      "statement": "public theorem exists_finite_powerSeries_specialFiber_etale_genericFiber\n    (k : Type u) [Field k] (A : Type v) [CommRing A] [Algebra k A]\n    [FiniteDimensional k A] (hA : IsLocalCompleteIntersection k A) :\n    ∃ (B : Type (max u v)) (_ : CommRing B) (_ : Algebra (PowerSeries k) B)\n      (_ : Algebra k B) (_ : IsScalarTower k (PowerSeries k) B),\n      Module.Finite (PowerSeries k) B ∧ Module.Flat (PowerSeries k) B ∧\n        Nonempty\n          ((B ⧸ Ideal.span ({algebraMap (PowerSeries k) B PowerSeries.X} : Set B)) ≃ₐ[k] A) ∧\n      Algebra.Etale (LaurentSeries k)\n          (TensorProduct (PowerSeries k) (LaurentSeries k) B)",
@@ -8652,7 +8652,7 @@
     {
      "name": "Stacks.SheafOfModules.InternalHom.internalHomOverIso",
      "kind": "def",
-     "line": 170,
+     "line": 180,
      "private": false,
      "doc": "**Stacks 0E8H.** Internal Hom commutes with restriction to the localized site over `U`.",
      "statement": "noncomputable def internalHomOverIso\n    (X : RingedSite.{u, v, w}) (U : X.C)\n    (F G : _root_.SheafOfModules.{m} (Stacks.SheafOfModules.Tensor.ringSheaf X.O)) :\n    (restrFun X.O.obj U).obj (internalHom X.O.obj F.val G.val) ≅\n      internalHom (X.O.over U).obj\n        ((restrFun X.O.obj U).obj F.val)\n        ((restrFun X.O.obj U).obj G.val)",
@@ -8666,7 +8666,7 @@
     {
      "name": "Stacks.SheafOfModules.InternalHom.internalHomOverIso_hom_app",
      "kind": "theorem",
-     "line": 203,
+     "line": 213,
      "private": false,
      "doc": "At `V ⟶ U`, the isomorphism of Stacks 0E8H restricts a local morphism along the\niterated-slice functor `(C/U)/V ⥤ C/V`.",
      "statement": "theorem internalHomOverIso_hom_app\n    (X : RingedSite.{u, v, w}) (U : X.C)\n    (F G : _root_.SheafOfModules.{m} (Stacks.SheafOfModules.Tensor.ringSheaf X.O))\n    (V : (Over U)ᵒᵖ)\n    (α : ((restrFun X.O.obj U).obj (internalHom X.O.obj F.val G.val)).obj V)\n    (W : (Over V.unop)ᵒᵖ)\n    (x : ((restrFun (X.O.over U).obj V.unop).obj\n      ((restrFun X.O.obj U).obj F.val)).obj W) :\n    ((((internalHomOverIso X U F G).hom.app V).hom α).app W).hom x =\n      (α.app ((Over.iteratedSliceForward V.unop).op.obj W)).hom x",
@@ -9710,7 +9710,7 @@
     {
      "name": "Dualizing.le_of_nontrivial_localizedModule_homology_relativeDualizingComplex",
      "kind": "theorem",
-     "line": 813,
+     "line": 816,
      "private": false,
      "doc": "**[Stacks, Tag 0E9R], the vanishing.**  Let `R → A` be a finite type homomorphism of\nNoetherian rings and let `𝔭 ⊂ R` be a prime.  Assume that `R_𝔭` is Cohen--Macaulay and that\n`trdeg_{κ(R ∩ 𝔮)} κ(𝔮) ≤ r` for every minimal prime `𝔮 ⊂ A`.  Then\n\n`H^i(ω^•_{A/R})_𝔭 ≠ 0 ⟹ -r ≤ i` .\n\nHere `ω^•_{A/R} = φ^!(R)` is the relative dualizing complex, computed from an arbitrary polynomial\npresentation `p` of `R → A` (it is well defined only up to isomorphism, so the statement is made\nfor every presentation), and the localization at `𝔭` is the localization of the `A`-module at the\nimage of `R ∖ 𝔭`.\n\nThe proof does not go through a dualizing complex of `R_𝔭`.  At a prime `𝔮 ⊂ A` over a prime\ncontained in `𝔭`, the localization of `H^i(ω^•_{A/R})` is `Ext^{i+n}_{P_𝔯}(A_𝔯, P_𝔯)`, where\n`P_𝔯` is Cohen--Macaulay and `depth_{I}(P_𝔯) ≥ n - r` by the dimension formula; see\n`Dualizing.subsingleton_and_min_two_le_moduleDepth_localizedModule_homology_upperShriek`.",
      "statement": "theorem le_of_nontrivial_localizedModule_homology_relativeDualizingComplex\n    {R A : Type u} [CommRing R] [CommRing A] [IsNoetherianRing R] [IsNoetherianRing A]\n    [Algebra R A] (p : PolynomialPresentation (algebraMap R A)) (𝔭 : Ideal R) [𝔭.IsPrime]\n    (hCM : IsCohenMacaulayLocalRing (Localization.AtPrime 𝔭)) (r : ℕ)\n    (htrdeg : ∀ (q : Ideal A) [q.IsPrime], q ∈ minimalPrimes A →\n      letI := Ideal.ResidueField.algebraOfLiesOver (q.under R) q\n      Algebra.trdeg (q.under R).ResidueField q.ResidueField ≤ r)\n    (i : ℤ) :\n    Nontrivial (LocalizedModule (Submonoid.map (algebraMap R A) 𝔭.primeCompl)\n      ((DerivedCategory.homologyFunctor (ModuleCat.{u} A) i).obj\n        (p.upperShriekFunctor.{u, 0}.obj\n          ((DerivedCategory.singleFunctor (ModuleCat.{u} R) 0).obj (ModuleCat.of R R))))) →\n      -(r : ℤ) ≤ i",
@@ -9724,7 +9724,7 @@
     {
      "name": "Dualizing.propertySkModule_localizedModule_homology_relativeDualizingComplex",
      "kind": "theorem",
-     "line": 847,
+     "line": 850,
      "private": false,
      "doc": "**[Stacks, Tag 0E9R], the `(S₂)` clause.**  Let `R → A` be a finite type homomorphism of\nNoetherian rings and let `𝔭 ⊂ R` be a prime.  Assume that `R_𝔭` is Cohen--Macaulay and that\n`trdeg_{κ(R ∩ 𝔮)} κ(𝔮) ≤ r` for every minimal prime `𝔮 ⊂ A`.  Then `H^{-r}(ω^•_{A/R})_𝔭`\nsatisfies Serre's condition `(S₂)` as an `A_𝔭`-module, where `A_𝔭` is the localization of `A` at\nthe image of `R ∖ 𝔭`.\n\nAs in `Dualizing.le_of_nontrivial_localizedModule_homology_relativeDualizingComplex`,\n`ω^•_{A/R} = φ^!(R)` is computed from an arbitrary polynomial presentation `p`. At a prime `𝔮`\nof `A_𝔭`, the module is `Ext^{n-r}_{P_𝔯}(A_𝔯, P_𝔯)` with `P_𝔯` Cohen--Macaulay and\n`n - r ≤ depth_I(P_𝔯)`, and such an `Ext` satisfies `(S₂)`\n(`Dualizing.min_two_le_moduleDepth_ext_of_le_depth`).",
      "statement": "theorem propertySkModule_localizedModule_homology_relativeDualizingComplex\n    {R A : Type u} [CommRing R] [CommRing A] [IsNoetherianRing R] [IsNoetherianRing A]\n    [Algebra R A] (p : PolynomialPresentation (algebraMap R A)) (𝔭 : Ideal R) [𝔭.IsPrime]\n    (hCM : IsCohenMacaulayLocalRing (Localization.AtPrime 𝔭)) (r : ℕ)\n    (htrdeg : ∀ (q : Ideal A) [q.IsPrime], q ∈ minimalPrimes A →\n      letI := Ideal.ResidueField.algebraOfLiesOver (q.under R) q\n      Algebra.trdeg (q.under R).ResidueField q.ResidueField ≤ r) :\n    letI : Module.Finite A ((DerivedCategory.homologyFunctor (ModuleCat.{u} A) (-(r : ℤ))).obj\n        (p.upperShriekFunctor.{u, 0}.obj\n          ((DerivedCategory.singleFunctor (ModuleCat.{u} R) 0).obj (ModuleCat.of R R)))) :=\n      finite_homology_upperShriekFunctor p _\n    PropertySkModule (Localization (Submonoid.map (algebraMap R A) 𝔭.primeCompl))\n      (LocalizedModule (Submonoid.map (algebraMap R A) 𝔭.primeCompl)\n        ((DerivedCategory.homologyFunctor (ModuleCat.{u} A) (-(r : ℤ))).obj\n          (p.upperShriekFunctor.{u, 0}.obj\n            ((DerivedCategory.singleFunctor (ModuleCat.{u} R) 0).obj (ModuleCat.of R R))))) 2",
@@ -13592,7 +13592,7 @@
     {
      "name": "AlgebraicGeometry.Space.pushout_isPushout_algebraicSpaces",
      "kind": "theorem",
-     "line": 651,
+     "line": 643,
      "private": false,
      "doc": "**Stacks 0EDP.** In the standing situation of [Stacks Project, Tag 0ECI], the scheme pushout\n`Y ⨿_Z X` of [Stacks Project, Tag 0E25] is also a pushout in the category of algebraic spaces\nover `S`: the square formed by the four schemes and the four canonical morphisms, regarded\nthrough the Yoneda embedding as a square of algebraic spaces over `S`, is a pushout square.",
      "statement": "theorem pushout_isPushout_algebraicSpaces :\n    IsPushout\n      (ObjectProperty.homMk (yoneda.map (fppfOverI s B hS hX hZ)) :\n        (⟨yoneda.obj (fppfOverZ s B hS hZ),\n          isAlgebraicSpace_yoneda B s.S hS (fppfOverZ s B hS hZ)⟩ :\n          AlgebraicSpaces B s.S hS) ⟶\n        (⟨yoneda.obj (fppfOverX s B hS hX),\n          isAlgebraicSpace_yoneda B s.S hS (fppfOverX s B hS hX)⟩ :\n          AlgebraicSpaces B s.S hS))\n      (ObjectProperty.homMk (yoneda.map (fppfOverJ s B hS hY hZ)) :\n        (⟨yoneda.obj (fppfOverZ s B hS hZ),\n          isAlgebraicSpace_yoneda B s.S hS (fppfOverZ s B hS hZ)⟩ :\n          AlgebraicSpaces B s.S hS) ⟶\n        (⟨yoneda.obj (fppfOverY s B hS hY),\n          isAlgebraicSpace_yoneda B s.S hS (fppfOverY s B hS hY)⟩ :\n          AlgebraicSpaces B s.S hS))\n      (ObjectProperty.homMk (yoneda.map (fppfOverInl s B hS hX hP)) :\n        (⟨yoneda.obj (fppfOverX s B hS hX),\n          isAlgebraicSpace_yoneda B s.S hS (fppfOverX s B hS hX)⟩ :\n          AlgebraicSpaces B s.S hS) ⟶\n        (⟨yoneda.obj (fppfOverPushout s B hS hP),\n          isAlgebraicSpace_yoneda B s.S hS (fppfOverPushout s B hS hP)⟩ :\n          AlgebraicSpaces B s.S hS))\n      (ObjectProperty.homMk (yoneda.map (fppfOverInr s B hS hY hP)) :\n        (⟨yoneda.obj (fppfOverY s B hS hY),\n          isAlgebraicSpace_yoneda B s.S hS (fppfOverY s B hS hY)⟩ :\n          AlgebraicSpaces B s.S hS) ⟶\n        (⟨yoneda.obj (fppfOverPushout s B hS hP),\n          isAlgebraicSpace_yoneda B s.S hS (fppfOverPushout s B hS hP)⟩ :\n          AlgebraicSpaces B s.S hS))",
@@ -15853,7 +15853,7 @@
     {
      "name": "Stacks.Algebraization.finite_adicCompletion",
      "kind": "theorem",
-     "line": 318,
+     "line": 317,
      "private": false,
      "doc": "**Stacks Project, Tag 0EFV (completion).** The completed module of a bootstrap situation is\nfinite over the completed ring.",
      "statement": "public theorem finite_adicCompletion (S : BootstrapSituation.{u, v, w}) :\n    Module.Finite (AdicCompletion S.I S.A) (AdicCompletion S.I S.M)",
@@ -15867,7 +15867,7 @@
     {
      "name": "Stacks.Algebraization.subset_adicLocus_adicCompletion",
      "kind": "theorem",
-     "line": 332,
+     "line": 331,
      "private": false,
      "doc": "**Stacks Project, Tag 0EFV (completion).** The completed locus is contained in the adic\nlocus of the extended ideal.",
      "statement": "public theorem subset_adicLocus_adicCompletion (S : BootstrapSituation.{u, v, w}) :\n    adicCompletionLocus S ⊆ PrimeSpectrum.zeroLocus\n      ((S.I.map (algebraMap S.A (AdicCompletion S.I S.A))) :\n        Set (AdicCompletion S.I S.A))",
@@ -15881,7 +15881,7 @@
     {
      "name": "Stacks.Algebraization.stableUnderSpecialization_adicCompletion",
      "kind": "theorem",
-     "line": 341,
+     "line": 340,
      "private": false,
      "doc": "**Stacks Project, Tag 0EFV (completion).** The completed locus is stable under\nspecialization.",
      "statement": "public theorem stableUnderSpecialization_adicCompletion (S : BootstrapSituation.{u, v, w}) :\n    StableUnderSpecialization (adicCompletionLocus S)",
@@ -15895,7 +15895,7 @@
     {
      "name": "Stacks.Algebraization.dualizing_adicCompletion",
      "kind": "theorem",
-     "line": 348,
+     "line": 347,
      "private": false,
      "doc": "**Stacks Project, Tag 0EFV (completion).** Assumption (1) completes: the adic completion of\na ring with a dualizing complex has one.",
      "statement": "public theorem dualizing_adicCompletion (S : BootstrapSituation.{u, v, w}) :\n    ∃ K : DerivedCategory (ModuleCat.{max u w} (AdicCompletion S.I S.A)),\n      Dualizing.IsDualizingComplex K",
@@ -15909,7 +15909,7 @@
     {
      "name": "Stacks.Algebraization.cohomologicalDimension_le_adicCompletion",
      "kind": "theorem",
-     "line": 357,
+     "line": 356,
      "private": false,
      "doc": "**Stacks Project, Tag 0EFV (completion).** Assumption (3) completes: cohomological dimension\ndoes not increase.",
      "statement": "public theorem cohomologicalDimension_le_adicCompletion (S : BootstrapSituation.{u, v, w}) :\n    Stacks.LocalCohomology.cohomologicalDimension (AdicCompletion S.I S.A)\n      (S.I.map (algebraMap S.A (AdicCompletion S.I S.A)))\n      (Ideal.fg_of_isNoetherianRing _) ≤ S.d",
@@ -15923,7 +15923,7 @@
     {
      "name": "Stacks.Algebraization.completedLocalDepth_adicCompletion",
      "kind": "theorem",
-     "line": 368,
+     "line": 367,
      "private": false,
      "doc": "**Stacks Project, Tag 0EFV (completion).** Assumption (6) completes: the strict depth bound\non completed localizations persists after adic completion.",
      "statement": "public theorem completedLocalDepth_adicCompletion (S : BootstrapSituation.{u, v, w}) :\n    ∀ q : PrimeSpectrum (AdicCompletion S.I S.A), q ∈ adicCompletionLocus S →\n      let Aq := Localization.AtPrime q.asIdeal\n      let Iq := (S.I.map (algebraMap S.A (AdicCompletion S.I S.A))).map\n        (algebraMap (AdicCompletion S.I S.A) Aq)\n      let Mq := LocalizedModule q.asIdeal.primeCompl (AdicCompletion S.I S.M)\n      let A' := AdicCompletion Iq Aq\n      let I' := Iq.map (algebraMap Aq A')\n      let m' := (maximalIdeal Aq).map (algebraMap Aq A')\n      ∀ p' : PrimeSpectrum A',\n        ¬ I' ≤ p'.asIdeal →\n        {r' : Ideal A' | r'.IsPrime ∧ p'.asIdeal ≤ r' ∧ I' ≤ r'} = {m'} →\n        enatToEInt\n          (Module.depth (Localization.AtPrime p'.asIdeal)\n            (maximalIdeal (Localization.AtPrime p'.asIdeal))\n            (LocalizedModule p'.asIdeal.primeCompl (AdicCompletion Iq Mq))) >\n          (S.s : EInt)",
@@ -16736,7 +16736,7 @@
     {
      "name": "Stacks.InverseSystem.AdicCompletionCohomology.isIso_adicCompletionToLimitHomology",
      "kind": "theorem",
-     "line": 490,
+     "line": 488,
      "private": false,
      "doc": "**Stacks 0EGS (Kollár--Kovács).** Let `I` be an ideal of a Noetherian ring `A` and\n`K ∈ D(A)`, and set `Kₙ = K ⊗ᴸ[A] A/Iⁿ⁺¹`. Suppose that every cohomology module `Hⁱ(K)` is\nfinite and that, in every degree, the system `Hⁱ(Kₙ)` is Mittag--Leffler. Then for every `i` the\ncanonical map `lim Hⁱ(K)/Iⁿ⁺¹Hⁱ(K) ⟶ lim Hⁱ(Kₙ)`, induced by the reduction maps `K ⟶ Kₙ`, is an\nisomorphism.",
      "statement": "public theorem isIso_adicCompletionToLimitHomology\n    (A : Type u) [CommRing A] [IsNoetherianRing A] (I : Ideal A)\n    (K : DerivedCategory (ModuleCat.{u} A))\n    (T : CochainComplex.DerivedTensor.DerivedTensorProduct A)\n    (hK : ∀ i : ℤ,\n      Module.Finite A ((DerivedCategory.homologyFunctor (ModuleCat.{u} A) i).obj K))\n    (hML : ∀ i : ℤ,\n      (((idealPowerQuotientSystem I ⋙ T.tensor.obj K) ⋙\n          DerivedCategory.homologyFunctor (ModuleCat.{u} A) i) ⋙\n        forget (ModuleCat.{u} A)).IsMittagLeffler) :\n    ∀ i : ℤ, IsIso (adicCompletionToLimitHomology I T K i)",
@@ -16884,7 +16884,7 @@
     {
      "name": "Stacks.AdicSystem.ExtComparisonCounterexample.not_exists_extOfAdicQuotients_comparison_one_exponent",
      "kind": "theorem",
-     "line": 627,
+     "line": 628,
      "private": false,
      "doc": "**Stacks 0EGZ is false as stated.** Remark 0EGZ asserts a single `c ≥ 0` such that for\n`m ≫ n ≫ 0` there are maps `I ^ c Eₘ / I ^ n Eₘ → Eₙ / Eₙ[I ^ c]`, with\n`Eₙ = Ext^i_{Aₙ}(Mₙ, Nₙ)`, whose kernel and cokernel are annihilated by `I ^ c`. For\n`A = k[x, y, z]`, `I = (x, y, z)`, `M = A / (x)`, `N = A / (x²)` and `i = 0` no such `c` exists,\nwhatever maps are allowed: even the kernel condition alone fails. The corrected statement, with\nthe kernel and cokernel killed by a possibly larger power, is\n`Stacks.AdicSystem.ExtComparison.exists_eventually_extOfAdicQuotients_comparison`.",
      "statement": "public theorem not_exists_extOfAdicQuotients_comparison_one_exponent (k : Type u) [Field k] :\n    let A := MvPolynomial (Fin 3) k\n    let I : Ideal A := idealOfVars (Fin 3) k\n    let M := A ⧸ Ideal.span {(X 0 : A)}\n    let N := A ⧸ Ideal.span {(X 0 : A) ^ 2}\n    let F := extOfAdicQuotientsSystem I M N 0\n    ¬ ∃ c : ℕ, ∀ᶠ n : ℕ+ in atTop, ∀ᶠ m : ℕ+ in atTop, n ≤ m →\n      ∃ f : (powerPart F m c ⧸ (powerPart F m (n : ℕ)).comap (powerPart F m c).subtype) →ₗ[A]\n          underlying F n ⧸ torsionPart F n c,\n        Module.IsTorsionBySet A (LinearMap.ker f) (↑(I ^ c) : Set A) ∧\n        Module.IsTorsionBySet A\n          ((underlying F n ⧸ torsionPart F n c) ⧸ LinearMap.range f) (↑(I ^ c) : Set A)",
@@ -17544,7 +17544,7 @@
     {
      "name": "Stacks.Algebraization.NonAlgebraizableExample.exists_ne_zero_compatible_mem_gluedSections",
      "kind": "theorem",
-     "line": 556,
+     "line": 557,
      "private": false,
      "doc": "**Stacks Project, Tag 0EHE (nonzero limit of global sections for `a_m = 0`).** When the\nhigher coefficients `a_m` vanish, the function `x` on `D(x)` and the function `x + t/y` on\n`D(y)` glue at every order to a system of glued sections which is compatible with the reductions\nmodulo `t^n` and is nonzero at every positive order. This is the source's reason that\n`lim H⁰(U, L_n)` is nonzero for this choice of coefficients.",
      "statement": "public theorem exists_ne_zero_compatible_mem_gluedSections (a : ℕ → PlaneRing k) (φ : ℕ → ℕ)\n    (ha : ∀ m : ℕ, 2 ≤ m → a m = 0) :\n    ∃ s : (n : ℕ) → chartRing k (xVar k) n × chartRing k (yVar k) n,\n      (∀ n : ℕ, s n ∈ gluedSections k n (transitionElement k a φ n)) ∧\n      (∀ n : ℕ, (chartReduction k (xVar k) n (s (n + 1)).1,\n        chartReduction k (yVar k) n (s (n + 1)).2) = s n) ∧\n      ∀ n : ℕ, 0 < n → s n ≠ 0",
@@ -17558,7 +17558,7 @@
     {
      "name": "Stacks.Algebraization.NonAlgebraizableExample.not_isUnit_of_mem_gluedSections_two",
      "kind": "theorem",
-     "line": 919,
+     "line": 920,
      "private": false,
      "doc": "**Stacks Project, Tag 0EHE (nontriviality of the glued module at order two).** The glued\nmodule at order two is not free: no pair consisting of an invertible function on `D(x)` and an\ninvertible function on `D(y)`, both taken modulo `t²`, is matched by the transition element. The\nobstruction is that `1/(xy)` is not a sum of a function on `D(x)` and a function on `D(y)`.",
      "statement": "public theorem not_isUnit_of_mem_gluedSections_two (a : ℕ → PlaneRing k) (φ : ℕ → ℕ)\n    (s : chartRing k (xVar k) 2 × chartRing k (yVar k) 2)\n    (hs : s ∈ gluedSections k 2 (transitionElement k a φ 2)) :\n    ¬ (IsUnit s.1 ∧ IsUnit s.2)",
@@ -17572,7 +17572,7 @@
     {
      "name": "Stacks.Algebraization.NonAlgebraizableExample.hasSeparatedExponents_of_eq_two_pow_or_sq",
      "kind": "theorem",
-     "line": 1014,
+     "line": 1015,
      "private": false,
      "doc": "**Stacks Project, Tag 0EHE (both prescribed growth rates separate degrees).** The exponents\n`φ(m) = 2ᵐ` and the exponents `φ(m) = m²` both satisfy `HasSeparatedExponents`: the index\n`n = p + 3` works for either, since `p < 2^{p+2}` and `p < 2p + 5`.",
      "statement": "public theorem hasSeparatedExponents_of_eq_two_pow_or_sq {φ : ℕ → ℕ}\n    (hφ : (∀ m : ℕ, 2 ≤ m → φ m = 2 ^ m) ∨ (∀ m : ℕ, 2 ≤ m → φ m = m ^ 2)) :\n    HasSeparatedExponents φ",
@@ -17586,7 +17586,7 @@
     {
      "name": "Stacks.Algebraization.NonAlgebraizableExample.sectionsLimit_eq_bot",
      "kind": "theorem",
-     "line": 1295,
+     "line": 1296,
      "private": false,
      "doc": "**Stacks Project, Tag 0EHE (vanishing limit of global sections).** When every higher\ncoefficient `a_m` is `1` and the exponents are `φ(m) = 2^m` or `φ(m) = m²`, the limit\n`lim H⁰(U, L_n)` of the global sections of the glued modules is zero.",
      "statement": "public theorem sectionsLimit_eq_bot (a : ℕ → PlaneRing k) (φ : ℕ → ℕ)\n    (ha : ∀ m : ℕ, 2 ≤ m → a m = 1)\n    (hφ : (∀ m : ℕ, 2 ≤ m → φ m = 2 ^ m) ∨ (∀ m : ℕ, 2 ≤ m → φ m = m ^ 2)) :\n    sectionsLimit k a φ = ⊥",
@@ -19595,7 +19595,7 @@
     {
      "name": "Stacks.Algebraization.extendsToX_iff_pullback_isCompletion",
      "kind": "theorem",
-     "line": 413,
+     "line": 407,
      "private": false,
      "doc": "**Stacks Project, Tag 0EIN.** A coherent `I`-adic system on `U = Spec(A) ∖ V(𝔞)` extends to\n`Spec(A)` if and only if its pullback to `U' = Spec(A') ∖ V(𝔞')`, for `A'` the `I`-adic\ncompletion of `A`, is the completion of a coherent `𝒪_{U'}`-module.",
      "statement": "public theorem extendsToX_iff_pullback_isCompletion (S : AlgebraizationSituation.{u})\n    (F : Stacks.Coherent.CoherentAdicSystems (S.Yι.ker.comap S.U.ι)) :\n    ExtendsToX S F ↔\n      (completionFunctor (completionMap S ⁻¹ᵁ S.U).toScheme\n          ((S.Yι.ker.comap S.U.ι).comap (completionMap S ∣_ S.U))).essImage\n        ((Stacks.Coherent.coherentAdicPullback (completionMap S ∣_ S.U)\n          (S.Yι.ker.comap S.U.ι)).obj F)",
@@ -20213,7 +20213,7 @@
     {
      "name": "Stacks.Algebraization.satisfiesDepthInequalities_of_annihilated",
      "kind": "theorem",
-     "line": 688,
+     "line": 687,
      "private": false,
      "doc": "**Stacks Project, Tag 0EJ4 (1).** A coherent `I`-adic system on `U` annihilated by a fixed\npower of `I` satisfies the `(a, b)`-inequalities for every pair of bounds, since every formal\nstalk then localizes to zero at a prime outside the adic locus and so has infinite depth.",
      "statement": "public theorem satisfiesDepthInequalities_of_annihilated\n    (S : AlgebraizationSituation.{u})\n    (F : Stacks.Coherent.CoherentAdicSystems (idealOnOpen S))\n    (hF : ∃ c : ℕ, ∀ n : ℕ,\n      _root_.Stacks.AlgebraicGeometry.IdealPower.idealPowerMultiple (idealOnOpen S) c\n        (F.obj.obj (op n)) = ⊥)\n    (a b : ℤ) :\n    SatisfiesDepthInequalities S F a b",
@@ -20227,7 +20227,7 @@
     {
      "name": "Stacks.Algebraization.satisfiesStrictDepthInequalities_of_succ",
      "kind": "theorem",
-     "line": 748,
+     "line": 747,
      "private": false,
      "doc": "**Stacks Project, Tag 0EJ4 (2).** A coherent `I`-adic system on `U` satisfying the\n`(a + 1, b)`-inequalities satisfies the strict `(a, b)`-inequalities: in the case distinguished\nby the adic closed fibre the weak bound `a + 1` already beats `a` strictly.",
      "statement": "public theorem satisfiesStrictDepthInequalities_of_succ\n    (S : AlgebraizationSituation.{u})\n    (F : Stacks.Coherent.CoherentAdicSystems (idealOnOpen S))\n    (a b : ℤ)\n    (hF : SatisfiesDepthInequalities S F (a + 1) b) :\n    SatisfiesStrictDepthInequalities S F a b",
@@ -20255,7 +20255,7 @@
     {
      "name": "Stacks.Algebraization.satisfiesDepthInequalities_of_strict",
      "kind": "theorem",
-     "line": 1283,
+     "line": 1284,
      "private": false,
      "doc": "**Stacks Project, Tag 0EJ4 (4).** If `cd(A, I) ≤ d` and `A` has a dualizing complex, then\nthe strict `(s, s + d)`-inequalities imply the ordinary `(s, s + d)`-inequalities: in the case\ndistinguished by the adic closed fibre the prime is isolated in the adic locus, so\n`dim(𝒪_{X,y}^∧/𝔭) ≤ cd(𝒪_{X,y}^∧, I𝒪_{X,y}^∧) ≤ d` and the bound `s + d` on the sum implies\nthe bound `s` on the depth alone. The isolated-prime bound used for this is\n`Stacks.LocalCohomology.ringKrullDim_quotient_le_cohomologicalDimension'`, which discharges the\nlocal case of Stacks 0BFR on the completion of `𝒪_{X,y}^∧/𝔭` itself rather than taking it as a\nhypothesis.",
      "statement": "public theorem satisfiesDepthInequalities_of_strict\n    (S : AlgebraizationSituation.{u})\n    (F : Stacks.Coherent.CoherentAdicSystems (idealOnOpen S))\n    (s d : ℤ)\n    (hcd : _root_.Stacks.LocalCohomology.cohomologicalDimension S.A S.I\n      (Ideal.fg_of_isNoetherianRing S.I) ≤ d)\n    (_hdual : ∃ K : DerivedCategory (ModuleCat.{max u v} S.A),\n      Dualizing.IsDualizingComplex K)\n    (hF : SatisfiesStrictDepthInequalities S F s (s + d)) :\n    SatisfiesDepthInequalities S F s (s + d)",
@@ -20269,7 +20269,7 @@
     {
      "name": "Stacks.Algebraization.satisfiesDepthInequalities_elementary_properties",
      "kind": "theorem",
-     "line": 1411,
+     "line": 1412,
      "private": false,
      "doc": "**Stacks Project, Tag 0EJ4.** The four elementary properties of the depth–distance\ninequalities, as one statement about a coherent `I`-adic system `(ℱₙ)` on `U` in an\nalgebraization situation.\n\n1. If `(ℱₙ)` is annihilated by a power of `I`, it satisfies the `(a, b)`-inequalities for every\n   pair of bounds.\n2. If `(ℱₙ)` satisfies the `(a + 1, b)`-inequalities, it satisfies the strict\n   `(a, b)`-inequalities.\n\nIf moreover `cd(A, I) ≤ d` and `A` has a dualizing complex, then\n\n3. `(ℱₙ)` satisfies the `(s, s + d)`-inequalities exactly when, at every point `y` of `U ∩ Y`\n   with `δ^Y_Z(y)` finite, the completed local ring, the ideal `I𝒪_{X,y}^∧`, the singleton\n   `{𝔪_y^∧}`, the formal stalk `ℱ_y^∧` and the bounds `s - δ^Y_Z(y)` and `d` form a bootstrap\n   situation, and\n4. the strict `(s, s + d)`-inequalities imply the ordinary `(s, s + d)`-inequalities.\n\nParts (1) and (2) are stated here under no hypothesis beyond the situation itself, exactly as\nthe source states them; the hypotheses `cd(A, I) ≤ d` and the existence of a dualizing complex\nare carried only by parts (3) and (4), which is where the source introduces them. The four\nparts are `Stacks.Algebraization.satisfiesDepthInequalities_of_annihilated`,\n`Stacks.Algebraization.satisfiesStrictDepthInequalities_of_succ`,\n`Stacks.Algebraization.satisfiesDepthInequalities_iff_bootstrapSituation` and\n`Stacks.Algebraization.satisfiesDepthInequalities_of_strict`.",
      "statement": "public theorem satisfiesDepthInequalities_elementary_properties\n    (S : AlgebraizationSituation.{u})\n    (F : Stacks.Coherent.CoherentAdicSystems (idealOnOpen S)) :\n    ((∃ c : ℕ, ∀ n : ℕ,\n        _root_.Stacks.AlgebraicGeometry.IdealPower.idealPowerMultiple (idealOnOpen S) c\n          (F.obj.obj (op n)) = ⊥) →\n      ∀ a b : ℤ, SatisfiesDepthInequalities S F a b) ∧\n    (∀ a b : ℤ, SatisfiesDepthInequalities S F (a + 1) b →\n      SatisfiesStrictDepthInequalities S F a b) ∧\n    (∀ s d : ℤ,\n      _root_.Stacks.LocalCohomology.cohomologicalDimension S.A S.I\n          (Ideal.fg_of_isNoetherianRing S.I) ≤ d →\n      (∃ K : DerivedCategory (ModuleCat.{max u v} S.A), Dualizing.IsDualizingComplex K) →\n      (SatisfiesDepthInequalities S F s (s + d) ↔\n          ∀ (y : S.U.toScheme) (z : S.Y), S.U.ι.base y = S.Yι.base z →\n            S.distanceToZ z ≠ ⊤ →\n            ∃ B : BootstrapSituation.{u, u, v},\n              B.A = completedLocalRing (idealOnOpen S) y ∧\n              HEq B.commRing\n                (inferInstance : CommRing (completedLocalRing (idealOnOpen S) y)) ∧\n              HEq B.I (completedLocalIdeal (idealOnOpen S) y) ∧\n              B.M = completedStalk (idealOnOpen S) F y ∧\n              HEq B.addCommGroup\n                (inferInstance : AddCommGroup (completedStalk (idealOnOpen S) F y)) ∧\n              HEq B.module (inferInstance : Module (completedLocalRing (idealOnOpen S) y)\n                (completedStalk (idealOnOpen S) F y)) ∧\n              HEq B.T {q : PrimeSpectrum (completedLocalRing (idealOnOpen S) y) |\n                q.asIdeal = completedMaximalIdeal (idealOnOpen S) y} ∧\n              B.s = s - ((S.distanceToZ z).toNat : ℤ) ∧ B.d = d) ∧\n        (SatisfiesStrictDepthInequalities S F s (s + d) →\n          SatisfiesDepthInequalities S F s (s + d)))",
@@ -25010,7 +25010,7 @@
     {
      "name": "Stacks.Algebraization.isIso_zeroSchemeComparison_zero_of_isCohenMacaulay_surface",
      "kind": "theorem",
-     "line": 193,
+     "line": 194,
      "private": false,
      "doc": "**Stacks Project, Tag 0EL3 (Example 52.28.3), clause (2).** Let `k` be a field, `X` a proper\nvariety over `k`, `L` an ample invertible `𝒪_X`-module (the source's `𝒪_X(Y)`), `s` a global\nsection of `L` with zero scheme `Y` and `n`-th infinitesimal neighbourhood `Yₙ`, and `𝓔` a finite\nlocally free `𝒪_X`-module. If `X` is a Cohen–Macaulay surface, then\n\n`H⁰(X, 𝓔) ⟶ lim H⁰(Yₙ, 𝓔ₙ)`\n\nis an isomorphism.",
      "statement": "theorem isIso_zeroSchemeComparison_zero_of_isCohenMacaulay_surface\n    {k : Type u} [Field k] {X : Scheme.{u}} (fX : X ⟶ Spec (.of k)) [IsProperVariety k fX]\n    {L : X.Modules} [Stacks.Ample.IsInvertibleModule X L] (hL : Stacks.Ample.IsAmple X L)\n    (s : Γ(L, ⊤)) (E : X.Modules)\n    [_root_.AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFree.{u, u, u} E]\n    (hCM : IsCohenMacaulay X) (hdim : topologicalKrullDim X = 2) :\n    haveI := Stacks.AlgebraicGeometry.CoherenceCriteria.isQuasicoherent_of_isFiniteLocallyFree E\n    IsIso (zeroSchemeComparison X L s E 0)",
@@ -25024,7 +25024,7 @@
     {
      "name": "Stacks.Algebraization.isIso_zeroSchemeComparison_of_isCohenMacaulay_threefold",
      "kind": "theorem",
-     "line": 214,
+     "line": 215,
      "private": false,
      "doc": "**Stacks Project, Tag 0EL3 (Example 52.28.3), clause (3).** In the situation of clause (2),\nif `X` is a Cohen–Macaulay threefold then both\n\n`H⁰(X, 𝓔) ⟶ lim H⁰(Yₙ, 𝓔ₙ)` and `H¹(X, 𝓔) ⟶ lim H¹(Yₙ, 𝓔ₙ)`\n\nare isomorphisms.",
      "statement": "theorem isIso_zeroSchemeComparison_of_isCohenMacaulay_threefold\n    {k : Type u} [Field k] {X : Scheme.{u}} (fX : X ⟶ Spec (.of k)) [IsProperVariety k fX]\n    {L : X.Modules} [Stacks.Ample.IsInvertibleModule X L] (hL : Stacks.Ample.IsAmple X L)\n    (s : Γ(L, ⊤)) (E : X.Modules)\n    [_root_.AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFree.{u, u, u} E]\n    (hCM : IsCohenMacaulay X) (hdim : topologicalKrullDim X = 3) :\n    haveI := Stacks.AlgebraicGeometry.CoherenceCriteria.isQuasicoherent_of_isFiniteLocallyFree E\n    IsIso (zeroSchemeComparison X L s E 0) ∧ IsIso (zeroSchemeComparison X L s E 1)",
@@ -25038,7 +25038,7 @@
     {
      "name": "Stacks.Algebraization.isIso_zeroSchemeComparison_zero_of_isNormal",
      "kind": "theorem",
-     "line": 239,
+     "line": 240,
      "private": false,
      "doc": "**Stacks Project, Tag 0EL3 (Example 52.28.3), the normal case.** In the situation of\nclause (2), if `X` is normal of dimension at least two, then\n\n`H⁰(X, 𝓔) ⟶ lim H⁰(Yₙ, 𝓔ₙ)`\n\nis an isomorphism. At dimension two this is the source's \"for example normal\" in clause (2); at\ndimension three it is the closing remark that on a normal threefold the result holds for `H⁰`.\nA normal scheme satisfies `(S₂)` (Serre's criterion, [Stacks, Tag 031S]), which is the pattern at\n`d = 2`.",
      "statement": "theorem isIso_zeroSchemeComparison_zero_of_isNormal\n    {k : Type u} [Field k] {X : Scheme.{u}} (fX : X ⟶ Spec (.of k)) [IsProperVariety k fX]\n    {L : X.Modules} [Stacks.Ample.IsInvertibleModule X L] (hL : Stacks.Ample.IsAmple X L)\n    (s : Γ(L, ⊤)) (E : X.Modules)\n    [_root_.AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFree.{u, u, u} E]\n    [IsNormal X] (hdim : ((2 : ℕ) : WithBot ℕ∞) ≤ topologicalKrullDim X) :\n    haveI := Stacks.AlgebraicGeometry.CoherenceCriteria.isQuasicoherent_of_isFiniteLocallyFree E\n    IsIso (zeroSchemeComparison X L s E 0)",
@@ -25052,7 +25052,7 @@
     {
      "name": "Stacks.Algebraization.isIso_zeroSchemeComparison_zero_of_cohenMacaulaySurface",
      "kind": "theorem",
-     "line": 332,
+     "line": 333,
      "private": false,
      "doc": "**Stacks Project, Tag 0EL3 (Example 52.28.3), clause (2).** Let `k` be a field, `X` a proper\nvariety over `k`, `L` an ample invertible `𝒪_X`-module — the source's `𝒪_X(Y)` — `s` a global\nsection with zero scheme `Y` and `n`-th infinitesimal neighbourhood `Yₙ`, and `𝓔` a finite\nlocally free `𝒪_X`-module. If `X` is a Cohen–Macaulay surface, for example a normal one, then\n\n`H⁰(X, 𝓔) ⟶ lim H⁰(Yₙ, 𝓔ₙ)`\n\nis an isomorphism.\n\nThis is the general pattern at `d = 2`, hence `σ = 1` and the single degree `i = 0`: the\nCohen–Macaulay condition and the dimension `2` supply the depth–dimension bound through\n`Stacks.Algebraization.intCast_le_sheafDepthAt_add_dimClosureAt_of_isCohenMacaulay`. The\nremaining hypothesis `hin` is the input of [Stacks, Tag 0EL1].",
      "statement": "theorem isIso_zeroSchemeComparison_zero_of_cohenMacaulaySurface\n    {k : Type u} [Field k] {X : Scheme.{u}} (fX : X ⟶ Spec (CommRingCat.of k))\n    [IsProperVariety k fX]\n    {L : X.Modules} [Stacks.Ample.IsInvertibleModule X L] {s : Γ(L, ⊤)} {E : X.Modules}\n    [E.IsQuasicoherent] [_root_.AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFree.{u, u, u} E]\n    (hCM : AlgebraicGeometry.IsCohenMacaulay X)\n    (hdim : topologicalKrullDim X = ((2 : ℕ) : WithBot ℕ∞))\n    {A : Type u} [CommRing A] [IsNoetherianRing A] [Algebra k A] [Algebra.FiniteType k A]\n    {M : Type u} [AddCommGroup M] [Module A M] [Module.Finite A M]\n    {I : Ideal A} {r : ℕ} {fam : Fin r → A} {f : A} [IsAdicComplete (Ideal.span {f}) A]\n    {proj : PrimeSpectrum A → X}\n    (hin : ZeroSchemeAlgebraizationInput k X L s E 1 A M I fam f proj) :\n    IsIso (zeroSchemeComparison X L s E 0)",
@@ -25066,7 +25066,7 @@
     {
      "name": "Stacks.Algebraization.isIso_zeroSchemeComparison_of_cohenMacaulayThreefold",
      "kind": "theorem",
-     "line": 362,
+     "line": 363,
      "private": false,
      "doc": "**Stacks Project, Tag 0EL3 (Example 52.28.3), clause (3).** In the situation of clause (2),\nif `X` is a Cohen–Macaulay threefold then both\n\n`H⁰(X, 𝓔) ⟶ lim H⁰(Yₙ, 𝓔ₙ)` and `H¹(X, 𝓔) ⟶ lim H¹(Yₙ, 𝓔ₙ)`\n\nare isomorphisms.\n\nThis is the general pattern at `d = 3`, hence `σ = 2` and the two degrees `i = 0, 1`. The\nsource's closing remark that a *normal* threefold still gives `H⁰` is the general pattern at\n`d = 2` applied to it: a normal local ring has depth at least `min(2, dim)`, so the bound `2`\nholds although the dimension is three.",
      "statement": "theorem isIso_zeroSchemeComparison_of_cohenMacaulayThreefold\n    {k : Type u} [Field k] {X : Scheme.{u}} (fX : X ⟶ Spec (CommRingCat.of k))\n    [IsProperVariety k fX]\n    {L : X.Modules} [Stacks.Ample.IsInvertibleModule X L] {s : Γ(L, ⊤)} {E : X.Modules}\n    [E.IsQuasicoherent] [_root_.AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFree.{u, u, u} E]\n    (hCM : AlgebraicGeometry.IsCohenMacaulay X)\n    (hdim : topologicalKrullDim X = ((3 : ℕ) : WithBot ℕ∞))\n    {A : Type u} [CommRing A] [IsNoetherianRing A] [Algebra k A] [Algebra.FiniteType k A]\n    {M : Type u} [AddCommGroup M] [Module A M] [Module.Finite A M]\n    {I : Ideal A} {r : ℕ} {fam : Fin r → A} {f : A} [IsAdicComplete (Ideal.span {f}) A]\n    {proj : PrimeSpectrum A → X}\n    (hin : ZeroSchemeAlgebraizationInput k X L s E 2 A M I fam f proj)\n    (i : ℕ) (hi : i < 2) :\n    IsIso (zeroSchemeComparison X L s E i)",
@@ -25154,7 +25154,7 @@
     {
      "name": "Stacks.Algebraization.not_two_lt_completedStalkDepth_of_dim_le_two",
      "kind": "theorem",
-     "line": 139,
+     "line": 140,
      "private": false,
      "doc": "Let `X` be a proper variety over a field with an effective Cartier divisor `Y` whose sheaf\n`𝒪_X(Y)` is ample, and let `(𝓔ₙ)` be an object of `Coh(X, 𝓘)` whose terms are finite locally free\nover the infinitesimal neighbourhoods. If `X` is a curve or a surface, the hypothesis\n\n`depth((𝓔_q^∧)_𝔭) + dim(𝒪_{X,q}^∧/𝔭) + dim({q}‾) > 2`\n\nof Stacks 0EL5 fails at every point `q` of `Y` where the completed stalk is nonzero and every\nprime `𝔭` of `𝒪_{X,q}^∧`.",
      "statement": "theorem not_two_lt_completedStalkDepth_of_dim_le_two (f : X ⟶ Spec (.of k))\n    [IsProperVariety k f] (Y : X.IdealSheafData)\n    [Stacks.Divisors.IsEffectiveCartierDivisor Y]\n    (_hample : AlgebraicGeometry.Scheme.Modules.IsAmple X (Stacks.Divisors.divisorSheaf Y))\n    (E : Stacks.Coherent.CoherentAdicSystems Y) (hfree : IsFiniteLocallyFreeAdic Y E)\n    (hdim : topologicalKrullDim X ≤ ((2 : ℕ) : WithBot ℕ∞))\n    {q : X} (hq : q ∈ Y.support) [Nontrivial (completedStalk Y E q)]\n    (p : PrimeSpectrum (completedLocalRing Y q)) :\n    ¬ (2 : EInt) < enatToEInt (completedStalkDepth Y E q p) +\n      krullDimToEInt (ringKrullDim (completedLocalRing Y q ⧸ p.asIdeal)) +\n      krullDimToEInt (dimClosureAt X q)",
@@ -25168,7 +25168,7 @@
     {
      "name": "Stacks.Algebraization.exists_completion_iso_of_hasPropertySk_three",
      "kind": "theorem",
-     "line": 201,
+     "line": 203,
      "private": false,
      "doc": "Let `X` be a proper variety over a field `k`, `Y ⊂ X` an effective Cartier divisor such that\n`𝒪_X(Y)` is ample, with ideal sheaf `𝓘`, and `(𝓔ₙ)` an object of `Coh(X, 𝓘)` whose terms are\nfinite locally free over the infinitesimal neighbourhoods. If `dim(X) ≥ 3` and `X` is `(S₃)`, then\n`(𝓔ₙ)` is the completion of a coherent `𝒪_X`-module `𝓔`, and `𝓔` is finite locally free on an\nopen neighbourhood of `Y`.",
      "statement": "theorem exists_completion_iso_of_hasPropertySk_three (f : X ⟶ Spec (.of k))\n    [IsProperVariety k f] (Y : X.IdealSheafData) [Stacks.Divisors.IsEffectiveCartierDivisor Y]\n    (hample : AlgebraicGeometry.Scheme.Modules.IsAmple X (Stacks.Divisors.divisorSheaf Y))\n    (E : Stacks.Coherent.CoherentAdicSystems Y) (hfree : IsFiniteLocallyFreeAdic Y E)\n    (hdim : ((3 : ℕ) : WithBot ℕ∞) ≤ topologicalKrullDim X) :\n    haveI : IsLocallyNoetherian X := LocallyOfFiniteType.isLocallyNoetherian f\n    HasPropertySk X 3 →\n      ∃ G : AlgebraicGeometry.SheafOfModules.CoherentModules X.ringCatSheaf,\n        Nonempty (((completionFunctor X Y).obj G).obj ≅ E.obj) ∧\n          ∃ V : X.Opens, (Y.support : Set X) ⊆ (V : Set X) ∧\n            AlgebraicGeometry.Scheme.Modules.IsFiniteLocallyFree\n              (Scheme.Modules.restrict (show X.Modules from G.obj) V.ι)",
@@ -25195,7 +25195,7 @@
     {
      "name": "Stacks.Algebraization.exists_completion_iso_of_isCohenMacaulay_of_dim_eq_three",
      "kind": "theorem",
-     "line": 239,
+     "line": 241,
      "private": false,
      "doc": "In the situation of `exists_completion_iso_of_hasPropertySk_three`, if `X` is a Cohen–Macaulay\nthreefold then `(𝓔ₙ)` is the completion of a coherent `𝒪_X`-module `𝓔`, finite locally free on an\nopen neighbourhood of `Y`.",
      "statement": "theorem exists_completion_iso_of_isCohenMacaulay_of_dim_eq_three (f : X ⟶ Spec (.of k))\n    [IsProperVariety k f] (Y : X.IdealSheafData) [Stacks.Divisors.IsEffectiveCartierDivisor Y]\n    (hample : AlgebraicGeometry.Scheme.Modules.IsAmple X (Stacks.Divisors.divisorSheaf Y))\n    (E : Stacks.Coherent.CoherentAdicSystems Y) (hfree : IsFiniteLocallyFreeAdic Y E)\n    (hCM : AlgebraicGeometry.IsCohenMacaulay X)\n    (hdim : topologicalKrullDim X = ((3 : ℕ) : WithBot ℕ∞)) :\n    haveI : IsLocallyNoetherian X := LocallyOfFiniteType.isLocallyNoetherian f\n    ∃ G : AlgebraicGeometry.SheafOfModules.CoherentModules X.ringCatSheaf,\n      Nonempty (((completionFunctor X Y).obj G).obj ≅ E.obj) ∧\n        ∃ V : X.Opens, (Y.support : Set X) ⊆ (V : Set X) ∧\n          AlgebraicGeometry.Scheme.Modules.IsFiniteLocallyFree\n            (Scheme.Modules.restrict (show X.Modules from G.obj) V.ι)",
@@ -25576,7 +25576,7 @@
      "line": 483,
      "private": false,
      "doc": "Under Gabber's Jacobson-radical and root-lifting conditions, a section modulo `I` of an\nétale `A`-algebra comes from a product decomposition whose first factor is integral over `A`\nand has reduction `A ⧸ I`.",
-     "statement": "theorem exists_integral_factor_decomposition_of_gabber_root_condition\n    (A : Type u) [CommRing A] (I : Ideal A)\n    (hI : I ≤ Ideal.jacobson (⊥ : Ideal A))\n    (hroot : ∀ (f : A[X]), f.Monic →\n      ∀ (n : ℕ), 1 ≤ n →\n        ∀ a : Fin (n + 1) → I,\n          f = X ^ n * (X - 1) + ∑ i : Fin (n + 1), C (a i : A) * X ^ (i : ℕ) →\n            ∃ α : A, α - 1 ∈ I ∧ f.IsRoot α)\n    (A' : Type (max u v)) [CommRing A'] [Algebra A A'] [Algebra.Etale A A']\n    (σ : A' →ₐ[A] A ⧸ I) :\n    ∃ (A₁ A₂ : Type (max u v))\n      (_ : CommRing A₁) (_ : CommRing A₂)\n      (_ : Algebra A A₁) (_ : Algebra A A₂)\n      (e : A' ≃ₐ[A] A₁ × A₂) (q : A₁ →ₐ[A] A ⧸ I),\n      Algebra.IsIntegral A A₁ ∧\n        Function.Surjective q ∧\n        RingHom.ker q = I.map (algebraMap A A₁) ∧\n        q.comp ((AlgHom.fst A A₁ A₂).comp e.toAlgHom) = σ",
+     "statement": "theorem exists_integral_factor_decomposition_of_gabber_root_condition\n    (A : Type u) [CommRing A] (I : Ideal A)\n    (hI : I ≤ Ideal.jacobson (⊥ : Ideal A))\n    (hroot : ∀ (f : A[X]), f.Monic →\n      ∀ (n : ℕ), 1 ≤ n →\n        ∀ a : Fin (n + 1) → I,\n          f = X ^ n * (X - 1) + ∑ i : Fin (n + 1), C (a i : A) * X ^ (i : ℕ) →\n            ∃ α : A, α - 1 ∈ I ∧ f.IsRoot α)\n    (A' : Type (max u v)) [CommRing A'] [Algebra A A'] [Algebra.Etale A A']\n    (σ : A' →ₐ[A] A ⧸ I) :\n    ∃ (A₁ A₂ : Type (max u v))\n      (_ : CommRing A₁) (_ : CommRing A₂)\n      (_ : Algebra A A₁) (_ : Algebra A A₂)\n      (e : A' ≃ₐ[A] A₁ × A₂) (q : A₁ →ₐ[A] A ⧸ I),\n      Algebra.IsIntegral A A₁ ∧\n        Function.Surjective q ∧\n        RingHom.ker (q : A₁ →+* A ⧸ I) = I.map (algebraMap A A₁) ∧\n        q.comp ((AlgHom.fst A A₁ A₂).comp e.toAlgHom) = σ",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -36081,7 +36081,7 @@
     {
      "name": "AlgebraicGeometry.existsUnique_absoluteWeakNormalizationMap",
      "kind": "theorem",
-     "line": 476,
+     "line": 475,
      "private": false,
      "doc": "A ring homomorphism induces a unique compatible homomorphism between absolute weak\nnormalizations.",
      "statement": "public theorem existsUnique_absoluteWeakNormalizationMap\n    {A : Type u} {A' : Type v} [CommRing A] [CommRing A'] (φ : A →+* A') :\n    ∃! φawn : AbsoluteWeakNormalization A →+* AbsoluteWeakNormalization A',\n      φawn.comp (algebraMap A (AbsoluteWeakNormalization A)) =\n        (algebraMap A' (AbsoluteWeakNormalization A')).comp φ",
@@ -36324,7 +36324,7 @@
     {
      "name": "AlgebraicGeometry.hasInitial_seminormalizationCategory",
      "kind": "instance",
-     "line": 691,
+     "line": 690,
      "private": false,
      "doc": "**Stacks Project, Tag 0EUS.** The category of universal homeomorphisms to a scheme which\ninduce isomorphisms on all residue fields has an initial object, the seminormalization of that\nscheme.",
      "statement": "noncomputable instance hasInitial_seminormalizationCategory (X : Scheme.{u}) :\n    HasInitial (SeminormalizationCategory X)",
@@ -36338,7 +36338,7 @@
     {
      "name": "AlgebraicGeometry.isIso_initialTo_iff_isSeminormal",
      "kind": "theorem",
-     "line": 717,
+     "line": 716,
      "private": false,
      "doc": "**Stacks Project, Tag 0EUS.** The canonical morphism from the seminormalization of `X` to a\nuniversal homeomorphism `Y ⟶ X` inducing isomorphisms on all residue fields is an isomorphism\nprecisely when `Y` is seminormal.",
      "statement": "theorem isIso_initialTo_iff_isSeminormal (X : Scheme.{u})\n    (Y : SeminormalizationCategory X) :\n    IsIso (initial.to Y).hom.left ↔ IsSeminormal Y.obj.left",
@@ -36408,7 +36408,7 @@
     {
      "name": "AlgebraicGeometry.ExtendingFunctors.extension_hom_unique",
      "kind": "theorem",
-     "line": 304,
+     "line": 300,
      "private": false,
      "doc": "**Stacks 0EUW.** The extension of `F` to `Sch/S` is unique: a morphism between two extensions\nof `F` which both satisfy the analogues of (a) and (b) is determined by its restriction to the\nfull subcategory.",
      "statement": "theorem extension_hom_unique {P : ObjectProperty (Over S)}\n    (_hP1 : HasAffineOpens P) (hP2 : HasFinitePresentationAffines P)\n    {F : P.FullSubcategoryᵒᵖ ⥤ Type w}\n    (_haF : IsZariskiSheafOnSubcategory P F)\n    (_hbF : PreservesAffineLimitsOnSubcategory P F)\n    {F₁ F₂ : (Over S)ᵒᵖ ⥤ Type w}\n    (_ha₁ : IsZariskiSheaf F₁) (hb₁ : PreservesAffineLimits F₁)\n    (ha₂ : IsZariskiSheaf F₂) (_hb₂ : PreservesAffineLimits F₂)\n    {α : P.ι.op ⋙ F₁ ≅ F} {β : P.ι.op ⋙ F₂ ≅ F} (θ θ' : F₁ ⟶ F₂)\n    (hθ : Functor.whiskerLeft P.ι.op θ ≫ β.hom = α.hom)\n    (hθ' : Functor.whiskerLeft P.ι.op θ' ≫ β.hom = α.hom) :\n    θ = θ'",
@@ -36422,7 +36422,7 @@
     {
      "name": "AlgebraicGeometry.ExtendingFunctors.extension_iso_unique",
      "kind": "theorem",
-     "line": 327,
+     "line": 323,
      "private": false,
      "doc": "**Stacks 0EUW.** The extension of `F` to `Sch/S` is unique: two extensions of `F` which both\nsatisfy the analogues of (a) and (b) admit at most one isomorphism compatible with the\nidentifications of their restrictions with `F`.",
      "statement": "theorem extension_iso_unique {P : ObjectProperty (Over S)}\n    (hP1 : HasAffineOpens P) (hP2 : HasFinitePresentationAffines P)\n    {F : P.FullSubcategoryᵒᵖ ⥤ Type w}\n    (haF : IsZariskiSheafOnSubcategory P F)\n    (hbF : PreservesAffineLimitsOnSubcategory P F)\n    {F₁ F₂ : (Over S)ᵒᵖ ⥤ Type w}\n    (ha₁ : IsZariskiSheaf F₁) (hb₁ : PreservesAffineLimits F₁)\n    (ha₂ : IsZariskiSheaf F₂) (hb₂ : PreservesAffineLimits F₂)\n    {α : P.ι.op ⋙ F₁ ≅ F} {β : P.ι.op ⋙ F₂ ≅ F} (ε ε' : F₁ ≅ F₂)\n    (hε : Functor.whiskerLeft P.ι.op ε.hom ≫ β.hom = α.hom)\n    (hε' : Functor.whiskerLeft P.ι.op ε'.hom ≫ β.hom = α.hom) :\n    ε = ε'",
@@ -38240,7 +38240,7 @@
     {
      "name": "subsingleton_dual_quotient_range_of_injective",
      "kind": "theorem",
-     "line": 935,
+     "line": 937,
      "private": false,
      "doc": "**Stacks 0EWY.** The dual of the cokernel of an injective endomorphism of a finite free\nmodule is zero.",
      "statement": "theorem subsingleton_dual_quotient_range_of_injective\n    {R : Type u} [CommRing R]\n    {M : Type v} [AddCommGroup M] [Module R M] [Module.Free R M] [Module.Finite R M]\n    (φ : M →ₗ[R] M) (hφ : Function.Injective φ) :\n    Subsingleton (Module.Dual R (M ⧸ LinearMap.range φ))",
@@ -38942,7 +38942,7 @@
     {
      "name": "CategoryTheory.Sites.InverseSystem.InverseSystemOfFiniteSites.cocycle_pullback_pushforward_of_colimit",
      "kind": "theorem",
-     "line": 2522,
+     "line": 2513,
      "private": false,
      "doc": "**The cocycle condition of Stacks 09YN.** The canonical maps\n`φ_a : f_a^{-1}f_{i, *}F → f_{j, *}F`, in the adjoint form `ψ`, satisfy\n`φ_{b ∘ a} = φ_b ∘ f_b^{-1}φ_a`: each `ψ a` is the transport along `D.u a ⋙ u j = u i`, and the\ntransports compose.",
      "statement": "public theorem cocycle_pullback_pushforward_of_colimit\n    {C : Type w} [SmallCategory C] (D : InverseSystemOfFiniteSites.{u₁, u₂, w}) (u : ∀ i, D.C i ⥤ C)\n    (hu : ∀ {i j : D.I} (a : i ⟶ j), D.u a ⋙ u i = u j)\n    (_hobj : ∀ X : C, ∃ (i : D.I) (Y : D.C i), (u i).obj Y = X)\n    (_hhom :\n      ∀ (i : D.I) (X Y : D.C i) (f : (u i).obj X ⟶ (u i).obj Y),\n        ∃ (j : D.I) (a : j ⟶ i) (g : (D.u a).obj X ⟶ (D.u a).obj Y),\n          (u j).map g =\n            eqToHom (Functor.congr_obj (hu a) X) ≫ f ≫ eqToHom (Functor.congr_obj (hu a) Y).symm)\n    (_hhom_inj :\n      ∀ (i : D.I) (X Y : D.C i) (g₁ g₂ : X ⟶ Y),\n        (u i).map g₁ = (u i).map g₂ → ∃ (j : D.I) (a : j ⟶ i), (D.u a).map g₁ = (D.u a).map g₂)\n    (K : Precoverage C)\n    (_hK :\n      ∀ (X : C) (R : Presieve X),\n        R ∈ K X ↔\n          ∃ (i : D.I) (Y : D.C i) (h : (u i).obj Y = X) (S : Presieve Y),\n            S ∈ (D.J i).toPrecoverage Y ∧ S ∈ Precoverage.finite (D.C i) Y ∧ R = h ▸ S.map (u i))\n    -- the sheaf `F` on `C`, and the canonical maps `φ_a : f_a^{-1}f_{i,*}F → f_{j,*}F` in\n    -- adjoint form: `ψ a` is the identity `f_{i,*}F → f_{a,*}f_{j,*}F`\n    (F : Sheaf K.toGrothendieck (Type w))\n    (ψ : ∀ {i j : D.I} (a : j ⟶ i), (u i).op ⋙ F.obj ⟶ (D.u a).op ⋙ ((u j).op ⋙ F.obj))\n    (hψ :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (ψ a).app (op V) x =\n          F.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V).symm)) x)\n    {i j k : D.I} (a : j ⟶ i) (b : k ⟶ j) (V : D.C i)\n    (x : F.obj.obj (op ((u i).obj V))) :\n    (ψ (b ≫ a)).app (op V) x =\n      ((u k).op ⋙ F.obj).map (eqToHom (congrArg op (Functor.congr_obj (D.comp b a) V).symm))\n        ((ψ b).app (op ((D.u a).obj V)) ((ψ a).app (op V) x))",
@@ -38956,7 +38956,7 @@
     {
      "name": "CategoryTheory.Sites.InverseSystem.InverseSystemOfFiniteSites.pullbackPushforwardDesc",
      "kind": "def",
-     "line": 2563,
+     "line": 2554,
      "private": false,
      "doc": "**The factorization of a compatible family through the counits.** Writing\n`F = colim_i f_i^{-1}f_{i, *}F` with the counits as structure maps, this is the map of sheaves\n`F ⟶ H` whose restriction to the level `i` is `g i`. It is built level by level: a presentation\n`u_i(V) = X` of an object `X` of `C` carries the section `g i` over `V`, and the compatibility\n`hgcomp` makes the result independent of the presentation chosen.",
      "statement": "public noncomputable def pullbackPushforwardDesc\n    {C : Type w} [SmallCategory C] (D : InverseSystemOfFiniteSites.{u₁, u₂, w}) (u : ∀ i, D.C i ⥤ C)\n    (hu : ∀ {i j : D.I} (a : i ⟶ j), D.u a ⋙ u i = u j)\n    (hobj : ∀ X : C, ∃ (i : D.I) (Y : D.C i), (u i).obj Y = X)\n    (hhom :\n      ∀ (i : D.I) (X Y : D.C i) (f : (u i).obj X ⟶ (u i).obj Y),\n        ∃ (j : D.I) (a : j ⟶ i) (g : (D.u a).obj X ⟶ (D.u a).obj Y),\n          (u j).map g =\n            eqToHom (Functor.congr_obj (hu a) X) ≫ f ≫ eqToHom (Functor.congr_obj (hu a) Y).symm)\n    (_hhom_inj :\n      ∀ (i : D.I) (X Y : D.C i) (g₁ g₂ : X ⟶ Y),\n        (u i).map g₁ = (u i).map g₂ → ∃ (j : D.I) (a : j ⟶ i), (D.u a).map g₁ = (D.u a).map g₂)\n    (K : Precoverage C)\n    (_hK :\n      ∀ (X : C) (R : Presieve X),\n        R ∈ K X ↔\n          ∃ (i : D.I) (Y : D.C i) (h : (u i).obj Y = X) (S : Presieve Y),\n            S ∈ (D.J i).toPrecoverage Y ∧ S ∈ Precoverage.finite (D.C i) Y ∧ R = h ▸ S.map (u i))\n    -- the sheaf `F` on `C`, and the canonical maps `φ_a : f_a^{-1}f_{i,*}F → f_{j,*}F` in\n    -- adjoint form: `ψ a` is the identity `f_{i,*}F → f_{a,*}f_{j,*}F`\n    (F : Sheaf K.toGrothendieck (Type w))\n    (ψ : ∀ {i j : D.I} (a : j ⟶ i), (u i).op ⋙ F.obj ⟶ (D.u a).op ⋙ ((u j).op ⋙ F.obj))\n    (hψ :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (ψ a).app (op V) x =\n          F.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V).symm)) x)\n    -- a sheaf `H` on `C` and a family of maps `f_{i,*}F → f_{i,*}H` compatible with the `φ_a`\n    (H : Sheaf K.toGrothendieck (Type w))\n    (g : ∀ i, (u i).op ⋙ F.obj ⟶ (u i).op ⋙ H.obj)\n    (hgcomp :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (g i).app (op V) x =\n          H.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V)))\n            ((g j).app (op ((D.u a).obj V)) ((ψ a).app (op V) x)))\n    : F ⟶ H",
@@ -38970,7 +38970,7 @@
     {
      "name": "CategoryTheory.Sites.InverseSystem.InverseSystemOfFiniteSites.pullbackPushforwardDesc_app",
      "kind": "theorem",
-     "line": 2606,
+     "line": 2597,
      "private": false,
      "doc": "**`pullbackPushforwardDesc` restricts to `g i` at every level**: it is a factorization of the\nfamily `g` through the counits.",
      "statement": "public theorem pullbackPushforwardDesc_app\n    {C : Type w} [SmallCategory C] (D : InverseSystemOfFiniteSites.{u₁, u₂, w}) (u : ∀ i, D.C i ⥤ C)\n    (hu : ∀ {i j : D.I} (a : i ⟶ j), D.u a ⋙ u i = u j)\n    (hobj : ∀ X : C, ∃ (i : D.I) (Y : D.C i), (u i).obj Y = X)\n    (hhom :\n      ∀ (i : D.I) (X Y : D.C i) (f : (u i).obj X ⟶ (u i).obj Y),\n        ∃ (j : D.I) (a : j ⟶ i) (g : (D.u a).obj X ⟶ (D.u a).obj Y),\n          (u j).map g =\n            eqToHom (Functor.congr_obj (hu a) X) ≫ f ≫ eqToHom (Functor.congr_obj (hu a) Y).symm)\n    (_hhom_inj :\n      ∀ (i : D.I) (X Y : D.C i) (g₁ g₂ : X ⟶ Y),\n        (u i).map g₁ = (u i).map g₂ → ∃ (j : D.I) (a : j ⟶ i), (D.u a).map g₁ = (D.u a).map g₂)\n    (K : Precoverage C)\n    (_hK :\n      ∀ (X : C) (R : Presieve X),\n        R ∈ K X ↔\n          ∃ (i : D.I) (Y : D.C i) (h : (u i).obj Y = X) (S : Presieve Y),\n            S ∈ (D.J i).toPrecoverage Y ∧ S ∈ Precoverage.finite (D.C i) Y ∧ R = h ▸ S.map (u i))\n    -- the sheaf `F` on `C`, and the canonical maps `φ_a : f_a^{-1}f_{i,*}F → f_{j,*}F` in\n    -- adjoint form: `ψ a` is the identity `f_{i,*}F → f_{a,*}f_{j,*}F`\n    (F : Sheaf K.toGrothendieck (Type w))\n    (ψ : ∀ {i j : D.I} (a : j ⟶ i), (u i).op ⋙ F.obj ⟶ (D.u a).op ⋙ ((u j).op ⋙ F.obj))\n    (hψ :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (ψ a).app (op V) x =\n          F.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V).symm)) x)\n    -- a sheaf `H` on `C` and a family of maps `f_{i,*}F → f_{i,*}H` compatible with the `φ_a`\n    (H : Sheaf K.toGrothendieck (Type w))\n    (g : ∀ i, (u i).op ⋙ F.obj ⟶ (u i).op ⋙ H.obj)\n    (hgcomp :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (g i).app (op V) x =\n          H.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V)))\n            ((g j).app (op ((D.u a).obj V)) ((ψ a).app (op V) x)))\n    (i : D.I) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))) :\n    (g i).app (op V) x =\n      (pullbackPushforwardDesc D u hu hobj hhom _hhom_inj K _hK F ψ hψ H g hgcomp).hom.app\n        (op ((u i).obj V)) x",
@@ -38984,7 +38984,7 @@
     {
      "name": "CategoryTheory.Sites.InverseSystem.InverseSystemOfFiniteSites.eq_pullbackPushforwardDesc",
      "kind": "theorem",
-     "line": 2651,
+     "line": 2642,
      "private": false,
      "doc": "**`pullbackPushforwardDesc` is the only such factorization**: a map of sheaves `F ⟶ H`\nrestricting to `g i` at every level is `pullbackPushforwardDesc`.",
      "statement": "public theorem eq_pullbackPushforwardDesc\n    {C : Type w} [SmallCategory C] (D : InverseSystemOfFiniteSites.{u₁, u₂, w}) (u : ∀ i, D.C i ⥤ C)\n    (hu : ∀ {i j : D.I} (a : i ⟶ j), D.u a ⋙ u i = u j)\n    (hobj : ∀ X : C, ∃ (i : D.I) (Y : D.C i), (u i).obj Y = X)\n    (hhom :\n      ∀ (i : D.I) (X Y : D.C i) (f : (u i).obj X ⟶ (u i).obj Y),\n        ∃ (j : D.I) (a : j ⟶ i) (g : (D.u a).obj X ⟶ (D.u a).obj Y),\n          (u j).map g =\n            eqToHom (Functor.congr_obj (hu a) X) ≫ f ≫ eqToHom (Functor.congr_obj (hu a) Y).symm)\n    (_hhom_inj :\n      ∀ (i : D.I) (X Y : D.C i) (g₁ g₂ : X ⟶ Y),\n        (u i).map g₁ = (u i).map g₂ → ∃ (j : D.I) (a : j ⟶ i), (D.u a).map g₁ = (D.u a).map g₂)\n    (K : Precoverage C)\n    (_hK :\n      ∀ (X : C) (R : Presieve X),\n        R ∈ K X ↔\n          ∃ (i : D.I) (Y : D.C i) (h : (u i).obj Y = X) (S : Presieve Y),\n            S ∈ (D.J i).toPrecoverage Y ∧ S ∈ Precoverage.finite (D.C i) Y ∧ R = h ▸ S.map (u i))\n    -- the sheaf `F` on `C`, and the canonical maps `φ_a : f_a^{-1}f_{i,*}F → f_{j,*}F` in\n    -- adjoint form: `ψ a` is the identity `f_{i,*}F → f_{a,*}f_{j,*}F`\n    (F : Sheaf K.toGrothendieck (Type w))\n    (ψ : ∀ {i j : D.I} (a : j ⟶ i), (u i).op ⋙ F.obj ⟶ (D.u a).op ⋙ ((u j).op ⋙ F.obj))\n    (hψ :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (ψ a).app (op V) x =\n          F.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V).symm)) x)\n    -- a sheaf `H` on `C` and a family of maps `f_{i,*}F → f_{i,*}H` compatible with the `φ_a`\n    (H : Sheaf K.toGrothendieck (Type w))\n    (g : ∀ i, (u i).op ⋙ F.obj ⟶ (u i).op ⋙ H.obj)\n    (hgcomp :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (g i).app (op V) x =\n          H.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V)))\n            ((g j).app (op ((D.u a).obj V)) ((ψ a).app (op V) x)))\n    (y : F ⟶ H)\n    (hy : ∀ (i : D.I) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n      (g i).app (op V) x = y.hom.app (op ((u i).obj V)) x) :\n    y = pullbackPushforwardDesc D u hu hobj hhom _hhom_inj K _hK F ψ hψ H g hgcomp",
@@ -38998,7 +38998,7 @@
     {
      "name": "CategoryTheory.Sites.InverseSystem.InverseSystemOfSites.cocycle_pullback_pushforward_of_colimit",
      "kind": "theorem",
-     "line": 2947,
+     "line": 2938,
      "private": false,
      "doc": "**The cocycle condition of Stacks 09YN.** The canonical maps\n`φ_a : f_a^{-1}f_{i, *}F → f_{j, *}F`, in the adjoint form `ψ`, satisfy\n`φ_{b ∘ a} = φ_b ∘ f_b^{-1}φ_a`: each `ψ a` is the transport along `D.u a ⋙ u j = u i`, and the\ntransports compose.",
      "statement": "public theorem InverseSystemOfSites.cocycle_pullback_pushforward_of_colimit\n    {C : Type w} [SmallCategory C] (D : InverseSystemOfSites.{u₁, u₂, w}) (u : ∀ i, D.C i ⥤ C)\n    (hu : ∀ {i j : D.I} (a : i ⟶ j), D.u a ⋙ u i = u j)\n    (_hobj : ∀ X : C, ∃ (i : D.I) (Y : D.C i), (u i).obj Y = X)\n    (_hhom :\n      ∀ (i : D.I) (X Y : D.C i) (f : (u i).obj X ⟶ (u i).obj Y),\n        ∃ (j : D.I) (a : j ⟶ i) (g : (D.u a).obj X ⟶ (D.u a).obj Y),\n          (u j).map g =\n            eqToHom (Functor.congr_obj (hu a) X) ≫ f ≫ eqToHom (Functor.congr_obj (hu a) Y).symm)\n    (_hhom_inj :\n      ∀ (i : D.I) (X Y : D.C i) (g₁ g₂ : X ⟶ Y),\n        (u i).map g₁ = (u i).map g₂ → ∃ (j : D.I) (a : j ⟶ i), (D.u a).map g₁ = (D.u a).map g₂)\n    (K : Precoverage C)\n    (_hK :\n      ∀ (X : C) (R : Presieve X),\n        R ∈ K X ↔\n          ∃ (i : D.I) (Y : D.C i) (h : (u i).obj Y = X) (S : Presieve Y),\n            S ∈ (D.J i).toPrecoverage Y ∧ S ∈ Precoverage.finite (D.C i) Y ∧ R = h ▸ S.map (u i))\n    -- the sheaf `F` on `C`, and the canonical maps `φ_a : f_a^{-1}f_{i,*}F → f_{j,*}F` in\n    -- adjoint form: `ψ a` is the identity `f_{i,*}F → f_{a,*}f_{j,*}F`\n    (F : Sheaf K.toGrothendieck (Type w))\n    (ψ : ∀ {i j : D.I} (a : j ⟶ i), (u i).op ⋙ F.obj ⟶ (D.u a).op ⋙ ((u j).op ⋙ F.obj))\n    (hψ :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (ψ a).app (op V) x =\n          F.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V).symm)) x)\n    {i j k : D.I} (a : j ⟶ i) (b : k ⟶ j) (V : D.C i)\n    (x : F.obj.obj (op ((u i).obj V))) :\n    (ψ (b ≫ a)).app (op V) x =\n      ((u k).op ⋙ F.obj).map (eqToHom (congrArg op (Functor.congr_obj (D.comp b a) V).symm))\n        ((ψ b).app (op ((D.u a).obj V)) ((ψ a).app (op V) x))",
@@ -39012,7 +39012,7 @@
     {
      "name": "CategoryTheory.Sites.InverseSystem.InverseSystemOfSites.pullbackPushforwardDesc",
      "kind": "def",
-     "line": 2988,
+     "line": 2979,
      "private": false,
      "doc": "**The factorization of a compatible family through the counits.** Writing\n`F = colim_i f_i^{-1}f_{i, *}F` with the counits as structure maps, this is the map of sheaves\n`F ⟶ H` whose restriction to the level `i` is `g i`. It is built level by level: a presentation\n`u_i(V) = X` of an object `X` of `C` carries the section `g i` over `V`, and the compatibility\n`hgcomp` makes the result independent of the presentation chosen.",
      "statement": "public noncomputable def InverseSystemOfSites.pullbackPushforwardDesc\n    {C : Type w} [SmallCategory C] (D : InverseSystemOfSites.{u₁, u₂, w}) (u : ∀ i, D.C i ⥤ C)\n    (hu : ∀ {i j : D.I} (a : i ⟶ j), D.u a ⋙ u i = u j)\n    (hobj : ∀ X : C, ∃ (i : D.I) (Y : D.C i), (u i).obj Y = X)\n    (hhom :\n      ∀ (i : D.I) (X Y : D.C i) (f : (u i).obj X ⟶ (u i).obj Y),\n        ∃ (j : D.I) (a : j ⟶ i) (g : (D.u a).obj X ⟶ (D.u a).obj Y),\n          (u j).map g =\n            eqToHom (Functor.congr_obj (hu a) X) ≫ f ≫ eqToHom (Functor.congr_obj (hu a) Y).symm)\n    (_hhom_inj :\n      ∀ (i : D.I) (X Y : D.C i) (g₁ g₂ : X ⟶ Y),\n        (u i).map g₁ = (u i).map g₂ → ∃ (j : D.I) (a : j ⟶ i), (D.u a).map g₁ = (D.u a).map g₂)\n    (K : Precoverage C)\n    (_hK :\n      ∀ (X : C) (R : Presieve X),\n        R ∈ K X ↔\n          ∃ (i : D.I) (Y : D.C i) (h : (u i).obj Y = X) (S : Presieve Y),\n            S ∈ (D.J i).toPrecoverage Y ∧ S ∈ Precoverage.finite (D.C i) Y ∧ R = h ▸ S.map (u i))\n    -- the sheaf `F` on `C`, and the canonical maps `φ_a : f_a^{-1}f_{i,*}F → f_{j,*}F` in\n    -- adjoint form: `ψ a` is the identity `f_{i,*}F → f_{a,*}f_{j,*}F`\n    (F : Sheaf K.toGrothendieck (Type w))\n    (ψ : ∀ {i j : D.I} (a : j ⟶ i), (u i).op ⋙ F.obj ⟶ (D.u a).op ⋙ ((u j).op ⋙ F.obj))\n    (hψ :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (ψ a).app (op V) x =\n          F.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V).symm)) x)\n    -- a sheaf `H` on `C` and a family of maps `f_{i,*}F → f_{i,*}H` compatible with the `φ_a`\n    (H : Sheaf K.toGrothendieck (Type w))\n    (g : ∀ i, (u i).op ⋙ F.obj ⟶ (u i).op ⋙ H.obj)\n    (hgcomp :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (g i).app (op V) x =\n          H.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V)))\n            ((g j).app (op ((D.u a).obj V)) ((ψ a).app (op V) x)))\n    : F ⟶ H",
@@ -39026,7 +39026,7 @@
     {
      "name": "CategoryTheory.Sites.InverseSystem.InverseSystemOfSites.pullbackPushforwardDesc_app",
      "kind": "theorem",
-     "line": 3029,
+     "line": 3020,
      "private": false,
      "doc": "**`pullbackPushforwardDesc` restricts to `g i` at every level**: it is a factorization of the\nfamily `g` through the counits.",
      "statement": "public theorem InverseSystemOfSites.pullbackPushforwardDesc_app\n    {C : Type w} [SmallCategory C] (D : InverseSystemOfSites.{u₁, u₂, w}) (u : ∀ i, D.C i ⥤ C)\n    (hu : ∀ {i j : D.I} (a : i ⟶ j), D.u a ⋙ u i = u j)\n    (hobj : ∀ X : C, ∃ (i : D.I) (Y : D.C i), (u i).obj Y = X)\n    (hhom :\n      ∀ (i : D.I) (X Y : D.C i) (f : (u i).obj X ⟶ (u i).obj Y),\n        ∃ (j : D.I) (a : j ⟶ i) (g : (D.u a).obj X ⟶ (D.u a).obj Y),\n          (u j).map g =\n            eqToHom (Functor.congr_obj (hu a) X) ≫ f ≫ eqToHom (Functor.congr_obj (hu a) Y).symm)\n    (_hhom_inj :\n      ∀ (i : D.I) (X Y : D.C i) (g₁ g₂ : X ⟶ Y),\n        (u i).map g₁ = (u i).map g₂ → ∃ (j : D.I) (a : j ⟶ i), (D.u a).map g₁ = (D.u a).map g₂)\n    (K : Precoverage C)\n    (_hK :\n      ∀ (X : C) (R : Presieve X),\n        R ∈ K X ↔\n          ∃ (i : D.I) (Y : D.C i) (h : (u i).obj Y = X) (S : Presieve Y),\n            S ∈ (D.J i).toPrecoverage Y ∧ S ∈ Precoverage.finite (D.C i) Y ∧ R = h ▸ S.map (u i))\n    -- the sheaf `F` on `C`, and the canonical maps `φ_a : f_a^{-1}f_{i,*}F → f_{j,*}F` in\n    -- adjoint form: `ψ a` is the identity `f_{i,*}F → f_{a,*}f_{j,*}F`\n    (F : Sheaf K.toGrothendieck (Type w))\n    (ψ : ∀ {i j : D.I} (a : j ⟶ i), (u i).op ⋙ F.obj ⟶ (D.u a).op ⋙ ((u j).op ⋙ F.obj))\n    (hψ :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (ψ a).app (op V) x =\n          F.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V).symm)) x)\n    -- a sheaf `H` on `C` and a family of maps `f_{i,*}F → f_{i,*}H` compatible with the `φ_a`\n    (H : Sheaf K.toGrothendieck (Type w))\n    (g : ∀ i, (u i).op ⋙ F.obj ⟶ (u i).op ⋙ H.obj)\n    (hgcomp :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (g i).app (op V) x =\n          H.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V)))\n            ((g j).app (op ((D.u a).obj V)) ((ψ a).app (op V) x)))\n    (i : D.I) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))) :\n    (g i).app (op V) x =\n      (pullbackPushforwardDesc D u hu hobj hhom _hhom_inj K _hK F ψ hψ H g hgcomp).hom.app\n        (op ((u i).obj V)) x",
@@ -39040,7 +39040,7 @@
     {
      "name": "CategoryTheory.Sites.InverseSystem.InverseSystemOfSites.eq_pullbackPushforwardDesc",
      "kind": "theorem",
-     "line": 3073,
+     "line": 3064,
      "private": false,
      "doc": "**`pullbackPushforwardDesc` is the only such factorization**: a map of sheaves `F ⟶ H`\nrestricting to `g i` at every level is `pullbackPushforwardDesc`.",
      "statement": "public theorem InverseSystemOfSites.eq_pullbackPushforwardDesc\n    {C : Type w} [SmallCategory C] (D : InverseSystemOfSites.{u₁, u₂, w}) (u : ∀ i, D.C i ⥤ C)\n    (hu : ∀ {i j : D.I} (a : i ⟶ j), D.u a ⋙ u i = u j)\n    (hobj : ∀ X : C, ∃ (i : D.I) (Y : D.C i), (u i).obj Y = X)\n    (hhom :\n      ∀ (i : D.I) (X Y : D.C i) (f : (u i).obj X ⟶ (u i).obj Y),\n        ∃ (j : D.I) (a : j ⟶ i) (g : (D.u a).obj X ⟶ (D.u a).obj Y),\n          (u j).map g =\n            eqToHom (Functor.congr_obj (hu a) X) ≫ f ≫ eqToHom (Functor.congr_obj (hu a) Y).symm)\n    (_hhom_inj :\n      ∀ (i : D.I) (X Y : D.C i) (g₁ g₂ : X ⟶ Y),\n        (u i).map g₁ = (u i).map g₂ → ∃ (j : D.I) (a : j ⟶ i), (D.u a).map g₁ = (D.u a).map g₂)\n    (K : Precoverage C)\n    (_hK :\n      ∀ (X : C) (R : Presieve X),\n        R ∈ K X ↔\n          ∃ (i : D.I) (Y : D.C i) (h : (u i).obj Y = X) (S : Presieve Y),\n            S ∈ (D.J i).toPrecoverage Y ∧ S ∈ Precoverage.finite (D.C i) Y ∧ R = h ▸ S.map (u i))\n    -- the sheaf `F` on `C`, and the canonical maps `φ_a : f_a^{-1}f_{i,*}F → f_{j,*}F` in\n    -- adjoint form: `ψ a` is the identity `f_{i,*}F → f_{a,*}f_{j,*}F`\n    (F : Sheaf K.toGrothendieck (Type w))\n    (ψ : ∀ {i j : D.I} (a : j ⟶ i), (u i).op ⋙ F.obj ⟶ (D.u a).op ⋙ ((u j).op ⋙ F.obj))\n    (hψ :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (ψ a).app (op V) x =\n          F.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V).symm)) x)\n    -- a sheaf `H` on `C` and a family of maps `f_{i,*}F → f_{i,*}H` compatible with the `φ_a`\n    (H : Sheaf K.toGrothendieck (Type w))\n    (g : ∀ i, (u i).op ⋙ F.obj ⟶ (u i).op ⋙ H.obj)\n    (hgcomp :\n      ∀ {i j : D.I} (a : j ⟶ i) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n        (g i).app (op V) x =\n          H.obj.map (eqToHom (congrArg op (Functor.congr_obj (hu a) V)))\n            ((g j).app (op ((D.u a).obj V)) ((ψ a).app (op V) x)))\n    (y : F ⟶ H)\n    (hy : ∀ (i : D.I) (V : D.C i) (x : F.obj.obj (op ((u i).obj V))),\n      (g i).app (op V) x = y.hom.app (op ((u i).obj V)) x) :\n    y = pullbackPushforwardDesc D u hu hobj hhom _hhom_inj K _hK F ψ hψ H g hgcomp",
@@ -41051,7 +41051,7 @@
     {
      "name": "Stacks.EtaleCohomology.isIso_smallEtaleBaseChangeAb_of_flat_geometricallyReduced",
      "kind": "theorem",
-     "line": 303,
+     "line": 302,
      "private": false,
      "doc": "**Stacks Project, Tag 0EYS, for abelian sheaves.** In a cartesian square of schemes whose\nleft vertical morphism `f : X ⟶ S` is flat, locally of finite presentation and has\ngeometrically reduced fibres, the base change map `f⁻¹ g_* 𝓕 ⟶ h_* e⁻¹ 𝓕` is an isomorphism for\nevery abelian sheaf `𝓕` on the small étale site of `T`. The map is\n`Stacks.EtaleCohomology.smallEtaleBaseChangeAb`, the underived base change map of\n[Stacks, Tag 0F02]. It is invertible because the base change map of sheaves of sets is\n(`Stacks.EtaleCohomology.isIso_smallEtaleSetBaseChange_of_flat_geometricallyReduced`), by\n`Stacks.EtaleCohomology.isIso_smallEtaleBaseChangeAb_of_isIso_smallEtaleSetBaseChange`.",
      "statement": "public theorem isIso_smallEtaleBaseChangeAb_of_flat_geometricallyReduced (f : X ⟶ S)\n    (h : Y ⟶ X) (e : Y ⟶ T) (g : T ⟶ S) (sq : IsPullback h e f g)\n    [Flat f] [LocallyOfFinitePresentation f] [GeometricallyReduced f] :\n    IsIso (smallEtaleBaseChangeAb f g h e sq.w)",
@@ -41071,7 +41071,7 @@
     {
      "name": "Stacks.EtaleCohomology.exists_galoisCover_killing_class",
      "kind": "theorem",
-     "line": 367,
+     "line": 368,
      "private": false,
      "doc": "**Stacks Project, Tag 0EYT.** Let `K/k` be a field extension, `X` a smooth affine curve over\n`k` with a rational point `x`, `F` an abelian sheaf on `Spec(K)_étale` annihilated by an integer\n`n` invertible in `k`, `q > 0` and `ξ ∈ H^q(X_K, F)`. There are finite extensions `K'/K` and\n`k'/k` with `k' ⊆ K'` and a finite étale Galois cover `Z ⟶ X_{k'}`, whose group has order\ndividing a power of `n` and which is split over `x_{k'}`, such that `ξ` dies in\n`H^q(Z_{K'}, F)`.",
      "statement": "theorem exists_galoisCover_killing_class [IsCurve k f] [Smooth f] [IsAffine X]\n    (x : Spec (.of k) ⟶ X) (hx : x ≫ f = 𝟙 _)\n    (F : Sheaf (Spec (.of K)).smallEtaleTopology AddCommGrpCat.{u + 1}) {n : ℕ}\n    (hn : IsUnit (n : k)) (hF : n • 𝟙 F = 0) {q : ℕ} (hq : 0 < q)\n    (ξ : Sheaf.H.{u + 1, u + 1}\n      ((etaleAbelianInverseImage.{u, u + 1} (pullback.fst (spectrumMap k K) f)).obj F) q) :\n    ∃ (k' K' : Type u) (_ : Field k') (_ : Field K') (_ : Algebra k k') (_ : Algebra K K')\n      (_ : Algebra k' K') (_ : Algebra k K') (_ : IsScalarTower k k' K')\n      (_ : IsScalarTower k K K') (_ : FiniteDimensional k k') (_ : FiniteDimensional K K')\n      (Z : Scheme.{u}) (p : Z ⟶ pullback (spectrumMap k k') f),\n      IsGaloisCover p ∧ (∃ m : ℕ, Nat.card (Aut (Over.mk p)) ∣ n ^ m) ∧\n        IsSplitOver p (basePoint f k' x hx) ∧ coverBaseChangeClass f K k' K' p F q ξ = 0",

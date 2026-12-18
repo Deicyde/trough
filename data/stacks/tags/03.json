@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "0300",
@@ -706,10 +706,10 @@
     {
      "name": "exists_isPurelyInseparable_and_isTranscendentalSeparable_of_essFiniteType",
      "kind": "theorem",
-     "line": 981,
+     "line": 982,
      "private": false,
      "doc": "Let `K/k` be a finitely generated field extension and let `Ω/K` be a perfect field extension.\nThen inside `Ω` there is a diagram\n```\nK  →  K'\n↑     ↑\nk  →  k'\n```\nwith `k'/k` and `K'/K` finite purely inseparable and `K'/k'` separable in the sense of\n[stacks, 030O](2), in which moreover `K'` is the compositum `k'K` and the canonical map\n`k' ⊗[k] K → K'` is surjective with kernel the nilradical, i.e. `K' = (k' ⊗[k] K)_red`.",
-     "statement": "public theorem exists_isPurelyInseparable_and_isTranscendentalSeparable_of_essFiniteType\n    (k K Ω : Type*) [Field k] [Field K] [Field Ω] [Algebra k K] [Algebra k Ω] [Algebra K Ω]\n    [IsScalarTower k K Ω] [PerfectField Ω] [Algebra.EssFiniteType k K] :\n    ∃ (K' : IntermediateField K Ω) (k' : IntermediateField k ↥K'),\n      Module.Finite K ↥K' ∧ IsPurelyInseparable K ↥K' ∧\n      Module.Finite k ↥k' ∧ IsPurelyInseparable k ↥k' ∧\n      Algebra.IsTranscendentalSeparable ↥k' ↥K' ∧\n      IntermediateField.adjoin K (k' : Set ↥K') = ⊤ ∧\n      Function.Surjective (Algebra.TensorProduct.productMap\n        (IsScalarTower.toAlgHom k ↥k' ↥K') (IsScalarTower.toAlgHom k K ↥K')) ∧\n      RingHom.ker (Algebra.TensorProduct.productMap\n        (IsScalarTower.toAlgHom k ↥k' ↥K') (IsScalarTower.toAlgHom k K ↥K')) =\n        nilradical (↥k' ⊗[k] K)",
+     "statement": "public theorem exists_isPurelyInseparable_and_isTranscendentalSeparable_of_essFiniteType\n    (k K Ω : Type*) [Field k] [Field K] [Field Ω] [Algebra k K] [Algebra k Ω] [Algebra K Ω]\n    [IsScalarTower k K Ω] [PerfectField Ω] [Algebra.EssFiniteType k K] :\n    ∃ (K' : IntermediateField K Ω) (k' : IntermediateField k ↥K'),\n      Module.Finite K ↥K' ∧ IsPurelyInseparable K ↥K' ∧\n      Module.Finite k ↥k' ∧ IsPurelyInseparable k ↥k' ∧\n      Algebra.IsTranscendentalSeparable ↥k' ↥K' ∧\n      IntermediateField.adjoin K (k' : Set ↥K') = ⊤ ∧\n      Function.Surjective (Algebra.TensorProduct.productMap\n        (IsScalarTower.toAlgHom k ↥k' ↥K') (IsScalarTower.toAlgHom k K ↥K')) ∧\n      RingHom.ker (Algebra.TensorProduct.productMap (IsScalarTower.toAlgHom k ↥k' ↥K')\n          (IsScalarTower.toAlgHom k K ↥K') : ↥k' ⊗[k] K →+* ↥K') =\n        nilradical (↥k' ⊗[k] K)",
      "sorry": false,
      "ega": [
       {
@@ -779,7 +779,7 @@
     {
      "name": "Algebra.isReduced_tensorProduct_of_isTranscendentalSeparable_or_isSeparablyGenerated",
      "kind": "theorem",
-     "line": 238,
+     "line": 239,
      "private": false,
      "doc": "Let `k` be a field, let `S` be a reduced `k`-algebra and let `K/k` be a field extension which\nis either separable or separably generated. Then `K ⊗[k] S` is reduced.",
      "statement": "public theorem Algebra.isReduced_tensorProduct_of_isTranscendentalSeparable_or_isSeparablyGenerated\n    {k K S : Type*} [Field k] [Field K] [Algebra k K] [CommRing S] [Algebra k S] [IsReduced S]\n    (hK : Algebra.IsTranscendentalSeparable k K ∨ Algebra.IsSeparablyGenerated k K) :\n    IsReduced (K ⊗[k] S)",
@@ -1851,7 +1851,7 @@
     {
      "name": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
      "kind": "theorem",
-     "line": 673,
+     "line": 672,
      "private": false,
      "doc": "**Cohen structure theorem** (Stacks 032A). Let `(R, 𝔪)` be a complete local ring.\n1. `R` has a coefficient ring: a local subring `Λ ⊆ R` which is complete with maximal ideal\n   `Λ ∩ 𝔪`, whose residue field maps isomorphically onto that of `R`, and with `Λ ∩ 𝔪 = pΛ` for\n   `p` the residue characteristic of `R`.\n2. If `𝔪` is a finitely generated ideal, then `R` is isomorphic to a quotient\n   `Λ[[x_1, …, x_n]]/I` where `Λ` is either a field or a Cohen ring; equivalently, there is a\n   surjective ring homomorphism `Λ[[x_1, …, x_n]] → R`, whose kernel is `I`.",
      "statement": "public theorem IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries\n    (R : Type u) [CommRing R] [IsLocalRing R] [IsAdicComplete (maximalIdeal R) R] :\n    (∃ Λ : LocalSubring R, Λ.IsCoefficientRing) ∧\n      ((maximalIdeal R).FG →\n        ∃ (n : ℕ) (Λ : Type u) (_ : CommRing Λ) (_ : IsDomain Λ),\n          (IsField Λ ∨ IsCohenRing Λ) ∧\n            ∃ f : MvPowerSeries (Fin n) Λ →+* R, Function.Surjective f)",
@@ -1866,7 +1866,7 @@
      "file": "StacksFrontier/RingTheory/CompleteLocalRing/CohenStructureTheorem/CoefficientRing.lean",
      "tier": "StacksFrontier",
      "comment": "Theorem 032A of the section, the Cohen structure theorem: a complete local ring `(R, 𝔪)` has a coefficient ring, and if `𝔪` is finitely generated then `R` is a quotient of `Λ[[x_1, …, x_n]]` with `Λ` a field or a Cohen ring. The section's opening notion, Definition 0324 of a complete local ring, is also registered under 0323, on `IsCompleteLocalRing`.",
-     "attribute_line": 684
+     "attribute_line": 683
     },
     {
      "name": "IsCompleteLocalRing",
@@ -2063,7 +2063,7 @@
     {
      "name": "IsCohenRing.existsUnique_formallySmooth_zmod_quotient",
      "kind": "theorem",
-     "line": 680,
+     "line": 679,
      "private": false,
      "doc": "Let `Λ` be a Cohen ring whose residue field has characteristic `p`. For every `n` there is\nexactly one ring map `ℤ/pⁿℤ → Λ/pⁿΛ`, and it is formally smooth (Stacks 0329).",
      "statement": "public theorem IsCohenRing.existsUnique_formallySmooth_zmod_quotient (p n : ℕ) (Λ : Type*)\n    [CommRing Λ] [IsDomain Λ] [IsCohenRing Λ] [CharP (ResidueField Λ) p] :\n    ∃ φ : ZMod (p ^ n) →+* Λ ⧸ Ideal.span {(p : Λ) ^ n},\n      φ.FormallySmooth ∧ ∀ ψ : ZMod (p ^ n) →+* Λ ⧸ Ideal.span {(p : Λ) ^ n}, ψ = φ",
@@ -2083,7 +2083,7 @@
     {
      "name": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
      "kind": "theorem",
-     "line": 673,
+     "line": 672,
      "private": false,
      "doc": "**Cohen structure theorem** (Stacks 032A). Let `(R, 𝔪)` be a complete local ring.\n1. `R` has a coefficient ring: a local subring `Λ ⊆ R` which is complete with maximal ideal\n   `Λ ∩ 𝔪`, whose residue field maps isomorphically onto that of `R`, and with `Λ ∩ 𝔪 = pΛ` for\n   `p` the residue characteristic of `R`.\n2. If `𝔪` is a finitely generated ideal, then `R` is isomorphic to a quotient\n   `Λ[[x_1, …, x_n]]/I` where `Λ` is either a field or a Cohen ring; equivalently, there is a\n   surjective ring homomorphism `Λ[[x_1, …, x_n]] → R`, whose kernel is `I`.",
      "statement": "public theorem IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries\n    (R : Type u) [CommRing R] [IsLocalRing R] [IsAdicComplete (maximalIdeal R) R] :\n    (∃ Λ : LocalSubring R, Λ.IsCoefficientRing) ∧\n      ((maximalIdeal R).FG →\n        ∃ (n : ℕ) (Λ : Type u) (_ : CommRing Λ) (_ : IsDomain Λ),\n          (IsField Λ ∨ IsCohenRing Λ) ∧\n            ∃ f : MvPowerSeries (Fin n) Λ →+* R, Function.Surjective f)",
@@ -2735,7 +2735,7 @@
     {
      "name": "IsAnalyticallyUnramified.of_isNagataRing",
      "kind": "theorem",
-     "line": 317,
+     "line": 311,
      "private": false,
      "doc": "**Stacks Tag 0331.** A local ring `(R, 𝔪)` which is a domain and a Nagata ring is\nanalytically unramified: its completion `R^ = lim_n R ⧸ 𝔪ⁿ` is reduced.\n\nThe source also assumes `R` Noetherian; that is the first conjunct of `IsNagataRing R`.",
      "statement": "public theorem IsAnalyticallyUnramified.of_isNagataRing {R : Type*} [CommRing R] [IsLocalRing R]\n    [IsDomain R] (hR : IsNagataRing R) : IsAnalyticallyUnramified R",
@@ -2999,7 +2999,7 @@
     {
      "name": "min_le_depth_atPrime_of_flat",
      "kind": "theorem",
-     "line": 869,
+     "line": 866,
      "private": false,
      "doc": "**Stacks Tag 0339.** Let `R → S` be a flat ring map of Noetherian rings. If every fibre ring\n`κ(𝔭) ⊗_R S` has Serre's property `(S_k)` and `R` has `(S_k)`, then `S` has `(S_k)`, property\n`(S_k)` of a ring meaning that the depth of its localization at any prime is at least the minimum\nof `k` and the dimension of that localization. The inequalities are read in `WithBot ℕ∞`.",
      "statement": "public theorem min_le_depth_atPrime_of_flat {R : Type u} {S : Type v} [CommRing R] [CommRing S]\n    [Algebra R S] [IsNoetherianRing R] [IsNoetherianRing S] [Module.Flat R S] {k : ℕ}\n    (hfibre : ∀ (p : Ideal R) [p.IsPrime] (Q : Ideal (p.Fiber S)) [Q.IsPrime],\n      min (k : WithBot ℕ∞) (ringKrullDim (Localization.AtPrime Q)) ≤\n        (Module.depth (Localization.AtPrime Q)\n          (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q) :\n            WithBot ℕ∞))\n    (hR : ∀ (p : Ideal R) [p.IsPrime],\n      min (k : WithBot ℕ∞) (ringKrullDim (Localization.AtPrime p)) ≤\n        (Module.depth (Localization.AtPrime p)\n          (IsLocalRing.maximalIdeal (Localization.AtPrime p)) (Localization.AtPrime p) :\n            WithBot ℕ∞)) :\n    ∀ (q : Ideal S) [q.IsPrime],\n      min (k : WithBot ℕ∞) (ringKrullDim (Localization.AtPrime q)) ≤\n        (Module.depth (Localization.AtPrime q)\n          (IsLocalRing.maximalIdeal (Localization.AtPrime q)) (Localization.AtPrime q) :\n            WithBot ℕ∞)",
@@ -3028,7 +3028,7 @@
     {
      "name": "property_Rk_of_flat_of_fibre_of_base",
      "kind": "theorem",
-     "line": 368,
+     "line": 361,
      "private": false,
      "doc": "Let `φ : R → S` be a flat ring map between Noetherian rings and fix `k ≥ 0`. If every\nfibre ring `S ⊗[R] κ(p)` has property `(R_k)` and `R` has property `(R_k)`, then `S` has\nproperty `(R_k)`.",
      "statement": "theorem property_Rk_of_flat_of_fibre_of_base\n    (R S : Type*) [CommRing R] [CommRing S] [Algebra R S]\n    [IsNoetherianRing R] [IsNoetherianRing S] [Module.Flat R S]\n    (k : ℕ)\n    (hfib : ∀ (p : Ideal R) [p.IsPrime], HasPropertyRk (fibreRing R S p) k)\n    (hR : HasPropertyRk R k) :\n    HasPropertyRk S k",
@@ -3066,7 +3066,7 @@
     {
      "name": "Algebra.isReduced_of_smooth",
      "kind": "theorem",
-     "line": 231,
+     "line": 229,
      "private": false,
      "doc": "**Stacks Tag 033B.** Let `R → S` be a smooth ring map. If `R` is reduced, then `S` is\nreduced.",
      "statement": "public theorem Algebra.isReduced_of_smooth (R S : Type*) [CommRing R] [CommRing S] [Algebra R S]\n    [Algebra.Smooth R S] [IsReduced R] : IsReduced S",
@@ -4242,7 +4242,7 @@
     {
      "name": "Algebra.IsGeometricallyReduced.isReduced_tensorProduct",
      "kind": "instance",
-     "line": 122,
+     "line": 123,
      "private": false,
      "doc": "The tensor product of a reduced `k`-algebra `R` with a geometrically reduced `k`-algebra `S`\nis reduced.",
      "statement": "public instance Algebra.IsGeometricallyReduced.isReduced_tensorProduct\n    (k R S : Type*) [Field k] [CommRing R] [Algebra k R] [IsReduced R]\n    [CommRing S] [Algebra k S] [Algebra.IsGeometricallyReduced k S] :\n    IsReduced (R ⊗[k] S)",
@@ -5053,7 +5053,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.QuasicoherentAlgebra.mem_range_integralClosureAlgebraι_app_iff",
      "kind": "theorem",
-     "line": 897,
+     "line": 896,
      "private": false,
      "doc": "A section of `A` over `U` lies in the integral closure of the structure sheaf exactly when\nits germ at every point of `U` is integral over the local ring of `X` at that point.",
      "statement": "theorem mem_range_integralClosureAlgebraι_app_iff {X : Scheme.{u}}\n    (A : X.QuasicoherentAlgebra) (U : Opens X) (s : A.right.presheaf.obj (.op U)) :\n    s ∈ Set.range ((integralClosureAlgebraι A).right.hom.app (.op U)) ↔\n      ∀ (x : X) (hx : x ∈ U),\n        ((TopCat.Presheaf.stalkFunctor CommRingCat x).map A.hom.hom).hom.IsIntegralElem\n          (A.right.presheaf.germ U x hx s)",
@@ -5067,7 +5067,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.QuasicoherentAlgebra.isQuasicoherent_integralClosureAlgebra",
      "kind": "theorem",
-     "line": 912,
+     "line": 911,
      "private": false,
      "doc": "The integral closure of the structure sheaf in a quasi-coherent sheaf of `𝒪_X`-algebras is\nitself a quasi-coherent sheaf of `𝒪_X`-algebras.",
      "statement": "theorem isQuasicoherent_integralClosureAlgebra {X : Scheme.{u}} (A : X.QuasicoherentAlgebra)\n    [(underlyingModule A).IsQuasicoherent] :\n    (underlyingModule (integralClosureAlgebra A)).IsQuasicoherent",
@@ -5086,7 +5086,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.QuasicoherentAlgebra.range_stalkFunctor_map_integralClosureAlgebraι",
      "kind": "theorem",
-     "line": 920,
+     "line": 919,
      "private": false,
      "doc": "The stalk at `x` of the integral closure of the structure sheaf in `A` is the integral\nclosure of the local ring `𝒪_{X,x}` in the stalk `A_x`.",
      "statement": "theorem range_stalkFunctor_map_integralClosureAlgebraι {X : Scheme.{u}}\n    (A : X.QuasicoherentAlgebra) (x : X) :\n    letI : Algebra ((TopCat.Presheaf.stalkFunctor CommRingCat x).obj X.presheaf)\n        ((TopCat.Presheaf.stalkFunctor CommRingCat x).obj A.right.presheaf) :=\n      ((TopCat.Presheaf.stalkFunctor CommRingCat x).map A.hom.hom).hom.toAlgebra\n    Set.range (((TopCat.Presheaf.stalkFunctor CommRingCat x).map\n        (integralClosureAlgebraι A).right.hom).hom) =\n      (integralClosure ((TopCat.Presheaf.stalkFunctor CommRingCat x).obj X.presheaf)\n        ((TopCat.Presheaf.stalkFunctor CommRingCat x).obj A.right.presheaf) : Set _)",
@@ -5105,7 +5105,7 @@
     {
      "name": "AlgebraicGeometry.Scheme.QuasicoherentAlgebra.range_integralClosureAlgebraι_app_of_isAffineOpen",
      "kind": "theorem",
-     "line": 955,
+     "line": 954,
      "private": false,
      "doc": "Over an affine open `U`, the sections of the integral closure of the structure sheaf in a\nquasi-coherent `A` form the integral closure of `𝒪_X(U)` in `A(U)`.",
      "statement": "theorem range_integralClosureAlgebraι_app_of_isAffineOpen {X : Scheme.{u}}\n    (A : X.QuasicoherentAlgebra) [(underlyingModule A).IsQuasicoherent]\n    (U : Opens X) (hU : IsAffineOpen U) :\n    letI : Algebra (X.presheaf.obj (.op U)) (A.right.presheaf.obj (.op U)) :=\n      (A.hom.hom.app (.op U)).hom.toAlgebra\n    Set.range ((integralClosureAlgebraι A).right.hom.app (.op U)) =\n      (integralClosure (X.presheaf.obj (.op U)) (A.right.presheaf.obj (.op U)) : Set _)",
@@ -5131,14 +5131,14 @@
     {
      "name": "AlgebraicGeometry.Scheme.QuasicoherentAlgebra.integralClosureAlgebra",
      "file": "StacksFrontier/AlgebraicGeometry/Morphisms/Normalization/IntegralClosureAlgebra.lean",
-     "line": 971,
+     "line": 970,
      "tier": "StacksFrontier",
      "comment": "",
      "ega": [],
      "sga": [],
      "declared": {
       "file": "StacksFrontier/AlgebraicGeometry/Morphisms/Normalization/IntegralClosureAlgebra.lean",
-      "line": 858
+      "line": 857
      }
     }
    ]
@@ -5536,10 +5536,10 @@
     {
      "name": "minimalPrimes.totalFractionRing_algEquiv_pi_fractionRing_quotient",
      "kind": "theorem",
-     "line": 136,
+     "line": 131,
      "private": false,
      "doc": "The total ring of fractions of a reduced ring with finitely many minimal primes is the\nproduct of the fraction fields of its minimal-prime quotients.",
-     "statement": "theorem totalFractionRing_algEquiv_pi_fractionRing_quotient\n    {A : Type*} [CommRing A] [IsReduced A] (hA : (minimalPrimes A).Finite) :\n    letI : (p : minimalPrimes A) → Algebra A (FractionRing (A ⧸ (p : Ideal A))) :=\n      fun p => ((algebraMap (A ⧸ (p : Ideal A)) (FractionRing (A ⧸ (p : Ideal A)))).comp\n        (Ideal.Quotient.mk (p : Ideal A))).toAlgebra\n    Nonempty (FractionRing A ≃ₐ[A]\n      (∀ p : minimalPrimes A, FractionRing (A ⧸ (p : Ideal A))))",
+     "statement": "theorem totalFractionRing_algEquiv_pi_fractionRing_quotient\n    {A : Type*} [CommRing A] [IsReduced A] (hA : (minimalPrimes A).Finite) :\n    Nonempty (FractionRing A ≃ₐ[A]\n      (∀ p : minimalPrimes A, FractionRing (A ⧸ (p : Ideal A))))",
      "sorry": false,
      "ega": [
       {
@@ -5555,10 +5555,10 @@
     {
      "name": "minimalPrimes.integralClosure_fractionRing_algEquiv_pi_quotient",
      "kind": "theorem",
-     "line": 208,
+     "line": 200,
      "private": false,
      "doc": "The integral closure of a reduced ring in its total fraction ring is the product of the\nintegral closures of its minimal-prime quotients in their fraction fields.",
-     "statement": "theorem integralClosure_fractionRing_algEquiv_pi_quotient\n    {A : Type*} [CommRing A] [IsReduced A] (hA : (minimalPrimes A).Finite) :\n    letI : (p : minimalPrimes A) →\n        Algebra A\n          (integralClosure (A ⧸ (p : Ideal A)) (FractionRing (A ⧸ (p : Ideal A)))) :=\n      fun p =>\n        ((algebraMap (A ⧸ (p : Ideal A))\n          (integralClosure (A ⧸ (p : Ideal A))\n            (FractionRing (A ⧸ (p : Ideal A))))).comp\n          (Ideal.Quotient.mk (p : Ideal A))).toAlgebra\n    Nonempty\n      (integralClosure A (FractionRing A) ≃ₐ[A]\n        (∀ p : minimalPrimes A,\n          integralClosure (A ⧸ (p : Ideal A)) (FractionRing (A ⧸ (p : Ideal A)))))",
+     "statement": "theorem integralClosure_fractionRing_algEquiv_pi_quotient\n    {A : Type*} [CommRing A] [IsReduced A] (hA : (minimalPrimes A).Finite) :\n    Nonempty\n      (integralClosure A (FractionRing A) ≃ₐ[A]\n        (∀ p : minimalPrimes A,\n          integralClosure (A ⧸ (p : Ideal A)) (FractionRing (A ⧸ (p : Ideal A)))))",
      "sorry": false,
      "ega": [
       {
@@ -6267,7 +6267,7 @@
     {
      "name": "AlgebraicGeometry.isLocalAtSource_fpqc_of_affine_descent",
      "kind": "theorem",
-     "line": 113,
+     "line": 102,
      "private": false,
      "doc": "A property of morphisms of schemes which is Zariski local on the source and on the target,\nwhich is preserved by precomposition with flat morphisms, and which descends along surjective\nflat morphisms of affine schemes, is fpqc local on the source.",
      "statement": "theorem isLocalAtSource_fpqc_of_affine_descent (P : MorphismProperty Scheme.{u})\n    [P.RespectsLeft (@Flat.{u})] [IsZariskiLocalAtSource P] [IsZariskiLocalAtTarget P]\n    (hAffine : ∀ {X' X Y : Scheme.{u}} [IsAffine X'] [IsAffine X] [IsAffine Y]\n      (g : X' ⟶ X) (f : X ⟶ Y), Surjective g → Flat g → P (g ≫ f) → P f) :\n    P.IsLocalAtSource Scheme.fpqcPrecoverage",
@@ -6281,7 +6281,7 @@
     {
      "name": "AlgebraicGeometry.isLocalAtSource_fppf_of_affine_descent",
      "kind": "theorem",
-     "line": 138,
+     "line": 126,
      "private": false,
      "doc": "A property of morphisms of schemes which is Zariski local on the source and on the target,\nwhich is preserved by precomposition with flat morphisms locally of finite presentation, and\nwhich descends along surjective flat morphisms locally of finite presentation of affine schemes,\nis fppf local on the source.",
      "statement": "theorem isLocalAtSource_fppf_of_affine_descent (P : MorphismProperty Scheme.{u})\n    [P.RespectsLeft (@Flat ⊓ @LocallyOfFinitePresentation : MorphismProperty Scheme.{u})]\n    [IsZariskiLocalAtSource P] [IsZariskiLocalAtTarget P]\n    (hAffine : ∀ {X' X Y : Scheme.{u}} [IsAffine X'] [IsAffine X] [IsAffine Y]\n      (g : X' ⟶ X) (f : X ⟶ Y), Surjective g → Flat g → LocallyOfFinitePresentation g →\n        P (g ≫ f) → P f) :\n    P.IsLocalAtSource Scheme.fppfPrecoverage",
@@ -6295,7 +6295,7 @@
     {
      "name": "AlgebraicGeometry.isLocalAtSource_smooth_of_affine_descent",
      "kind": "theorem",
-     "line": 163,
+     "line": 149,
      "private": false,
      "doc": "A property of morphisms of schemes which is Zariski local on the source and on the target,\nwhich is preserved by precomposition with smooth morphisms, and which descends along surjective\nsmooth morphisms of affine schemes, is smooth local on the source.",
      "statement": "theorem isLocalAtSource_smooth_of_affine_descent (P : MorphismProperty Scheme.{u})\n    [P.RespectsLeft (@Smooth.{u})] [IsZariskiLocalAtSource P] [IsZariskiLocalAtTarget P]\n    (hAffine : ∀ {X' X Y : Scheme.{u}} [IsAffine X'] [IsAffine X] [IsAffine Y]\n      (g : X' ⟶ X) (f : X ⟶ Y), Surjective g → Smooth g → P (g ≫ f) → P f) :\n    P.IsLocalAtSource (Scheme.precoverage (@Smooth.{u}))",
@@ -7370,7 +7370,7 @@
     {
      "name": "AlgebraicGeometry.geometricallyIrreducible_tfae",
      "kind": "theorem",
-     "line": 406,
+     "line": 404,
      "private": false,
      "doc": "**Stacks 037K.** Let `k` be a field, `R` a commutative `k`-algebra, `k^{sep}` a separable\nclosure of `k` and `k̄` an algebraic closure of `k`. The following are equivalent:\n1. the spectrum of `R ⊗[k] k'` is irreducible for every field extension `k'/k`;\n2. the spectrum of `R ⊗[k] k'` is irreducible for every finite separable field extension `k'/k`;\n3. the spectrum of `R ⊗[k] k^{sep}` is irreducible;\n4. the spectrum of `R ⊗[k] k̄` is irreducible;\n5. `Spec R ⟶ Spec k` is geometrically irreducible.",
      "statement": "public theorem AlgebraicGeometry.geometricallyIrreducible_tfae (k R : Type u) [Field k]\n    [CommRing R] [Algebra k R] (ksep kbar : Type u) [Field ksep] [Algebra k ksep]\n    [IsSepClosure k ksep] [Field kbar] [Algebra k kbar] [IsAlgClosure k kbar] :\n    List.TFAE\n      [∀ (k' : Type u) [Field k'] [Algebra k k'], IrreducibleSpace (PrimeSpectrum (R ⊗[k] k')),\n        ∀ (k' : Type u) [Field k'] [Algebra k k'] [FiniteDimensional k k']\n          [Algebra.IsSeparable k k'], IrreducibleSpace (PrimeSpectrum (R ⊗[k] k')),\n        IrreducibleSpace (PrimeSpectrum (R ⊗[k] ksep)),\n        IrreducibleSpace (PrimeSpectrum (R ⊗[k] kbar)),\n        GeometricallyIrreducible (Spec.map (ofHom (algebraMap k R)))]",
@@ -7419,7 +7419,7 @@
     {
      "name": "Algebra.isGeometricallyIrreducible_iff_irreducibleSpace_primeSpectrum",
      "kind": "theorem",
-     "line": 531,
+     "line": 529,
      "private": false,
      "doc": "**Stacks 037M.** Let `k` be a separably algebraically closed field and let `R` be a\n`k`-algebra. Then `R` is geometrically irreducible over `k` if and only if the spectrum of `R`\nis irreducible.",
      "statement": "public theorem Algebra.isGeometricallyIrreducible_iff_irreducibleSpace_primeSpectrum\n    (k R : Type u) [Field k] [IsSepClosed k] [CommRing R] [Algebra k R] :\n    Algebra.IsGeometricallyIrreducible k R ↔ IrreducibleSpace (PrimeSpectrum R)",
@@ -12354,7 +12354,7 @@
     {
      "name": "IsLocalRing.exists_flat_residueField_algEquiv",
      "kind": "theorem",
-     "line": 965,
+     "line": 964,
      "private": false,
      "doc": "**A residue field extension is realized by a flat local ring map** (Stacks 03C3). Let\n`(R, 𝔪, k)` be a local ring and let `K` be a field extension of `k`. Then there is a local ring\n`(R', 𝔪', k')` and a local ring map `R → R'` such that `R'` is flat over `R`, `𝔪' = 𝔪 R'`, and\n`k'` is isomorphic to `K` as an extension of `k`.",
      "statement": "theorem IsLocalRing.exists_flat_residueField_algEquiv (R : Type u) [CommRing R]\n    [IsLocalRing R] (K : Type v) [Field K] [Algebra (ResidueField R) K] :\n    ∃ (R' : Type (max u v)) (_ : CommRing R') (_ : Algebra R R') (_ : IsLocalRing R')\n      (_ : IsLocalHom (algebraMap R R')),\n      Module.Flat R R' ∧\n      (maximalIdeal R).map (algebraMap R R') = maximalIdeal R' ∧\n      Nonempty (ResidueField R' ≃ₐ[ResidueField R] K)",
@@ -12882,7 +12882,7 @@
     {
      "name": "CategoryTheory.Sites.LocalizedToposSquare.isSpecialCocontinuous_overPost_and_isEquivalence",
      "kind": "theorem",
-     "line": 116,
+     "line": 112,
      "private": false,
      "doc": "**Stacks 03CH.** Let `u : C ⥤ D` be a special cocontinuous functor between sites, which\nis the instance `[u.IsDenseSubsite J K]` (equivalently `IsSpecialCocontinuous J K u`, by\n`isSpecialCocontinuous_iff_isDenseSubsite`), and let `U` be an object of `C`.  Then\n\n1. the square of sites `j_{u(U)} ∘ u' = u ∘ j_U` commutes, where `j_U = Over.forget U`,\n   `j_{u(U)} = Over.forget (u.obj U)` and `u' = Over.post u : C/U ⥤ D/u(U)`;\n2. the left vertical arrow `u'` is a special cocontinuous functor;\n3. the square of topoi `Sh(C/U) → Sh(C) → Sh(D)`, `Sh(C/U) → Sh(D/u(U)) → Sh(D)` commutes,\n   formed with the morphisms of topoi of Stacks 00XO attached to the four cocontinuous\n   functors: the composite inverse images are isomorphic and so are the composite direct\n   images;\n4. the vertical morphisms of topoi, attached to `u` and to `u'`, are equivalences: both their\n   inverse images and their direct images are equivalences of categories.\n\nSites are small categories and topoi are categories of sheaves of sets in the same universe,\nas in the source.",
      "statement": "theorem isSpecialCocontinuous_overPost_and_isEquivalence :\n    Over.post (X := U) u ⋙ Over.forget (u.obj U) = Over.forget U ⋙ u ∧\n      IsSpecialCocontinuous (J.over U) (K.over (u.obj U)) (Over.post (X := U) u) ∧\n      Nonempty (gInv C D J K u ⋙ gInv (Over U) C (J.over U) J (Over.forget U) ≅\n        gInv (Over (u.obj U)) D (K.over (u.obj U)) K (Over.forget (u.obj U)) ⋙\n          gInv (Over U) (Over (u.obj U)) (J.over U) (K.over (u.obj U))\n            (Over.post (X := U) u)) ∧\n      Nonempty (gStar (Over U) C (J.over U) J (Over.forget U) ⋙ gStar C D J K u ≅\n        gStar (Over U) (Over (u.obj U)) (J.over U) (K.over (u.obj U))\n            (Over.post (X := U) u) ⋙\n          gStar (Over (u.obj U)) D (K.over (u.obj U)) K (Over.forget (u.obj U))) ∧\n      (gInv C D J K u).IsEquivalence ∧ (gStar C D J K u).IsEquivalence ∧\n      (gInv (Over U) (Over (u.obj U)) (J.over U) (K.over (u.obj U))\n        (Over.post (X := U) u)).IsEquivalence ∧\n      (gStar (Over U) (Over (u.obj U)) (J.over U) (K.over (u.obj U))\n        (Over.post (X := U) u)).IsEquivalence",
@@ -13950,7 +13950,7 @@
     {
      "name": "SheafOfModules.pullbackPushforwardAdjunctionUnivLE",
      "kind": "def",
-     "line": 102,
+     "line": 103,
      "private": false,
      "doc": "**Stacks 03D7**, with the universes of the two sites, of their morphisms, of the sheaves\nof rings and of the module sections independent: for a continuous functor of sites and a\nmorphism of sheaves of rings, pullback of sheaves of modules is left adjoint to pushforward.\nThe adjunction supplies the natural bijection between morphisms out of a pullback and\nmorphisms into a pushforward.",
      "statement": "def pullbackPushforwardAdjunctionUnivLE :\n    SheafOfModules.pullback.{v} φ ⊣ SheafOfModules.pushforward.{v} φ",
@@ -14025,7 +14025,7 @@
     {
      "name": "AlgebraicGeometry.bigEtaleModuleInverseImageAdjunction",
      "kind": "def",
-     "line": 227,
+     "line": 235,
      "private": false,
      "doc": "On the big étale sites of schemes, the inverse image `f_big^* = f_big^{-1}` of sheaves of\n`𝒪`-modules of Stacks 04CC part (2) is left adjoint to the direct image `f_{big,*}`.",
      "statement": "public def bigEtaleModuleInverseImageAdjunction :\n    bigEtaleInverseImageModules B T S f ⊣ bigEtaleModulePushforward B T S f",
@@ -15573,7 +15573,7 @@
     {
      "name": "Stacks.SheafOfModules.isCoherentOnSite_iff_exists_cover_isCoherentOnSite",
      "kind": "theorem",
-     "line": 543,
+     "line": 542,
      "private": false,
      "doc": "**Stacks 03DN, coherence.** A sheaf of modules on a ringed site is coherent if and only if\nits restriction to each member of some covering family of the final object is coherent on the\ncorresponding localized ringed site.",
      "statement": "theorem isCoherentOnSite_iff_exists_cover_isCoherentOnSite :\n    SheafOfModules.IsCoherentOnSite F ↔\n      ∃ (I : Type (max u v)) (U : I → X.C), X.J.CoversTop U ∧\n        ∀ i : I, SheafOfModules.IsCoherentOnSite\n          (R := (Stacks.SheafOfModules.Tensor.ringSheaf (X.over (U i)).O)) (F.over (U i))",
@@ -15755,7 +15755,7 @@
     {
      "name": "Stacks.SheafOfModules.isQuasicoherentOnSite_iff_exists_cover_isQuasicoherentOnSite",
      "kind": "theorem",
-     "line": 461,
+     "line": 467,
      "private": false,
      "doc": "**Stacks 03DN, quasi-coherence.** A sheaf of modules is quasi-coherent if and only if its\nrestriction to each member of some covering family of the final object is quasi-coherent.",
      "statement": "theorem isQuasicoherentOnSite_iff_exists_cover_isQuasicoherentOnSite :\n    M.IsQuasicoherentOnSite ↔\n      ∃ (I : Type u) (U : I → C), J.CoversTop U ∧\n        ∀ i : I, (M.over (U i)).IsQuasicoherentOnSite",
@@ -15769,7 +15769,7 @@
     {
      "name": "Stacks.SheafOfModules.isQuasicoherentOnSite_iff_exists_cover_hasGlobalPresentation",
      "kind": "theorem",
-     "line": 471,
+     "line": 477,
      "private": false,
      "doc": "**Stacks 03DN, quasi-coherence.** A sheaf of modules is quasi-coherent if and only if its\nrestriction to each member of some covering family of the final object has a global\npresentation.",
      "statement": "theorem isQuasicoherentOnSite_iff_exists_cover_hasGlobalPresentation :\n    M.IsQuasicoherentOnSite ↔\n      ∃ (I : Type u) (U : I → C), J.CoversTop U ∧\n        ∀ i : I, (M.over (U i)).HasGlobalPresentation",
@@ -17504,23 +17504,9 @@
    "tag": "03EG",
    "declarations": [
     {
-     "name": "overPost_comp_forget",
-     "kind": "theorem",
-     "line": 103,
-     "private": false,
-     "doc": "**Stacks 03EG**, the square of categories.  With `V = u(U)`, the localized functor\n`u' = Over.post u : C/U ⥤ D/V` and the localization functors `j_U = Over.forget U` and\n`j_V = Over.forget V` form a commutative square, `u' ⋙ j_V = j_U ⋙ u`.  Stacks calls this\n\"clear\"; in Lean the two composites are equal by `rfl`.",
-     "statement": "theorem overPost_comp_forget :\n    (Over.post u : Over U ⥤ Over (u.obj U)) ⋙ Over.forget (u.obj U) = Over.forget U ⋙ u",
-     "sorry": false,
-     "ega": [],
-     "sga": [],
-     "file": "StacksFrontier/CategoryTheory/Sites/Localization/LocalizationComposite.lean",
-     "tier": "StacksFrontier",
-     "comment": "the square of categories commutes: `u' ⋙ j_V = j_U ⋙ u`"
-    },
-    {
      "name": "isCocontinuous_overPost",
      "kind": "theorem",
-     "line": 118,
+     "line": 116,
      "private": false,
      "doc": "**Stacks 03EG**, the mathematical content.  If `u : C ⥤ D` is cocontinuous then so is the\nlocalized functor `u' = Over.post u : C/U ⥤ D/u(U)`, for the localized topologies `J.over U` and\n`K.over (u.obj U)`.\n\nStacks proves this by transferring refinement data verbatim: a covering of `u(U')/u(U)` in\n`D/u(U)` is in particular a covering of `u(U')` in `D`, cocontinuity of `u` refines its\n`u`-image by a covering `{U'_i → U'}` of `C`, and the very same index map and comparison\nmorphisms exhibit the refinement after every object is viewed over `U`, resp. over `u(U)`.  In\nMathlib's sieve-theoretic formulation this is\n`CategoryTheory.GrothendieckTopology.instIsCocontinuousOverObjPostOver`.",
      "statement": "theorem isCocontinuous_overPost :\n    (Over.post u : Over U ⥤ Over (u.obj U)).IsCocontinuous (J.over U) (K.over (u.obj U))",
@@ -17534,9 +17520,9 @@
     {
      "name": "sheafPushforwardCocontinuousOverPostIso",
      "kind": "def",
-     "line": 133,
+     "line": 131,
      "private": false,
-     "doc": "**Stacks 03EG**, the square of topoi.  Let `f : Sh(C) ⟶ Sh(D)` and\n`f' : Sh(C/U) ⟶ Sh(D/u(U))` be the morphisms of topoi attached to `u` and to\n`u' = Over.post u` by Stacks 00XO, and let `j_U : Sh(C/U) ⟶ Sh(C)` and\n`j_V : Sh(D/u(U)) ⟶ Sh(D)` be those attached to the localization functors.  Then the square of\ntopoi commutes: there is a natural isomorphism `f'_* ⋙ j_{V*} ≅ j_{U*} ⋙ f_*` of functors\n`Sh(C/U) ⥤ Sh(D)`.\n\nBoth composites compute the direct image of one and the same functor `C/U ⥤ D`, since\n`u' ⋙ j_V = j_U ⋙ u` by `overPost_comp_forget`; the isomorphism is therefore obtained by\ncomparing each side with that direct image using Stacks 03L5.",
+     "doc": "**Stacks 03EG**, the square of topoi.  Let `f : Sh(C) ⟶ Sh(D)` and\n`f' : Sh(C/U) ⟶ Sh(D/u(U))` be the morphisms of topoi attached to `u` and to\n`u' = Over.post u` by Stacks 00XO, and let `j_U : Sh(C/U) ⟶ Sh(C)` and\n`j_V : Sh(D/u(U)) ⟶ Sh(D)` be those attached to the localization functors.  Then the square of\ntopoi commutes: there is a natural isomorphism `f'_* ⋙ j_{V*} ≅ j_{U*} ⋙ f_*` of functors\n`Sh(C/U) ⥤ Sh(D)`.\n\nBoth composites compute the direct image of one and the same functor `C/U ⥤ D`, since\n`u' ⋙ j_V = j_U ⋙ u` by `Over.post_forget_eq_forget_comp`; the isomorphism is therefore\nobtained by comparing each side with that direct image using Stacks 03L5.",
      "statement": "noncomputable def sheafPushforwardCocontinuousOverPostIso :\n    (Over.post u : Over U ⥤ Over (u.obj U)).sheafPushforwardCocontinuous (Type u)\n          (J.over U) (K.over (u.obj U)) ⋙\n        (Over.forget (u.obj U)).sheafPushforwardCocontinuous (Type u) (K.over (u.obj U)) K ≅\n      (Over.forget U).sheafPushforwardCocontinuous (Type u) (J.over U) J ⋙\n        u.sheafPushforwardCocontinuous (Type u) J K",
      "sorry": false,
      "ega": [],
@@ -17546,7 +17532,22 @@
      "comment": "the square of topoi commutes: `f'_* ⋙ j_{V*} ≅ j_{U*} ⋙ f_*`"
     }
    ],
-   "registrations": []
+   "registrations": [
+    {
+     "name": "CategoryTheory.Over.post_forget_eq_forget_comp",
+     "file": "StacksFrontier/CategoryTheory/Sites/Localization/LocalizationComposite.lean",
+     "line": 102,
+     "tier": "StacksFrontier",
+     "comment": "the square of categories commutes: `u' ⋙ j_V = j_U ⋙ u`",
+     "ega": [],
+     "sga": [
+      {
+       "ref": "3 I 1.6",
+       "comment": "more general"
+      }
+     ]
+    }
+   ]
   },
   {
    "tag": "03EH",
@@ -18943,7 +18944,7 @@
     {
      "name": "AlgebraicGeometry.Space.preservesInjectiveObjects_etaleModulePullback_chartToSpace",
      "kind": "theorem",
-     "line": 241,
+     "line": 237,
      "private": false,
      "doc": "**Stacks 03F3, part (1), at the small étale site of an algebraic space.** Pullback of\n`𝒪_X`-modules along the structure morphism of an étale scheme chart `W` of an algebraic space\n`X` carries injective `𝒪_X`-modules to injective `𝒪_W`-modules.\n\nIndeed that pullback is restriction to the localization of the small étale site of `X` at `W`,\nwhich preserves injectives because its left adjoint, extension by zero, preserves\nmonomorphisms, followed by the equivalence of Stacks 04M0 on sheaves of modules.",
      "statement": "theorem preservesInjectiveObjects_etaleModulePullback_chartToSpace\n    (W : SmallEtale B S hS X.obj) :\n    (etaleModulePullback.{u, u} B S hS (chartToSpace B S hS X W)\n      (isEtale_chartToSpace B S hS X W)).PreservesInjectiveObjects",
@@ -19084,7 +19085,7 @@
     {
      "name": "Stacks.CechSite.cechComplexMap",
      "kind": "def",
-     "line": 380,
+     "line": 379,
      "private": false,
      "doc": "The map of Čech complexes induced by a morphism of families of morphisms with fixed target,\nfrom the Čech complex of the refined family `G` to that of the refining family `E`.",
      "statement": "noncomputable def cechComplexMap\n    {C : Type u} [Category.{v} C] {U V : C}\n    (E : PreZeroHypercover.{w} U) (G : PreZeroHypercover.{w'} V) {f : U ⟶ V}\n    (φ : E.HomOver G f)\n    {A : Type u'} [Category.{v'} A] [Preadditive A]\n    [HasProducts.{w} A] [HasProducts.{w'} A]\n    [∀ (n : ℕ) (i : Fin (n + 1) → E.I₀), HasProduct (fun a ↦ Over.mk (E.f (i a)))]\n    [∀ (n : ℕ) (i : Fin (n + 1) → G.I₀), HasProduct (fun a ↦ Over.mk (G.f (i a)))]\n    (F : Cᵒᵖ ⥤ A) :\n    cechComplex G F ⟶ cechComplex E F",
@@ -19220,7 +19221,7 @@
     {
      "name": "Stacks.CechSite.surjective_on_sections_of_isZero_cechCohomology",
      "kind": "theorem",
-     "line": 453,
+     "line": 452,
      "private": false,
      "doc": "**Stacks Project, Tag 03F8.** For a short exact sequence of abelian sheaves, vanishing\nof first Čech cohomology of the first sheaf on a cofinal system of coverings makes the last\nmap surjective on sections.",
      "statement": "public theorem surjective_on_sections_of_isZero_cechCohomology\n    {C : Type u} [Category.{v} C] (J : GrothendieckTopology C)\n    [HasSheafify J (AddCommGrpCat.{max a w})]\n    (S : ShortComplex (Sheaf J (AddCommGrpCat.{max a w}))) (hS : S.ShortExact)\n    (U : C) (Cov : Set (PreZeroHypercover.{w} U))\n    (hCov : ∀ E ∈ Cov, E.sieve₀ ∈ J U)\n    (hcofinal : ∀ R ∈ J U, ∃ E : PreZeroHypercover.{w} U,\n      E ∈ Cov ∧ E.sieve₀ ≤ R)\n    (hproducts : ∀ (E : PreZeroHypercover.{w} U), E ∈ Cov →\n      ∀ (n : ℕ) (i : Fin (n + 1) → E.I₀),\n        HasProduct (fun a ↦ Over.mk (E.f (i a))))\n    (hH1 : ∀ (E : PreZeroHypercover.{w} U) (hE : E ∈ Cov),\n      letI := hproducts E hE\n      IsZero (cechCohomology E\n        ((sheafToPresheaf J (AddCommGrpCat.{max a w})).obj S.X₁) 1)) :\n    Function.Surjective\n      (((sheafToPresheaf J (AddCommGrpCat.{max a w})).map S.g).app (op U))",
@@ -19308,7 +19309,7 @@
     {
      "name": "Stacks.CechSite.moduleCechCohomology_zero_iso",
      "kind": "theorem",
-     "line": 522,
+     "line": 519,
      "private": false,
      "doc": "**Stacks Project, Tag 03FC (degree zero).** Degree-zero Čech cohomology of a sheaf of\nmodules for a covering is its underlying additive group of sections over the covered object.",
      "statement": "public theorem moduleCechCohomology_zero_iso :\n    Nonempty\n      (cechCohomology E\n          ((SheafOfModules.toSheaf (Stacks.SheafOfModules.Tensor.ringSheaf X.O)).obj I).obj 0 ≅\n        ((SheafOfModules.toSheaf (Stacks.SheafOfModules.Tensor.ringSheaf X.O)).obj I).obj.obj\n          (op U))",
@@ -19322,7 +19323,7 @@
     {
      "name": "Stacks.CechSite.injective_moduleCechCohomology_isZero",
      "kind": "theorem",
-     "line": 536,
+     "line": 533,
      "private": false,
      "doc": "**Stacks Project, Tag 03FC (positive degrees).** The positive-degree Čech cohomology of\nan injective sheaf of modules vanishes for every family of morphisms.",
      "statement": "public theorem injective_moduleCechCohomology_isZero (p : ℕ) (hp : 0 < p) :\n    IsZero\n      (cechCohomology E\n        ((SheafOfModules.toSheaf (Stacks.SheafOfModules.Tensor.ringSheaf X.O)).obj I).obj p)",
@@ -19336,7 +19337,7 @@
     {
      "name": "Stacks.CechSite.moduleCechCohomology_zero_iso_sheafOfRings",
      "kind": "theorem",
-     "line": 588,
+     "line": 582,
      "private": false,
      "doc": "**Stacks Project, Tag 03FC (degree zero).** Degree-zero Čech cohomology of a sheaf of\nmodules for a covering is its underlying additive group of sections over the covered object.",
      "statement": "public theorem moduleCechCohomology_zero_iso_sheafOfRings :\n    Nonempty\n      (cechCohomology E ((SheafOfModules.toSheaf O).obj I).obj 0 ≅\n        ((SheafOfModules.toSheaf O).obj I).obj.obj (op U))",
@@ -19350,7 +19351,7 @@
     {
      "name": "Stacks.CechSite.injective_moduleCechCohomology_isZero_sheafOfRings",
      "kind": "theorem",
-     "line": 600,
+     "line": 594,
      "private": false,
      "doc": "**Stacks Project, Tag 03FC (positive degrees).** The positive-degree Čech cohomology of\nan injective sheaf of modules vanishes for every family of morphisms.",
      "statement": "public theorem injective_moduleCechCohomology_isZero_sheafOfRings (p : ℕ) (hp : 0 < p) :\n    IsZero\n      (cechCohomology E ((SheafOfModules.toSheaf O).obj I).obj p)",
@@ -19521,7 +19522,7 @@
     {
      "name": "AlgebraicGeometry.etaleCovering",
      "kind": "abbrev",
-     "line": 207,
+     "line": 212,
      "private": false,
      "doc": "The selected étale coverings on the underlying category of a chosen big fppf site: the\nfamilies selected by the fppf site which are étale coverings.",
      "statement": "public abbrev etaleCovering (B : BigFppfSite.{u})\n    (E : Covering B.Schemes) : Prop",
@@ -19535,7 +19536,7 @@
     {
      "name": "AlgebraicGeometry.etaleTopology",
      "kind": "abbrev",
-     "line": 217,
+     "line": 222,
      "private": false,
      "doc": "The big étale topology on the underlying category of a chosen big fppf site.",
      "statement": "public abbrev etaleTopology (B : BigFppfSite.{u}) : GrothendieckTopology B.Schemes",
@@ -19549,7 +19550,7 @@
     {
      "name": "AlgebraicGeometry.etaleCovering_isSite",
      "kind": "theorem",
-     "line": 240,
+     "line": 245,
      "private": false,
      "doc": "**Stacks 03FF.** The étale subcollection of a chosen big fppf site satisfies the site\naxioms.",
      "statement": "public theorem etaleCovering_isSite (B : BigFppfSite.{u}) :\n    IsSite (etaleCovering B)",
@@ -19563,7 +19564,7 @@
     {
      "name": "AlgebraicGeometry.etaleCovering_has_representative",
      "kind": "theorem",
-     "line": 249,
+     "line": 254,
      "private": false,
      "doc": "**Stacks 03FF.** Every étale covering of the common category is combinatorially\nequivalent to a selected étale covering.",
      "statement": "public theorem etaleCovering_has_representative (B : BigFppfSite.{u})\n    (E : Covering B.Schemes) (hE : IsEtaleCovering E) :\n    ∃ E' : Covering B.Schemes,\n      etaleCovering B E' ∧ Covering.CombEquiv E E'",
@@ -19761,7 +19762,7 @@
     {
      "name": "AlgebraicGeometry.smallZariskiModuleEquiv_forgetIso",
      "kind": "def",
-     "line": 185,
+     "line": 180,
      "private": false,
      "doc": "The module equivalence induces the usual equivalence on underlying sheaves\nof sets.",
      "statement": "public noncomputable def smallZariskiModuleEquiv_forgetIso\n    (B : BigZariskiSite.{u}) (S : Scheme.{u}) (hS : B.Contains S) :\n    (SheafOfModules.toSheaf.{m} (SmallZariski.structureSheaf B S hS) ⋙\n      sheafCompose (SmallZariski.topology B S hS)\n        (forget AddCommGrpCat.{m}) ⋙\n      (smallZariskiSheafEquiv B S hS).functor) ≅\n    ((smallZariskiModuleEquiv.{u, m} B S hS).functor ⋙\n      SheafOfModules.toSheaf.{m} S.ringCatSheaf ⋙\n      sheafCompose (Opens.grothendieckTopology S.carrier)\n        (forget AddCommGrpCat.{m}))",
@@ -19775,7 +19776,7 @@
     {
      "name": "AlgebraicGeometry.smallZariskiModuleEquiv_comparison",
      "kind": "def",
-     "line": 252,
+     "line": 247,
      "private": false,
      "doc": "The equivalence is the usual open-subscheme comparison, including its\nsectionwise scalar action and both naturality properties.",
      "statement": "public noncomputable def smallZariskiModuleEquiv_comparison\n    (B : BigZariskiSite.{u}) (S : Scheme.{u}) (hS : B.Contains S) :\n    SmallZariskiModuleComparison B S hS\n      (smallZariskiModuleEquiv.{u, m} B S hS)",
@@ -19867,7 +19868,7 @@
      "kind": "def",
      "line": 280,
      "private": false,
-     "doc": "**Stacks 03FH, part (2), for the morphism of big fppf sites\n`f_big : ((Sch/X)_fppf, 𝒪_X) ⟶ ((Sch/Y)_fppf, 𝒪_Y)` of Stacks 070R.**  The associated module of\na pullback is the pullback of the associated module, `(f^*𝓕)^a ≅ f_{big}^*(𝓕^a)`.\n\nNo hypothesis: the morphism of ringed sites is\n`AlgebraicGeometry.BigFppfOver.baseChange` together with\n`AlgebraicGeometry.BigFppfOver.structureComparison`, both available, and the two provisos of\n`SheafOfModules.pullbackSquareIso` are\n`AlgebraicGeometry.BigFppfOver.opensBaseChangeIso` and\n`AlgebraicGeometry.BigFppfOver.comparisonComp_opensBaseChangeIso`.\n\nOnly the fppf `f_big` is claimed here.  Stacks 03FH (2) ranges over every morphism of ringed\nsites `f_{sites}` of Remark 070R; the other morphisms that remark enumerates are claimed\nelsewhere — `f_big` at the other four topologies by\n`AlgebraicGeometry.BigFppfOver.associatedModuleBasePullbackIso`\n(`StacksFrontier/AlgebraicGeometry/Descent/AssociatedModulePullbackBigSites.lean`, which is this\nconstruction read at a variable topology), the small étale `f_small` by\n`AlgebraicGeometry.SmallEtale.associatedModuleBaseChangeIso` and the small Zariski `f_small` by\n`AlgebraicGeometry.SmallZariski.lcAssociatedModulePullbackIso` (\n`StacksFrontier/AlgebraicGeometry/Descent/AssociatedModule/SmallZariskiPushforwardSquare.lean:458`).\n(The last was formerly cited as\n`AlgebraicGeometry.SmallZariski.associatedModulePullbackIso`, which states the commutation over\nthe *identity reading* of `𝓕 ↦ 𝓕^a` and is a tautology about `𝟭`; it is untagged, and naming it\nhere made this enumeration a false completeness claim.)",
+     "doc": "**Stacks 03FH, part (2), for the morphism of big fppf sites\n`f_big : ((Sch/X)_fppf, 𝒪_X) ⟶ ((Sch/Y)_fppf, 𝒪_Y)` of Stacks 070R.**  The associated module of\na pullback is the pullback of the associated module, `(f^*𝓕)^a ≅ f_{big}^*(𝓕^a)`.\n\nNo hypothesis: the morphism of ringed sites is\n`AlgebraicGeometry.BigFppfOver.baseChange` together with\n`AlgebraicGeometry.BigFppfOver.structureComparison`, both available, and the two provisos of\n`SheafOfModules.pullbackSquareIso` are\n`AlgebraicGeometry.BigFppfOver.opensBaseChangeIso` and\n`AlgebraicGeometry.BigFppfOver.pushforwardCompHom_opensBaseChangeIso`.\n\nOnly the fppf `f_big` is claimed here.  Stacks 03FH (2) ranges over every morphism of ringed\nsites `f_{sites}` of Remark 070R; the other morphisms that remark enumerates are claimed\nelsewhere — `f_big` at the other four topologies by\n`AlgebraicGeometry.BigFppfOver.associatedModuleBasePullbackIso`\n(`StacksFrontier/AlgebraicGeometry/Descent/AssociatedModulePullbackBigSites.lean`, which is this\nconstruction read at a variable topology), the small étale `f_small` by\n`AlgebraicGeometry.SmallEtale.associatedModuleBaseChangeIso` and the small Zariski `f_small` by\n`AlgebraicGeometry.SmallZariski.lcAssociatedModulePullbackIso` (\n`StacksFrontier/AlgebraicGeometry/Descent/AssociatedModule/SmallZariskiPushforwardSquare.lean:458`).\n(The last was formerly cited as\n`AlgebraicGeometry.SmallZariski.associatedModulePullbackIso`, which states the commutation over\nthe *identity reading* of `𝓕 ↦ 𝓕^a` and is a tautology about `𝟭`; it is untagged, and naming it\nhere made this enumeration a false completeness claim.)",
      "statement": "public noncomputable def associatedModuleBigPullbackIso :\n    Scheme.Modules.pullback f ⋙ associatedModule B X hX ≅\n      associatedModule B Y hY ⋙\n        SheafOfModules.pullback.{u} (structureComparison B hX hY f)",
      "sorry": false,
      "ega": [],
@@ -19895,7 +19896,7 @@
      "kind": "def",
      "line": 220,
      "private": false,
-     "doc": "**Stacks 03FH, part (2), for the morphism of big sites\n`f_big : ((Sch/X)_τ, 𝒪_X) ⟶ ((Sch/Y)_τ, 𝒪_Y)` of Stacks 070R (1), at each of the five\ntopologies `τ ∈ {Zariski, étale, smooth, syntomic, fppf}`.**  The associated module of a\npullback is the pullback of the associated module, `(f^*𝓕)^a ≅ f_big^*(𝓕^a)`, naturally in the\n`𝒪_Y`-module `𝓕`.\n\nNo hypothesis: the morphism of ringed sites is `AlgebraicGeometry.BigFppfOver.baseChange`\ntogether with `AlgebraicGeometry.BigFppfOver.baseStructureComparison`, and the two provisos of\n`SheafOfModules.pullbackSquareIso` are\n`AlgebraicGeometry.BigFppfOver.opensBaseChangeIso`, which is topology-free, and\n`AlgebraicGeometry.BigFppfOver.comparisonComp_baseOpensBaseChangeIso`.\n\nTogether with\n`AlgebraicGeometry.SmallEtale.associatedModuleBaseChangeIso` (the small étale `f_small`) and\n`AlgebraicGeometry.SmallZariski.lcAssociatedModulePullbackIso` (the small Zariski `f_small`,\n`StacksFrontier/AlgebraicGeometry/Descent/AssociatedModule/SmallZariskiPushforwardSquare.lean:458`)\nthis is every `f_sites` the enumeration of Remark 070R lists: clause (1) of that remark gives\nthe big site at each of these five topologies, and clause (2) the small site at the two\ntopologies that have one.  (The small Zariski entry was formerly cited as\n`AlgebraicGeometry.SmallZariski.associatedModulePullbackIso`, which states the commutation over\nthe *identity reading* of `𝓕 ↦ 𝓕^a` and is a tautology about `𝟭`; it is untagged, and naming it\nhere made this enumeration a false completeness claim.)",
+     "doc": "**Stacks 03FH, part (2), for the morphism of big sites\n`f_big : ((Sch/X)_τ, 𝒪_X) ⟶ ((Sch/Y)_τ, 𝒪_Y)` of Stacks 070R (1), at each of the five\ntopologies `τ ∈ {Zariski, étale, smooth, syntomic, fppf}`.**  The associated module of a\npullback is the pullback of the associated module, `(f^*𝓕)^a ≅ f_big^*(𝓕^a)`, naturally in the\n`𝒪_Y`-module `𝓕`.\n\nNo hypothesis: the morphism of ringed sites is `AlgebraicGeometry.BigFppfOver.baseChange`\ntogether with `AlgebraicGeometry.BigFppfOver.baseStructureComparison`, and the two provisos of\n`SheafOfModules.pullbackSquareIso` are\n`AlgebraicGeometry.BigFppfOver.opensBaseChangeIso`, which is topology-free, and\n`AlgebraicGeometry.BigFppfOver.pushforwardCompHom_baseOpensBaseChangeIso`.\n\nTogether with\n`AlgebraicGeometry.SmallEtale.associatedModuleBaseChangeIso` (the small étale `f_small`) and\n`AlgebraicGeometry.SmallZariski.lcAssociatedModulePullbackIso` (the small Zariski `f_small`,\n`StacksFrontier/AlgebraicGeometry/Descent/AssociatedModule/SmallZariskiPushforwardSquare.lean:458`)\nthis is every `f_sites` the enumeration of Remark 070R lists: clause (1) of that remark gives\nthe big site at each of these five topologies, and clause (2) the small site at the two\ntopologies that have one.  (The small Zariski entry was formerly cited as\n`AlgebraicGeometry.SmallZariski.associatedModulePullbackIso`, which states the commutation over\nthe *identity reading* of `𝓕 ↦ 𝓕^a` and is a tautology about `𝟭`; it is untagged, and naming it\nhere made this enumeration a false completeness claim.)",
      "statement": "public noncomputable def associatedModuleBasePullbackIso :\n    Scheme.Modules.pullback f ⋙ baseAssociatedModule B X hX τ ≅\n      baseAssociatedModule B Y hY τ ⋙\n        SheafOfModules.pullback.{u} (baseStructureComparison B hX hY f τ)",
      "sorry": false,
      "ega": [],
@@ -19921,7 +19922,7 @@
     {
      "name": "AlgebraicGeometry.BigFppfSite.associatedModuleBigBaseChangeRingedSiteHomPullbackIso",
      "kind": "def",
-     "line": 324,
+     "line": 325,
      "private": false,
      "doc": "**Stacks 03FH, part (2), for the morphism of ringed sites\n`f_big : ((Sch/T)_τ, 𝒪_T) ⟶ ((Sch/S)_τ, 𝒪_S)` of Remark 070R** — entries (1), (6), (10), (13),\n(15) of the Topologies, Section 03FE list — at its registered form\n`AlgebraicGeometry.BigFppfSite.bigBaseChangeRingedSiteHom`, for each of the five topologies:\n\n`(f^*𝓕)^a ≅ f_big^*(𝓕^a)`,\n\nnaturally in the `𝒪_S`-module `𝓕`, where `f_big^*` is the pullback along that single morphism\nand `(-)^a` is the pullback along `id_{τ, Zar}`\n(`AlgebraicGeometry.BigFppfSite.carriedOverToZariskiRingedSiteHom`), as in clause (1).  Nothing\nis assumed of `𝓕`.\n\nThe proof is the source's: by Lemma 03D8 both sides are pullbacks along a composite morphism\n`(Sch/T)_τ ⟶ S_Zar`, namely `f_small ∘ id_{τ, Zar}` and `id_{τ, Zar} ∘ f_big`, and these have\nisomorphic functors, `V ↦ f⁻¹(V)` and `V ↦ T ×_S V`, compatibly with the structure maps.",
      "statement": "public def associatedModuleBigBaseChangeRingedSiteHomPullbackIso (τ : CoveringTopology)\n    (f : B.obj hT ⟶ B.obj hS) :\n    Scheme.Modules.pullback f.hom ⋙\n        (B.carriedOverToZariskiRingedSiteHom T hT τ).pullbackModulesGeneral ≅\n      (B.carriedOverToZariskiRingedSiteHom S hS τ).pullbackModulesGeneral ⋙\n        (B.bigBaseChangeRingedSiteHom τ f).pullbackModulesGeneral",
@@ -19935,7 +19936,7 @@
     {
      "name": "AlgebraicGeometry.BigFppfSite.associatedModuleBigRingedSiteHomPullbackIso",
      "kind": "def",
-     "line": 403,
+     "line": 404,
      "private": false,
      "doc": "**Stacks 03FH, part (2), for the morphisms of ringed sites\n`f_sites : ((Sch/T)_τ, 𝒪_T) ⟶ ((Sch/S)_{τ'}, 𝒪_S)` of Remark 070R** — entries (1)–(15) of the\nTopologies, Section 03FE list, one for each pair with `τ` finer than `τ'` — at their registered\nform `AlgebraicGeometry.BigFppfSite.bigRingedSiteHom`:\n\n`(f^*𝓕)^a ≅ f_sites^*(𝓕^a)`,\n\nnaturally in the `𝒪_S`-module `𝓕`, where `f_sites^*` is the pullback along that single morphism\nand `(-)^a` is the pullback along `id_{τ, Zar}`, as in clause (1).  The hypothesis is Section\n03FE's own condition for the entry to be on its list; nothing is assumed of `𝓕`.\n\nThe registered morphism is `id_{τ, τ'} ∘ f_big`, so by Lemma 03D8 its pullback is\n`id_{τ, τ'}^*` followed by `f_big^*`, and\n`AlgebraicGeometry.BigFppfSite.associatedModuleBigBaseChangeRingedSiteHomPullbackIso` together\nwith `AlgebraicGeometry.BigFppfSite.idRingedSiteHomPullbackIso` finishes.",
      "statement": "public def associatedModuleBigRingedSiteHomPullbackIso {τ τ' : CoveringTopology} (h : τ.IsFiner τ')\n    (f : B.obj hT ⟶ B.obj hS) :\n    Scheme.Modules.pullback f.hom ⋙\n        (B.carriedOverToZariskiRingedSiteHom T hT τ).pullbackModulesGeneral ≅\n      (B.carriedOverToZariskiRingedSiteHom S hS τ').pullbackModulesGeneral ⋙\n        (B.bigRingedSiteHom h f).pullbackModulesGeneral",
@@ -19949,7 +19950,7 @@
     {
      "name": "AlgebraicGeometry.BigFppfSite.associatedModuleBigToSmallEtaleRingedSiteHomPullbackIso",
      "kind": "def",
-     "line": 434,
+     "line": 435,
      "private": false,
      "doc": "**Stacks 03FH, part (2), for the morphisms of ringed sites\n`f_sites : ((Sch/T)_τ, 𝒪_T) ⟶ (S_étale, 𝒪_S)` of Remark 070R** — entries (16)–(19) of the\nTopologies, Section 03FE list, `τ ∈ {étale, smooth, syntomic, fppf}` — at their registered form\n`AlgebraicGeometry.BigFppfSite.bigToSmallEtaleRingedSiteHom`:\n\n`(f^*𝓕)^a ≅ f_sites^*(𝓕^a)`,\n\nnaturally in the `𝒪_S`-module `𝓕`, with `𝓕^a` the associated module of the small étale site of\n`S` and `(f^*𝓕)^a` that of the big `τ`-site of `T`.  The hypothesis, `τ` finer than the étale\ntopology, is Section 03FE's condition for the entry to be on its list.\n\nThe registered morphism is `π_S ∘ f_sites` with `f_sites : (Sch/T)_τ ⟶ (Sch/S)_étale`; Lemma 03D8\nreduces the clause to that for `f_sites`,\n`AlgebraicGeometry.BigFppfSite.associatedModuleBigRingedSiteHomPullbackIso`, and to\n`AlgebraicGeometry.BigFppfSite.smallEtalePiRingedSiteHomPullbackIso`.",
      "statement": "public def associatedModuleBigToSmallEtaleRingedSiteHomPullbackIso {τ : CoveringTopology}\n    (h : τ.IsFiner .etale) (f : B.obj hT ⟶ B.obj hS) :\n    Scheme.Modules.pullback f.hom ⋙\n        (B.carriedOverToZariskiRingedSiteHom T hT τ).pullbackModulesGeneral ≅\n      SmallEtale.associatedModule B.toBigEtaleSite S hS ⋙\n        (B.bigToSmallEtaleRingedSiteHom h f).pullbackModulesGeneral",
@@ -19963,7 +19964,7 @@
     {
      "name": "AlgebraicGeometry.BigFppfSite.associatedModuleBigToSmallZariskiRingedSiteHomPullbackIso",
      "kind": "def",
-     "line": 465,
+     "line": 466,
      "private": false,
      "doc": "**Stacks 03FH, part (2), for the morphisms of ringed sites\n`f_sites : ((Sch/T)_τ, 𝒪_T) ⟶ (S_Zar, 𝒪_S)` of Remark 070R** — entries (20)–(24) of the\nTopologies, Section 03FE list, one for each of the five topologies — at their registered form\n`AlgebraicGeometry.BigFppfSite.bigToSmallZariskiRingedSiteHom`:\n\n`(f^*𝓕)^a ≅ f_sites^*(𝓕^a)`,\n\nnaturally in the `𝒪_S`-module `𝓕`, with `𝓕^a` the associated module of the small Zariski site\nof `S` and `(f^*𝓕)^a` that of the big `τ`-site of `T`.  The hypothesis holds at every `τ`\n(`AlgebraicGeometry.BigFppfSite.isFiner_zariski`).\n\nThe registered morphism is `π_S ∘ f_sites` with `f_sites : (Sch/T)_τ ⟶ (Sch/S)_Zar`; Lemma 03D8\nreduces the clause to that for `f_sites`,\n`AlgebraicGeometry.BigFppfSite.associatedModuleBigRingedSiteHomPullbackIso`, and to\n`AlgebraicGeometry.BigFppfSite.smallZariskiPiRingedSiteHomPullbackIso`.",
      "statement": "public def associatedModuleBigToSmallZariskiRingedSiteHomPullbackIso {τ : CoveringTopology}\n    (h : τ.IsFiner .zariski) (f : B.obj hT ⟶ B.obj hS) :\n    Scheme.Modules.pullback f.hom ⋙\n        (B.carriedOverToZariskiRingedSiteHom T hT τ).pullbackModulesGeneral ≅\n      SmallZariski.associatedModule B.toBigZariskiSite S hS ⋙\n        (B.bigToSmallZariskiRingedSiteHom h f).pullbackModulesGeneral",
@@ -22489,51 +22490,9 @@
    "tag": "03GY",
    "declarations": [
     {
-     "name": "Stacks.SteinFactorization.quasiCompact_toNormalization",
-     "kind": "theorem",
-     "line": 63,
-     "private": false,
-     "doc": "**Stacks Project, Tag 03GY.**  The first map of the factorization is quasi-compact.",
-     "statement": "public theorem quasiCompact_toNormalization : QuasiCompact f.toNormalization",
-     "sorry": false,
-     "ega": [],
-     "sga": [],
-     "file": "StacksFrontier/AlgebraicGeometry/MoreMorphisms/SteinFactorization/Basic.lean",
-     "tier": "StacksFrontier",
-     "comment": "first_quasi_compact"
-    },
-    {
-     "name": "Stacks.SteinFactorization.quasiSeparated_toNormalization",
-     "kind": "theorem",
-     "line": 68,
-     "private": false,
-     "doc": "**Stacks Project, Tag 03GY.**  The first map of the factorization is quasi-separated.",
-     "statement": "public theorem quasiSeparated_toNormalization : QuasiSeparated f.toNormalization",
-     "sorry": false,
-     "ega": [],
-     "sga": [],
-     "file": "StacksFrontier/AlgebraicGeometry/MoreMorphisms/SteinFactorization/Basic.lean",
-     "tier": "StacksFrontier",
-     "comment": "first_quasi_separated"
-    },
-    {
-     "name": "Stacks.SteinFactorization.isIntegralHom_fromNormalization",
-     "kind": "theorem",
-     "line": 77,
-     "private": false,
-     "doc": "**Stacks Project, Tag 03GY.**  The second map of the factorization, the structure morphism\nof the normalization of `S` in `X`, is integral.\n\nA proper morphism is quasi-compact and quasi-separated, so this also supplies the integrality of\nthe second factor in [Stacks Project, Tag 03H2].",
-     "statement": "public theorem isIntegralHom_fromNormalization : IsIntegralHom f.fromNormalization",
-     "sorry": false,
-     "ega": [],
-     "sga": [],
-     "file": "StacksFrontier/AlgebraicGeometry/MoreMorphisms/SteinFactorization/Basic.lean",
-     "tier": "StacksFrontier",
-     "comment": "integral_second_map"
-    },
-    {
      "name": "Stacks.SteinFactorization.universallyClosed_toNormalization",
      "kind": "theorem",
-     "line": 89,
+     "line": 80,
      "private": false,
      "doc": "**Stacks Project, Tag 03GY.**  The first map of the factorization of a universally closed,\nquasi-separated morphism is universally closed.",
      "statement": "public theorem universallyClosed_toNormalization : UniversallyClosed f.toNormalization",
@@ -22547,7 +22506,7 @@
     {
      "name": "Stacks.SteinFactorization.surjective_toNormalization",
      "kind": "theorem",
-     "line": 95,
+     "line": 86,
      "private": false,
      "doc": "**Stacks Project, Tag 03GY.**  The first map of the factorization of a universally closed,\nquasi-separated morphism is surjective: it is universally closed and dominant.",
      "statement": "public theorem surjective_toNormalization : Surjective f.toNormalization",
@@ -22685,9 +22644,36 @@
     {
      "name": "AlgebraicGeometry.Scheme.Hom.toNormalization_fromNormalization",
      "file": "StacksFrontier/AlgebraicGeometry/MoreMorphisms/SteinFactorization/Basic.lean",
-     "line": 57,
+     "line": 54,
      "tier": "StacksFrontier",
      "comment": "relative_normalization",
+     "ega": [],
+     "sga": []
+    },
+    {
+     "name": "AlgebraicGeometry.Scheme.Hom.instQuasiCompactToNormalization",
+     "file": "StacksFrontier/AlgebraicGeometry/MoreMorphisms/SteinFactorization/Basic.lean",
+     "line": 64,
+     "tier": "StacksFrontier",
+     "comment": "first_quasi_compact",
+     "ega": [],
+     "sga": []
+    },
+    {
+     "name": "AlgebraicGeometry.Scheme.Hom.instQuasiSeparatedToNormalization",
+     "file": "StacksFrontier/AlgebraicGeometry/MoreMorphisms/SteinFactorization/Basic.lean",
+     "line": 66,
+     "tier": "StacksFrontier",
+     "comment": "first_quasi_separated",
+     "ega": [],
+     "sga": []
+    },
+    {
+     "name": "AlgebraicGeometry.Scheme.Hom.instIsIntegralHomFromNormalization",
+     "file": "StacksFrontier/AlgebraicGeometry/MoreMorphisms/SteinFactorization/Basic.lean",
+     "line": 68,
+     "tier": "StacksFrontier",
+     "comment": "integral_second_map",
      "ega": [],
      "sga": []
     }
@@ -22891,20 +22877,6 @@
    "tag": "03H2",
    "declarations": [
     {
-     "name": "Stacks.SteinFactorization.isIntegralHom_fromNormalization",
-     "kind": "theorem",
-     "line": 77,
-     "private": false,
-     "doc": "**Stacks Project, Tag 03GY.**  The second map of the factorization, the structure morphism\nof the normalization of `S` in `X`, is integral.\n\nA proper morphism is quasi-compact and quasi-separated, so this also supplies the integrality of\nthe second factor in [Stacks Project, Tag 03H2].",
-     "statement": "public theorem isIntegralHom_fromNormalization : IsIntegralHom f.fromNormalization",
-     "sorry": false,
-     "ega": [],
-     "sga": [],
-     "file": "StacksFrontier/AlgebraicGeometry/MoreMorphisms/SteinFactorization/Basic.lean",
-     "tier": "StacksFrontier",
-     "comment": "integral_second_map"
-    },
-    {
      "name": "Stacks.SteinFactorization.geometricallyConnected_toNormalization_of_isProper",
      "kind": "theorem",
      "line": 474,
@@ -23012,9 +22984,18 @@
     {
      "name": "AlgebraicGeometry.Scheme.Hom.toNormalization_fromNormalization",
      "file": "StacksFrontier/AlgebraicGeometry/MoreMorphisms/SteinFactorization/Basic.lean",
-     "line": 59,
+     "line": 56,
      "tier": "StacksFrontier",
      "comment": "normalization",
+     "ega": [],
+     "sga": []
+    },
+    {
+     "name": "AlgebraicGeometry.Scheme.Hom.instIsIntegralHomFromNormalization",
+     "file": "StacksFrontier/AlgebraicGeometry/MoreMorphisms/SteinFactorization/Basic.lean",
+     "line": 70,
+     "tier": "StacksFrontier",
+     "comment": "integral_second_map",
      "ega": [],
      "sga": []
     }
@@ -27394,7 +27375,7 @@
     {
      "name": "AlgebraicGeometry.Space.isQuasiSeparated_tfae",
      "kind": "theorem",
-     "line": 528,
+     "line": 521,
      "private": false,
      "doc": "For a morphism `f : X ⟶ Y` of algebraic spaces over a\nscheme `S` the following six conditions are equivalent: `f` is quasi-separated; the base change of\n`f` along every morphism from a representable presheaf is quasi-separated; the same for the test\nobjects with affine underlying scheme; for every affine test object the fibre product is a\nquasi-separated algebraic space, that is quasi-separated over the terminal scheme; there is a\nsurjective étale scheme chart of the target along which the base change of `f` is quasi-separated;\nand there is a Zariski covering of the target over whose members the base changes of `f` are\nquasi-separated.",
      "statement": "theorem isQuasiSeparated_tfae (hX : IsAlgebraicSpace B S hS X) (hY : IsAlgebraicSpace B S hS Y)\n    (f : X ⟶ Y) :\n    List.TFAE [\n      IsQuasiSeparated B S hS f,\n      (∀ (T : BigFppfOver B S hS) (g : yoneda.obj T ⟶ Y),\n        IsQuasiSeparated B S hS (pullback.snd f g)),\n      (∀ (T : BigFppfOver B S hS) (g : yoneda.obj T ⟶ Y),\n        IsAffine ((BigFppfOver.toScheme B S hS).obj T) →\n          IsQuasiSeparated B S hS (pullback.snd f g)),\n      (∀ (T : BigFppfOver B S hS) (g : yoneda.obj T ⟶ Y),\n        IsAffine ((BigFppfOver.toScheme B S hS).obj T) →\n          IsAbsolutelyQuasiSeparated B S hS hZ (pullback f g)),\n      (∃ (V : BigFppfOver B S hS) (g : yoneda.obj V ⟶ Y),\n        (MorphismProperty.presheaf (MorphismProperty.inverseImage\n          (@Surjective.{u} : MorphismProperty Scheme.{u})\n          (BigFppfOver.toScheme B S hS))) g ∧\n        (MorphismProperty.presheaf (MorphismProperty.inverseImage\n          (@Etale.{u} : MorphismProperty Scheme.{u})\n          (BigFppfOver.toScheme B S hS))) g ∧\n        IsQuasiSeparated B S hS (pullback.snd f g)),\n      (∃ (I : Type u) (U : I → Subfunctor Y),\n        IsZariskiCover B S hS I U ∧\n        ∀ i, IsQuasiSeparated B S hS (pullback.snd f (U i).ι))\n    ]",
@@ -28741,7 +28722,7 @@
      "kind": "def",
      "line": 220,
      "private": false,
-     "doc": "**Stacks 03FH, part (2), for the morphism of big sites\n`f_big : ((Sch/X)_τ, 𝒪_X) ⟶ ((Sch/Y)_τ, 𝒪_Y)` of Stacks 070R (1), at each of the five\ntopologies `τ ∈ {Zariski, étale, smooth, syntomic, fppf}`.**  The associated module of a\npullback is the pullback of the associated module, `(f^*𝓕)^a ≅ f_big^*(𝓕^a)`, naturally in the\n`𝒪_Y`-module `𝓕`.\n\nNo hypothesis: the morphism of ringed sites is `AlgebraicGeometry.BigFppfOver.baseChange`\ntogether with `AlgebraicGeometry.BigFppfOver.baseStructureComparison`, and the two provisos of\n`SheafOfModules.pullbackSquareIso` are\n`AlgebraicGeometry.BigFppfOver.opensBaseChangeIso`, which is topology-free, and\n`AlgebraicGeometry.BigFppfOver.comparisonComp_baseOpensBaseChangeIso`.\n\nTogether with\n`AlgebraicGeometry.SmallEtale.associatedModuleBaseChangeIso` (the small étale `f_small`) and\n`AlgebraicGeometry.SmallZariski.lcAssociatedModulePullbackIso` (the small Zariski `f_small`,\n`StacksFrontier/AlgebraicGeometry/Descent/AssociatedModule/SmallZariskiPushforwardSquare.lean:458`)\nthis is every `f_sites` the enumeration of Remark 070R lists: clause (1) of that remark gives\nthe big site at each of these five topologies, and clause (2) the small site at the two\ntopologies that have one.  (The small Zariski entry was formerly cited as\n`AlgebraicGeometry.SmallZariski.associatedModulePullbackIso`, which states the commutation over\nthe *identity reading* of `𝓕 ↦ 𝓕^a` and is a tautology about `𝟭`; it is untagged, and naming it\nhere made this enumeration a false completeness claim.)",
+     "doc": "**Stacks 03FH, part (2), for the morphism of big sites\n`f_big : ((Sch/X)_τ, 𝒪_X) ⟶ ((Sch/Y)_τ, 𝒪_Y)` of Stacks 070R (1), at each of the five\ntopologies `τ ∈ {Zariski, étale, smooth, syntomic, fppf}`.**  The associated module of a\npullback is the pullback of the associated module, `(f^*𝓕)^a ≅ f_big^*(𝓕^a)`, naturally in the\n`𝒪_Y`-module `𝓕`.\n\nNo hypothesis: the morphism of ringed sites is `AlgebraicGeometry.BigFppfOver.baseChange`\ntogether with `AlgebraicGeometry.BigFppfOver.baseStructureComparison`, and the two provisos of\n`SheafOfModules.pullbackSquareIso` are\n`AlgebraicGeometry.BigFppfOver.opensBaseChangeIso`, which is topology-free, and\n`AlgebraicGeometry.BigFppfOver.pushforwardCompHom_baseOpensBaseChangeIso`.\n\nTogether with\n`AlgebraicGeometry.SmallEtale.associatedModuleBaseChangeIso` (the small étale `f_small`) and\n`AlgebraicGeometry.SmallZariski.lcAssociatedModulePullbackIso` (the small Zariski `f_small`,\n`StacksFrontier/AlgebraicGeometry/Descent/AssociatedModule/SmallZariskiPushforwardSquare.lean:458`)\nthis is every `f_sites` the enumeration of Remark 070R lists: clause (1) of that remark gives\nthe big site at each of these five topologies, and clause (2) the small site at the two\ntopologies that have one.  (The small Zariski entry was formerly cited as\n`AlgebraicGeometry.SmallZariski.associatedModulePullbackIso`, which states the commutation over\nthe *identity reading* of `𝓕 ↦ 𝓕^a` and is a tautology about `𝟭`; it is untagged, and naming it\nhere made this enumeration a false completeness claim.)",
      "statement": "public noncomputable def associatedModuleBasePullbackIso :\n    Scheme.Modules.pullback f ⋙ baseAssociatedModule B X hX τ ≅\n      baseAssociatedModule B Y hY τ ⋙\n        SheafOfModules.pullback.{u} (baseStructureComparison B hX hY f τ)",
      "sorry": false,
      "ega": [],
@@ -30177,7 +30158,7 @@
     {
      "name": "AlgebraicGeometry.Space.isQuasicoherentOnSite_etaleModulePullback_iff",
      "kind": "theorem",
-     "line": 260,
+     "line": 251,
      "private": false,
      "doc": "**Stacks 03M0, conditions (1) and (2).** A sheaf of `𝒪_X`-modules on the small étale site\nof an algebraic space `X` is quasi-coherent if and only if its pullback along an étale\nmorphism `f : Y ⟶ X` of algebraic spaces which is surjective on points is quasi-coherent.\n\nThe forward implication needs no surjectivity: quasi-coherence of a module is inherited by\nevery étale pullback, because a covering of the composite chart of `X` lifts to a covering of\nthe chart of `Y` (`AlgebraicGeometry.Space.SmallEtale.smallEtalePostcomp_cover_lift`) and\nglobal presentations transfer by\n`AlgebraicGeometry.Space.hasGlobalPresentation_over_postcomp_iff`.  The converse is where\nsurjectivity enters: an étale chart of `Y` surjective on points composes with `f` to an étale\nchart of `X` surjective on points, which covers the final object of the small étale site of\n`X` by `AlgebraicGeometry.Space.SmallEtale.coversTop_of_isSurjective`, so every chart of `X`\nis covered by charts that map to it; those are, up to isomorphism, the composites\nof the charts of `Y`, which carry global presentations by hypothesis.",
      "statement": "theorem isQuasicoherentOnSite_etaleModulePullback_iff (f : Y ⟶ X) (hf : IsEtale B S hS f.hom)\n    (hsurj : IsSurjective B S hS f.hom) (M : Modules.{u, u} B S hS X.obj X.property) :\n    M.IsQuasicoherentOnSite ↔\n      ((etaleModulePullback B S hS f hf).obj M).IsQuasicoherentOnSite",
@@ -30191,7 +30172,7 @@
     {
      "name": "AlgebraicGeometry.Space.isQuasicoherentOnSite_iff_exists_etale_surjective",
      "kind": "theorem",
-     "line": 299,
+     "line": 290,
      "private": false,
      "doc": "**Stacks 03M0, conditions (1) and (2), in the existential form of the source.** A sheaf of\n`𝒪_X`-modules on the small étale site of an algebraic space `X` is quasi-coherent if and only\nif there is an étale morphism `f : Z ⟶ X` of algebraic spaces, surjective on points, whose\npullback of the module is quasi-coherent.\n\nThe witness for the forward implication is the identity of `X`, which is étale because\nprecomposing an étale chart with it returns the chart, and surjective on points because\n`AlgebraicGeometry.Space.pointsMap_id` is the identity.  No comparison of\n`AlgebraicGeometry.Space.smallEtalePostcomp` with the identity functor is needed: the pullback\nalong the identity is quasi-coherent because\n`AlgebraicGeometry.Space.isQuasicoherentOnSite_etaleModulePullback_iff` applies to every étale\nmorphism, the identity included.",
      "statement": "theorem isQuasicoherentOnSite_iff_exists_etale_surjective\n    (M : Modules.{u, u} B S hS X.obj X.property) :\n    M.IsQuasicoherentOnSite ↔\n      ∃ (Z : AlgebraicSpaces B S hS) (f : Z ⟶ X) (hf : IsEtale B S hS f.hom),\n        IsSurjective B S hS f.hom ∧\n          ((etaleModulePullback B S hS f hf).obj M).IsQuasicoherentOnSite",
@@ -30381,7 +30362,7 @@
     {
      "name": "Stacks.Groupoids.GroupoidScheme.quasicoherentModuleOfBase",
      "kind": "def",
-     "line": 279,
+     "line": 283,
      "private": false,
      "doc": "**Stacks 03M3**, the descent datum.  For a quasi-coherent module `ℱ` on a scheme `X` and a\nmorphism `φ : U ⟶ X` from the object scheme of a groupoid with `t ≫ φ = s ≫ φ`, the pullback\n`φ^*ℱ` together with its canonical descent morphism is a quasi-coherent module on the\ngroupoid.",
      "statement": "def quasicoherentModuleOfBase (F : X.Modules) (hF : F.IsQuasicoherent) :\n    QuasicoherentModule G",
@@ -30395,7 +30376,7 @@
     {
      "name": "Stacks.Groupoids.GroupoidScheme.quasicoherentModuleOfBaseFunctor",
      "kind": "def",
-     "line": 292,
+     "line": 296,
      "private": false,
      "doc": "**Stacks 03M3**, the functor.  Pullback along `φ` together with the canonical descent\nmorphism is functorial in the quasi-coherent module on the base.",
      "statement": "def quasicoherentModuleOfBaseFunctor :\n    ObjectProperty.FullSubcategory (fun F : X.Modules => F.IsQuasicoherent) ⥤\n      QuasicoherentModule G",
@@ -30625,7 +30606,7 @@
     {
      "name": "AlgebraicGeometry.Space.exact_moduleChartDirectImage",
      "kind": "theorem",
-     "line": 464,
+     "line": 458,
      "private": false,
      "doc": "**Stacks 03M8.**  Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S`, let `U` be a\nsurjective étale scheme chart of `X` with structure morphism `τ`, let `R = U ×_X U` (the\ncartesian square `hR` in the spaces-étale site of `X`) with its two projections `t, s : R ⟶ U`\nand structure morphism `ρ`, and put `a = τ ≫ f`, `b = ρ ≫ f`.  For every `𝒪_X`-module `F` the\nsequence\n\n`0 → f_*F → a_*(F|_U) → b_*(F|_R)`\n\nof `𝒪_Y`-modules, whose first arrow is `AlgebraicGeometry.Space.moduleChartDirectImageUnitArrow`\nand whose second arrow is the difference `t^* - s^*` of the two arrows\n`AlgebraicGeometry.Space.moduleChartDirectImageParallelArrow`, is exact: the short complex is\nexact and its first arrow is a monomorphism.",
      "statement": "theorem exact_moduleChartDirectImage (hU : IsSurjective B S hS U.obj.hom) {t s : R ⟶ U}\n    (hR : IsPullback ((comparisonFunctor B S hS X).map t) ((comparisonFunctor B S hS X).map s)\n      ((SpacesEtale.isTerminal_idObj B S hS X).from ((comparisonFunctor B S hS X).obj U))\n      ((SpacesEtale.isTerminal_idObj B S hS X).from ((comparisonFunctor B S hS X).obj U)))\n    (F : Modules.{u, u} B S hS X.obj X.property) :\n    (ShortComplex.mk\n        (moduleChartDirectImageUnitArrow B S hS f ((comparisonFunctor B S hS X).obj U).property F)\n        (moduleChartDirectImageParallelArrow B S hS f ((comparisonFunctor B S hS X).obj U).property\n            (isEtale_chartMap B S hS X t) ((comparisonFunctor B S hS X).obj R).property\n            (Over.w ((comparisonFunctor B S hS X).map t).hom) F -\n          moduleChartDirectImageParallelArrow B S hS f ((comparisonFunctor B S hS X).obj U).property\n            (isEtale_chartMap B S hS X s) ((comparisonFunctor B S hS X).obj R).property\n            (Over.w ((comparisonFunctor B S hS X).map s).hom) F)\n        (moduleChartDirectImage_comp_sub_eq_zero B S hS f t s F)).Exact ∧\n      Mono (moduleChartDirectImageUnitArrow B S hS f\n          ((comparisonFunctor B S hS X).obj U).property F)",
@@ -33261,7 +33242,7 @@
     {
      "name": "AlgebraicTopology.amitsurExtendedCochainComplex_acyclic_of_faithfullyFlat",
      "kind": "theorem",
-     "line": 1252,
+     "line": 1265,
      "private": false,
      "doc": "**Stacks Lemma 023M**, and **Stacks Lemma 03OA**.  The extended Amitsur cochain complex of a\nfaithfully flat algebra is exact for every module of coefficients.  Exactness of the extended\ncomplex `M → A ⊗[R] M → A ⊗[R] A ⊗[R] M → ⋯` says both that the unaugmented complex is exact in\npositive degrees and that its degree-zero cohomology is `M`, which is the form 03OA states.",
      "statement": "theorem amitsurExtendedCochainComplex_acyclic_of_faithfullyFlat\n    (R : Type u) (A : Type v) (M : Type w) [CommRing R] [CommRing A] [Algebra R A]\n    [AddCommGroup M] [Module R M] [Module.FaithfullyFlat R A] :\n    (amitsurExtendedCochainComplex R A M).Acyclic",
@@ -38977,7 +38958,7 @@
     {
      "name": "AlgebraicGeometry.isCField_functionField",
      "kind": "theorem",
-     "line": 86,
+     "line": 90,
      "private": false,
      "doc": "**Stacks Project, Tag 03RD (Tsen's theorem).** The function field of a variety of dimension\n`r` over an algebraically closed field `k` is a \\(C_r\\) field.",
      "statement": "theorem isCField_functionField (k : Type u) [Field k] [IsAlgClosed k] {X : Scheme.{u}}\n    (f : X ⟶ Spec (.of k)) [IsVariety k f] {r : ℕ} (hr : topologicalKrullDim X = r) :\n    IsCField X.functionField r",
@@ -39016,10 +38997,10 @@
     {
      "name": "AlgebraicGeometry.IsVariety",
      "kind": "class",
-     "line": 50,
+     "line": 55,
      "private": false,
-     "doc": "A scheme over a field is a variety when it is integral and its structure morphism is\nseparated and of finite type.",
-     "statement": "class IsVariety (k : Type u) [Field k] {X : Scheme.{u}} (f : X ⟶ Spec (.of k)) : Prop\n    extends IsIntegral X, IsSeparated f, LocallyOfFiniteType f, QuasiCompact f",
+     "doc": "A scheme over a field is a variety when it is integral and its structure morphism is\nseparated and of finite type.\n\nIntegrality is a field, not a parent, as for Mathlib's `IsAlgClosure`. As a parent it would\nbe an instance `IsVariety k f → IsIntegral X` whose field `k` and morphism `f` the goal\n`IsIntegral X` does not determine, so a failing `IsIntegral X` search would try every field.\nProofs that need integrality take it from the hypothesis, `have := hX.toIsIntegral`.",
+     "statement": "class IsVariety (k : Type u) [Field k] {X : Scheme.{u}} (f : X ⟶ Spec (.of k)) : Prop\n    extends IsSeparated f, LocallyOfFiniteType f, QuasiCompact f",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -39036,7 +39017,7 @@
     {
      "name": "AlgebraicGeometry.brauerGroup_functionField_eq_one",
      "kind": "theorem",
-     "line": 84,
+     "line": 88,
      "private": false,
      "doc": "The Brauer group of the function field of a curve over an algebraically closed field is\ntrivial.",
      "statement": "theorem brauerGroup_functionField_eq_one (k : Type u) [Field k] [IsAlgClosed k]\n    {X : Scheme.{u}} (f : X ⟶ Spec (.of k)) [IsCurve k f]\n    (y : BrauerGroup X.functionField) : y = 1",
@@ -39088,7 +39069,7 @@
     {
      "name": "Stacks.EtaleCohomology.subsingleton_sheafH_multiplicativeSheaf_of_trdeg_eq_one",
      "kind": "alias",
-     "line": 110,
+     "line": 114,
      "private": false,
      "doc": "**Stacks Project, Tag 03RG**, under its earlier name: an alias of\n`Stacks.EtaleCohomology.subsingleton_sheafH_multiplicativeSheaf_spec_of_trdeg_eq_one`. Let `k`\nbe an algebraically closed field and `K/k` a field extension of transcendence degree one. Then\n`H^q_étale(Spec K, 𝐆_m) = 0` for every `q ≥ 1`.",
      "statement": "alias subsingleton_sheafH_multiplicativeSheaf_of_trdeg_eq_one",
@@ -39108,7 +39089,7 @@
     {
      "name": "Stacks.EtaleCohomology.epi_divisorSequenceSecondMapOfCurve",
      "kind": "theorem",
-     "line": 472,
+     "line": 476,
      "private": false,
      "doc": "**The second map of the fundamental exact sequence of Stacks 03RI is an epimorphism**, for a\nsmooth curve over a field:\n`j_* 𝐆_{m,η} ⟶ ⨁_{x ∈ X_0} (i_x)_* 𝐙 ⟶ 0`\nis exact. This is the right-hand exactness of the source, with the algebraically closed base\nfield of the source weakened to an arbitrary field.\n\nIt is\n`Stacks.EtaleCohomology.epi_divisorSequenceSecondMapOfCurve_of_forall_imageSieve_ι_mem` with its\nhypothesis discharged by `Stacks.EtaleCohomology.imageSieve_ι_mem_of_isCurve`.\n\nTogether with the left end,\n`Stacks.EtaleCohomology.mono_multiplicativeDirectImageComparison_genericPointInclusion`, and the\nvanishing of the composite,\n`Stacks.EtaleCohomology.multiplicativeDirectImageComparison_comp_divisorSequenceSecondMapOfCurve`,\nwhat remains of Stacks 03RI is the exactness in the middle,\n`Stacks.EtaleCohomology.exact_divisorSequenceOfCurve`; the four together are the short exactness\nof the sequence, `Stacks.EtaleCohomology.shortExact_divisorSequenceOfCurve`, which is what\ndischarges the short exactness hypothesis of\n`Stacks.EtaleCohomology.subsingleton_sheafH_multiplicativeSheaf_smoothCurve`.",
      "statement": "theorem epi_divisorSequenceSecondMapOfCurve {k : Type u} [Field k] {X : Scheme.{u}}\n    (g : X ⟶ Spec (.of k)) [IsCurve k g] [Smooth g] :\n    Epi (divisorSequenceSecondMapOfCurve.{u, v} g)",
@@ -39122,7 +39103,7 @@
     {
      "name": "Stacks.EtaleCohomology.exact_divisorSequenceOfCurve",
      "kind": "theorem",
-     "line": 280,
+     "line": 284,
      "private": false,
      "doc": "For a smooth curve `X` over a field, the fundamental exact sequence\n`0 → 𝐆_{m,X} → j_* 𝐆_{m,η} → ⨁_{x ∈ X_0} (i_x)_* 𝐙 → 0` is exact in the middle: the kernel of\nthe divisor map `j_* 𝐆_{m,η} ⟶ ⨁_{x ∈ X_0} (i_x)_* 𝐙` is the image of `𝐆_{m,X}`.",
      "statement": "theorem exact_divisorSequenceOfCurve {k : Type u} [Field k] {X : Scheme.{u}}\n    (g : X ⟶ Spec (.of k)) [IsCurve k g] [Smooth g] :\n    (ShortComplex.mk\n      (multiplicativeDirectImageComparison.{u, u + 1} (genericPointInclusion X))\n      (divisorSequenceSecondMapOfCurve.{u, u + 1} g)\n      (multiplicativeDirectImageComparison_comp_divisorSequenceSecondMapOfCurve.{u, u + 1}\n        g)).Exact",
@@ -39136,7 +39117,7 @@
     {
      "name": "Stacks.EtaleCohomology.shortExact_divisorSequenceOfCurve",
      "kind": "theorem",
-     "line": 299,
+     "line": 303,
      "private": false,
      "doc": "Let `X` be a smooth curve over a field `k`, let `η` be its generic point with inclusion\n`j : η ⟶ X`, and let `X_0` be its set of closed points with inclusions `i_x`. Then\n\n`0 → 𝐆_{m,X} → j_* 𝐆_{m,η} → ⨁_{x ∈ X_0} (i_x)_* 𝐙 → 0`\n\nis a short exact sequence of étale sheaves on `X`.",
      "statement": "theorem shortExact_divisorSequenceOfCurve {k : Type u} [Field k] {X : Scheme.{u}}\n    (g : X ⟶ Spec (.of k)) [IsCurve k g] [Smooth g] :\n    (ShortComplex.mk\n      (multiplicativeDirectImageComparison.{u, u + 1} (genericPointInclusion X))\n      (divisorSequenceSecondMapOfCurve.{u, u + 1} g)\n      (multiplicativeDirectImageComparison_comp_divisorSequenceSecondMapOfCurve.{u, u + 1}\n        g)).ShortExact",
@@ -39150,7 +39131,7 @@
     {
      "name": "Stacks.EtaleCohomology.closedPointDivisorSections",
      "kind": "def",
-     "line": 273,
+     "line": 270,
      "private": false,
      "doc": "**The second map of the fundamental exact sequence\n`0 → 𝐆_{m,X} → j_* 𝐆_{m,η} → ⨁_{x ∈ X_0} (i_x)_* 𝐙 → 0`, on sections over an arbitrary étale\n`X`-scheme `U`**: an invertible global function on the generic fibre `η ×_X U` is sent to the\nfinitely supported family of its orders of vanishing in `⨁_{x ∈ X_0} ((i_x)_* 𝐙)(U)`, the member\nat a closed point `x` being the locally constant `𝐙`-valued map on the fibre `x ×_X U` recording\nthe order of vanishing at each point of `U` over `x`.",
      "statement": "def closedPointDivisorSections :\n    Additive ((Γ(pullback U.hom (genericPointInclusion X), ⊤))ˣ) →+\n      DirectSum ↥(closedPoints X)\n        fun x : closedPoints X => (integerSkyscraper.{u, v} X x.val).obj.obj (op U)",
@@ -39164,7 +39145,7 @@
     {
      "name": "Stacks.EtaleCohomology.closedPointDivisorSections_restrict_eq_zero",
      "kind": "theorem",
-     "line": 300,
+     "line": 297,
      "private": false,
      "doc": "**The fundamental exact sequence is a complex on sections over an arbitrary étale\n`X`-scheme `U`**: the restriction to the generic fibre of an invertible global function on `U` has\nzero family of orders of vanishing.",
      "statement": "theorem closedPointDivisorSections_restrict_eq_zero (a : (Γ(U.left, ⊤))ˣ) :\n    closedPointDivisorSections.{u, v} U (Additive.ofMul (Units.map\n      (pullback.fst U.hom (genericPointInclusion X)).appTop.hom.toMonoidHom a)) = 0",
@@ -39262,7 +39243,7 @@
     {
      "name": "Stacks.EtaleCohomology.affineEtaleDivisorRestricted",
      "kind": "def",
-     "line": 493,
+     "line": 497,
      "private": false,
      "doc": "**The second map of the fundamental exact sequence of Stacks 03RI on the affine étale site**,\nas a morphism of presheaves of abelian groups. Its component at an affine étale `X`-scheme `W` is\n`Stacks.EtaleCohomology.affineEtaleDivisorApp`, and its commuting square is\n`Stacks.EtaleCohomology.affineEtaleDivisorApp_naturality`.",
      "statement": "def affineEtaleDivisorRestricted :\n    (Scheme.AffineEtale.Spec X).op ⋙ ((genericPointDirectImage.{u, v} X).obj\n        (Stacks.Kummer.multiplicativeSheaf.{u, v} (Spec X.functionField))).obj ⟶\n      (Scheme.AffineEtale.Spec X).op ⋙ (closedPointDivisorSheaf.{u, v} X).obj",
@@ -39276,7 +39257,7 @@
     {
      "name": "Stacks.EtaleCohomology.divisorSequenceSecondMap",
      "kind": "def",
-     "line": 523,
+     "line": 527,
      "private": false,
      "doc": "**The second map of the fundamental exact sequence of Stacks 03RI, as a morphism of abelian\nsheaves on the small étale site of `X`:**\n`j_* 𝐆_{m,η} ⟶ ⨁_{x ∈ X_0} (i_x)_* 𝐙`.\n\nIt is `Stacks.EtaleCohomology.affineEtaleDivisorRestricted` transferred along the inclusion of the\naffine étale site, which is cover dense and full and hence locally full, so\n`CategoryTheory.Functor.IsCoverDense.restrictHomEquivHom` is a bijection. The source states the\nsequence for a smooth curve over an algebraically closed field; the hypotheses carried here —\nintegral, normal, locally Noetherian — are all weaker, and are discharged in that setting by\n`Stacks.EtaleCohomology.isLocallyNoetherian_of_isCurve` and\n`Stacks.EtaleCohomology.isNormal_of_isCurve_of_smooth`.\n\nBeing data, this definition is not pinned down by its type: the zero morphism inhabits it too.\nWhat pins it down is `Stacks.EtaleCohomology.whiskerLeft_divisorSequenceSecondMap` together with\n`Stacks.EtaleCohomology.divisorSequenceSecondMap_hom_app` and\n`Stacks.EtaleCohomology.affineEtaleDivisorApp_apply`, which say that on sections over an affine\nétale `X`-scheme it is the family of orders of vanishing, and\n`Stacks.EtaleCohomology.divisorSequenceSecondMap_eq_of_whiskerLeft`, which says that no other\nmorphism of sheaves does so.",
      "statement": "def divisorSequenceSecondMap :\n    (genericPointDirectImage.{u, v} X).obj\n        (Stacks.Kummer.multiplicativeSheaf.{u, v} (Spec X.functionField)) ⟶\n      closedPointDivisorSheaf.{u, v} X",
@@ -39290,7 +39271,7 @@
     {
      "name": "Stacks.EtaleCohomology.multiplicativeDirectImageComparison_comp_divisorSequenceSecondMap",
      "kind": "theorem",
-     "line": 595,
+     "line": 599,
      "private": false,
      "doc": "**The two maps of the fundamental exact sequence of Stacks 03RI compose to zero**, so that\n`0 → 𝐆_{m,X} → j_* 𝐆_{m,η} → ⨁_{x ∈ X_0} (i_x)_* 𝐙 → 0`\nis a complex of abelian sheaves on the small étale site of `X`.\n\nBoth composites are morphisms into the sheaf `⨁_x (i_x)_* 𝐙`, so restriction to the affine étale\nsite is injective on them and it suffices to compare them there, where\n`Stacks.EtaleCohomology.comparison_app_comp_affineEtaleDivisorApp` applies.",
      "statement": "theorem multiplicativeDirectImageComparison_comp_divisorSequenceSecondMap :\n    multiplicativeDirectImageComparison.{u, v} (genericPointInclusion X) ≫\n        divisorSequenceSecondMap.{u, v} X = 0",
@@ -39304,7 +39285,7 @@
     {
      "name": "Stacks.EtaleCohomology.divisorSequenceSecondMapOfCurve",
      "kind": "def",
-     "line": 686,
+     "line": 690,
      "private": false,
      "doc": "**The second map of the fundamental exact sequence of Stacks 03RI for a smooth curve over a\nfield**, which is the setting of the source. The three hypotheses of\n`Stacks.EtaleCohomology.divisorSequenceSecondMap` are discharged there: a curve is integral by\n`AlgebraicGeometry.IsVariety` and locally Noetherian by\n`Stacks.EtaleCohomology.isLocallyNoetherian_of_isCurve`, and a smooth curve is normal by\n`Stacks.EtaleCohomology.isNormal_of_isCurve_of_smooth`.",
      "statement": "def divisorSequenceSecondMapOfCurve {k : Type u} [Field k] {X : Scheme.{u}}\n    (g : X ⟶ Spec (.of k)) [IsCurve k g] [Smooth g] :\n    (genericPointDirectImage.{u, v} X).obj\n        (Stacks.Kummer.multiplicativeSheaf.{u, v} (Spec X.functionField)) ⟶\n      closedPointDivisorSheaf.{u, v} X",
@@ -39318,7 +39299,7 @@
     {
      "name": "Stacks.EtaleCohomology.multiplicativeDirectImageComparison_comp_divisorSequenceSecondMapOfCurve",
      "kind": "theorem",
-     "line": 703,
+     "line": 707,
      "private": false,
      "doc": "**The two maps of the fundamental exact sequence of Stacks 03RI compose to zero for a smooth\ncurve over a field.** This is\n`Stacks.EtaleCohomology.multiplicativeDirectImageComparison_comp_divisorSequenceSecondMap` with\nthe hypotheses of that statement discharged as in\n`Stacks.EtaleCohomology.divisorSequenceSecondMapOfCurve`.",
      "statement": "theorem multiplicativeDirectImageComparison_comp_divisorSequenceSecondMapOfCurve {k : Type u}\n    [Field k] {X : Scheme.{u}} (g : X ⟶ Spec (.of k)) [IsCurve k g] [Smooth g] :\n    multiplicativeDirectImageComparison.{u, v} (genericPointInclusion X) ≫\n        divisorSequenceSecondMapOfCurve.{u, v} g = 0",
@@ -39332,7 +39313,7 @@
     {
      "name": "Stacks.EtaleCohomology.fundamentalSequence_shortExact",
      "kind": "theorem",
-     "line": 302,
+     "line": 306,
      "private": false,
      "doc": "**Stacks Project, Tag 03RI.** Let `X` be a smooth curve over a field, let `η = Spec k(X)` be\nits generic point with inclusion `j : η ⟶ X`, and let `X_0` be the set of closed points of `X`\nwith inclusions `i_x : Spec κ(x) ⟶ X`. Then\n\n`0 ⟶ 𝐆_{m,X} ⟶ j_* 𝐆_{m,η} ⟶ ⨁_{x ∈ X_0} (i_x)_* 𝐙 ⟶ 0`\n\nis a short exact sequence of abelian sheaves on the small étale site of `X`. The first map is the\ncomparison morphism `Stacks.EtaleCohomology.multiplicativeDirectImageComparison` along `j`, which\nrestricts an invertible global function on an étale `X`-scheme `U` to the generic fibre\n`U ×_X η`; the second is `Stacks.EtaleCohomology.closedPointDivisorMap`, the family of orders of\nvanishing.\n\nExactness at `𝐆_{m,X}` is\n`Stacks.EtaleCohomology.mono_multiplicativeDirectImageComparison_genericPointInclusion`: the\ngeneric fibre is scheme-theoretically dense. Exactness in the middle is\n`Stacks.EtaleCohomology.exact_fundamentalSequence`, which rests on algebraic Hartogs on the\nnormal scheme `U`. Exactness on the right is\n`Stacks.EtaleCohomology.epi_closedPointDivisorMap`: a divisor on a nonsingular curve is locally\nthe divisor of a rational function, and the pullback of that function along an étale morphism has\nthe prescribed orders of vanishing.",
      "statement": "theorem fundamentalSequence_shortExact :\n    (ShortComplex.mk (multiplicativeDirectImageComparison.{u, v} (genericPointInclusion X))\n      (closedPointDivisorMap.{u, v} fX)\n      (comparison_comp_closedPointDivisorMap.{u, v} fX)).ShortExact",
@@ -39427,7 +39408,7 @@
     {
      "name": "Stacks.EtaleCohomology.isZero_rightDerived_genericPointDirectImage_multiplicativeSheaf_smoothCurve",
      "kind": "theorem",
-     "line": 82,
+     "line": 86,
      "private": false,
      "doc": "**Stacks Project, Tag 03RJ.** Let `k` be an algebraically closed field, `X` a smooth curve\nover `k` with structure morphism `g`, `η = Spec k(X)` its generic point and `j : η ⟶ X` the\ninclusion of the generic point. Then\n\n`R^q j_* 𝐆_{m,η} = 0` for every `q ≥ 1`.\n\nNo hypothesis is carried. The higher direct image is killed on the étale neighbourhoods by\n`Stacks.EtaleCohomology.isZero_rightDerived_etaleAbelianDirectImage_multiplicativeSheaf_of_field`,\nwhich leaves the vanishing of `H^q_étale(Spec L, 𝐆_m)` at each finite separable extension `L` of\n`k(X)`. That is Stacks 03RG, since `L` has transcendence degree one over `k`.\n\nSmoothness is in the statement because the source assumes it. The proof does not use it: the\ncurve hypothesis is enough.",
      "statement": "theorem isZero_rightDerived_genericPointDirectImage_multiplicativeSheaf_smoothCurve\n    {k : Type u} [Field k] [IsAlgClosed k] {X : Scheme.{u}} (g : X ⟶ Spec (.of k))\n    [IsCurve k g] [Smooth g] (q : ℕ) (hq : 1 ≤ q) :\n    IsZero (((etaleAbelianDirectImage.{u, u + 1} (genericPointInclusion X)).rightDerived q).obj\n      (Stacks.Kummer.multiplicativeSheaf.{u, u + 1} (Spec X.functionField)))",
@@ -39447,7 +39428,7 @@
     {
      "name": "Stacks.EtaleCohomology.subsingleton_sheafH_genericPointDirectImage_multiplicativeSheaf",
      "kind": "theorem",
-     "line": 251,
+     "line": 255,
      "private": false,
      "doc": "**Stacks Project, Tag 03RK.** Let `X` be a curve over an algebraically closed field `k`,\nwith structure morphism `g`, let `η = Spec k(X)` be its generic point and `j : η ⟶ X` the\ninclusion of the generic point. Then\n\n`H^p_étale(X, j_* 𝐆_{m,η}) = 0` for every `p ≥ 1`.\n\nThe source assumes `X` smooth; the proof does not use smoothness, so it is not assumed and the\nstatement is more general than the tag. The smooth case, with the source's hypotheses verbatim,\nis `subsingleton_sheafH_genericPointDirectImage_multiplicativeSheaf_smoothCurve`.\n\nThe source argues by the Leray spectral sequence `E₂^{p,q} = H^p(X, R^q j_* 𝐆_{m,η})`, whose\n`q ≥ 1` rows vanish by Stacks 03RJ and whose abutment `H^{p+q}(η, 𝐆_m)` vanishes for\n`p + q ≥ 1` by Stacks 03RG. The proof here is the edge isomorphism of that spectral sequence,\n`subsingleton_sheafH_genericPointDirectImage_multiplicativeSheaf_of_isZero_rightDerived`,\nwith both inputs proved: Stacks 03RJ is\n`isZero_rightDerived_genericPointDirectImage_multiplicativeSheaf_of_trdeg_eq_one`,\nwhose premise is `AlgebraicGeometry.trdeg_functionField_eq_one`, and Stacks 03RG at the function\nfield of `X` is\n`Stacks.EtaleCohomology.subsingleton_sheafH_multiplicativeSheaf_spec_functionField`.",
      "statement": "theorem subsingleton_sheafH_genericPointDirectImage_multiplicativeSheaf {k : Type u} [Field k]\n    [IsAlgClosed k] {X : Scheme.{u}} (g : X ⟶ Spec (.of k)) [IsCurve k g]\n    (p : ℕ) (hp : 1 ≤ p) :\n    Subsingleton (Sheaf.H.{u + 1, u + 1} ((genericPointDirectImage.{u, u + 1} X).obj\n      (Stacks.Kummer.multiplicativeSheaf.{u, u + 1} (Spec X.functionField))) p)",
@@ -39461,7 +39442,7 @@
     {
      "name": "Stacks.EtaleCohomology.subsingleton_sheafH_genericPointDirectImage_multiplicativeSheaf_smoothCurve",
      "kind": "theorem",
-     "line": 80,
+     "line": 84,
      "private": false,
      "doc": "**Stacks Project, Tag 03RK.** Let `X` be a smooth curve over an algebraically closed field\n`k`, let `η = Spec k(X)` be its generic point and `j : η ⟶ X` the inclusion. Then\n\n`H^p_étale(X, j_* 𝐆_{m,η}) = 0` for every `p ≥ 1`.\n\nThis is `Stacks.EtaleCohomology.subsingleton_sheafH_genericPointDirectImage_multiplicativeSheaf`,\nthe collapse of the Leray spectral sequence to its edge isomorphism, with Stacks 03RJ and\nStacks 03RG proved.",
      "statement": "theorem subsingleton_sheafH_genericPointDirectImage_multiplicativeSheaf_smoothCurve\n    {k : Type u} [Field k] [IsAlgClosed k] {X : Scheme.{u}} (g : X ⟶ Spec (.of k))\n    [IsCurve k g] [Smooth g] (p : ℕ) (hp : 1 ≤ p) :\n    Subsingleton (Sheaf.H.{u + 1, u + 1} ((genericPointDirectImage.{u, u + 1} X).obj\n      (Stacks.Kummer.multiplicativeSheaf.{u, u + 1} (Spec X.functionField))) p)",
@@ -39501,7 +39482,7 @@
     {
      "name": "Stacks.EtaleCohomology.subsingleton_sheafH_multiplicativeSheaf_of_smoothCurve",
      "kind": "theorem",
-     "line": 98,
+     "line": 102,
      "private": false,
      "doc": "**Stacks Project, Tag 03RM.** Let `X` be a smooth curve over an algebraically closed field\n`k`. Then\n\n`H^q_étale(X, 𝐆_m) = 0` for every `q ≥ 2`.\n\nThe long exact sequence of the fundamental exact sequence of Stacks 03RI,\n`Stacks.EtaleCohomology.shortExact_divisorSequenceOfCurve`, places `H^q(X, 𝐆_m)` between\n`H^{q-1}(X, ⨁_{x ∈ X_0} i_{x,*} 𝐙)`, zero by Stacks 03RL, and `H^q(X, j_* 𝐆_{m,η})`, zero by\nStacks 03RK; the latter rests on Stacks 03RJ and Stacks 03RG, supplied here.",
      "statement": "theorem subsingleton_sheafH_multiplicativeSheaf_of_smoothCurve {k : Type u} [Field k]\n    [IsAlgClosed k] {X : Scheme.{u}} (g : X ⟶ Spec (.of k)) [IsCurve k g] [Smooth g]\n    (q : ℕ) (hq : 2 ≤ q) :\n    Subsingleton\n      (Sheaf.H.{u + 1, u + 1} (Stacks.Kummer.multiplicativeSheaf.{u, u + 1} X) q)",
@@ -39555,7 +39536,7 @@
     {
      "name": "Stacks.Groupoids.etale_torsion_iff",
      "kind": "theorem",
-     "line": 88,
+     "line": 89,
      "private": false,
      "doc": "**Stacks Project, Tag 03RP, part (6).** Let `A` be an abelian variety over a field `k` and\n`n` an integer.  The `n`-torsion group scheme `A[n] = Ker([n] : A → A)` is étale over `k` if and\nonly if `n` is invertible in `k`, or `A` is zero-dimensional.\n\nThe second alternative is a correction of the source, which omits it: for the zero abelian\nvariety `A = Spec k`, every `A[n]` is `Spec k`, hence étale, also when `n = 0` in `k`.  For a\nnonzero abelian variety the statement is the source's.",
      "statement": "theorem etale_torsion_iff (k : Type u) [Field k] (A : Over (Spec (.of k))) [GrpObj A]\n    [AlgebraicGeometry.IsAbelianVariety k A] (n : ℤ) :\n    Etale (GrpObj.torsion A n).X.hom ↔ topologicalKrullDim A.left = 0 ∨ IsUnit (n : k)",
@@ -39749,7 +39730,7 @@
     {
      "name": "Stacks.Kummer.subsingleton_sheafH_rootsOfUnitySheaf_of_isCurve",
      "kind": "theorem",
-     "line": 179,
+     "line": 165,
      "private": false,
      "doc": "**Stacks Project, Tag 03RQ, the clause `q ≥ 3`.** Let `X` be a smooth projective curve over\nan algebraically closed field `k` and let `n ≥ 1` be invertible in `k`. Then\n`H^q_étale(X, μ_n) = 0` for every `q ≥ 3`.\n\nThe Kummer sequence places `H^q(X, μ_n)` between `H^{q-1}(X, 𝐆_m)` and `H^q(X, 𝐆_m)`, both zero\nby Stacks 03RM since `q - 1 ≥ 2`. Projectivity is not used.",
      "statement": "theorem subsingleton_sheafH_rootsOfUnitySheaf_of_isCurve (q : ℕ) (hq : 3 ≤ q) :\n    Subsingleton (Sheaf.H.{u + 1, u + 1} (rootsOfUnitySheaf.{u, u + 1} X n) q)",
@@ -45382,7 +45363,7 @@
     {
      "name": "Stacks.EtaleCohomology.LAdicSheaf.subsingleton_rationalGeometricCompactlySupportedCohomology_zero_of_not_isProper",
      "kind": "theorem",
-     "line": 203,
+     "line": 204,
      "private": false,
      "doc": "**Stacks Project, Tag 03VL, last assertion: if `X` is not projective, then\n`H⁰_c(X_k̄, ℱ_ρ) = 0`.** Here `X` is a smooth geometrically connected curve over the finite field\n`k`, `ρ = τ : π₁(X, x̄) → GL_r(Q_ℓ)` is continuous, `H⁰_c(X_k̄, ℱ_ρ)` is the compactly supported\ncohomology of `ℱ_τ ⊗ Q_ℓ` on `X_k̄` for an algebraic closure `k̄` (for any compactification), and\n\"not projective\" is `¬ IsProper f` (a projective curve is proper over `k`, so this is the weaker\nhypothesis). A connected smooth curve which is not proper is affine (Tag 0A28).",
      "statement": "theorem LAdicSheaf.subsingleton_rationalGeometricCompactlySupportedCohomology_zero_of_not_isProper\n    [Finite k] [ConnectedSpace X.obj] [SmoothOfRelativeDimension 1 f] [IsAlgClosure k kbar]\n    (hf : ¬ IsProper f) (x : GeometricPoint X.obj) {r : ℕ}\n    (τ : EtaleFundamentalGroup X.obj x →* GL (Fin r) ℚ_[ℓ]) (hτ : Continuous τ) :\n    Subsingleton (LAdicSheaf.rationalGeometricCompactlySupportedCohomology B X ℓ f j kbar\n      (LAdicSheaf.representationSheaf B X x τ hτ) 0)",
@@ -45600,7 +45581,7 @@
     {
      "name": "Stacks.TraceFormula.frobenius_conj",
      "kind": "theorem",
-     "line": 189,
+     "line": 184,
      "private": false,
      "doc": "**Stacks Project, Tag 03VQ.** The extension `1 → Ẑ^{(q)} → Γ → Ẑ → 1` exhibited by the\nsemidirect product: conjugation by the Frobenius element is multiplication by the unit\n`u = χ 1`, that is, `F x F⁻¹ = u x` for every `x` in the kernel `G = Ẑ^{(q)}`.",
      "statement": "public theorem frobenius_conj (x : RestrictedProfiniteIntegers q) :\n    frobenius χ * incl χ (Multiplicative.ofAdd x) * (frobenius χ)⁻¹ =\n      incl χ (Multiplicative.ofAdd\n        ((χ (Multiplicative.ofAdd (1 : ProfiniteIntegers)) :\n          RestrictedProfiniteIntegers q) * x))",
@@ -45614,7 +45595,7 @@
     {
      "name": "Stacks.TraceFormula.isTopologicalGroup_gamma",
      "kind": "theorem",
-     "line": 228,
+     "line": 223,
      "private": false,
      "doc": "**Stacks Project, Tag 03VQ.** The extension `Γ = Ẑ^{(q)} ⋊ Ẑ` is a topological group, as\nsoon as the powers `u^z = χ z` of the unit vary continuously with `z`. Together with\n`Stacks.TraceFormula.compactSpace_gamma` and\n`Stacks.TraceFormula.totallyDisconnectedSpace_gamma` this makes `Γ` profinite.",
      "statement": "public theorem isTopologicalGroup_gamma (hχ : Continuous χ) : IsTopologicalGroup (Gamma χ)",
@@ -45628,7 +45609,7 @@
     {
      "name": "Stacks.TraceFormula.eq_intCast_traceParameter",
      "kind": "theorem",
-     "line": 313,
+     "line": 308,
      "private": false,
      "doc": "**Stacks Project, Tag 03VQ.** The congruence for the trivial coefficient modules forces\n`qu` to be the ordinary integer `a = q - #S_1`.",
      "statement": "public theorem eq_intCast_traceParameter (h : IsTrivialModuleCongruence q b s) :\n    b = ((traceParameter q s : ℤ) : RestrictedProfiniteIntegers q)",
@@ -45642,7 +45623,7 @@
     {
      "name": "Stacks.TraceFormula.abs_traceParameter_lt",
      "kind": "theorem",
-     "line": 356,
+     "line": 351,
      "private": false,
      "doc": "**Stacks Project, Tag 03VQ.** If some `S_d` is nonempty then the integer `a` with `qu = a`\nsatisfies `|a| < q`.",
      "statement": "public theorem abs_traceParameter_lt (hq : 1 ≤ q) (h : IsTrivialModuleCongruence q b s)\n    (hs : ∃ d : ℕ, 0 < d ∧ s d ≠ 0) : |traceParameter q s| < (q : ℤ)",
@@ -45656,7 +45637,7 @@
     {
      "name": "Stacks.TraceFormula.exists_intCast_eq_and_abs_lt",
      "kind": "theorem",
-     "line": 367,
+     "line": 362,
      "private": false,
      "doc": "**Stacks Project, Tag 03VQ.** For a unit `u` of `Ẑ^{(q)}`, the congruence\n`q^n - (qu)^n ≡ ∑_{d ∣ n} d · #S_d` for the trivial coefficient modules forces `qu` to be an\ninteger `a` with `|a| < q`, provided some `S_d` is nonempty.",
      "statement": "public theorem exists_intCast_eq_and_abs_lt (hq : 1 ≤ q) (u : (RestrictedProfiniteIntegers q)ˣ)\n    (s : ℕ → ℕ)\n    (h : IsTrivialModuleCongruence q ((q : RestrictedProfiniteIntegers q) * u) s)\n    (hs : ∃ d : ℕ, 0 < d ∧ s d ≠ 0) :\n    ∃ a : ℤ, (q : RestrictedProfiniteIntegers q) * u =\n      (a : RestrictedProfiniteIntegers q) ∧ |a| < (q : ℤ)",
@@ -45820,7 +45801,7 @@
     {
      "name": "Stacks.TraceFormula.geometricMonodromyConjecture_of_gaitsgoryInput",
      "kind": "theorem",
-     "line": 285,
+     "line": 289,
      "private": false,
      "doc": "**Stacks Project, Tag 03W0 (Gaitsgory).** *The Conjecture holds if `ℓ > 2n`, modulo some\nunproven things.* Let `k` be a finite field of characteristic `p`, `X` a smooth, geometrically\nirreducible, projective curve over `k`, `k̄` an algebraic closure of `k`, and `ℓ ≠ p` a prime with\n`2n < ℓ`. Then the unproven input of Gaitsgory's construction (`GaitsgoryInput`: every continuous\n`ρ : π₁(X) → GL_n(F_ℓ[[t]])` has an attached automorphic form) implies the Conjecture for `X`, `n`\nand `ℓ` (`GeometricMonodromyConjecture`: every such `ρ` has finite geometric monodromy\n`ρ(π₁(X_k̄))`).",
      "statement": "public theorem geometricMonodromyConjecture_of_gaitsgoryInput [Finite k] [IsAlgClosure k K]\n    [Smooth f] (p : ℕ) [CharP k p] [Fact ℓ.Prime]\n    (x : GeometricPoint (geometricBaseChange k K f)) (hproj : IsProjective f) (hℓp : ℓ ≠ p)\n    (hn : 2 * n < ℓ) :\n    GaitsgoryInput k K f n ℓ x → GeometricMonodromyConjecture k K f n ℓ x",

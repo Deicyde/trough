@@ -8,7 +8,7 @@ proof: formalized
 
 # 7.7 Sheaves
 
-Section 7.7 of the Stacks Project, [Tag 00VL](https://stacks.math.columbia.edu/tag/00VL). 2 tags here are carried by 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 7.7 of the Stacks Project, [Tag 00VL](https://stacks.math.columbia.edu/tag/00VL). 2 tags here are carried by 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 00VO, an example
 
@@ -16,7 +16,7 @@ Section 7.7 of the Stacks Project, [Tag 00VL](https://stacks.math.columbia.edu/t
 
 Declarations registered for the tag:
 
-- [`TopCat.Presheaf.isSheaf_iff_isSheafUniqueGluing_types`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=TopCat.Presheaf.isSheaf_iff_isSheafUniqueGluing_types#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Sites/Sheaf/SiteVersusSpace.lean, line 24](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/Sites/Sheaf/SiteVersusSpace.lean#L24) (StacksCore): “the site-theoretic and the classical (unique gluing) sheaf conditions for a `Type`-valued presheaf on a topological space coincide”. References: EGA 0 (3.1.2), “C = Set”; SGA 3 IV (4.3.5), “special case”; SGA 4½ Arcata (1.6.3), “topological site”.
+- [`TopCat.Presheaf.isSheaf_iff_isSheafUniqueGluing_types`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=TopCat.Presheaf.isSheaf_iff_isSheafUniqueGluing_types#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Sites/Sheaf/SiteVersusSpace.lean, line 24](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksCore/CategoryTheory/Sites/Sheaf/SiteVersusSpace.lean#L24) (StacksCore): “the site-theoretic and the classical (unique gluing) sheaf conditions for a `Type`-valued presheaf on a topological space coincide”. References: EGA 0 (3.1.2), “C = Set”; SGA 3 IV (4.3.5), “special case”; SGA 4½ Arcata (1.6.3), “topological site”.
 
 ## Tag 00VQ, a definition
 
@@ -24,7 +24,7 @@ Declarations registered for the tag:
 
 Declarations registered for the tag:
 
-- [`CategoryTheory.fullyFaithfulSheafToPresheaf`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CategoryTheory.fullyFaithfulSheafToPresheaf#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Sites/Sheaf/SheafOnSpaceIsSheafOnSite.lean, line 21](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/CategoryTheory/Sites/Sheaf/SheafOnSpaceIsSheafOnSite.lean#L21) (StacksCore): “the inclusion of sheaves into presheaves is fully faithful, which is what it means for `Sh(C)` to be a full subcategory of `PSh(C)`”.
+- [`CategoryTheory.fullyFaithfulSheafToPresheaf`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CategoryTheory.fullyFaithfulSheafToPresheaf#doc) registered with `add_to_stacks` in [StacksCore/CategoryTheory/Sites/Sheaf/SheafOnSpaceIsSheafOnSite.lean, line 21](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksCore/CategoryTheory/Sites/Sheaf/SheafOnSpaceIsSheafOnSite.lean#L21) (StacksCore): “the inclusion of sheaves into presheaves is fully faithful, which is what it means for `Sh(C)` to be a full subcategory of `PSh(C)`”.
 
 ## Depends on
 
@@ -33,4 +33,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 7.7, Tag 00VL](https://stacks.math.columbia.edu/tag/00VL)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

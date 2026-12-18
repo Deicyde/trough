@@ -8,13 +8,13 @@ proof: formalized
 
 # 42.39 Polynomial relations among Chern classes
 
-Section 42.39 of the Stacks Project, [Tag 02UB](https://stacks.math.columbia.edu/tag/02UB). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 42.39 of the Stacks Project, [Tag 02UB](https://stacks.math.columbia.edu/tag/02UB). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 02UD, a lemma
 
 [Tag 02UD](https://stacks.math.columbia.edu/tag/02UD) in the Stacks Project.
 
-**`Stacks.Chow.TotalChowClass.totalChern_sheafTensor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/ChernClassDerived/TwistFormula.lean, line 513](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Chow/ChernClassDerived/TwistFormula.lean#L513). The attribute's comment: “Equation (02UE) in A^*(X), as the single identity c(E tensor L) = T\_\{r,c\_1(L)}(c(E)) of total Chow cohomology classes, under the source's hypotheses and no others. It is Equation (02UE) in each degree i by Stacks.Chow.TotalChowClass.totalChern\_sheafTensor\_degree”.
+**`Stacks.Chow.TotalChowClass.totalChern_sheafTensor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/ChernClassDerived/TwistFormula.lean, line 513](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Chow/ChernClassDerived/TwistFormula.lean#L513). The attribute's comment: “Equation (02UE) in A^*(X), as the single identity c(E tensor L) = T\_\{r,c\_1(L)}(c(E)) of total Chow cohomology classes, under the source's hypotheses and no others. It is Equation (02UE) in each degree i by Stacks.Chow.TotalChowClass.totalChern\_sheafTensor\_degree”.
 
 > **Stacks 02UD for total classes**: for `ℰ` finite locally free of rank `r` and `ℒ`
 > invertible, `c(ℰ ⊗ ℒ) = T_{r,c₁(ℒ)}(c(ℰ))`, that is,
@@ -46,4 +46,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 42.39, Tag 02UB](https://stacks.math.columbia.edu/tag/02UB)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

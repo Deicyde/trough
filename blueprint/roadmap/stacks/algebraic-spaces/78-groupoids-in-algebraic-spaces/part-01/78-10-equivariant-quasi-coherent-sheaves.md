@@ -8,13 +8,13 @@ proof: formalized
 
 # 78.10 Equivariant quasi-coherent sheaves
 
-Section 78.10 of the Stacks Project, [Tag 043S](https://stacks.math.columbia.edu/tag/043S). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 78.10 of the Stacks Project, [Tag 043S](https://stacks.math.columbia.edu/tag/043S). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 043T, a definition
 
 [Tag 043T](https://stacks.math.columbia.edu/tag/043T) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.EquivariantQuasicoherentModule`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/EquivariantQuasicoherentModules.lean, line 133](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/EquivariantQuasicoherentModules.lean#L133).
+**`AlgebraicGeometry.Space.EquivariantQuasicoherentModule`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/EquivariantQuasicoherentModules.lean, line 133](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/EquivariantQuasicoherentModules.lean#L133).
 
 > A `G`-equivariant quasi-coherent `𝒪_X`-module for an action `A` of a group algebraic space
 > `G` over `B` on an algebraic space `X` over `B`: a quasi-coherent `𝒪_X`-module `ℱ` together with
@@ -30,7 +30,7 @@ structure EquivariantQuasicoherentModule (G : GroupAlgebraicSpace 𝒞 S hS B hB
 
 [Tag 043U](https://stacks.math.columbia.edu/tag/043U) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.equivariantQuasicoherentPullback`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/EquivariantQuasicoherentPullback/Functor.lean, line 600](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/EquivariantQuasicoherentPullback/Functor.lean#L600). References: SGA 3 I (6.3.1), “special case”.
+**`AlgebraicGeometry.Space.equivariantQuasicoherentPullback`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/EquivariantQuasicoherentPullback/Functor.lean, line 600](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/EquivariantQuasicoherentPullback/Functor.lean#L600). References: SGA 3 I (6.3.1), “special case”.
 
 > **Stacks 043U.**  The inverse image along a `G`-equivariant morphism `f : X ⟶ Y` of
 > algebraic spaces over `B` is a functor from the `G`-equivariant quasi-coherent `𝒪_Y`-modules to
@@ -50,4 +50,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 78.10, Tag 043S](https://stacks.math.columbia.edu/tag/043S)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 11.6 Skolem-Noether
 
-Section 11.6 of the Stacks Project, [Tag 074P](https://stacks.math.columbia.edu/tag/074P). 2 tags here are carried by 2 declarations of the repository (all in StacksCore), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 11.6 of the Stacks Project, [Tag 074P](https://stacks.math.columbia.edu/tag/074P). 2 tags here are carried by 2 declarations of the repository (all in StacksCore), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 074Q, a theorem
 
 [Tag 074Q](https://stacks.math.columbia.edu/tag/074Q) in the Stacks Project.
 
-**`skolemNoether`**, a theorem in StacksCore (human-reviewed), declared in [StacksCore/RingTheory/SkolemNoether.lean, line 125](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/RingTheory/SkolemNoether.lean#L125). References: SGA 4½ Arcata (3.1.2), “more general”.
+**`skolemNoether`**, a theorem in StacksCore (human-reviewed), declared in [StacksCore/RingTheory/SkolemNoether.lean, line 125](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksCore/RingTheory/SkolemNoether.lean#L125). References: SGA 4½ Arcata (3.1.2), “more general”.
 
 > **Skolem–Noether**: two algebra homomorphisms from a simple algebra to a
 > finite-dimensional central simple algebra are conjugate by a unit.
@@ -30,7 +30,7 @@ public theorem skolemNoether (K : Type u) (A B : Type v) [Field K] [Ring A] [Alg
 
 [Tag 074R](https://stacks.math.columbia.edu/tag/074R) in the Stacks Project.
 
-**`skolemNoether'`**, a theorem in StacksCore (human-reviewed), declared in [StacksCore/RingTheory/SkolemNoether.lean, line 141](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksCore/RingTheory/SkolemNoether.lean#L141). References: SGA 4½ Arcata (3.1.2), “more general”.
+**`skolemNoether'`**, a theorem in StacksCore (human-reviewed), declared in [StacksCore/RingTheory/SkolemNoether.lean, line 141](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksCore/RingTheory/SkolemNoether.lean#L141). References: SGA 4½ Arcata (3.1.2), “more general”.
 
 ```lean
 public theorem skolemNoether' (K : Type u) (A : Type v) [Field K] [Ring A] [Algebra K A]
@@ -45,4 +45,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 11.6, Tag 074P](https://stacks.math.columbia.edu/tag/074P)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

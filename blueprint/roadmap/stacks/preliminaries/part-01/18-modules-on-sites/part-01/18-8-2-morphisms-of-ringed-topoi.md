@@ -8,13 +8,13 @@ proof: formalized
 
 # 18.8 2-morphisms of ringed topoi
 
-Section 18.8 of the Stacks Project, [Tag 04IB](https://stacks.math.columbia.edu/tag/04IB). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 18.8 of the Stacks Project, [Tag 04IB](https://stacks.math.columbia.edu/tag/04IB). 1 tag here is carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 04IC, a definition
 
 [Tag 04IC](https://stacks.math.columbia.edu/tag/04IC) in the Stacks Project.
 
-**`Stacks.Sheaves.RingedToposModules.TwoMorphismOfRingedTopoi`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RingedToposTwoMorphism.lean, line 80](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RingedToposTwoMorphism.lean#L80).
+**`Stacks.Sheaves.RingedToposModules.TwoMorphismOfRingedTopoi`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RingedToposTwoMorphism.lean, line 80](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RingedToposTwoMorphism.lean#L80).
 
 > A 2-morphism of ringed topoi: a natural transformation `f_* ⟶ g_*` of the underlying
 > direct-image functors commuting with the two maps from the target structure sheaf.
@@ -23,7 +23,7 @@ Section 18.8 of the Stacks Project, [Tag 04IB](https://stacks.math.columbia.edu/
 structure TwoMorphismOfRingedTopoi (f g : RingedToposHom X Y)
 ```
 
-**`AlgebraicGeometry.RingedToposHom.TwoMorphism`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RingedToposTwoMorphism.lean, line 152](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RingedToposTwoMorphism.lean#L152). The attribute's comment: “2-morphisms of the canonical two-field morphisms of ringed topoi of 01D3 part (2), which are the ones that compose”.
+**`AlgebraicGeometry.RingedToposHom.TwoMorphism`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RingedToposTwoMorphism.lean, line 152](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RingedToposTwoMorphism.lean#L152). The attribute's comment: “2-morphisms of the canonical two-field morphisms of ringed topoi of 01D3 part (2), which are the ones that compose”.
 
 > **Stacks 04IC for the canonical morphism of ringed topoi.** A 2-morphism between two
 > morphisms of ringed topoi `f, g : (Sh(C), O_C) ⟶ (Sh(D), O_D)` in the sense of Stacks 01D3
@@ -42,4 +42,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 18.8, Tag 04IB](https://stacks.math.columbia.edu/tag/04IB)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

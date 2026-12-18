@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.8 Noncomplete quotient
 
-Section 110.8 of the Stacks Project, [Tag 05JD](https://stacks.math.columbia.edu/tag/05JD). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 110.8 of the Stacks Project, [Tag 05JD](https://stacks.math.columbia.edu/tag/05JD). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 05JE, a lemma
 
 [Tag 05JE](https://stacks.math.columbia.edu/tag/05JE) in the Stacks Project.
 
-**`Stacks.Examples.exists_complete_principal_ideal_not_complete_quotient`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Completion/NoncompleteQuotient.lean, line 421](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Examples/Completion/NoncompleteQuotient.lean#L421).
+**`Stacks.Examples.exists_complete_principal_ideal_not_complete_quotient`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Completion/NoncompleteQuotient.lean, line 421](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Examples/Completion/NoncompleteQuotient.lean#L421).
 
 > **Stacks 05JE.** A quotient by a principal ideal of a ring complete for another principal
 > ideal need not be complete for the induced ideal.
@@ -33,4 +33,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.8, Tag 05JD](https://stacks.math.columbia.edu/tag/05JD)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

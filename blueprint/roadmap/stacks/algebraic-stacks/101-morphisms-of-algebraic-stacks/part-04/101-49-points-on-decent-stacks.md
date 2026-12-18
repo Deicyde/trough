@@ -8,13 +8,13 @@ proof: formalized
 
 # 101.49 Points on decent stacks
 
-Section 101.49 of the Stacks Project, [Tag 0GW6](https://stacks.math.columbia.edu/tag/0GW6). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 101.49 of the Stacks Project, [Tag 0GW6](https://stacks.math.columbia.edu/tag/0GW6). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0GW7, a lemma
 
 [Tag 0GW7](https://stacks.math.columbia.edu/tag/0GW7) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.t0Space_points_of_isDecent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/DecentStackKolmogorov.lean, line 130](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/DecentStackKolmogorov.lean#L130).
+**`AlgebraicGeometry.Stack.t0Space_points_of_isDecent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/DecentStackKolmogorov.lean, line 130](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Stacks/DecentStackKolmogorov.lean#L130).
 
 > **Stacks 0GW7.** The space of points of a decent algebraic stack over `S` is Kolmogorov: two
 > points of `|𝒳|` with the same open neighbourhoods are equal.
@@ -39,7 +39,7 @@ theorem t0Space_points_of_isDecent
 
 [Tag 0GW8](https://stacks.math.columbia.edu/tag/0GW8) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.AlgebraicStacks.t0Space_and_quasiSober_and_isLocallyNoetherianSpace_points`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/DecentStackSober.lean, line 77](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/DecentStackSober.lean#L77).
+**`AlgebraicGeometry.Stack.AlgebraicStacks.t0Space_and_quasiSober_and_isLocallyNoetherianSpace_points`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/DecentStackSober.lean, line 77](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Stacks/DecentStackSober.lean#L77).
 
 > **Stacks 0GW8.** The space of points of Stacks 04XL of a decent, locally Noetherian
 > algebraic stack over `S` is a sober, locally Noetherian topological space.
@@ -63,7 +63,7 @@ theorem t0Space_and_quasiSober_and_isLocallyNoetherianSpace_points
 
 [Tag 0GW9](https://stacks.math.columbia.edu/tag/0GW9) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.AlgebraicStacks.t0Space_and_quasiSober_points_of_isDecent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/DecentStackSoberInertia.lean, line 139](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/DecentStackSoberInertia.lean#L139).
+**`AlgebraicGeometry.Stack.AlgebraicStacks.t0Space_and_quasiSober_points_of_isDecent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/DecentStackSoberInertia.lean, line 139](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Stacks/DecentStackSoberInertia.lean#L139).
 
 > **Stacks 0GW9.** Let `𝒳` be a decent algebraic stack over `S` such that the inertia projection
 > `I_𝒳 ⟶ 𝒳` is quasi-compact. Then the space of points `|𝒳|` is sober.
@@ -83,4 +83,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 101.49, Tag 0GW6](https://stacks.math.columbia.edu/tag/0GW6)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

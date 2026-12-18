@@ -8,13 +8,13 @@ proof: formalized
 
 # 97.16 Bootstrapping algebraic stacks
 
-Section 97.16 of the Stacks Project, [Tag 06DB](https://stacks.math.columbia.edu/tag/06DB). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 97.16 of the Stacks Project, [Tag 06DB](https://stacks.math.columbia.edu/tag/06DB). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 06DC, a theorem
 
 [Tag 06DC](https://stacks.math.columbia.edu/tag/06DC) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isAlgebraicStack_of_flatCover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/FlatCoverAlgebraic.lean, line 97](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Stacks/FlatCoverAlgebraic.lean#L97). The attribute's comment: “a 1-morphism `F : 𝒳 ⟶ 𝒴` of categories fibred in groupoids over the big fppf site of `S` with `𝒴` a stack; `𝒳` is a stack because it is representable by an algebraic space, and `𝒴` is a stack in groupoids by Stacks 02ZJ; clause (2) is read on every base change to an algebraic space; the diagonal of `𝒴` (Stacks 05XW) and the smooth surjective cover by the lci loci of the relative finite Hilbert stacks are proved, not assumed”.
+**`AlgebraicGeometry.Stack.isAlgebraicStack_of_flatCover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/FlatCoverAlgebraic.lean, line 97](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Stacks/FlatCoverAlgebraic.lean#L97). The attribute's comment: “a 1-morphism `F : 𝒳 ⟶ 𝒴` of categories fibred in groupoids over the big fppf site of `S` with `𝒴` a stack; `𝒳` is a stack because it is representable by an algebraic space, and `𝒴` is a stack in groupoids by Stacks 02ZJ; clause (2) is read on every base change to an algebraic space; the diagonal of `𝒴` (Stacks 05XW) and the smooth surjective cover by the lci loci of the relative finite Hilbert stacks are proved, not assumed”.
 
 > **Artin's theorem on representability of flat groupoids.** Let `F : 𝒳 ⟶ 𝒴` be a 1-morphism
 > of categories fibred in groupoids over the big fppf site of `S`, with `𝒴` a stack. If `𝒳` is
@@ -55,4 +55,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 97.16, Tag 06DB](https://stacks.math.columbia.edu/tag/06DB)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

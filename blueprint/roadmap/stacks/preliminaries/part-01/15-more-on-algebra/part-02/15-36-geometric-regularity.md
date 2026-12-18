@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.36 Geometric regularity
 
-Section 15.36 of the Stacks Project, [Tag 07E4](https://stacks.math.columbia.edu/tag/07E4). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 15.36 of the Stacks Project, [Tag 07E4](https://stacks.math.columbia.edu/tag/07E4). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 07E5, a proposition
 
 [Tag 07E5](https://stacks.math.columbia.edu/tag/07E5) in the Stacks Project.
 
-**`geometricallyRegular_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean, line 881](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean#L881). References: EGA 0 (22.5.8), “b) ⇔ b'), char p”.
+**`geometricallyRegular_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean, line 881](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean#L881). References: EGA 0 (22.5.8), “b) ⇔ b'), char p”.
 
 > Let `A` be a Noetherian local algebra over a field `k` of positive characteristic `p`.
 > The following are equivalent:
@@ -58,7 +58,7 @@ public theorem geometricallyRegular_tfae
 
 [Tag 07E6](https://stacks.math.columbia.edu/tag/07E6) in the Stacks Project.
 
-**`flat_localization_and_regular_quotient_of_basis_kaehlerDifferential`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean, line 1201](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean#L1201).
+**`flat_localization_and_regular_quotient_of_basis_kaehlerDifferential`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean, line 1199](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/GeometricallyRegular/PurelyInseparableCriterion.lean#L1199).
 
 > Let `A` be a Noetherian local algebra over a field `k` of positive characteristic, and assume
 > that `A` is geometrically regular over `k`. Let `F` be a finitely generated intermediate field of
@@ -78,10 +78,11 @@ public theorem flat_localization_and_regular_quotient_of_basis_kaehlerDifferenti
     (hφ : ∀ i, residue A (φ (MvPolynomial.X i)) = algebraMap F (ResidueField A) (y i)) :
     letI : Algebra (MvPolynomial (Fin m) k) A := φ.toRingHom.toAlgebra
     ∀ (A₀ : Type w) [CommRing A₀] [Algebra (MvPolynomial (Fin m) k) A₀]
-      [IsLocalization.AtPrime A₀ ((maximalIdeal A).comap φ)] [Algebra A₀ A]
-      [IsScalarTower (MvPolynomial (Fin m) k) A₀ A],
+      [IsLocalization.AtPrime A₀ ((maximalIdeal A).comap (φ : MvPolynomial (Fin m) k →+* A))]
+      [Algebra A₀ A] [IsScalarTower (MvPolynomial (Fin m) k) A₀ A],
       Module.Flat A₀ A ∧
-        IsRegularLocalRing (A ⧸ Ideal.map φ ((maximalIdeal A).comap φ))
+        IsRegularLocalRing (A ⧸ Ideal.map (φ : MvPolynomial (Fin m) k →+* A)
+          ((maximalIdeal A).comap (φ : MvPolynomial (Fin m) k →+* A)))
 ```
 
 ## Depends on
@@ -91,4 +92,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.36, Tag 07E4](https://stacks.math.columbia.edu/tag/07E4)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

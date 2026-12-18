@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.15 Auto-associated rings
 
-Section 15.15 of the Stacks Project, [Tag 05GL](https://stacks.math.columbia.edu/tag/05GL). 7 tags here are carried by 6 declarations of the repository (all in StacksFrontier) and 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 15.15 of the Stacks Project, [Tag 05GL](https://stacks.math.columbia.edu/tag/05GL). 7 tags here are carried by 6 declarations of the repository (all in StacksFrontier) and 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 05GM, a definition
 
 [Tag 05GM](https://stacks.math.columbia.edu/tag/05GM) in the Stacks Project.
 
-**`IsAutoAssociated`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 53](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/AutoAssociated.lean#L53).
+**`IsAutoAssociated`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 53](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/AutoAssociated.lean#L53).
 
 > **Stacks 05GM.** A commutative ring is *auto-associated* if it is local and its maximal
 > ideal is weakly associated to the ring as a module over itself.
@@ -27,7 +27,7 @@ def IsAutoAssociated (R : Type u) [CommRing R] : Prop
 
 [Tag 05GN](https://stacks.math.columbia.edu/tag/05GN) in the Stacks Project.
 
-**`annihilator_ne_bot_of_isAutoAssociated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 60](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/AutoAssociated.lean#L60).
+**`annihilator_ne_bot_of_isAutoAssociated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 60](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/AutoAssociated.lean#L60).
 
 > **Stacks 05GN.** Every proper finitely generated ideal in an auto-associated ring has a
 > nonzero annihilator.
@@ -42,7 +42,7 @@ theorem annihilator_ne_bot_of_isAutoAssociated {R : Type u} [CommRing R]
 
 [Tag 05GP](https://stacks.math.columbia.edu/tag/05GP) in the Stacks Project.
 
-**`universallyInjective_iff_injective_of_projective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 315](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/AutoAssociated.lean#L315).
+**`universallyInjective_iff_injective_of_projective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 315](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/AutoAssociated.lean#L315).
 
 > **Stacks 05GP.** Over a ring in which every proper finitely generated ideal has a nonzero
 > annihilator, a homomorphism between projective modules is universally injective if and only if it
@@ -61,7 +61,7 @@ theorem universallyInjective_iff_injective_of_projective
 
 [Tag 05GQ](https://stacks.math.columbia.edu/tag/05GQ) in the Stacks Project.
 
-**`annihilator_projective_splitting_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 408](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/AutoAssociated.lean#L408).
+**`annihilator_projective_splitting_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 408](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/AutoAssociated.lean#L408).
 
 > **Stacks 05GQ.** For a commutative ring `R`, the following are equivalent: every proper
 > finitely generated ideal has a nonzero annihilator; every injection between projective modules is
@@ -92,7 +92,7 @@ theorem annihilator_projective_splitting_tfae {R : Type u} [CommRing R] :
 
 [Tag 05GR](https://stacks.math.columbia.edu/tag/05GR) in the Stacks Project.
 
-**`exists_universallyInjective_nonSplit_freeModule_endomorphism`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 832](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/AutoAssociated.lean#L832).
+**`exists_universallyInjective_nonSplit_freeModule_endomorphism`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 834](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/AutoAssociated.lean#L834).
 
 > **Stacks 05GR.** Let `R = k[x₁, x₂, …]/(xᵢ²)`. The endomorphism of the countable free
 > `R`-module given on basis vectors by `eᵢ ↦ eᵢ - xᵢ eᵢ₊₁` is injective and universally
@@ -133,14 +133,14 @@ theorem exists_universallyInjective_nonSplit_freeModule_endomorphism
 
 Declarations registered for the tag:
 
-- [`Stacks.DeterminantalRank.injective_iff_rank_eq_and_annihilator_eq_bot`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/LinearAlgebra/Matrix/DeterminantalRank/ExteriorRank.lean#L561), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/RingTheory/AutoAssociated.lean, line 952](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/AutoAssociated.lean#L952) (StacksFrontier): “(1) iff (2)”.
-- [`Stacks.DeterminantalRank.injective_iff_rank_eq_and_contains_nonZeroDivisor`](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/LinearAlgebra/Matrix/DeterminantalRank/ExteriorRank.lean#L622), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/RingTheory/AutoAssociated.lean, line 954](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/AutoAssociated.lean#L954) (StacksFrontier): “(1) iff (3)”.
+- [`Stacks.DeterminantalRank.injective_iff_rank_eq_and_annihilator_eq_bot`](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/LinearAlgebra/Matrix/DeterminantalRank/ExteriorRank.lean#L561), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/RingTheory/AutoAssociated.lean, line 954](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/AutoAssociated.lean#L954) (StacksFrontier): “(1) iff (2)”.
+- [`Stacks.DeterminantalRank.injective_iff_rank_eq_and_contains_nonZeroDivisor`](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/LinearAlgebra/Matrix/DeterminantalRank/ExteriorRank.lean#L622), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/RingTheory/AutoAssociated.lean, line 956](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/AutoAssociated.lean#L956) (StacksFrontier): “(1) iff (3)”.
 
 ## Tag 0EWY, a lemma
 
 [Tag 0EWY](https://stacks.math.columbia.edu/tag/0EWY) in the Stacks Project.
 
-**`subsingleton_dual_quotient_range_of_injective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 935](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/AutoAssociated.lean#L935).
+**`subsingleton_dual_quotient_range_of_injective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AutoAssociated.lean, line 937](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/AutoAssociated.lean#L937).
 
 > **Stacks 0EWY.** The dual of the cokernel of an injective endomorphism of a finite free
 > module is zero.
@@ -160,4 +160,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.15, Tag 05GL](https://stacks.math.columbia.edu/tag/05GL)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

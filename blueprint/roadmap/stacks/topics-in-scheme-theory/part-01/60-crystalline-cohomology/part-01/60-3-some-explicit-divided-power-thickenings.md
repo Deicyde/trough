@@ -8,13 +8,13 @@ proof: formalized
 
 # 60.3 Some explicit divided power thickenings
 
-Section 60.3 of the Stacks Project, [Tag 07HG](https://stacks.math.columbia.edu/tag/07HG). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 60.3 of the Stacks Project, [Tag 07HG](https://stacks.math.columbia.edu/tag/07HG). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 07HH, a lemma
 
 [Tag 07HH](https://stacks.math.columbia.edu/tag/07HH) in the Stacks Project.
 
-**`Crystalline.exists_dividedPowers_secondOrderExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Crystalline/ExplicitDividedPower/Basic.lean, line 979](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Crystalline/ExplicitDividedPower/Basic.lean#L979). The attribute's comment: “the first-order case, at N = 0 and q = 0”.
+**`Crystalline.exists_dividedPowers_secondOrderExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Crystalline/ExplicitDividedPower/Basic.lean, line 979](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Crystalline/ExplicitDividedPower/Basic.lean#L979). The attribute's comment: “the first-order case, at N = 0 and q = 0”.
 
 > The ideal of a second-order extension has divided powers given by the explicit
 > second-order formula, and the scalar inclusion is a divided-power morphism.
@@ -49,7 +49,7 @@ public theorem exists_dividedPowers_secondOrderExtension
 
 [Tag 07HI](https://stacks.math.columbia.edu/tag/07HI) in the Stacks Project.
 
-**`Crystalline.exists_dividedPowers_secondOrderExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Crystalline/ExplicitDividedPower/Basic.lean, line 979](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Crystalline/ExplicitDividedPower/Basic.lean#L979).
+**`Crystalline.exists_dividedPowers_secondOrderExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Crystalline/ExplicitDividedPower/Basic.lean, line 979](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Crystalline/ExplicitDividedPower/Basic.lean#L979).
 
 > The ideal of a second-order extension has divided powers given by the explicit
 > second-order formula, and the scalar inclusion is a divided-power morphism.
@@ -87,4 +87,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 60.3, Tag 07HG](https://stacks.math.columbia.edu/tag/07HG)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

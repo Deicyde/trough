@@ -8,13 +8,13 @@ proof: formalized
 
 # 27.5 Affine n-space
 
-Section 27.5 of the Stacks Project, [Tag 01LZ](https://stacks.math.columbia.edu/tag/01LZ). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 27.5 of the Stacks Project, [Tag 01LZ](https://stacks.math.columbia.edu/tag/01LZ). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 01M0, a definition
 
 [Tag 01M0](https://stacks.math.columbia.edu/tag/01M0) in the Stacks Project.
 
-**`Stacks.AffineSpace.affineNSpace`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/AffineSpace.lean, line 288](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Constructions/AffineSpace.lean#L288). The attribute's comment: “affine n-space over S, the relative spectrum of the polynomial algebra O\_S[T\_1, ..., T\_n], as a scheme over S”. References: EGA IV (5.5.5).
+**`Stacks.AffineSpace.affineNSpace`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Constructions/AffineSpace.lean, line 288](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Constructions/AffineSpace.lean#L288). The attribute's comment: “affine n-space over S, the relative spectrum of the polynomial algebra O\_S[T\_1, ..., T\_n], as a scheme over S”. References: EGA IV (5.5.5).
 
 > **Affine `n`-space over a scheme.** For a scheme `S` and an integer `n ≥ 0`, affine `n`-space
 > `𝐀ⁿ_S = Spec_S(𝒪_S[T_1, …, T_n])` over `S` is the relative spectrum of the quasi-coherent sheaf
@@ -37,4 +37,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 27.5, Tag 01LZ](https://stacks.math.columbia.edu/tag/01LZ)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

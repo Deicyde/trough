@@ -8,13 +8,13 @@ proof: formalized
 
 # 90.18 Schlessinger's theorem on prorepresentable functors
 
-Section 90.18 of the Stacks Project, [Tag 06JK](https://stacks.math.columbia.edu/tag/06JK). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 90.18 of the Stacks Project, [Tag 06JK](https://stacks.math.columbia.edu/tag/06JK). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 06JL, a lemma
 
 [Tag 06JL](https://stacks.math.columbia.edu/tag/06JL) in the Stacks Project.
 
-**`Deformation.isIso_of_isSmooth_of_tangent_bijective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/LiftsOfObjects/Smoothness/TangentIsomorphism.lean, line 409](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Deformation/LiftsOfObjects/Smoothness/TangentIsomorphism.lean#L409).
+**`Deformation.isIso_of_isSmooth_of_tangent_bijective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/LiftsOfObjects/Smoothness/TangentIsomorphism.lean, line 409](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Deformation/LiftsOfObjects/Smoothness/TangentIsomorphism.lean#L409).
 
 > **Stacks Project, Tag 06JL.** A smooth morphism of deformation functors whose differential
 > is bijective is an isomorphism.
@@ -36,7 +36,7 @@ public theorem isIso_of_isSmooth_of_tangent_bijective
 
 [Tag 06JM](https://stacks.math.columbia.edu/tag/06JM) in the Stacks Project.
 
-**`Deformation.isProrepresentable_iff_isDeformationFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Schlessinger/Prorepresentable.lean, line 1207](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Deformation/Schlessinger/Prorepresentable.lean#L1207). References: SGA 7 VI (2.18).
+**`Deformation.isProrepresentable_iff_isDeformationFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Schlessinger/Prorepresentable.lean, line 1207](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Deformation/Schlessinger/Prorepresentable.lean#L1207). References: SGA 7 VI (2.18).
 
 > **Schlessinger's theorem.** A set-valued functor on the category of Artinian local
 > `Λ`-algebras with residue field `k` is prorepresentable exactly when it is a deformation
@@ -74,4 +74,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 90.18, Tag 06JK](https://stacks.math.columbia.edu/tag/06JK)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

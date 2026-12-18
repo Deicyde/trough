@@ -8,13 +8,13 @@ proof: formalized
 
 # 61.24 Finite morphisms and pro-étale sites
 
-Section 61.24 of the Stacks Project, [Tag 09A7](https://stacks.math.columbia.edu/tag/09A7). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 61.24 of the Stacks Project, [Tag 09A7](https://stacks.math.columbia.edu/tag/09A7). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 09A8, a lemma
 
 [Tag 09A8](https://stacks.math.columbia.edu/tag/09A8) in the Stacks Project.
 
-**`AlgebraicGeometry.ProEtale.exact_smallProetalePushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/SiteFunctoriality/FinitePushforwardExact.lean, line 90](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/ProEtale/SiteFunctoriality/FinitePushforwardExact.lean#L90).
+**`AlgebraicGeometry.ProEtale.exact_smallProetalePushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/SiteFunctoriality/FinitePushforwardExact.lean, line 90](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/ProEtale/SiteFunctoriality/FinitePushforwardExact.lean#L90).
 
 > **Stacks 09A8.** For a finite morphism of schemes which is locally of finite presentation,
 > direct image of abelian sheaves along the induced morphism of small pro-étale sites is exact.
@@ -37,4 +37,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 61.24, Tag 09A7](https://stacks.math.columbia.edu/tag/09A7)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

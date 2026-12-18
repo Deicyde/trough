@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "000C",
@@ -2843,7 +2843,7 @@
     {
      "name": "CategoryTheory.Bicategory.TwoCommSq",
      "kind": "structure",
-     "line": 109,
+     "line": 102,
      "private": false,
      "doc": "A **2-commutative cone** over the cospan `(f, g)`: an object `pt` together with\n1-morphisms `fst : pt ⟶ x`, `snd : pt ⟶ y` and an invertible 2-morphism\n`iso : fst ≫ f ≅ snd ≫ g` filling the square.\n\n**Stacks 003O.** These are the objects of the 2-category of 2-commutative diagrams over\nthe cospan `(f, g)`.",
      "statement": "structure TwoCommSq (f : x ⟶ z) (g : y ⟶ z)",
@@ -2857,7 +2857,7 @@
     {
      "name": "CategoryTheory.Bicategory.TwoCommSq.PreHom",
      "kind": "structure",
-     "line": 131,
+     "line": 124,
      "private": false,
      "doc": "A **pre-morphism of cones** `T ⟶ S`: a 1-morphism `hom : T.pt ⟶ S.pt` together with\ninvertible comparison 2-cells `isoFst : T.fst ≅ hom ≫ S.fst`, `isoSnd : T.snd ≅ hom ≫ S.snd`\nsubject to the Stacks 003O compatibility square.\n\n**Stacks 003O.** These are the 1-morphisms of the 2-category of 2-commutative diagrams\n(`TwoCommSqBicat.bicategory`), before passing to classes modulo the 2-cell equivalence\n`TwoCommSq.PreHom.Rel`; the 2-morphisms between them are `TwoCommSq.PreHom.Hom₂`.",
      "statement": "structure TwoCommSq.PreHom (T S : TwoCommSq f g)",
@@ -2911,7 +2911,7 @@
     {
      "name": "CategoryTheory.Bicategory.IsFinalTwoCommSq",
      "kind": "structure",
-     "line": 379,
+     "line": 372,
      "private": false,
      "doc": "**Stacks 003Q.** A 2-commutative square `P` over `(f, g)` is a **2-fibre product** of `f`\nand `g`: a final object, in the sense of Stacks 003P, of the 2-category of 2-commutative\ndiagrams over `(f, g)` of Stacks 003O. That is, (1) every 2-commutative square `Q` has a\n1-morphism `preHom Q : Q ⟶ P`, and (2) any two 1-morphisms `F G : Q ⟶ P` are related by a\nunique 2-morphism `F ⟶ G` of Stacks 003O (4), which is then invertible\n(`CategoryTheory.Bicategory.IsFinalTwoCommSq.hom₂Iso`), so `F` and `G` are isomorphic by a\nunique 2-morphism. The `fst`, `snd` and `iso` fields of `P` are the projections `p`, `q` and\nthe invertible `ψ : f ∘ p ⟶ g ∘ q` of the source.",
      "statement": "structure IsFinalTwoCommSq (P : TwoCommSq f g)",
@@ -5404,7 +5404,7 @@
     {
      "name": "locallyCompactSpace_and_isRetrocompact_and_hasCofinalCompactRefinements",
      "kind": "theorem",
-     "line": 115,
+     "line": 107,
      "private": false,
      "doc": "**Stacks 0069.** Under hypotheses (H1) and (H2), `X` is locally quasi-compact, every\nquasi-compact open of `X` is retrocompact, and every quasi-compact open of `X` has a cofinal system\nof finite open coverings by quasi-compact opens with quasi-compact pairwise intersections.",
      "statement": "theorem locallyCompactSpace_and_isRetrocompact_and_hasCofinalCompactRefinements\n    (h1 : PrespectralSpace X) (h2 : QuasiSeparatedSpace X) :\n    LocallyCompactSpace X ∧\n    (∀ {U : Set X}, IsOpen U → IsCompact U → IsRetrocompact U) ∧\n    (∀ {U : Set X}, IsOpen U → IsCompact U → HasCofinalCompactRefinements U)",
@@ -9135,7 +9135,7 @@
     {
      "name": "Stacks.ModuleSkyscraper.pullbackStalkIso",
      "kind": "def",
-     "line": 470,
+     "line": 464,
      "private": false,
      "doc": "**Stacks 0098 for Mathlib's pullback of sheaves of modules on schemes.**  The stalk at `x`\nof the pullback along `f` is the base change of the stalk at `f x` along the stalk map of `f`:\n\n`(f^*N)_x = 𝒪_{X,x} ⊗_{𝒪_{Y,f x}} N_{f x}`,\n\nnaturally in `N`.  Both sides are left adjoints — `pullback f ⋙ stalk_x` by\n`Scheme.Modules.pullbackPushforwardAdjunction` composed with `modulesStalkSkyAdjunction`, and\n`stalk_{f x} ⋙ extendScalars` by `modulesStalkSkyAdjunction` composed with\n`ModuleCat.extendRestrictScalarsAdj` — and `pushSkyIso` identifies their right adjoints, so\n`CategoryTheory.conjugateIsoEquiv` identifies them.  No description of the sections of the\npullback, and no colimit interchange, is used.\n\n**On the covering set.**  Tag 0098 is also carried by\n`PullbackStalkTensor.stalkPullbackTensorIso`\n(`StacksFrontier/Topology/Sheaves/RingedSpace/ModulePullbackStalk.lean`), and the two\ndeclarations state different things, which is what the covering-set rule requires of a shared\ntag.  That one works over an arbitrary morphism of *ringed spaces* and computes the stalk of the\nhand-built model `O_X ⊗_{f^{-1}O_Y} f^{-1}G` of Tag 0095 (2), at a single object, as a linear\nequivalence; it does not know that model to be a pullback functor.  This one works over a\nmorphism of *schemes*, is about Mathlib's `Scheme.Modules.pullback` itself, and is natural in\n`N`.  Neither subsumes the other: the first is more general in its spaces, the second in what it\nidentifies.",
      "statement": "noncomputable def pullbackStalkIso :\n    modulesStalkFunctor Y (f x) ⋙ ModuleCat.extendScalars (f.stalkMap x).hom ≅\n      Scheme.Modules.pullback f ⋙ modulesStalkFunctor X x",
@@ -11206,7 +11206,7 @@
     {
      "name": "ExtensionByZeroModules.full_and_faithful_and_essImage_jShriek",
      "kind": "theorem",
-     "line": 395,
+     "line": 380,
      "private": false,
      "doc": "**Stacks 00AB.** Let `(X, 𝒪)` be a ringed space and let `j : (U, 𝒪|_U) → (X, 𝒪)` be an open\nsubspace. The extension-by-zero functor `j_! : Mod(𝒪|_U) ⥤ Mod(𝒪)` is fully faithful, and its\nessential image consists exactly of those sheaves `G` of `𝒪`-modules with `G_x = 0` for all\n`x ∈ X ∖ U`.\n\nThe stalk `G_x` is a module over the stalk `𝒪_x` whose underlying abelian group is the stalk of\nthe underlying abelian sheaf of `G` (Mathlib's `PresheafOfModules.instModuleStalk`), and a module\nis zero exactly when its underlying group is; so `G_x = 0` is expressed here as vanishing of that\nabelian group. The sheaf of rings is allowed to be non-commutative, which is more general than\nthe ringed spaces of the source.",
      "statement": "theorem full_and_faithful_and_essImage_jShriek :\n    (jShriek U O).Full ∧ (jShriek U O).Faithful ∧\n      ∀ G : SheafOfModules.{u} O, (jShriek U O).essImage G ↔\n        ∀ x : X, x ∉ U → IsZero (TopCat.Presheaf.stalk (X := X) G.val.presheaf x)",
@@ -11453,7 +11453,7 @@
     {
      "name": "ClosedImmersionSheaves.not_preservesColimitsOfShape_sheafPushforward",
      "kind": "theorem",
-     "line": 78,
+     "line": 77,
      "private": false,
      "doc": "**Stacks 00AI, first half.** For `i : Z ⟶ X` a closed embedding and `x ∈ X` outside the image\nof `i`, the pushforward `i_* : Sh(Z, Type) ⥤ Sh(X, Type)` does not preserve binary coproducts, i.e.\nit is not right exact.\n\nTake `F` to be the final sheaf `*` on `Z`. Stacks 00AE makes the stalk at `x` of `i_*G` terminal\nfor *every* sheaf `G` on `Z`, in particular for `G = F` and for `G = F ⨿ F`. Taking stalks of\nsheaves is a left adjoint, so it preserves the coproduct; if `i_*` preserved it too, the terminal\nset `(i_*(F ⨿ F))_x` would be the coproduct of the terminal set `(i_*F)_x` with itself, which\n`isEmpty_isTerminal_coprod_self` forbids.",
      "statement": "theorem not_preservesColimitsOfShape_sheafPushforward\n    (hi : IsClosedEmbedding (ConcreteCategory.hom i)) (x : X)\n    (hx : x ∉ Set.range (ConcreteCategory.hom i)) :\n    ¬ PreservesColimitsOfShape (Discrete WalkingPair) (Sheaf.pushforward (Type u) i)",
@@ -11472,7 +11472,7 @@
     {
      "name": "ClosedImmersionSheaves.not_isLeftAdjoint_sheafPushforward",
      "kind": "theorem",
-     "line": 111,
+     "line": 110,
      "private": false,
      "doc": "**Stacks 00AI, second half.** For `i : Z ⟶ X` a closed embedding and `x ∈ X` outside the image\nof `i`, the pushforward `i_* : Sh(Z, Type) ⥤ Sh(X, Type)` has no right adjoint: a functor with a\nright adjoint preserves all colimits, and `i_*` does not preserve binary coproducts.",
      "statement": "theorem not_isLeftAdjoint_sheafPushforward\n    (hi : IsClosedEmbedding (ConcreteCategory.hom i)) (x : X)\n    (hx : x ∉ Set.range (ConcreteCategory.hom i)) :\n    ¬ (Sheaf.pushforward (Type u) i).IsLeftAdjoint",
@@ -15561,7 +15561,7 @@
     {
      "name": "GenericFinitePresentation.generic_finite_presentation",
      "kind": "theorem",
-     "line": 662,
+     "line": 647,
      "private": false,
      "doc": "**Generic finite presentation.** An inclusion of domains of finite type admits nonzero\n`f ∈ R` and `g ∈ S` such that `R[1/f] → S[1/(fg)]` is of finite presentation.\nThe domain hypothesis on `R` follows from injectivity.",
      "statement": "theorem GenericFinitePresentation.generic_finite_presentation\n    {R S : Type*} [CommRing R] [CommRing S] [IsDomain S] [Algebra R S]\n    [Algebra.FiniteType R S] (hinj : Function.Injective (algebraMap R S)) :\n    ∃ (f : R) (g : S), f ≠ 0 ∧ g ≠ 0 ∧ (awayMapMul f g).FinitePresentation",
@@ -18870,7 +18870,7 @@
     {
      "name": "Algebra.IsGeometricallyReduced.of_perfectField",
      "kind": "theorem",
-     "line": 134,
+     "line": 135,
      "private": false,
      "doc": "Over a perfect field `k`, every reduced `k`-algebra is geometrically reduced.",
      "statement": "public theorem Algebra.IsGeometricallyReduced.of_perfectField (k S : Type*) [Field k]\n    [PerfectField k] [CommRing S] [Algebra k S] [IsReduced S] :\n    Algebra.IsGeometricallyReduced k S",
@@ -18884,7 +18884,7 @@
     {
      "name": "PerfectField.isReduced_tensorProduct",
      "kind": "theorem",
-     "line": 146,
+     "line": 147,
      "private": false,
      "doc": "Over a perfect field `k`, the tensor product of two reduced `k`-algebras is reduced.",
      "statement": "public theorem PerfectField.isReduced_tensorProduct (k R S : Type*) [Field k] [PerfectField k]\n    [CommRing R] [Algebra k R] [IsReduced R] [CommRing S] [Algebra k S] [IsReduced S] :\n    IsReduced (R ⊗[k] S)",
@@ -18898,7 +18898,7 @@
     {
      "name": "PerfectField.isReduced_tensorProduct_field",
      "kind": "theorem",
-     "line": 157,
+     "line": 158,
      "private": false,
      "doc": "Over a perfect field `k`, a reduced `k`-algebra `S` is geometrically reduced in the sense of\nDefinition 030S: `K ⊗[k] S` is reduced for every field extension `K/k`.",
      "statement": "public theorem PerfectField.isReduced_tensorProduct_field (k S : Type*) [Field k] [PerfectField k]\n    [CommRing S] [Algebra k S] [IsReduced S] (K : Type*) [Field K] [Algebra k K] :\n    IsReduced (K ⊗[k] S)",
@@ -18961,7 +18961,7 @@
     {
      "name": "existsUnique_mem_minimalPrimes_tensorProduct_of_isSepClosed",
      "kind": "theorem",
-     "line": 405,
+     "line": 404,
      "private": false,
      "doc": "**Stacks Tag 00I7.** Let `k` be a separably closed field and let `R`, `S` be\n`k`-algebras. If `R` and `S` each have a unique minimal prime, then so does `R ⊗_k S`.",
      "statement": "theorem existsUnique_mem_minimalPrimes_tensorProduct_of_isSepClosed (k : Type*) [Field k]\n    [IsSepClosed k] (R S : Type*) [CommRing R] [CommRing S] [Algebra k R] [Algebra k S]\n    (hR : ∃! p : Ideal R, p ∈ minimalPrimes R) (hS : ∃! p : Ideal S, p ∈ minimalPrimes S) :\n    ∃! p : Ideal (R ⊗[k] S), p ∈ minimalPrimes (R ⊗[k] S)",
@@ -18975,7 +18975,7 @@
     {
      "name": "irreducibleSpace_primeSpectrum_tensorProduct_of_isSepClosed",
      "kind": "theorem",
-     "line": 429,
+     "line": 428,
      "private": false,
      "doc": "**Stacks Tag 00I7**, in terms of spectra. Let `k` be a separably closed field and let `R`,\n`S` be `k`-algebras whose spectra are irreducible. Then the spectrum of `R ⊗_k S` is\nirreducible.",
      "statement": "theorem irreducibleSpace_primeSpectrum_tensorProduct_of_isSepClosed (k : Type*) [Field k]\n    [IsSepClosed k] (R S : Type*) [CommRing R] [CommRing S] [Algebra k R] [Algebra k S]\n    [IrreducibleSpace (PrimeSpectrum R)] [IrreducibleSpace (PrimeSpectrum S)] :\n    IrreducibleSpace (PrimeSpectrum (R ⊗[k] S))",
@@ -22252,7 +22252,7 @@
     {
      "name": "ext_annihilated",
      "kind": "theorem",
-     "line": 486,
+     "line": 395,
      "private": false,
      "doc": "**Stacks 00LV**.\nIf `x` annihilates `N` or `x` annihilates `M`, then `x` annihilates every Ext group\n$\\operatorname{Ext}^i_R(M, N)$.",
      "statement": "theorem ext_annihilated (M N : ModuleCat.{u} R) (x : R)\n    (h : x ∈ Module.annihilator R N ∨ x ∈ Module.annihilator R M) (i : ℕ) :\n    ∀ ξ : extModule M N i, x • ξ = 0",
@@ -23223,7 +23223,7 @@
     {
      "name": "Stacks.DeterminantalRank.injective_iff_rank_eq_and_annihilator_eq_bot",
      "file": "StacksFrontier/RingTheory/AutoAssociated.lean",
-     "line": 952,
+     "line": 954,
      "tier": "StacksFrontier",
      "comment": "(1) iff (2)",
      "ega": [],
@@ -23236,7 +23236,7 @@
     {
      "name": "Stacks.DeterminantalRank.injective_iff_rank_eq_and_contains_nonZeroDivisor",
      "file": "StacksFrontier/RingTheory/AutoAssociated.lean",
-     "line": 954,
+     "line": 956,
      "tier": "StacksFrontier",
      "comment": "(1) iff (3)",
      "ega": [],
@@ -23617,7 +23617,7 @@
     {
      "name": "Module.IsMaximalCohenMacaulay.of_isLocalization_atPrime_mvPolynomial",
      "kind": "theorem",
-     "line": 1576,
+     "line": 1575,
      "private": false,
      "doc": "**A polynomial algebra over a Noetherian Cohen–Macaulay ring is Cohen–Macaulay.** Let `R` be\na Noetherian ring all of whose local rings `R_𝔭` are Cohen–Macaulay, and let `σ` be finite. Then\nfor every prime `𝔮` of `R[x_i : i ∈ σ]`, every localization `S` of `R[x_i : i ∈ σ]` at `𝔮` is a\nCohen–Macaulay local ring.",
      "statement": "public theorem Module.IsMaximalCohenMacaulay.of_isLocalization_atPrime_mvPolynomial {R : Type*}\n    [CommRing R] [IsNoetherianRing R]\n    (hR :\n      ∀ (p : Ideal R) [p.IsPrime],\n        Module.IsMaximalCohenMacaulay (Localization.AtPrime p) (Localization.AtPrime p))\n    {σ : Type*} [Finite σ] (q : Ideal (MvPolynomial σ R)) [q.IsPrime] (S : Type*) [CommRing S]\n    [Algebra (MvPolynomial σ R) S] [IsLocalization.AtPrime S q] [IsLocalRing S] :\n    Module.IsMaximalCohenMacaulay S S",
@@ -23964,7 +23964,7 @@
     {
      "name": "IsRegularLocalRing.isDomain",
      "kind": "theorem",
-     "line": 779,
+     "line": 778,
      "private": false,
      "doc": "**A regular local ring is a domain.** If the maximal ideal of a Noetherian local ring `R` can\nbe generated by `dim R` elements, then `R` has no zero divisors.",
      "statement": "public theorem IsRegularLocalRing.isDomain (R : Type*) [CommRing R] [IsRegularLocalRing R] :\n    IsDomain R",
@@ -23998,7 +23998,7 @@
     {
      "name": "IsRegularLocalRing.isRegular_and_isRegularLocalRing_quotient_and_isMaximalCohenMacaulay",
      "kind": "theorem",
-     "line": 1038,
+     "line": 1037,
      "private": false,
      "doc": "**A minimal set of generators of the maximal ideal of a regular local ring is a regular\nsequence.** Let `(R, 𝔪)` be a regular local ring. Then every list `xs = x₁, …, x_d` generating\n`𝔪` of the minimal length `d = (𝔪).spanFinrank` is a regular sequence on `R`, and each initial\nquotient `R/(x₁, …, x_c)` is a regular local ring of dimension `d - c`; in particular `R` is\nCohen-Macaulay, that is, maximal Cohen-Macaulay over itself.",
      "statement": "public theorem isRegular_and_isRegularLocalRing_quotient_and_isMaximalCohenMacaulay\n    (R : Type*) [CommRing R] [IsRegularLocalRing R] :\n    (∀ xs : List R, Ideal.ofList xs = maximalIdeal R →\n        xs.length = (maximalIdeal R).spanFinrank →\n        RingTheory.Sequence.IsRegular R xs ∧\n          ∀ c ≤ xs.length, IsRegularLocalRing (R ⧸ Ideal.ofList (xs.take c)) ∧\n            ringKrullDim (R ⧸ Ideal.ofList (xs.take c)) + c = ringKrullDim R) ∧\n      Module.IsMaximalCohenMacaulay R R",
@@ -24028,7 +24028,7 @@
     {
      "name": "IsRegularLocalRing.exists_ofList_eq_maximalIdeal_length_eq_spanFinrank_and_ofList_take_eq",
      "kind": "theorem",
-     "line": 1403,
+     "line": 1402,
      "private": false,
      "doc": "**An ideal of a regular local ring with regular quotient is generated by part of a minimal\nset of generators of the maximal ideal.** Let `(R, 𝔪)` be a regular local ring and let `I` be an\nideal of `R` such that `R ⧸ I` is a regular local ring as well. Then there is a list\n`xs = x₁, …, x_d` generating `𝔪` of the minimal length `d = (𝔪).spanFinrank` and a `c ≤ d` with\n`I = (x₁, …, x_c)`; moreover `dim (R ⧸ I) + c = dim R`, i.e. `c = dim R - dim (R ⧸ I)`.",
      "statement": "public theorem exists_ofList_eq_maximalIdeal_length_eq_spanFinrank_and_ofList_take_eq\n    {R : Type*} [CommRing R] [IsRegularLocalRing R] (I : Ideal R)\n    (hI : IsRegularLocalRing (R ⧸ I)) :\n    ∃ xs : List R, Ideal.ofList xs = maximalIdeal R ∧\n      xs.length = (maximalIdeal R).spanFinrank ∧\n      ∃ c ≤ xs.length, Ideal.ofList (xs.take c) = I ∧\n        ringKrullDim (R ⧸ I) + c = ringKrullDim R",
@@ -25132,7 +25132,7 @@
     {
      "name": "MvPolynomial.isRegularRing_and_iSup_projectiveDimension_eq_and_isRegularLocalRing_localization",
      "kind": "theorem",
-     "line": 210,
+     "line": 214,
      "private": false,
      "doc": "**Stacks 00OQ.** A polynomial algebra `k[ι]` in finitely many variables over a field is a\nregular ring; its global dimension, the supremum of the projective dimensions of its modules, is\nthe number `Nat.card ι` of variables; and every localization of `k[ι]` at a maximal ideal is a\nregular local ring of dimension `Nat.card ι`.",
      "statement": "public theorem isRegularRing_and_iSup_projectiveDimension_eq_and_isRegularLocalRing_localization\n    (k : Type u) [Field k] (ι : Type v) [Finite ι] :\n    IsRegularRing (MvPolynomial ι k) ∧\n      (⨆ M : ModuleCat.{max u v} (MvPolynomial ι k), projectiveDimension M) =\n        (Nat.card ι : WithBot ℕ∞) ∧\n      ∀ (𝔪 : Ideal (MvPolynomial ι k)) [𝔪.IsMaximal] (A : Type w) [CommRing A]\n          [Algebra (MvPolynomial ι k) A] [IsLocalization.AtPrime A 𝔪],\n        IsRegularLocalRing A ∧ ringKrullDim A = (Nat.card ι : WithBot ℕ∞)",
@@ -25421,7 +25421,7 @@
     {
      "name": "Algebra.IsPushout.localKrullDim_comap_eq",
      "kind": "theorem",
-     "line": 570,
+     "line": 571,
      "private": false,
      "doc": "**Stacks 00P4.** Let `k` be a field, let `S` be a finite type `k`-algebra, let `K/k` be a\nfield extension and let `T = K ⊗_k S` be the base change, presented as a pushout square. Let\n`xK ∈ Spec T` be a point, with prime `q_K`, and let `x = comap (algebraMap S T) xK ∈ Spec S` be\nthe point of the prime `q = q_K ∩ S` that it lies over. Then `Spec S` has the same dimension at\n`x` as `Spec T` has at `xK`.",
      "statement": "public theorem localKrullDim_comap_eq (k K S T : Type*) [Field k] [Field K]\n    [CommRing S] [CommRing T] [Algebra k K] [Algebra k S] [Algebra k T] [Algebra K T]\n    [Algebra S T] [IsScalarTower k K T] [IsScalarTower k S T] [Algebra.IsPushout k K S T]\n    [Algebra.FiniteType k S] (xK : PrimeSpectrum T) :\n    TopologicalSpace.localKrullDim (PrimeSpectrum S)\n        (PrimeSpectrum.comap (algebraMap S T) xK) =\n      TopologicalSpace.localKrullDim (PrimeSpectrum T) xK",
@@ -25754,7 +25754,7 @@
     {
      "name": "exists_isDiscreteValuationRing_isFractionRing_of_not_isField",
      "kind": "theorem",
-     "line": 458,
+     "line": 461,
      "private": false,
      "doc": "**Stacks 00PH.** Let `R` be a Noetherian local domain with fraction field `K` which is not a\nfield, and let `L/K` be a finitely generated field extension. Then there is an `R`-subalgebra `A`\nof `L` which is a discrete valuation ring with fraction field `L` and which dominates `R`, the\nlast condition being `IsLocalHom (algebraMap R ↥A)`, that is `𝔪_A ∩ R = 𝔪_R`.",
      "statement": "public theorem exists_isDiscreteValuationRing_isFractionRing_of_not_isField\n    {R : Type*} [CommRing R] [IsDomain R] [IsNoetherianRing R] [IsLocalRing R]\n    (K : Type*) [Field K] [Algebra R K] [IsFractionRing R K]\n    {L : Type*} [Field L] [Algebra K L] [Algebra.EssFiniteType K L]\n    [Algebra R L] [IsScalarTower R K L] (hR : ¬ IsField R) :\n    ∃ A : Subalgebra R L, IsDiscreteValuationRing A ∧ IsFractionRing A L ∧\n      IsLocalHom (algebraMap R A)",
@@ -26585,7 +26585,7 @@
     {
      "name": "exists_essFiniteType_directedSystem_colimit",
      "kind": "theorem",
-     "line": 450,
+     "line": 453,
      "private": false,
      "doc": "A local homomorphism `φ : R → S` of local rings is the colimit, over a directed\nset `Λ`, of a system of local homomorphisms `ψ_λ : R_λ → S_λ` of local rings\nsuch that each `R_λ` is essentially of finite type over `ℤ` and each `S_λ` is\nessentially of finite type over `R_λ` (via `ψ_λ`).\n\nThe data is bundled in the existential as:\n* `Λ` with a `Preorder`, `Nonempty` and `IsDirectedOrder` instance — the\n  directed set;\n* `Rl`, `Sl` — the families of local rings, with their `CommRing` and\n  `IsLocalRing` structure;\n* `rf`, `sf` — the transition maps, forming directed systems (`dsR`, `dsS`);\n* `ψ` — the family of local homomorphisms (`instLH`), commuting with the\n  transition maps (`hψ`).\n\nCondition (1) is encoded by the existence of ring isomorphisms\n`eR : colim R_λ ≃+* R` and `eS : colim S_λ ≃+* S` identifying the colimit map\n`Ring.DirectLimit.map ψ hψ` with `φ`, i.e. `φ ∘ eR = eS ∘ (colim ψ)`.",
      "statement": "theorem exists_essFiniteType_directedSystem_colimit\n    (R S : Type u) [CommRing R] [CommRing S] [IsLocalRing R] [IsLocalRing S]\n    (φ : R →+* S) [IsLocalHom φ] :\n    ∃ (Λ : Type u) (instP : Preorder Λ),\n    ∃ (_ : Nonempty Λ) (_ : @IsDirectedOrder Λ instP.toLE)\n      (Rl : Λ → Type u) (Sl : Λ → Type u)\n      (_ : ∀ i, CommRing (Rl i)) (_ : ∀ i, CommRing (Sl i))\n      (rf : ∀ i j, i ≤ j → (Rl i →+* Rl j))\n      (sf : ∀ i j, i ≤ j → (Sl i →+* Sl j))\n      (_ : ∀ i, @IsLocalRing (Rl i) _)\n      (_ : ∀ i, @IsLocalRing (Sl i) _)\n      (ψ : ∀ i, Rl i →+* Sl i)\n      (_ : ∀ i, IsLocalHom (ψ i))\n      -- `rf`, `sf` form directed systems of rings\n      (_ : @DirectedSystem Λ instP Rl (fun i j h => ⇑(rf i j h)))\n      (_ : @DirectedSystem Λ instP Sl (fun i j h => ⇑(sf i j h)))\n      -- the squares commute: `ψ` is a morphism of directed systems\n      (hψ : ∀ i j (h : i ≤ j), (ψ j).comp (rf i j h) = (sf i j h).comp (ψ i)),\n      -- (1) the colimit of the system `R_λ → S_λ` is equal to `φ : R → S`\n      (∃ (eR : Ring.DirectLimit Rl (fun i j h => ⇑(rf i j h)) ≃+* R)\n         (eS : Ring.DirectLimit Sl (fun i j h => ⇑(sf i j h)) ≃+* S),\n         φ.comp eR.toRingHom = eS.toRingHom.comp (Ring.DirectLimit.map ψ hψ)) ∧\n      -- (2) each `R_λ` is essentially of finite type over `ℤ`\n      (∀ i, (Int.castRingHom (Rl i)).EssFiniteType) ∧\n      -- (3) each `S_λ` is essentially of finite type over `R_λ` (via `ψ_λ`)\n      (∀ i, (ψ i).EssFiniteType)",
@@ -26605,7 +26605,7 @@
     {
      "name": "exists_colimit_presentation_of_essFiniteType",
      "kind": "theorem",
-     "line": 1361,
+     "line": 1364,
      "private": false,
      "doc": "Let `φ : R → S` be a local homomorphism of local rings\nwhich is essentially of finite type.  Then `φ` is a filtered colimit of a system\nof local homomorphisms `φ_λ : R_λ → S_λ` of local rings, where each `R_λ` is\nessentially of finite type over `ℤ`, each `S_λ` is essentially of finite type\nover `R_λ`, and for `λ ≤ μ` the map `S_λ ⊗_{R_λ} R_μ → S_μ` realizes `S_μ` as a\nlocalization of a quotient of `S_λ ⊗_{R_λ} R_μ`.",
      "statement": "theorem exists_colimit_presentation_of_essFiniteType\n    (R S : Type) [CommRing R] [CommRing S] [Algebra R S]\n    [IsLocalRing R] [IsLocalRing S] (hφ : IsLocalHom (algebraMap R S))\n    (hft : Algebra.EssFiniteType R S) :\n    ∃ (Λ : Type) (_ : PartialOrder Λ) (_ : IsDirected Λ (· ≤ ·)) (_ : Nonempty Λ)\n      (Rf Sf : Λ ⥤ CommRingCat) (φsys : Rf ⟶ Sf),\n      -- each `R_λ`, `S_λ` is a local ring\n      (∀ i, IsLocalRing (Rf.obj i)) ∧ (∀ i, IsLocalRing (Sf.obj i)) ∧\n      -- each `φ_λ` is a local homomorphism\n      (∀ i, IsLocalHom (φsys.app i).hom) ∧\n      -- each transition map is a local homomorphism\n      (∀ (i j : Λ) (h : i ≤ j), IsLocalHom (Rf.map h.hom).hom) ∧\n      (∀ (i j : Λ) (h : i ≤ j), IsLocalHom (Sf.map h.hom).hom) ∧\n      -- (1) the colimit of the system is `φ : R → S` (up to canonical isomorphism)\n      (∃ (iR : colimit Rf ≅ CommRingCat.of R) (iS : colimit Sf ≅ CommRingCat.of S),\n        iR.inv ≫ colimMap φsys ≫ iS.hom = CommRingCat.ofHom (algebraMap R S)) ∧\n      -- (2) each `R_λ` is essentially of finite type over `ℤ`\n      (∀ i, Algebra.EssFiniteType ℤ (Rf.obj i)) ∧\n      -- (3) each `S_λ` is essentially of finite type over `R_λ`\n      (∀ i, letI : Algebra (Rf.obj i) (Sf.obj i) := (φsys.app i).hom.toAlgebra\n        Algebra.EssFiniteType (Rf.obj i) (Sf.obj i)) ∧\n      -- (4) for `i ≤ j`, `S_j` is the localization of a quotient of `S_i ⊗_{R_i} R_j`\n      (∀ (i j : Λ) (h : i ≤ j), Stacks.EssentialFiniteness.LocalColimit.LocalizationOfQuotient φsys\n        h)",
@@ -26848,7 +26848,7 @@
     {
      "name": "Module.flat_algebra_and_flat_of_flat_quotient_maximalIdeal",
      "kind": "theorem",
-     "line": 351,
+     "line": 353,
      "private": false,
      "doc": "**Critère de platitude par fibres.** Let `R → S → S'` be local homomorphisms of\nlocal rings with `R → S` and `R → S'` essentially of finite presentation, let `𝔪` be the maximal\nideal of `R`, and let `M` be a nonzero `S'`-module of finite presentation over `S'`. If the fibre\n`M/𝔪M` is flat over `S/𝔪S` and `M` is flat over `R`, then `S` is flat over `R` and `M` is flat\nover `S`.\n\nHere `𝔪S` is `Ideal.map (algebraMap R S) (maximalIdeal R)` and `M/𝔪M` is `M ⧸ 𝔪S • ⊤` taken over\n`S`, so that it is a module over `S/𝔪S`.",
      "statement": "public theorem Module.flat_algebra_and_flat_of_flat_quotient_maximalIdeal\n    {R S S' M : Type*} [CommRing R] [CommRing S] [CommRing S']\n    [IsLocalRing R] [IsLocalRing S] [IsLocalRing S']\n    [Algebra R S] [Algebra S S'] [Algebra R S'] [IsScalarTower R S S']\n    [IsLocalHom (algebraMap R S)] [IsLocalHom (algebraMap S S')]\n    [AddCommGroup M] [Module R M] [Module S M] [Module S' M]\n    [IsScalarTower R S M] [IsScalarTower S S' M]\n    [Module.FinitePresentation S' M] [Nontrivial M]\n    [Module.Flat (S ⧸ (maximalIdeal R).map (algebraMap R S))\n      (M ⧸ ((maximalIdeal R).map (algebraMap R S) • (⊤ : Submodule S M)))]\n    [Module.Flat R M]\n    (hS : (algebraMap R S).EssentiallyOfFinitePresentation)\n    (hS' : (algebraMap R S').EssentiallyOfFinitePresentation) :\n    Module.Flat R S ∧ Module.Flat S M",
@@ -27992,7 +27992,7 @@
     {
      "name": "NaiveCotangent.nlMap_canonical_isQuasiIso",
      "kind": "theorem",
-     "line": 559,
+     "line": 558,
      "private": false,
      "doc": "**Comparison with the canonical complex.** Any morphism of presentations `varphi` from a\npresentation `α` of `S/R` to the canonical presentation `α_can : R[S] → S` induces a\nquasi-isomorphism `NL(α) → NL_{S/R}`.",
      "statement": "theorem nlMap_canonical_isQuasiIso (P : Generators R S ι) (φ : P.Hom (canonicalGenerators R S)) :\n    IsQuasiIso (nlMap P (canonicalGenerators R S) φ)",
@@ -28391,7 +28391,7 @@
     {
      "name": "Algebra.Generators.tfae_isGlobalCompleteIntersection_away",
      "kind": "theorem",
-     "line": 494,
+     "line": 491,
      "private": false,
      "doc": "**The complete intersection criterion at a prime.** Let `k` be a field, let `S = k[x_i]/I` be a\npresented `k`-algebra with finitely many variables, let `q` be a prime of `S`, let `q'` be the\ncorresponding prime of `k[x_i]` and let `c` be the codimension, `height q' = height q + c`. Write\n`A = k[x_i]_{q'}` and `I_A = I_{q'}`. Then the following are equivalent:\n\n1. there is a `g ∈ S`, `g ∉ q`, such that `S_g` is a global complete intersection over `k`;\n2. the ideal `I_A` can be generated by `c` elements;\n3. the conormal module `I_A/I_A²` can be generated by `c` elements over `A/I_A`;\n4. the conormal module `I_A/I_A²` is a free `A/I_A`-module of rank `c`;\n5. the ideal `I_A` can be generated by a regular sequence in the regular local ring `A`.\n\nItems (3) and (4) are stated for the conormal module of `I_A` over `A/I_A`, which agrees with\n`(I/I²)_q` over `S_q`: `A/I_A` is the localization `S_q` (this is\n`ringKrullDim_quotient_map_ker_eq_height`), and `I_A/I_A²` is `(I/I²)_q`, localization being flat.\n\nThe closing assertion of the lemma, that any `c` elements of `I_A` generating `I_A/q'I_A` form a\nregular sequence in `A`, is the second conjunct of\n`Algebra.Generators.spanFinrank_ker_map_le_iff_exists_isRegular`.",
      "statement": "theorem Algebra.Generators.tfae_isGlobalCompleteIntersection_away\n    (k : Type u) [Field k] (S : Type v) [CommRing S] [Algebra k S]\n    {ι : Type w} [Finite ι] (P : Algebra.Generators k S ι)\n    (q : Ideal S) [q.IsPrime] (c : ℕ)\n    (hc : (q.comap (algebraMap P.Ring S)).height = q.height + c)\n    (A : Type*) [CommRing A] [Algebra P.Ring A]\n    [IsLocalization.AtPrime A (q.comap (algebraMap P.Ring S))] :\n    List.TFAE\n      [∃ g ∉ q, IsGlobalCompleteIntersection k (Localization.Away g),\n        Submodule.spanFinrank (P.ker.map (algebraMap P.Ring A)) ≤ c,\n        (⊤ : Submodule (A ⧸ P.ker.map (algebraMap P.Ring A))\n            (P.ker.map (algebraMap P.Ring A)).Cotangent).spanFinrank ≤ c,\n        Module.Free (A ⧸ P.ker.map (algebraMap P.Ring A))\n              (P.ker.map (algebraMap P.Ring A)).Cotangent ∧\n          Module.finrank (A ⧸ P.ker.map (algebraMap P.Ring A))\n            (P.ker.map (algebraMap P.Ring A)).Cotangent = c,\n        ∃ rs : List A, IsRegular A rs ∧\n          Ideal.ofList rs = P.ker.map (algebraMap P.Ring A)]",
@@ -28459,7 +28459,7 @@
     {
      "name": "IsRegularLocalRing.exists_isRegular_ker_tfae",
      "kind": "theorem",
-     "line": 2065,
+     "line": 2064,
      "private": false,
      "doc": "**Stacks 00SE.** Let `A → B → C` be surjective local ring homomorphisms with `A` and `B`\nregular local rings. Then the following are equivalent: `Ker(A → C)` is generated by a regular\nsequence; `Ker(A → C)` is generated by `dim A - dim C` elements; `Ker(B → C)` is generated by a\nregular sequence; `Ker(B → C)` is generated by `dim B - dim C` elements.\n\nBeing generated by `n` elements is `Submodule.spanFinrank ≤ n`, stated here in the equivalent\nadditive form `dim C + spanFinrank (Ker) = dim A` (respectively `= dim B`), since the reverse\ninequality is Krull's height theorem. See the module docstring.",
      "statement": "public theorem IsRegularLocalRing.exists_isRegular_ker_tfae\n    {A B C : Type*} [CommRing A] [CommRing B] [CommRing C]\n    [IsRegularLocalRing A] [IsRegularLocalRing B] [Nontrivial C]\n    {f : A →+* B} {g : B →+* C} (hf : Function.Surjective f) (hg : Function.Surjective g) :\n    List.TFAE\n      [∃ rs : List A, RingTheory.Sequence.IsRegular A rs ∧\n          Ideal.ofList rs = RingHom.ker (g.comp f),\n        ringKrullDim C + (RingHom.ker (g.comp f)).spanFinrank = ringKrullDim A,\n        ∃ rs : List B, RingTheory.Sequence.IsRegular B rs ∧ Ideal.ofList rs = RingHom.ker g,\n        ringKrullDim C + (RingHom.ker g).spanFinrank = ringKrullDim B]",
@@ -28479,10 +28479,10 @@
     {
      "name": "IsCompleteIntersection.tfae",
      "kind": "theorem",
-     "line": 1011,
+     "line": 1003,
      "private": false,
      "doc": "Let `k` be a field and let `S` be a local `k`-algebra essentially of finite\ntype over `k`. The following are equivalent: `S` is a complete intersection over `k`; for every\nsurjection `f : R →ₐ[k] S` with `R` a regular local `k`-algebra essentially of finite type over\n`k` the ideal `Ker f` is generated by a regular sequence; for some such surjection `Ker f` is\ngenerated by `dim R - dim S` elements; `S` is a localization of a global complete intersection\nover `k` at a prime; and `S` is a localization of a local complete intersection over `k` at a\nprime.\n\n`Generated by dim R - dim S elements` is the additive equality\n`dim S + spanFinrank (Ker f) = dim R`, and items (4) and (5) exhibit `S` as a localization by an\ninstance rather than by an isomorphism with `Localization.AtPrime`.",
-     "statement": "public theorem IsCompleteIntersection.tfae (k : Type u) [Field k] (S : Type v) [CommRing S]\n    [Algebra k S] [IsLocalRing S] [Algebra.EssFiniteType k S] :\n    List.TFAE\n      [IsCompleteIntersection k S,\n        ∀ (R : Type (max u w)) (_ : CommRing R) (_ : Algebra k R) (_ : IsRegularLocalRing R)\n          (_ : Algebra.EssFiniteType k R) (f : R →ₐ[k] S),\n          Function.Surjective f →\n            ∃ rs : List R, RingTheory.Sequence.IsRegular R rs ∧ Ideal.ofList rs = RingHom.ker f,\n        ∃ (R : Type u) (_ : CommRing R) (_ : Algebra k R) (_ : IsRegularLocalRing R) (_ :\n          Algebra.EssFiniteType k R) (f : R →ₐ[k] S),\n          Function.Surjective f ∧ ringKrullDim S + (RingHom.ker f).spanFinrank = ringKrullDim R,\n        ∃ (A : Type u) (_ : CommRing A) (_ : Algebra k A) (_ : Algebra A S) (_ :\n          IsScalarTower k A S) (a : Ideal A) (_ : a.IsPrime),\n          IsGlobalCompleteIntersection k A ∧ IsLocalization.AtPrime S a,\n        ∃ (A : Type u) (_ : CommRing A) (_ : Algebra k A) (_ : Algebra A S) (_ :\n          IsScalarTower k A S) (a : Ideal A) (_ : a.IsPrime),\n          IsLocalCompleteIntersection k A ∧ IsLocalization.AtPrime S a]",
+     "statement": "public theorem IsCompleteIntersection.tfae (k : Type u) [Field k] (S : Type v) [CommRing S]\n    [Algebra k S] [IsLocalRing S] [Algebra.EssFiniteType k S] :\n    List.TFAE\n      [IsCompleteIntersection k S,\n        ∀ (R : Type (max u w)) (_ : CommRing R) (_ : Algebra k R) (_ : IsRegularLocalRing R)\n          (_ : Algebra.EssFiniteType k R) (f : R →ₐ[k] S),\n          Function.Surjective f →\n            ∃ rs : List R, RingTheory.Sequence.IsRegular R rs ∧\n              Ideal.ofList rs = RingHom.ker (f : R →+* S),\n        ∃ (R : Type u) (_ : CommRing R) (_ : Algebra k R) (_ : IsRegularLocalRing R) (_ :\n          Algebra.EssFiniteType k R) (f : R →ₐ[k] S),\n          Function.Surjective f ∧\n            ringKrullDim S + (RingHom.ker (f : R →+* S)).spanFinrank = ringKrullDim R,\n        ∃ (A : Type u) (_ : CommRing A) (_ : Algebra k A) (_ : Algebra A S) (_ :\n          IsScalarTower k A S) (a : Ideal A) (_ : a.IsPrime),\n          IsGlobalCompleteIntersection k A ∧ IsLocalization.AtPrime S a,\n        ∃ (A : Type u) (_ : CommRing A) (_ : Algebra k A) (_ : Algebra A S) (_ :\n          IsScalarTower k A S) (a : Ideal A) (_ : a.IsPrime),\n          IsLocalCompleteIntersection k A ∧ IsLocalization.AtPrime S a]",
      "sorry": false,
      "ega": [
       {
@@ -28504,7 +28504,7 @@
     {
      "name": "IsCompleteIntersection.localization_atPrime_tfae_generators",
      "kind": "theorem",
-     "line": 684,
+     "line": 675,
      "private": false,
      "doc": "Let `k` be a field, let `S` be a finite type `k`-algebra and let `q` be a prime of `S`. The\nfollowing are equivalent:\n\n1. the local ring `S_q` is a complete intersection over `k`;\n2. `S_g` is a local complete intersection over `k` for some `g ∈ S`, `g ∉ q`;\n3. `S_g` is a global complete intersection over `k` for some `g ∈ S`, `g ∉ q`;\n4. for every presentation `S = k[x_i]/I` in finitely many variables, with `q' ⊆ k[x_i]` the prime\n   corresponding to `q` and `c` the codimension, `height q' = height q + c`, all of the equivalent\n   conditions (1)-(5) of Stacks 00SC hold: `S_g` is a global complete intersection for some\n   `g ∉ q`; `I_{q'}` is generated by `c` elements; the conormal module of `I_{q'}` is generated\n   by `c` elements; it is free of rank `c`; and `I_{q'}` is generated by a regular sequence in\n   `k[x_i]_{q'}`.\n\nEntries 5-9 of the list are item (4) with a single one of the conditions (1)-(5) of 00SC, in\norder: for every presentation, that one condition holds.",
      "statement": "public theorem IsCompleteIntersection.localization_atPrime_tfae_generators (k : Type u) [Field k]\n    (S : Type v) [CommRing S] [Algebra k S] [Algebra.FiniteType k S] (q : Ideal S) [q.IsPrime]\n    (Sq : Type*) [CommRing Sq] [Algebra S Sq] [IsLocalization.AtPrime Sq q] [Algebra k Sq]\n    [IsScalarTower k S Sq] :\n    List.TFAE\n      [IsCompleteIntersection k Sq, ∃ g ∉ q, IsLocalCompleteIntersection k (Localization.Away g),\n        ∃ g ∉ q, IsGlobalCompleteIntersection k (Localization.Away g),\n        ∀ (ι : Type w) [Finite ι] (P : Algebra.Generators k S ι) (A : Type (max u w)) [CommRing A]\n          [Algebra P.Ring A] [IsLocalization.AtPrime A (q.comap (algebraMap P.Ring S))] (c : ℕ),\n          (q.comap (algebraMap P.Ring S)).height = q.height + c →\n            (∃ g ∉ q, IsGlobalCompleteIntersection k (Localization.Away g)) ∧\n            Submodule.spanFinrank (P.ker.map (algebraMap P.Ring A)) ≤ c ∧\n            (⊤ : Submodule (A ⧸ P.ker.map (algebraMap P.Ring A))\n                (P.ker.map (algebraMap P.Ring A)).Cotangent).spanFinrank ≤ c ∧\n            (Module.Free (A ⧸ P.ker.map (algebraMap P.Ring A))\n                (P.ker.map (algebraMap P.Ring A)).Cotangent ∧\n              Module.finrank (A ⧸ P.ker.map (algebraMap P.Ring A))\n                (P.ker.map (algebraMap P.Ring A)).Cotangent = c) ∧\n            ∃ rs : List A,\n              RingTheory.Sequence.IsRegular A rs ∧\n                Ideal.ofList rs = P.ker.map (algebraMap P.Ring A),\n        ∀ (ι : Type w) [Finite ι] (P : Algebra.Generators k S ι) (A : Type (max u w)) [CommRing A]\n          [Algebra P.Ring A] [IsLocalization.AtPrime A (q.comap (algebraMap P.Ring S))] (c : ℕ),\n          (q.comap (algebraMap P.Ring S)).height = q.height + c →\n            ∃ g ∉ q, IsGlobalCompleteIntersection k (Localization.Away g),\n        ∀ (ι : Type w) [Finite ι] (P : Algebra.Generators k S ι) (A : Type (max u w)) [CommRing A]\n          [Algebra P.Ring A] [IsLocalization.AtPrime A (q.comap (algebraMap P.Ring S))] (c : ℕ),\n          (q.comap (algebraMap P.Ring S)).height = q.height + c →\n            Submodule.spanFinrank (P.ker.map (algebraMap P.Ring A)) ≤ c,\n        ∀ (ι : Type w) [Finite ι] (P : Algebra.Generators k S ι) (A : Type (max u w)) [CommRing A]\n          [Algebra P.Ring A] [IsLocalization.AtPrime A (q.comap (algebraMap P.Ring S))] (c : ℕ),\n          (q.comap (algebraMap P.Ring S)).height = q.height + c →\n            (⊤ : Submodule (A ⧸ P.ker.map (algebraMap P.Ring A))\n                (P.ker.map (algebraMap P.Ring A)).Cotangent).spanFinrank ≤ c,\n        ∀ (ι : Type w) [Finite ι] (P : Algebra.Generators k S ι) (A : Type (max u w)) [CommRing A]\n          [Algebra P.Ring A] [IsLocalization.AtPrime A (q.comap (algebraMap P.Ring S))] (c : ℕ),\n          (q.comap (algebraMap P.Ring S)).height = q.height + c →\n            Module.Free (A ⧸ P.ker.map (algebraMap P.Ring A))\n                (P.ker.map (algebraMap P.Ring A)).Cotangent ∧\n              Module.finrank (A ⧸ P.ker.map (algebraMap P.Ring A))\n                (P.ker.map (algebraMap P.Ring A)).Cotangent = c,\n        ∀ (ι : Type w) [Finite ι] (P : Algebra.Generators k S ι) (A : Type (max u w)) [CommRing A]\n          [Algebra P.Ring A] [IsLocalization.AtPrime A (q.comap (algebraMap P.Ring S))] (c : ℕ),\n          (q.comap (algebraMap P.Ring S)).height = q.height + c →\n            ∃ rs : List A,\n              RingTheory.Sequence.IsRegular A rs ∧\n                Ideal.ofList rs = P.ker.map (algebraMap P.Ring A)]",
@@ -28529,7 +28529,7 @@
     {
      "name": "IsLocalCompleteIntersection.tfae",
      "kind": "theorem",
-     "line": 818,
+     "line": 809,
      "private": false,
      "doc": "Let `k` be a field and let `S` be a finite type `k`-algebra. Then: `S` is a\nlocal complete intersection over `k`; every local ring of `S` is a complete intersection over\n`k`; and every localization of `S` at a maximal ideal is a complete intersection over `k` — are\nall equivalent. The local rings in the last two items are abstract localizations of `S`, carrying\nthe `k`-algebra structure induced from `S`.",
      "statement": "public theorem IsLocalCompleteIntersection.tfae (k : Type u) [Field k] (S : Type v) [CommRing S]\n    [Algebra k S] [Algebra.FiniteType k S] :\n    List.TFAE\n      [IsLocalCompleteIntersection k S,\n        ∀ (q : Ideal S) [q.IsPrime] (Sq : Type v) [CommRing Sq] [Algebra S Sq]\n          [IsLocalization.AtPrime Sq q] [Algebra k Sq] [IsScalarTower k S Sq],\n          IsCompleteIntersection k Sq,\n        ∀ (m : Ideal S) [m.IsMaximal] (Sm : Type v) [CommRing Sm] [Algebra S Sm]\n          [IsLocalization.AtPrime Sm m] [Algebra k Sm] [IsScalarTower k S Sm],\n          IsCompleteIntersection k Sm]",
@@ -28836,7 +28836,7 @@
     {
      "name": "Algebra.Presentation.IsRelativeGlobalCompleteIntersection.baseChange_and_localizationAwayComp_and_localizationBase",
      "kind": "theorem",
-     "line": 607,
+     "line": 609,
      "private": false,
      "doc": "Let `S = R[x_1, …, x_n]/(f_1, …, f_c)` be a relative global complete intersection, presented\nby `P` with `n` variables and `c` relations. Then\n\n1. for any ring map `R → R'` the presentation `R' ⊗_R S = R'[x_1, …, x_n]/(f_1, …, f_c)` with `n`\n   variables and `c` relations is a relative global complete intersection over `R'`;\n2. for any `g ∈ S` which is the image of `h ∈ R[x_1, …, x_n]`, the presentation\n   `S_g = R[x_1, …, x_n, x_{n+1}]/(f_1, …, f_c, h x_{n+1} - 1)` with `n + 1` variables and `c + 1`\n   relations is a relative global complete intersection over `R`;\n3. if `R → S` factors as `R → Rₘ → S` through a localization `Rₘ` of `R`, the presentation\n   `S = Rₘ[x_1, …, x_n]/(f_1, …, f_c)` with `n` variables and `c` relations is a relative global\n   complete intersection over `Rₘ`.",
      "statement": "theorem baseChange_and_localizationAwayComp_and_localizationBase :\n    (∀ (R' : Type*) [CommRing R'] [Algebra R R'],\n        (P.baseChange R').IsRelativeGlobalCompleteIntersection) ∧\n      (∀ (h : P.Ring) (T : Type*) [CommRing T] [Algebra S T] [Algebra R T] [IsScalarTower R S T]\n        [IsLocalization.Away (algebraMap P.Ring S h) T],\n          (P.localizationAwayComp h T).IsRelativeGlobalCompleteIntersection) ∧\n      (∀ (M : Submonoid R) (Rₘ : Type*) [CommRing Rₘ] [Algebra R Rₘ] [IsLocalization M Rₘ]\n        [Algebra Rₘ S] [IsScalarTower R Rₘ S],\n          (P.localizationBase M Rₘ).IsRelativeGlobalCompleteIntersection)",
@@ -28856,7 +28856,7 @@
     {
      "name": "Algebra.Presentation.exists_sub_one_mem_map_isRelativeGlobalCompleteIntersection",
      "kind": "theorem",
-     "line": 722,
+     "line": 725,
      "private": false,
      "doc": "Let `S = R[x_1, …, x_n]/(f_1, …, f_c)`, presented by `P`, and let `I ⊆ R`\nbe an ideal such that the fibres of `Spec(S/IS) → Spec(R/I)` have dimension `n - c`, that is, every\nnonempty fibre of `Spec(S) → Spec(R)` over a prime `𝔭 ⊇ I` has dimension `n - c`. Then there is an\n`h ∈ R[x_1, …, x_n]` whose image `g ∈ S` maps to `1 ∈ S/IS`, such that\n`S_g = R[x_1, …, x_n, x_{n+1}]/(f_1, …, f_c, h x_{n+1} - 1)` is a relative global complete\nintersection with this presentation.",
      "statement": "theorem Algebra.Presentation.exists_sub_one_mem_map_isRelativeGlobalCompleteIntersection\n    {R S : Type*} [CommRing R] [CommRing S] [Algebra R S] {ι σ : Type*} [Finite ι] [Finite σ]\n    (P : Algebra.Presentation R S ι σ) (I : Ideal R)\n    (hI : ∀ (p : Ideal R) [p.IsPrime], I ≤ p → Nontrivial (p.Fiber S) →\n      ringKrullDim (p.Fiber S) + ((Nat.card σ : ℕ) : WithBot ℕ∞) =\n        ((Nat.card ι : ℕ) : WithBot ℕ∞)) :\n    ∃ h : P.Ring, algebraMap P.Ring S h - 1 ∈ I.map (algebraMap R S) ∧\n      (P.localizationAwayComp h\n        (Localization.Away (algebraMap P.Ring S h))).IsRelativeGlobalCompleteIntersection",
@@ -28870,7 +28870,7 @@
     {
      "name": "Algebra.Presentation.exists_isUnit_fiber_isRelativeGlobalCompleteIntersection",
      "kind": "theorem",
-     "line": 779,
+     "line": 782,
      "private": false,
      "doc": "Let `S = R[x_1, …, x_n]/(f_1, …, f_c)`, presented by `P`, and let `𝔭` be a\nprime of `R` with `dim(S ⊗_R κ(𝔭)) = n - c`. Then there is an `h ∈ R[x_1, …, x_n]` whose image\n`g ∈ S` maps to a unit of `S ⊗_R κ(𝔭)`, such that\n`S_g = R[x_1, …, x_n, x_{n+1}]/(f_1, …, f_c, h x_{n+1} - 1)` is a relative global complete\nintersection with this presentation.",
      "statement": "theorem Algebra.Presentation.exists_isUnit_fiber_isRelativeGlobalCompleteIntersection\n    {R S : Type*} [CommRing R] [CommRing S] [Algebra R S] {ι σ : Type*} [Finite ι] [Finite σ]\n    (P : Algebra.Presentation R S ι σ) (p : Ideal R) [p.IsPrime]\n    (hp : ringKrullDim (p.Fiber S) + ((Nat.card σ : ℕ) : WithBot ℕ∞) =\n      ((Nat.card ι : ℕ) : WithBot ℕ∞)) :\n    ∃ h : P.Ring, IsUnit (Algebra.TensorProduct.includeRight (R := R) (A := p.ResidueField)\n        (algebraMap P.Ring S h)) ∧\n      (P.localizationAwayComp h\n        (Localization.Away (algebraMap P.Ring S h))).IsRelativeGlobalCompleteIntersection",
@@ -28884,7 +28884,7 @@
     {
      "name": "Algebra.Presentation.exists_notMem_isRelativeGlobalCompleteIntersection",
      "kind": "theorem",
-     "line": 825,
+     "line": 831,
      "private": false,
      "doc": "Let `S = R[x_1, …, x_n]/(f_1, …, f_c)`, presented by `P`, and let `𝔮` be a\nprime of `S` with `dim_𝔮(S/R) = n - c`. Then there is an `h ∈ R[x_1, …, x_n]` whose image `g ∈ S`\nis not in `𝔮`, such that\n`S_g = R[x_1, …, x_n, x_{n+1}]/(f_1, …, f_c, h x_{n+1} - 1)` is a relative global complete\nintersection with this presentation.",
      "statement": "theorem Algebra.Presentation.exists_notMem_isRelativeGlobalCompleteIntersection\n    {R S : Type*} [CommRing R] [CommRing S] [Algebra R S] {ι σ : Type*} [Finite ι] [Finite σ]\n    (P : Algebra.Presentation R S ι σ) (q : Ideal S) [q.IsPrime]\n    (hq : Algebra.relativeDimensionAt R q + ((Nat.card σ : ℕ) : WithBot ℕ∞) =\n      ((Nat.card ι : ℕ) : WithBot ℕ∞)) :\n    ∃ h : P.Ring, algebraMap P.Ring S h ∉ q ∧\n      (P.localizationAwayComp h\n        (Localization.Away (algebraMap P.Ring S h))).IsRelativeGlobalCompleteIntersection",
@@ -28904,7 +28904,7 @@
     {
      "name": "Algebra.Presentation.exists_fg_isRelativeGlobalCompleteIntersection_naive",
      "kind": "theorem",
-     "line": 697,
+     "line": 704,
      "private": false,
      "doc": "**Stacks 00SU.** Let `S = R[x_1, …, x_n]/(f_1, …, f_c)` be a relative global complete\nintersection. There is a finite type `ℤ`-subalgebra `R₀ ⊆ R` with `f_k ∈ R₀[x_1, …, x_n]` such\nthat `S₀ = R₀[x_1, …, x_n]/(f_1, …, f_c)` is a relative global complete intersection.",
      "statement": "theorem Algebra.Presentation.exists_fg_isRelativeGlobalCompleteIntersection_naive\n    {R S : Type*} [CommRing R] [CommRing S] [Algebra R S] {ι σ : Type*} [Finite ι] [Finite σ]\n    (P : Algebra.Presentation R S ι σ) [P.IsRelativeGlobalCompleteIntersection] :\n    ∃ (R₀ : Subalgebra ℤ R) (_ : R₀.FG) (f₀ : σ → MvPolynomial ι R₀),\n      (∀ j, MvPolynomial.map (algebraMap R₀ R) (f₀ j) = P.relation j) ∧\n        (Algebra.Presentation.naive (v := f₀)).IsRelativeGlobalCompleteIntersection",
@@ -29012,7 +29012,7 @@
     {
      "name": "Algebra.IsRelativeGlobalCompleteIntersection.comp",
      "kind": "theorem",
-     "line": 476,
+     "line": 483,
      "private": false,
      "doc": "**Stacks 00SZ (2).** If `R → S` and `S → S'` are relative global complete intersections,\nthen so is `R → S'`.",
      "statement": "theorem Algebra.IsRelativeGlobalCompleteIntersection.comp (R S S' : Type*) [CommRing R]\n    [CommRing S] [CommRing S'] [Algebra R S] [Algebra S S'] [Algebra R S'] [IsScalarTower R S S']\n    [Algebra.IsRelativeGlobalCompleteIntersection R S]\n    [Algebra.IsRelativeGlobalCompleteIntersection S S'] :\n    Algebra.IsRelativeGlobalCompleteIntersection R S'",
@@ -29026,7 +29026,7 @@
     {
      "name": "Algebra.Syntomic.comp",
      "kind": "theorem",
-     "line": 489,
+     "line": 496,
      "private": false,
      "doc": "**Stacks 00SZ (1).** If `R → S` and `S → S'` are syntomic, then so is `R → S'`.",
      "statement": "theorem Algebra.Syntomic.comp (R S S' : Type*) [CommRing R] [CommRing S] [CommRing S']\n    [Algebra R S] [Algebra S S'] [Algebra R S'] [IsScalarTower R S S'] [Algebra.Syntomic R S]\n    [Algebra.Syntomic S S'] : Algebra.Syntomic R S'",
@@ -29046,7 +29046,7 @@
     {
      "name": "Algebra.Syntomic.exists_span_eq_top_algEquiv_quotient",
      "kind": "theorem",
-     "line": 851,
+     "line": 861,
      "private": false,
      "doc": "**Stacks 00T0.** Let `I ⊆ R` be an ideal and let `R/I → S̄` be syntomic. There are\nelements `ḡ_i ∈ S̄` generating the unit ideal such that every `S̄_{ḡ_i}` is isomorphic to\n`S_i/IS_i` for a relative global complete intersection `S_i` over `R`.",
      "statement": "theorem Algebra.Syntomic.exists_span_eq_top_algEquiv_quotient {R : Type u} [CommRing R]\n    (I : Ideal R) {S : Type v} [CommRing S] [Algebra R S] [Algebra (R ⧸ I) S]\n    [IsScalarTower R (R ⧸ I) S] [Algebra.Syntomic (R ⧸ I) S] :\n    ∃ s : Set S, Ideal.span s = ⊤ ∧ ∀ g ∈ s, ∃ (T : Type u) (_ : CommRing T) (_ : Algebra R T),\n      Algebra.IsRelativeGlobalCompleteIntersection R T ∧\n        Nonempty ((T ⧸ I.map (algebraMap R T)) ≃ₐ[R] Localization.Away g)",
@@ -29173,7 +29173,7 @@
     {
      "name": "isLocalCompleteIntersection_of_smooth",
      "kind": "theorem",
-     "line": 137,
+     "line": 138,
      "private": false,
      "doc": "**A smooth algebra over a field is a local complete intersection.** Let `k` be a field and let\n`S` be a smooth `k`-algebra. Then `S` is a local complete intersection over `k`: there is a family\nof elements of `S` generating the unit ideal — equivalently, whose standard opens cover\n`Spec S` — each of whose localizations `S_g` admits a presentation `k[x₁, …, xₙ]/(f₁, …, f_c)`\nwith `dim S_g = n - c`.",
      "statement": "public theorem isLocalCompleteIntersection_of_smooth (k : Type u) [Field k] (S : Type v)\n    [CommRing S] [Algebra k S] [Algebra.Smooth k S] :\n    IsLocalCompleteIntersection k S",
@@ -29578,7 +29578,7 @@
     {
      "name": "Algebra.isSmoothAt_tfae_of_isAlgClosed",
      "kind": "theorem",
-     "line": 719,
+     "line": 718,
      "private": false,
      "doc": "**Regularity at a closed point equals smoothness, over an algebraically closed field**\n(Stacks 00TS). For an algebraically closed field `k`, a finite type `k`-algebra `S`, a maximal\nideal `𝔪 ⊆ S` and a model `Sₘ` of `S_𝔪`, the following are equivalent: (1) `S_𝔪` is a regular\nlocal ring; (2) `dim_{κ(𝔪)} Ω_{S/k} ⊗_S κ(𝔪) ≤ dim S_𝔪`; (3) the same with equality;\n(4) there is a `g ∈ S`, `g ∉ 𝔪`, with `S_g` smooth over `k`; (5) in other words, `S/k` is smooth\nat `𝔪`.",
      "statement": "public theorem Algebra.isSmoothAt_tfae_of_isAlgClosed {k S : Type*} [Field k] [IsAlgClosed k]\n    [CommRing S] [Algebra k S] [Algebra.FiniteType k S] (𝔪 : Ideal S) [𝔪.IsMaximal]\n    (Sₘ : Type*) [CommRing Sₘ] [Algebra S Sₘ] [IsLocalization.AtPrime Sₘ 𝔪] :\n    List.TFAE\n      [IsRegularLocalRing Sₘ,\n       (Module.finrank (S ⧸ 𝔪) ((S ⧸ 𝔪) ⊗[S] Ω[S⁄k]) : WithBot ℕ∞) ≤ ringKrullDim Sₘ,\n       (Module.finrank (S ⧸ 𝔪) ((S ⧸ 𝔪) ⊗[S] Ω[S⁄k]) : WithBot ℕ∞) = ringKrullDim Sₘ,\n       ∃ g ∉ 𝔪, Algebra.Smooth k (Localization.Away g),\n       Algebra.IsSmoothAt k 𝔪]",
@@ -29762,7 +29762,7 @@
     {
      "name": "Algebra.isSmoothAt_tfae_free_kaehlerDifferential_isRegularLocalRing",
      "kind": "theorem",
-     "line": 608,
+     "line": 605,
      "private": false,
      "doc": "**Smoothness, free differentials and regularity agree in characteristic zero**\n(Stacks 00TX). Let `k` be a field of characteristic `0`, let `S` be a finite type `k`-algebra, let\n`𝔮 ⊆ S` be a prime and let `Sq` be a model of `S_𝔮`. The following are equivalent: (1) `S` is\nsmooth at `𝔮` over `k`; (2) the `S_𝔮`-module `Ω_{S/k, 𝔮}` is free; (3) the local ring `S_𝔮` is\nregular.",
      "statement": "public theorem Algebra.isSmoothAt_tfae_free_kaehlerDifferential_isRegularLocalRing\n    {k S : Type*} [Field k] [CharZero k] [CommRing S] [Algebra k S] [Algebra.FiniteType k S]\n    (q : Ideal S) [q.IsPrime] (Sq : Type*) [CommRing Sq] [Algebra k Sq] [Algebra S Sq]\n    [IsScalarTower k S Sq] [IsLocalization.AtPrime Sq q] :\n    List.TFAE\n      [Algebra.IsSmoothAt k q,\n       Module.Free Sq Ω[Sq⁄k],\n       IsRegularLocalRing Sq]",
@@ -30118,7 +30118,7 @@
     {
      "name": "MvPolynomial.surjective_aeval_universalFactorizationMap",
      "kind": "theorem",
-     "line": 145,
+     "line": 146,
      "private": false,
      "doc": "The `R[a]`-algebra map `R[a][b, c] → S` sending `bᵢ ↦ bᵢ` and `cⱼ ↦ cⱼ` is surjective.",
      "statement": "theorem surjective_aeval_universalFactorizationMap :\n    letI := (universalFactorizationMap R n m k hn).toAlgebra\n    Function.Surjective (aeval (R := MvPolynomial (Fin n) R) (S₁ := 𝓢)\n      (Sum.elim (fun i ↦ X i ⊗ₜ[R] 1) fun j ↦ 1 ⊗ₜ[R] X j))",
@@ -30132,10 +30132,10 @@
     {
      "name": "MvPolynomial.ker_aeval_universalFactorizationMap",
      "kind": "theorem",
-     "line": 156,
+     "line": 157,
      "private": false,
      "doc": "The kernel of `R[a][b, c] → S` is generated by the relations `aⱼ(b, c) - aⱼ`, where\n`aⱼ(b, c)` is the image of `aⱼ` written as a polynomial in the `b`'s and `c`'s.",
-     "statement": "theorem ker_aeval_universalFactorizationMap :\n    letI := (universalFactorizationMap R n m k hn).toAlgebra\n    RingHom.ker (aeval (R := MvPolynomial (Fin n) R) (S₁ := 𝓢)\n      (Sum.elim (fun i ↦ X i ⊗ₜ[R] 1) fun j ↦ 1 ⊗ₜ[R] X j)) =\n    Ideal.span (Set.range fun j : Fin n ↦\n      (tensorEquivSum R (Fin m) (Fin k) R (universalFactorizationMap R n m k hn (X j))).map C -\n        C (X j))",
+     "statement": "theorem ker_aeval_universalFactorizationMap :\n    letI := (universalFactorizationMap R n m k hn).toAlgebra\n    RingHom.ker (RingHomClass.toRingHom (aeval (R := MvPolynomial (Fin n) R) (S₁ := 𝓢)\n      (Sum.elim (fun i ↦ X i ⊗ₜ[R] 1) fun j ↦ 1 ⊗ₜ[R] X j))) =\n    Ideal.span (Set.range fun j : Fin n ↦\n      (tensorEquivSum R (Fin m) (Fin k) R (universalFactorizationMap R n m k hn (X j))).map C -\n        C (X j))",
      "sorry": false,
      "ega": [],
      "sga": [],
@@ -30146,7 +30146,7 @@
     {
      "name": "MvPolynomial.pderiv_universalFactorizationMap_eq_sylvester",
      "kind": "theorem",
-     "line": 175,
+     "line": 176,
      "private": false,
      "doc": "The matrix of partial derivatives of the relations `aⱼ(b, c) - aⱼ` with respect to the\nvariables `bᵢ`, `cⱼ` is the transpose of the Sylvester matrix of the generic monic polynomials\n`g` and `h` over `R[a][b, c]`. Its rows are indexed by the variables and its columns by the\nrelations.",
      "statement": "theorem pderiv_universalFactorizationMap_eq_sylvester :\n    (Matrix.of fun (i : Fin m ⊕ Fin k) (j : Fin n) ↦ pderiv i\n      ((tensorEquivSum R (Fin m) (Fin k) R (universalFactorizationMap R n m k hn (X j))).map C -\n        C (X j))) =\n    ((Polynomial.sylvester\n      ((Polynomial.freeMonic R m).map ((mapAlgHom (Algebra.ofId R (MvPolynomial (Fin n) R))).comp\n        (rename Sum.inl)).toRingHom)\n      ((Polynomial.freeMonic R k).map ((mapAlgHom (Algebra.ofId R (MvPolynomial (Fin n) R))).comp\n        (rename Sum.inr)).toRingHom) m k).submatrix (finCongr hn) finSumFinEquiv)ᵀ",
@@ -30160,7 +30160,7 @@
     {
      "name": "MvPolynomial.aeval_pderiv_universalFactorizationMap_eq_transpose_toMatrix_sylvesterMap",
      "kind": "theorem",
-     "line": 229,
+     "line": 230,
      "private": false,
      "doc": "In `S`, the matrix of partial derivatives of the relations `aⱼ(b, c) - aⱼ` is the transpose\nof the matrix of the `S`-linear map `S[x]_{<m} × S[x]_{<k} → S[x]_{<m+k}`,\n`(p, q) ↦ g q + h p`, in the monomial bases.",
      "statement": "theorem aeval_pderiv_universalFactorizationMap_eq_transpose_toMatrix_sylvesterMap :\n    letI := (universalFactorizationMap R n m k hn).toAlgebra\n    (Matrix.of fun (i : Fin m ⊕ Fin k) (j : Fin n) ↦\n      aeval (R := MvPolynomial (Fin n) R) (S₁ := 𝓢)\n        (Sum.elim (fun i ↦ X i ⊗ₜ[R] 1) fun j ↦ 1 ⊗ₜ[R] X j) (pderiv i\n          ((tensorEquivSum R (Fin m) (Fin k) R\n            (universalFactorizationMap R n m k hn (X j))).map C - C (X j)))) =\n    ((LinearMap.toMatrix\n      (((Polynomial.degreeLT.basis 𝓢 m).prod (Polynomial.degreeLT.basis 𝓢 k)).reindex\n        finSumFinEquiv)\n      (Polynomial.degreeLT.basis 𝓢 (m + k))\n      (Polynomial.sylvesterMap 𝐠 𝐡 (Polynomial.natDegree_map_freeMonic_le m _)\n        (Polynomial.natDegree_map_freeMonic_le k _))).submatrix (finCongr hn) finSumFinEquiv)ᵀ",
@@ -30174,7 +30174,7 @@
     {
      "name": "MvPolynomial.aeval_det_pderiv_universalFactorizationMap",
      "kind": "theorem",
-     "line": 256,
+     "line": 257,
      "private": false,
      "doc": "The determinant `Δ` of the matrix of partial derivatives of the relations `aⱼ(b, c) - aⱼ`,\nwith the variables `b₀, …, bₘ₋₁, c₀, …, cₖ₋₁` in this order, is in `S` the resultant\n`Res(g, h)`.",
      "statement": "theorem aeval_det_pderiv_universalFactorizationMap :\n    letI := (universalFactorizationMap R n m k hn).toAlgebra\n    aeval (R := MvPolynomial (Fin n) R) (S₁ := 𝓢)\n      (Sum.elim (fun i ↦ X i ⊗ₜ[R] 1) fun j ↦ 1 ⊗ₜ[R] X j)\n      (Matrix.of fun i j : Fin n ↦ pderiv (finSumFinEquiv.symm (finCongr hn i))\n        ((tensorEquivSum R (Fin m) (Fin k) R\n          (universalFactorizationMap R n m k hn (X j))).map C - C (X j))).det =\n    Polynomial.resultant 𝐠 𝐡",
@@ -30188,7 +30188,7 @@
     {
      "name": "MvPolynomial.etale_localizationAway_resultant_universalFactorizationMap",
      "kind": "theorem",
-     "line": 283,
+     "line": 284,
      "private": false,
      "doc": "`R[a] → S[1/Δ]` is étale, where `Δ = Res(g, h)`.",
      "statement": "theorem etale_localizationAway_resultant_universalFactorizationMap :\n    letI := (universalFactorizationMap R n m k hn).toAlgebra\n    Algebra.Etale (MvPolynomial (Fin n) R) (Localization.Away (Polynomial.resultant 𝐠 𝐡))",
@@ -30202,7 +30202,7 @@
     {
      "name": "MvPolynomial.tfae_universalFactorizationMap_etale",
      "kind": "theorem",
-     "line": 330,
+     "line": 331,
      "private": false,
      "doc": "For a prime `q` of `S` the following are equivalent: `R[a] → S` is étale at `q`, that is,\n`R[a] → S_f` is étale for some `f ∉ q`; `Δ = Res(g, h) ∉ q`; the images of `g` and `h` in\n`κ(q)[x]` are coprime.",
      "statement": "theorem tfae_universalFactorizationMap_etale (q : Ideal 𝓢) [q.IsPrime] :\n    letI := (universalFactorizationMap R n m k hn).toAlgebra\n    List.TFAE [∃ f ∉ q, Algebra.Etale (MvPolynomial (Fin n) R) (Localization.Away f),\n      Polynomial.resultant 𝐠 𝐡 ∉ q,\n      IsCoprime (𝐠.map (algebraMap 𝓢 q.ResidueField)) (𝐡.map (algebraMap 𝓢 q.ResidueField))]",
@@ -30216,7 +30216,7 @@
     {
      "name": "MvPolynomial.exists_mulVec_sylvester_map_eq_zero_iff",
      "kind": "theorem",
-     "line": 353,
+     "line": 354,
      "private": false,
      "doc": "For a prime `q` of `S`, the Sylvester matrix of the images of `g` and `h` in `κ(q)[x]` has a\nnonzero kernel if and only if these images have a common factor which is not a unit.",
      "statement": "theorem exists_mulVec_sylvester_map_eq_zero_iff (q : Ideal 𝓢) [q.IsPrime] :\n    (∃ v ≠ 0, Polynomial.sylvester (𝐠.map (algebraMap 𝓢 q.ResidueField))\n      (𝐡.map (algebraMap 𝓢 q.ResidueField)) m k *ᵥ v = 0) ↔\n    ∃ d, d ∣ 𝐠.map (algebraMap 𝓢 q.ResidueField) ∧ d ∣ 𝐡.map (algebraMap 𝓢 q.ResidueField) ∧\n      ¬IsUnit d",
@@ -30230,7 +30230,7 @@
     {
      "name": "MvPolynomial.isEtaleAt_universalFactorizationMap_iff",
      "kind": "theorem",
-     "line": 377,
+     "line": 378,
      "private": false,
      "doc": "`R[a] → S` is étale at a prime `q` of `S` in the sense of `Algebra.IsEtaleAt` if and only if\n`Δ = Res(g, h) ∉ q`.",
      "statement": "theorem isEtaleAt_universalFactorizationMap_iff (q : Ideal 𝓢) [q.IsPrime] :\n    letI := (universalFactorizationMap R n m k hn).toAlgebra\n    Algebra.IsEtaleAt (MvPolynomial (Fin n) R) q ↔ Polynomial.resultant 𝐠 𝐡 ∉ q",
@@ -30281,37 +30281,9 @@
    "tag": "00UC",
    "declarations": [
     {
-     "name": "standardEtalePair_isEtale",
-     "kind": "theorem",
-     "line": 240,
-     "private": false,
-     "doc": "For an explicit standard étale pair `(f, g)` over `R`, the canonical map\n`R → R[x]_g/(f)` is étale.",
-     "statement": "theorem standardEtalePair_isEtale {R : Type*} [CommRing R] (P : StandardEtalePair R) :\n    Algebra.Etale R P.Ring",
-     "sorry": false,
-     "ega": [
-      {
-       "ref": "IV 18.4.3",
-       "comment": "(F)"
-      }
-     ],
-     "sga": [
-      {
-       "ref": "1 I 7.3",
-       "comment": "partial"
-      },
-      {
-       "ref": "1 I 7.4",
-       "comment": "partial"
-      }
-     ],
-     "file": "StacksFrontier/RingTheory/Etale/StandardEtale.lean",
-     "tier": "StacksFrontier",
-     "comment": "(1)"
-    },
-    {
      "name": "standardEtalePair_baseChange_isStandardEtale",
      "kind": "theorem",
-     "line": 260,
+     "line": 259,
      "private": false,
      "doc": "The base change `T ⊗[R] (R[x]_g/(f))` is standard étale over `T`.",
      "statement": "theorem standardEtalePair_baseChange_isStandardEtale {R T : Type*} [CommRing R]\n    [CommRing T] [Algebra R T] (P : StandardEtalePair R) :\n    Algebra.IsStandardEtale T (T ⊗[R] P.Ring)",
@@ -30330,7 +30302,7 @@
     {
      "name": "standardEtalePair_localizationAway",
      "kind": "theorem",
-     "line": 270,
+     "line": 269,
      "private": false,
      "doc": "For a standard étale pair `(f, g)` over `R` with ring `A = R[x]_g/(f)` and any `α : A`, the\ncomposite `R → A → A[1/α]` is standard étale.",
      "statement": "theorem standardEtalePair_localizationAway {R : Type*} [CommRing R]\n    (P : StandardEtalePair R) (α : P.Ring)\n    (Aα : Type*) [CommRing Aα] [Algebra P.Ring Aα] [Algebra R Aα]\n    [IsScalarTower R P.Ring Aα] [IsLocalization.Away α Aα] :\n    Algebra.IsStandardEtale R Aα",
@@ -30344,7 +30316,7 @@
     {
      "name": "standardEtale_not_isStableUnderComposition",
      "kind": "theorem",
-     "line": 512,
+     "line": 511,
      "private": false,
      "doc": "There exist commutative rings `R, S, T` with algebra structures forming a scalar tower\n`R → S → T` such that `R → S` and `S → T` are standard étale but the composite `R → T` is not.",
      "statement": "theorem standardEtale_not_isStableUnderComposition :\n    ∃ (R S T : Type) (_ : CommRing R) (_ : CommRing S) (_ : CommRing T)\n      (_ : Algebra R S) (_ : Algebra S T) (_ : Algebra R T) (_ : IsScalarTower R S T),\n      Algebra.IsStandardEtale R S ∧ Algebra.IsStandardEtale S T ∧\n        ¬ Algebra.IsStandardEtale R T",
@@ -30356,7 +30328,43 @@
      "comment": "(4)"
     }
    ],
-   "registrations": []
+   "registrations": [
+    {
+     "name": "StandardEtalePair.instEtaleRing",
+     "file": "StacksFrontier/RingTheory/Etale/StandardEtale.lean",
+     "line": 241,
+     "tier": "StacksFrontier",
+     "comment": "(1)",
+     "ega": [
+      {
+       "ref": "IV 18.4.2",
+       "comment": "(i), special case, (ii)"
+      },
+      {
+       "ref": "IV 18.4.3",
+       "comment": "(F)"
+      }
+     ],
+     "sga": [
+      {
+       "ref": "1 I 7.3",
+       "comment": "partial"
+      },
+      {
+       "ref": "1 I 7.4",
+       "comment": "partial"
+      },
+      {
+       "ref": "1 I 7.5",
+       "comment": "partial"
+      },
+      {
+       "ref": "4½ Arcata 2.1.1",
+       "comment": "special case"
+      }
+     ]
+    }
+   ]
   },
   {
    "tag": "00UD",
@@ -30489,7 +30497,7 @@
     {
      "name": "Algebra.exists_etale_completeOrthogonalIdempotents_finite_not_quasiFiniteAt",
      "kind": "theorem",
-     "line": 561,
+     "line": 571,
      "private": false,
      "doc": "**Étale local structure of a finite type algebra along a fibre** (Stacks 00UK). Let `S` be a\nfinite type `R`-algebra and `p` a prime of `R`. There are an étale `R`-algebra `R'`, a prime `p'`\nof `R'` lying over `p` with `κ(p) = κ(p')`, and a decomposition\n`R' ⊗[R] S = A₁ × ⋯ × Aₙ × B` — given by complete orthogonal idempotents `e 0, …, e n`, with\n`Aᵢ = (R' ⊗[R] S)[1/e i]` and `B = (R' ⊗[R] S)[1/e n]` — such that each `Aᵢ` is finite over `R'`\nand has exactly one prime `r i` lying over `p'`, while `R' → B` is quasi-finite at no prime lying\nover `p'`.",
      "statement": "public theorem Algebra.exists_etale_completeOrthogonalIdempotents_finite_not_quasiFiniteAt\n    {R : Type u} {S : Type v} [CommRing R] [CommRing S] [Algebra R S] [Algebra.FiniteType R S]\n    (p : Ideal R) [p.IsPrime] :\n    ∃ (R' : Type u) (_ : CommRing R') (_ : Algebra R R') (_ : Algebra.Etale R R') (p' : Ideal R')\n      (_ : p'.IsPrime) (_ : p'.LiesOver p) (n : ℕ) (e : Fin (n + 1) → R' ⊗[R] S)\n      (_ : CompleteOrthogonalIdempotents e) (r : Fin n → Ideal (R' ⊗[R] S))\n      (_ : ∀ i, (r i).IsPrime) (_ : ∀ i, (r i).LiesOver p'),\n      Function.Bijective (Ideal.ResidueField.mapₐ p p' (Algebra.ofId _ _) (p'.over_def p)) ∧\n      (∀ i : Fin n, Module.Finite R' (Localization.Away (e i.castSucc))) ∧\n      (∀ i : Fin n, e i.castSucc ∉ r i) ∧\n      (∀ (i : Fin n) (q : Ideal (R' ⊗[R] S)), q.IsPrime → q.LiesOver p' →\n        e i.castSucc ∉ q → q = r i) ∧\n      ∀ (q : Ideal (R' ⊗[R] S)) [q.IsPrime], q.LiesOver p' → e (Fin.last n) ∉ q →\n        ¬ Algebra.QuasiFiniteAt R' q",
@@ -30509,7 +30517,7 @@
     {
      "name": "Algebra.exists_etale_completeOrthogonalIdempotents_finite_isPurelyInseparable",
      "kind": "theorem",
-     "line": 1115,
+     "line": 1128,
      "private": false,
      "doc": "**Étale local structure of a finite type algebra along a fibre** (Stacks 00UL). Let `S` be a\nfinite type `R`-algebra and `p` a prime of `R`. There are an étale `R`-algebra `R'`, a prime `p'`\nof `R'` lying over `p`, and a decomposition `R' ⊗[R] S = A₁ × ⋯ × Aₙ × B` — given by complete\northogonal idempotents `e 0, …, e n`, with `Aᵢ = (R' ⊗[R] S)[1/e i]` and `B = (R' ⊗[R] S)[1/e n]`\n— such that each `Aᵢ` is finite over `R'` and has exactly one prime `r i` lying over `p'`, each\nresidue field extension `κ(r i)/κ(p')` is finite purely inseparable, and `R' → B` is quasi-finite\nat no prime lying over `p'`.",
      "statement": "public theorem Algebra.exists_etale_completeOrthogonalIdempotents_finite_isPurelyInseparable\n    {R : Type u} {S : Type v} [CommRing R] [CommRing S] [Algebra R S] [Algebra.FiniteType R S]\n    (p : Ideal R) [p.IsPrime] :\n    ∃ (R' : Type u) (_ : CommRing R') (_ : Algebra R R') (_ : Algebra.Etale R R') (p' : Ideal R')\n      (_ : p'.IsPrime) (_ : p'.LiesOver p) (n : ℕ) (e : Fin (n + 1) → R' ⊗[R] S)\n      (_ : CompleteOrthogonalIdempotents e) (r : Fin n → Ideal (R' ⊗[R] S))\n      (_ : ∀ i, (r i).IsPrime) (_ : ∀ i, (r i).LiesOver p'),\n      (∀ i : Fin n, Module.Finite R' (Localization.Away (e i.castSucc))) ∧\n      (∀ i : Fin n, e i.castSucc ∉ r i) ∧\n      (∀ (i : Fin n) (q : Ideal (R' ⊗[R] S)), q.IsPrime → q.LiesOver p' →\n        e i.castSucc ∉ q → q = r i) ∧\n      (∀ i : Fin n, letI := Localization.AtPrime.algebraOfLiesOver p' (r i)\n        Module.Finite p'.ResidueField (r i).ResidueField ∧\n          IsPurelyInseparable p'.ResidueField (r i).ResidueField) ∧\n      ∀ (q : Ideal (R' ⊗[R] S)) [q.IsPrime], q.LiesOver p' → e (Fin.last n) ∉ q →\n        ¬ Algebra.QuasiFiniteAt R' q",
@@ -31283,7 +31291,7 @@
     {
      "name": "CategoryTheory.Presheaf.isLocallySurjective_bot_iff_epi",
      "kind": "lemma",
-     "line": 91,
+     "line": 84,
      "private": false,
      "doc": "A morphism of presheaves of types is surjective if and only if it is an epimorphism.",
      "statement": "lemma Presheaf.isLocallySurjective_bot_iff_epi {C : Type*} [Category* C] {F G : Cᵒᵖ ⥤ Type w}\n    {f : F ⟶ G} : IsLocallySurjective ⊥ f ↔ Epi f",
@@ -31302,7 +31310,7 @@
     {
      "name": "CategoryTheory.Presheaf.isIso_iff_isLocallyBijective",
      "kind": "lemma",
-     "line": 98,
+     "line": 91,
      "private": false,
      "doc": "A morphism of presheaves of types is an isomorphism if and only if it is both injective and\nsurjective.",
      "statement": "lemma Presheaf.isIso_iff_isLocallyBijective {C : Type*} [Category* C] {F G : Cᵒᵖ ⥤ Type w}\n    {f : F ⟶ G} : IsIso f ↔ IsLocallyInjective ⊥ f ∧ IsLocallySurjective ⊥ f",
@@ -31328,7 +31336,7 @@
     {
      "name": "Subfunctor",
      "file": "StacksCore/CategoryTheory/Presheaf.lean",
-     "line": 102,
+     "line": 95,
      "tier": "StacksCore",
      "comment": "",
      "ega": [],
@@ -31368,7 +31376,7 @@
     {
      "name": "Subfunctor.range",
      "file": "StacksCore/CategoryTheory/Presheaf.lean",
-     "line": 108,
+     "line": 101,
      "tier": "StacksCore",
      "comment": "",
      "ega": [],
@@ -31750,7 +31758,7 @@
     {
      "name": "CategoryTheory.PreZeroHypercover.combinatoriallyEquivalent_refl",
      "kind": "theorem",
-     "line": 97,
+     "line": 85,
      "private": false,
      "doc": "**Stacks 00VV (3).** Combinatorial equivalence is reflexive.",
      "statement": "theorem combinatoriallyEquivalent_refl (E : PreZeroHypercover.{w} U) :\n    CombinatoriallyEquivalent E E",
@@ -31764,7 +31772,7 @@
     {
      "name": "CategoryTheory.PreZeroHypercover.combinatoriallyEquivalent_trans",
      "kind": "theorem",
-     "line": 104,
+     "line": 92,
      "private": false,
      "doc": "**Stacks 00VV (3).** Combinatorial equivalence is transitive: compose the index maps and\nthe source equalities, and `eqToHom_trans` composes the transports.",
      "statement": "theorem combinatoriallyEquivalent_trans (E : PreZeroHypercover.{w} U)\n    (F : PreZeroHypercover.{w'} U) (G : PreZeroHypercover.{w''} U) :\n    CombinatoriallyEquivalent E F → CombinatoriallyEquivalent F G →\n      CombinatoriallyEquivalent E G",
@@ -31778,7 +31786,7 @@
     {
      "name": "CategoryTheory.PreZeroHypercover.combinatoriallyEquivalent_equivalence",
      "kind": "theorem",
-     "line": 117,
+     "line": 105,
      "private": false,
      "doc": "**Stacks 00VV (3)** as stated there: combinatorial equivalence *is* an equivalence relation\non the families of morphisms with fixed target `U`.",
      "statement": "theorem combinatoriallyEquivalent_equivalence :\n    _root_.Equivalence (fun E F : PreZeroHypercover.{w} U => CombinatoriallyEquivalent E F)",
@@ -31792,7 +31800,7 @@
     {
      "name": "CategoryTheory.PreZeroHypercover.tautologicallyEquivalent_refl",
      "kind": "theorem",
-     "line": 127,
+     "line": 115,
      "private": false,
      "doc": "**Stacks 00VV (4).** Tautological equivalence is reflexive.",
      "statement": "theorem tautologicallyEquivalent_refl (E : PreZeroHypercover.{w} U) :\n    TautologicallyEquivalent E E",
@@ -31806,7 +31814,7 @@
     {
      "name": "CategoryTheory.PreZeroHypercover.tautologicallyEquivalent_trans",
      "kind": "theorem",
-     "line": 134,
+     "line": 122,
      "private": false,
      "doc": "**Stacks 00VV (4).** Tautological equivalence is transitive: compose the index maps, and\ncompose the triangles' horizontal isomorphisms with `Iso.trans`.",
      "statement": "theorem tautologicallyEquivalent_trans (E : PreZeroHypercover.{w} U)\n    (F : PreZeroHypercover.{w'} U) (G : PreZeroHypercover.{w''} U) :\n    TautologicallyEquivalent E F → TautologicallyEquivalent F G →\n      TautologicallyEquivalent E G",
@@ -31820,7 +31828,7 @@
     {
      "name": "CategoryTheory.PreZeroHypercover.tautologicallyEquivalent_equivalence",
      "kind": "theorem",
-     "line": 150,
+     "line": 138,
      "private": false,
      "doc": "**Stacks 00VV (4)** as stated there: tautological equivalence *is* an equivalence relation\non the families of morphisms with fixed target `U`.",
      "statement": "theorem tautologicallyEquivalent_equivalence :\n    _root_.Equivalence (fun E F : PreZeroHypercover.{w} U => TautologicallyEquivalent E F)",
@@ -31834,7 +31842,7 @@
     {
      "name": "CategoryTheory.PreZeroHypercover.nonempty_hom_refl",
      "kind": "theorem",
-     "line": 160,
+     "line": 148,
      "private": false,
      "doc": "**Stacks 00VV (5).** Every family refines itself, by the identity refinement.",
      "statement": "theorem nonempty_hom_refl (E : PreZeroHypercover.{w} U) :\n    Nonempty (E.Hom E) ∧ Nonempty (E.Hom E)",
@@ -31848,7 +31856,7 @@
     {
      "name": "CategoryTheory.PreZeroHypercover.nonempty_hom_trans",
      "kind": "theorem",
-     "line": 166,
+     "line": 154,
      "private": false,
      "doc": "**Stacks 00VV (5).** Mutual refinement is transitive, by composing refinements.",
      "statement": "theorem nonempty_hom_trans (E : PreZeroHypercover.{w} U) (F : PreZeroHypercover.{w'} U)\n    (G : PreZeroHypercover.{w''} U) :\n    (Nonempty (E.Hom F) ∧ Nonempty (F.Hom E)) → (Nonempty (F.Hom G) ∧ Nonempty (G.Hom F)) →\n      (Nonempty (E.Hom G) ∧ Nonempty (G.Hom E))",
@@ -31862,7 +31870,7 @@
     {
      "name": "CategoryTheory.PreZeroHypercover.nonempty_hom_equivalence",
      "kind": "theorem",
-     "line": 175,
+     "line": 163,
      "private": false,
      "doc": "**Stacks 00VV (5)** as stated there: mutual refinement *is* an equivalence relation on the\nfamilies of morphisms with fixed target `U`. Symmetry is the swap.",
      "statement": "theorem nonempty_hom_equivalence :\n    _root_.Equivalence\n      (fun E F : PreZeroHypercover.{w} U => Nonempty (E.Hom F) ∧ Nonempty (F.Hom E))",

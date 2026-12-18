@@ -8,13 +8,13 @@ proof: formalized
 
 # 20.21 Cohomology with support in a closed subset
 
-Section 20.21 of the Stacks Project, [Tag 0A39](https://stacks.math.columbia.edu/tag/0A39). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 20.21 of the Stacks Project, [Tag 0A39](https://stacks.math.columbia.edu/tag/0A39). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0A3A, a lemma
 
 [Tag 0A3A](https://stacks.math.columbia.edu/tag/0A3A) in the Stacks Project.
 
-**`ClosedImmersionSheaves.supportedSectionsOnClosed_injective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/Vanishing/InjectiveSupportedSections.lean, line 56](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Topology/Sheaves/Cohomology/Vanishing/InjectiveSupportedSections.lean#L56).
+**`ClosedImmersionSheaves.supportedSectionsOnClosed_injective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/Vanishing/InjectiveSupportedSections.lean, line 56](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/Topology/Sheaves/Cohomology/Vanishing/InjectiveSupportedSections.lean#L56).
 
 > **Stacks Project, Tag 0A3A.** Sections of an injective abelian sheaf supported on a closed
 > subset form an injective abelian sheaf on that subset.
@@ -33,4 +33,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 20.21, Tag 0A39](https://stacks.math.columbia.edu/tag/0A39)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 10.111 Auslander-Buchsbaum
 
-Section 10.111 of the Stacks Project, [Tag 090U](https://stacks.math.columbia.edu/tag/090U). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 10.111 of the Stacks Project, [Tag 090U](https://stacks.math.columbia.edu/tag/090U). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 090V, a proposition
 
 [Tag 090V](https://stacks.math.columbia.edu/tag/090V) in the Stacks Project.
 
-**`Module.projectiveDimension_add_depth_eq_depth_self`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/ProjectiveDimension/AuslanderBuchsbaum.lean, line 756](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/ProjectiveDimension/AuslanderBuchsbaum.lean#L756). The attribute's comment: “Stated with the sum on the left, in `WithBot ℕ∞`, for `Module.projectiveDimension` (Tag 00O4) and `Module.depth` along the maximal ideal (Tag 00LI). See the module docstring.”. References: EGA 0 (17.3.4), “more general”.
+**`Module.projectiveDimension_add_depth_eq_depth_self`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/ProjectiveDimension/AuslanderBuchsbaum.lean, line 756](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/RingTheory/ProjectiveDimension/AuslanderBuchsbaum.lean#L756). The attribute's comment: “Stated with the sum on the left, in `WithBot ℕ∞`, for `Module.projectiveDimension` (Tag 00O4) and `Module.depth` along the maximal ideal (Tag 00LI). See the module docstring.”. References: EGA 0 (17.3.4), “more general”.
 
 > **The Auslander-Buchsbaum formula.** Let `(R, 𝔪)` be a Noetherian local ring and let `M` be
 > a nonzero finite `R`-module of finite projective dimension. Then
@@ -36,4 +36,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 10.111, Tag 090U](https://stacks.math.columbia.edu/tag/090U)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 43.18 Exterior product
 
-Section 43.18 of the Stacks Project, [Tag 0B09](https://stacks.math.columbia.edu/tag/0B09). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 43.18 of the Stacks Project, [Tag 0B09](https://stacks.math.columbia.edu/tag/0B09). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0B0S, a lemma
 
 [Tag 0B0S](https://stacks.math.columbia.edu/tag/0B0S) in the Stacks Project.
 
-**`Stacks.Chow.exteriorProduct_rationallyEquivalentToZero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/ExteriorProductRationalEquivalenceZero.lean, line 83](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Chow/ExteriorProductRationalEquivalenceZero.lean#L83). The attribute's comment: “over a field, unconditionally”.
+**`Stacks.Chow.exteriorProduct_rationallyEquivalentToZero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/ExteriorProductRationalEquivalenceZero.lean, line 83](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Chow/ExteriorProductRationalEquivalenceZero.lean#L83). The attribute's comment: “over a field, unconditionally”.
 
 > **Stacks 0B0S.** Let `X` and `Y` be schemes locally of finite type over the spectrum of a
 > field, let `α` be an `r`-cycle on `X` and let `β` be an `s`-cycle on `Y`. If `α` is rationally
@@ -43,7 +43,7 @@ theorem exteriorProduct_rationallyEquivalentToZero (C : ChowSituation.{u}) [Subs
 
 [Tag 0B0R](https://stacks.math.columbia.edu/tag/0B0R) in the Stacks Project.
 
-**`Stacks.Intersection.ExteriorProductProjections.exteriorProduct_projections`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ExteriorProductIntersection.lean, line 935](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Intersection/ExteriorProductIntersection.lean#L935).
+**`Stacks.Intersection.ExteriorProductProjections.exteriorProduct_projections`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ExteriorProductIntersection.lean, line 939](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Intersection/ExteriorProductIntersection.lean#L939).
 
 > **Stacks Project, Tag 0B0R.** Let `X` and `Y` be nonsingular varieties over an algebraically
 > closed field `k`, let `α ∈ Z_r(X)` and `β ∈ Z_s(Y)`. Then
@@ -107,4 +107,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 43.18, Tag 0B09](https://stacks.math.columbia.edu/tag/0B09)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

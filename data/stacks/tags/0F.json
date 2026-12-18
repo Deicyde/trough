@@ -1,6 +1,6 @@
 {
  "schema": "trough-stacks/v1",
- "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+ "rev": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
  "tags": [
   {
    "tag": "0F00",
@@ -875,7 +875,7 @@
     {
      "name": "AlgebraicGeometry.smallEtaleSupport_rightDerived_etaleAbelianDirectImage_subset",
      "kind": "theorem",
-     "line": 466,
+     "line": 464,
      "private": false,
      "doc": "**Stacks Project, Tag 0F0X.** Let `f : X ⟶ Y` be an affine morphism of schemes locally of\nfinite type over a field `K` (the structure morphisms `gX`, `gY`, with `f ≫ gY = gX`), let\n`E_a(X)` be the set of points `x ∈ X` with `trdeg_K κ(x) ≤ a`\n(`AlgebraicGeometry.Scheme.trdegLESet`), and let `𝓕` be an abelian torsion sheaf on `X_ét` whose\nsupport is contained in `E_a(X)`. Then `R^q f_* 𝓕` has support contained in `E_{a - q}(Y)`: every\npoint `y` of its support has `trdeg_K κ(y) + q ≤ a` (so the support is empty when `q > a`).\n\nThe proof is the source's: Stacks 03Q9\n(`AlgebraicGeometry.isZero_stalk_rightDerived_iff_subsingleton_sheafH`) computes the stalk at a\ngeometric point over `y` as the cohomology of `X ×_Y Spec(𝒪^{sh}_{Y,y})`, which vanishes by\n`AlgebraicGeometry.subsingleton_H_strictHenselizationBaseChange_of_trdeg` (Stacks 0F0U, 0F0W\nover a separable closure of `K(t_1, …, t_b)`, and the vanishing form of Stacks 03Q6).",
      "statement": "theorem smallEtaleSupport_rightDerived_etaleAbelianDirectImage_subset\n    (K : Type u) [Field K] {X Y : Scheme.{u}} (gX : X ⟶ Spec (.of K)) (gY : Y ⟶ Spec (.of K))\n    [LocallyOfFiniteType gX] [LocallyOfFiniteType gY] (f : X ⟶ Y) [IsAffineHom f]\n    (hfg : f ≫ gY = gX) (a : ℕ) (F : Sheaf X.smallEtaleTopology AddCommGrpCat.{u + 1})\n    (hF : Stacks.Torsion.torsionSheafProperty X.smallEtaleTopology F)\n    (hsupp : smallEtaleSupport F ⊆ Scheme.trdegLESet K gX a) (q : ℕ) :\n    smallEtaleSupport (((etaleAbelianDirectImage.{u, u + 1} f).rightDerived q).obj F) ⊆\n      {y | letI : Algebra K (Y.residueField y) :=\n          ((Scheme.ΓSpecIso (.of K)).inv ≫ gY.appTop ≫ Y.Γevaluation y).hom.toAlgebra\n        Algebra.trdeg K (Y.residueField y) + q ≤ a}",
@@ -2122,7 +2122,7 @@
     {
      "name": "Stacks.Algebraization.PreparedExtension.eulerCharacteristic_eq",
      "kind": "theorem",
-     "line": 483,
+     "line": 478,
      "private": false,
      "doc": "**Stacks Project, Tag 0F25.** The Euler characteristic of a coherent triple does not depend\non the prepared extension used to compute it: any two prepared extensions of the same triple have\nthe same Euler characteristic.",
      "statement": "public theorem PreparedExtension.eulerCharacteristic_eq\n    (A : Type u) [CommRing A] [IsLocalRing A] [IsNoetherianRing A]\n    (f : A) (hf : f ∈ IsLocalRing.maximalIdeal A)\n    (T : CoherentTriple A f) (P Q : PreparedExtension A f T) :\n    P.eulerCharacteristic = Q.eulerCharacteristic",
@@ -3356,7 +3356,7 @@
     {
      "name": "AlgebraicGeometry.flatQuasiFiniteWeight",
      "kind": "def",
-     "line": 959,
+     "line": 949,
      "private": false,
      "doc": "The local-fibre length times the inseparable degree of the residue-field\nextension at a point of a scheme morphism.",
      "statement": "noncomputable def flatQuasiFiniteWeight {X Y : Scheme.{u}} (f : X ⟶ Y) : X → ℤ",
@@ -3370,7 +3370,7 @@
     {
      "name": "AlgebraicGeometry.flatQuasiFiniteWeight_pos",
      "kind": "theorem",
-     "line": 1069,
+     "line": 1058,
      "private": false,
      "doc": "The canonical local-fibre weighting is strictly positive.",
      "statement": "theorem flatQuasiFiniteWeight_pos {X Y : Scheme.{u}} (f : X ⟶ Y)\n    [LocallyQuasiFinite f] [LocallyOfFinitePresentation f] [Flat f]\n    (x : X) : 0 < flatQuasiFiniteWeight f x",
@@ -3384,7 +3384,7 @@
     {
      "name": "AlgebraicGeometry.flatQuasiFiniteWeight_isWeighting",
      "kind": "theorem",
-     "line": 1096,
+     "line": 1085,
      "private": false,
      "doc": "The canonical local-fibre function is a weighting.",
      "statement": "theorem flatQuasiFiniteWeight_isWeighting {X Y : Scheme.{u}} (f : X ⟶ Y)\n    [LocallyQuasiFinite f] [LocallyOfFinitePresentation f] [Flat f] :\n    IsWeighting f (flatQuasiFiniteWeight f)",
@@ -3688,7 +3688,7 @@
     {
      "name": "AlgebraicGeometry.exists_isAdmissibleBlowup_disjoint_strictTransforms",
      "kind": "theorem",
-     "line": 331,
+     "line": 327,
      "private": false,
      "doc": "**Stacks Project, Tag 0F3V, part (1).** Let `X` be a quasi-compact and quasi-separated scheme\nand `U ⊆ X` an open. Let `Z₁ = V(ℐ₁)` and `Z₂ = V(ℐ₂)` be closed subschemes of finite\npresentation which do not meet inside `U`. Then there is a centre of finite presentation disjoint\nfrom `U` — so that the blowup of `X` in it is a `U`-admissible blowup — on which the strict\ntransforms of `Z₁` and `Z₂` are disjoint.\n\nQuasi-compactness of `U` is not needed; see the implementation notes of this file.",
      "statement": "theorem exists_isAdmissibleBlowup_disjoint_strictTransforms [CompactSpace X]\n    [QuasiSeparatedSpace X] (U : X.Opens) (I₁ I₂ : X.IdealSheafData)\n    (h₁ : FinitePresentation I₁.subschemeι) (h₂ : FinitePresentation I₂.subschemeι)\n    (hdisj : Disjoint ((U : Set X) ∩ (I₁.support : Set X)) (I₂.support : Set X)) :\n    ∃ I : X.IdealSheafData, Stacks.Blowup.IsAdmissibleBlowup U (blowUpToBase I) ∧\n      Disjoint (U : Set X) (I.support : Set X) ∧\n        Disjoint (Set.range (strictTransformToBlowUp I₁.subschemeι I).base)\n          (Set.range (strictTransformToBlowUp I₂.subschemeι I).base)",
@@ -3702,7 +3702,7 @@
     {
      "name": "AlgebraicGeometry.exists_isAdmissibleBlowup_disjoint_closures",
      "kind": "theorem",
-     "line": 474,
+     "line": 470,
      "private": false,
      "doc": "**Stacks Project, Tag 0F3V, part (2).** Let `X` be a quasi-compact and quasi-separated scheme,\nlet `U ⊆ X` be a quasi-compact open and let `T₁, T₂ ⊆ U` be disjoint constructible closed subsets.\nThen there is a `U`-admissible blowup `X' ⟶ X` in which the closures of `T₁` and `T₂` are\ndisjoint.\n\nThis is part (1) applied to closed subschemes of `X` cutting out `T₁` and `T₂` on `U`: the closure\nof the preimage of `Tᵢ` is contained in the strict transform of the `i`-th subscheme, which is\nclosed because the subscheme is a closed subscheme of `X`.",
      "statement": "theorem exists_isAdmissibleBlowup_disjoint_closures [CompactSpace X] [QuasiSeparatedSpace X]\n    (U : X.Opens) (hU : IsCompact (U : Set X)) (T₁ T₂ : Set U.toScheme)\n    (hT₁ : IsClosed T₁) (hT₂ : IsClosed T₂) (hc₁ : Topology.IsConstructible T₁)\n    (hc₂ : Topology.IsConstructible T₂) (hdisj : Disjoint T₁ T₂) :\n    ∃ (X' : Scheme.{u}) (f : X' ⟶ X), Stacks.Blowup.IsAdmissibleBlowup U f ∧\n      Disjoint (closure (f.base ⁻¹' (U.ι.base '' T₁)))\n        (closure (f.base ⁻¹' (U.ι.base '' T₂)))",
@@ -6019,7 +6019,7 @@
     {
      "name": "AlgebraicGeometry.SmallEtale.fiberBaseChangeSupport",
      "kind": "def",
-     "line": 482,
+     "line": 471,
      "private": false,
      "doc": "**Stacks 0F5J.** The base change of a support finite over `V` along the cartesian square:\nthe inverse image of the support under the comparison of the two étale base changes. It is\nagain a support finite over `V'`.",
      "statement": "public def fiberBaseChangeSupport (sq : IsPullback p f' f g)\n    (V : SmallEtale B Y.obj Y.property) (E : FiniteSupport B f V) :\n    FiniteSupport B f' (baseChange B g V)",
@@ -6033,7 +6033,7 @@
     {
      "name": "AlgebraicGeometry.SmallEtale.fiberBaseChangeSectionsMap",
      "kind": "def",
-     "line": 635,
+     "line": 624,
      "private": false,
      "doc": "**Stacks 0F5J.** The pullback map on supported sections: a section of `F` supported on a\nsupport `E` finite over `V` is carried by the unit of the inverse-image adjunction to a section\nof `p⁻¹F` supported on the base change of `E`.",
      "statement": "public def fiberBaseChangeSectionsMap (sq : IsPullback p f' f g)\n    (V : SmallEtale B Y.obj Y.property) (E : FiniteSupport B f V)\n    (F : Sheaf (SmallEtale.topology B X.obj X.property) AddCommGrpCat.{max (u + 1) v}) :\n    haveI :=\n      AlgebraicGeometry.hasSheafify_smallEtaleTopology.{u, max (u + 1) v} B X'.obj X'.property\n    haveI :=\n      AlgebraicGeometry.hasSheafify_smallEtaleTopology.{u, max (u + 1) v} B Y'.obj Y'.property\n    supportedSections B X.obj X.property F (baseChange B f V) E.val\n        (finiteSupport_isLocallyClosed B f V E) →+\n      supportedSections B X'.obj X'.property ((abPullback.{u, v} B p).obj F)\n        (baseChange B f' (baseChange B g V)) (fiberBaseChangeSupport B p f' f g sq V E).val\n        (finiteSupport_isLocallyClosed B f' (baseChange B g V)\n          (fiberBaseChangeSupport B p f' f g sq V E))",
@@ -6047,7 +6047,7 @@
     {
      "name": "AlgebraicGeometry.SmallEtale.fiberBaseChangeSectionsMap_transition",
      "kind": "theorem",
-     "line": 829,
+     "line": 818,
      "private": false,
      "doc": "**Stacks 0F5J.** The pullback map on supported sections is compatible with the transition\nmaps of Stacks 0F6H: enlarging the support commutes with base change. This is what makes the\npullback maps a map out of the colimit defining `f_{p!}F`.",
      "statement": "public theorem fiberBaseChangeSectionsMap_transition (sq : IsPullback p f' f g)\n    (V : SmallEtale B Y.obj Y.property) {E E₁ : FiniteSupport B f V} (hle : E ≤ E₁)\n    (F : Sheaf (SmallEtale.topology B X.obj X.property) AddCommGrpCat.{max (u + 1) v}) :\n    (fiberBaseChangeSectionsMap B p f' f g sq V E₁ F).comp\n        (supportedSectionsMap B X.obj X.property F (baseChange B f V) E.val E₁.val\n          (finiteSupport_isLocallyClosed B f V E) (finiteSupport_isLocallyClosed B f V E₁) hle\n          (finiteSupport_closedWithin B f V E E₁ hle)) =\n      (supportedSectionsMap B X'.obj X'.property ((abPullback.{u, v} B p).obj F)\n          (baseChange B f' (baseChange B g V))\n          (fiberBaseChangeSupport B p f' f g sq V E).val\n          (fiberBaseChangeSupport B p f' f g sq V E₁).val\n          (finiteSupport_isLocallyClosed B f' (baseChange B g V)\n            (fiberBaseChangeSupport B p f' f g sq V E))\n          (finiteSupport_isLocallyClosed B f' (baseChange B g V)\n            (fiberBaseChangeSupport B p f' f g sq V E₁))\n          (fiberBaseChangeSupport_mono B p f' f g sq V hle)\n          (finiteSupport_closedWithin B f' (baseChange B g V)\n            (fiberBaseChangeSupport B p f' f g sq V E)\n            (fiberBaseChangeSupport B p f' f g sq V E₁)\n            (fiberBaseChangeSupport_mono B p f' f g sq V hle))).comp\n        (fiberBaseChangeSectionsMap B p f' f g sq V E F)",
@@ -6061,7 +6061,7 @@
     {
      "name": "AlgebraicGeometry.SmallEtale.fiberBaseChangeSectionsMap_sheafMap",
      "kind": "theorem",
-     "line": 884,
+     "line": 873,
      "private": false,
      "doc": "**Stacks 0F5J.** The pullback map on supported sections is functorial in the abelian\nsheaf: a morphism of sheaves on `X` acts on the pullbacks through its inverse image.",
      "statement": "public theorem fiberBaseChangeSectionsMap_sheafMap (sq : IsPullback p f' f g)\n    (V : SmallEtale B Y.obj Y.property) (E : FiniteSupport B f V)\n    {F G : Sheaf (SmallEtale.topology B X.obj X.property) AddCommGrpCat.{max (u + 1) v}}\n    (φ : F ⟶ G) :\n    (fiberBaseChangeSectionsMap B p f' f g sq V E G).comp\n        (supportedSectionsSheafMap B X.obj X.property φ (baseChange B f V) E.val\n          (finiteSupport_isLocallyClosed B f V E)) =\n      (supportedSectionsSheafMap B X'.obj X'.property ((abPullback.{u, v} B p).map φ)\n          (baseChange B f' (baseChange B g V))\n          (fiberBaseChangeSupport B p f' f g sq V E).val\n          (finiteSupport_isLocallyClosed B f' (baseChange B g V)\n            (fiberBaseChangeSupport B p f' f g sq V E))).comp\n        (fiberBaseChangeSectionsMap B p f' f g sq V E F)",
@@ -6075,7 +6075,7 @@
     {
      "name": "AlgebraicGeometry.SmallEtale.fiberBaseChangeColimitMap",
      "kind": "def",
-     "line": 950,
+     "line": 939,
      "private": false,
      "doc": "**Stacks 0F5J.** The base-change map on finite-support sections over an étale test object\n`V` of `Y`: the generator of a support `Z` carrying a section `s` goes to the generator of the\nbase change of `Z` carrying the pullback of `s`. This is the map `c` of the source, over `V`.",
      "statement": "public def fiberBaseChangeColimitMap (sq : IsPullback p f' f g)\n    (V : SmallEtale B Y.obj Y.property)\n    (F : Sheaf (SmallEtale.topology B X.obj X.property) AddCommGrpCat.{max (u + 1) v}) :\n    finiteSupportSections B f F V ⟶\n      finiteSupportSections B f' ((abPullback.{u, v} B p).obj F) (baseChange B g V)",
@@ -6089,7 +6089,7 @@
     {
      "name": "AlgebraicGeometry.SmallEtale.fiberBaseChangeColimitMap_natural",
      "kind": "theorem",
-     "line": 973,
+     "line": 962,
      "private": false,
      "doc": "**Stacks 0F5J.** The base-change map on finite-support sections over an étale test object\nis functorial in the abelian sheaf.",
      "statement": "public theorem fiberBaseChangeColimitMap_natural (sq : IsPullback p f' f g)\n    (V : SmallEtale B Y.obj Y.property)\n    {F G : Sheaf (SmallEtale.topology B X.obj X.property) AddCommGrpCat.{max (u + 1) v}}\n    (φ : F ⟶ G) :\n    colim.map (finiteSupportDiagramMap B f φ V) ≫\n        fiberBaseChangeColimitMap B p f' f g sq V G =\n      fiberBaseChangeColimitMap B p f' f g sq V F ≫\n        colim.map (finiteSupportDiagramMap B f' ((abPullback.{u, v} B p).map φ)\n          (baseChange B g V))",
@@ -6294,7 +6294,7 @@
     {
      "name": "Stacks.Injectives.isRepresentable_of_isHomological_of_isGrothendieckAbelian",
      "kind": "theorem",
-     "line": 469,
+     "line": 462,
      "private": false,
      "doc": "**Brown representability for Grothendieck abelian categories**, with the Grothendieck\ncondition `IsGrothendieckAbelian.{v} A` in the universe `v` of the morphisms of `A`: for a\nGrothendieck abelian category `A`, a contravariant cohomological functor\n`H : D(A)ᵒᵖ ⥤ AddCommGrpCat.{v}` which transforms direct sums indexed by `Type v` into products\nis representable.\n\nThis is the statement of [Stacks, Tag 0F5X] for every ordinary Grothendieck abelian category,\ne.g. `ModuleCat.{v} R`. The model of `D(A)` is arbitrary; in the model with morphisms in `Type v`\n(which exists by `hasDerivedCategory_of_isGrothendieckAbelian`) the functors\n`Hom(-, X) = preadditiveYoneda.obj X` themselves satisfy the hypotheses.",
      "statement": "public theorem isRepresentable_of_isHomological_of_isGrothendieckAbelian (A : Type u)\n    [Category.{v} A] [Abelian A] [IsGrothendieckAbelian.{v} A] [HasDerivedCategory.{z} A]\n    (H : (DerivedCategory A)ᵒᵖ ⥤ AddCommGrpCat.{v}) [H.IsHomological]\n    [∀ J : Type v, PreservesLimitsOfShape (Discrete J) H] :\n    (H ⋙ forget AddCommGrpCat).IsRepresentable",
@@ -9024,7 +9024,7 @@
     {
      "name": "AlgebraicGeometry.exists_affine_pullback_iso_affineSpace",
      "kind": "theorem",
-     "line": 391,
+     "line": 390,
      "private": false,
      "doc": "**Stacks Project, Tag 0F82.** A quasi-affine scheme `X` admits an integer `n`, an affine\nscheme `T` and a morphism `T ⟶ X` such that for every morphism `X' ⟶ X` with `X'` affine the\nfibre product `X' ×_X T` is isomorphic to affine `n`-space over `X'`, as a scheme over `X'`.",
      "statement": "theorem exists_affine_pullback_iso_affineSpace (X : Scheme.{u}) [X.IsQuasiAffine] :\n    ∃ (n : ℕ) (T : Scheme.{u}), IsAffine T ∧\n      ∃ f : T ⟶ X, ∀ (X' : Scheme.{u}) (_ : IsAffine X') (g : X' ⟶ X),\n        Nonempty (Over.mk (pullback.fst g f) ≅\n          Over.mk (AffineSpace.over (ULift.{u} (Fin n)) X').hom)",
@@ -10851,7 +10851,7 @@
     {
      "name": "Stacks.LineBundle.Situation.isRelativeEffectiveCartierDivisor_ker_zeroSection",
      "kind": "theorem",
-     "line": 112,
+     "line": 81,
      "private": false,
      "doc": "**The image of the zero section of a line bundle is a relative effective Cartier divisor**,\npart of clause (1) of [Stacks, Tag 0F96]. The projection of the total space is smooth of relative\ndimension one, and the closed subscheme cut out by the zero section is finite locally free over\nthe base because the projection restricts on it to the comparison isomorphism with the base; so\n[Stacks, Tag 0B9D] applies.",
      "statement": "theorem Situation.isRelativeEffectiveCartierDivisor_ker_zeroSection (D : Situation.{u}) :\n    Stacks.Divisors.IsRelativeEffectiveCartierDivisor D.totalSpaceToBase\n      D.zeroSection.ker",
@@ -12144,7 +12144,7 @@
     {
      "name": "Stacks.PuncturedSpectrumPicard.NonRegularSequence.exampleRing_equiv_truncatedPolynomial",
      "kind": "theorem",
-     "line": 666,
+     "line": 667,
      "private": false,
      "doc": "The square-zero description, with the inclusion of `A₀` identified with constant\npolynomials and the chosen eighth variable identified with `X`.",
      "statement": "public theorem exampleRing_equiv_truncatedPolynomial (k : Type u) [Field k] :\n    ∃ (e : exampleRing k ≃+* truncatedPolynomialRing k)\n      (ι : intermediateRing k →+* exampleRing k)\n      (q : exampleRing k →+* intermediateRing k),\n      (∀ p : powerSeriesRing k 7,\n        ι (Ideal.Quotient.mk (sevenVariableIdeal k) p) =\n          Ideal.Quotient.mk (eightVariableIdeal k) (MvPowerSeries.rename sevenToEight p)) ∧\n      (∀ p : powerSeriesRing k 8,\n        q (Ideal.Quotient.mk (eightVariableIdeal k) p) =\n          Ideal.Quotient.mk (sevenVariableIdeal k) (MvPowerSeries.killCompl sevenToEight p)) ∧\n      (∀ a : intermediateRing k,\n        e (ι a) = Ideal.Quotient.mk _ (Polynomial.C a)) ∧\n      e (squareZeroCoordinate k) =\n        Ideal.Quotient.mk _ (Polynomial.X : Polynomial (intermediateRing k)) ∧\n      (∀ a : intermediateRing k, q (ι a) = a) ∧\n      q (squareZeroCoordinate k) = 0 ∧\n      Function.Injective (fun a : intermediateRing k => squareZeroCoordinate k * ι a) ∧\n      Function.Exact\n        (fun a : intermediateRing k => squareZeroCoordinate k * ι a)\n        q",
@@ -12158,7 +12158,7 @@
     {
      "name": "Stacks.PuncturedSpectrumPicard.NonRegularSequence.exampleRing_depth",
      "kind": "theorem",
-     "line": 714,
+     "line": 715,
      "private": false,
      "doc": "**Stacks 0F9L** (depth of the eight-variable quotient).\nThe ring `A = k⟦a,b,x,y,z,u,v,w⟧/(a³, b³, xa² + yab + zb², w²)` has depth `2` along its\nmaximal ideal.",
      "statement": "public theorem exampleRing_depth (k : Type u) [Field k] :\n    Module.depth (exampleRing k) (IsLocalRing.maximalIdeal (exampleRing k))\n      (exampleRing k) = 2",
@@ -12172,7 +12172,7 @@
     {
      "name": "Stacks.PuncturedSpectrumPicard.NonRegularSequence.intermediateRing_globalSections_puncturedSpectrum",
      "kind": "theorem",
-     "line": 786,
+     "line": 787,
      "private": false,
      "doc": "Depth two identifies the global functions on the seven-variable punctured\nspectrum with the original quotient, via the canonical restriction map.",
      "statement": "public theorem intermediateRing_globalSections_puncturedSpectrum (k : Type u) [Field k] :\n    let U := Stacks.Divisors.puncturedSpectrum (intermediateRing k)\n    Function.Bijective\n      (((Scheme.ΓSpecIso (.of (intermediateRing k))).inv ≫ U.ι.appTop).hom)",
@@ -12186,7 +12186,7 @@
     {
      "name": "Stacks.PuncturedSpectrumPicard.NonRegularSequence.exampleRing_globalSections_puncturedSpectrum",
      "kind": "theorem",
-     "line": 797,
+     "line": 798,
      "private": false,
      "doc": "The same global-functions identification for the square-zero quotient.",
      "statement": "public theorem exampleRing_globalSections_puncturedSpectrum (k : Type u) [Field k] :\n    let U := Stacks.Divisors.puncturedSpectrum (exampleRing k)\n    Function.Bijective\n      (((Scheme.ΓSpecIso (.of (exampleRing k))).inv ≫ U.ι.appTop).hom)",
@@ -14008,7 +14008,7 @@
     {
      "name": "Stacks.Chow.chernClass_tensorObj_one_chowCohomology",
      "kind": "theorem",
-     "line": 308,
+     "line": 309,
      "private": false,
      "doc": "**Stacks 0FA6, the first displayed identity.** Let `X` be locally of finite type over the base\nand `ℰ`, `ℱ` finite locally free `𝒪_X`-modules of ranks `r` and `s`. Then\n\n  `c₁(ℰ ⊗ ℱ) = r c₁(ℱ) + s c₁(ℰ)`\n\nin the Chow cohomology ring `A^*(X)` of Stacks 0B7E, `c₁` being the bivariant Chern class of\nStacks 0B7H.",
      "statement": "theorem chernClass_tensorObj_one_chowCohomology (E F : X.Modules) (r s : ℕ)\n    [AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFreeOfRank.{u, u, u} E r]\n    [AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFreeOfRank.{u, u, u} F s] :\n    chernClassChowCohomology C sX (Scheme.Modules.tensorObj E F) (r * s) 1\n      = r • chernClassChowCohomology C sX F s 1 + s • chernClassChowCohomology C sX E r 1",
@@ -14022,7 +14022,7 @@
     {
      "name": "Stacks.Chow.chernClass_tensorObj_two_chowCohomology",
      "kind": "theorem",
-     "line": 331,
+     "line": 332,
      "private": false,
      "doc": "**Stacks 0FA6, the second displayed identity.** Let `X` be locally of finite type over the\nbase and `ℰ`, `ℱ` finite locally free `𝒪_X`-modules of ranks `r` and `s`. Then\n\n  `c₂(ℰ ⊗ ℱ) = r c₂(ℱ) + s c₂(ℰ) + C(r,2) c₁(ℱ)² + (rs − 1) c₁(ℱ) c₁(ℰ) + C(s,2) c₁(ℰ)²`\n\nin the Chow cohomology ring `A^*(X)` of Stacks 0B7E, `c_i` being the bivariant Chern classes of\nStacks 0B7H and the products those of the ring `A^*(X)`.",
      "statement": "theorem chernClass_tensorObj_two_chowCohomology (E F : X.Modules) (r s : ℕ)\n    [AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFreeOfRank.{u, u, u} E r]\n    [AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFreeOfRank.{u, u, u} F s] :\n    letI := chowCohomologyRingOfInvertible C sX\n    chernClassChowCohomology C sX (Scheme.Modules.tensorObj E F) (r * s) 2\n      = r • chernClassChowCohomology C sX F s 2 + s • chernClassChowCohomology C sX E r 2\n        + r.choose 2 • chernClassChowCohomology C sX F s 1 ^ 2\n        + ((r * s : ℤ) - 1) •\n            (chernClassChowCohomology C sX F s 1 * chernClassChowCohomology C sX E r 1)\n        + s.choose 2 • chernClassChowCohomology C sX E r 1 ^ 2",
@@ -16712,7 +16712,7 @@
     {
      "name": "Stacks.Chow.completedVirtualNormalGysinClassOfOpen_cap_fundamentalChowClass_excess",
      "kind": "theorem",
-     "line": 903,
+     "line": 904,
      "private": false,
      "doc": "**The counterpart of Stacks 0FBM for immersions, at unbounded rank.** Let `i : Z ⟶ X` be an\nimmersion with a virtual normal bundle `𝒩` of arbitrary rank, and let `g : Y ⟶ X` be locally of\nfinite type such that the base change `i₂ : Z' = Z ×_X Y ⟶ Y` is a regular immersion whose\nconormal sheaf has constant rank `r`; let `ℰ` be the excess normal sheaf. If `dim_δ(Y) ≤ n` then\n\n  `c(Z ⟶ X, 𝒩) ∩ [Y]_n = c_top(ℰ) ∩ [Z']_{n - r}`\n\ndegree by degree in `CH_*(Z ×_X Y)`, for `c(Z ⟶ X, 𝒩) = c(Z ⟶ U, 𝒩) ∘ (U ⟶ X)^*` in\n`A^*(Z ⟶ X)^∧`: the degree-`(r + e)` part of the left side is the degree-`e` part of `c_top(ℰ)`\ncapped with `[Z']_{n - r}` (`Stacks.Chow.topChernCap`), and the parts of degree `p < r` vanish.\nThis is how the source reads the equality when the rank is unbounded on the connected components.\n\nOn `V = g⁻¹(U)` the immersion `i₂` factors through the regular closed immersion `Z' ⟶ V`, the\nbase change of `Z ⟶ U`, with the same conormal and excess normal sheaves, and `[Y]_n` restricts\nto `[V]_n`; so this is Stacks 0FBM at arbitrary rank\n(`Stacks.Chow.completedVirtualNormalGysinCap_fundamentalChowClass_excess`) for `Z ⟶ U`.",
      "statement": "theorem completedVirtualNormalGysinClassOfOpen_cap_fundamentalChowClass_excess {Y Z' : Scheme.{u}}\n    (g : Y ⟶ X) [LocallyOfFiniteType g] (i₂ : Z' ⟶ Y) [IsImmersion i₂] (g' : Z' ⟶ Z)\n    (sq : IsPullback i₂ g' g i) (sZ' : Z' ⟶ C.S) [LocallyOfFiniteType sZ']\n    (hi₂ : i₂ ≫ (g ≫ sX) = sZ') (hreg : IsRegularImmersion i₂) (r : ℕ)\n    [SheafOfModules.IsFiniteLocallyFreeOfRank.{u, u, u} (conormalModule i₂) r]\n    (n : ℤ) (hY : schemeDeltaDimension C (g ≫ sX) ≤ (n : EInt)) :\n    haveI : IsLocallyNoetherian Z := LocallyOfFiniteType.isLocallyNoetherian sZ\n    haveI : IsLocallyNoetherian X := LocallyOfFiniteType.isLocallyNoetherian sX\n    haveI : SheafOfModules.IsFiniteLocallyFree.{u, u, u}\n        (𝒩.baseChange i i₂ g' g sq).excessNormalSheaf :=\n      (𝒩.baseChange i i₂ g' g sq).isFiniteLocallyFree_excessNormalSheaf\n        (SheafOfModules.IsFiniteLocallyFreeOfRank.isFiniteLocallyFree _ r)\n    (∀ e : ℕ, (completedBivariantSequenceOfInvertible C sZ sX i hi\n        (completedVirtualNormalGysinClassOfOpen C sZ sX i hi U i' hU 𝒩) ((r + e : ℕ) : ℤ)).cap g n\n          (fundamentalChowClass C (g ≫ sX) n) =\n        chowPushforwardOfIso C sZ' (pullback.fst i g ≫ sZ) sq.flip.isoPullback.hom\n          (isoPullback_hom_comp_structureMorphism C sZ sX sq hi sZ' hi₂) (n - ((r + e : ℕ) : ℤ))\n          (chowGroupDegreeEquiv C sZ' (by push_cast; ring)\n            (topChernCap C sZ' (𝒩.baseChange i i₂ g' g sq).excessNormalSheaf (n - (r : ℤ)) e\n              (fundamentalChowClass C sZ' (n - (r : ℤ)))))) ∧\n      ∀ p : ℤ, p < r → (completedBivariantSequenceOfInvertible C sZ sX i hi\n        (completedVirtualNormalGysinClassOfOpen C sZ sX i hi U i' hU 𝒩) p).cap g n\n          (fundamentalChowClass C (g ≫ sX) n) = 0",
@@ -16726,7 +16726,7 @@
     {
      "name": "Stacks.Chow.virtualNormalGysinClassOfOpen_cap_fundamentalChowClass_of_isCohenMacaulayLocalRing",
      "kind": "theorem",
-     "line": 1020,
+     "line": 1021,
      "private": false,
      "doc": "**The counterpart of Stacks 0FEA for immersions.** Let `i : Z ⟶ X` be an immersion with a\nvirtual normal bundle `𝒩`, let `g : Y ⟶ X` be locally of finite type, and given integers `r` and\n`n` assume\n\n1. `𝒩` is locally free of rank `r`,\n2. every irreducible component of `Y` has `δ`-dimension `n`,\n3. `dim_δ(Z ×_X Y) ≤ n - r`, and\n4. `𝒪_{Y, ξ}` is Cohen–Macaulay for every `ξ ∈ Z ×_X Y` with `δ(ξ) = n - r`.\n\nThen `c(Z ⟶ X, 𝒩) ∩ [Y]_n = [Z ×_X Y]_{n - r}`, for `c(Z ⟶ X, 𝒩) = c(Z ⟶ U, 𝒩) ∘ (U ⟶ X)^*`.\n\nOn `V = g⁻¹(U)` the four hypotheses hold for the closed immersion `Z ⟶ U` and `V ⟶ U`: the\nirreducible components of the open `V` are pure of `δ`-dimension `n`, `Z ×_U V = Z ×_X Y`, and the\nlocal rings of `V` are those of `Y`. So this is Stacks 0FEA\n(`Stacks.Chow.virtualNormalGysinClass_cap_fundamentalChowClass_of_isCohenMacaulayLocalRing`) for\n`Z ⟶ U`, and `[Y]_n` restricts to `[V]_n`.",
      "statement": "theorem virtualNormalGysinClassOfOpen_cap_fundamentalChowClass_of_isCohenMacaulayLocalRing\n    {n : ℤ} {Y : Scheme.{u}} (g : Y ⟶ X) [LocallyOfFiniteType g]\n    (hY : ∀ W : irreducibleComponents Y,\n      deltaDimension C (g ≫ sX)\n        ⟨W, W.property.1, isClosed_of_mem_irreducibleComponents (W : Set Y) W.property⟩ = n)\n    (hZY : schemeDeltaDimension C (pullback.snd i g ≫ (g ≫ sX)) ≤ ((n - r : ℤ) : EInt))\n    (hCM : ∀ ξ : (pullback i g : Scheme.{u}),\n      relativeDimension C.dimensionFunction (g ≫ sX) ((pullback.snd i g).base ξ) = n - r →\n      letI : IsLocallyNoetherian Y := LocallyOfFiniteType.isLocallyNoetherian (g ≫ sX)\n      IsCohenMacaulayLocalRing (Y.presheaf.stalk ((pullback.snd i g).base ξ))) :\n    (virtualNormalGysinClassOfOpen C sZ sX i hi U i' hU 𝒩 r).cap g n\n        (fundamentalChowClass C (g ≫ sX) n) =\n      fundamentalChowClass C (pullback.fst i g ≫ sZ) (n - r)",
@@ -16740,7 +16740,7 @@
     {
      "name": "Stacks.Chow.completedVirtualNormalGysinClassOfOpen_eq_of_isTopChernComposition",
      "kind": "theorem",
-     "line": 1109,
+     "line": 1110,
      "private": false,
      "doc": "**The counterpart of Stacks 0FBL for immersions, at arbitrary rank.** Let `i : Z ⟶ X` be an\nimmersion with a virtual normal bundle `𝒩`, and let `0 ⟶ 𝒩' ⟶ 𝒩 ⟶ ℰ ⟶ 0` be a short exact\nsequence of finite locally free `𝒪_Z`-modules, of arbitrary ranks, such that the surjection\n`σ : 𝒩^∨ ⟶ 𝒞_{Z/X}` factors as `σ' ∘ (𝒩^∨ ⟶ (𝒩')^∨)` through that of `𝒩'`. Then\n\n  `c(Z ⟶ X, 𝒩) = c_top(ℰ) ∘ c(Z ⟶ X, 𝒩')`\n\nin `A^*(Z ⟶ X)^∧`, both classes built from the same open `U`. By Stacks 0FBL at arbitrary rank\n(`Stacks.Chow.completedVirtualNormalGysinClass_eq_of_isTopChernComposition`) for `Z ⟶ U` and the\nassociativity of the composition on completions (Stacks 0FE0).",
      "statement": "theorem completedVirtualNormalGysinClassOfOpen_eq_of_isTopChernComposition\n    (w : inc ≫ pr = 0) (hseq : (ShortComplex.mk inc pr w).ShortExact)\n    (hsigma : dualMap inc ≫ 𝒩'.surjection = 𝒩.surjection) :\n    haveI : IsLocallyNoetherian Z := LocallyOfFiniteType.isLocallyNoetherian sZ\n    haveI : IsLocallyNoetherian X := LocallyOfFiniteType.isLocallyNoetherian sX\n    completedVirtualNormalGysinClassOfOpen C sZ sX i hi U i' hU 𝒩 =\n      completedBivariantGroup.copy C (Category.id_comp i) _ hi\n        (completedBivariantCompositeOfInvertible C sZ sZ sX (𝟙 Z) i (Category.id_comp sZ) hi\n          (topChernClassOfInvertible C sZ Eb)\n          (completedVirtualNormalGysinClassOfOpen C sZ sX i hi U i' hU 𝒩'))",
@@ -16756,7 +16756,7 @@
     {
      "name": "VirtualNormalBundle.baseChange",
      "file": "StacksFrontier/AlgebraicGeometry/Chow/BivariantLemmas/VirtualNormalBundleImmersionCounterparts.lean",
-     "line": 90,
+     "line": 91,
      "tier": "StacksFrontier",
      "comment": "(3), counterparts: the counterpart of Lemma 0FBJ, g^*𝒩 is a virtual normal bundle for Z' → X' for a cartesian square whose horizontal arrows are immersions",
      "ega": [],
@@ -18035,7 +18035,7 @@
     {
      "name": "DerivedCategory.Bounded.exists_addEquiv_K0",
      "kind": "theorem",
-     "line": 660,
+     "line": 655,
      "private": false,
      "doc": "**The zeroth `K`-group of `D^b(A)` is that of `A`**: for an abelian category `A` there is a\ngroup isomorphism from the zeroth `K`-group of `A` (the free abelian group on the objects of `A`\nmodulo `[X₂] - [X₁] - [X₃]` for every short exact sequence `0 ⟶ X₁ ⟶ X₂ ⟶ X₃ ⟶ 0`) to the zeroth\n`K`-group of the bounded derived category of `A`, sending the class of `X` to the class of `X`\nviewed as a complex in degree `0`. Such an isomorphism is unique, since the classes of objects\ngenerate `K₀(A)`.",
      "statement": "theorem DerivedCategory.Bounded.exists_addEquiv_K0 {A : Type u} [Category.{v} A]\n    [Abelian A] [HasDerivedCategory.{w} A] :\n    ∃ e : KZero A ≃+ Pretriangulated.K0 (DerivedCategory.Bounded A),\n      ∀ X : A, e (KZero.mk A X) =\n        QuotientAddGroup.mk (FreeAddCommGroup.of\n          (⟨(DerivedCategory.singleFunctor A 0).obj X,\n            ⟨⟨0, inferInstance⟩, ⟨0, inferInstance⟩⟩⟩ : DerivedCategory.Bounded A))",
@@ -18128,7 +18128,7 @@
     {
      "name": "DerivedCategory.exists_addEquiv_K0_symm_eq_finsum_of_isWeakSerreClass",
      "kind": "theorem",
-     "line": 987,
+     "line": 982,
      "private": false,
      "doc": "**The zeroth `K`-group of `D^b_B(A)` is that of `B`, with the inverse given by the Euler\ncharacteristic**: for a weak Serre subcategory `B` of an abelian category `A` there is a group\nisomorphism `e` from the zeroth `K`-group of `B` to the zeroth `K`-group of the triangulated\nsubcategory `D^b_B(A) ⊆ D(A)` of bounded objects with all cohomology objects in `B`, sending the\nclass `[X]` of an object of `B` to the class `[X[0]]` of `X` viewed as a complex in degree `0`,\nand its inverse sends the class `[Y]` of an object of `D^b_B(A)` to the alternating sum\n`∑ (-1)ⁱ [Hⁱ(Y)]` of the classes of its cohomology objects, a finite sum because `Y` is bounded.",
      "statement": "theorem DerivedCategory.exists_addEquiv_K0_symm_eq_finsum_of_isWeakSerreClass\n    {A : Type u} [Category.{v} A] [Abelian A] [HasDerivedCategory.{w} A]\n    (B : ObjectProperty A) [B.IsWeakSerreClass]\n    {P : ObjectProperty (DerivedCategory A)}\n    (hP : P = (DerivedCategory.TStructure.t (C := A)).bounded ⊓\n      fun X ↦ ∀ n : ℤ, B ((DerivedCategory.homologyFunctor A n).obj X))\n    [P.IsTriangulated] :\n    ∃ e : KZero B.FullSubcategory ≃+ Pretriangulated.K0 P.FullSubcategory,\n      (∀ X : B.FullSubcategory, ∃ Y : P.FullSubcategory,\n          Nonempty (P.ι.obj Y ≅ (DerivedCategory.singleFunctor A 0).obj (B.ι.obj X))) ∧\n        (∀ (X : B.FullSubcategory) (Y : P.FullSubcategory),\n          (P.ι.obj Y ≅ (DerivedCategory.singleFunctor A 0).obj (B.ι.obj X)) →\n            e (KZero.mk B.FullSubcategory X) =\n              QuotientAddGroup.mk (FreeAddCommGroup.of Y)) ∧\n        ∀ Y : P.FullSubcategory,\n          e.symm (QuotientAddGroup.mk (FreeAddCommGroup.of Y)) =\n            ∑ᶠ i : ℤ, (i.negOnePow : ℤ) • KZero.mk B.FullSubcategory\n              ⟨(DerivedCategory.homologyFunctor A i).obj Y.obj, (hP.le _ Y.property).2 i⟩",
@@ -20291,7 +20291,7 @@
     {
      "name": "Stacks.Chow.gysinBivariantCap_fundamentalChowClass_normalCone",
      "kind": "theorem",
-     "line": 853,
+     "line": 846,
      "private": false,
      "doc": "**Stacks Project, Tag 0FEB.** Let `(S, δ)` be as in Situation 02QL, let `X` be an integral\nscheme locally of finite type over `S` of δ-dimension `n`, and let `Z ⊆ Y ⊆ X` be closed\nsubschemes which are both effective Cartier divisors in `X`. Write `o : Y ⟶ C_YX` for the zero\nsection of the normal line cone of `Y` in `X`. Then\n\n    `o^*[C_ZX]_n = [C_ZY]_{n-1}` in `CH_{n-1}(Y ×_{o, C_YX} C_ZX)`.\n\nHere `Y` and `Z` are `DY.subscheme` and `DZ.subscheme`, `Z ⊆ Y` is `hZY : DY ≤ DZ`, `o` is\n`Stacks.Conormal.normalConeZeroSection`, the morphism `C_ZX ⟶ C_YX` is\n`Stacks.Conormal.normalConeMapOfFactorization`, `o^*` is the cap operation\n`Stacks.Chow.gysinBivariantCap` of the canonical Gysin system at the presentation of `o(Y)` by\n`Stacks.Chow.zeroSectionDivisorSheaf` and `Stacks.Chow.zeroSectionDivisorSection`, and the closed\nimmersion `C_ZY ⟶ Y ×_{o, C_YX} C_ZX` is `Stacks.Chow.normalConeToZeroFibre`.\n\nThe proof is by the deformation to the normal cone `M = D(Z ⊆ X)`, of δ-dimension at most\n`n + 1`. It carries the divisor `Z(t⁻¹) ≅ C_ZX` and the divisor `E_Z`, the inverse image of the\nstrict transform `E` of `Y` in `D(Y ⊆ X)`. On `C_ZX` the restriction of `𝒪(E_Z)` with its\ncanonical section is `g^*𝒪(o(Y))` with its canonical section (Stacks 0C4U, as `κ_Y⁻¹E = o(Y)`), so\nthe left-hand side is `1_{E_Z}|^* (t⁻¹)^*[M]_{n+1}` (Stacks 02TB(1) and 02TA). By\n[Stacks, Tag 0B73] this is `(t⁻¹)|^* 1_{E_Z}^*[M] = (t⁻¹)|^*[E_Z]`; `[E_Z]` and `[D(Z ⊆ Y)]` differ\nby a cycle supported in `Z(t⁻¹)`, on which the Gysin map of the trivial module kills it\n(Stacks 02T9); and `(t⁻¹)|^*[D(Z ⊆ Y)] = [D(Z ⊆ Y) ∩ Z(t⁻¹)] = [C_ZY]` by [Stacks, Tag 02TB].",
      "statement": "theorem gysinBivariantCap_fundamentalChowClass_normalCone [IsIntegral X]\n    (hn : schemeDeltaDimension C sX = (n : EInt)) :\n    gysinBivariantCap C (canonicalGysinSystem C)\n        (Stacks.Conormal.normalConeToBase DY.subschemeι ≫ DY.subschemeι ≫ sX)\n        (zeroSectionDivisorSheaf DY) (zeroSectionDivisorSection DY)\n        (Stacks.Conormal.normalConeMapOfFactorization DZ.subschemeι DY.subschemeι (inclusion hZY)\n          (inclusion_subschemeι hZY)) n\n        (fundamentalChowClass C\n          (Stacks.Conormal.normalConeMapOfFactorization DZ.subschemeι DY.subschemeι\n              (inclusion hZY) (inclusion_subschemeι hZY) ≫\n            (Stacks.Conormal.normalConeToBase DY.subschemeι ≫ DY.subschemeι ≫ sX)) n) =\n      QuotientAddGroup.mk'\n        (rationalEquivalences C\n          (pullback.fst\n              (gysinTripleInclusion (zeroSectionDivisorSheaf DY) (zeroSectionDivisorSection DY))\n              (Stacks.Conormal.normalConeMapOfFactorization DZ.subschemeι DY.subschemeι\n                (inclusion hZY) (inclusion_subschemeι hZY)) ≫\n            (gysinTripleInclusion (zeroSectionDivisorSheaf DY) (zeroSectionDivisorSection DY) ≫\n              (Stacks.Conormal.normalConeToBase DY.subschemeι ≫ DY.subschemeι ≫ sX)))\n          (n - 1))\n        (cycleAssociatedToClosedSubscheme C\n          (pullback.fst\n              (gysinTripleInclusion (zeroSectionDivisorSheaf DY) (zeroSectionDivisorSection DY))\n              (Stacks.Conormal.normalConeMapOfFactorization DZ.subschemeι DY.subschemeι\n                (inclusion hZY) (inclusion_subschemeι hZY)) ≫\n            (gysinTripleInclusion (zeroSectionDivisorSheaf DY) (zeroSectionDivisorSection DY) ≫\n              (Stacks.Conormal.normalConeToBase DY.subschemeι ≫ DY.subschemeι ≫ sX)))\n          (normalConeToZeroFibre DY DZ.subschemeι (inclusion hZY) (inclusion_subschemeι hZY))\n          (n - 1))",
@@ -24668,7 +24668,7 @@
     {
      "name": "Stacks.WeilCohomology.ChowClassicalWeilCohomologyTheory.integration_mul_pullback",
      "kind": "theorem",
-     "line": 415,
+     "line": 418,
      "private": false,
      "doc": "**Stacks Project, Tag 0FGX.** Let `H^*` be a classical Weil cohomology theory and let `X` and\n`Y` be smooth projective varieties. Then `∫_{X × Y} = ∫_X ⊗ ∫_Y`: for `P` a fibre product of `X`\nand `Y` over `k`, with projections `p` and `q`, and classes `a ∈ H^{2 dim X}(X)`,\n`b ∈ H^{2 dim Y}(Y)`, `∫_P p^*a ∪ q^*b = ∫_X a · ∫_Y b`.\n\nThe source reads `∫_X ⊗ ∫_Y` through the Künneth isomorphism `H^*(X) ⊗ H^*(Y) ≅ H^*(X × Y)`,\n`a ⊗ b ↦ p^*a ∪ q^*b`, on the top piece `H^{2 dim X}(X) ⊗ H^{2 dim Y}(Y)` of\n`H^{2(dim X + dim Y)}(X × Y)`, which is this identity. The extension to the other Künneth\ncomponents, where `∫_X ⊗ ∫_Y` vanishes, is\n`Stacks.WeilCohomology.PoincareDualityPushforwardSetup.traceExtension_mul_pullback`.\n\nAs in the source, `H^{2 dim X}(X)` and `H^{2 dim Y}(Y)` are lines, so it suffices to evaluate on\none pair of classes. The proof takes `γ([x])` for a `k`-point `x` of `X` and any class `v` with\n`∫_Y v = 1`, and computes `∫_P p^*γ([x]) ∪ q^*v = ∫_Y v` through the fibre `x × Y`\n(`integration_mul_pullback_cycleClass_point`); the source instead uses the class\n`γ([(x, y)]) = p^*γ([x]) ∪ q^*γ([y])` of a point of `X × Y`.",
      "statement": "theorem integration_mul_pullback (hP : IsPullback p.hom.left q.hom.left X.obj.hom Y.obj.hom)\n    (a : (T.H X).piece (2 * (T.dimension X : ℤ))) (b : (T.H Y).piece (2 * (T.dimension Y : ℤ))) :\n    T.integration P (ExternallyGraded.degreeCast (R := F) (X := (T.H P).piece)\n        (show 2 * (T.dimension X : ℤ) + 2 * (T.dimension Y : ℤ) = 2 * (T.dimension P : ℤ) by\n          rw [T.dimension_eq_add p q hP]; push_cast; ring)\n        ((T.H P).mul _ _ (T.pullback p _ a) (T.pullback q _ b))) =\n      T.integration X a * T.integration Y b",
@@ -24682,7 +24682,7 @@
     {
      "name": "Stacks.WeilCohomology.ChowClassicalWeilCohomologyTheory.integration_comp_kunnethMap",
      "kind": "theorem",
-     "line": 433,
+     "line": 436,
      "private": false,
      "doc": "**Stacks Project, Tag 0FGX**, as an identity of linear maps\n`H^*(X) ⊗_F H^*(Y) → F`. Let `∫_X : H^*(X) → F` be the trace map on the piece of degree\n`2 dim X`, extended by zero to the other pieces. Then `∫_{X × Y}`, composed with the Künneth map\n`H^*(X) ⊗_F H^*(Y) → H^*(X × Y)`, `a ⊗ b ↦ p^*a ∪ q^*b`, is `∫_X ⊗ ∫_Y`.",
      "statement": "theorem integration_comp_kunnethMap\n    (hP : IsPullback p.hom.left q.hom.left X.obj.hom Y.obj.hom) :\n    ((T.integration P).toLinearMap ∘ₗ\n        DirectSum.component F ℤ (T.H P).piece (2 * (T.dimension P : ℤ))) ∘ₗ\n      kunnethMap (T.H X) (T.H Y) (T.H P) (fun i ↦ T.pullback p i) (fun j ↦ T.pullback q j) =\n    TensorProduct.lift ((LinearMap.mul F F).compl₁₂\n      ((T.integration X).toLinearMap ∘ₗ\n        DirectSum.component F ℤ (T.H X).piece (2 * (T.dimension X : ℤ)))\n      ((T.integration Y).toLinearMap ∘ₗ\n        DirectSum.component F ℤ (T.H Y).piece (2 * (T.dimension Y : ℤ))))",
@@ -29511,7 +29511,7 @@
     {
      "name": "Algebra.exists_finite_syntomic_section_lift",
      "kind": "theorem",
-     "line": 401,
+     "line": 400,
      "private": false,
      "doc": "**Stacks Project, Tag 0FL3,** the deformation problem the remark reduces the smoothness of\n`V_d` over `Z` to, and its solution. Along a surjection `C' → C` with nilpotent kernel `I` onto a\nnonzero artinian ring — a small extension, in particular — a finite syntomic `C`-algebra `B` with\na section `B → C` lifts to a finite syntomic `C'`-algebra `B'` with a section `B' → C'`, together\nwith a surjection `B' → B` with kernel `IB'` carrying the one section to the other: the tensor\nproduct of `B' → C'` with `C` is `B → C`.",
      "statement": "theorem Algebra.exists_finite_syntomic_section_lift\n    {C' C B : Type u} [CommRing C'] [CommRing C] [CommRing B] [Algebra C' C] [Algebra C B]\n    [IsArtinianRing C] [Nontrivial C] [Algebra.Syntomic C B] [Module.Finite C B]\n    (hsurj : Function.Surjective (algebraMap C' C))\n    (hnil : IsNilpotent (RingHom.ker (algebraMap C' C)))\n    (σ : B →ₐ[C] C) :\n    ∃ (B' : Type u) (_ : CommRing B') (_ : Algebra C' B'),\n      Algebra.Syntomic C' B' ∧ Module.Finite C' B' ∧\n        ∃ (sec : B' →ₐ[C'] C') (φ : B' →+* B),\n          Function.Surjective φ ∧\n          RingHom.ker φ = Ideal.map (algebraMap C' B') (RingHom.ker (algebraMap C' C)) ∧\n          (∀ c : C', φ (algebraMap C' B' c) = algebraMap C B (algebraMap C' C c)) ∧\n          (∀ b : B', σ (φ b) = algebraMap C' C (sec b))",
@@ -30639,7 +30639,7 @@
     {
      "name": "AlgebraicGeometry.DeRhamCohomologyDirectImage.moduleFinite_deRhamCohomologyBaseModule_of_isProper",
      "kind": "theorem",
-     "line": 437,
+     "line": 431,
      "private": false,
      "doc": "**[Stacks, Tag 0FLZ].** Let `A` be a Noetherian ring and let `X` be a proper scheme over\n`S = Spec A`. Then `H^i_{dR}(X/S)` is a finite `A`-module, for every `i`.\n\nThe de Rham cohomology is the library's `AlgebraicGeometry.Scheme.Hom.deRhamCohomology`, read as\nan `A`-module along `A ≅ Γ(Spec A, 𝒪)`; no hypothesis beyond the tag's own is assumed. By\n[Stacks, Tag 0D5W] it is the cohomology of `RΓ(Spec A, Rp_*Ω^•_{X/S})`, whose cohomology sheaves\nare coherent by [Stacks, Tag 0FLY] — unconditionally, [Stacks, Tag 02O5] being discharged in\nthis library — and over a Noetherian affine base the cohomology of derived global sections of a\ncomplex with coherent cohomology sheaves is a finite module.",
      "statement": "theorem moduleFinite_deRhamCohomologyBaseModule_of_isProper [IsNoetherianRing A] [IsProper q]\n    (i : ℤ) :\n    Module.Finite A\n      ((ModuleCat.restrictScalars (Scheme.ΓSpecIso (CommRingCat.of A)).inv.hom).obj\n        (Scheme.Hom.deRhamCohomologyBaseModule q i))",
@@ -31858,7 +31858,7 @@
     {
      "name": "AlgebraicGeometry.kFlat_totalCechComplex",
      "kind": "theorem",
-     "line": 1076,
+     "line": 1072,
      "private": false,
      "doc": "**Stacks 0FMQ.** Let `f : X ⟶ S` be a morphism of schemes with `S` affine and\n`A = Γ(S, 𝒪_S)`, and let `U : I → X.Opens` be a finite family of opens all of whose\nfinite intersections are affine. Let `K` be a bounded complex of presheaves of `A`-modules\non `X` whose degree-`n` term is the presheaf of sections of a quasi-coherent `𝒪_X`-module\n`F n` that is flat over `S`. Then `Tot(Č^•(𝒰, K))` is K-flat as a complex of `A`-modules.",
      "statement": "public theorem kFlat_totalCechComplex {X S : Scheme.{u}} [IsAffine S] (f : X ⟶ S)\n    {I : Type u} [Finite I] (U : I → X.Opens)\n    (haffine : ∀ (p : ℕ) (s : Fin (p + 1) → I), IsAffineOpen (⨅ k, U (s k)))\n    (K : CochainComplex ((X.Opens)ᵒᵖ ⥤ ModuleCat.{u} ↑Γ(S, ⊤)) ℤ) (a b : ℤ)\n    [CochainComplex.IsStrictlyGE K a] [CochainComplex.IsStrictlyLE K b]\n    (F : ℤ → X.Modules) (hqc : ∀ n, (F n).IsQuasicoherent)\n    (hflat : ∀ n, IsFlatOver f.toLRSHom.toShHom (F n))\n    (hterm : ∀ n, K.X n ≅ sectionsPresheaf f (F n)) :\n    CochainComplex.KFlat.{u, u} ((totalCechComplex U).obj K)",
@@ -38072,7 +38072,7 @@
     {
      "name": "SheafOfModules.DifferentialGradedModule.shiftAxiomB",
      "kind": "def",
-     "line": 1421,
+     "line": 1418,
      "private": false,
      "doc": "The canonical DG shifts and Hom-complex shift isomorphisms for sheaf DG modules.",
      "statement": "noncomputable def shiftAxiomB : CanonicalShiftAxiomB.{u, v, w} A",
@@ -38296,7 +38296,7 @@
     {
      "name": "SheafOfModules.dgExtensionByZeroRegular_isGoodToposBaseChange",
      "kind": "theorem",
-     "line": 256,
+     "line": 257,
      "private": false,
      "doc": "**Tag 0FSB: the extension by zero `j_!A_U` of the restriction of `A` to the slice site at `U`\nis a good right differential graded `A`-module.** It is flat as a graded module, it is K-flat,\nand after every base change along a morphism of ringed topoi a pullback of it exists and every\npullback of it is again flat as a graded module and K-flat.\n\nConditions (1) and (2) are the two theorems of\n`StacksFrontier/Algebra/Category/ModuleCat/Sheaf/GoodExtensionByZero.lean`, which run the source's\nargument from Tags 0FRB, 0FRX and 0FSB. Condition (3) is Tag 0FSG's, read through the\nidentification of `j_!A_U` with the free differential graded module on the sheaf represented by\n`U` in degree zero.",
      "statement": "theorem dgExtensionByZeroRegular_isGoodToposBaseChange :\n    IsGoodToposBaseChange.{u, v₁, u₁} (dgExtensionByZeroRegular.{u} Y.O U A)",
@@ -40652,7 +40652,7 @@
     {
      "name": "Stacks.AlgebraicGeometry.exists_etale_coordinateSubspaceEmbedding_isPullback",
      "kind": "theorem",
-     "line": 1009,
+     "line": 993,
      "private": false,
      "doc": "**Stacks Project, Tag 0FUE.** Let `S` be a scheme and let `i : Y ⟶ X` be a closed immersion\nof schemes smooth over `S`. For every `y : Y` there are integers `m, n ≥ 0`, an open\n`U ⊆ X` whose inverse image `V = i⁻¹(U)` contains `y`, an étale morphism\n`π : U ⟶ 𝐀^{m+n}_S` over `S` and a morphism `q : V ⟶ 𝐀^m_S` making\n```\nY ←── V ──→ 𝐀^m_S\n│      │        │\n↓      ↓        ↓\nX ←── U ──→ 𝐀^{m+n}_S\n```\ncommute with cartesian right-hand square, i.e. `V = π⁻¹(𝐀^m_S)`.",
      "statement": "theorem exists_etale_coordinateSubspaceEmbedding_isPullback\n    {S X Y : Scheme.{u}} (f : X ⟶ S) (i : Y ⟶ X)\n    [IsClosedImmersion i] [Smooth f] [Smooth (i ≫ f)] (y : Y) :\n    ∃ (m n : ℕ) (U : X.Opens) (_ : y ∈ i ⁻¹ᵁ U)\n      (π : U.toScheme ⟶ AffineSpace (ULift.{u} (Fin (m + n))) S)\n      (q : (i ⁻¹ᵁ U).toScheme ⟶ AffineSpace (ULift.{u} (Fin m)) S),\n      Etale π ∧\n        π ≫ (AffineSpace.over (ULift.{u} (Fin (m + n))) S).hom = U.ι ≫ f ∧\n        IsPullback\n          (i.resLE U (i ⁻¹ᵁ U) le_rfl) q π (coordinateSubspaceEmbedding S m n)",
@@ -40700,7 +40700,7 @@
     {
      "name": "LaurentDeRham.residue_mapExteriorPower_add_wedgeLeft",
      "kind": "theorem",
-     "line": 635,
+     "line": 634,
      "private": false,
      "doc": "**The defining formula of the residue**: `Res (ω' + dlog T ∧ ω) = ω`.",
      "statement": "theorem residue_mapExteriorPower_add_wedgeLeft (p : ℕ) (ω' : ↥(⋀[A]^(p + 1) (Ω[A⁄R])))\n    (ω : ↥(⋀[A]^p (Ω[A⁄R]))) :\n    residue R A p (mapExteriorPower R A A[T;T⁻¹] (p + 1) ω' +\n        exteriorPower.wedgeLeft (dlogT R A) p (mapExteriorPower R A A[T;T⁻¹] p ω)) = ω",
@@ -40714,7 +40714,7 @@
     {
      "name": "LaurentDeRham.shortExact_residueShortComplex",
      "kind": "theorem",
-     "line": 921,
+     "line": 920,
      "private": false,
      "doc": "**The residue short exact sequence of complexes** of Stacks 0FUF, in its affine form:\n`0 → Ω^•_{A/R} → Ω^•_{A[T;T⁻¹]/R,0} → Ω^•_{A/R}[-1] → 0`.  The first map is the pullback of forms\nalong `A → A[T;T⁻¹]`, the second is the residue `ω' + dlog T ∧ ω ↦ ω`, and the shift carries the\ndifferential `−d`.",
      "statement": "theorem shortExact_residueShortComplex : (residueShortComplex R A).ShortExact",

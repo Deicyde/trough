@@ -8,13 +8,13 @@ proof: formalized
 
 # 69.18 A weak version of Chow's lemma
 
-Section 69.18 of the Stacks Project, [Tag 089I](https://stacks.math.columbia.edu/tag/089I). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 69.18 of the Stacks Project, [Tag 089I](https://stacks.math.columbia.edu/tag/089I). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 089J, a lemma
 
 [Tag 089J](https://stacks.math.columbia.edu/tag/089J) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.hasChowSchemeCover_of_isSeparated_isFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ChowLemma/Induction.lean, line 288](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Spaces/ChowLemma/Induction.lean#L288).
+**`AlgebraicGeometry.Space.hasChowSchemeCover_of_isSeparated_isFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ChowLemma/Induction.lean, line 288](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/ChowLemma/Induction.lean#L288).
 
 > **Chow's lemma for algebraic spaces, [Stacks, Tag 089J].**
 >
@@ -50,4 +50,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.18, Tag 089I](https://stacks.math.columbia.edu/tag/089I)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)

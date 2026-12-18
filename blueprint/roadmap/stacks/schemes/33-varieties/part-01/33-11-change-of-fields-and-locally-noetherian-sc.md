@@ -8,13 +8,13 @@ proof: formalized
 
 # 33.11 Change of fields and locally Noetherian schemes
 
-Section 33.11 of the Stacks Project, [Tag 038Q](https://stacks.math.columbia.edu/tag/038Q). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e).
+Section 33.11 of the Stacks Project, [Tag 038Q](https://stacks.math.columbia.edu/tag/038Q). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 038R, a lemma
 
 [Tag 038R](https://stacks.math.columbia.edu/tag/038R) in the Stacks Project.
 
-**`AlgebraicGeometry.isLocallyNoetherian_baseChange_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/Geometrically/RegularNoetherian.lean, line 80](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/AlgebraicGeometry/Variety/Geometrically/RegularNoetherian.lean#L80). References: EGA IV (4.7.3), “(i)”; EGA IV (6.7.1), “k'/k finitely generated”.
+**`AlgebraicGeometry.isLocallyNoetherian_baseChange_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/Geometrically/RegularNoetherian.lean, line 80](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Variety/Geometrically/RegularNoetherian.lean#L80). References: EGA IV (4.7.3), “(i)”; EGA IV (6.7.1), “k'/k finitely generated”.
 
 > Extending the base field by a finitely generated field extension preserves and reflects
 > the property that a scheme is locally Noetherian.
@@ -36,4 +36,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 33.11, Tag 038Q](https://stacks.math.columbia.edu/tag/038Q)
-- [AxiomMath/Stacks at 0fda2261](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e)
+- [AxiomMath/Stacks at d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e)
