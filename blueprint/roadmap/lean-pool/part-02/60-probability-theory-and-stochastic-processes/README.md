@@ -1,32 +1,35 @@
 # Probability theory and stochastic processes
 
-The Lean Pool projects whose card's first MSC2020 code is in class 60, Probability theory and stochastic processes: 34 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 60, Probability theory and stochastic processes: 37 articles, one per card.
 
-## [Aumann's Agreement Theorem to Inflation termination for…](part-01/README.md)
+## [Aumann's Agreement Theorem to The Hanson-Wright inequality…](part-01/README.md)
 
 - [Aumann's Agreement Theorem](part-01/agree-to-disagree.md)
 - [Bennett--Bernstein, Freedman, and Hoeffding concentration inequalities](part-01/concentration-inequalities.md)
 - [Burkholder Martingale Transform Inequality](part-01/burkholder.md)
 - [Conditional Gaussian and unconditional Ising odds limits](part-01/c183-conditioned-ising.md)
+- [Construction and convergence of the critical two-dimensional KPZ process](part-01/critical-kpz.md)
 - [Convex geometry of empty and underfilled windows in an ideal Fermi gas](part-01/c181-fermi-window-depletion.md)
 - [The Cramer-Wold theorem](part-01/cramer-wold.md)
 - [The dimension-free Kannan–Lovász–Simonovits bound](part-01/kls.md)
 - [Directional rank and selective hole probabilities in a spherical Fermi gas](part-01/c182-directional-rank.md)
+- [Discrete Malliavin–Stein calculus for independent random variables](part-01/stochastic-analysis-toolkit.md)
 - [Ehrhard's inequality and Gaussian log-MGF convexity](part-01/ehrhard-gaussian-convexity.md)
 - [Feige's sharp unit-slack inequality](part-01/feige.md)
 - [Finite-dimensional copulas and Sklar's theorem](part-01/finite-dimensional-copulas.md)
 - [Fixed-table identification of hidden cycle affinities](part-01/weighted-clock-identifiability.md)
 - [Fixed-target Fourier limits and exact noisy-shift bounds](part-01/fixed-target-fourier-limits.md)
+- [Fluctuations and curvature in planar first-passage percolation](part-01/first-passage-fluctuations.md)
 - [Gaussian Moments Conjecture counterexamples](part-01/gaussian-moments-counterexamples.md)
 - [Gaussian splitting and convex interaction for rigid diffusions](part-01/cutoff-rigidity.md)
 - [Geodesics with a common direction in the planar corner growth model](part-01/lpp-common-direction.md)
 - [The Hanson-Wright inequality for sub-Gaussian quadratic forms](part-01/hanson-wright.md)
-- [Identification and fixed-window weak-nonlinearity limits of a thermal network](part-01/c173.md)
-- [Infinite cycles in the interchange process in five dimensions](part-01/elboim-sly.md)
-- [Inflation termination for classical pair-source networks](part-01/inflation-termination.md)
 
-## [The limit shape in planar… to Wigner Semicircle Distribution](part-02/README.md)
+## [Identification and fixed-window… to Wigner Semicircle Distribution](part-02/README.md)
 
+- [Identification and fixed-window weak-nonlinearity limits of a thermal network](part-02/c173.md)
+- [Infinite cycles in the interchange process in five dimensions](part-02/elboim-sly.md)
+- [Inflation termination for classical pair-source networks](part-02/inflation-termination.md)
 - [The limit shape in planar first-passage percolation](part-02/first-passage-percolation-shape.md)
 - [Local convergence of the renormalised dynamical Φ⁴₃ model](part-02/dynamical-phi43.md)
 - [Malliavin calculus and the Clark–Ocone representation](part-02/lean-malliavin.md)

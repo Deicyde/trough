@@ -1,5 +1,8 @@
 # Difference and functional equations
 
-The Lean Pool projects whose card's first MSC2020 code is in class 39, Difference and functional equations: 1 article.
+The Lean Pool projects whose card's first MSC2020 code is in class 39, Difference and functional equations: 4 articles, one per card.
 
-- [Clock Green function and free waves of a reciprocal cubic lattice action](c19-field-sectors.md)
+- [Clock Green function and inverse-distance response on C19](c19-field-sectors.md)
+- [Finite-time transverse energy transport in a nonlinear C19 lattice](c19-light-deflection.md)
+- [Material clock reconstruction and opposite inference errors on a C19 lattice](c19-clock-bias.md)
+- [Ordered phase shifts and opposite rate comparisons in a cubic lattice](c19-pulse.md)

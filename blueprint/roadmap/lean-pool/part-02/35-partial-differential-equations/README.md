@@ -1,10 +1,12 @@
 # Partial differential equations
 
-The Lean Pool projects whose card's first MSC2020 code is in class 35, Partial differential equations: 17 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 35, Partial differential equations: 19 articles, one per card.
 
+- [A discrete Combes–Thomas estimate](discrete-combes-thomas.md)
 - [A fast dynamo with zero topological entropy](fast-dynamo.md)
 - [Analytic regularity of scalar energy minimizers](analytic-minimizers.md)
 - [Anomalous diffusion by fractal homogenization](anomalous-diffusion-fractal-homogenization.md)
+- [Anomalous regularization of passive scalars up to the Obukhov–Corrsin exponent](anomalous-regularization.md)
 - [Caffarelli–Kohn–Nirenberg partial regularity](caffarelli-kohn-nirenberg.md)
 - [Clawristotle: Vlasov-Maxwell-Landau steady-state classification](clawristotle.md)
 - [Cutoff for fast diffusion and porous medium equations](cutoff-fast-diffusion.md)

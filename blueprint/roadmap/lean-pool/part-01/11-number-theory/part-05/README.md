@@ -2,8 +2,14 @@
 navigation: transparent
 ---
 
-# The six exponentials theorem of… to Weierstrass models and singular…
+# Selberg Sieve to Weierstrass models and singular…
 
+- [Selberg Sieve](selberg-sieve4.md)
+- [Serre's mass formula for totally ramified local-field extensions](serre-mass-formula.md)
+- [Sharp asymptotic bounds for runs of multiples in finite sets](runs-of-multiples.md)
+- [Sharp Five-Distance and Sup-Norm Gap Theorems](five-distance-sharp.md)
+- [Siegel's lower bound for real Dirichlet L-functions](siegel.md)
+- [Simple zeros of the Riemann zeta function](zeta-zeros.md)
 - [The six exponentials theorem of Lang and Ramachandra](six-exponentials.md)
 - [Square-difference-free polynomials beyond Naslund's conjectured bound](naslund-counterexample.md)
 - [Statements read in Sophie Germain's manuscripts](sophie-germain-archives.md)

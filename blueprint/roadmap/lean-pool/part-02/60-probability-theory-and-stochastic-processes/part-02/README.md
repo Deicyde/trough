@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# The limit shape in planar… to Wigner Semicircle Distribution
+# Identification and fixed-window… to Wigner Semicircle Distribution
 
+- [Identification and fixed-window weak-nonlinearity limits of a thermal network](c173.md)
+- [Infinite cycles in the interchange process in five dimensions](elboim-sly.md)
+- [Inflation termination for classical pair-source networks](inflation-termination.md)
 - [The limit shape in planar first-passage percolation](first-passage-percolation-shape.md)
 - [Local convergence of the renormalised dynamical Φ⁴₃ model](dynamical-phi43.md)
 - [Malliavin calculus and the Clark–Ocone representation](lean-malliavin.md)

@@ -1,12 +1,13 @@
 # Computer science
 
-The Lean Pool projects whose card's first MSC2020 code is in class 68, Computer science: 32 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 68, Computer science: 34 articles, one per card.
 
-## [2-Coloring Cycles in One Round to MRiscX](part-01/README.md)
+## [2-Coloring Cycles in One Round to LeanASP executable answer set…](part-01/README.md)
 
 - [2-Coloring Cycles in One Round](part-01/2-coloring-1-round.md)
 - [The Aaronson–Ambainis influence conjecture](part-01/aaronson-ambainis.md)
 - [Adversary bounds and the polynomial method for quantum queries](part-01/quantum-query-foundations.md)
+- [The asymptotic clause lower bound for AtMostOne in 2-CNF](part-01/at-most-one-cnf.md)
 - [Beyond the Bethe approximation of the permanent](part-01/formalization-beyond-bethe.md)
 - [Block sensitivity can exceed spectral sensitivity squared](part-01/block-spectral-sensitivity.md)
 - [Categorial, Lambek, and minimalist grammar equivalences](part-01/formal-grammar-equivalences.md)
@@ -22,11 +23,12 @@ The Lean Pool projects whose card's first MSC2020 code is in class 68, Computer 
 - [Formalizations of theorems related to model checking](part-01/lean-model-checking.md)
 - [The Johnson–Lindenstrauss Lemma and Quantized JL](part-01/johnson-lindenstrauss-lean.md)
 - [Lafont's interaction combinators](part-01/interaction-combinators.md)
-- [Matrix multiplication exponent at most 9/4 over every field](part-01/matrix-multiplication-all-fields.md)
-- [MRiscX](part-01/mriscx.md)
+- [LeanASP executable answer set semantics](part-01/lean-asp.md)
 
-## [Optimal mean comparison count… to Verified worst-case…](part-02/README.md)
+## [Matrix multiplication exponent… to Verified worst-case…](part-02/README.md)
 
+- [Matrix multiplication exponent at most 9/4 over every field](part-02/matrix-multiplication-all-fields.md)
+- [MRiscX](part-02/mriscx.md)
 - [Optimal mean comparison count for ordinary Shellsort](part-02/shellsort-mean-comparisons.md)
 - [Parikh's theorem and a certified semilinear grammar compiler](part-02/parikh.md)
 - [Passive catalytic register programs over finite fields and commutative rings](part-02/catalytic-registers.md)

@@ -2,9 +2,11 @@
 navigation: transparent
 ---
 
-# A Conditional Fourteen-Point… to Planar Point Sets Whose…
+# A Conditional Fourteen-Point… to Monsky's Theorem
 
 - [A Conditional Fourteen-Point Case of Erdős Problem 132](erdos132-n14.md)
+- [A sharp shape-dependent Jones bound for opaque barriers](opaque-barrier-jones-gap.md)
+- [A square-root area lower bound for Erdős Problem 953](erdos-953-square-root-area.md)
 - [A strict volume bound for bodies of constant width in three dimensions](constant-width-volume.md)
 - [An explicit improvement to the planar distinct-distance bound in general position](distinct-distances-general-position.md)
 - [The Bannai-Bannai-Stanton Bound on Distance Sets](bannai-bannai-stanton.md)
@@ -18,9 +20,7 @@ navigation: transparent
 - [The Erdős–Tuza–Valtr conjecture](erdos-tuza-valtr.md)
 - [Finitely generated cones and finite LP duality](erdos81-paper-i-contrib.md)
 - [Fractional illumination and the exponential rate of Hadwiger covering](fractional-illumination.md)
+- [Gibbs’ conjecture for Bellman’s lost-in-a-forest problem](bellman-gibbs.md)
+- [The Heilbronn triangle problem for nine points in the unit square](heilbronn-nine.md)
 - [The main theorem of polytopes](main-theorem-of-polytopes.md)
 - [Monsky's Theorem](monsky.md)
-- [The number of rare distances tends to infinity](rare-distances.md)
-- [Optimality of Gerver's sofa](moving-sofa.md)
-- [Period Lengths of Rational Cut-and-Project Gap Sequences](cut-and-project.md)
-- [Planar Point Sets Whose Non-Diameter Distances Form a Geometric 3-Chain](erdos132-three-chain.md)

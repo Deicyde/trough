@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes the pointwise Birkhoff ergodic theorem for integrable real-valued observables.
 
-*Quoted from the card [LeanPool/projects/pointwise-birkhoff.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/pointwise-birkhoff.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/pointwise-birkhoff.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/pointwise-birkhoff.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [8288221d](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b), Apache-2.0.*
 
 ## Depends on
 
@@ -18,10 +18,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [8288221d](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`LeanPool.PointwiseBirkhoff.birkhoffErgodicTheorem'`](https://leanpool.github.io/lean-pool/LeanPool/PointwiseBirkhoff/Main.html#LeanPool.PointwiseBirkhoff.birkhoffErgodicTheorem') (theorem; a main declaration), declared in [LeanPool/PointwiseBirkhoff/Main.lean, line 406](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/PointwiseBirkhoff/Main.lean#L406): “Proves almost-everywhere convergence of Birkhoff averages to invariant conditional expectation for any integrable real-valued observable.”
-- [`LeanPool.PointwiseBirkhoff.birkhoffErgodicTheorem`](https://leanpool.github.io/lean-pool/LeanPool/PointwiseBirkhoff/Main.html#LeanPool.PointwiseBirkhoff.birkhoffErgodicTheorem) (theorem), declared in [LeanPool/PointwiseBirkhoff/Main.lean, line 363](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/PointwiseBirkhoff/Main.lean#L363): “Proves the measurable-observable version of the pointwise Birkhoff ergodic theorem.”
+- [`LeanPool.PointwiseBirkhoff.birkhoffErgodicTheorem'`](https://leanpool.github.io/lean-pool/LeanPool/PointwiseBirkhoff/Main.html#LeanPool.PointwiseBirkhoff.birkhoffErgodicTheorem') (theorem; a main declaration), declared in [LeanPool/PointwiseBirkhoff/Main.lean, line 406](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/PointwiseBirkhoff/Main.lean#L406): “Proves almost-everywhere convergence of Birkhoff averages to invariant conditional expectation for any integrable real-valued observable.”
+- [`LeanPool.PointwiseBirkhoff.birkhoffErgodicTheorem`](https://leanpool.github.io/lean-pool/LeanPool/PointwiseBirkhoff/Main.html#LeanPool.PointwiseBirkhoff.birkhoffErgodicTheorem) (theorem), declared in [LeanPool/PointwiseBirkhoff/Main.lean, line 363](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/PointwiseBirkhoff/Main.lean#L363): “Proves the measurable-observable version of the pointwise Birkhoff ergodic theorem.”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: Apache-2.0.
 - MSC2020: 37A30, 28D05.
-- In Lean Pool: [LeanPool/PointwiseBirkhoff](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/PointwiseBirkhoff), from the card [LeanPool/projects/pointwise-birkhoff.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/pointwise-birkhoff.yaml).
+- In Lean Pool: [LeanPool/PointwiseBirkhoff](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/PointwiseBirkhoff), from the card [LeanPool/projects/pointwise-birkhoff.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/pointwise-birkhoff.yaml).
 
 ## Sources
 
-- [Lean Pool at 96955412: LeanPool/projects/pointwise-birkhoff.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/pointwise-birkhoff.yaml)
-- [Lean Pool at 96955412: LeanPool/PointwiseBirkhoff](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/PointwiseBirkhoff)
+- [Lean Pool at 8288221d: LeanPool/projects/pointwise-birkhoff.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/pointwise-birkhoff.yaml)
+- [Lean Pool at 8288221d: LeanPool/PointwiseBirkhoff](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/PointwiseBirkhoff)

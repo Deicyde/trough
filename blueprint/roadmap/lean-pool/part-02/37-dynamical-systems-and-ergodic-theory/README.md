@@ -1,7 +1,8 @@
 # Dynamical systems and ergodic theory
 
-The Lean Pool projects whose card's first MSC2020 code is in class 37, Dynamical systems and ergodic theory: 8 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 37, Dynamical systems and ergodic theory: 9 articles, one per card.
 
+- [A minimal subshift of finite type on a non-finitely generated group](minimal-subshift.md)
 - [Analytic Hamiltonian KAM on compact action domains](arnold-kam.md)
 - [Chaos and the Julia set of the complex exponential](exponential-chaos.md)
 - [Counterexamples to Eremenko's conjecture](eremenko-counterexamples.md)

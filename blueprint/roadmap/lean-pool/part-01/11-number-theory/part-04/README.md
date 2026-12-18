@@ -2,9 +2,15 @@
 navigation: transparent
 ---
 
-# The optimal exponent relating… to Simple zeros of the Riemann…
+# Nair–Tenenbaum short sums of… to Roy's strong six exponentials…
 
+- [Nair–Tenenbaum short sums of arithmetic functions](nair-tenenbaum-short-sums.md)
+- [Neukirch's Algebraic Number Theory: Hilbert ramification theory](neukirch.md)
+- [Newman normalizer bounds for congruence subgroups](congruence-normalizers.md)
+- [Normal sequences and finite-state dimension](finite-state-normality.md)
+- [On the paucity of lattice triangles](lattice-triangle.md)
 - [The optimal exponent relating sumsets and difference sets](sum-difference-exponent.md)
+- [Ordinary Chowla correlations of all orders](ordinary-chowla.md)
 - [Poitou's Explicit Odlyzko Bound for Root Discriminants](odlyzko-bound.md)
 - [Polynomial ABC (Mason–Stothers) and its corollaries](lean-poly-abc.md)
 - [Polynomial degree bounds for rational points on varieties](ccdn-dimension-growth.md)
@@ -18,9 +24,3 @@ navigation: transparent
 - [The Riemann hypothesis and GRH for Dirichlet L-functions](generalized-riemann-hypothesis.md)
 - [Rowland's prime-generating recurrence](rowland-primes.md)
 - [Roy's strong six exponentials theorem](roy-strong-six.md)
-- [Selberg Sieve](selberg-sieve4.md)
-- [Serre's mass formula for totally ramified local-field extensions](serre-mass-formula.md)
-- [Sharp asymptotic bounds for runs of multiples in finite sets](runs-of-multiples.md)
-- [Sharp Five-Distance and Sup-Norm Gap Theorems](five-distance-sharp.md)
-- [Siegel's lower bound for real Dirichlet L-functions](siegel.md)
-- [Simple zeros of the Riemann zeta function](zeta-zeros.md)

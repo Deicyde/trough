@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Infinitely many consecutive… to On the paucity of lattice…
+# The four exponentials theorem… to Modular forms and the…
 
+- [The four exponentials theorem in transcendence degree one](four-exponentials-trdeg-one.md)
+- [Galois groups of quadratic polynomial iterates](quadratic-iterates.md)
+- [The Hasse–Minkowski theorem over ℚ](hasse-minkowski.md)
+- [Improved long gaps between consecutive primes](long-gaps-between-primes.md)
+- [Improved Lower Bounds for Strong n-Conjectures](redhill.md)
 - [Infinitely many consecutive refactorable numbers](refactorable-pairs.md)
 - [Integer Moore determinants and iterated Fermat quotients](granville-moore.md)
 - [Irrationality of the Riemann zeta function at five](zeta-five-irrational.md)
@@ -19,8 +24,3 @@ navigation: transparent
 - [Markoff mod p](markoff-modp.md)
 - [Minimum modulus for the unique multiset-sum problem](min-modulus-unique-multiset-sum.md)
 - [Modular forms and the generalized residue theorem](leanmodularforms.md)
-- [Nair–Tenenbaum short sums of arithmetic functions](nair-tenenbaum-short-sums.md)
-- [Neukirch's Algebraic Number Theory: Hilbert ramification theory](neukirch.md)
-- [Newman normalizer bounds for congruence subgroups](congruence-normalizers.md)
-- [Normal sequences and finite-state dimension](finite-state-normality.md)
-- [On the paucity of lattice triangles](lattice-triangle.md)

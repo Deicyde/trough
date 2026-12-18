@@ -10,7 +10,7 @@ proof: formalized
 
 > Weak (2,2) bounds for maximally modulated anisotropically homogeneous smooth multipliers on Euclidean space, following the Lacey–Thiele time-frequency method, and almost-everywhere convergence of the Fourier series of periodic L² functions.
 
-*Quoted from the card [LeanPool/projects/carleson-lacey-thiele.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/carleson-lacey-thiele.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/carleson-lacey-thiele.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/carleson-lacey-thiele.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [8288221d](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b), Apache-2.0.*
 
 ## Depends on
 
@@ -18,10 +18,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [8288221d](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`CarlesonLT.anisotropic_carleson`](https://leanpool.github.io/lean-pool/LeanPool/CarlesonLT/Theorems.html#CarlesonLT.anisotropic_carleson) (theorem; a main declaration), declared in [LeanPool/CarlesonLT/Theorems.lean, line 30](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/CarlesonLT/Theorems.lean#L30): “For positive integer anisotropies and sufficient multiplier smoothness, the associated maximally modulated multiplier operator obeys a weak L² bound on Schwartz functions, with a constant independent of the multiplier and function.”
-- [`CarlesonLT.classical_carleson`](https://leanpool.github.io/lean-pool/LeanPool/CarlesonLT/Theorems.html#CarlesonLT.classical_carleson) (theorem; a main declaration), declared in [LeanPool/CarlesonLT/Theorems.lean, line 39](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/CarlesonLT/Theorems.lean#L39): “The symmetric Fourier partial sums of a 2π-periodic function that is square integrable on one period converge to the function almost everywhere on the real line.”
+- [`CarlesonLT.anisotropic_carleson`](https://leanpool.github.io/lean-pool/LeanPool/CarlesonLT/Theorems.html#CarlesonLT.anisotropic_carleson) (theorem; a main declaration), declared in [LeanPool/CarlesonLT/Theorems.lean, line 30](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/CarlesonLT/Theorems.lean#L30): “For positive integer anisotropies and sufficient multiplier smoothness, the associated maximally modulated multiplier operator obeys a weak L² bound on Schwartz functions, with a constant independent of the multiplier and function.”
+- [`CarlesonLT.classical_carleson`](https://leanpool.github.io/lean-pool/LeanPool/CarlesonLT/Theorems.html#CarlesonLT.classical_carleson) (theorem; a main declaration), declared in [LeanPool/CarlesonLT/Theorems.lean, line 39](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/CarlesonLT/Theorems.lean#L39): “The symmetric Fourier partial sums of a 2π-periodic function that is square integrable on one period converge to the function almost everywhere on the real line.”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 42A20, 42B20, 42B25.
-- In Lean Pool: [LeanPool/CarlesonLT](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/CarlesonLT), from the card [LeanPool/projects/carleson-lacey-thiele.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/carleson-lacey-thiele.yaml).
+- In Lean Pool: [LeanPool/CarlesonLT](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/CarlesonLT), from the card [LeanPool/projects/carleson-lacey-thiele.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/carleson-lacey-thiele.yaml).
 
 ## Sources
 
-- [Lean Pool at 96955412: LeanPool/projects/carleson-lacey-thiele.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/carleson-lacey-thiele.yaml)
-- [Lean Pool at 96955412: LeanPool/CarlesonLT](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/CarlesonLT)
+- [Lean Pool at 8288221d: LeanPool/projects/carleson-lacey-thiele.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/carleson-lacey-thiele.yaml)
+- [Lean Pool at 8288221d: LeanPool/CarlesonLT](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/CarlesonLT)

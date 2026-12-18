@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# The Reinhardt conjecture and… to Stein's equidissection…
+# The number of rare distances… to Stein's equidissection…
 
+- [The number of rare distances tends to infinity](rare-distances.md)
+- [Optimality of Gerver's sofa](moving-sofa.md)
+- [Period Lengths of Rational Cut-and-Project Gap Sequences](cut-and-project.md)
+- [Planar Point Sets Whose Non-Diameter Distances Form a Geometric 3-Chain](erdos132-three-chain.md)
 - [The Reinhardt conjecture and its equality case](reinhardt-smoothed-octagon.md)
 - [Rupert passages for convex solids with at most six vertices](rupert-minimality.md)
 - [The Rupert Problem for convex polyhedra](rupert.md)

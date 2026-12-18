@@ -10,7 +10,7 @@ proof: formalized
 
 > Every three-dimensional convex body of constant width w > 0 has Lebesgue volume strictly greater than 0.4144 w³. The proof separates small and large circumradii, combining a radial estimate with a volume bound from four contact points and a rigorous interpolation bound for the completion integrals.
 
-*Quoted from the card [LeanPool/projects/constant-width-volume.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/constant-width-volume.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/constant-width-volume.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/constant-width-volume.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [8288221d](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [8288221d](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`BlaschkeLebesgue.constantWidth_volume_gt`](https://leanpool.github.io/lean-pool/LeanPool/BlaschkeLebesgue/Final.html#BlaschkeLebesgue.constantWidth_volume_gt) (theorem; a main declaration), declared in [LeanPool/BlaschkeLebesgue/Final.lean, line 37](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/BlaschkeLebesgue/Final.lean#L37): “A compact convex set with nonempty interior in Euclidean three-space and constant width w > 0 has Lebesgue volume greater than (259/625) w³.” Its source, as the card gives it: “Theorem 1.1 (thm:main) of the linked manuscript.”
+- [`BlaschkeLebesgue.constantWidth_volume_gt`](https://leanpool.github.io/lean-pool/LeanPool/BlaschkeLebesgue/Final.html#BlaschkeLebesgue.constantWidth_volume_gt) (theorem; a main declaration), declared in [LeanPool/BlaschkeLebesgue/Final.lean, line 37](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/BlaschkeLebesgue/Final.lean#L37): “A compact convex set with nonempty interior in Euclidean three-space and constant width w > 0 has Lebesgue volume greater than (259/625) w³.” Its source, as the card gives it: “Theorem 1.1 (thm:main) of the linked manuscript.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 52A15, 52A40.
-- In Lean Pool: [LeanPool/BlaschkeLebesgue](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/BlaschkeLebesgue), from the card [LeanPool/projects/constant-width-volume.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/constant-width-volume.yaml).
+- In Lean Pool: [LeanPool/BlaschkeLebesgue](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/BlaschkeLebesgue), from the card [LeanPool/projects/constant-width-volume.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/constant-width-volume.yaml).
 
 ## Sources
 
-- [Lean Pool at 96955412: LeanPool/projects/constant-width-volume.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/constant-width-volume.yaml)
-- [Lean Pool at 96955412: LeanPool/BlaschkeLebesgue](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/BlaschkeLebesgue)
+- [Lean Pool at 8288221d: LeanPool/projects/constant-width-volume.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/constant-width-volume.yaml)
+- [Lean Pool at 8288221d: LeanPool/BlaschkeLebesgue](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/BlaschkeLebesgue)

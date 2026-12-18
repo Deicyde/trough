@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Counting Critical Portraits to The Goldberg–Seymour…
+# Counterexamples to graph… to Geometric Four-Colorings of the…
 
+- [Counterexamples to graph compactness and two-degenerate extremal bounds](compactness-and-degeneracy.md)
 - [Counting Critical Portraits](critical-portraits.md)
 - [Demazure Operators and Lean](demazureoperatorslean.md)
 - [The density Hales–Jewett theorem and Szemerédi's theorem](densityhalesjewett.md)
@@ -18,9 +19,8 @@ navigation: transparent
 - [The finite probabilistic method for graphs](probabilistic-method.md)
 - [Finite-colour Ramsey theory](finite-ramsey.md)
 - [Finite-graph and graphon cases of Sidorenko's conjecture](sidorenko-cases.md)
+- [Finite-swap connectivity of fully packed polymer configurations](samc-connectivity.md)
 - [FrontierMath Ramsey Hypergraphs](frontiermath-open-hypergraphs.md)
 - [Fundamental groups of finite connected graphs](finite-graph-fundamental-group.md)
 - [Genus-Zero Pairings and Catalan Numbers](semicircle-catalan.md)
 - [Geometric Four-Colorings of the Moser Lattice and Ring](moser-lattice-colorings.md)
-- [Giambelli's identity for Schur polynomials](giambelli.md)
-- [The Goldberg–Seymour edge-coloring theorem](goldberg-seymour.md)

@@ -2,11 +2,12 @@
 navigation: transparent
 ---
 
-# 2-Coloring Cycles in One Round to MRiscX
+# 2-Coloring Cycles in One Round to LeanASP executable answer set…
 
 - [2-Coloring Cycles in One Round](2-coloring-1-round.md)
 - [The Aaronson–Ambainis influence conjecture](aaronson-ambainis.md)
 - [Adversary bounds and the polynomial method for quantum queries](quantum-query-foundations.md)
+- [The asymptotic clause lower bound for AtMostOne in 2-CNF](at-most-one-cnf.md)
 - [Beyond the Bethe approximation of the permanent](formalization-beyond-bethe.md)
 - [Block sensitivity can exceed spectral sensitivity squared](block-spectral-sensitivity.md)
 - [Categorial, Lambek, and minimalist grammar equivalences](formal-grammar-equivalences.md)
@@ -22,5 +23,4 @@ navigation: transparent
 - [Formalizations of theorems related to model checking](lean-model-checking.md)
 - [The Johnson–Lindenstrauss Lemma and Quantized JL](johnson-lindenstrauss-lean.md)
 - [Lafont's interaction combinators](interaction-combinators.md)
-- [Matrix multiplication exponent at most 9/4 over every field](matrix-multiplication-all-fields.md)
-- [MRiscX](mriscx.md)
+- [LeanASP executable answer set semantics](lean-asp.md)

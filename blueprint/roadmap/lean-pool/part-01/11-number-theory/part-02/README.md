@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Density-One GKP Divisibility… to Improved Lower Bounds for…
+# Completion of the ternary… to Forbidden differences…
 
+- [Completion of the ternary Goldbach formalization](ternary-goldbach-completion.md)
+- [Convex geometry and the Erdős–Ginzburg–Ziv problem](egz-formal-proof.md)
+- [The de Bruijn–Newman constant and the Riemann hypothesis](de-bruijn-newman.md)
+- [Dead Ends in Square-Free Digit Walks](dead-ends.md)
 - [Density-One GKP Divisibility and Its Carry-Language Characterization](gkp-density-one.md)
 - [Divisor sums, the Legendre symbol at 3, perfect powers, two series and 2 cos(2π/n)](number-theory-toolkit.md)
 - [Erdős Problem 346: Ratio Limit Forces the Golden Ratio](erdos346.md)
@@ -16,11 +20,7 @@ navigation: transparent
 - [Every Pisot number is a two-sided limit of Salem numbers](salem-theorem.md)
 - [Exact odd-prime distributions of central-binomial valuations](odd-prime-valuation-distribution.md)
 - [Exceptional Set in the abc Conjecture](abc-exceptions.md)
+- [The extended Riemann hypothesis for Dedekind zeta functions](extended-riemann-hypothesis.md)
 - [Fermat's Last Theorem for regular primes](flt-regular.md)
 - [FLT Eichler-Shimura](flt-eichler-shimura.md)
 - [Forbidden differences, intersectivity, and clique certificates](forbidden-differences.md)
-- [The four exponentials theorem in transcendence degree one](four-exponentials-trdeg-one.md)
-- [Galois groups of quadratic polynomial iterates](quadratic-iterates.md)
-- [The Hasse–Minkowski theorem over ℚ](hasse-minkowski.md)
-- [Improved long gaps between consecutive primes](long-gaps-between-primes.md)
-- [Improved Lower Bounds for Strong n-Conjectures](redhill.md)

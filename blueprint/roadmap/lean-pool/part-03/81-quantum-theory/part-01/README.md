@@ -2,12 +2,15 @@
 navigation: transparent
 ---
 
-# The after-blocking fundamental… to Stability of matter and the…
+# Absolutely maximally entangled… to Quantum Zeno dynamics for…
 
+- [Absolutely maximally entangled states of seven parties](ame-seven.md)
 - [The after-blocking fundamental theorem for matrix product states](matrix-product-state-fundamental-theorem.md)
 - [The BKAR forest interpolation formula](bkarforestformula.md)
+- [Born weights for unitarily invariant random pure states](born-volume.md)
 - [Density-functional theory for lattice fermions](lattice-dft.md)
 - [The discrete Hudson theorem for odd-dimensional quantum systems](discrete-hudson.md)
+- [The Eastin–Knill theorem for transversal quantum gates](eastin-knill.md)
 - [Exact adaptive single-copy stabilizer learning](single-copy-stabilizer-learning.md)
 - [Finite-dimensional quantum information](axqm.md)
 - [Free linearized Dirac sector from a reciprocal C19 lattice action](lattice-dirac-derivation.md)
@@ -17,10 +20,7 @@ navigation: transparent
 - [Lean-QuantumAlg](lean-quantumalg.md)
 - [Low-weight Pauli dynamics and truncation error](low-weight-pauli-dynamics.md)
 - [Osterwalder-Schrader Axioms for the Gaussian Free Field](osforgff.md)
+- [Quantitative Lorentz bounds for free waves on the C19 cubic lattice](c19-free-wave-lorentz.md)
 - [Quantum code certificates and hypergraph-product theory](qec-certificates.md)
 - [Quantum parallel repetition](quantum-parallel-repetition.md)
 - [Quantum Zeno dynamics for bounded generators](quantum-zeno.md)
-- [Same-support feasibility for finite-ring fermions](finite-ring-fermion-support.md)
-- [Sharp jump support for strict-KMS Ising thermalization](finite-strict-kms-locality.md)
-- [Spectral moments of the projected Hubbard configuration graph](hubbard-spectral-moments.md)
-- [Stability of matter and the kinetic Lieb–Thirring inequality](stability-of-matter.md)

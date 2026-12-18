@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Optimal mean comparison count… to Verified worst-case…
+# Matrix multiplication exponent… to Verified worst-case…
 
+- [Matrix multiplication exponent at most 9/4 over every field](matrix-multiplication-all-fields.md)
+- [MRiscX](mriscx.md)
 - [Optimal mean comparison count for ordinary Shellsort](shellsort-mean-comparisons.md)
 - [Parikh's theorem and a certified semilinear grammar compiler](parikh.md)
 - [Passive catalytic register programs over finite fields and commutative rings](catalytic-registers.md)
