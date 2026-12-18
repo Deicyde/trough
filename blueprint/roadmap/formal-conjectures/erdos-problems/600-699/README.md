@@ -2,13 +2,14 @@
 
 The Erdős problems numbered 600 to 699 that Formal Conjectures states, one article each.
 
-## [Erdős Problem 600 to Erdős Problem 626](part-01/README.md)
+## [Erdős Problem 600 to Erdős Problem 625](part-01/README.md)
 
 - [Erdős Problem 600](part-01/erdos-problem-600.md)
 - [Erdős Problem 601](part-01/erdos-problem-601.md)
 - [Erdős Problem 602](part-01/erdos-problem-602.md)
 - [Erdős Problem 603](part-01/erdos-problem-603.md)
 - [Erdős Problem 604](part-01/erdos-problem-604.md)
+- [Erdős Problem 606](part-01/erdos-problem-606.md)
 - [Erdős Problem 609](part-01/erdos-problem-609.md)
 - [Erdős Problem 611](part-01/erdos-problem-611.md)
 - [Erdős Problem 613](part-01/erdos-problem-613.md)
@@ -23,15 +24,16 @@ The Erdős problems numbered 600 to 699 that Formal Conjectures states, one arti
 - [Erdős Problem 623](part-01/erdos-problem-623.md)
 - [Erdős Problem 624](part-01/erdos-problem-624.md)
 - [Erdős Problem 625](part-01/erdos-problem-625.md)
-- [Erdős Problem 626](part-01/erdos-problem-626.md)
 
-## [Erdős Problem 627 to Erdős Problem 652](part-02/README.md)
+## [Erdős Problem 626 to Erdős Problem 650](part-02/README.md)
 
+- [Erdős Problem 626](part-02/erdos-problem-626.md)
 - [Erdős Problem 627](part-02/erdos-problem-627.md)
 - [Erdős Problem 628](part-02/erdos-problem-628.md)
 - [Erdős Problem 629](part-02/erdos-problem-629.md)
 - [Erdős Problem 633](part-02/erdos-problem-633.md)
 - [634](part-02/634.md)
+- [Erdős Problem 635](part-02/erdos-problem-635.md)
 - [Erdős Problem 636](part-02/erdos-problem-636.md)
 - [Erdős Problem 639](part-02/erdos-problem-639.md)
 - [Erdős Problem 640](part-02/erdos-problem-640.md)
@@ -45,11 +47,11 @@ The Erdős problems numbered 600 to 699 that Formal Conjectures states, one arti
 - [Erdős Problem 648](part-02/erdos-problem-648.md)
 - [Erdős Problem 649](part-02/erdos-problem-649.md)
 - [Erdős Problem 650](part-02/erdos-problem-650.md)
-- [Erdős Problem 651](part-02/erdos-problem-651.md)
-- [Erdős Problem 652](part-02/erdos-problem-652.md)
 
-## [Erdős Problem 653 to Erdős Problem 674](part-03/README.md)
+## [Erdős Problem 651 to Erdős Problem 672](part-03/README.md)
 
+- [Erdős Problem 651](part-03/erdos-problem-651.md)
+- [Erdős Problem 652](part-03/erdos-problem-652.md)
 - [Erdős Problem 653](part-03/erdos-problem-653.md)
 - [Erdős Problem 654](part-03/erdos-problem-654.md)
 - [Erdős Problem 655](part-03/erdos-problem-655.md)
@@ -68,11 +70,11 @@ The Erdős problems numbered 600 to 699 that Formal Conjectures states, one arti
 - [Erdős Problem 669](part-03/erdos-problem-669.md)
 - [Erdős Problem 670](part-03/erdos-problem-670.md)
 - [Erdős Problem 672](part-03/erdos-problem-672.md)
-- [Erdős Problem 673](part-03/erdos-problem-673.md)
-- [Erdős Problem 674](part-03/erdos-problem-674.md)
 
-## [Erdős Problem 675 to Erdős Problem 694](part-04/README.md)
+## [Erdős Problem 673 to Erdős Problem 692](part-04/README.md)
 
+- [Erdős Problem 673](part-04/erdos-problem-673.md)
+- [Erdős Problem 674](part-04/erdos-problem-674.md)
 - [Erdős Problem 675](part-04/erdos-problem-675.md)
 - [Erdős Problem 676](part-04/erdos-problem-676.md)
 - [Erdős Problem 677](part-04/erdos-problem-677.md)
@@ -91,11 +93,11 @@ The Erdős problems numbered 600 to 699 that Formal Conjectures states, one arti
 - [Erdős Problem 690](part-04/erdos-problem-690.md)
 - [Erdős Problem 691](part-04/erdos-problem-691.md)
 - [Erdős Problem 692](part-04/erdos-problem-692.md)
-- [Erdős Problem 693](part-04/erdos-problem-693.md)
-- [Erdős Problem 694](part-04/erdos-problem-694.md)
 
-## [Erdős Problem 695 to Erdős Problem 699](part-05/README.md)
+## [Erdős Problem 693 to Erdős Problem 699](part-05/README.md)
 
+- [Erdős Problem 693](part-05/erdos-problem-693.md)
+- [Erdős Problem 694](part-05/erdos-problem-694.md)
 - [Erdős Problem 695](part-05/erdos-problem-695.md)
 - [Erdős Problem 696](part-05/erdos-problem-696.md)
 - [Erdős Problem 697](part-05/erdos-problem-697.md)

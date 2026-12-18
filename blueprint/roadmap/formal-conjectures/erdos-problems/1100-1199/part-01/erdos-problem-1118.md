@@ -21,7 +21,7 @@ statement: formalized
 > - [Go79b] Gol'dberg, A. A., *Sets on which the modulus of an entire function has a lower bound*.
 >   Sibirsk. Mat. Zh. 20 (1979), 512--518, 691.
 
-*Quoted from [FormalConjectures/ErdosProblems/1118.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1118.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1118.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1118.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1118](https://www.erdosproblems.com/1118).
 
@@ -53,7 +53,7 @@ theorem erdos_1118.parts.i (f : ℂ → ℂ) (hf : Differentiable ℂ f)
     ∃ R : ℝ, IntegrableOn (fun r : ℝ ↦ r / Real.log (Real.log (maxModulus f r))) (Set.Ioi R)
 ```
 
-Category `research solved`; AMS [30 Functions of a complex variable](../../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/ErdosProblems/1118.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1118.lean#L85).
+Category `research solved`; AMS [30 Functions of a complex variable](../../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/ErdosProblems/1118.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1118.lean#L85).
 
 ## `Erdos1118.erdos_1118.variants.best_possible`
 
@@ -78,7 +78,7 @@ theorem erdos_1118.variants.best_possible (φ : ℝ → ℝ) (hφ : Monotone φ)
       ∀ᶠ r in atTop, Real.log (Real.log (maxModulus f r)) < φ r
 ```
 
-Category `research solved`; AMS [30 Functions of a complex variable](../../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/ErdosProblems/1118.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1118.lean#L102).
+Category `research solved`; AMS [30 Functions of a complex variable](../../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/ErdosProblems/1118.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1118.lean#L102).
 
 ## `Erdos1118.erdos_1118.parts.ii`
 
@@ -98,7 +98,7 @@ theorem erdos_1118.parts.ii :
       ∀ c : ℝ, volume (superlevelSet f c) < ⊤ → ∃ c' < c, volume (superlevelSet f c') < ⊤
 ```
 
-Category `research solved`; AMS [30 Functions of a complex variable](../../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/ErdosProblems/1118.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1118.lean#L121).
+Category `research solved`; AMS [30 Functions of a complex variable](../../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/ErdosProblems/1118.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1118.lean#L121).
 
 ## `Erdos1118.erdos_1118.variants.goldberg_example`
 
@@ -115,7 +115,7 @@ theorem erdos_1118.variants.goldberg_example :
       ∃ c : ℝ, 0 < c ∧ volume (superlevelSet f c) = ⊤
 ```
 
-Category `research solved`; AMS [30 Functions of a complex variable](../../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/ErdosProblems/1118.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1118.lean#L133).
+Category `research solved`; AMS [30 Functions of a complex variable](../../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/ErdosProblems/1118.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1118.lean#L133).
 
 ## Depends on
 
@@ -123,5 +123,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1118.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1118.lean)
+- [FormalConjectures/ErdosProblems/1118.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1118.lean)
 - [erdosproblems.com/1118](https://www.erdosproblems.com/1118)

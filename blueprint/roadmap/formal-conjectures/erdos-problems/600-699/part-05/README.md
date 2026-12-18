@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Erdős Problem 695 to Erdős Problem 699
+# Erdős Problem 693 to Erdős Problem 699
 
+- [Erdős Problem 693](erdos-problem-693.md)
+- [Erdős Problem 694](erdos-problem-694.md)
 - [Erdős Problem 695](erdos-problem-695.md)
 - [Erdős Problem 696](erdos-problem-696.md)
 - [Erdős Problem 697](erdos-problem-697.md)

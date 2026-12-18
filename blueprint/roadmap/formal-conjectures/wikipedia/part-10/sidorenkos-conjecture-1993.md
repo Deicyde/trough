@@ -22,7 +22,7 @@ statement: formalized
 >   (2026).
 >   https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-counterexample-to-Sidorenkos-conjecture-September-23-2026/paper.pdf
 
-*Quoted from [FormalConjectures/Wikipedia/SidorenkoConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/SidorenkoConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 18 research or textbook statements: 2 open and 16 solved. It also has 9 API statements, counted here but not shown.
 
@@ -49,7 +49,7 @@ theorem sidorenko_conjecture :
       homDensity (completeGraph (Fin 2)) G ^ H.edgeFinset.card ≤ homDensity H G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L72).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L72).
 
 ## `SidorenkoConjecture.sidorenko_conjecture_graphon`
 
@@ -74,7 +74,7 @@ theorem sidorenko_conjecture_graphon :
         (graphonEdgeDensity W) ^ H.edgeFinset.card ≤ graphonHomDensity H W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L93).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L93).
 
 ## `SidorenkoConjecture.sidorenko_tree_graphon`
 
@@ -91,7 +91,7 @@ theorem sidorenko_tree_graphon {V : Type*} [Fintype V] [DecidableEq V]
     (graphonEdgeDensity W) ^ H.edgeFinset.card ≤ graphonHomDensity H W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L109).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L109).
 
 ## `SidorenkoConjecture.sidorenko_even_cycle_graphon`
 
@@ -108,7 +108,7 @@ theorem sidorenko_even_cycle_graphon (k : ℕ) (hk : 1 ≤ k)
       graphonHomDensity (cycleGraph (2 * k)) W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 122](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L122).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 122](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L122).
 
 ## `SidorenkoConjecture.sidorenko_completeBipartiteGraph_graphon`
 
@@ -125,7 +125,7 @@ theorem sidorenko_completeBipartiteGraph_graphon {A B : Type*} [Fintype A] [Fint
       graphonHomDensity (completeBipartiteGraph A B) W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L136).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L136).
 
 ## `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture`
 
@@ -152,7 +152,7 @@ theorem tournament_anti_sidorenko_trees_conjecture :
           Digraph.homDensity D G ≤ (1 / 2 : ℝ) ^ T.edgeFinset.card
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L154).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L154).
 
 ## `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture_tournamenton`
 
@@ -177,7 +177,7 @@ theorem tournament_anti_sidorenko_trees_conjecture_tournamenton :
           tournamentonHomDensity D W ≤ (1 / 2 : ℝ) ^ T.edgeFinset.card
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 175](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L175).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 175](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L175).
 
 ## `SidorenkoConjecture.tournament_anti_sidorenko_single_even_degree_tree`
 
@@ -200,7 +200,7 @@ theorem tournament_anti_sidorenko_single_even_degree_tree {V : Type*} [Fintype V
         Digraph.homDensity D G ≤ (1 / 2 : ℝ) ^ T.edgeFinset.card
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L192).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L192).
 
 ## `SidorenkoConjecture.tournament_anti_sidorenko_spider234`
 
@@ -224,7 +224,7 @@ theorem tournament_anti_sidorenko_spider234 {V : Type*} [Fintype V] [DecidableEq
         Digraph.homDensity D G ≤ (1 / 2 : ℝ) ^ T.edgeFinset.card
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 229](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L229).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 229](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L229).
 
 ## `SidorenkoConjecture.sidorenko_K2`
 
@@ -247,7 +247,7 @@ theorem sidorenko_K2 {W : Type} [Fintype W] [DecidableEq W]
       homDensity (completeGraph (Fin 2)) G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 252](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L252).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 252](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L252).
 
 ## `SidorenkoConjecture.sidorenko_K22`
 
@@ -282,7 +282,7 @@ theorem sidorenko_K22 {W : Type} [Fintype W] [DecidableEq W]
       homDensity (completeBipartiteGraph (Fin 2) (Fin 2)) G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 538](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L538).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 538](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L538).
 
 ## `SidorenkoConjecture.sidorenko_tree_subsingleton`
 
@@ -302,7 +302,7 @@ theorem sidorenko_tree_subsingleton {V W : Type} [Fintype V] [Fintype W]
     homDensity (completeGraph (Fin 2)) G ^ (H.edgeFinset.card) ≤ homDensity H G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 707](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L707).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 707](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L707).
 
 ## `SidorenkoConjecture.sidorenko_tree`
 
@@ -327,7 +327,7 @@ theorem sidorenko_tree {V W : Type} [Fintype V] [Fintype W]
     homDensity (completeGraph (Fin 2)) G ^ (H.edgeFinset.card) ≤ homDensity H G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 735](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L735).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 735](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L735).
 
 ## `SidorenkoConjecture.sidorenko_conjecture.variants.complete_bipartite`
 
@@ -351,7 +351,7 @@ theorem sidorenko_conjecture.variants.complete_bipartite (s t : ℕ)
       homDensity (completeBipartiteGraph (Fin s) (Fin t)) G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 756](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L756).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 756](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L756).
 
 ## `SidorenkoConjecture.sidorenko_conjecture.variants.even_cycle`
 
@@ -374,7 +374,7 @@ theorem sidorenko_conjecture.variants.even_cycle (k : ℕ) (hk : 2 ≤ k)
       homDensity (cycleGraph (2 * k)) G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 776](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L776).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 776](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L776).
 
 ## `SidorenkoConjecture.sidorenko_conjecture.variants.path_blakley_roy`
 
@@ -398,7 +398,7 @@ theorem sidorenko_conjecture.variants.path_blakley_roy (n : ℕ)
       homDensity (pathGraph n) G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 796](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L796).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 796](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L796).
 
 ## `SidorenkoConjecture.sidorenko_conjecture.variants.star`
 
@@ -426,7 +426,7 @@ theorem sidorenko_conjecture.variants.star (m : ℕ)
       homDensity (completeBipartiteGraph (Fin 1) (Fin m)) G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 915](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L915).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 915](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L915).
 
 ## `SidorenkoConjecture.sidorenko_conjecture.variants.non_bipartite_necessary`
 
@@ -452,7 +452,7 @@ theorem sidorenko_conjecture.variants.non_bipartite_necessary :
         ((completeGraph (Fin 3)).edgeFinset.card)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 974](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L974).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SidorenkoConjecture.lean, line 974](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L974).
 
 ## Depends on
 
@@ -460,5 +460,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/SidorenkoConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SidorenkoConjecture.lean)
+- [FormalConjectures/Wikipedia/SidorenkoConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SidorenkoConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Sidorenko%27s_conjecture)

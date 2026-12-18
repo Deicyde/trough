@@ -21,7 +21,7 @@ statement: formalized
 >   [OpenAI's KLS model](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Analysis/KLS/Model.lean)
 >   (Apache-2.0).
 
-*Quoted from [FormalConjectures/Randomstrasse/KLS.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Randomstrasse/KLS.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Randomstrasse/KLS.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Randomstrasse/KLS.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 solved. It also has 5 test statements, counted here but not shown.
 
@@ -40,7 +40,7 @@ theorem kannan_lovasz_simonovits :
         PoincareBound (densityMeasure ρ) C
 ```
 
-Category `research solved`; AMS [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md), [60 Probability theory and stochastic processes](../by-subject/part-02/60-probability-theory-and-stochastic-processes/README.md). Declared in [FormalConjectures/Randomstrasse/KLS.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Randomstrasse/KLS.lean#L92).
+Category `research solved`; AMS [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md), [60 Probability theory and stochastic processes](../by-subject/part-02/60-probability-theory-and-stochastic-processes/README.md). Declared in [FormalConjectures/Randomstrasse/KLS.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Randomstrasse/KLS.lean#L92).
 
 ## Depends on
 
@@ -48,5 +48,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Randomstrasse/KLS.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Randomstrasse/KLS.lean)
+- [FormalConjectures/Randomstrasse/KLS.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Randomstrasse/KLS.lean)
 - [Randomstrasse 101, Problem 30](https://randomstrasse101.math.ethz.ch/posts/KLSConjecture/)

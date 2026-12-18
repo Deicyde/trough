@@ -16,12 +16,14 @@ statement: formalized
 >   534-580. [arXiv:1309.2927](https://arxiv.org/abs/1309.2927)
 > - [Va99] Various, *Some of Paul's favorite problems*. Booklet produced for the conference "Paul
 >   Erdős and his mathematics", Budapest, July 1999 (1999).
+> - [Ya26] Yang, Tianchi, *The number of $C_4$-free graphs* (2026).
+>   [arXiv:2610.39595](https://arxiv.org/abs/2610.39595)
 
-*Quoted from [FormalConjectures/ErdosProblems/59.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/59.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/59.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/59.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/59](https://www.erdosproblems.com/59).
 
-The file states 5 research or textbook statements: 2 open and 3 solved. It also has 1 API statement, counted here but not shown.
+The file states 5 research or textbook statements: 2 open and 3 solved. It also has 1 test statement and 1 API statement, counted here but not shown.
 
 ## `Erdos59.erdos_59`
 
@@ -43,7 +45,7 @@ theorem erdos_59 :
         (numFree H n : ℝ) ≤ (2 : ℝ) ^ ((1 + ε) * (extremalNumber n H : ℝ))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/59.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/59.lean#L64).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/59.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/59.lean#L90).
 
 ## `Erdos59.erdos_59.variants.erdos_frankl_rodl`
 
@@ -58,7 +60,7 @@ theorem erdos_59.variants.erdos_frankl_rodl {k : ℕ} (H : SimpleGraph (Fin k))
       (numFree H n : ℝ) ≤ (2 : ℝ) ^ ((1 + ε) * (extremalNumber n H : ℝ))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/59.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/59.lean#L76).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/59.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/59.lean#L102).
 
 ## `Erdos59.erdos_59.variants.morris_saxton`
 
@@ -78,13 +80,17 @@ theorem erdos_59.variants.morris_saxton :
         (numFree (cycleGraph 6) n : ℝ)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/59.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/59.lean#L91).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/59.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/59.lean#L117).
 
 ## `Erdos59.erdos_59.variants.c4`
 
 Open: stated without proof.
 
 > In [Va99] the specific case of $G=C_4$ is also asked.
+>
+> Yang [Ya26, Theorem 1.1] reports an affirmative answer in a preprint. The stated count of
+> labelled $C_4$-free graphs is $2^{(1+o(1))\mathrm{ex}(n;C_4)}$. The matching lower bound follows
+> by taking all spanning subgraphs of an extremal $C_4$-free graph.
 
 ```lean
 theorem erdos_59.variants.c4 :
@@ -93,7 +99,7 @@ theorem erdos_59.variants.c4 :
         (2 : ℝ) ^ ((1 + ε) * (extremalNumber n (cycleGraph 4) : ℝ))
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/59.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/59.lean#L101).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/59.lean, line 131](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/59.lean#L131).
 
 ## `Erdos59.erdos_59.variants.big_o`
 
@@ -112,7 +118,7 @@ theorem erdos_59.variants.big_o :
         (numFree H n : ℝ) ≤ (2 : ℝ) ^ (C * (extremalNumber n H : ℝ))
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/59.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/59.lean#L113).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/59.lean, line 143](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/59.lean#L143).
 
 ## Depends on
 
@@ -120,5 +126,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/59.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/59.lean)
+- [FormalConjectures/ErdosProblems/59.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/59.lean)
 - [erdosproblems.com/59](https://www.erdosproblems.com/59)

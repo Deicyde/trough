@@ -22,12 +22,14 @@ statement: formalized
 > - [Pa33] Pall, Gordon, *On Sums of Squares*. Amer. Math. Monthly (1933), 10-18.
 > - [Sc54] Schinzel, A., *Sur la décomposition des nombres naturels en sommes de nombres
 >   triangulaires distincts*. Bull. Acad. Polon. Sci. Cl. III. (1954), 409-410.
+> - [Forum example](https://www.erdosproblems.com/forum/thread/338#post-8488),
+>   BitterLemma (17 August 2026), citing Patrick White (28 July 2026).
 
-*Quoted from [FormalConjectures/ErdosProblems/338.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/338.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/338](https://www.erdosproblems.com/338).
 
-The file states 13 research or textbook statements: 5 open and 8 solved.
+The file states 13 research or textbook statements: 5 open and 8 solved. It also has 1 test statement and 24 API statements, counted here but not shown.
 
 ## `Erdos338.erdos_338`
 
@@ -45,7 +47,7 @@ theorem erdos_338 :
     ∀ A : Set ℕ, (∃ h, HasOrder A h) → ((∃ t, HasRestrictedOrder A t) ↔ erdos_338.answer A)
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L83).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L85).
 
 ## `Erdos338.erdos_338.variants.bounded_by_order`
 
@@ -65,7 +67,7 @@ theorem erdos_338.variants.bounded_by_order :
       (∃ t, HasRestrictedOrder A t) → HasRestrictedOrder A (f h)
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L97).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L99).
 
 ## `Erdos338.erdos_338.variants.eq_order`
 
@@ -83,7 +85,7 @@ theorem erdos_338.variants.eq_order :
       (restrictedOrder A = basisOrder A ↔ erdos_338.variants.eq_order.answer A)
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L112).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L114).
 
 ## `Erdos338.erdos_338.variants.basis_after_finite_removal`
 
@@ -98,7 +100,7 @@ theorem erdos_338.variants.basis_after_finite_removal :
       ∃ t, HasRestrictedOrder A t
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 122](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L122).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L124).
 
 ## `Erdos338.erdos_338.variants.same_order_after_finite_removal`
 
@@ -119,7 +121,7 @@ theorem erdos_338.variants.same_order_after_finite_removal :
       ∃ t, HasRestrictedOrder A t
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L137).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 139](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L139).
 
 ## `Erdos338.erdos_338.variants.lowerDensity_pos`
 
@@ -140,11 +142,11 @@ theorem erdos_338.variants.lowerDensity_pos :
       ∃ t, HasRestrictedOrder A t
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 155](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L155).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 157](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L157).
 
 ## `Erdos338.erdos_338.variants.bateman`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008).
 
 > Bateman observed that for $h \geq 3$ the set $A = \{1\} \cup \{x > 0 : h \mid x\}$ is a basis of
 > order $h$ with no restricted order.
@@ -155,11 +157,11 @@ theorem erdos_338.variants.bateman (h : ℕ) (hh : 3 ≤ h) :
       ¬ ∃ t, HasRestrictedOrder (insert 1 {x : ℕ | 0 < x ∧ h ∣ x}) t
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 165](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L165).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L168).
 
 ## `Erdos338.erdos_338.variants.kelly`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008).
 
 > Kelly [Ke57] showed that any basis of order $2$ has restricted order at most $4$.
 
@@ -167,11 +169,11 @@ Solved: stated here without proof.
 theorem erdos_338.variants.kelly (A : Set ℕ) (hA : HasOrder A 2) : HasRestrictedOrder A 4
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 174](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L174).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 178](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L178).
 
 ## `Erdos338.erdos_338.variants.kelly_lowerDensity`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008).
 
 > Kelly [Ke57] showed that any basis of order $2$ with positive lower density has restricted order
 > at most $3$.
@@ -181,7 +183,7 @@ theorem erdos_338.variants.kelly_lowerDensity (A : Set ℕ) (hA : HasOrder A 2)
     (hd : 0 < A.lowerDensity) : HasRestrictedOrder A 3
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 182](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L182).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 187](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L187).
 
 ## `Erdos338.erdos_338.variants.kelly_conjecture`
 
@@ -197,11 +199,11 @@ theorem erdos_338.variants.kelly_conjecture :
     ¬ ∀ A : Set ℕ, HasOrder A 2 → HasRestrictedOrder A 3
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 317](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L317).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 322](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L322).
 
 ## `Erdos338.erdos_338.variants.squares`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008).
 
 > The set of squares has order $4$ and restricted order $5$ (see [Pa33]).
 >
@@ -214,7 +216,7 @@ theorem erdos_338.variants.squares :
       restrictedOrder (Set.range fun k : ℕ ↦ k ^ 2) = 5
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 328](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L328).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 334](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L334).
 
 ## `Erdos338.erdos_338.variants.triangular`
 
@@ -230,11 +232,11 @@ theorem erdos_338.variants.triangular :
       restrictedOrder (Set.range fun k : ℕ ↦ k * (k + 1) / 2) = 3
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 339](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L339).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 345](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L345).
 
 ## `Erdos338.erdos_338.variants.hegyvari_hennecart_plagne`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008).
 
 > Hegyvári, Hennecart and Plagne [HHP07] showed that for all $k \geq 2$ there exists a basis of
 > order $k$ which has restricted order at least $2^{k-2}+k-1$.
@@ -250,7 +252,7 @@ theorem erdos_338.variants.hegyvari_hennecart_plagne :
       basisOrder A = k ∧ restrictedOrder A = (2 ^ (k - 2) + k - 1 : ℕ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 354](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean#L354).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/338.lean, line 361](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean#L361).
 
 ## Depends on
 
@@ -258,5 +260,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/338.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/338.lean)
+- [FormalConjectures/ErdosProblems/338.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/338.lean)
 - [erdosproblems.com/338](https://www.erdosproblems.com/338)

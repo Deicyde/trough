@@ -15,7 +15,7 @@ statement: formalized
 > `FormalConjectures/Wikipedia/AgohGiuga.lean`) would have its prime factors forming a Giuga sequence
 > consisting of primes (a *proper* Giuga sequence).
 
-*Quoted from [FormalConjectures/Paper/GiugaSequences.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/GiugaSequences.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/GiugaSequences.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/GiugaSequences.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 2 open and 3 solved. It also has 1 test statement, counted here but not shown.
 
@@ -33,7 +33,7 @@ theorem problem3_odd_factors :
     ∃ S : Finset ℕ, ∃ v, IsGiugaSequence S v ∧ ∀ x ∈ S, Odd x
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/GiugaSequences.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/GiugaSequences.lean#L60).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/GiugaSequences.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/GiugaSequences.lean#L60).
 
 ## `GiugaSequences.problem3_odd_primes`
 
@@ -47,7 +47,7 @@ theorem problem3_odd_primes :
     ∃ S : Finset ℕ, ∃ v, IsGiugaSequence S v ∧ ∀ x ∈ S, Odd x ∧ x.Prime
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/GiugaSequences.lean, line 69](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/GiugaSequences.lean#L69).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/GiugaSequences.lean, line 69](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/GiugaSequences.lean#L69).
 
 ## `GiugaSequences.problem7`
 
@@ -59,7 +59,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem problem7 : ∃ S : Finset ℕ, ∃ v, IsGiugaSequence S v ∧ 1 < v
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/GiugaSequences.lean, line 78](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/GiugaSequences.lean#L78).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/GiugaSequences.lean, line 78](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/GiugaSequences.lean#L78).
 
 ## `GiugaSequences.problem8`
 
@@ -73,7 +73,7 @@ theorem problem8 :
       ∏ x ∈ S, x = ∏ x ∈ T, x
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/GiugaSequences.lean, line 86](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/GiugaSequences.lean#L86).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/GiugaSequences.lean, line 86](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/GiugaSequences.lean#L86).
 
 ## `GiugaSequences.problem9`
 
@@ -86,7 +86,7 @@ theorem problem9 :
     ∀ n, 2 ≤ n → ∃ S : Finset ℕ, ∃ v, IsGiugaSequence S v ∧ n ∈ S
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/GiugaSequences.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/GiugaSequences.lean#L95).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/GiugaSequences.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/GiugaSequences.lean#L95).
 
 ## Depends on
 
@@ -94,4 +94,4 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/GiugaSequences.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/GiugaSequences.lean)
+- [FormalConjectures/Paper/GiugaSequences.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/GiugaSequences.lean)

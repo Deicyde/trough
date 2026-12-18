@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Erdős Problem 89 to Erdős Problem 209
+# Erdős Problem 89 to Erdős Problem 174
 
 - [Erdős Problem 89](../../../../erdos-problems/1-99/part-05/erdos-problem-89.md)
 - [Erdős Problem 90: The unit distance problem](../../../../erdos-problems/1-99/part-05/erdos-problem-90-the-unit-distance-problem.md)
@@ -22,5 +22,5 @@ navigation: transparent
 - [Erdős Problem 104](../../../../erdos-problems/100-199/part-01/erdos-problem-104.md)
 - [Erdős Problem 105](../../../../erdos-problems/100-199/part-01/erdos-problem-105.md)
 - [Erdős Problem 107](../../../../erdos-problems/100-199/part-01/erdos-problem-107.md)
+- [Erdős Problem 132](../../../../erdos-problems/100-199/part-02/erdos-problem-132.md)
 - [Erdős Problem 174](../../../../erdos-problems/100-199/part-04/erdos-problem-174.md)
-- [Erdős Problem 209](../../../../erdos-problems/200-299/part-01/erdos-problem-209.md)

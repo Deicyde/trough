@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# The log-rank conjecture to Lawton's Multivariable Mahler…
+# Lemoine's conjectures to Minimal primes in radix bases
 
+- [Lemoine's conjectures](lemoines-conjectures.md)
+- [The linear arboricity conjecture](the-linear-arboricity-conjecture.md)
+- [Linearization conjecture](linearization-conjecture.md)
+- [Littlewood conjectures](littlewood-conjectures.md)
+- [Local uniformization](local-uniformization.md)
 - [The log-rank conjecture](the-log-rank-conjecture.md)
 - [Lonely runner conjecture](lonely-runner-conjecture.md)
 - [Lovász's conjecture on Hamiltonian paths in vertex-transitive graphs (1970)](lovaszs-conjecture-on-hamiltonian-paths-in-verte.md)
@@ -19,8 +24,3 @@ navigation: transparent
 - [Meyniel's conjecture on the cop number](meyniels-conjecture-on-the-cop-number.md)
 - [Mills' Theorem](mills-theorem.md)
 - [Minimal primes in radix bases](minimal-primes-in-radix-bases.md)
-- [Modularity conjecture](modularity-conjecture.md)
-- [Montgomery's GUE pair correlation conjecture for zeta zeros](montgomerys-gue-pair-correlation-conjecture-for.md)
-- [Moser's Worm](mosers-worm.md)
-- [Moving Sofa Problem](moving-sofa-problem.md)
-- [Lawton's Multivariable Mahler Limit and Boyd's Range Conjectures](lawtons-multivariable-mahler-limit-and-boyds-ran.md)

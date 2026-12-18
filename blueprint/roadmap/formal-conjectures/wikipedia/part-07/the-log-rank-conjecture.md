@@ -27,7 +27,7 @@ statement: formalized
 > - [ST23] B. Sudakov, I. Tomon, *Matrix discrepancy and the log-rank conjecture*,
 >   [arXiv:2311.18524](https://arxiv.org/abs/2311.18524) (2023).
 
-*Quoted from [FormalConjectures/Wikipedia/LogRankConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LogRankConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/LogRankConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LogRankConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open, 2 solved and 1 textbook result. It also has 2 test statements and 1 API statement, counted here but not shown.
 
@@ -44,7 +44,7 @@ theorem log_lower_bound {X Y : Type*} [Fintype X] [Fintype Y]
     Real.logb 2 (commMatrix f).rank ≤ (detCommComplexity f : ℝ)
 ```
 
-Category `textbook`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Wikipedia/LogRankConjecture.lean, line 135](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LogRankConjecture.lean#L135).
+Category `textbook`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Wikipedia/LogRankConjecture.lean, line 135](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LogRankConjecture.lean#L135).
 
 ## `LogRankConjecture.lovett_root_rank_bound`
 
@@ -66,7 +66,7 @@ theorem lovett_root_rank_bound :
         C * Real.sqrt (commMatrix f).rank * Real.logb 2 (commMatrix f).rank + C
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Wikipedia/LogRankConjecture.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LogRankConjecture.lean#L149).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Wikipedia/LogRankConjecture.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LogRankConjecture.lean#L149).
 
 ## `LogRankConjecture.sudakov_tomon_root_rank_bound`
 
@@ -82,7 +82,7 @@ theorem sudakov_tomon_root_rank_bound :
       (detCommComplexity f : ℝ) ≤ C * Real.sqrt (commMatrix f).rank + C
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Wikipedia/LogRankConjecture.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LogRankConjecture.lean#L161).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Wikipedia/LogRankConjecture.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LogRankConjecture.lean#L161).
 
 ## `LogRankConjecture.log_rank_conjecture`
 
@@ -100,7 +100,7 @@ theorem log_rank_conjecture :
       (detCommComplexity f : ℝ) ≤ C * (Real.logb 2 (commMatrix f).rank) ^ c + C
 ```
 
-Category `research open`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Wikipedia/LogRankConjecture.lean, line 174](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LogRankConjecture.lean#L174).
+Category `research open`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Wikipedia/LogRankConjecture.lean, line 174](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LogRankConjecture.lean#L174).
 
 ## Depends on
 
@@ -108,5 +108,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/LogRankConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LogRankConjecture.lean)
+- [FormalConjectures/Wikipedia/LogRankConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LogRankConjecture.lean)
 - [Wikipedia: Log-rank conjecture](https://en.wikipedia.org/wiki/Log-rank_conjecture)

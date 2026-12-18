@@ -40,7 +40,7 @@ statement: formalized
 > The constants of [CS17], [MV10], [AE25], [GGTW25] and [YD26] are stated for functions supported on
 > $[-1/4, 1/4]$; rescaling to $[0, 1]$ halves them.
 
-*Quoted from [FormalConjectures/GreensOpenProblems/35.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/35.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/GreensOpenProblems/35.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/35.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 8 research or textbook statements: 7 solved and 1 textbook result.
 
@@ -64,7 +64,7 @@ theorem green_35.lower :
         0.64 < green_35.lower.answer ∞)
 ```
 
-Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/35.lean#L84).
+Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/35.lean#L84).
 
 ## `Green35.green_35.upper`
 
@@ -79,7 +79,7 @@ theorem green_35.upper :
     (∀ p, 1 < p → c p ≤ green_35.upper.answer p) ∧ green_35.upper.answer ∞ < 0.7516
 ```
 
-Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/35.lean#L97).
+Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/35.lean#L97).
 
 ## `Green35.variants.c_2_lower`
 
@@ -91,7 +91,7 @@ Solved: stated here without proof.
 theorem c_2_lower : ENNReal.ofReal (Real.sqrt (4 / 7)) ≤ c 2
 ```
 
-Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/35.lean#L106).
+Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/35.lean#L106).
 
 ## `Green35.variants.c_inf_lower`
 
@@ -103,7 +103,7 @@ Solved: stated here without proof.
 theorem c_inf_lower : 0.64 ≤ c ∞
 ```
 
-Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/35.lean#L111).
+Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/35.lean#L111).
 
 ## `Green35.variants.c_inf_upper`
 
@@ -116,7 +116,7 @@ Solved: stated here without proof.
 theorem c_inf_upper : c ∞ ≤ 0.7549
 ```
 
-Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/35.lean#L117).
+Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/35.lean#L117).
 
 ## `Green35.variants.c_inf_upper_ae25`
 
@@ -130,7 +130,7 @@ Solved: stated here without proof.
 theorem c_inf_upper_ae25 : c ∞ ≤ 0.75265
 ```
 
-Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/35.lean#L124).
+Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/35.lean#L124).
 
 ## `Green35.variants.c_inf_upper_ggtw25`
 
@@ -143,7 +143,7 @@ Solved: stated here without proof.
 theorem c_inf_upper_ggtw25 : c ∞ ≤ 0.7516
 ```
 
-Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 130](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/35.lean#L130).
+Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 130](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/35.lean#L130).
 
 ## `Green35.variants.c_inf_lower_young`
 
@@ -156,7 +156,7 @@ Textbook result, proved here.
 theorem c_inf_lower_young : (c 2) ^ 2 ≤ c ∞
 ```
 
-Category `textbook`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/35.lean#L136).
+Category `textbook`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/GreensOpenProblems/35.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/35.lean#L136).
 
 ## Depends on
 
@@ -164,5 +164,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/GreensOpenProblems/35.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/35.lean)
+- [FormalConjectures/GreensOpenProblems/35.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/35.lean)
 - [Ben Green's Open Problem 35](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.35)

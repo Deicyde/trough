@@ -22,9 +22,9 @@ statement: formalized
 > - [Wikipedia](https://en.wikipedia.org/wiki/P_versus_NP_problem)
 > - [The Clay Institute](https://www.claymath.org/millennium/p-vs-np/)
 
-*Quoted from [FormalConjectures/Millennium/PvsNP.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/PvsNP.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Millennium/PvsNP.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/PvsNP.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 1 research or textbook statement: 1 open.
+The file states 1 research or textbook statement: 1 open. It also has 1 API statement, counted here but not shown.
 
 ## `ComplexityTheory.P_ne_NP`
 
@@ -38,7 +38,7 @@ Open: stated without proof.
 theorem P_ne_NP : P ≠ NP
 ```
 
-Category `research open`; AMS [68 Computer science](../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Millennium/PvsNP.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/PvsNP.lean#L49).
+Category `research open`; AMS [68 Computer science](../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Millennium/PvsNP.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/PvsNP.lean#L49).
 
 ## Depends on
 
@@ -46,5 +46,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Millennium/PvsNP.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/PvsNP.lean)
+- [FormalConjectures/Millennium/PvsNP.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/PvsNP.lean)
 - [The P versus NP Problem](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf)

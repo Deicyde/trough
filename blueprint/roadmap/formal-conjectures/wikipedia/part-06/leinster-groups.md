@@ -22,7 +22,7 @@ statement: formalized
 > - No p-group can be a Leinster group.
 > - All abelian Leinster groups are cyclic with order equal to a perfect number.
 
-*Quoted from [FormalConjectures/Wikipedia/LeinsterGroup.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LeinsterGroup.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/LeinsterGroup.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LeinsterGroup.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open and 3 solved. It also has 1 API statement, counted here but not shown.
 
@@ -44,7 +44,7 @@ theorem infinitely_many_leinster_groups :
       IsLeinster G → Fintype.card G < n
 ```
 
-Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/LeinsterGroup.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LeinsterGroup.lean#L61).
+Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/LeinsterGroup.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LeinsterGroup.lean#L61).
 
 ## `LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect`
 
@@ -60,7 +60,7 @@ theorem abelian_is_leinster_iff_cyclic_perfect (G : Type*) [CommGroup G] [Fintyp
     IsLeinster G ↔ IsCyclic G ∧ Nat.Perfect (Fintype.card G)
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/LeinsterGroup.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LeinsterGroup.lean#L88).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/LeinsterGroup.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LeinsterGroup.lean#L88).
 
 ## `LeinsterGroup.exists_nonabelian_leinster_group`
 
@@ -78,7 +78,7 @@ theorem exists_nonabelian_leinster_group :
       IsLeinster G ∧ ¬ ∀ (a b : G), a * b = b * a
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/LeinsterGroup.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LeinsterGroup.lean#L102).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/LeinsterGroup.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LeinsterGroup.lean#L102).
 
 ## `LeinsterGroup.dihedral_is_leinster_iff_odd_perfect`
 
@@ -98,7 +98,7 @@ theorem dihedral_is_leinster_iff_odd_perfect (n : ℕ) [NeZero n] :
     IsLeinster (DihedralGroup n) ↔ Nat.Perfect n ∧ Odd n
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/LeinsterGroup.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LeinsterGroup.lean#L120).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/LeinsterGroup.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LeinsterGroup.lean#L120).
 
 ## Depends on
 
@@ -106,5 +106,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/LeinsterGroup.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LeinsterGroup.lean)
+- [FormalConjectures/Wikipedia/LeinsterGroup.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LeinsterGroup.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Leinster_group)

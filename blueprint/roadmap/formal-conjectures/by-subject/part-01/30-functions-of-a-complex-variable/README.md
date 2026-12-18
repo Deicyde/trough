@@ -1,8 +1,8 @@
 # Functions of a complex variable
 
-The 37 problems with a statement whose `AMS` attribute names 30, Functions of a complex variable, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 44 problems with a statement whose `AMS` attribute names 30, Functions of a complex variable, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
-## [Erdős Problem 114 to Erdős Problem 1042](part-01/README.md)
+## [Erdős Problem 114 to Erdős Problem 974](part-01/README.md)
 
 - [Erdős Problem 114](../../../erdos-problems/100-199/part-01/erdos-problem-114.md)
 - [Erdős Problem 115](../../../erdos-problems/100-199/part-01/erdos-problem-115.md)
@@ -10,8 +10,10 @@ The 37 problems with a statement whose `AMS` attribute names 30, Functions of a 
 - [Erdős Problem 119](../../../erdos-problems/100-199/part-01/erdos-problem-119.md)
 - [Erdős Problem 225](../../../erdos-problems/200-299/part-02/erdos-problem-225.md)
 - [Erdős Problem 226](../../../erdos-problems/200-299/part-02/erdos-problem-226.md)
+- [Erdős Problem 227](../../../erdos-problems/200-299/part-02/erdos-problem-227.md)
 - [Erdős Problem 229](../../../erdos-problems/200-299/part-02/erdos-problem-229.md)
 - [Erdős Problem 230](../../../erdos-problems/200-299/part-02/erdos-problem-230.md)
+- [Erdős Problem 256](../../../erdos-problems/200-299/part-03/erdos-problem-256.md)
 - [Erdős Problem 509](../../../erdos-problems/500-599/part-01/erdos-problem-509.md)
 - [Erdős Problem 513](../../../erdos-problems/500-599/part-01/erdos-problem-513.md)
 - [Erdős Problem 514](../../../erdos-problems/500-599/part-01/erdos-problem-514.md)
@@ -20,27 +22,35 @@ The 37 problems with a statement whose `AMS` attribute names 30, Functions of a 
 - [Erdős Problem 519](../../../erdos-problems/500-599/part-01/erdos-problem-519.md)
 - [Erdős Problem 525](../../../erdos-problems/500-599/part-02/erdos-problem-525.md)
 - [Erdős Problem 906](../../../erdos-problems/900-999/part-01/erdos-problem-906.md)
-- [Erdős Problem 967](../../../erdos-problems/900-999/part-03/erdos-problem-967.md)
+- [Erdős Problem 967](../../../erdos-problems/900-999/part-04/erdos-problem-967.md)
 - [Erdős Problem 974](../../../erdos-problems/900-999/part-04/erdos-problem-974.md)
-- [Erdős Problem 990](../../../erdos-problems/900-999/part-04/erdos-problem-990.md)
+
+## [Erdős Problem 990 to Goodman's conjecture on…](part-02/README.md)
+
+- [Erdős Problem 990](../../../erdos-problems/900-999/part-05/erdos-problem-990.md)
+- [Erdős Problem 1039](../../../erdos-problems/1000-1099/part-02/erdos-problem-1039.md)
 - [Erdős Problem 1042](../../../erdos-problems/1000-1099/part-02/erdos-problem-1042.md)
-
-## [Erdős Problem 1043 to Ben Green's Open Problem 84](part-02/README.md)
-
 - [Erdős Problem 1043](../../../erdos-problems/1000-1099/part-02/erdos-problem-1043.md)
 - [Erdős Problem 1044](../../../erdos-problems/1000-1099/part-02/erdos-problem-1044.md)
+- [Erdős Problem 1045](../../../erdos-problems/1000-1099/part-02/erdos-problem-1045.md)
 - [Erdős Problem 1046](../../../erdos-problems/1000-1099/part-02/erdos-problem-1046.md)
-- [Erdős Problem 1047](../../../erdos-problems/1000-1099/part-02/erdos-problem-1047.md)
-- [Erdős Problem 1048](../../../erdos-problems/1000-1099/part-02/erdos-problem-1048.md)
+- [Erdős Problem 1047](../../../erdos-problems/1000-1099/part-03/erdos-problem-1047.md)
+- [Erdős Problem 1048](../../../erdos-problems/1000-1099/part-03/erdos-problem-1048.md)
 - [Erdős Problem 1115](../../../erdos-problems/1100-1199/part-01/erdos-problem-1115.md)
 - [Erdős Problem 1116](../../../erdos-problems/1100-1199/part-01/erdos-problem-1116.md)
+- [Erdős Problem 1117](../../../erdos-problems/1100-1199/part-01/erdos-problem-1117.md)
 - [Erdős Problem 1118](../../../erdos-problems/1100-1199/part-01/erdos-problem-1118.md)
 - [Erdős Problem 1119](../../../erdos-problems/1100-1199/part-01/erdos-problem-1119.md)
+- [Erdős Problem 1120](../../../erdos-problems/1100-1199/part-01/erdos-problem-1120.md)
 - [Erdős Problem 1150](../../../erdos-problems/1100-1199/part-03/erdos-problem-1150.md)
 - [Bloch and Landau constants](../../../wikipedia/part-02/bloch-and-landau-constants.md)
 - [Brennan's Conjecture](../../../wikipedia/part-02/brennans-conjecture.md)
 - [Density hypothesis for Riemann zeta zeros](../../../wikipedia/part-03/density-hypothesis-for-riemann-zeta-zeros.md)
 - [Goodman's conjecture on coefficients of $p$-valent functions](../../../wikipedia/part-05/goodmans-conjecture-on-coefficients-of-p-valent.md)
-- [Montgomery's GUE pair correlation conjecture for zeta zeros](../../../wikipedia/part-07/montgomerys-gue-pair-correlation-conjecture-for.md)
+
+## [Montgomery's GUE pair… to Krzyż's conjecture](part-03/README.md)
+
+- [Montgomery's GUE pair correlation conjecture for zeta zeros](../../../wikipedia/part-08/montgomerys-gue-pair-correlation-conjecture-for.md)
 - [Sendov's conjecture](../../../wikipedia/part-10/sendovs-conjecture.md)
 - [Ben Green's Open Problem 84](../../../greens-open-problems/part-04/ben-greens-open-problem-84.md)
+- [Krzyż's conjecture](../../../arxiv/part-06/krzyzs-conjecture.md)

@@ -2,10 +2,11 @@
 navigation: transparent
 ---
 
-# Alaoglu–Erdős Conjectures on… to The Erdős–Moser equation
+# Alaoglu–Erdős Conjectures on… to Emirps
 
 - [Alaoglu–Erdős Conjectures on Colossally Abundant Numbers](alaoglu-erdos-conjectures-on-colossally-abundant.md)
 - [Relations between complexity classes](relations-between-complexity-classes.md)
+- [Existence of conference graphs](existence-of-conference-graphs.md)
 - [Congruent Number](congruent-number.md)
 - [The $\frac 1 3$–$\frac 2 3$ conjecture](the-frac-1-3-frac-2-3-conjecture.md)
 - [Conway's 99-graph problem](conways-99-graph-problem.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Some conjectures about ranks of elliptic curves over ℚ](some-conjectures-about-ranks-of-elliptic-curves.md)
 - [Prime values and primitive divisors in elliptic divisibility sequences](prime-values-and-primitive-divisors-in-elliptic.md)
 - [Emirps](emirps.md)
-- [The Erdős–Moser equation](the-erdos-moser-equation.md)

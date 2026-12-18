@@ -27,7 +27,7 @@ statement: formalized
 > - M. Niemenmaa, *Finite loops with nilpotent inner mapping groups are centrally nilpotent*,
 >   Bull. Aust. Math. Soc. **79** (2009), no. 1, 109–114.
 
-*Quoted from [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 2 open and 2 solved. It also has 1 test statement and 7 API statements, counted here but not shown.
 
@@ -45,7 +45,7 @@ theorem niemenmaa_finite_nilpotent_inner_mapping
     ∃ c : ℕ, IsCentrallyNilpotentLoopLe c Q
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean, line 209](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean#L209).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean, line 209](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean#L209).
 
 ## `NiemenmaaConjecture.csorgo_abelian_inner_mapping_class_three`
 
@@ -64,7 +64,7 @@ theorem csorgo_abelian_inner_mapping_class_three :
       ¬ IsCentrallyNilpotentLoopLe 2 Q
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean, line 220](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean#L220).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean, line 220](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean#L220).
 
 ## `NiemenmaaConjecture.niemenmaa_conjecture`
 
@@ -80,7 +80,7 @@ theorem niemenmaa_conjecture
     ∃ c : ℕ, IsCentrallyNilpotentLoopLe c Q
 ```
 
-Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean, line 230](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean#L230).
+Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean, line 230](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean#L230).
 
 ## `NiemenmaaConjecture.abelian_inner_mapping_class_gt_three`
 
@@ -98,7 +98,7 @@ theorem abelian_inner_mapping_class_gt_three :
       ¬ IsCentrallyNilpotentLoopLe 3 Q
 ```
 
-Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean, line 240](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean#L240).
+Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean, line 240](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean#L240).
 
 ## Depends on
 
@@ -106,6 +106,6 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean)
+- [FormalConjectures/Wikipedia/NiemenmaaConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean)
 - [Wikipedia: List of problems in loop theory and quasigroup
   theory](https://en.wikipedia.org/wiki/List_of_problems_in_loop_theory_and_quasigroup_theory)

@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 22 to Erdős Problem 43
+# Erdős Problem 21 to Erdős Problem 41
 
+- [Erdős Problem 21](erdos-problem-21.md)
 - [Erdős Problem 22](erdos-problem-22.md)
 - [Erdős Problem 23](erdos-problem-23.md)
 - [Erdős Problem 24](erdos-problem-24.md)
@@ -18,9 +19,8 @@ navigation: transparent
 - [Erdős Problem 34](erdos-problem-34.md)
 - [Erdős Problem 35](erdos-problem-35.md)
 - [Erdős Problem 36](erdos-problem-36.md)
+- [Erdős Problem 37](erdos-problem-37.md)
 - [Erdős Problem 38](erdos-problem-38.md)
 - [Erdős Problem 39](erdos-problem-39.md)
 - [Erdős Problem 40](erdos-problem-40.md)
 - [Erdős Problem 41](erdos-problem-41.md)
-- [Erdős Problem 42: Maximal Sidon Sets and Disjoint Difference Sets](erdos-problem-42-maximal-sidon-sets-and-disjoint.md)
-- [Erdős Problem 43](erdos-problem-43.md)

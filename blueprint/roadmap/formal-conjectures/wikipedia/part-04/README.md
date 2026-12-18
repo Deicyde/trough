@@ -2,10 +2,12 @@
 navigation: transparent
 ---
 
-# The Erdős–Ulam problem to Gauss circle problem
+# The Erdős–Moser equation to Fuglede's conjecture in…
 
+- [The Erdős–Moser equation](the-erdos-moser-equation.md)
 - [The Erdős–Ulam problem](the-erdos-ulam-problem.md)
 - [Eswarathasan–Levine conjectures on harmonic numerators](eswarathasan-levine-conjectures-on-harmonic-nume.md)
+- [Eternal domination](eternal-domination.md)
 - [Euclid Numbers conjecture](euclid-numbers-conjecture.md)
 - [Open questions regarding the existence of Euler bricks](open-questions-regarding-the-existence-of-euler.md)
 - [Euler's sum of powers conjecture](eulers-sum-of-powers-conjecture.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Fortune's Conjecture](fortunes-conjecture.md)
 - [The Fröberg conjecture on Hilbert series of generic ideals](the-froberg-conjecture-on-hilbert-series-of-gene.md)
 - [Fuglede's conjecture in dimensions 1 and 2](fugledes-conjecture-in-dimensions-1-and-2.md)
-- [Gap conjecture](gap-conjecture.md)
-- [Gauss circle problem](gauss-circle-problem.md)

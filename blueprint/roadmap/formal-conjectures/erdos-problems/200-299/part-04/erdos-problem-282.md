@@ -9,7 +9,7 @@ statement: formalized
 
 > *Reference:* [erdosproblems.com/282](https://www.erdosproblems.com/282)
 
-*Quoted from [FormalConjectures/ErdosProblems/282.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/282.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/282.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/282.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/282](https://www.erdosproblems.com/282).
 
@@ -29,24 +29,27 @@ Open: stated without proof.
 > set of odd numbers?
 
 ```lean
-theorem erdos_282 {x : ℚ} (hx : x ∈ Set.Ioo 0 1) (hx_den : Odd x.den) :
-    greedyUnitFractionRem { n | Odd n } x =ᶠ[atTop] 0
+theorem erdos_282 :
+    ∀ x : ℚ, x ∈ Set.Ioo 0 1 → Odd x.den →
+      greedyUnitFractionRem { n | Odd n } x =ᶠ[atTop] 0
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/282.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/282.lean#L67).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/282.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/282.lean#L67).
 
 ## `Erdos282.erdos_282.variants.general`
 
 Open: stated without proof.
 
 > More generally, for which pairs $x$ and $A$ does this process terminate?
+> As above, $x$ is rational with $0 < x < 1$ and $A$ is an infinite subset of $\mathbb{N}$.
 
 ```lean
-theorem erdos_282.variants.general (x : ℚ) (A : Set ℕ) :
-      greedyUnitFractionRem A x =ᶠ[atTop] 0 ↔ (x, A) ∈ erdos_282.variants.general.answer
+theorem erdos_282.variants.general :
+    {(x, A) : ℚ × Set ℕ | x ∈ Set.Ioo 0 1 ∧ A.Infinite ∧ greedyUnitFractionRem A x =ᶠ[atTop] 0} =
+      erdos_282.variants.general.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/282.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/282.lean#L75).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/282.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/282.lean#L77).
 
 ## `Erdos282.erdos_282.variants.fibonacci`
 
@@ -59,7 +62,7 @@ theorem erdos_282.variants.fibonacci {x : ℚ} (hx : x ∈ Set.Ioo 0 1) :
     greedyUnitFractionRem .univ x =ᶠ[atTop] 0
 ```
 
-Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/282.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/282.lean#L83).
+Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/282.lean, line 86](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/282.lean#L86).
 
 ## `Erdos282.erdos_282.variants.graham`
 
@@ -80,7 +83,7 @@ theorem erdos_282.variants.graham :
       greedyUnitFractionRem { n | n ≡ a [MOD d] } x =ᶠ[atTop] 0
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/282.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/282.lean#L95).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/282.lean, line 98](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/282.lean#L98).
 
 ## `Erdos282.erdos_282.variants.sq`
 
@@ -97,7 +100,7 @@ theorem erdos_282.variants.sq :
       greedyUnitFractionRem { n | IsSquare n } x =ᶠ[atTop] 0
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/282.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/282.lean#L113).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/282.lean, line 116](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/282.lean#L116).
 
 ## Depends on
 
@@ -105,5 +108,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/282.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/282.lean)
+- [FormalConjectures/ErdosProblems/282.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/282.lean)
 - [erdosproblems.com/282](https://www.erdosproblems.com/282)

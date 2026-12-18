@@ -9,7 +9,7 @@ statement: formalized
 
 > *Reference:* [Equational Theories project site](https://teorth.github.io/equational_theories/implications/?677&finite)
 
-*Quoted from [FormalConjectures/Other/EquationalTheories_677_255.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/EquationalTheories_677_255.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/EquationalTheories_677_255.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/EquationalTheories_677_255.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open and 3 solved.
 
@@ -24,7 +24,7 @@ theorem Equation255_not_implies_Equation677 :
     ∃ (G : Type) (_ : Magma G), Equation255 G ∧ ¬ Equation677 G
 ```
 
-Category `research solved`; AMS [08 General algebraic systems](../by-subject/part-01/08-general-algebraic-systems/README.md). Declared in [FormalConjectures/Other/EquationalTheories_677_255.lean, line 41](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/EquationalTheories_677_255.lean#L41).
+Category `research solved`; AMS [08 General algebraic systems](../by-subject/part-01/08-general-algebraic-systems/README.md). Declared in [FormalConjectures/Other/EquationalTheories_677_255.lean, line 41](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/EquationalTheories_677_255.lean#L41).
 
 ## `EquationalTheories_677_255.Equation677_not_implies_Equation255`
 
@@ -37,7 +37,7 @@ theorem Equation677_not_implies_Equation255 :
     ∃ (G : Type) (_ : Magma G), Equation677 G ∧ ¬ Equation255 G
 ```
 
-Category `research solved`; AMS [08 General algebraic systems](../by-subject/part-01/08-general-algebraic-systems/README.md). Declared in [FormalConjectures/Other/EquationalTheories_677_255.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/EquationalTheories_677_255.lean#L49).
+Category `research solved`; AMS [08 General algebraic systems](../by-subject/part-01/08-general-algebraic-systems/README.md). Declared in [FormalConjectures/Other/EquationalTheories_677_255.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/EquationalTheories_677_255.lean#L49).
 
 ## `EquationalTheories_677_255.Finite.Equation255_not_implies_Equation677`
 
@@ -50,16 +50,20 @@ theorem Finite.Equation255_not_implies_Equation677 :
     ∃ (G : Type) (_ : Magma G), Finite G ∧ Equation255 G ∧ ¬ Equation677 G
 ```
 
-Category `research solved`; AMS [08 General algebraic systems](../by-subject/part-01/08-general-algebraic-systems/README.md). Declared in [FormalConjectures/Other/EquationalTheories_677_255.lean, line 55](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/EquationalTheories_677_255.lean#L55).
+Category `research solved`; AMS [08 General algebraic systems](../by-subject/part-01/08-general-algebraic-systems/README.md). Declared in [FormalConjectures/Other/EquationalTheories_677_255.lean, line 55](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/EquationalTheories_677_255.lean#L55).
 
 ## `EquationalTheories_677_255.Finite.Equation677_implies_Equation255`
 
 Open: stated without proof.
 
 > **Equational Theories, Problem 8.1.** Does Equation 677 imply Equation 255 in every finite
-> magma? The project tentatively conjectures that the answer is no; a false answer is equivalent to
-> the existence of a finite countermodel satisfying Equation 677 but not Equation 255.
+> magma?
 >
+> For the finite case, see the
+> [order-377 construction](https://github.com/teorth/equational_theories/issues/1538)
+> and the [order-197 verification](https://github.com/teorth/equational_theories/pull/1544)
+> in the Equational Theories project. The Palomar entry for
+> `Equation677_not_implies_Equation255` concerns unrestricted magmas.
 >
 > Discussion thread:
 > https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255
@@ -69,7 +73,7 @@ theorem Finite.Equation677_implies_Equation255 :
     ∀ (G : Type) (_ : Magma G), Finite G → Equation677 G → Equation255 G
 ```
 
-Category `research open`; AMS [08 General algebraic systems](../by-subject/part-01/08-general-algebraic-systems/README.md). Declared in [FormalConjectures/Other/EquationalTheories_677_255.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/EquationalTheories_677_255.lean#L68).
+Category `research open`; AMS [08 General algebraic systems](../by-subject/part-01/08-general-algebraic-systems/README.md). Declared in [FormalConjectures/Other/EquationalTheories_677_255.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/EquationalTheories_677_255.lean#L72).
 
 ## Depends on
 
@@ -77,5 +81,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/EquationalTheories_677_255.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/EquationalTheories_677_255.lean)
+- [FormalConjectures/Other/EquationalTheories_677_255.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/EquationalTheories_677_255.lean)
 - [Equational Theories project site](https://teorth.github.io/equational_theories/implications/?677&finite)

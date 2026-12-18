@@ -41,7 +41,7 @@ statement: formalized
 >   https://github.com/Arth-Singh/crossing-lower-bounds. The paper and the Lean proofs of the
 >   lower bounds below.
 
-*Quoted from [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 6 research or textbook statements: 1 open and 5 solved. It also has 2 test statements and 1 API statement, counted here but not shown.
 
@@ -61,7 +61,7 @@ theorem crossing_superlinear (F : Type*) [Field F] :
       IsSumOfPRankOne (crossing F n) r s → c * (n : ℝ) ^ (1 + ε) ≤ r + s
 ```
 
-Category `research open`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L92).
+Category `research open`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L92).
 
 ## `Arxiv.«1701.04475».crossing_superlinear.variants.four_thirds`
 
@@ -77,7 +77,7 @@ theorem crossing_superlinear.variants.four_thirds (hn : 3 ≤ n)
     4 * n ≤ 3 * (B.rank + (realign C).rank)
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 143](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L143).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 143](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L143).
 
 ## `Arxiv.«1701.04475».crossing_superlinear.variants.fifteen_elevenths`
 
@@ -92,7 +92,7 @@ theorem crossing_superlinear.variants.fifteen_elevenths (hn : 5 ≤ n)
     15 * n ≤ 11 * (B.rank + (realign C).rank)
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L152).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L152).
 
 ## `Arxiv.«1701.04475».crossing_superlinear.variants.sixtyseven_fortyninths`
 
@@ -107,7 +107,7 @@ theorem crossing_superlinear.variants.sixtyseven_fortyninths (hn : 7 ≤ n)
     67 * n ≤ 49 * (B.rank + (realign C).rank)
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L161).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L161).
 
 ## `Arxiv.«1701.04475».crossing_superlinear.variants.add_three`
 
@@ -123,7 +123,7 @@ theorem crossing_superlinear.variants.add_three (hn : 4 ≤ n)
     n + 3 ≤ B.rank + (realign C).rank
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L171).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L171).
 
 ## `Arxiv.«1701.04475».crossing_superlinear.variants.four_eq_seven`
 
@@ -140,7 +140,7 @@ theorem crossing_superlinear.variants.four_eq_seven (F : Type*) [Field F] :
         swapMat F 4 = B + C → 7 ≤ B.rank + (realign C).rank
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 180](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L180).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean, line 180](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L180).
 
 ## Depends on
 
@@ -148,5 +148,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean)
+- [FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean)
 - [arxiv/1701.04475](https://arxiv.org/abs/1701.04475)

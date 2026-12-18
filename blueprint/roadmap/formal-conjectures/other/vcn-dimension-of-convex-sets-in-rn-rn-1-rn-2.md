@@ -15,7 +15,7 @@ statement: formalized
 > ℝⁿ⁺² with infinite VCₙ dimension (even more strongly, which n-shatters an infinite set),
 > and conjectures that every convex set in ℝⁿ⁺¹ has finite VCₙ dimension.
 
-*Quoted from [FormalConjectures/Other/VCDimConvex.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/VCDimConvex.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/VCDimConvex.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/VCDimConvex.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 8 research or textbook statements: 2 open and 6 solved.
 
@@ -29,7 +29,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 lemma hasAddVCDimAtMost_three_of_convex_r2 {C : Set ℝ²} (hC : Convex ℝ C) : HasAddVCDimAtMost C 3
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/VCDimConvex.lean#L43).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/VCDimConvex.lean#L43).
 
 ## `VCDimConvex.exists_infinite_convex_r3_shatters`
 
@@ -42,7 +42,7 @@ lemma exists_infinite_convex_r3_shatters :
     ∃ A C : Set ℝ³, A.Infinite ∧ Convex ℝ C ∧ Shatters {t +ᵥ C | t : ℝ³} A
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/VCDimConvex.lean#L49).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/VCDimConvex.lean#L49).
 
 ## `VCDimConvex.exists_convex_rn_add_two_vc_n_forall_not_hasAddVCNDimAtMost`
 
@@ -55,7 +55,7 @@ lemma exists_convex_rn_add_two_vc_n_forall_not_hasAddVCNDimAtMost (n : ℕ) :
     ∃ C : Set (Fin (n + 2) → ℝ), Convex ℝ C ∧ ∀ d, ¬ HasAddVCNDimAtMost C n d
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/VCDimConvex.lean#L57).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/VCDimConvex.lean#L57).
 
 ## `VCDimConvex.hasAddVCNDimAtMost_two_one_of_convex_r3`
 
@@ -70,7 +70,7 @@ lemma hasAddVCNDimAtMost_two_one_of_convex_r3 :
       HasAddVCNDimAtMost C 2 1
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/VCDimConvex.lean#L68).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/VCDimConvex.lean#L68).
 
 ## `VCDimConvex.hasAddVCNDimAtMost_two_two_of_convex_r3`
 
@@ -83,7 +83,7 @@ lemma hasAddVCNDimAtMost_two_two_of_convex_r3 {C : Set ℝ³} (hC : Convex ℝ C
     HasAddVCNDimAtMost C 2 2
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/VCDimConvex.lean#L76).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/VCDimConvex.lean#L76).
 
 ## `VCDimConvex.exists_hasAddVCNDimAtMost_n_of_convex_rn_add_one`
 
@@ -100,7 +100,7 @@ lemma exists_hasAddVCNDimAtMost_n_of_convex_rn_add_one (n : ℕ) (hn : 1 ≤ n) 
     ∃ d : ℕ, ∀ C : Set (Fin (n + 1) → ℝ), Convex ℝ C → HasAddVCNDimAtMost C n d
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/VCDimConvex.lean#L90).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/VCDimConvex.lean#L90).
 
 ## `VCDimConvex.exists_exponential_bound_hasAddVCNDimAtMost_n_of_convex_rn_add_one`
 
@@ -117,7 +117,7 @@ lemma exists_exponential_bound_hasAddVCNDimAtMost_n_of_convex_rn_add_one :
       ∀ C : Set (Fin (n + 1) → ℝ), Convex ℝ C → HasAddVCNDimAtMost C n (c ^ n)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/VCDimConvex.lean#L99).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/VCDimConvex.lean#L99).
 
 ## `VCDimConvex.hasAddVCNDimAtMost_n_two_of_convex_rn_add_one`
 
@@ -132,7 +132,7 @@ lemma hasAddVCNDimAtMost_n_two_of_convex_rn_add_one :
       Convex ℝ C → HasAddVCNDimAtMost C n 3
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/VCDimConvex.lean#L106).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Other/VCDimConvex.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/VCDimConvex.lean#L106).
 
 ## Depends on
 
@@ -140,4 +140,4 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/VCDimConvex.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/VCDimConvex.lean)
+- [FormalConjectures/Other/VCDimConvex.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Other/VCDimConvex.lean)

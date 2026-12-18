@@ -2,8 +2,16 @@
 navigation: transparent
 ---
 
-# Sendov's conjecture to Stern Primes
+# Rowland's GCD prime-generating… to McDaniel's Theorem on Smith…
 
+- [Rowland's GCD prime-generating recurrence](rowlands-gcd-prime-generating-recurrence.md)
+- [Rudin's conjecture on squares in arithmetic progressions](rudins-conjecture-on-squares-in-arithmetic-progr.md)
+- [Sato–Tate conjecture](sato-tate-conjecture.md)
+- [Schanuel's Conjecture](schanuels-conjecture.md)
+- [Hypothesis H](hypothesis-h.md)
+- [Scholz conjecture on addition chains](scholz-conjecture-on-addition-chains.md)
+- [Enumeration of Self-Avoiding Walks on Lattices](enumeration-of-self-avoiding-walks-on-lattices.md)
+- [Selfridge's conjectures](selfridges-conjectures.md)
 - [Sendov's conjecture](sendovs-conjecture.md)
 - [Serre's multiplicity conjectures](serres-multiplicity-conjectures.md)
 - [Seymour's second neighbourhood conjecture (1990)](seymours-second-neighbourhood-conjecture-1990.md)
@@ -16,11 +24,3 @@ navigation: transparent
 - [Skewes's Number and Sign Changes of $\pi(x) - \operatorname{li}(x)$](skewess-number-and-sign-changes-of-pi-x-li-x.md)
 - [The small Cohen-Macaulay modules conjecture](the-small-cohen-macaulay-modules-conjecture.md)
 - [McDaniel's Theorem on Smith Numbers and the Smith Brothers Problem](mcdaniels-theorem-on-smith-numbers-and-the-smith.md)
-- [Snake in the box](snake-in-the-box.md)
-- [Solitary Numbers](solitary-numbers.md)
-- [Sparse Ruler](sparse-ruler.md)
-- [Packing](packing.md)
-- [Polynomial-time computability of comparisons of sums of square roots](polynomial-time-computability-of-comparisons-of.md)
-- [Stable field conjecture](stable-field-conjecture.md)
-- [Steiner Systems](steiner-systems.md)
-- [Stern Primes](stern-primes.md)

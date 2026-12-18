@@ -22,10 +22,11 @@ statement: formalized
 >
 > The conjecture is false in positive characteristic `p` for polynomials of degree `p+1`.
 >
-> The conjecture is now claimed to be proven in this paper:
-> * [Proof of the Casas-Alvero conjecture: Soham Ghosh)](https://arxiv.org/pdf/2501.09272)
+> Soham Ghosh's
+> [A conditional proof of the Casas-Alvero conjecture](https://arxiv.org/abs/2501.09272v3)
+> deduces the conjecture from Hypothesis L, a uniform local Łojasiewicz estimate (Theorem A).
 
-*Quoted from [FormalConjectures/Paper/CasasAlvero.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CasasAlvero.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/CasasAlvero.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/CasasAlvero.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open and 3 solved. It also has 4 API statements, counted here but not shown.
 
@@ -41,7 +42,7 @@ theorem casas_alvero_conjecture (hP' : HasCasasAlveroProp P) :
     ∃ α : K, P = (X - C α) ^ P.natDegree
 ```
 
-Category `research open`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/CasasAlvero.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CasasAlvero.lean#L124).
+Category `research open`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/CasasAlvero.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/CasasAlvero.lean#L125).
 
 ## `CasasAlvero.casas_alvero.prime_power`
 
@@ -57,7 +58,7 @@ theorem casas_alvero.prime_power (p k : ℕ) (hp : p.Prime) (hd : P.natDegree = 
     (hP' : HasCasasAlveroProp P) : ∃ α : K, P = (X - C α) ^ P.natDegree
 ```
 
-Category `research solved`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/CasasAlvero.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CasasAlvero.lean#L137).
+Category `research solved`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/CasasAlvero.lean, line 138](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/CasasAlvero.lean#L138).
 
 ## `CasasAlvero.casas_alvero.double_prime_power`
 
@@ -73,11 +74,11 @@ theorem casas_alvero.double_prime_power (p k : ℕ) (hp : p.Prime) (hd : P.natDe
     (hP' : HasCasasAlveroProp P) : ∃ α : K, P = (X - C α) ^ P.natDegree
 ```
 
-Category `research solved`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/CasasAlvero.lean, line 150](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CasasAlvero.lean#L150).
+Category `research solved`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/CasasAlvero.lean, line 151](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/CasasAlvero.lean#L151).
 
 ## `CasasAlvero.casas_alvero.positive_char_counterexample`
 
-Solved: stated here; a Lean proof is at [https://github.com/mzhorvath1/formal-conjectures/blob/4f2343508f2c157f35abb7be4814bd550280ce81/FormalConjectures/Paper/CasasAlvero.lean#163](https://github.com/mzhorvath1/formal-conjectures/blob/4f2343508f2c157f35abb7be4814bd550280ce81/FormalConjectures/Paper/CasasAlvero.lean#163).
+Solved: stated here; a Lean proof is at [https://github.com/mzhorvath1/formal-conjectures/blob/4f2343508f2c157f35abb7be4814bd550280ce81/FormalConjectures/Paper/CasasAlvero.lean#163](https://github.com/mzhorvath1/formal-conjectures/blob/4f2343508f2c157f35abb7be4814bd550280ce81/FormalConjectures/Paper/CasasAlvero.lean#163); a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000002).
 
 > The Casas-Alvero conjecture fails in positive characteristic `p` for polynomials of degree `p + 1`.
 > This was shown by Graf von Bothmer, Labs, Schicho, and van de Woestijne.
@@ -94,7 +95,7 @@ theorem casas_alvero.positive_char_counterexample {p : ℕ} (hp : p.Prime) :
       ¬∃ α : K, P = (X - C α) ^ P.natDegree
 ```
 
-Category `research solved`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/CasasAlvero.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CasasAlvero.lean#L166).
+Category `research solved`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/CasasAlvero.lean, line 169](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/CasasAlvero.lean#L169).
 
 ## Depends on
 
@@ -102,5 +103,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/CasasAlvero.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CasasAlvero.lean)
+- [FormalConjectures/Paper/CasasAlvero.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/CasasAlvero.lean)
 - [The Casas-Alvero conjecture for infinitely many degrees](https://arxiv.org/pdf/math/0605090)

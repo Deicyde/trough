@@ -23,7 +23,7 @@ statement: formalized
 > - A. Eswarathasan and E. Levine (1991), Discrete Math. **91**, no. 3, 249–257.
 > - D. W. Boyd (1994), Experiment. Math. **3**, no. 4, 287–302.
 
-*Quoted from [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 2 open, 1 solved and 1 textbook result. It also has 2 test statements, counted here but not shown.
 
@@ -37,7 +37,7 @@ Textbook result, proved here.
 theorem harmonicNumDivisibleSet_two_empty : harmonicNumDivisibleSet 2 = ∅
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L77).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L77).
 
 ## `EswarathasanLevineConjecture.eswarathasan_levine_three_elements_subset`
 
@@ -52,7 +52,7 @@ theorem eswarathasan_levine_three_elements_subset {p : ℕ} (hp : p.Prime) (hp5 
     ({p - 1, p ^ 2 - p, p ^ 2 - 1} : Set ℕ) ⊆ harmonicNumDivisibleSet p
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean, line 98](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L98).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean, line 98](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L98).
 
 ## `EswarathasanLevineConjecture.eswarathasan_levine_harmonic_conjecture`
 
@@ -65,7 +65,7 @@ theorem eswarathasan_levine_harmonic_conjecture {p : ℕ} (hp : p.Prime) :
     (harmonicNumDivisibleSet p).Finite
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean, line 104](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L104).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean, line 104](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L104).
 
 ## `EswarathasanLevineConjecture.eswarathasan_levine_harmonic_primes_infinite`
 
@@ -79,7 +79,7 @@ theorem eswarathasan_levine_harmonic_primes_infinite :
     {p : ℕ | IsHarmonicPrime p}.Infinite
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L111).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L111).
 
 ## Depends on
 
@@ -87,5 +87,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean)
+- [FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Harmonic_number#Arithmetic_properties)

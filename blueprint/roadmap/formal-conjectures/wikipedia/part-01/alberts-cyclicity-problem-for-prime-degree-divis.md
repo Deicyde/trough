@@ -26,7 +26,7 @@ statement: formalized
 > - [GS17] P. Gille and T. Szamuely, *Central Simple Algebras and Galois Cohomology*, 2nd ed.,
 >   Cambridge Studies in Advanced Mathematics **165**, Cambridge Univ. Press, 2017.
 
-*Quoted from [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 2 open, 1 solved and 1 textbook result. It also has 2 test statements and 1 API statement, counted here but not shown.
 
@@ -45,7 +45,7 @@ theorem degree_two_isCyclicDivisionAlgebra
     IsCyclicDivisionAlgebra K D
 ```
 
-Category `textbook`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean#L97).
+Category `textbook`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean#L97).
 
 ## `AlbertCyclicityProblem.wedderburn_albert_degree_three_cyclic`
 
@@ -63,7 +63,7 @@ theorem wedderburn_albert_degree_three_cyclic
     IsCyclicDivisionAlgebra K D
 ```
 
-Category `research solved`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean#L108).
+Category `research solved`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean#L108).
 
 ## `AlbertCyclicityProblem.albert_cyclicity_problem`
 
@@ -80,7 +80,7 @@ theorem albert_cyclicity_problem :
         Module.finrank K D = p ^ 2 → IsCyclicDivisionAlgebra K D
 ```
 
-Category `research open`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean#L118).
+Category `research open`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean#L118).
 
 ## `AlbertCyclicityProblem.albert_cyclicity_problem.variants.char_zero`
 
@@ -100,7 +100,7 @@ theorem albert_cyclicity_problem.variants.char_zero :
         Module.finrank K D = p ^ 2 → IsCyclicDivisionAlgebra K D
 ```
 
-Category `research open`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean, line 131](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean#L131).
+Category `research open`; AMS [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean, line 131](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean#L131).
 
 ## Depends on
 
@@ -108,5 +108,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean)
+- [FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean)
 - [Wikipedia: Brauer group](https://en.wikipedia.org/wiki/Brauer_group#Cyclic_algebras)

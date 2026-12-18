@@ -22,7 +22,7 @@ statement: formalized
 >   vertices](https://github.com/caiusdfolkerts/nonrational-four-polytope),
 >   Theorem 1.1.
 
-*Quoted from [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 3 open and 1 solved.
 
@@ -36,7 +36,7 @@ Open: stated without proof.
 theorem firsching_four : IsLeast vertexCounts firsching_four.answer
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean#L63).
+Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean#L63).
 
 ## `NonrationalFourPolytopes.firsching_four.variants.lower`
 
@@ -48,7 +48,7 @@ Open: stated without proof.
 theorem firsching_four.variants.lower : 11 ∉ vertexCounts
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean#L68).
+Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean#L68).
 
 ## `NonrationalFourPolytopes.firsching_four.variants.upper`
 
@@ -60,7 +60,7 @@ Open: stated without proof.
 theorem firsching_four.variants.upper : ∃ n ≤ 14, n ∈ vertexCounts
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean#L73).
+Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean#L73).
 
 ## `NonrationalFourPolytopes.firsching_four.variants.fifteen`
 
@@ -73,7 +73,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem firsching_four.variants.fifteen : 15 ∈ vertexCounts
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean#L80).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean#L80).
 
 ## Depends on
 
@@ -81,6 +81,6 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean)
+- [FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean)
 - [The complete enumeration of 4-polytopes and 3-spheres with
   nine vertices](https://arxiv.org/abs/1803.05205)

@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: SierpinskiEgyptianFractionConjecture.sierpinski_counterexamples_hasDensity_zero, SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture
+lean: SierpinskiEgyptianFractionConjecture.sierpinski_counterexamples_hasDensity_zero, SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture, SierpinskiEgyptianFractionConjecture.sierpinski_of_mod_five_ne_one, SierpinskiEgyptianFractionConjecture.sierpinski_of_mod_sixty_ne_one
 statement: formalized
 ---
 
@@ -21,9 +21,9 @@ statement: formalized
 > - [We70] W. A. Webb (1970), *Proc. Amer. Math. Soc.* **25**, 578–584.
 > - [Va70] R. C. Vaughan (1970), *Mathematika* **17**, 193–198.
 
-*Quoted from [FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 2 research or textbook statements: 1 open and 1 solved. It also has 2 test statements, counted here but not shown.
+The file states 4 research or textbook statements: 1 open, 1 solved and 2 textbook results. It also has 2 test statements and 1 API statement, counted here but not shown.
 
 ## `SierpinskiEgyptianFractionConjecture.sierpinski_counterexamples_hasDensity_zero`
 
@@ -37,7 +37,7 @@ theorem sierpinski_counterexamples_hasDensity_zero :
     {n : ℕ | ¬ HasSierpinskiDecomposition n}.HasDensity 0
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean#L76).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean#L76).
 
 ## `SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture`
 
@@ -51,7 +51,33 @@ theorem sierpinski_egyptian_fraction_conjecture {n : ℕ} (hn : 2 ≤ n) :
     HasSierpinskiDecomposition n
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean#L83).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean#L83).
+
+## `SierpinskiEgyptianFractionConjecture.sierpinski_of_mod_five_ne_one`
+
+Textbook result, proved here.
+
+> Every integer $n \ge 2$ with $n \not\equiv 1 \pmod 5$ admits a Sierpiński decomposition.
+
+```lean
+theorem sierpinski_of_mod_five_ne_one {n : ℕ} (hn : 2 ≤ n) (h5 : n % 5 ≠ 1) :
+    HasSierpinskiDecomposition n
+```
+
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean#L107).
+
+## `SierpinskiEgyptianFractionConjecture.sierpinski_of_mod_sixty_ne_one`
+
+Textbook result, proved here.
+
+> Every integer $n \ge 2$ with $n \not\equiv 1 \pmod{60}$ admits a Sierpiński decomposition.
+
+```lean
+theorem sierpinski_of_mod_sixty_ne_one {n : ℕ} (hn : 2 ≤ n) (h60 : n % 60 ≠ 1) :
+    HasSierpinskiDecomposition n
+```
+
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean#L134).
 
 ## Depends on
 
@@ -59,5 +85,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean)
+- [FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Straus_conjecture#Generalizations)

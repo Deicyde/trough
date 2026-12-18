@@ -1,23 +1,32 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos475.erdos_475
+lean: Erdos475.erdos_475.variants.card_le_three, Erdos475.erdos_475, Erdos475.erdos_475.variants.primes_below_eight
 statement: formalized
 ---
 
 # Erdős Problem 475
 
-> *References:*
-> - [erdosproblems.com/475](https://www.erdosproblems.com/475)
-> - [Er73] Erdős, P., *Problems and results on combinatorial number theory* (1973).
-> - [ErGr80] Erdős, P. and Graham, R., *Old and new problems and results in combinatorial number
->   theory*. Monographies de L'Enseignement Mathematique (1980).
+> *Reference:* [erdosproblems.com/475](https://www.erdosproblems.com/475)
 
-*Quoted from [FormalConjectures/ErdosProblems/475.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/475.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/475.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/475.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/475](https://www.erdosproblems.com/475).
 
-The file states 1 research or textbook statement: 1 open.
+The file states 3 research or textbook statements: 1 open and 2 textbook results. It also has 2 test statements and 15 API statements, counted here but not shown.
+
+## `Erdos475.erdos_475.variants.card_le_three`
+
+Textbook result, proved here.
+
+> Every set of at most three nonzero elements of an abelian group has a valid ordering.
+
+```lean
+theorem erdos_475.variants.card_le_three (A : Finset G) (hzero : (0 : G) ∉ A)
+    (hcard : A.card ≤ 3) : HasValidOrdering A
+```
+
+Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/475.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/475.lean#L99).
 
 ## `Erdos475.erdos_475`
 
@@ -36,7 +45,19 @@ theorem erdos_475 : ∀ (p : ℕ), p.Prime → ∀ A : Finset (ZMod p), 0 ∉ A 
       ∃ l : List (ZMod p), IsValidOrdering A l
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/475.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/475.lean#L57).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/475.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/475.lean#L192).
+
+## `Erdos475.erdos_475.variants.primes_below_eight`
+
+Textbook result, proved here.
+
+> Every set of nonzero residues modulo a prime $p < 8$ has a valid ordering.
+
+```lean
+theorem erdos_475.variants.primes_below_eight : ∀ p : ℕ, p < 8 → Nat.Prime p → ModulusStatement p
+```
+
+Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/475.lean, line 322](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/475.lean#L322).
 
 ## Depends on
 
@@ -44,5 +65,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/475.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/475.lean)
+- [FormalConjectures/ErdosProblems/475.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/475.lean)
 - [erdosproblems.com/475](https://www.erdosproblems.com/475)

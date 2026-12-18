@@ -20,7 +20,7 @@ statement: formalized
 >   runner conjecture up to 18 runners*, https://github.com/silverdavi/lonely-runner,
 >   doi:10.5281/zenodo.24641893 (2026).
 
-*Quoted from [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 8 research or textbook statements: 1 open and 7 solved.
 
@@ -45,7 +45,7 @@ theorem lonely_runner_conjecture (n : ℕ)
     (r : Fin n) : ∃ t ≥ 0, lonely r t
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L50).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L50).
 
 ## `LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017`
 
@@ -66,7 +66,7 @@ theorem lonely_runner_conjecture.variants.tao_2017 :
                 ((n : ℝ) ^ 2 * (Real.log (Real.log (n : ℝ))) ^ 2)))
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L85).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L85).
 
 ## `LonelyRunnerConjecture.lonely_runner_conjecture.variants.up_to_five_runners`
 
@@ -80,7 +80,7 @@ theorem lonely_runner_conjecture.variants.up_to_five_runners (n : ℕ) (hn : 1 �
     deltaGap n ≥ 1 / ((n : ℝ) + 1)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 104](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L104).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 104](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L104).
 
 ## `LonelyRunnerConjecture.lonely_runner_conjecture.variants.up_to_eighteen_runners`
 
@@ -102,7 +102,7 @@ theorem lonely_runner_conjecture.variants.up_to_eighteen_runners
     deltaGap n ≥ 1 / ((n : ℝ) + 1)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L120).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L120).
 
 ## `LonelyRunnerConjecture.lonely_runner_conjecture.variants.prime_reflection`
 
@@ -120,7 +120,7 @@ theorem lonely_runner_conjecture.variants.prime_reflection {n q : ℕ} (hq : q.P
     deltaTuple v ≥ 1 / ((n : ℝ) + 1)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L133).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L133).
 
 ## `LonelyRunnerConjecture.lonely_runner_conjecture.variants.bounded_one_point_nine`
 
@@ -137,7 +137,7 @@ theorem lonely_runner_conjecture.variants.bounded_one_point_nine {n : ℕ} (hn :
     deltaTuple v ≥ 1 / ((n : ℝ) + 1)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L145).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L145).
 
 ## `LonelyRunnerConjecture.lonely_runner_conjecture.variants.zhang_question_8_4`
 
@@ -155,7 +155,7 @@ theorem lonely_runner_conjecture.variants.zhang_question_8_4 :
         (1 : ℝ) / (n : ℝ) < dist ((i : ℤ) • t : AddCircle (1 : ℝ)) 0
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 159](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L159).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 159](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L159).
 
 ## `LonelyRunnerConjecture.lonely_runner_conjecture.variants.two_entry_modifications`
 
@@ -173,7 +173,7 @@ theorem lonely_runner_conjecture.variants.two_entry_modifications {n : ℕ}
       1 / ((n : ℝ) + 1) ≤ dist ((v : ℤ) • t : AddCircle (1 : ℝ)) 0
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L171).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L171).
 
 ## Depends on
 
@@ -181,5 +181,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean)
+- [FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Lonely_runner_conjecture)

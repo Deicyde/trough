@@ -6,4 +6,4 @@ The 5 problems with a statement whose `AMS` attribute names 06, Order, lattices,
 - [The $\frac 1 3$–$\frac 2 3$ conjecture](../../../wikipedia/part-03/the-frac-1-3-frac-2-3-conjecture.md)
 - [Dedekind Numbers](../../../wikipedia/part-03/dedekind-numbers.md)
 - [Finite lattice representation problem](../../../wikipedia/part-04/finite-lattice-representation-problem.md)
-- [Conjecture 21.149](../../../kourovka/conjecture-21-149.md)
+- [Conjecture 21.149](../../../kourovka/part-03/conjecture-21-149.md)

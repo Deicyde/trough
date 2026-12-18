@@ -19,7 +19,7 @@ statement: formalized
 >   introduction and Question 1 of Section 5.
 > - [OEIS A091157](https://oeis.org/A091157)
 
-*Quoted from [FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open. It also has 7 test statements and 1 API statement, counted here but not shown.
 
@@ -35,7 +35,7 @@ theorem infinitely_many_lucas_fibonacci_sum_primes :
     {p : ℕ | p.Prime ∧ ∃ n, p = lucasFibonacciSum n}.Infinite
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean#L89).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean#L89).
 
 ## Depends on
 
@@ -43,5 +43,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean)
+- [FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean)
 - [Primes and composites in the determinant Hosoya triangle](https://arxiv.org/abs/2211.10788)

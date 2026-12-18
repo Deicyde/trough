@@ -22,7 +22,7 @@ statement: formalized
 >   Fund. Math. 76 (1972), 121-130,
 >   [doi:10.4064/fm-76-2-121-130](https://doi.org/10.4064/fm-76-2-121-130).
 
-*Quoted from [FormalConjectures/Wikipedia/Koethe.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/Koethe.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 13 research or textbook statements: 13 solved. It also has 1 test statement and 12 API statements, counted here but not shown.
 
@@ -42,7 +42,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem KotheConjecture : ¬ KotheConjectureStatement.{u}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L168).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L168).
 
 ## `Koethe.KotherConjecture.variants.le_KotherRadical`
 
@@ -58,7 +58,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem KotherConjecture.variants.le_KotherRadical : ¬ LeKotheRadicalStatement.{u}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 178](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L178).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 178](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L178).
 
 ## `Koethe.KotherConjecture.variants.general_matrix`
 
@@ -76,7 +76,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem KotherConjecture.variants.general_matrix : ¬ GeneralMatrixStatement.{u, v}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 190](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L190).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 190](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L190).
 
 ## `Koethe.KotherConjecture.variants.two_by_two_matrix`
 
@@ -93,7 +93,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem KotherConjecture.variants.two_by_two_matrix : ¬ TwoByTwoMatrixStatement.{u}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 201](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L201).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 201](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L201).
 
 ## `Koethe.KotherConjecture.variants.matrixOver_KotherRadical`
 
@@ -111,7 +111,7 @@ theorem KotherConjecture.variants.matrixOver_KotherRadical :
     ¬ MatrixOverKotheRadicalStatement.{u, v}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 212](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L212).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 212](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L212).
 
 ## `Koethe.KotherConjecture.variants.general_matrix_of_KotheConjecture`
 
@@ -126,7 +126,7 @@ theorem KotherConjecture.variants.general_matrix_of_KotheConjecture
     GeneralMatrixStatement.{u, v}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 302](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L302).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 302](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L302).
 
 ## `Koethe.KotherConjecture.variants.KotheConjecture_of_le_KotherRadical`
 
@@ -140,7 +140,7 @@ theorem KotherConjecture.variants.KotheConjecture_of_le_KotherRadical
     KotheConjectureStatement.{u}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 312](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L312).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 312](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L312).
 
 ## `Koethe.KotherConjecture.variants.le_KotherRadical_of_KotheConjecture`
 
@@ -154,7 +154,7 @@ theorem KotherConjecture.variants.le_KotherRadical_of_KotheConjecture
     LeKotheRadicalStatement.{u}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 322](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L322).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 322](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L322).
 
 ## `Koethe.KotherConjecture.variants.general_matrix_of_le_KotherRadical`
 
@@ -169,7 +169,7 @@ theorem KotherConjecture.variants.general_matrix_of_le_KotherRadical
     GeneralMatrixStatement.{u, v}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 349](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L349).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 349](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L349).
 
 ## `Koethe.KotherConjecture.variants.general_matrix_of_two_by_two_matrix`
 
@@ -185,7 +185,7 @@ theorem KotherConjecture.variants.general_matrix_of_two_by_two_matrix
     GeneralMatrixStatement.{u, v}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 412](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L412).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 412](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L412).
 
 ## `Koethe.KotherConjecture.variants.general_matrix_of_matrixOver_KotherRadical`
 
@@ -200,7 +200,7 @@ theorem KotherConjecture.variants.general_matrix_of_matrixOver_KotherRadical
     GeneralMatrixStatement.{u, v}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 434](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L434).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 434](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L434).
 
 ## `Koethe.KotherConjecture.variants.matrixOver_KotherRadical_of_general_matrix`
 
@@ -215,7 +215,7 @@ theorem KotherConjecture.variants.matrixOver_KotherRadical_of_general_matrix
     MatrixOverKotheRadicalStatement.{u, v}
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 446](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L446).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 446](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L446).
 
 ## `Koethe.amitsur_conjecture`
 
@@ -229,7 +229,7 @@ theorem amitsur_conjecture : ¬ ∀ (R : Type) [Ring R] (J : TwoSidedIdeal R), I
     IsNil (TwoSidedIdeal.map (Polynomial.C) J)
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 492](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean#L492).
+Category `research solved`; AMS [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Wikipedia/Koethe.lean, line 492](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean#L492).
 
 ## Depends on
 
@@ -237,5 +237,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/Koethe.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Koethe.lean)
+- [FormalConjectures/Wikipedia/Koethe.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Koethe.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/K%C3%B6the_conjecture)

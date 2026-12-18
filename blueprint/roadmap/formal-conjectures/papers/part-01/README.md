@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Fanelli–Moscardelli conjecture… to Is a finite locally free group…
+# Fanelli–Moscardelli conjecture… to Euclidean Ramsey configurations…
 
 - [Fanelli–Moscardelli conjecture on approximate roommates stability](fanelli-moscardelli-conjecture-on-approximate-ro.md)
 - [The Auslander-Reiten conjecture](the-auslander-reiten-conjecture.md)
@@ -16,6 +16,7 @@ navigation: transparent
 - [Claude's Cycles](claudes-cycles.md)
 - [The $S_3$-conjecture (conjugacy classes of distinct sizes)](the-s-3-conjecture-conjugacy-classes-of-distinct.md)
 - [The Courtade–Kumar (most informative Boolean function) conjecture](the-courtade-kumar-most-informative-boolean-func.md)
+- [A limit for the number of triangle shapes in a cubical grid](a-limit-for-the-number-of-triangle-shapes-in-a-c.md)
 - [De Giorgi's conjecture](de-giorgis-conjecture.md)
 - [Degree sequences in triangle-free graphs](degree-sequences-in-triangle-free-graphs.md)
 - [Complete disjoint NP pairs](complete-disjoint-np-pairs.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [The Eisenbud-Green-Harris conjecture](the-eisenbud-green-harris-conjecture.md)
 - [Uniform energy–independence separation for imperfect graphs](uniform-energy-independence-separation-for-imper.md)
 - [Euclidean Ramsey configurations on a circle](euclidean-ramsey-configurations-on-a-circle.md)
-- [Is a finite locally free group scheme killed by its order?](is-a-finite-locally-free-group-scheme-killed-by.md)

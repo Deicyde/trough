@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos663.erdos_663
+lean: Erdos663.erdos_663, Erdos663.erdos_663.variants.growing_k
 statement: formalized
 ---
 
@@ -14,11 +14,11 @@ statement: formalized
 > - [Er97e] Erdős, Paul, *Some of my favourite unsolved problems*.
 >   Math. Japon. (1997), 527–537.
 
-*Quoted from [FormalConjectures/ErdosProblems/663.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/663.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/663.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/663.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/663](https://www.erdosproblems.com/663).
 
-The file states 1 research or textbook statement: 1 open.
+The file states 2 research or textbook statements: 2 open. It also has 1 test statement, counted here but not shown.
 
 ## `Erdos663.erdos_663`
 
@@ -36,7 +36,26 @@ theorem erdos_663 : ∀ k ≥ 2, ∃ error : ℕ → ℝ,
         (q : ℝ) < (1 + error n) * Real.log n
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/663.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/663.lean#L43).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/663.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/663.lean#L43).
+
+## `Erdos663.erdos_663.variants.growing_k`
+
+Open: stated without proof.
+
+> The stronger conjecture is that $q(n,k(n))<(1+o(1))\log n$ whenever
+> $k(n)=o(\log n)$ and $k(n)\geq 2$ for all sufficiently large $n$.
+
+```lean
+theorem erdos_663.variants.growing_k :
+    ∀ k : ℕ → ℕ, (∀ᶠ n in atTop, 2 ≤ k n) →
+      (fun n ↦ (k n : ℝ)) =o[atTop] (fun n ↦ Real.log n) →
+        ∃ error : ℕ → ℝ, error =o[atTop] (fun _ ↦ (1 : ℝ)) ∧ ∀ᶠ n in atTop,
+          let P : ℕ := ∏ i ∈ Finset.Icc 1 (k n), (n + i)
+          ∃ q : ℕ, q.Prime ∧ ¬ q ∣ P ∧ (∀ p : ℕ, p.Prime → ¬ p ∣ P → q ≤ p) ∧
+            (q : ℝ) < (1 + error n) * Real.log n
+```
+
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/663.lean, line 55](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/663.lean#L55).
 
 ## Depends on
 
@@ -44,5 +63,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/663.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/663.lean)
+- [FormalConjectures/ErdosProblems/663.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/663.lean)
 - [erdosproblems.com/663](https://www.erdosproblems.com/663)

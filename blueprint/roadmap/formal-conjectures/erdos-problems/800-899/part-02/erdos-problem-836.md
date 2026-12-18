@@ -13,7 +13,7 @@ statement: formalized
 >   related questions. (1975), 609--627.
 > - [Pr26] Price, L., *A Linear Intersection Bound*. (2026).
 
-*Quoted from [FormalConjectures/ErdosProblems/836.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/836.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/836.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/836.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/836](https://www.erdosproblems.com/836).
 
@@ -21,7 +21,7 @@ The file states 2 research or textbook statements: 2 solved.
 
 ## `Erdos836.erdos_836.parts.i`
 
-Solved: stated here; a Lean proof is at [https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L33](https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L33).
+Solved: stated here; a Lean proof is at [https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L33](https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L33); a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-14-000004](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-14-000004).
 
 > Let $r\geq 2$ and let $G$ be an intersecting $r$-uniform hypergraph with chromatic number
 > $3$. Must $G$ contain $O(r^2)$ many vertices? Vertices are counted in the union of the edges,
@@ -38,11 +38,11 @@ theorem erdos_836.parts.i :
         ((H.biUnion id).card : ℝ) ≤ C * (r : ℝ) ^ 2
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/836.lean, line 47](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/836.lean#L47).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/836.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/836.lean#L49).
 
 ## `Erdos836.erdos_836.parts.ii`
 
-Solved: stated here; a Lean proof is at [https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L41](https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L41).
+Solved: stated here; a Lean proof is at [https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L41](https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L41); a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-14-000004](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-14-000004).
 
 > In an intersecting $r$-uniform hypergraph with chromatic number $3$, must there be two
 > distinct edges which meet in $\gg r$ many vertices?
@@ -55,7 +55,7 @@ theorem erdos_836.parts.ii :
         ∃ e ∈ H, ∃ f ∈ H, e ≠ f ∧ c * r ≤ ((e ∩ f).card : ℝ)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/836.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/836.lean#L61).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/836.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/836.lean#L65).
 
 ## Depends on
 
@@ -63,5 +63,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/836.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/836.lean)
+- [FormalConjectures/ErdosProblems/836.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/836.lean)
 - [erdosproblems.com/836](https://www.erdosproblems.com/836)

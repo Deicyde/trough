@@ -2,12 +2,16 @@
 navigation: transparent
 ---
 
-# Ben Green's Open Problem 74 to Ben Green's Open Problem 100
+# Ben Green's Open Problem 70 to Ben Green's Open Problem 96
 
+- [Ben Green's Open Problem 70](ben-greens-open-problem-70.md)
+- [Ben Green's Open Problem 72](ben-greens-open-problem-72.md)
+- [Ben Green's Open Problem 73](ben-greens-open-problem-73.md)
 - [Ben Green's Open Problem 74](ben-greens-open-problem-74.md)
 - [Ben Green's Open Problem 75](ben-greens-open-problem-75.md)
 - [Ben Green's Open Problem 76](ben-greens-open-problem-76.md)
 - [Ben Green's Open Problem 77](ben-greens-open-problem-77.md)
+- [Ben Green's Open Problem 78](ben-greens-open-problem-78.md)
 - [Ben Green's Open Problem 82](ben-greens-open-problem-82.md)
 - [Ben Green's Open Problem 84](ben-greens-open-problem-84.md)
 - [Green's Open Problem 85](greens-open-problem-85.md)
@@ -19,6 +23,4 @@ navigation: transparent
 - [Ben Green's Open Problem 93](ben-greens-open-problem-93.md)
 - [Ben Green's Open Problem 94](ben-greens-open-problem-94.md)
 - [Ben Green's Open Problem 95](ben-greens-open-problem-95.md)
-- [Ben Green's Open Problem 97](ben-greens-open-problem-97.md)
-- [Ben Green's Open Problem 98](ben-greens-open-problem-98.md)
-- [Ben Green's Open Problem 100](ben-greens-open-problem-100.md)
+- [Ben Green's Open Problem 96](ben-greens-open-problem-96.md)

@@ -1,6 +1,6 @@
 # FC100 subsets
 
-Formal Conjectures' 4 benchmark lists in [FormalConjectures/Subsets](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Subsets), a page each.
+Formal Conjectures' 4 benchmark lists in [FormalConjectures/Subsets](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Subsets), a page each.
 
 - [FC100OpenSet1](fc100openset1/README.md)
 - [FC100OpenSet2](fc100openset2/README.md)

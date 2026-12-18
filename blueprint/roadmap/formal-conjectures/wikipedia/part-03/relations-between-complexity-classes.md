@@ -16,7 +16,7 @@ statement: formalized
 > - [Wikipedia, co-NP](https://en.wikipedia.org/wiki/Co-NP)
 > - [Wikipedia, BPP (complexity)](https://en.wikipedia.org/wiki/BPP_(complexity))
 
-*Quoted from [FormalConjectures/Wikipedia/ComplexityClasses.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ComplexityClasses.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/ComplexityClasses.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ComplexityClasses.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 6 research or textbook statements: 2 open and 4 textbook results.
 
@@ -32,7 +32,7 @@ Open: stated without proof.
 theorem NP_ne_coNP : NP ≠ coNP
 ```
 
-Category `research open`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ComplexityClasses.lean#L43).
+Category `research open`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ComplexityClasses.lean#L43).
 
 ## `ComplexityTheory.P_eq_BPP`
 
@@ -46,7 +46,7 @@ Open: stated without proof.
 theorem P_eq_BPP : P = BPP
 ```
 
-Category `research open`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 51](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ComplexityClasses.lean#L51).
+Category `research open`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 51](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ComplexityClasses.lean#L51).
 
 ## `ComplexityTheory.coP_eq_P`
 
@@ -62,7 +62,7 @@ theorem coP_eq_P :
     { L | Lᶜ ∈ P } = P
 ```
 
-Category `textbook`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ComplexityClasses.lean#L60).
+Category `textbook`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ComplexityClasses.lean#L60).
 
 ## `ComplexityTheory.P_subset_NP`
 
@@ -79,7 +79,7 @@ theorem P_subset_NP :
     P ⊆ NP
 ```
 
-Category `textbook`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ComplexityClasses.lean#L73).
+Category `textbook`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ComplexityClasses.lean#L73).
 
 ## `ComplexityTheory.P_subset_coNP`
 
@@ -92,7 +92,7 @@ theorem P_subset_coNP :
     P ⊆ coNP
 ```
 
-Category `textbook`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ComplexityClasses.lean#L81).
+Category `textbook`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ComplexityClasses.lean#L81).
 
 ## `ComplexityTheory.P_subset_BPP`
 
@@ -109,7 +109,7 @@ theorem P_subset_BPP :
     P ⊆ BPP
 ```
 
-Category `textbook`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ComplexityClasses.lean#L96).
+Category `textbook`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/ComplexityClasses.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ComplexityClasses.lean#L96).
 
 ## Depends on
 
@@ -117,5 +117,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/ComplexityClasses.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ComplexityClasses.lean)
+- [FormalConjectures/Wikipedia/ComplexityClasses.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ComplexityClasses.lean)
 - [Wikipedia, P (complexity)](https://en.wikipedia.org/wiki/P_%28complexity%29)

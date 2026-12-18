@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Erdős Problem 67 to Erdős Problem 88
+# Erdős Problem 64 to Erdős Problem 85
 
+- [Erdős Problem 64](erdos-problem-64.md)
+- [Erdős Problem 65](erdos-problem-65.md)
+- [Erdős Problem 66](erdos-problem-66.md)
 - [Erdős Problem 67](erdos-problem-67.md)
 - [Erdős Problem 68](erdos-problem-68.md)
 - [Erdős Problem 69](erdos-problem-69.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Erdős Problem 82](erdos-problem-82.md)
 - [Erdős Problem 83](erdos-problem-83.md)
 - [Erdős Problem 85](erdos-problem-85.md)
-- [Erdős Problem 86](erdos-problem-86.md)
-- [Erdős Problem 87](erdos-problem-87.md)
-- [Erdős Problem 88](erdos-problem-88.md)

@@ -9,7 +9,7 @@ statement: formalized
 
 > *Reference:* [erdosproblems.com/1041](https://www.erdosproblems.com/1041)
 
-*Quoted from [FormalConjectures/ErdosProblems/1041.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1041.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1041.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1041.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1041](https://www.erdosproblems.com/1041).
 
@@ -17,7 +17,7 @@ The file states 2 research or textbook statements: 2 solved.
 
 ## `Erdos1041.exists_connected_component_contains_two_roots`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000001](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000001).
 
 > **Erdős–Herzog–Piranian Component Lemma** (Metric Properties of Polynomials, 1958):
 > If $f$ is a monic degree $n$ polynomial with all roots in the unit disk,
@@ -34,7 +34,7 @@ theorem exists_connected_component_contains_two_roots :
       2 ≤ (f.roots.filter (· ∈ C)).card
 ```
 
-Category `research solved`; AMS [32 Several complex variables and analytic spaces](../../../by-subject/part-01/32-several-complex-variables-and-analytic-spaces/README.md). Declared in [FormalConjectures/ErdosProblems/1041.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1041.lean#L57).
+Category `research solved`; AMS [32 Several complex variables and analytic spaces](../../../by-subject/part-01/32-several-complex-variables-and-analytic-spaces/README.md). Declared in [FormalConjectures/ErdosProblems/1041.lean, line 58](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1041.lean#L58).
 
 ## `Erdos1041.erdos_1041`
 
@@ -66,7 +66,7 @@ theorem erdos_1041 :
         Set.range γ ⊆ { z : ℂ | ‖f.eval z‖ < 1 } ∧ length (Set.range γ) < 2
 ```
 
-Category `research solved`; AMS [32 Several complex variables and analytic spaces](../../../by-subject/part-01/32-several-complex-variables-and-analytic-spaces/README.md). Declared in [FormalConjectures/ErdosProblems/1041.lean, line 82](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1041.lean#L82).
+Category `research solved`; AMS [32 Several complex variables and analytic spaces](../../../by-subject/part-01/32-several-complex-variables-and-analytic-spaces/README.md). Declared in [FormalConjectures/ErdosProblems/1041.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1041.lean#L83).
 
 ## Depends on
 
@@ -74,5 +74,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1041.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1041.lean)
+- [FormalConjectures/ErdosProblems/1041.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1041.lean)
 - [erdosproblems.com/1041](https://www.erdosproblems.com/1041)

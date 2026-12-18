@@ -21,7 +21,7 @@ statement: formalized
 >
 > The formalisations in this file are based on the ones written by Junyan Xu in Mathlib4.
 
-*Quoted from [FormalConjectures/Millennium/Poincare.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Millennium/Poincare.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 9 research or textbook statements: 1 open, 3 solved and 5 textbook results.
 
@@ -35,7 +35,7 @@ Solved: stated here without proof.
 theorem poincare_conjecture : ConjectureFor 3
 ```
 
-Category `research solved`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 58](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean#L58).
+Category `research solved`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 58](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean#L58).
 
 ## `PoincareConjecture.poincare_conjecture.variants.dimension_two`
 
@@ -47,7 +47,7 @@ Textbook result, stated without proof.
 theorem poincare_conjecture.variants.dimension_two : ConjectureFor 2
 ```
 
-Category `textbook`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean#L65).
+Category `textbook`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean#L65).
 
 ## `PoincareConjecture.poincare_conjecture.variants.dimension_ge_five`
 
@@ -59,7 +59,7 @@ Textbook result, stated without proof.
 theorem poincare_conjecture.variants.dimension_ge_five (n : ℕ) (hn : 5 ≤ n) : ConjectureFor n
 ```
 
-Category `textbook`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean#L72).
+Category `textbook`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean#L72).
 
 ## `PoincareConjecture.poincare_conjecture.variants.dimension_four`
 
@@ -71,7 +71,7 @@ Textbook result, stated without proof.
 theorem poincare_conjecture.variants.dimension_four : ConjectureFor 4
 ```
 
-Category `textbook`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean#L79).
+Category `textbook`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean#L79).
 
 ## `PoincareConjecture.poincare_conjecture.variants.smooth_for_three`
 
@@ -83,7 +83,7 @@ Textbook result, stated without proof.
 theorem poincare_conjecture.variants.smooth_for_three : SmoothConjectureFor 3
 ```
 
-Category `textbook`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean#L93).
+Category `textbook`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean#L93).
 
 ## `PoincareConjecture.poincare_conjecture.variants.smooth_implication`
 
@@ -97,7 +97,7 @@ theorem poincare_conjecture.variants.smooth_implication (H : SmoothConjectureFor
     ConjectureFor 3
 ```
 
-Category `textbook`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean#L99).
+Category `textbook`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean#L99).
 
 ## `PoincareConjecture.poincare_conjecture.variants.smooth_known_cases`
 
@@ -111,7 +111,7 @@ theorem poincare_conjecture.variants.smooth_known_cases (n : ℕ) (hn : n ∈ Sm
     SmoothConjectureFor n
 ```
 
-Category `research solved`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean#L109).
+Category `research solved`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean#L109).
 
 ## `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four`
 
@@ -127,7 +127,7 @@ Solved: stated here; a Lean proof is at [https://github.com/openai/math/blob/231
 theorem poincare_conjecture.variants.smooth_dimension_four : ¬ SmoothConjectureFor 4
 ```
 
-Category `research solved`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean#L121).
+Category `research solved`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean#L121).
 
 ## `PoincareConjecture.poincare_conjecture.variants.smooth_other_cases`
 
@@ -141,7 +141,7 @@ theorem poincare_conjecture.variants.smooth_other_cases (n : ℕ) (hn : n > 4)
     (hn' : n ∉ SmoothTrueValues) : ¬ SmoothConjectureFor n
 ```
 
-Category `research open`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean#L127).
+Category `research open`; AMS [54 General topology](../by-subject/part-02/54-general-topology/README.md), [57 Manifolds and cell complexes](../by-subject/part-02/57-manifolds-and-cell-complexes/README.md). Declared in [FormalConjectures/Millennium/Poincare.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean#L127).
 
 ## Depends on
 
@@ -149,5 +149,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Millennium/Poincare.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Millennium/Poincare.lean)
+- [FormalConjectures/Millennium/Poincare.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Millennium/Poincare.lean)
 - [Miln2022](https://www.claymath.org/wp-content/uploads/2022/06/poincare.pdf)

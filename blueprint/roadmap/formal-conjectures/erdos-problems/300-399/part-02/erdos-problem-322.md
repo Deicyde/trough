@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos322.erdos_322
+lean: Erdos322.erdos_322, Erdos322.erdos_322.variants.hypothesis_K_star
 statement: formalized
 ---
 
@@ -17,11 +17,11 @@ statement: formalized
 > - [Ma36] Mahler, Kurt, *Note on Hypothesis K of Hardy and Littlewood*. J. London Math. Soc. (1936),
 >   136-138.
 
-*Quoted from [FormalConjectures/ErdosProblems/322.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/322.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/322.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/322.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/322](https://www.erdosproblems.com/322).
 
-The file states 1 research or textbook statement: 1 open.
+The file states 2 research or textbook statements: 2 open.
 
 ## `Erdos322.erdos_322`
 
@@ -37,7 +37,25 @@ theorem erdos_322 :
       {n : ℕ | (n : ℝ) ^ c < representationCount k n}.Infinite
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/322.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/322.lean#L49).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/322.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/322.lean#L49).
+
+## `Erdos322.erdos_322.variants.hypothesis_K_star`
+
+Open: stated without proof.
+
+> **Hardy and Littlewood's Hypothesis $K^*$.** For each $k\geq 3$, let $A$ be the set of
+> positive $k$th powers. For all $\epsilon>0$ and all $N$,
+>
+> $$\sum_{n\leq N} 1_A^{(k)}(n)^2 \ll_{k,\epsilon} N^{1+\epsilon}.$$
+
+```lean
+theorem erdos_322.variants.hypothesis_K_star :
+    ∀ k : ℕ, 3 ≤ k → ∀ ε > (0 : ℝ), ∃ C > (0 : ℝ), ∀ N : ℕ,
+      (∑ n ∈ Finset.Icc 1 N, (representationCount k n : ℝ) ^ 2) ≤
+        C * (N : ℝ) ^ (1 + ε)
+```
+
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/322.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/322.lean#L60).
 
 ## Depends on
 
@@ -45,5 +63,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/322.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/322.lean)
+- [FormalConjectures/ErdosProblems/322.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/322.lean)
 - [erdosproblems.com/322](https://www.erdosproblems.com/322)

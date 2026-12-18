@@ -25,13 +25,13 @@ statement: formalized
 > - V. D. Mazurov and E. I. Khukhro (eds.), *The Kourovka Notebook: Unsolved Problems in Group
 >   Theory*, Problem 4.13 (Ya. G. Berkovich, 1973).
 
-*Quoted from [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open and 3 solved. It also has 1 test statement and 2 API statements, counted here but not shown.
 
 ## `NonInnerAutomorphism.gaschutz_non_inner_p_power_automorphism`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000028).
 
 > **Gaschütz's Theorem** (1966): Every non-abelian finite $p$-group $G$ admits a non-inner
 > automorphism whose order in $\operatorname{Aut}(G)$ is a power of $p$.
@@ -43,11 +43,11 @@ theorem gaschutz_non_inner_p_power_automorphism
     ∃ φ : MulAut G, φ ∉ (MulAut.conj (G := G)).range ∧ ∃ k : ℕ, orderOf φ = p ^ k
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L93).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L94).
 
 ## `NonInnerAutomorphism.gaschutz_hasNonInnerAut_of_card_gt_prime`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000028).
 
 > **Gaschütz's Outer Automorphism Corollary** (1966): Every finite $p$-group $G$ of cardinality
 > $|G| > p$ admits a non-inner automorphism. Stated from Gaschütz (1966), combining the non-abelian
@@ -60,11 +60,11 @@ theorem gaschutz_hasNonInnerAut_of_card_gt_prime
     HasNonInnerAut G
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L103).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L105).
 
 ## `NonInnerAutomorphism.abdollahi_class_two_non_inner_order_p`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000060](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000060).
 
 > **Abdollahi's Class-$2$ Theorem** (2007): Every non-abelian finite $p$-group $G$ of nilpotency
 > class $2$ ($[G, G] \le Z(G)$) admits a non-inner automorphism of exact order $p$.
@@ -77,7 +77,7 @@ theorem abdollahi_class_two_non_inner_order_p
     ∃ φ : MulAut G, φ ∉ (MulAut.conj (G := G)).range ∧ orderOf φ = p
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L112).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L115).
 
 ## `NonInnerAutomorphism.berkovich_non_inner_automorphism_order_p`
 
@@ -96,7 +96,7 @@ theorem berkovich_non_inner_automorphism_order_p
     ∃ φ : MulAut G, φ ∉ (MulAut.conj (G := G)).range ∧ orderOf φ = p
 ```
 
-Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L125).
+Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean, line 128](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L128).
 
 ## Depends on
 
@@ -104,5 +104,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean)
+- [FormalConjectures/Wikipedia/NonInnerAutomorphism.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean)
 - [Wikipedia: Inner automorphism](https://en.wikipedia.org/wiki/Inner_automorphism)

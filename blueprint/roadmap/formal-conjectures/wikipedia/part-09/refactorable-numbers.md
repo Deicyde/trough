@@ -27,13 +27,13 @@ statement: formalized
 >   *Elementary Proof of Colton's Conjecture 2 (Infinitely Many Consecutive Refactorable Numbers)*
 >   (2026).
 
-*Quoted from [FormalConjectures/Wikipedia/RefactorableNumber.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/RefactorableNumber.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/RefactorableNumber.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/RefactorableNumber.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 4 solved. It also has 2 test statements, counted here but not shown.
 
 ## `RefactorableNumber.refactorable_hasDensity_zero`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000022).
 
 > **Kennedy–Cooper Theorem (1990):** Refactorable integers have natural density $0$.
 
@@ -42,11 +42,11 @@ theorem refactorable_hasDensity_zero :
     {n : ℕ | n.IsRefactorable}.HasDensity 0
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/RefactorableNumber.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/RefactorableNumber.lean#L60).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/RefactorableNumber.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/RefactorableNumber.lean#L61).
 
 ## `RefactorableNumber.no_three_consecutive_refactorable`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000022).
 
 > **Zelinsky's Theorem (2002):** Three consecutive integers cannot all be refactorable.
 
@@ -55,7 +55,7 @@ theorem no_three_consecutive_refactorable (n : ℕ) :
     ¬ (n.IsRefactorable ∧ (n + 1).IsRefactorable ∧ (n + 2).IsRefactorable)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/RefactorableNumber.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/RefactorableNumber.lean#L66).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/RefactorableNumber.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/RefactorableNumber.lean#L68).
 
 ## `RefactorableNumber.infinitely_many_consecutive_refactorable_pairs`
 
@@ -69,7 +69,7 @@ theorem infinitely_many_consecutive_refactorable_pairs :
     {n : ℕ | n.IsRefactorable ∧ (n + 1).IsRefactorable}.Infinite
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/RefactorableNumber.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/RefactorableNumber.lean#L74).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/RefactorableNumber.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/RefactorableNumber.lean#L76).
 
 ## `RefactorableNumber.zelinsky_refactorable_progression_conjecture`
 
@@ -85,7 +85,7 @@ theorem zelinsky_refactorable_progression_conjecture :
       ∃ n : ℕ, n₀ < n ∧ n.IsRefactorable ∧ n ≡ n₀ [MOD m]
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/RefactorableNumber.lean, line 82](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/RefactorableNumber.lean#L82).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/RefactorableNumber.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/RefactorableNumber.lean#L84).
 
 ## Depends on
 
@@ -93,5 +93,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/RefactorableNumber.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/RefactorableNumber.lean)
+- [FormalConjectures/Wikipedia/RefactorableNumber.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/RefactorableNumber.lean)
 - [Wikipedia: Refactorable number](https://en.wikipedia.org/wiki/Refactorable_number)

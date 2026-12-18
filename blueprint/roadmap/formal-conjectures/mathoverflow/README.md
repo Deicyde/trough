@@ -1,6 +1,6 @@
 # MathOverflow
 
-The 16 problem files in [FormalConjectures/Mathoverflow](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Mathoverflow) that state a research or textbook statement, at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), one article each.
+The 17 problem files in [FormalConjectures/Mathoverflow](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow) that state a research or textbook statement, at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
@@ -11,6 +11,7 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Mathoverflow 31809](mathoverflow-31809.md)
 - [Mathoverflow 34145](mathoverflow-34145.md)
 - [Mathoverflow 75792](mathoverflow-75792.md)
+- [Superstable configurations in Conway's Game of Life](superstable-configurations-in-conways-game-of-li.md)
 - [Mathoverflow 210811](mathoverflow-210811.md)
 - [Mathoverflow 235893](mathoverflow-235893.md)
 - [Mathoverflow 339137](mathoverflow-339137.md)

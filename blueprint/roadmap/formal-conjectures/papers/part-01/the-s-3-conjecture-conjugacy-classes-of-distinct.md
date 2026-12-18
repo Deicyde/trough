@@ -23,10 +23,12 @@ statement: formalized
 > *anti-homogeneous* group (or *ah-group*). The symmetric group $S_3$ is an ah-group: its three
 > conjugacy classes have sizes $1$, $2$, and $3$. Markel's **$S_3$-conjecture** (1973) asserts that,
 > up to isomorphism, $S_3$ is the only nontrivial finite ah-group. The conjecture has been proved
-> for all solvable groups (independently by Zhang and by Knörr–Lempken–Thielcke), but the general
-> non-solvable case remains open.
+> for all solvable groups (independently by Zhang and by Knörr–Lempken–Thielcke).
+>
+> Marco Damele's preprint [A proof of Markel's S3 conjecture](https://arxiv.org/abs/2612.05453)
+> claims a proof for all finite groups (Theorem 1).
 
-*Quoted from [FormalConjectures/Paper/ConjugacyClassSizes.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/ConjugacyClassSizes.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/ConjugacyClassSizes.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/ConjugacyClassSizes.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 1 open and 1 solved. It also has 3 test statements and 1 API statement, counted here but not shown.
 
@@ -36,7 +38,7 @@ Open: stated without proof.
 
 > **Markel's $S_3$-conjecture** (1973): any nontrivial finite ah-group is isomorphic to $S_3$.
 >
-> The conjecture is open in general; it is known to be true for solvable groups.
+> The solvable case is known. Damele's preprint claims the general case.
 
 ```lean
 theorem conjClassSizes_iff_sym_three
@@ -45,7 +47,7 @@ theorem conjClassSizes_iff_sym_three
     Nonempty (G ≃* Equiv.Perm (Fin 3))
 ```
 
-Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Paper/ConjugacyClassSizes.lean, line 135](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/ConjugacyClassSizes.lean#L135).
+Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Paper/ConjugacyClassSizes.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/ConjugacyClassSizes.lean#L137).
 
 ## `ConjugacyClassSizes.conjClassSizes_iff_sym_three_solvable`
 
@@ -62,7 +64,7 @@ theorem conjClassSizes_iff_sym_three_solvable
     Nonempty (G ≃* Equiv.Perm (Fin 3))
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Paper/ConjugacyClassSizes.lean, line 147](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/ConjugacyClassSizes.lean#L147).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Paper/ConjugacyClassSizes.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/ConjugacyClassSizes.lean#L149).
 
 ## Depends on
 
@@ -70,5 +72,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/ConjugacyClassSizes.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/ConjugacyClassSizes.lean)
+- [FormalConjectures/Paper/ConjugacyClassSizes.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/ConjugacyClassSizes.lean)
 - [arXiv:2606.22244](https://arxiv.org/abs/2606.22244)

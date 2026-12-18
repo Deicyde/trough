@@ -1,10 +1,10 @@
 # Papers
 
-The 59 problem files in [FormalConjectures/Paper](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper) that state a research or textbook statement, at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), one article each.
+The 63 problem files in [FormalConjectures/Paper](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper) that state a research or textbook statement, at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
-## [Fanelli–Moscardelli conjecture… to Is a finite locally free group…](part-01/README.md)
+## [Fanelli–Moscardelli conjecture… to Euclidean Ramsey configurations…](part-01/README.md)
 
 - [Fanelli–Moscardelli conjecture on approximate roommates stability](part-01/fanelli-moscardelli-conjecture-on-approximate-ro.md)
 - [The Auslander-Reiten conjecture](part-01/the-auslander-reiten-conjecture.md)
@@ -18,6 +18,7 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Claude's Cycles](part-01/claudes-cycles.md)
 - [The $S_3$-conjecture (conjugacy classes of distinct sizes)](part-01/the-s-3-conjecture-conjugacy-classes-of-distinct.md)
 - [The Courtade–Kumar (most informative Boolean function) conjecture](part-01/the-courtade-kumar-most-informative-boolean-func.md)
+- [A limit for the number of triangle shapes in a cubical grid](part-01/a-limit-for-the-number-of-triangle-shapes-in-a-c.md)
 - [De Giorgi's conjecture](part-01/de-giorgis-conjecture.md)
 - [Degree sequences in triangle-free graphs](part-01/degree-sequences-in-triangle-free-graphs.md)
 - [Complete disjoint NP pairs](part-01/complete-disjoint-np-pairs.md)
@@ -25,16 +26,18 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [The Eisenbud-Green-Harris conjecture](part-01/the-eisenbud-green-harris-conjecture.md)
 - [Uniform energy–independence separation for imperfect graphs](part-01/uniform-energy-independence-separation-for-imper.md)
 - [Euclidean Ramsey configurations on a circle](part-01/euclidean-ramsey-configurations-on-a-circle.md)
-- [Is a finite locally free group scheme killed by its order?](part-01/is-a-finite-locally-free-group-scheme-killed-by.md)
 
-## [Main conjecture on fusible… to Parities of partition numbers](part-02/README.md)
+## [Is a finite locally free group… to Monochromatic quantum graphs…](part-02/README.md)
 
+- [Is a finite locally free group scheme killed by its order?](part-02/is-a-finite-locally-free-group-scheme-killed-by.md)
 - [Main conjecture on fusible numbers](part-02/main-conjecture-on-fusible-numbers.md)
+- [Gaifman's Conjecture](part-02/gaifmans-conjecture.md)
 - [Open problems on Giuga sequences](part-02/open-problems-on-giuga-sequences.md)
 - [Gourevitch's series identity](part-02/gourevitchs-series-identity.md)
 - [The Hall ratio conjecture (Harris 2019) — disproved](part-02/the-hall-ratio-conjecture-harris-2019-disproved.md)
 - [Hartshorne's conjecture on Vector Bundles](part-02/hartshornes-conjecture-on-vector-bundles.md)
 - [Conjectures around homogeneous topological spaces](part-02/conjectures-around-homogeneous-topological-space.md)
+- [The hot spots conjecture](part-02/the-hot-spots-conjecture.md)
 - [The Irving–Leather conjecture on stable matchings](part-02/the-irving-leather-conjecture-on-stable-matching.md)
 - [Kaplansky's problem on the values of the $u$-invariant](part-02/kaplanskys-problem-on-the-values-of-the-u-invari.md)
 - [Knuth's extremal conjectures for stable marriage](part-02/knuths-extremal-conjectures-for-stable-marriage.md)
@@ -46,12 +49,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Lennon–Pittel conjecture on random stable matchings](part-02/lennon-pittel-conjecture-on-random-stable-matchi.md)
 - [The Manickam–Miklós–Singhi conjecture (1988)](part-02/the-manickam-miklos-singhi-conjecture-1988.md)
 - [Monochromatic quantum graphs (inherited vertex colorings)](part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
-- [Energy-critical NLS in three dimensions.](part-02/energy-critical-nls-in-three-dimensions.md)
-- [The 1-2-3 conjecture (Karoński–Łuczak–Thomason 2004; proved by Keusch 2024)](part-02/the-1-2-3-conjecture-karonski-uczak-thomason-200.md)
-- [Parities of partition numbers](part-02/parities-of-partition-numbers.md)
 
-## [Pfister's problem on the… to Zagier's Conjecture on Multiple…](part-03/README.md)
+## [Energy-critical NLS in three… to Voronovskaja-type Formula for…](part-03/README.md)
 
+- [Energy-critical NLS in three dimensions.](part-03/energy-critical-nls-in-three-dimensions.md)
+- [The 1-2-3 conjecture (Karoński–Łuczak–Thomason 2004; proved by Keusch 2024)](part-03/the-1-2-3-conjecture-karonski-uczak-thomason-200.md)
+- [Parities of partition numbers](part-03/parities-of-partition-numbers.md)
 - [Pfister's problem on the Pythagoras number of $\mathbb{R}(X_1, \dots, X_n)$](part-03/pfisters-problem-on-the-pythagoras-number-of-r-x.md)
 - [Prime Tuples Conjecture](part-03/prime-tuples-conjecture.md)
 - [Pudlák's conjectures on incompleteness in the finite domain](part-03/pudlaks-conjectures-on-incompleteness-in-the-fin.md)
@@ -64,10 +67,14 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Serre's uniformity conjecture over the rationals](part-03/serres-uniformity-conjecture-over-the-rationals.md)
 - [Shelah-Spencer's Zero-One Law for Sparse Random Graphs](part-03/shelah-spencers-zero-one-law-for-sparse-random-g.md)
 - [Size, Order, and Connected Domination](part-03/size-order-and-connected-domination.md)
+- [Smale's sixth problem: finiteness of planar relative equilibria](part-03/smales-sixth-problem-finiteness-of-planar-relati.md)
 - [Strong Sensitivity Conjecture (\`bs(f) ≤ s(f)^2\`)](part-03/strong-sensitivity-conjecture-bs-f-s-f-2.md)
 - [Tu-Deng Conjecture](part-03/tu-deng-conjecture.md)
 - [Unitary-orbit distance under finite matrix amplification](part-03/unitary-orbit-distance-under-finite-matrix-ampli.md)
 - [Voronovskaja-type Formula for the Bezier Variant of the Bernstein Operators](part-03/voronovskaja-type-formula-for-the-bezier-variant.md)
-- [Conjectures about Weakly First Countable spaces](part-03/conjectures-about-weakly-first-countable-spaces.md)
-- [Weak tiling problems](part-03/weak-tiling-problems.md)
-- [Zagier's Conjecture on Multiple Zeta Values](part-03/zagiers-conjecture-on-multiple-zeta-values.md)
+
+## [Conjectures about Weakly First… to Zagier's Conjecture on Multiple…](part-04/README.md)
+
+- [Conjectures about Weakly First Countable spaces](part-04/conjectures-about-weakly-first-countable-spaces.md)
+- [Weak tiling problems](part-04/weak-tiling-problems.md)
+- [Zagier's Conjecture on Multiple Zeta Values](part-04/zagiers-conjecture-on-multiple-zeta-values.md)

@@ -12,7 +12,7 @@ statement: formalized
 > with some large Fourier coefficients**
 > by *Catalin Badea, Sophie Grivaux*
 
-*Quoted from [FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 1 open and 1 solved. It also has 1 API statement, counted here but not shown.
 
@@ -31,7 +31,7 @@ theorem conjecture_1_3 {p q : ℕ} (hp : 2 <= p) (hq : 2 <= q) (hpq : Multiplica
     μ = volume
 ```
 
-Category `research open`; AMS [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean#L75).
+Category `research open`; AMS [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean#L75).
 
 ## `Arxiv.id2303_01089.conjecture_1_4`
 
@@ -46,11 +46,11 @@ theorem conjecture_1_4 :
     ¬ ∀ p q : ℕ, 2 <= p → 2 <= q → MultiplicativelyIndependent p q →
       ∀ μ : ProbabilityMeasure 𝕋,
         MeasureTheory.IsAtomLess μ.1 → MeasurePreserving (Tn p) μ μ →
-        Tendsto (fun n : ℕ => μ.map (Tn_continuous (q ^ n)).aemeasurable) atTop
+        Tendsto (fun n : ℕ => μ.map (Tn (q ^ n))) atTop
           (𝓝 UnitAddCircle.ProbabilityMeasure)
 ```
 
-Category `research solved`; AMS [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean#L88).
+Category `research solved`; AMS [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean#L88).
 
 ## Depends on
 
@@ -58,5 +58,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean)
+- [FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean)
 - [arxiv/2303.01089](https://arxiv.org/abs/2303.01089)

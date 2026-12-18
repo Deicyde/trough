@@ -5,7 +5,7 @@ navigation: transparent
 # Entries 61 to 80
 
 - [61. `Erdos1002.erdos_1002` (research open), in Erdős Problem 1002](../../../erdos-problems/1000-1099/part-01/erdos-problem-1002.md)
-- [62. `Erdos188.erdos_188` (research open), in Erdős Problem 188](../../../erdos-problems/100-199/part-04/erdos-problem-188.md)
+- [62. `Erdos188.erdos_188` (research open), in Erdős Problem 188](../../../erdos-problems/100-199/part-05/erdos-problem-188.md)
 - [63. `BabaiSeressConjectures.babai_seress_conjecture_alternating` (research open), in Babai–Seress Conjectures on the Diameter of Finite Groups](../../../wikipedia/part-03/babai-seress-conjectures-on-the-diameter-of-fini.md)
 - [64. `OpenQuantumProblem23.hasSICPOVM_60` (research open), in Open Quantum Problem 23: SIC-POVMs](../../../open-quantum-problems/open-quantum-problem-23-sic-povms.md)
 - [65. `Erdos23.erdos_23` (research open), in Erdős Problem 23](../../../erdos-problems/1-99/part-02/erdos-problem-23.md)
@@ -21,6 +21,6 @@ navigation: transparent
 - [75. `Erdos92.erdos_92.variants.weak` (research solved), in Erdős Problem 92](../../../erdos-problems/1-99/part-05/erdos-problem-92.md)
 - [76. `RamseyNumbers.ramsey_number_five_five` (research open), in Ramsey numbers](../../../wikipedia/part-09/ramsey-numbers.md)
 - [77. `Erdos385.erdos_385.parts.ii` (research open), in Erdős Problem 385](../../../erdos-problems/300-399/part-04/erdos-problem-385.md)
-- [78. `LittlewoodConjecture.padic_littlewood_conjecture` (research open), in Littlewood conjectures](../../../wikipedia/part-06/littlewood-conjectures.md)
+- [78. `LittlewoodConjecture.padic_littlewood_conjecture` (research open), in Littlewood conjectures](../../../wikipedia/part-07/littlewood-conjectures.md)
 - [79. `Mandelbrot.volume_frontier_mandelbrotSet_eq_zero` (research open), in Conjectures about the Mandelbrot and Multibrot sets](../../../wikipedia/part-07/conjectures-about-the-mandelbrot-and-multibrot-s.md)
 - [80. `Erdos358.erdos_358.variants.prime_set` (research open), in Erdős Problem 358](../../../erdos-problems/300-399/part-03/erdos-problem-358.md)

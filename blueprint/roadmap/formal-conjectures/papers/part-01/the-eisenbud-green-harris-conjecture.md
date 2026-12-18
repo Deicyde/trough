@@ -46,9 +46,10 @@ statement: formalized
 >   Amer. Math. Soc. 33 (1996), 295-324.
 >   [PDF](https://www.ams.org/journals/bull/1996-33-03/S0273-0979-96-00666-0/S0273-0979-96-00666-0.pdf)
 > - [CS18] G. Caviglia, A. Sammartano, *On the Lex-plus-powers conjecture*, Adv. Math. 340 (2018),
->   1148-1163. [arXiv:1802.03035](https://arxiv.org/abs/1802.03035), Conjecture 1.1.
+>   284-299. [arXiv:1802.03035](https://arxiv.org/abs/1802.03035), Conjecture 1.1.
 > - [CDS20] G. Caviglia, A. De Stefani, *The Eisenbud-Green-Harris conjecture for fast-growing
->   degree sequences*, Trans. Amer. Math. Soc. 375 (2022), 2777-2792.
+>   degree sequences*, Ann. Sc. Norm. Super. Pisa Cl. Sci., 1753-1762 (published online 2024),
+>   [doi:10.2422/2036-2145.202203_025](https://doi.org/10.2422/2036-2145.202203_025).
 >   [arXiv:2007.15467](https://arxiv.org/abs/2007.15467), Definition 2.1, Conjecture 2.3 and
 >   Theorem A. The statement formalised below is Conjecture 2.3.
 > - [CM08] G. Caviglia, D. Maclagan, *Some cases of the Eisenbud-Green-Harris conjecture*, Math.
@@ -59,7 +60,7 @@ statement: formalized
 >   functions, Lect. Notes Pure Appl. Math. 254, 113-144.
 >   [PDF](https://math.okstate.edu/people/chris/lpp-updated-final.pdf)
 
-*Quoted from [FormalConjectures/Paper/EisenbudGreenHarris.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/EisenbudGreenHarris.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/EisenbudGreenHarris.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/EisenbudGreenHarris.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open and 3 solved.
 
@@ -82,7 +83,7 @@ theorem eisenbud_green_harris {c : ℕ} (hc : c ≤ n) (d : Fin c → ℕ) (hd :
       ∀ e, hilbertFunction I e = hilbertFunction (L + purePowersIdeal hc d) e
 ```
 
-Category `research open`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Paper/EisenbudGreenHarris.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/EisenbudGreenHarris.lean#L92).
+Category `research open`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Paper/EisenbudGreenHarris.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/EisenbudGreenHarris.lean#L93).
 
 ## `EisenbudGreenHarris.eisenbud_green_harris.variants.macaulay`
 
@@ -99,7 +100,7 @@ theorem eisenbud_green_harris.variants.macaulay (I : Ideal (MvPolynomial (Fin n)
       ∀ e, hilbertFunction I e = hilbertFunction L e
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Paper/EisenbudGreenHarris.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/EisenbudGreenHarris.lean#L108).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Paper/EisenbudGreenHarris.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/EisenbudGreenHarris.lean#L109).
 
 ## `EisenbudGreenHarris.eisenbud_green_harris.variants.clements_lindstrom`
 
@@ -116,7 +117,7 @@ theorem eisenbud_green_harris.variants.clements_lindstrom {c : ℕ} (hc : c ≤ 
       ∀ e, hilbertFunction I e = hilbertFunction (L + purePowersIdeal hc d) e
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Paper/EisenbudGreenHarris.lean, line 119](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/EisenbudGreenHarris.lean#L119).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Paper/EisenbudGreenHarris.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/EisenbudGreenHarris.lean#L120).
 
 ## `EisenbudGreenHarris.eisenbud_green_harris.variants.caviglia_deStefani`
 
@@ -140,7 +141,7 @@ theorem eisenbud_green_harris.variants.caviglia_deStefani {c : ℕ} (hc : c ≤ 
       ∀ e, hilbertFunction I e = hilbertFunction (L + purePowersIdeal hc d) e
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Paper/EisenbudGreenHarris.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/EisenbudGreenHarris.lean#L134).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Paper/EisenbudGreenHarris.lean, line 135](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/EisenbudGreenHarris.lean#L135).
 
 ## Depends on
 
@@ -148,5 +149,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/EisenbudGreenHarris.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/EisenbudGreenHarris.lean)
+- [FormalConjectures/Paper/EisenbudGreenHarris.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/EisenbudGreenHarris.lean)
 - [PDF](https://www.ams.org/journals/bull/1996-33-03/S0273-0979-96-00666-0/S0273-0979-96-00666-0.pdf)

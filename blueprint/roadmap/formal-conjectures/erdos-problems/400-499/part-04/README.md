@@ -2,9 +2,17 @@
 navigation: transparent
 ---
 
-# Erdős Problem 470 to Erdős Problem 491
+# Erdős Problem 462 to Erdős Problem 483
 
+- [Erdős Problem 462](erdos-problem-462.md)
+- [Erdős Problem 463](erdos-problem-463.md)
+- [Erdős Problem 464](erdos-problem-464.md)
+- [Erdős Problem 466](erdos-problem-466.md)
+- [Erdős Problem 467](erdos-problem-467.md)
+- [Erdős Problem 468](erdos-problem-468.md)
+- [Erdős Problem 469](erdos-problem-469.md)
 - [Erdős Problem 470](erdos-problem-470.md)
+- [Erdős Problem 471](erdos-problem-471.md)
 - [Erdős Problem 472](erdos-problem-472.md)
 - [Erdős Problem 473](erdos-problem-473.md)
 - [Erdős Problem 475](erdos-problem-475.md)
@@ -16,11 +24,3 @@ navigation: transparent
 - [Erdős Problem 481](erdos-problem-481.md)
 - [Erdős Problem 482](erdos-problem-482.md)
 - [Erdős Problem 483](erdos-problem-483.md)
-- [Erdős Problem 484](erdos-problem-484.md)
-- [Erdős Problem 485](erdos-problem-485.md)
-- [Erdős Problem 486: Logarithmic density for sets avoiding modular subsets](erdos-problem-486-logarithmic-density-for-sets-a.md)
-- [Erdős Problem 487](erdos-problem-487.md)
-- [Erdős Problem 488](erdos-problem-488.md)
-- [Erdős Problem 489](erdos-problem-489.md)
-- [Erdős Problem 490](erdos-problem-490.md)
-- [Erdős Problem 491](erdos-problem-491.md)

@@ -2,9 +2,25 @@
 navigation: transparent
 ---
 
-# Tao's Optimization constant 1a… to Open Quantum Problem 35…
+# Written on the Wall II -… to Written on the Wall II -…
 
-- [Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets](../../../../../optimization-constants/taos-optimization-constant-1a-an-autocorrelation.md)
-- [Tao's Optimization Constant 6a / The Union-Closed Sets Conjecture](../../../../../optimization-constants/taos-optimization-constant-6a-the-union-closed-s.md)
-- [Open Quantum Problem 13: Mutually unbiased bases](../../../../../open-quantum-problems/open-quantum-problem-13-mutually-unbiased-bases.md)
-- [Open Quantum Problem 35: existence of absolutely maximally entangled pure states](../../../../../open-quantum-problems/open-quantum-problem-35-existence-of-absolutely.md)
+- [Written on the Wall II - Conjecture 372](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-372.md)
+- [Written on the Wall II - Conjecture 377](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-377.md)
+- [Written on the Wall II - Conjecture 380](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-380.md)
+- [Written on the Wall II - Conjecture 384b](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-384b.md)
+- [Written on the Wall II - Conjecture 389a](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-389a.md)
+- [Written on the Wall II - Conjecture 392b](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-392b.md)
+- [Written on the Wall II - Conjecture 392e](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-392e.md)
+- [Written on the Wall II - Conjecture 392f](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-392f.md)
+- [Written on the Wall II - Conjecture 394](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-394.md)
+- [Written on the Wall II - Conjecture 395a](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-395a.md)
+- [Written on the Wall II - Conjecture 399b](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-399b.md)
+- [Written on the Wall II - Conjecture 399c](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-399c.md)
+- [Written on the Wall II - Conjecture 401a](../../../../../written-on-the-wall-ii/part-06/written-on-the-wall-ii-conjecture-401a.md)
+- [Written on the Wall II - Conjecture 402](../../../../../written-on-the-wall-ii/part-07/written-on-the-wall-ii-conjecture-402.md)
+- [Written on the Wall II - Conjecture 418b](../../../../../written-on-the-wall-ii/part-07/written-on-the-wall-ii-conjecture-418b.md)
+- [Written on the Wall II - Conjecture 422a](../../../../../written-on-the-wall-ii/part-07/written-on-the-wall-ii-conjecture-422a.md)
+- [Written on the Wall II - Conjecture 422c](../../../../../written-on-the-wall-ii/part-07/written-on-the-wall-ii-conjecture-422c.md)
+- [Written on the Wall II - Conjecture 422d](../../../../../written-on-the-wall-ii/part-07/written-on-the-wall-ii-conjecture-422d.md)
+- [Written on the Wall II - Conjecture 426](../../../../../written-on-the-wall-ii/part-07/written-on-the-wall-ii-conjecture-426.md)
+- [Written on the Wall II - Conjecture 427](../../../../../written-on-the-wall-ii/part-07/written-on-the-wall-ii-conjecture-427.md)

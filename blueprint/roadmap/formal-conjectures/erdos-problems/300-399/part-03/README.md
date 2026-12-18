@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Erdős Problem 348 to Erdős Problem 368
+# Erdős Problem 343 to Erdős Problem 363
 
+- [Erdős Problem 343](erdos-problem-343.md)
+- [Erdős Problem 344](erdos-problem-344.md)
+- [Erdős Problem 345](erdos-problem-345.md)
+- [Erdős Problem 346](erdos-problem-346.md)
+- [Erdős Problem 347](erdos-problem-347.md)
 - [Erdős Problem 348](erdos-problem-348.md)
 - [Erdős Problem 349](erdos-problem-349.md)
 - [Erdős Problem 350](erdos-problem-350.md)
@@ -19,8 +24,3 @@ navigation: transparent
 - [Erdős Problem 361](erdos-problem-361.md)
 - [Erdős Problem 362](erdos-problem-362.md)
 - [Erdős Problem 363](erdos-problem-363.md)
-- [Erdős Problem 364](erdos-problem-364.md)
-- [Erdős Problem 365](erdos-problem-365.md)
-- [Erdős Problem 366](erdos-problem-366.md)
-- [Erdős Problem 367](erdos-problem-367.md)
-- [Erdős Problem 368](erdos-problem-368.md)

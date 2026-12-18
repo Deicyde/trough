@@ -20,7 +20,7 @@ statement: formalized
 > * [CSY03] Chen, G., Shen, J. and Yuster, R. (2003). "Second neighborhood via first neighborhood
 >   in digraphs." *Ann. Comb.* 7, pp. 15--20.
 
-*Quoted from [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open and 3 solved. It also has 1 test statement, counted here but not shown.
 
@@ -39,7 +39,7 @@ theorem seymour_second_neighborhood_conjecture :
       IsOriented D → ∃ v, (outNeighbors D v).card ≤ (secondOutNeighbors D v).card
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L66).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L66).
 
 ## `SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament`
 
@@ -58,7 +58,7 @@ theorem seymour_second_neighborhood_conjecture.variants.tournament
     ∃ v, (outNeighbors D v).card ≤ (secondOutNeighbors D v).card
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L79).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L79).
 
 ## `SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.min_outdegree_le_six`
 
@@ -77,7 +77,7 @@ theorem seymour_second_neighborhood_conjecture.variants.min_outdegree_le_six
     ∃ v, (outNeighbors D v).card ≤ (secondOutNeighbors D v).card
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L93).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L93).
 
 ## `SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.chen_shen_yuster`
 
@@ -97,7 +97,7 @@ theorem seymour_second_neighborhood_conjecture.variants.chen_shen_yuster
     ∃ v, γ * (outNeighbors D v).card ≤ (secondOutNeighbors D v).card
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L108).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L108).
 
 ## Depends on
 
@@ -105,5 +105,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean)
+- [FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Second_neighborhood_problem)

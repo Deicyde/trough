@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Erdős Problem 1 to Erdős Problem 28
+# Erdős Problem 1 to Erdős Problem 26
 
 - [Erdős Problem 1](../../../../../erdos-problems/1-99/part-01/erdos-problem-1.md)
 - [Erdős Problem 2](../../../../../erdos-problems/1-99/part-01/erdos-problem-2.md)
@@ -11,6 +11,7 @@ navigation: transparent
 - [Erdős Problem 5](../../../../../erdos-problems/1-99/part-01/erdos-problem-5.md)
 - [Erdős Problem 6](../../../../../erdos-problems/1-99/part-01/erdos-problem-6.md)
 - [Erdős Problem 7](../../../../../erdos-problems/1-99/part-01/erdos-problem-7.md)
+- [Erdős Problem 8](../../../../../erdos-problems/1-99/part-01/erdos-problem-8.md)
 - [Erdős Problem 9](../../../../../erdos-problems/1-99/part-01/erdos-problem-9.md)
 - [Erdős Problem 10](../../../../../erdos-problems/1-99/part-01/erdos-problem-10.md)
 - [Erdős Problem 11](../../../../../erdos-problems/1-99/part-01/erdos-problem-11.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 18](../../../../../erdos-problems/1-99/part-01/erdos-problem-18.md)
 - [Erdős Problem 25: Logarithmic density of size-dependent congruences](../../../../../erdos-problems/1-99/part-02/erdos-problem-25-logarithmic-density-of-size-dep.md)
 - [Erdős Problem 26](../../../../../erdos-problems/1-99/part-02/erdos-problem-26.md)
-- [Erdős Problem 28](../../../../../erdos-problems/1-99/part-02/erdos-problem-28.md)

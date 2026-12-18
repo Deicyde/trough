@@ -25,7 +25,7 @@ The problems by subject: a page per top-level class of the Mathematics Subject C
 - [Potential theory](part-01/31-potential-theory/README.md)
 - [Several complex variables and analytic spaces](part-01/32-several-complex-variables-and-analytic-spaces/README.md)
 
-## [Special functions to Optics, electromagnetic theory](part-02/README.md)
+## [Special functions to Mechanics of particles and…](part-02/README.md)
 
 - [Special functions](part-02/33-special-functions/README.md)
 - [Partial differential equations](part-02/35-partial-differential-equations/README.md)
@@ -34,6 +34,7 @@ The problems by subject: a page per top-level class of the Mathematics Subject C
 - [Sequences, series, summability](part-02/40-sequences-series-summability/README.md)
 - [Approximations and expansions](part-02/41-approximations-and-expansions/README.md)
 - [Harmonic analysis on Euclidean spaces](part-02/42-harmonic-analysis-on-euclidean-spaces/README.md)
+- [Abstract harmonic analysis](part-02/43-abstract-harmonic-analysis/README.md)
 - [Functional analysis](part-02/46-functional-analysis/README.md)
 - [Operator theory](part-02/47-operator-theory/README.md)
 - [Calculus of variations and optimal control; optimization](part-02/49-calculus-of-variations-and-optimal-control-optim/README.md)
@@ -46,11 +47,12 @@ The problems by subject: a page per top-level class of the Mathematics Subject C
 - [Probability theory and stochastic processes](part-02/60-probability-theory-and-stochastic-processes/README.md)
 - [Computer science](part-02/68-computer-science/README.md)
 - [Mechanics of particles and systems](part-02/70-mechanics-of-particles-and-systems/README.md)
-- [Optics, electromagnetic theory](part-02/78-optics-electromagnetic-theory/README.md)
 
-## [Quantum theory to Information and communication…](part-03/README.md)
+## [Optics, electromagnetic theory to Information and communication…](part-03/README.md)
 
+- [Optics, electromagnetic theory](part-03/78-optics-electromagnetic-theory/README.md)
 - [Quantum theory](part-03/81-quantum-theory/README.md)
+- [Statistical mechanics, structure of matter](part-03/82-statistical-mechanics-structure-of-matter/README.md)
 - [Operations research, mathematical programming](part-03/90-operations-research-mathematical-programming/README.md)
 - [Game theory, economics, social and behavioral sciences](part-03/91-game-theory-economics-social-and-behavioral-scie/README.md)
 - [Information and communication, circuits](part-03/94-information-and-communication-circuits/README.md)

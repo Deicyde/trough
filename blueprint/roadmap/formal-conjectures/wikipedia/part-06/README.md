@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Inverse Galois problem to Local uniformization
+# Idoneal numbers completeness… to Leinster Groups
 
+- [Idoneal numbers completeness conjecture](idoneal-numbers-completeness-conjecture.md)
+- [Inscribed square problem](inscribed-square-problem.md)
+- [Polynomial-time computability of factoring](polynomial-time-computability-of-factoring.md)
+- [Invariant Subspace Problem](invariant-subspace-problem.md)
 - [Inverse Galois problem](inverse-galois-problem.md)
 - [Open questions on irrationality of numbers](open-questions-on-irrationality-of-numbers.md)
 - [Jacobian conjecture](jacobian-conjecture.md)
@@ -20,7 +24,3 @@ navigation: transparent
 - [Lehmer's Mahler measure problem](lehmers-mahler-measure-problem.md)
 - [Lehmer's totient problem](lehmers-totient-problem.md)
 - [Leinster Groups](leinster-groups.md)
-- [Lemoine's conjectures](lemoines-conjectures.md)
-- [The linear arboricity conjecture](the-linear-arboricity-conjecture.md)
-- [Littlewood conjectures](littlewood-conjectures.md)
-- [Local uniformization](local-uniformization.md)

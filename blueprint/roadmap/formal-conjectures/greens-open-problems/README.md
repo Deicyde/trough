@@ -1,10 +1,10 @@
 # Green's open problems
 
-The 78 problem files in [FormalConjectures/GreensOpenProblems](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems) that state a research or textbook statement, at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), one article each.
+The 83 problem files in [FormalConjectures/GreensOpenProblems](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems) that state a research or textbook statement, at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
-## [Ben Green's Open Problem 1 to Green's Open Problem 26](part-01/README.md)
+## [Ben Green's Open Problem 1 to Green's Open Problem 25](part-01/README.md)
 
 - [Ben Green's Open Problem 1](part-01/ben-greens-open-problem-1.md)
 - [Ben Green's Open Problem 2](part-01/ben-greens-open-problem-2.md)
@@ -14,6 +14,7 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Ben Green's Open Problem 7](part-01/ben-greens-open-problem-7.md)
 - [Green's Open Problem 9](part-01/greens-open-problem-9.md)
 - [Green's Open Problem 12](part-01/greens-open-problem-12.md)
+- [Green's Open Problem 13](part-01/greens-open-problem-13.md)
 - [Ben Green's Open Problem 14](part-01/ben-greens-open-problem-14.md)
 - [Green's Open Problem 15](part-01/greens-open-problem-15.md)
 - [Ben Green's Open Problem 16](part-01/ben-greens-open-problem-16.md)
@@ -25,10 +26,10 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Green's Open Problem 23](part-01/greens-open-problem-23.md)
 - [Green's Open Problem 24](part-01/greens-open-problem-24.md)
 - [Green's Open Problem 25](part-01/greens-open-problem-25.md)
-- [Green's Open Problem 26](part-01/greens-open-problem-26.md)
 
-## [Green's Open Problem 27 to Green's Open Problem 49](part-02/README.md)
+## [Green's Open Problem 26 to Green's Open Problem 47](part-02/README.md)
 
+- [Green's Open Problem 26](part-02/greens-open-problem-26.md)
 - [Green's Open Problem 27](part-02/greens-open-problem-27.md)
 - [Green's Open Problem 28](part-02/greens-open-problem-28.md)
 - [Ben Green's Open Problem 29](part-02/ben-greens-open-problem-29.md)
@@ -48,16 +49,17 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Ben Green's Open Problem 45](part-02/ben-greens-open-problem-45.md)
 - [Ben Green's Open Problem 46](part-02/ben-greens-open-problem-46.md)
 - [Green's Open Problem 47](part-02/greens-open-problem-47.md)
-- [Green's Open Problem 49](part-02/greens-open-problem-49.md)
 
-## [Ben Green's Open Problem 50 to Ben Green's Open Problem 73](part-03/README.md)
+## [Green's Open Problem 49 to Ben Green's Open Problem 69](part-03/README.md)
 
+- [Green's Open Problem 49](part-03/greens-open-problem-49.md)
 - [Ben Green's Open Problem 50](part-03/ben-greens-open-problem-50.md)
 - [Green's Open Problem 51](part-03/greens-open-problem-51.md)
 - [Green's Open Problem 52](part-03/greens-open-problem-52.md)
 - [Green's Open Problem 53](part-03/greens-open-problem-53.md)
 - [Ben Green's Open Problem 54](part-03/ben-greens-open-problem-54.md)
 - [Ben Green's Open Problem 55](part-03/ben-greens-open-problem-55.md)
+- [Ben Green's Open Problem 56](part-03/ben-greens-open-problem-56.md)
 - [Ben Green's Open Problem 57](part-03/ben-greens-open-problem-57.md)
 - [Ben Green's Open Problem 58](part-03/ben-greens-open-problem-58.md)
 - [Ben Green's Open Problem 59](part-03/ben-greens-open-problem-59.md)
@@ -67,18 +69,20 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Green's Open Problem 64](part-03/greens-open-problem-64.md)
 - [Ben Green's Open Problem 65](part-03/ben-greens-open-problem-65.md)
 - [Ben Green's Open Problem 66](part-03/ben-greens-open-problem-66.md)
+- [Ben Green's Open Problem 67](part-03/ben-greens-open-problem-67.md)
 - [Ben Green's Open Problem 68](part-03/ben-greens-open-problem-68.md)
 - [Ben Green's Open Problem 69](part-03/ben-greens-open-problem-69.md)
-- [Ben Green's Open Problem 70](part-03/ben-greens-open-problem-70.md)
-- [Ben Green's Open Problem 72](part-03/ben-greens-open-problem-72.md)
-- [Ben Green's Open Problem 73](part-03/ben-greens-open-problem-73.md)
 
-## [Ben Green's Open Problem 74 to Ben Green's Open Problem 100](part-04/README.md)
+## [Ben Green's Open Problem 70 to Ben Green's Open Problem 96](part-04/README.md)
 
+- [Ben Green's Open Problem 70](part-04/ben-greens-open-problem-70.md)
+- [Ben Green's Open Problem 72](part-04/ben-greens-open-problem-72.md)
+- [Ben Green's Open Problem 73](part-04/ben-greens-open-problem-73.md)
 - [Ben Green's Open Problem 74](part-04/ben-greens-open-problem-74.md)
 - [Ben Green's Open Problem 75](part-04/ben-greens-open-problem-75.md)
 - [Ben Green's Open Problem 76](part-04/ben-greens-open-problem-76.md)
 - [Ben Green's Open Problem 77](part-04/ben-greens-open-problem-77.md)
+- [Ben Green's Open Problem 78](part-04/ben-greens-open-problem-78.md)
 - [Ben Green's Open Problem 82](part-04/ben-greens-open-problem-82.md)
 - [Ben Green's Open Problem 84](part-04/ben-greens-open-problem-84.md)
 - [Green's Open Problem 85](part-04/greens-open-problem-85.md)
@@ -90,8 +94,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Ben Green's Open Problem 93](part-04/ben-greens-open-problem-93.md)
 - [Ben Green's Open Problem 94](part-04/ben-greens-open-problem-94.md)
 - [Ben Green's Open Problem 95](part-04/ben-greens-open-problem-95.md)
-- [Ben Green's Open Problem 97](part-04/ben-greens-open-problem-97.md)
-- [Ben Green's Open Problem 98](part-04/ben-greens-open-problem-98.md)
-- [Ben Green's Open Problem 100](part-04/ben-greens-open-problem-100.md)
+- [Ben Green's Open Problem 96](part-04/ben-greens-open-problem-96.md)
 
-No article: 2 files here state no research or textbook statement: [Ben Green's Open Problem 63](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/63.lean), [Ben Green's Open Problem 81](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/81.lean).
+## [Ben Green's Open Problem 97 to Ben Green's Open Problem 100](part-05/README.md)
+
+- [Ben Green's Open Problem 97](part-05/ben-greens-open-problem-97.md)
+- [Ben Green's Open Problem 98](part-05/ben-greens-open-problem-98.md)
+- [Ben Green's Open Problem 100](part-05/ben-greens-open-problem-100.md)
+
+No article: 2 files here state no research or textbook statement: [Ben Green's Open Problem 63](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/63.lean), [Ben Green's Open Problem 81](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/81.lean).

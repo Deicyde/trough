@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 844 to Erdős Problem 865
+# Erdős Problem 842 to Erdős Problem 864
 
+- [Erdős Problem 842](erdos-problem-842.md)
 - [Erdős Problem 844](erdos-problem-844.md)
 - [Erdős Problem 845](erdos-problem-845.md)
 - [Erdős Problem 846](erdos-problem-846.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 860](erdos-problem-860.md)
 - [Erdős Problem 862](erdos-problem-862.md)
 - [Erdős Problem 864](erdos-problem-864.md)
-- [Erdős Problem 865](erdos-problem-865.md)

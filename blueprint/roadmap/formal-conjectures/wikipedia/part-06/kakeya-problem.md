@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Kakeya.kakeya_set_conjecture, Kakeya.kakeya_2d, Kakeya.kakeya_3d, Kakeya.kakeya_finite
+lean: Kakeya.kakeya_set_conjecture, Kakeya.kakeya_1d, Kakeya.kakeya_2d, Kakeya.kakeya_3d, Kakeya.kakeya_finite
 statement: formalized
 ---
 
@@ -9,9 +9,9 @@ statement: formalized
 
 > *Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Kakeya_set)
 
-*Quoted from [FormalConjectures/Wikipedia/Kakeya.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Kakeya.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/Kakeya.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Kakeya.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 4 research or textbook statements: 1 open and 3 solved. It also has 1 test statement, counted here but not shown.
+The file states 5 research or textbook statements: 1 open, 3 solved and 1 textbook result. It also has 1 test statement, counted here but not shown.
 
 ## `Kakeya.kakeya_set_conjecture`
 
@@ -24,7 +24,20 @@ theorem kakeya_set_conjecture (n : ℕ) (hn : n > 0) :
     KakeyaSetConjectureDim n
 ```
 
-Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Wikipedia/Kakeya.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Kakeya.lean#L62).
+Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Wikipedia/Kakeya.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Kakeya.lean#L62).
+
+## `Kakeya.kakeya_1d`
+
+Textbook result, proved here.
+
+> In dimension one a Kakeya set has full Hausdorff dimension because it contains a
+> nondegenerate segment.
+
+```lean
+theorem kakeya_1d : KakeyaSetConjectureDim 1
+```
+
+Category `textbook`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Wikipedia/Kakeya.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Kakeya.lean#L70).
 
 ## `Kakeya.kakeya_2d`
 
@@ -38,7 +51,7 @@ Solved: stated here without proof.
 theorem kakeya_2d : KakeyaSetConjectureDim 2
 ```
 
-Category `research solved`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Wikipedia/Kakeya.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Kakeya.lean#L73).
+Category `research solved`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Wikipedia/Kakeya.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Kakeya.lean#L96).
 
 ## `Kakeya.kakeya_3d`
 
@@ -52,7 +65,7 @@ Solved: stated here without proof.
 theorem kakeya_3d : KakeyaSetConjectureDim 3
 ```
 
-Category `research solved`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Wikipedia/Kakeya.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Kakeya.lean#L83).
+Category `research solved`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Wikipedia/Kakeya.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Kakeya.lean#L106).
 
 ## `Kakeya.kakeya_finite`
 
@@ -74,7 +87,7 @@ theorem kakeya_finite {F : Type*} [Field F] [Fintype F] {n : ℕ} (hn : 0 < n)
     card F ^ n / (2 - 1 / card F : ℚ) ^ (n - 1) ≤ K.card
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/Kakeya.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Kakeya.lean#L109).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/Kakeya.lean, line 132](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Kakeya.lean#L132).
 
 ## Depends on
 
@@ -82,5 +95,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/Kakeya.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Kakeya.lean)
+- [FormalConjectures/Wikipedia/Kakeya.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/Kakeya.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Kakeya_set)

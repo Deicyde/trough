@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Erdős Problem 89 to Erdős Problem 99
+# Erdős Problem 86 to Erdős Problem 99
 
+- [Erdős Problem 86](erdos-problem-86.md)
+- [Erdős Problem 87](erdos-problem-87.md)
+- [Erdős Problem 88](erdos-problem-88.md)
 - [Erdős Problem 89](erdos-problem-89.md)
 - [Erdős Problem 90: The unit distance problem](erdos-problem-90-the-unit-distance-problem.md)
 - [Erdős Problem 91](erdos-problem-91.md)

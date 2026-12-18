@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# The Nakai conjecture on rings… to Prime Triplet Conjecture
+# Modularity conjecture to Pollock's (tetrahedral numbers)…
 
+- [Modularity conjecture](modularity-conjecture.md)
+- [Montgomery's GUE pair correlation conjecture for zeta zeros](montgomerys-gue-pair-correlation-conjecture-for.md)
+- [Moser's Worm](mosers-worm.md)
+- [Moving Sofa Problem](moving-sofa-problem.md)
+- [Lawton's Multivariable Mahler Limit and Boyd's Range Conjectures](lawtons-multivariable-mahler-limit-and-boyds-ran.md)
 - [The Nakai conjecture on rings of differential operators](the-nakai-conjecture-on-rings-of-differential-op.md)
 - [Niemenmaa's Conjecture on Inner Mapping Groups of Loops](niemenmaas-conjecture-on-inner-mapping-groups-of.md)
 - [Rational_variety](rational-variety.md)
@@ -19,8 +24,3 @@ navigation: transparent
 - [Pierce–Birkhoff conjecture](pierce-birkhoff-conjecture.md)
 - [Pierpont primes](pierpont-primes.md)
 - [Pollock's (tetrahedral numbers) conjecture](pollocks-tetrahedral-numbers-conjecture.md)
-- [The Pompeiu problem](the-pompeiu-problem.md)
-- [Post correspondence problem for a fixed number of word pairs](post-correspondence-problem-for-a-fixed-number-o.md)
-- [Asymptotic density of powerful numbers](asymptotic-density-of-powerful-numbers.md)
-- [Primes and perfect squares](primes-and-perfect-squares.md)
-- [Prime Triplet Conjecture](prime-triplet-conjecture.md)

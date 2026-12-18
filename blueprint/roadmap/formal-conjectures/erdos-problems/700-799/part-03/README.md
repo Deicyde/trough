@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 747 to Erdős Problem 770
+# Erdős Problem 745… to Erdős Problem 769
 
+- [Erdős Problem 745: Second-largest component of a random graph](erdos-problem-745-second-largest-component-of-a.md)
 - [Erdős Problem 747](erdos-problem-747.md)
 - [Erdős Problem 748](erdos-problem-748.md)
 - [Erdős Problem 749](erdos-problem-749.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 767](erdos-problem-767.md)
 - [Erdős Problem 768](erdos-problem-768.md)
 - [Erdős Problem 769](erdos-problem-769.md)
-- [Erdős Problem 770](erdos-problem-770.md)

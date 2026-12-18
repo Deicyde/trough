@@ -31,7 +31,7 @@ statement: formalized
 >   $L$-functions off the critical line. III*, Quart. J. Math. **64** (2013), no. 4, 1091–1098
 >   (`arXiv:1204.6715`).
 
-*Quoted from [FormalConjectures/Wikipedia/ChebyshevBias.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChebyshevBias.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/ChebyshevBias.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ChebyshevBias.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 2 open and 2 solved. It also has 2 test statements, counted here but not shown.
 
@@ -48,7 +48,7 @@ theorem littlewood_mod_four_sign_changes :
       {n : ℕ | n.primeCountingMod 4 3 < n.primeCountingMod 4 1}.Infinite
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChebyshevBias.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChebyshevBias.lean#L75).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChebyshevBias.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ChebyshevBias.lean#L75).
 
 ## `ChebyshevBias.knapowski_turan_natural_density_false`
 
@@ -68,7 +68,7 @@ theorem knapowski_turan_natural_density_false
     ¬ chebyshevModFourLeadSet.HasDensity 1
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChebyshevBias.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChebyshevBias.lean#L88).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChebyshevBias.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ChebyshevBias.lean#L88).
 
 ## `ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias`
 
@@ -84,7 +84,7 @@ theorem rubinstein_sarnak_unconditional_chebyshev_bias :
     ∃ δ : ℝ, (1 : ℝ) / 2 < δ ∧ δ < 1 ∧ Set.HasLogDensity chebyshevModFourLeadSet δ
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChebyshevBias.lean, line 100](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChebyshevBias.lean#L100).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChebyshevBias.lean, line 100](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ChebyshevBias.lean#L100).
 
 ## `ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus`
 
@@ -105,7 +105,7 @@ theorem rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus
       Set.HasLogDensity {n : ℕ | n.primeCountingMod q a < n.primeCountingMod q b} δ
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChebyshevBias.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChebyshevBias.lean#L111).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChebyshevBias.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ChebyshevBias.lean#L111).
 
 ## Depends on
 
@@ -113,5 +113,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/ChebyshevBias.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChebyshevBias.lean)
+- [FormalConjectures/Wikipedia/ChebyshevBias.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/ChebyshevBias.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Chebyshev%27s_bias)

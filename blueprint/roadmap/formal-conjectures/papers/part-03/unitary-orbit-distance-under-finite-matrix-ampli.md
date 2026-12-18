@@ -17,7 +17,7 @@ statement: formalized
 > S. Holden, *Exact orbit distance when one spectrum has two points*,
 > [Corollary 2](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/ecc57b82bbcb33aa37dd403530669f74bdf2ec30/references/holden-spectral-2026-09-12/SP-09/proof.md#corollary-2).
 
-*Quoted from [FormalConjectures/Paper/UnitaryOrbitAmplification.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/UnitaryOrbitAmplification.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/UnitaryOrbitAmplification.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/UnitaryOrbitAmplification.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 8 research or textbook statements: 1 open and 7 solved. It also has 14 API statements, counted here but not shown.
 
@@ -39,7 +39,7 @@ theorem exists_simple_disjoint_spectra_with_matching_gap (n : ℕ) :
       ∀ σ : Equiv.Perm (Fin (3 + n)), ∃ i, 36 < ‖a i - b (σ i)‖
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 248](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L248).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 248](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L248).
 
 ## `UnitaryOrbitAmplification.unitary_orbit_amplification`
 
@@ -54,7 +54,7 @@ theorem unitary_orbit_amplification :
       orbitDist (amplify k A) (amplify k B) = orbitDist A B
 ```
 
-Category `research open`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 259](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L259).
+Category `research open`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 259](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L259).
 
 ## `UnitaryOrbitAmplification.unitary_orbit_amplification.variants.three_spectral_values`
 
@@ -71,7 +71,7 @@ theorem unitary_orbit_amplification.variants.three_spectral_values {n k : ℕ} (
     orbitDist (amplify k A) (amplify k B) = orbitDist A B
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 269](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L269).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 269](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L269).
 
 ## `UnitaryOrbitAmplification.unitary_orbit_amplification.variants.order_two`
 
@@ -86,7 +86,7 @@ theorem unitary_orbit_amplification.variants.order_two (k : ℕ) (hk : 0 < k)
     orbitDist (amplify k A) (amplify k B) = orbitDist A B
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 278](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L278).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 278](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L278).
 
 ## `UnitaryOrbitAmplification.unitary_orbit_amplification.variants.two_spectral_values`
 
@@ -102,7 +102,7 @@ theorem unitary_orbit_amplification.variants.two_spectral_values {n k : ℕ} (hn
     orbitDist (amplify k A) (amplify k B) = orbitDist A B
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 287](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L287).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 287](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L287).
 
 ## `UnitaryOrbitAmplification.unitary_orbit_amplification.variants.selfAdjoint`
 
@@ -117,7 +117,7 @@ theorem unitary_orbit_amplification.variants.selfAdjoint {n k : ℕ} (hn : 0 < n
     orbitDist (amplify k A) (amplify k B) = orbitDist A B
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 298](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L298).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 298](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L298).
 
 ## `UnitaryOrbitAmplification.unitary_orbit_amplification.variants.strict_decrease`
 
@@ -132,7 +132,7 @@ theorem unitary_orbit_amplification.variants.strict_decrease :
       orbitDist (amplify k A) (amplify k B) < orbitDist A B
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 306](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L306).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 306](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L306).
 
 ## `UnitaryOrbitAmplification.unitary_orbit_amplification.variants.order_four_bound`
 
@@ -147,7 +147,7 @@ theorem unitary_orbit_amplification.variants.order_four_bound (k : ℕ) (hk : 0 
     orbitDist A B ≤ Real.sqrt 2 * orbitDist (amplify k A) (amplify k B)
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 315](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L315).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Paper/UnitaryOrbitAmplification.lean, line 315](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L315).
 
 ## Depends on
 
@@ -155,4 +155,4 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/UnitaryOrbitAmplification.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/UnitaryOrbitAmplification.lean)
+- [FormalConjectures/Paper/UnitaryOrbitAmplification.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/UnitaryOrbitAmplification.lean)

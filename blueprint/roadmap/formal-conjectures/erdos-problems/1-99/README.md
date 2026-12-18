@@ -2,7 +2,7 @@
 
 The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article each.
 
-## [Erdős Problem 1 to Erdős Problem 21](part-01/README.md)
+## [Erdős Problem 1 to Erdős Problem 20](part-01/README.md)
 
 - [Erdős Problem 1](part-01/erdos-problem-1.md)
 - [Erdős Problem 2](part-01/erdos-problem-2.md)
@@ -11,6 +11,7 @@ The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article
 - [Erdős Problem 5](part-01/erdos-problem-5.md)
 - [Erdős Problem 6](part-01/erdos-problem-6.md)
 - [Erdős Problem 7](part-01/erdos-problem-7.md)
+- [Erdős Problem 8](part-01/erdos-problem-8.md)
 - [Erdős Problem 9](part-01/erdos-problem-9.md)
 - [Erdős Problem 10](part-01/erdos-problem-10.md)
 - [Erdős Problem 11](part-01/erdos-problem-11.md)
@@ -23,10 +24,10 @@ The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article
 - [Erdős Problem 18](part-01/erdos-problem-18.md)
 - [Erdős Problem 19](part-01/erdos-problem-19.md)
 - [Erdős Problem 20](part-01/erdos-problem-20.md)
-- [Erdős Problem 21](part-01/erdos-problem-21.md)
 
-## [Erdős Problem 22 to Erdős Problem 43](part-02/README.md)
+## [Erdős Problem 21 to Erdős Problem 41](part-02/README.md)
 
+- [Erdős Problem 21](part-02/erdos-problem-21.md)
 - [Erdős Problem 22](part-02/erdos-problem-22.md)
 - [Erdős Problem 23](part-02/erdos-problem-23.md)
 - [Erdős Problem 24](part-02/erdos-problem-24.md)
@@ -41,15 +42,16 @@ The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article
 - [Erdős Problem 34](part-02/erdos-problem-34.md)
 - [Erdős Problem 35](part-02/erdos-problem-35.md)
 - [Erdős Problem 36](part-02/erdos-problem-36.md)
+- [Erdős Problem 37](part-02/erdos-problem-37.md)
 - [Erdős Problem 38](part-02/erdos-problem-38.md)
 - [Erdős Problem 39](part-02/erdos-problem-39.md)
 - [Erdős Problem 40](part-02/erdos-problem-40.md)
 - [Erdős Problem 41](part-02/erdos-problem-41.md)
-- [Erdős Problem 42: Maximal Sidon Sets and Disjoint Difference Sets](part-02/erdos-problem-42-maximal-sidon-sets-and-disjoint.md)
-- [Erdős Problem 43](part-02/erdos-problem-43.md)
 
-## [Erdős Problem 44: Extending… to Erdős Problem 66](part-03/README.md)
+## [Erdős Problem 42: Maximal Sidon… to Erdős Problem 63](part-03/README.md)
 
+- [Erdős Problem 42: Maximal Sidon Sets and Disjoint Difference Sets](part-03/erdos-problem-42-maximal-sidon-sets-and-disjoint.md)
+- [Erdős Problem 43](part-03/erdos-problem-43.md)
 - [Erdős Problem 44: Extending Sidon Sets](part-03/erdos-problem-44-extending-sidon-sets.md)
 - [Erdős Problem 45](part-03/erdos-problem-45.md)
 - [Erdős Problem 46](part-03/erdos-problem-46.md)
@@ -66,13 +68,14 @@ The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article
 - [Erdős Problem 59](part-03/erdos-problem-59.md)
 - [Erdős Problem 60](part-03/erdos-problem-60.md)
 - [Erdős Problem 61 -- Erdős–Hajnal Conjecture](part-03/erdos-problem-61-erdos-hajnal-conjecture.md)
+- [Erdős Problem 62](part-03/erdos-problem-62.md)
 - [Erdős Problem 63](part-03/erdos-problem-63.md)
-- [Erdős Problem 64](part-03/erdos-problem-64.md)
-- [Erdős Problem 65](part-03/erdos-problem-65.md)
-- [Erdős Problem 66](part-03/erdos-problem-66.md)
 
-## [Erdős Problem 67 to Erdős Problem 88](part-04/README.md)
+## [Erdős Problem 64 to Erdős Problem 85](part-04/README.md)
 
+- [Erdős Problem 64](part-04/erdos-problem-64.md)
+- [Erdős Problem 65](part-04/erdos-problem-65.md)
+- [Erdős Problem 66](part-04/erdos-problem-66.md)
 - [Erdős Problem 67](part-04/erdos-problem-67.md)
 - [Erdős Problem 68](part-04/erdos-problem-68.md)
 - [Erdős Problem 69](part-04/erdos-problem-69.md)
@@ -90,12 +93,12 @@ The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article
 - [Erdős Problem 82](part-04/erdos-problem-82.md)
 - [Erdős Problem 83](part-04/erdos-problem-83.md)
 - [Erdős Problem 85](part-04/erdos-problem-85.md)
-- [Erdős Problem 86](part-04/erdos-problem-86.md)
-- [Erdős Problem 87](part-04/erdos-problem-87.md)
-- [Erdős Problem 88](part-04/erdos-problem-88.md)
 
-## [Erdős Problem 89 to Erdős Problem 99](part-05/README.md)
+## [Erdős Problem 86 to Erdős Problem 99](part-05/README.md)
 
+- [Erdős Problem 86](part-05/erdos-problem-86.md)
+- [Erdős Problem 87](part-05/erdos-problem-87.md)
+- [Erdős Problem 88](part-05/erdos-problem-88.md)
 - [Erdős Problem 89](part-05/erdos-problem-89.md)
 - [Erdős Problem 90: The unit distance problem](part-05/erdos-problem-90-the-unit-distance-problem.md)
 - [Erdős Problem 91](part-05/erdos-problem-91.md)

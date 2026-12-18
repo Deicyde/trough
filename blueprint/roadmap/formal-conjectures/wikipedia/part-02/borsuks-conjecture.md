@@ -61,7 +61,7 @@ statement: formalized
 > - [Ka15] Kalai, G. (2015). *Some old and new problems in combinatorial geometry I: Around
 >   Borsuk's problem*. https://arxiv.org/abs/1505.04952
 
-*Quoted from [FormalConjectures/Wikipedia/BorsukConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/BorsukConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 14 research or textbook statements: 1 open, 12 solved and 1 textbook result. It also has 1 test statement and 1 API statement, counted here but not shown.
 
@@ -81,7 +81,7 @@ Solved: stated here; a Lean proof is at [https://github.com/openai/math/blob/adc
 theorem borsuk_conjecture : ¬ ∀ n, 4 ≤ n → n ≤ 62 → BorsukConjecture n
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L141).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L141).
 
 ## `Borsuk.borsuk_conjecture.four`
 
@@ -93,7 +93,7 @@ Open: stated without proof.
 theorem borsuk_conjecture.four : BorsukConjecture 4
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L146).
+Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L146).
 
 ## `Borsuk.borsuk_conjecture.four.nine_parts`
 
@@ -108,7 +108,7 @@ theorem borsuk_conjecture.four.nine_parts (s : Set (ℝ^4)) (hs : IsBounded s)
     (hs' : s.Nontrivial) : HasBorsukCover 9 s
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 156](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L156).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 156](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L156).
 
 ## `Borsuk.borsuk_conjecture.four.eight_parts`
 
@@ -124,7 +124,7 @@ theorem borsuk_conjecture.four.eight_parts (s : Set (ℝ^4)) (hs : IsBounded s)
     (hs' : s.Nontrivial) : HasBorsukCover 8 s
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 167](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L167).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 167](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L167).
 
 ## `Borsuk.borsuk_conjecture.eight.eighty_six_parts`
 
@@ -142,7 +142,7 @@ theorem borsuk_conjecture.eight.eighty_six_parts (s : Set (ℝ^8)) (hs : IsBound
     (hs' : s.Nontrivial) : HasBorsukCover 86 s
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 181](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L181).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 181](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L181).
 
 ## `Borsuk.borsuk_conjecture.one`
 
@@ -155,7 +155,7 @@ Textbook result, stated without proof. A Lean proof is at [https://github.com/mo
 theorem borsuk_conjecture.one : BorsukConjecture 1
 ```
 
-Category `textbook`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 197](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L197).
+Category `textbook`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 197](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L197).
 
 ## `Borsuk.borsuk_conjecture.two`
 
@@ -167,7 +167,7 @@ Solved: stated here; a Lean proof is at [https://github.com/mo271/formal-conject
 theorem borsuk_conjecture.two : BorsukConjecture 2
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 205](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L205).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 205](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L205).
 
 ## `Borsuk.borsuk_conjecture.three`
 
@@ -179,7 +179,7 @@ Solved: stated here; a Lean proof is at [https://github.com/mo271/formal-conject
 theorem borsuk_conjecture.three : BorsukConjecture 3
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 213](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L213).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 213](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L213).
 
 ## `Borsuk.borsuk_conjecture.not_forall`
 
@@ -192,7 +192,7 @@ Solved: stated here; a Lean proof is at [https://github.com/mo271/formal-conject
 theorem borsuk_conjecture.not_forall : ¬ ∀ n, BorsukConjecture n
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 224](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L224).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 224](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L224).
 
 ## `Borsuk.borsuk_conjecture.not_sixty_five`
 
@@ -204,7 +204,7 @@ Solved: stated here; a Lean proof is at [https://github.com/mo271/formal-conject
 theorem borsuk_conjecture.not_sixty_five : ¬ BorsukConjecture 65
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 232](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L232).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 232](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L232).
 
 ## `Borsuk.borsuk_conjecture.not_sixty_four`
 
@@ -217,7 +217,7 @@ Solved: stated here; a Lean proof is at [https://github.com/mo271/formal-conject
 theorem borsuk_conjecture.not_sixty_four : ¬ BorsukConjecture 64
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 243](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L243).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 243](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L243).
 
 ## `Borsuk.borsuk_conjecture.not_sixty_three`
 
@@ -231,7 +231,7 @@ Solved: stated here; a Lean proof is at [https://github.com/mo271/formal-conject
 theorem borsuk_conjecture.not_sixty_three : ¬ BorsukConjecture 63
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 255](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L255).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 255](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L255).
 
 ## `Borsuk.borsuk_conjecture.not_nine`
 
@@ -248,7 +248,7 @@ Solved: stated here; a Lean proof is at [https://github.com/openai/math/blob/adc
 theorem borsuk_conjecture.not_nine : ¬ BorsukConjecture 9
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 269](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L269).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 269](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L269).
 
 ## `Borsuk.borsuk_conjecture.not_of_nine_le`
 
@@ -262,7 +262,7 @@ Solved: stated here without proof.
 theorem borsuk_conjecture.not_of_nine_le (n : ℕ) (hn : 9 ≤ n) : ¬ BorsukConjecture n
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 276](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean#L276).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/BorsukConjecture.lean, line 276](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean#L276).
 
 ## Depends on
 
@@ -270,5 +270,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/BorsukConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/BorsukConjecture.lean)
+- [FormalConjectures/Wikipedia/BorsukConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BorsukConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Borsuk%27s_conjecture)
