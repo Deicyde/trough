@@ -7,7 +7,7 @@ proof: formalized
 
 # Inference systems
 
-`Cslib.Foundations.Logic.InferenceSystem.Defs`, in [Cslib/Foundations/Logic/InferenceSystem/Defs.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean), by Fabrizio Montesi.
+`Cslib.Foundations.Logic.InferenceSystem.Defs`, in [Cslib/Foundations/Logic/InferenceSystem/Defs.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean), by Fabrizio Montesi.
 
 > This module defines the basic classes and notation for *inference systems* -- systems for deriving
 > conclusions from premises.
@@ -16,7 +16,7 @@ proof: formalized
 > logic, for example, we use inference systems to capture both the concepts of satisfiability and
 > proof systems.
 
-`Cslib.Logic.InferenceSystem` (class, [line 31](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L31))
+`Cslib.Logic.InferenceSystem` (class, [line 31](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L31))
 
 > The notation typeclass for inference systems.
 > This enables the notation `S⇓a`, where `S` is a tag for the inference system and `a : α`
@@ -31,7 +31,7 @@ class InferenceSystem (S : Type*) (α : Type*) where
   derivation (a : α) : Sort v
 ```
 
-`Cslib.Logic.InferenceSystem.Default` (opaque constant, [line 39](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L39))
+`Cslib.Logic.InferenceSystem.Default` (opaque constant, [line 39](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L39))
 
 > Default tag for inference system instances. `⇓a` is short for `Default⇓a`.
 
@@ -39,7 +39,7 @@ class InferenceSystem (S : Type*) (α : Type*) where
 opaque InferenceSystem.Default : Type
 ```
 
-`Cslib.Logic.HasInferenceSystem` (abbreviation, [line 42](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L42))
+`Cslib.Logic.HasInferenceSystem` (abbreviation, [line 42](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L42))
 
 > Class for types (`α`) that have a canonical inference system.
 
@@ -47,7 +47,7 @@ opaque InferenceSystem.Default : Type
 abbrev HasInferenceSystem
 ```
 
-`Cslib.Logic.InferenceSystem.rwConclusion` (definition, [line 50](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L50))
+`Cslib.Logic.InferenceSystem.rwConclusion` (definition, [line 50](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L50))
 
 > Rewrites the conclusion of a proof into an equal one.
 
@@ -55,7 +55,7 @@ abbrev HasInferenceSystem
 def rwConclusion [InferenceSystem S α] {Γ Δ : α} (h : Γ = Δ) (p : S⇓Γ) : S⇓Δ
 ```
 
-`Cslib.Logic.InferenceSystem.DerivableIn` (definition, [line 54](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L54))
+`Cslib.Logic.InferenceSystem.DerivableIn` (definition, [line 54](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L54))
 
 > `a` is derivable in `S` if it is the conclusion of some derivation.
 
@@ -63,7 +63,7 @@ def rwConclusion [InferenceSystem S α] {Γ Δ : α} (h : Γ = Δ) (p : S⇓Γ) 
 def DerivableIn S [InferenceSystem S α] (a : α)
 ```
 
-`Cslib.Logic.InferenceSystem.Derivable` (abbreviation, [line 57](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L57))
+`Cslib.Logic.InferenceSystem.Derivable` (abbreviation, [line 57](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L57))
 
 > `a : α` is derivable in the default inference system for `α`.
 
@@ -71,7 +71,7 @@ def DerivableIn S [InferenceSystem S α] (a : α)
 abbrev Derivable [InferenceSystem Default α]
 ```
 
-`Cslib.Logic.InferenceSystem.DerivableIn.fromDerivation` (theorem, [line 60](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L60))
+`Cslib.Logic.InferenceSystem.DerivableIn.fromDerivation` (theorem, [line 60](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L60))
 
 > Shows derivability from a derivation.
 
@@ -79,7 +79,7 @@ abbrev Derivable [InferenceSystem Default α]
 theorem DerivableIn.fromDerivation [InferenceSystem S α] {a : α} (d : S⇓a) : DerivableIn S a
 ```
 
-`Cslib.Logic.InferenceSystem.DerivableIn.toDerivation` (definition, [line 66](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L66))
+`Cslib.Logic.InferenceSystem.DerivableIn.toDerivation` (definition, [line 66](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L66))
 
 > Extracts (noncomputably) a derivation from the fact that a conclusion is derivable.
 
@@ -88,7 +88,7 @@ noncomputable def DerivableIn.toDerivation [InferenceSystem S α] {a : α} (d : 
     S⇓a
 ```
 
-`Cslib.Logic.InferenceSystem.delabInferenceSystem` (definition, [line 78](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L78))
+`Cslib.Logic.InferenceSystem.delabInferenceSystem` (definition, [line 78](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean#L78))
 
 > Delaborator that hides `InferenceSystem.Default` in uses of the `⇓a` notation.
 
@@ -102,5 +102,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Logic/InferenceSystem/Defs.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Logic/InferenceSystem/Defs.lean)
+- [Cslib/Foundations/Logic/InferenceSystem/Defs.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Logic/InferenceSystem/Defs.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Logic.InferenceSystem.Defs.json)

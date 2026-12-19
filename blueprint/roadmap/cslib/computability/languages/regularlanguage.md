@@ -7,9 +7,9 @@ proof: formalized
 
 # Regular languages
 
-`Cslib.Computability.Languages.RegularLanguage`, in [Cslib/Computability/Languages/RegularLanguage.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean), by Ching-Tsun Chou.
+`Cslib.Computability.Languages.RegularLanguage`, in [Cslib/Computability/Languages/RegularLanguage.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean), by Ching-Tsun Chou.
 
-`Cslib.Language.IsRegular.iff_dfa` (theorem, [line 46](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L46))
+`Cslib.Language.IsRegular.iff_dfa` (theorem, [line 46](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L46))
 
 > A characterization of `Language.IsRegular` in terms of `DA`. This is the only theorem in Cslib
 > in which Mathlib's definition of `Language.IsRegular` is used.
@@ -20,7 +20,7 @@ theorem IsRegular.iff_dfa {l : Language Symbol} :
       ∃ dfa : DA.FinAcc State Symbol, language dfa = l
 ```
 
-`Cslib.Language.IsRegular.iff_nfa` (theorem, [line 60](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L60))
+`Cslib.Language.IsRegular.iff_nfa` (theorem, [line 60](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L60))
 
 > A characterization of Language.IsRegular in terms of NA.
 
@@ -30,7 +30,7 @@ theorem IsRegular.iff_nfa {l : Language Symbol} :
       ∃ nfa : NA.FinAcc State Symbol, language nfa = l
 ```
 
-`Cslib.Language.IsRegular.iff_epsilon_nfa` (theorem, [line 72](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L72))
+`Cslib.Language.IsRegular.iff_epsilon_nfa` (theorem, [line 72](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L72))
 
 > A characterization of `Language.IsRegular` in terms of `εNA`.
 
@@ -40,7 +40,7 @@ theorem IsRegular.iff_epsilon_nfa {l : Language Symbol} :
       ∃ enfa : εNA.FinAcc State Symbol, language enfa = l
 ```
 
-`Cslib.Language.IsRegular.compl` (theorem, [line 83](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L83))
+`Cslib.Language.IsRegular.compl` (theorem, [line 83](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L83))
 
 > The complementation of a regular language is regular.
 
@@ -48,7 +48,7 @@ theorem IsRegular.iff_epsilon_nfa {l : Language Symbol} :
 theorem IsRegular.compl {l : Language Symbol} (h : l.IsRegular) : (lᶜ).IsRegular
 ```
 
-`Cslib.Language.IsRegular.iff_twoWayNA` (theorem, [line 95](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L95))
+`Cslib.Language.IsRegular.iff_twoWayNA` (theorem, [line 95](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L95))
 
 > A language is regular if and only if it is accepted by some two-way nondeterministic
 > automaton with finitely many states.
@@ -59,7 +59,7 @@ theorem IsRegular.iff_twoWayNA {l : Language Symbol} :
       ∃ a : TwoWayNA State Symbol, language a = l
 ```
 
-`Cslib.Language.IsRegular.zero` (theorem, [line 112](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L112))
+`Cslib.Language.IsRegular.zero` (theorem, [line 112](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L112))
 
 > The empty language is regular.
 
@@ -67,7 +67,7 @@ theorem IsRegular.iff_twoWayNA {l : Language Symbol} :
 theorem IsRegular.zero : (0 : Language Symbol).IsRegular
 ```
 
-`Cslib.Language.IsRegular.one` (theorem, [line 124](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L124))
+`Cslib.Language.IsRegular.one` (theorem, [line 124](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L124))
 
 > The language containing only the empty word is regular.
 
@@ -75,7 +75,7 @@ theorem IsRegular.zero : (0 : Language Symbol).IsRegular
 theorem IsRegular.one : (1 : Language Symbol).IsRegular
 ```
 
-`Cslib.Language.IsRegular.top` (theorem, [line 138](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L138))
+`Cslib.Language.IsRegular.top` (theorem, [line 138](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L138))
 
 > The language of all finite words is regular.
 
@@ -83,7 +83,7 @@ theorem IsRegular.one : (1 : Language Symbol).IsRegular
 theorem IsRegular.top : (⊤ : Language Symbol).IsRegular
 ```
 
-`Cslib.Language.IsRegular.inf` (theorem, [line 144](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L144))
+`Cslib.Language.IsRegular.inf` (theorem, [line 144](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L144))
 
 > The intersection of two regular languages is regular.
 
@@ -92,7 +92,7 @@ theorem IsRegular.inf {l1 l2 : Language Symbol}
     (h1 : l1.IsRegular) (h2 : l2.IsRegular) : (l1 ⊓ l2).IsRegular
 ```
 
-`Cslib.Language.IsRegular.add` (theorem, [line 156](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L156))
+`Cslib.Language.IsRegular.add` (theorem, [line 156](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L156))
 
 > The union of two regular languages is regular.
 
@@ -101,7 +101,7 @@ theorem IsRegular.add {l1 l2 : Language Symbol}
     (h1 : l1.IsRegular) (h2 : l2.IsRegular) : (l1 + l2).IsRegular
 ```
 
-`Cslib.Language.IsRegular.iInf` (theorem, [line 168](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L168))
+`Cslib.Language.IsRegular.iInf` (theorem, [line 168](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L168))
 
 > The intersection of any finite number of regular languages is regular.
 
@@ -110,7 +110,7 @@ theorem IsRegular.iInf {I : Type*} [Finite I] {s : Set I} {l : I → Language Sy
     (h : ∀ i ∈ s, (l i).IsRegular) : (⨅ i ∈ s, l i).IsRegular
 ```
 
-`Cslib.Language.IsRegular.iSup` (theorem, [line 180](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L180))
+`Cslib.Language.IsRegular.iSup` (theorem, [line 180](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L180))
 
 > The union of any finite number of regular languages is regular.
 
@@ -119,7 +119,7 @@ theorem IsRegular.iSup {I : Type*} [Finite I] {s : Set I} {l : I → Language Sy
     (h : ∀ i ∈ s, (l i).IsRegular) : (⨆ i ∈ s, l i).IsRegular
 ```
 
-`Cslib.Language.IsRegular.mul` (theorem, [line 195](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L195))
+`Cslib.Language.IsRegular.mul` (theorem, [line 195](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L195))
 
 > The concatenation of two regular languages is regular.
 
@@ -128,7 +128,7 @@ theorem IsRegular.mul {l1 l2 : Language Symbol}
     (h1 : l1.IsRegular) (h2 : l2.IsRegular) : (l1 * l2).IsRegular
 ```
 
-`Cslib.Language.IsRegular.kstar` (theorem, [line 204](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L204))
+`Cslib.Language.IsRegular.kstar` (theorem, [line 204](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L204))
 
 > The Kleene star of a regular language is regular.
 
@@ -137,7 +137,7 @@ theorem IsRegular.kstar {l : Language Symbol}
     (h : l.IsRegular) : (l∗).IsRegular
 ```
 
-`Cslib.Language.IsRegular.congr_fin_index` (theorem, [line 213](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L213))
+`Cslib.Language.IsRegular.congr_fin_index` (theorem, [line 213](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L213))
 
 > If a right congruence is of finite index, then each of its equivalence classes is regular.
 
@@ -147,7 +147,7 @@ theorem IsRegular.congr_fin_index {Symbol : Type}
     (a : Quotient c.eq) : (eqvCls a).IsRegular
 ```
 
-`Cslib.Language.IsRegular.reverse` (theorem, [line 222](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L222))
+`Cslib.Language.IsRegular.reverse` (theorem, [line 222](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L222))
 
 > The reversal of a regular language is regular.
 
@@ -155,7 +155,7 @@ theorem IsRegular.congr_fin_index {Symbol : Type}
 theorem IsRegular.reverse {l : Language Symbol} (h : l.IsRegular) : l.reverse.IsRegular
 ```
 
-`Cslib.Language.IsRegular.reverse_iff` (theorem, [line 229](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L229))
+`Cslib.Language.IsRegular.reverse_iff` (theorem, [line 229](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L229))
 
 > A language is regular iff its reversal is regular.
 
@@ -163,7 +163,7 @@ theorem IsRegular.reverse {l : Language Symbol} (h : l.IsRegular) : l.reverse.Is
 theorem IsRegular.reverse_iff {l : Language Symbol} : l.reverse.IsRegular ↔ l.IsRegular
 ```
 
-`Cslib.Language.IsRegular.preimage` (theorem, [line 237](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L237))
+`Cslib.Language.IsRegular.preimage` (theorem, [line 237](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L237))
 
 > The preimage of a regular languge under a language homomorphism is regular.
 
@@ -172,7 +172,7 @@ theorem IsRegular.preimage (f : Hom Symbol' Symbol) {l : Language Symbol} (h : l
     (l.preimage f).IsRegular
 ```
 
-`Cslib.Language.IsRegular.char` (theorem, [line 245](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L245))
+`Cslib.Language.IsRegular.char` (theorem, [line 245](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L245))
 
 > The language containing only the one character string `a` is regular.
 
@@ -180,7 +180,7 @@ theorem IsRegular.preimage (f : Hom Symbol' Symbol) {l : Language Symbol} (h : l
 theorem IsRegular.char (a : Symbol) : ({[a]} : Language Symbol).IsRegular
 ```
 
-`Cslib.Language.IsRegular.regex` (theorem, [line 250](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L250))
+`Cslib.Language.IsRegular.regex` (theorem, [line 250](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L250))
 
 > Languages matching regular expressions are regular.
 
@@ -188,7 +188,7 @@ theorem IsRegular.char (a : Symbol) : ({[a]} : Language Symbol).IsRegular
 theorem IsRegular.regex (r : RegularExpression Symbol) : r.matches'.IsRegular
 ```
 
-`Cslib.Language.IsRegular.iff_regex` (theorem, [line 255](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean#L255))
+`Cslib.Language.IsRegular.iff_regex` (theorem, [line 255](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean#L255))
 
 > A characterization of `Language.IsRegular` in terms of `RegularExpression`.
 
@@ -222,5 +222,5 @@ theorem IsRegular.iff_regex [Finite Symbol] {l : Language Symbol} :
 
 ## Sources
 
-- [Cslib/Computability/Languages/RegularLanguage.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Languages/RegularLanguage.lean)
+- [Cslib/Computability/Languages/RegularLanguage.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Languages/RegularLanguage.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.Languages.RegularLanguage.json)

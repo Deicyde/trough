@@ -7,7 +7,7 @@ proof: formalized
 
 # Circuit complexity
 
-`Cslib.Computability.Circuit.Complexity`, in [Cslib/Computability/Circuit/Complexity.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean), by Samuel Schlesinger.
+`Cslib.Computability.Circuit.Complexity`, in [Cslib/Computability/Circuit/Complexity.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean), by Samuel Schlesinger.
 
 > The complexity of a function `f` on a support `S`, written `C^S(f)`, is the least number of gates
 > in a circuit whose outputs agree with `f` on every input in `S`. The function may have several
@@ -34,7 +34,7 @@ proof: formalized
 >
 > * [Stasys Jukna, *Boolean Function Complexity: Advances and Frontiers*][Jukna2012]
 
-`Cslib.Circuits.Interpretation.IsComplete` (class, [line 54](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L54))
+`Cslib.Circuits.Interpretation.IsComplete` (class, [line 54](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L54))
 
 > Following [Jukna, Section 1.1][Jukna2012], a basis is complete when every single-valued
 > function, on every number of inputs, is computed by some circuit over it. Circuits here have no
@@ -49,7 +49,7 @@ class Interpretation.IsComplete (I : Interpretation σ U) : Prop where
     ∀ {n : ℕ} (f : (Fin n → U) → U), ∃ c : Circuit σ n 1, c.Computes I (single f)
 ```
 
-`Cslib.Circuits.Interpretation.IsComplete.exists_computes` (theorem, [line 60](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L60))
+`Cslib.Circuits.Interpretation.IsComplete.exists_computes` (theorem, [line 60](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L60))
 
 > Over a complete basis every function, with any number of values, has a circuit.
 
@@ -61,7 +61,7 @@ theorem Interpretation.IsComplete.exists_computes {I : Interpretation σ U} [I.I
     obtain ⟨c, hc⟩
 ```
 
-`Cslib.Circuits.ecomplexityOn` (definition, [line 72](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L72))
+`Cslib.Circuits.ecomplexityOn` (definition, [line 72](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L72))
 
 > The complexity `C^S(f)` of `f` on the support `S`: the least size of a circuit computing `f`
 > on `S` under `I`, or `⊤` if there is none.
@@ -71,7 +71,7 @@ noncomputable def ecomplexityOn (I : Interpretation σ U) (S : Set (Fin n → U)
     (f : (Fin n → U) → Fin m → U) : ℕ∞
 ```
 
-`Cslib.Circuits.ecomplexity` (definition, [line 77](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L77))
+`Cslib.Circuits.ecomplexity` (definition, [line 77](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L77))
 
 > The complexity `C(f)` of `f`: its complexity on all inputs.
 
@@ -81,21 +81,21 @@ noncomputable def ecomplexity (I : Interpretation σ U) (f : (Fin n → U) → F
 
 > ### Complexity on a support
 
-`Cslib.Circuits.ecomplexityOn_le_of_computesOn` (theorem, [line 85](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L85))
+`Cslib.Circuits.ecomplexityOn_le_of_computesOn` (theorem, [line 85](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L85))
 
 ```lean
 theorem ecomplexityOn_le_of_computesOn (c : Circuit σ n m) (hc : c.ComputesOn I S f) :
     ecomplexityOn I S f ≤ c.size
 ```
 
-`Cslib.Circuits.ecomplexityOn_ne_top_iff` (theorem, [line 89](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L89))
+`Cslib.Circuits.ecomplexityOn_ne_top_iff` (theorem, [line 89](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L89))
 
 ```lean
 theorem ecomplexityOn_ne_top_iff :
     ecomplexityOn I S f ≠ ⊤ ↔ ∃ c : Circuit σ n m, c.ComputesOn I S f
 ```
 
-`Cslib.Circuits.exists_computesOn_size_eq_ecomplexityOn` (theorem, [line 95](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L95))
+`Cslib.Circuits.exists_computesOn_size_eq_ecomplexityOn` (theorem, [line 95](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L95))
 
 > When some circuit computes `f` on `S`, the least size is attained by some
 > (potentially different) circuit.
@@ -105,14 +105,14 @@ theorem exists_computesOn_size_eq_ecomplexityOn (h : ∃ c : Circuit σ n m, c.C
     ∃ c : Circuit σ n m, c.ComputesOn I S f ∧ (c.size : ℕ∞) = ecomplexityOn I S f
 ```
 
-`Cslib.Circuits.ecomplexityOn_le_iff` (theorem, [line 102](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L102))
+`Cslib.Circuits.ecomplexityOn_le_iff` (theorem, [line 102](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L102))
 
 ```lean
 theorem ecomplexityOn_le_iff :
     ecomplexityOn I S f ≤ k ↔ ∃ c : Circuit σ n m, c.ComputesOn I S f ∧ c.size ≤ k
 ```
 
-`Cslib.Circuits.le_ecomplexityOn_iff` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L115))
+`Cslib.Circuits.le_ecomplexityOn_iff` (theorem, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L115))
 
 > Lower bounds on support complexity are exactly lower bounds on the size of every circuit
 > computing the function on the support, including when no such circuit exists.
@@ -123,7 +123,7 @@ theorem le_ecomplexityOn_iff {k : ℕ∞} :
       ∀ c : Circuit σ n m, c.ComputesOn I S f → k ≤ c.size
 ```
 
-`Cslib.Circuits.ecomplexityOn_mono` (theorem, [line 121](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L121))
+`Cslib.Circuits.ecomplexityOn_mono` (theorem, [line 121](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L121))
 
 > A larger support is harder to compute on.
 
@@ -131,7 +131,7 @@ theorem le_ecomplexityOn_iff {k : ℕ∞} :
 theorem ecomplexityOn_mono (h : S ⊆ T) : ecomplexityOn I S f ≤ ecomplexityOn I T f
 ```
 
-`Cslib.Circuits.ecomplexityOn_congr` (theorem, [line 125](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L125))
+`Cslib.Circuits.ecomplexityOn_congr` (theorem, [line 125](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L125))
 
 > Complexity on a support depends only on the values of the function on the support.
 
@@ -139,13 +139,13 @@ theorem ecomplexityOn_mono (h : S ⊆ T) : ecomplexityOn I S f ≤ ecomplexityOn
 theorem ecomplexityOn_congr (h : Set.EqOn f f' S) : ecomplexityOn I S f = ecomplexityOn I S f'
 ```
 
-`Cslib.Circuits.ecomplexityOn_le_ecomplexity` (theorem, [line 129](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L129))
+`Cslib.Circuits.ecomplexityOn_le_ecomplexity` (theorem, [line 129](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L129))
 
 ```lean
 theorem ecomplexityOn_le_ecomplexity : ecomplexityOn I S f ≤ ecomplexity I f
 ```
 
-`Cslib.Circuits.ecomplexityOn_wiring` (theorem, [line 133](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L133))
+`Cslib.Circuits.ecomplexityOn_wiring` (theorem, [line 133](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L133))
 
 > Selecting, permuting, or duplicating inputs costs nothing.
 
@@ -154,7 +154,7 @@ theorem ecomplexityOn_wiring (select : Fin m → Fin n) :
     ecomplexityOn I S (fun x => x ∘ select) = 0
 ```
 
-`Cslib.Circuits.ecomplexityOn_comp_le` (theorem, [line 140](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L140))
+`Cslib.Circuits.ecomplexityOn_comp_le` (theorem, [line 140](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L140))
 
 > The composition rule: computing `g ∘ f` on `S` costs at most computing `f` on `S` and then
 > `g` on the values `f` takes there.
@@ -164,7 +164,7 @@ theorem ecomplexityOn_comp_le (f : (Fin n → U) → Fin m → U) (g : (Fin m �
     ecomplexityOn I S (g ∘ f) ≤ ecomplexityOn I S f + ecomplexityOn I (f '' S) g
 ```
 
-`Cslib.Circuits.ecomplexityOn_append_le` (theorem, [line 153](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L153))
+`Cslib.Circuits.ecomplexityOn_append_le` (theorem, [line 153](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L153))
 
 > The pairing rule: computing `f` and `g` side by side on `S` costs at most the sum of their
 > complexities on `S`.
@@ -175,7 +175,7 @@ theorem ecomplexityOn_append_le (f : (Fin n → U) → Fin m → U) (g : (Fin n 
       ecomplexityOn I S f + ecomplexityOn I S g
 ```
 
-`Cslib.Circuits.ecomplexityOn_comp_wiring_le` (theorem, [line 167](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L167))
+`Cslib.Circuits.ecomplexityOn_comp_wiring_le` (theorem, [line 167](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L167))
 
 > Reading the inputs through a wiring costs nothing beyond computing `f` on the rewired
 > support.
@@ -186,7 +186,7 @@ theorem ecomplexityOn_comp_wiring_le {S : Set (Fin p → U)} (select : Fin n →
     ecomplexityOn I S (fun x => f (x ∘ select)) ≤ ecomplexityOn I ((· ∘ select) '' S) f
 ```
 
-`Cslib.Circuits.ecomplexityOn_wiring_comp_le` (theorem, [line 175](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L175))
+`Cslib.Circuits.ecomplexityOn_wiring_comp_le` (theorem, [line 175](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L175))
 
 > Selecting, permuting, or duplicating the values of `f` costs nothing.
 
@@ -195,7 +195,7 @@ theorem ecomplexityOn_wiring_comp_le (select : Fin p → Fin m) (f : (Fin n → 
     ecomplexityOn I S (fun x => f x ∘ select) ≤ ecomplexityOn I S f
 ```
 
-`Cslib.Circuits.ecomplexityOn_le_ecomplexityOn_append_left` (theorem, [line 182](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L182))
+`Cslib.Circuits.ecomplexityOn_le_ecomplexityOn_append_left` (theorem, [line 182](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L182))
 
 > Computing `f` alongside `g` on `S` is at least as hard as computing `f` on `S`.
 
@@ -205,7 +205,7 @@ theorem ecomplexityOn_le_ecomplexityOn_append_left (f : (Fin n → U) → Fin m 
     ecomplexityOn I S f ≤ ecomplexityOn I S (fun x => Fin.append (f x) (g x))
 ```
 
-`Cslib.Circuits.ecomplexityOn_le_ecomplexityOn_append_right` (theorem, [line 190](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L190))
+`Cslib.Circuits.ecomplexityOn_le_ecomplexityOn_append_right` (theorem, [line 190](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L190))
 
 > Computing `g` alongside `f` on `S` is at least as hard as computing `g` on `S`.
 
@@ -217,20 +217,20 @@ theorem ecomplexityOn_le_ecomplexityOn_append_right (f : (Fin n → U) → Fin m
 
 > ### Complexity on all inputs
 
-`Cslib.Circuits.ecomplexity_le_of_computes` (theorem, [line 199](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L199))
+`Cslib.Circuits.ecomplexity_le_of_computes` (theorem, [line 199](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L199))
 
 ```lean
 theorem ecomplexity_le_of_computes (c : Circuit σ n m) (hc : c.Computes I f) :
     ecomplexity I f ≤ c.size
 ```
 
-`Cslib.Circuits.ecomplexity_ne_top_iff` (theorem, [line 203](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L203))
+`Cslib.Circuits.ecomplexity_ne_top_iff` (theorem, [line 203](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L203))
 
 ```lean
 theorem ecomplexity_ne_top_iff : ecomplexity I f ≠ ⊤ ↔ ∃ c : Circuit σ n m, c.Computes I f
 ```
 
-`Cslib.Circuits.exists_computes_size_eq_ecomplexity` (theorem, [line 208](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L208))
+`Cslib.Circuits.exists_computes_size_eq_ecomplexity` (theorem, [line 208](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L208))
 
 > When some circuit computes `f`, the least size is attained by some (potentially different)
 > circuit.
@@ -240,14 +240,14 @@ theorem exists_computes_size_eq_ecomplexity (h : ∃ c : Circuit σ n m, c.Compu
     ∃ c : Circuit σ n m, c.Computes I f ∧ (c.size : ℕ∞) = ecomplexity I f
 ```
 
-`Cslib.Circuits.ecomplexity_le_iff` (theorem, [line 214](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L214))
+`Cslib.Circuits.ecomplexity_le_iff` (theorem, [line 214](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L214))
 
 ```lean
 theorem ecomplexity_le_iff :
     ecomplexity I f ≤ k ↔ ∃ c : Circuit σ n m, c.Computes I f ∧ c.size ≤ k
 ```
 
-`Cslib.Circuits.le_ecomplexity_iff` (theorem, [line 220](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L220))
+`Cslib.Circuits.le_ecomplexity_iff` (theorem, [line 220](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L220))
 
 > Lower bounds on complexity are exactly lower bounds on the size of every circuit computing
 > the function, including when no such circuit exists.
@@ -257,7 +257,7 @@ theorem le_ecomplexity_iff {k : ℕ∞} :
     k ≤ ecomplexity I f ↔ ∀ c : Circuit σ n m, c.Computes I f → k ≤ c.size
 ```
 
-`Cslib.Circuits.ecomplexity_wiring` (theorem, [line 225](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L225))
+`Cslib.Circuits.ecomplexity_wiring` (theorem, [line 225](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L225))
 
 > Selecting, permuting, or duplicating inputs costs nothing.
 
@@ -266,21 +266,21 @@ theorem ecomplexity_wiring (select : Fin m → Fin n) :
     ecomplexity I (fun x => x ∘ select) = 0
 ```
 
-`Cslib.Circuits.ecomplexity_comp_le` (theorem, [line 229](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L229))
+`Cslib.Circuits.ecomplexity_comp_le` (theorem, [line 229](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L229))
 
 ```lean
 theorem ecomplexity_comp_le (f : (Fin n → U) → Fin m → U) (g : (Fin m → U) → Fin p → U) :
     ecomplexity I (g ∘ f) ≤ ecomplexity I f + ecomplexity I g
 ```
 
-`Cslib.Circuits.ecomplexity_append_le` (theorem, [line 233](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L233))
+`Cslib.Circuits.ecomplexity_append_le` (theorem, [line 233](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L233))
 
 ```lean
 theorem ecomplexity_append_le (f : (Fin n → U) → Fin m → U) (g : (Fin n → U) → Fin p → U) :
     ecomplexity I (fun x => Fin.append (f x) (g x)) ≤ ecomplexity I f + ecomplexity I g
 ```
 
-`Cslib.Circuits.ecomplexity_le_ecomplexity_append_left` (theorem, [line 238](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L238))
+`Cslib.Circuits.ecomplexity_le_ecomplexity_append_left` (theorem, [line 238](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L238))
 
 > Computing `f` alongside `g` is at least as hard as computing `f`.
 
@@ -290,7 +290,7 @@ theorem ecomplexity_le_ecomplexity_append_left (f : (Fin n → U) → Fin m → 
     ecomplexity I f ≤ ecomplexity I (fun x => Fin.append (f x) (g x))
 ```
 
-`Cslib.Circuits.ecomplexity_le_ecomplexity_append_right` (theorem, [line 244](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L244))
+`Cslib.Circuits.ecomplexity_le_ecomplexity_append_right` (theorem, [line 244](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L244))
 
 > Computing `g` alongside `f` is at least as hard as computing `g`.
 
@@ -300,7 +300,7 @@ theorem ecomplexity_le_ecomplexity_append_right (f : (Fin n → U) → Fin m →
     ecomplexity I g ≤ ecomplexity I (fun x => Fin.append (f x) (g x))
 ```
 
-`Cslib.Circuits.Synthesis.ecomplexity_le` (theorem, [line 250](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L250))
+`Cslib.Circuits.Synthesis.ecomplexity_le` (theorem, [line 250](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L250))
 
 > A synthesis bound on the input projections bounds the extended complexity.
 
@@ -311,19 +311,19 @@ theorem Synthesis.ecomplexity_le {f : (Fin n → U) → U} {cost : ℕ}
 
 > ### Over a complete basis
 
-`Cslib.Circuits.ecomplexityOn_ne_top` (theorem, [line 258](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L258))
+`Cslib.Circuits.ecomplexityOn_ne_top` (theorem, [line 258](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L258))
 
 ```lean
 theorem ecomplexityOn_ne_top [I.IsComplete] : ecomplexityOn I S f ≠ ⊤
 ```
 
-`Cslib.Circuits.ecomplexity_ne_top` (theorem, [line 262](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L262))
+`Cslib.Circuits.ecomplexity_ne_top` (theorem, [line 262](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L262))
 
 ```lean
 theorem ecomplexity_ne_top [I.IsComplete] : ecomplexity I f ≠ ⊤
 ```
 
-`Cslib.Circuits.complexityOn` (definition, [line 267](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L267))
+`Cslib.Circuits.complexityOn` (definition, [line 267](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L267))
 
 > The complexity `C^S(f)` of `f` on the support `S` over a complete basis, as a natural
 > number.
@@ -333,7 +333,7 @@ noncomputable def complexityOn (I : Interpretation σ U) [I.IsComplete] (S : Set
     (f : (Fin n → U) → Fin m → U) : ℕ
 ```
 
-`Cslib.Circuits.complexity` (definition, [line 272](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L272))
+`Cslib.Circuits.complexity` (definition, [line 272](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L272))
 
 > The complexity `C(f)` of `f` over a complete basis, as a natural number.
 
@@ -342,19 +342,19 @@ noncomputable def complexity (I : Interpretation σ U) [I.IsComplete]
     (f : (Fin n → U) → Fin m → U) : ℕ
 ```
 
-`Cslib.Circuits.natCast_complexityOn` (theorem, [line 278](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L278))
+`Cslib.Circuits.natCast_complexityOn` (theorem, [line 278](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L278))
 
 ```lean
 theorem natCast_complexityOn : (complexityOn I S f : ℕ∞) = ecomplexityOn I S f
 ```
 
-`Cslib.Circuits.natCast_complexity` (theorem, [line 281](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L281))
+`Cslib.Circuits.natCast_complexity` (theorem, [line 281](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L281))
 
 ```lean
 theorem natCast_complexity : (complexity I f : ℕ∞) = ecomplexity I f
 ```
 
-`Cslib.Circuits.complexityOn_le_of_computesOn` (theorem, [line 285](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L285))
+`Cslib.Circuits.complexityOn_le_of_computesOn` (theorem, [line 285](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L285))
 
 > A circuit computing `f` on `S` bounds its support complexity.
 
@@ -363,7 +363,7 @@ theorem complexityOn_le_of_computesOn (c : Circuit σ n m) (hc : c.ComputesOn I 
     complexityOn I S f ≤ c.size
 ```
 
-`Cslib.Circuits.exists_computesOn_size_eq_complexityOn` (theorem, [line 292](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L292))
+`Cslib.Circuits.exists_computesOn_size_eq_complexityOn` (theorem, [line 292](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L292))
 
 > Over a complete basis the least size on a support is attained.
 
@@ -372,7 +372,7 @@ theorem exists_computesOn_size_eq_complexityOn :
     ∃ c : Circuit σ n m, c.ComputesOn I S f ∧ c.size = complexityOn I S f
 ```
 
-`Cslib.Circuits.complexityOn_le_iff` (theorem, [line 300](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L300))
+`Cslib.Circuits.complexityOn_le_iff` (theorem, [line 300](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L300))
 
 > Support complexity is at most `k` exactly when some circuit of size at most `k` computes
 > the function on the support.
@@ -382,7 +382,7 @@ theorem complexityOn_le_iff :
     complexityOn I S f ≤ k ↔ ∃ c : Circuit σ n m, c.ComputesOn I S f ∧ c.size ≤ k
 ```
 
-`Cslib.Circuits.le_complexityOn_iff` (theorem, [line 307](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L307))
+`Cslib.Circuits.le_complexityOn_iff` (theorem, [line 307](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L307))
 
 > Over a complete basis, lower bounds on support complexity are exactly lower bounds on the
 > size of every circuit computing the function on the support.
@@ -392,14 +392,14 @@ theorem le_complexityOn_iff :
     k ≤ complexityOn I S f ↔ ∀ c : Circuit σ n m, c.ComputesOn I S f → k ≤ c.size
 ```
 
-`Cslib.Circuits.complexity_le_of_computes` (theorem, [line 313](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L313))
+`Cslib.Circuits.complexity_le_of_computes` (theorem, [line 313](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L313))
 
 ```lean
 theorem complexity_le_of_computes (c : Circuit σ n m) (hc : c.Computes I f) :
     complexity I f ≤ c.size
 ```
 
-`Cslib.Circuits.le_size_of_le_complexity` (theorem, [line 318](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L318))
+`Cslib.Circuits.le_size_of_le_complexity` (theorem, [line 318](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L318))
 
 > A lower bound on the complexity is a lower bound on the size of every circuit.
 
@@ -408,7 +408,7 @@ theorem le_size_of_le_complexity (h : k ≤ complexity I f) {c : Circuit σ n m}
     (hc : c.Computes I f) : k ≤ c.size
 ```
 
-`Cslib.Circuits.exists_computes_size_eq_complexity` (theorem, [line 323](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L323))
+`Cslib.Circuits.exists_computes_size_eq_complexity` (theorem, [line 323](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L323))
 
 > Over a complete basis the least size is attained.
 
@@ -417,14 +417,14 @@ theorem exists_computes_size_eq_complexity :
     ∃ c : Circuit σ n m, c.Computes I f ∧ c.size = complexity I f
 ```
 
-`Cslib.Circuits.complexity_le_iff` (theorem, [line 328](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L328))
+`Cslib.Circuits.complexity_le_iff` (theorem, [line 328](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L328))
 
 ```lean
 theorem complexity_le_iff :
     complexity I f ≤ k ↔ ∃ c : Circuit σ n m, c.Computes I f ∧ c.size ≤ k
 ```
 
-`Cslib.Circuits.le_complexity_iff` (theorem, [line 334](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L334))
+`Cslib.Circuits.le_complexity_iff` (theorem, [line 334](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L334))
 
 > Over a complete basis, lower bounds on complexity are exactly lower bounds on the size
 > of every circuit.
@@ -434,13 +434,13 @@ theorem le_complexity_iff :
     k ≤ complexity I f ↔ ∀ c : Circuit σ n m, c.Computes I f → k ≤ c.size
 ```
 
-`Cslib.Circuits.complexityOn_mono` (theorem, [line 338](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L338))
+`Cslib.Circuits.complexityOn_mono` (theorem, [line 338](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L338))
 
 ```lean
 theorem complexityOn_mono (h : S ⊆ T) : complexityOn I S f ≤ complexityOn I T f
 ```
 
-`Cslib.Circuits.complexityOn_congr` (theorem, [line 344](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L344))
+`Cslib.Circuits.complexityOn_congr` (theorem, [line 344](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L344))
 
 > Complexity on a support depends only on the values of the function on the support.
 
@@ -448,7 +448,7 @@ theorem complexityOn_mono (h : S ⊆ T) : complexityOn I S f ≤ complexityOn I 
 theorem complexityOn_congr (h : Set.EqOn f f' S) : complexityOn I S f = complexityOn I S f'
 ```
 
-`Cslib.Circuits.complexityOn_le_complexity` (theorem, [line 350](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L350))
+`Cslib.Circuits.complexityOn_le_complexity` (theorem, [line 350](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L350))
 
 > Restricting the inputs to a support cannot increase complexity.
 
@@ -456,7 +456,7 @@ theorem complexityOn_congr (h : Set.EqOn f f' S) : complexityOn I S f = complexi
 theorem complexityOn_le_complexity : complexityOn I S f ≤ complexity I f
 ```
 
-`Cslib.Circuits.complexityOn_wiring` (theorem, [line 354](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L354))
+`Cslib.Circuits.complexityOn_wiring` (theorem, [line 354](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L354))
 
 > Selecting, permuting, or duplicating inputs costs nothing.
 
@@ -465,14 +465,14 @@ theorem complexityOn_wiring (select : Fin m → Fin n) :
     complexityOn I S (fun x => x ∘ select) = 0
 ```
 
-`Cslib.Circuits.complexityOn_comp_le` (theorem, [line 360](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L360))
+`Cslib.Circuits.complexityOn_comp_le` (theorem, [line 360](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L360))
 
 ```lean
 theorem complexityOn_comp_le (f : (Fin n → U) → Fin m → U) (g : (Fin m → U) → Fin p → U) :
     complexityOn I S (g ∘ f) ≤ complexityOn I S f + complexityOn I (f '' S) g
 ```
 
-`Cslib.Circuits.complexityOn_append_le` (theorem, [line 366](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L366))
+`Cslib.Circuits.complexityOn_append_le` (theorem, [line 366](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L366))
 
 ```lean
 theorem complexityOn_append_le (f : (Fin n → U) → Fin m → U) (g : (Fin n → U) → Fin p → U) :
@@ -480,7 +480,7 @@ theorem complexityOn_append_le (f : (Fin n → U) → Fin m → U) (g : (Fin n �
       complexityOn I S f + complexityOn I S g
 ```
 
-`Cslib.Circuits.complexityOn_le_complexityOn_append_left` (theorem, [line 374](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L374))
+`Cslib.Circuits.complexityOn_le_complexityOn_append_left` (theorem, [line 374](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L374))
 
 > Computing `f` alongside `g` on `S` is at least as hard as computing `f` on `S`.
 
@@ -490,7 +490,7 @@ theorem complexityOn_le_complexityOn_append_left (f : (Fin n → U) → Fin m �
     complexityOn I S f ≤ complexityOn I S (fun x => Fin.append (f x) (g x))
 ```
 
-`Cslib.Circuits.complexityOn_le_complexityOn_append_right` (theorem, [line 382](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L382))
+`Cslib.Circuits.complexityOn_le_complexityOn_append_right` (theorem, [line 382](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L382))
 
 > Computing `g` alongside `f` on `S` is at least as hard as computing `g` on `S`.
 
@@ -500,7 +500,7 @@ theorem complexityOn_le_complexityOn_append_right (f : (Fin n → U) → Fin m �
     complexityOn I S g ≤ complexityOn I S (fun x => Fin.append (f x) (g x))
 ```
 
-`Cslib.Circuits.complexity_wiring` (theorem, [line 390](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L390))
+`Cslib.Circuits.complexity_wiring` (theorem, [line 390](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L390))
 
 > Selecting, permuting, or duplicating inputs costs nothing.
 
@@ -509,7 +509,7 @@ theorem complexity_wiring (select : Fin m → Fin n) :
     complexity I (fun x => x ∘ select) = 0
 ```
 
-`Cslib.Circuits.complexity_comp_le` (theorem, [line 395](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L395))
+`Cslib.Circuits.complexity_comp_le` (theorem, [line 395](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L395))
 
 > Computing a composite costs at most the sum of the complexities of its two functions.
 
@@ -518,7 +518,7 @@ theorem complexity_comp_le (f : (Fin n → U) → Fin m → U) (g : (Fin m → U
     complexity I (g ∘ f) ≤ complexity I f + complexity I g
 ```
 
-`Cslib.Circuits.complexity_append_le` (theorem, [line 400](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L400))
+`Cslib.Circuits.complexity_append_le` (theorem, [line 400](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L400))
 
 > Computing two functions side by side costs at most the sum of their complexities.
 
@@ -527,7 +527,7 @@ theorem complexity_append_le (f : (Fin n → U) → Fin m → U) (g : (Fin n →
     complexity I (fun x => Fin.append (f x) (g x)) ≤ complexity I f + complexity I g
 ```
 
-`Cslib.Circuits.complexity_le_complexity_append_left` (theorem, [line 405](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L405))
+`Cslib.Circuits.complexity_le_complexity_append_left` (theorem, [line 405](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L405))
 
 > Computing `f` alongside `g` is at least as hard as computing `f`.
 
@@ -537,7 +537,7 @@ theorem complexity_le_complexity_append_left (f : (Fin n → U) → Fin m → U)
     complexity I f ≤ complexity I (fun x => Fin.append (f x) (g x))
 ```
 
-`Cslib.Circuits.complexity_le_complexity_append_right` (theorem, [line 411](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L411))
+`Cslib.Circuits.complexity_le_complexity_append_right` (theorem, [line 411](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L411))
 
 > Computing `g` alongside `f` is at least as hard as computing `g`.
 
@@ -547,7 +547,7 @@ theorem complexity_le_complexity_append_right (f : (Fin n → U) → Fin m → U
     complexity I g ≤ complexity I (fun x => Fin.append (f x) (g x))
 ```
 
-`Cslib.Circuits.Synthesis.complexity_le` (theorem, [line 417](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean#L417))
+`Cslib.Circuits.Synthesis.complexity_le` (theorem, [line 417](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean#L417))
 
 > A synthesis bound on the input projections bounds the complexity.
 
@@ -566,5 +566,5 @@ theorem Synthesis.complexity_le {f : (Fin n → U) → U} {cost : ℕ}
 
 ## Sources
 
-- [Cslib/Computability/Circuit/Complexity.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Complexity.lean)
+- [Cslib/Computability/Circuit/Complexity.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Complexity.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.Circuit.Complexity.json)

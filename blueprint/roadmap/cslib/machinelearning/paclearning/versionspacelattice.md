@@ -7,7 +7,7 @@ proof: formalized
 
 # Version Space Lattice
 
-`Cslib.MachineLearning.PACLearning.VersionSpaceLattice`, in [Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean), by Dhruv Gupta.
+`Cslib.MachineLearning.PACLearning.VersionSpaceLattice`, in [Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean), by Dhruv Gupta.
 
 > The collection of all version spaces of a concept
 > class is a ∩-closed family with top `C`, the *version space lattice* of Mitchell (1982).
@@ -32,7 +32,7 @@ proof: formalized
 > * [Mitchell1982]
 > * [Mitchell1997]
 
-`Cslib.MachineLearning.PACLearning.versionSpace_append` (theorem, [line 48](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L48))
+`Cslib.MachineLearning.PACLearning.versionSpace_append` (theorem, [line 48](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L48))
 
 > *The version-space meet law.* The version space of an appended sample is the
 > intersection of the version spaces of the two parts: constraints accumulate by
@@ -44,7 +44,7 @@ theorem versionSpace_append {m n : ℕ} (C : ConceptClass α β)
     VersionSpace C (Fin.append S T) = VersionSpace C S ∩ VersionSpace C T
 ```
 
-`Cslib.MachineLearning.PACLearning.VersionSpaces` (definition, [line 69](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L69))
+`Cslib.MachineLearning.PACLearning.VersionSpaces` (definition, [line 69](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L69))
 
 > The family of all version spaces of a concept class, over labeled samples of every
 > size.
@@ -53,7 +53,7 @@ theorem versionSpace_append {m n : ℕ} (C : ConceptClass α β)
 def VersionSpaces (C : ConceptClass α β) : Set (ConceptClass α β)
 ```
 
-`Cslib.MachineLearning.PACLearning.mem_versionSpaces_iff` (theorem, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L73))
+`Cslib.MachineLearning.PACLearning.mem_versionSpaces_iff` (theorem, [line 73](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L73))
 
 > Membership in the version-space family unfolds to a witnessing sample.
 
@@ -62,7 +62,7 @@ theorem mem_versionSpaces_iff {C V : ConceptClass α β} :
     V ∈ VersionSpaces C ↔ ∃ (m : ℕ) (S : LabeledSample α β m), V = VersionSpace C S
 ```
 
-`Cslib.MachineLearning.PACLearning.self_mem_versionSpaces` (theorem, [line 78](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L78))
+`Cslib.MachineLearning.PACLearning.self_mem_versionSpaces` (theorem, [line 78](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L78))
 
 > The whole class is a version space (of the empty sample) which means the family has top `C`.
 
@@ -70,7 +70,7 @@ theorem mem_versionSpaces_iff {C V : ConceptClass α β} :
 theorem self_mem_versionSpaces (C : ConceptClass α β) : C ∈ VersionSpaces C
 ```
 
-`Cslib.MachineLearning.PACLearning.inter_mem_versionSpaces` (theorem, [line 83](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L83))
+`Cslib.MachineLearning.PACLearning.inter_mem_versionSpaces` (theorem, [line 83](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L83))
 
 > The version-space family is closed under intersection (append the witnessing
 > samples).
@@ -81,7 +81,7 @@ theorem inter_mem_versionSpaces {C U V : ConceptClass α β}
     U ∩ V ∈ VersionSpaces C
 ```
 
-`Cslib.MachineLearning.PACLearning.versionSpaces_subset_powerset` (theorem, [line 92](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L92))
+`Cslib.MachineLearning.PACLearning.versionSpaces_subset_powerset` (theorem, [line 92](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L92))
 
 > Every version space is a subset of the class: the family lives in the powerset
 > of `C`.
@@ -91,7 +91,7 @@ theorem versionSpaces_subset_powerset (C : ConceptClass α β) :
     VersionSpaces C ⊆ 𝒫 C
 ```
 
-`Cslib.MachineLearning.PACLearning.versionSpaces_finite` (theorem, [line 98](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L98))
+`Cslib.MachineLearning.PACLearning.versionSpaces_finite` (theorem, [line 98](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L98))
 
 > A finite concept class has finitely many version spaces.
 
@@ -100,7 +100,7 @@ theorem versionSpaces_finite {C : ConceptClass α β} (hC : C.Finite) :
     (VersionSpaces C).Finite
 ```
 
-`Cslib.MachineLearning.PACLearning.versionSpaces_ncard_le` (theorem, [line 104](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L104))
+`Cslib.MachineLearning.PACLearning.versionSpaces_ncard_le` (theorem, [line 104](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean#L104))
 
 > A finite concept class has at most `2 ^ C.ncard` version spaces: the lattice embeds
 > in the powerset.
@@ -116,5 +116,5 @@ theorem versionSpaces_ncard_le {C : ConceptClass α β} (hC : C.Finite) :
 
 ## Sources
 
-- [Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean)
+- [Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.MachineLearning.PACLearning.VersionSpaceLattice.json)

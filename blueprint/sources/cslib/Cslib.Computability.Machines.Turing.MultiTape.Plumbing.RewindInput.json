@@ -2,19 +2,20 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
+ "rev": "8279282593a9c0903f6632ff173309b06808747f",
  "module": "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RewindInput",
  "file": "Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindInput.lean",
  "public": [
-  {"name": "Turing.MultiTapeTM.RewindState", "kind": "inductive", "line": 44},
-  {"name": "Turing.MultiTapeTM.rewindInput", "kind": "def", "line": 59},
-  {"name": "Turing.MultiTapeTM.runFrom_rewindInput", "kind": "theorem", "line": 101},
-  {"name": "Turing.MultiTapeTM.exists_runPath_rewindInput", "kind": "theorem", "line": 114}
+  {"name": "Turing.MultiTapeTM.RewindState", "kind": "inductive", "line": 48},
+  {"name": "Turing.MultiTapeTM.rewindInputTransition", "kind": "def", "line": 61},
+  {"name": "Turing.MultiTapeTM.rewindInput", "kind": "def", "line": 71},
+  {"name": "Turing.MultiTapeTM.runFrom_rewindInput", "kind": "theorem", "line": 109},
+  {"name": "Turing.MultiTapeTM.exists_runPath_rewindInput", "kind": "theorem", "line": 122}
  ],
  "private": [
-  {"name": "Turing.MultiTapeTM.inputAction", "kind": "abbrev", "line": 53},
-  {"name": "Turing.MultiTapeTM.Rewind.step_eq", "kind": "lemma", "line": 71},
-  {"name": "Turing.MultiTapeTM.Rewind.runFrom_walk", "kind": "lemma", "line": 82}
+  {"name": "Turing.MultiTapeTM.inputAction", "kind": "abbrev", "line": 57},
+  {"name": "Turing.MultiTapeTM.Rewind.step_eq", "kind": "lemma", "line": 79},
+  {"name": "Turing.MultiTapeTM.Rewind.runFrom_walk", "kind": "lemma", "line": 90}
  ],
  "missing": [],
  "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."

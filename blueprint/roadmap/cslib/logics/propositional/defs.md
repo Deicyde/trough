@@ -7,7 +7,7 @@ proof: formalized
 
 # Propositions and theories
 
-`Cslib.Logics.Propositional.Defs`, in [Cslib/Logics/Propositional/Defs.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean), by Thomas Waring.
+`Cslib.Logics.Propositional.Defs`, in [Cslib/Logics/Propositional/Defs.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean), by Thomas Waring.
 
 > ## Main definitions
 >
@@ -29,7 +29,7 @@ proof: formalized
 >
 > * [J. Avigad, *Mathematical Logic and Computation*][Avigad2022]
 
-`Cslib.Logic.PL.Proposition` (inductive type, [line 43](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L43))
+`Cslib.Logic.PL.Proposition` (inductive type, [line 43](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L43))
 
 > Propositions.
 
@@ -48,13 +48,13 @@ inductive Proposition (Atom : Type u) : Type u where
 deriving DecidableEq
 ```
 
-`Cslib.Logic.PL.instBotProposition` (instance, [line 56](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L56))
+`Cslib.Logic.PL.instBotProposition` (instance, [line 56](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L56))
 
 ```lean
 instance instBotProposition : Bot (Proposition Atom)
 ```
 
-`Cslib.Logic.PL.Proposition.neg` (abbreviation, [line 58](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L58))
+`Cslib.Logic.PL.Proposition.neg` (abbreviation, [line 58](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L58))
 
 > We view negation as a defined connective ¬A := A → ⊥
 
@@ -62,7 +62,7 @@ instance instBotProposition : Bot (Proposition Atom)
 abbrev Proposition.neg : Proposition Atom → Proposition Atom
 ```
 
-`Cslib.Logic.PL.Proposition.verum` (abbreviation, [line 61](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L61))
+`Cslib.Logic.PL.Proposition.verum` (abbreviation, [line 61](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L61))
 
 > A fixed choice of a derivable proposition (of course any two are equivalent).
 
@@ -70,19 +70,19 @@ abbrev Proposition.neg : Proposition Atom → Proposition Atom
 abbrev Proposition.verum : Proposition Atom
 ```
 
-`Cslib.Logic.PL.instTopProposition` (instance, [line 63](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L63))
+`Cslib.Logic.PL.instTopProposition` (instance, [line 63](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L63))
 
 ```lean
 instance instTopProposition : Top (Proposition Atom)
 ```
 
-`Cslib.Logic.PL.Proposition.not_eq` (lemma, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L73))
+`Cslib.Logic.PL.Proposition.not_eq` (lemma, [line 73](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L73))
 
 ```lean
 lemma Proposition.not_eq (A : Proposition Atom) : (A → ⊥) = ¬ A
 ```
 
-`Cslib.Logic.PL.Proposition.subst` (definition, [line 77](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L77))
+`Cslib.Logic.PL.Proposition.subst` (definition, [line 77](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L77))
 
 > Substitute each atom in a proposition for a proposition, possibly changing the atomic
 > language.
@@ -92,7 +92,7 @@ def Proposition.subst {Atom Atom' : Type*} (f : Atom → Proposition Atom') :
     Proposition Atom → Proposition Atom'
 ```
 
-`Cslib.Logic.PL.IPL` (abbreviation, [line 91](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L91))
+`Cslib.Logic.PL.IPL` (abbreviation, [line 91](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L91))
 
 > The empty collection of axioms corresponds to intuitionistic propositional logic.
 
@@ -100,7 +100,7 @@ def Proposition.subst {Atom Atom' : Type*} (f : Atom → Proposition Atom') :
 abbrev IPL (Atom : Type u) : Set (Proposition Atom)
 ```
 
-`Cslib.Logic.PL.CPL` (abbreviation, [line 94](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L94))
+`Cslib.Logic.PL.CPL` (abbreviation, [line 94](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L94))
 
 > Classical logic adds double negation elimination.
 
@@ -108,13 +108,13 @@ abbrev IPL (Atom : Type u) : Set (Proposition Atom)
 abbrev CPL (Atom : Type u) : Set (Proposition Atom)
 ```
 
-`Cslib.Logic.PL.dne_mem_cpl` (lemma, [line 98](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L98))
+`Cslib.Logic.PL.dne_mem_cpl` (lemma, [line 98](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L98))
 
 ```lean
 lemma dne_mem_cpl (A : Proposition Atom) : (¬¬A → A) ∈ CPL Atom
 ```
 
-`Cslib.Logic.PL.LEM` (definition, [line 101](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L101))
+`Cslib.Logic.PL.LEM` (definition, [line 101](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L101))
 
 > The axiom system consisting of instances of LEM.
 
@@ -122,13 +122,13 @@ lemma dne_mem_cpl (A : Proposition Atom) : (¬¬A → A) ∈ CPL Atom
 def LEM (Atom : Type u) : Set (Proposition Atom)
 ```
 
-`Cslib.Logic.PL.mem_lem` (lemma, [line 105](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L105))
+`Cslib.Logic.PL.mem_lem` (lemma, [line 105](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L105))
 
 ```lean
 lemma mem_lem (A : Proposition Atom) : (A ∨ ¬ A) ∈ LEM Atom
 ```
 
-`Cslib.Logic.PL.Peirce` (definition, [line 108](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L108))
+`Cslib.Logic.PL.Peirce` (definition, [line 108](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L108))
 
 > The axiom system consisting of instances of Peirce's law.
 
@@ -136,7 +136,7 @@ lemma mem_lem (A : Proposition Atom) : (A ∨ ¬ A) ∈ LEM Atom
 def Peirce (Atom : Type u) : Set (Proposition Atom)
 ```
 
-`Cslib.Logic.PL.mem_peirce` (lemma, [line 113](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean#L113))
+`Cslib.Logic.PL.mem_peirce` (lemma, [line 113](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean#L113))
 
 ```lean
 lemma mem_peirce (A B : Proposition Atom) : (((A → B) → A) → A) ∈ Peirce Atom
@@ -148,5 +148,5 @@ lemma mem_peirce (A B : Proposition Atom) : (((A → B) → A) → A) ∈ Peirce
 
 ## Sources
 
-- [Cslib/Logics/Propositional/Defs.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Propositional/Defs.lean)
+- [Cslib/Logics/Propositional/Defs.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Propositional/Defs.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Logics.Propositional.Defs.json)

@@ -1,6 +1,6 @@
 # DA
 
-8 modules under `Cslib/Computability/Automata/DA/`, with 50 public declarations.
+8 modules under `Cslib/Computability/Automata/DA/`, with 51 public declarations.
 
 - [Deterministic Automata](basic.md)
 - [Deterministic Buchi automata](buchi.md)

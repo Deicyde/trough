@@ -1,0 +1,30 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "8279282593a9c0903f6632ff173309b06808747f",
+ "module": "Cslib.Computability.Machines.WordRAM.Defs",
+ "file": "Cslib/Computability/Machines/WordRAM/Defs.lean",
+ "public": [
+  {"name": "Cslib.WordRAM.Cond", "kind": "inductive", "line": 40},
+  {"name": "Cslib.WordRAM.Instr", "kind": "inductive", "line": 49},
+  {"name": "Cslib.WordRAM.Instr.const", "kind": "abbrev", "line": 84},
+  {"name": "Cslib.WordRAM.Instr.bin", "kind": "abbrev", "line": 88},
+  {"name": "Cslib.WordRAM.Instr.width", "kind": "abbrev", "line": 92},
+  {"name": "Cslib.WordRAM.Program", "kind": "abbrev", "line": 97},
+  {"name": "Cslib.WordRAM.Data", "kind": "structure", "line": 103},
+  {"name": "Cslib.WordRAM.Data.setReg", "kind": "def", "line": 111},
+  {"name": "Cslib.WordRAM.Data.setMem", "kind": "def", "line": 116},
+  {"name": "Cslib.WordRAM.State", "kind": "structure", "line": 121},
+  {"name": "Cslib.WordRAM.Cond.Holds", "kind": "def", "line": 129},
+  {"name": "Cslib.WordRAM.Data.init", "kind": "def", "line": 143},
+  {"name": "Cslib.WordRAM.State.init", "kind": "def", "line": 149},
+  {"name": "Cslib.WordRAM.Data.init_mem_zero", "kind": "theorem", "line": 160},
+  {"name": "Cslib.WordRAM.Data.init_mem_of_ne_zero", "kind": "theorem", "line": 165},
+  {"name": "Cslib.WordRAM.Data.init_mem_ofNat_succ", "kind": "theorem", "line": 172},
+  {"name": "Cslib.WordRAM.Data.init_mem_ofNat_succ_of_lt", "kind": "theorem", "line": 182}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

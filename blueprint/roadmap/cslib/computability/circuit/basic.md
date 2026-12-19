@@ -7,7 +7,7 @@ proof: formalized
 
 # Circuits
 
-`Cslib.Computability.Circuit.Basic`, in [Cslib/Computability/Circuit/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean), by Samuel Schlesinger.
+`Cslib.Computability.Circuit.Basic`, in [Cslib/Computability/Circuit/Basic.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean), by Samuel Schlesinger.
 
 > A circuit is a straight-line `Program` together with a choice of output wires.
 > Any input or internal-gate wire may be designated as an output, and designating
@@ -30,7 +30,7 @@ proof: formalized
 > * [S. Arora and B. Barak, *Computational Complexity: A Modern Approach*,
 >   Section 6.1][AroraBarak09]
 
-`Cslib.Circuits.Circuit` (structure, [line 46](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L46))
+`Cslib.Circuits.Circuit` (structure, [line 46](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L46))
 
 > A straight-line program with designated output wires.
 
@@ -44,14 +44,14 @@ structure Circuit (σ : Signature) (inputCount outputCount : Nat) where
   outputs : Fin outputCount → Wire inputCount size
 ```
 
-`Cslib.Circuits.Circuit.ext` (theorem, [line 55](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L55))
+`Cslib.Circuits.Circuit.ext` (theorem, [line 55](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L55))
 
 ```lean
 protected theorem Circuit.ext {c₁ c₂ : Circuit σ inputCount outputCount} (hsize : c₁.size = c₂.size)
     (hp : c₁.program = hsize ▸ c₂.program) (ho : c₁.outputs = hsize ▸ c₂.outputs) : c₁ = c₂
 ```
 
-`Cslib.Circuits.Circuit.wiring` (definition, [line 65](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L65))
+`Cslib.Circuits.Circuit.wiring` (definition, [line 65](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L65))
 
 > The zero-gate circuit whose outputs are the inputs chosen by `select`. Projections,
 > duplications, and permutations of the inputs cost no gates.
@@ -61,7 +61,7 @@ def Circuit.wiring (σ : Signature) (select : Fin outputCount → Fin inputCount
     Circuit σ inputCount outputCount
 ```
 
-`Cslib.Circuits.Circuit.id` (abbreviation, [line 70](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L70))
+`Cslib.Circuits.Circuit.id` (abbreviation, [line 70](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L70))
 
 > The zero-gate identity circuit, whose outputs are its inputs.
 
@@ -69,28 +69,28 @@ def Circuit.wiring (σ : Signature) (select : Fin outputCount → Fin inputCount
 protected abbrev Circuit.id (σ : Signature) (inputCount : Nat) : Circuit σ inputCount inputCount
 ```
 
-`Cslib.Circuits.Circuit.size_wiring` (theorem, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L73))
+`Cslib.Circuits.Circuit.size_wiring` (theorem, [line 73](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L73))
 
 ```lean
 theorem Circuit.size_wiring (select : Fin outputCount → Fin inputCount) :
     (wiring σ select).size = 0
 ```
 
-`Cslib.Circuits.Circuit.program_wiring` (theorem, [line 76](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L76))
+`Cslib.Circuits.Circuit.program_wiring` (theorem, [line 76](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L76))
 
 ```lean
 theorem Circuit.program_wiring (select : Fin outputCount → Fin inputCount) :
     (wiring σ select).program = .empty
 ```
 
-`Cslib.Circuits.Circuit.outputs_wiring` (theorem, [line 79](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L79))
+`Cslib.Circuits.Circuit.outputs_wiring` (theorem, [line 79](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L79))
 
 ```lean
 theorem Circuit.outputs_wiring (select : Fin outputCount → Fin inputCount) :
     (wiring σ select).outputs = .input ∘ select
 ```
 
-`Cslib.Circuits.Circuit.mapInputs` (definition, [line 84](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L84))
+`Cslib.Circuits.Circuit.mapInputs` (definition, [line 84](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L84))
 
 > Map the inputs of a circuit through a function.
 
@@ -99,7 +99,7 @@ def Circuit.mapInputs {inputCount' : ℕ} (f : Fin inputCount → Fin inputCount
     (c : Circuit σ inputCount outputCount) : Circuit σ inputCount' outputCount
 ```
 
-`Cslib.Circuits.Circuit.mapInputs_id` (theorem, [line 90](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L90))
+`Cslib.Circuits.Circuit.mapInputs_id` (theorem, [line 90](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L90))
 
 ```lean
 theorem Circuit.mapInputs_id :
@@ -107,7 +107,7 @@ theorem Circuit.mapInputs_id :
       Circuit σ inputCount outputCount → Circuit σ inputCount outputCount) = id
 ```
 
-`Cslib.Circuits.Circuit.mapInputs_mapInputs` (theorem, [line 97](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L97))
+`Cslib.Circuits.Circuit.mapInputs_mapInputs` (theorem, [line 97](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L97))
 
 ```lean
 theorem Circuit.mapInputs_mapInputs {inputCount' inputCount'' : ℕ}
@@ -115,7 +115,7 @@ theorem Circuit.mapInputs_mapInputs {inputCount' inputCount'' : ℕ}
     (c : Circuit σ inputCount outputCount) : (c.mapInputs f).mapInputs g = c.mapInputs (g ∘ f)
 ```
 
-`Cslib.Circuits.Circuit.comapOutputs` (definition, [line 104](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L104))
+`Cslib.Circuits.Circuit.comapOutputs` (definition, [line 104](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L104))
 
 > Map the outputs of a circuit through a function.
 
@@ -124,7 +124,7 @@ def Circuit.comapOutputs {outputCount' : ℕ} (f : Fin outputCount' → Fin outp
     (c : Circuit σ inputCount outputCount) : Circuit σ inputCount outputCount'
 ```
 
-`Cslib.Circuits.Circuit.comapOutputs_id` (theorem, [line 110](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L110))
+`Cslib.Circuits.Circuit.comapOutputs_id` (theorem, [line 110](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L110))
 
 ```lean
 theorem Circuit.comapOutputs_id :
@@ -132,7 +132,7 @@ theorem Circuit.comapOutputs_id :
       Circuit σ inputCount outputCount → Circuit σ inputCount outputCount) = id
 ```
 
-`Cslib.Circuits.Circuit.comapOutputs_comapOutputs` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L115))
+`Cslib.Circuits.Circuit.comapOutputs_comapOutputs` (theorem, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L115))
 
 ```lean
 theorem Circuit.comapOutputs_comapOutputs {outputCount' outputCount'' : ℕ}
@@ -141,7 +141,7 @@ theorem Circuit.comapOutputs_comapOutputs {outputCount' outputCount'' : ℕ}
     (c.comapOutputs f).comapOutputs g = c.comapOutputs (f ∘ g)
 ```
 
-`Cslib.Circuits.Circuit.FanInAtMost` (definition, [line 122](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L122))
+`Cslib.Circuits.Circuit.FanInAtMost` (definition, [line 122](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L122))
 
 > Every gate in a circuit has at most `r` arguments.
 
@@ -149,7 +149,7 @@ theorem Circuit.comapOutputs_comapOutputs {outputCount' outputCount'' : ℕ}
 def Circuit.FanInAtMost (c : Circuit σ inputCount outputCount) (r : Nat) : Prop
 ```
 
-`Cslib.Circuits.Circuit.instDecidableFanInAtMost` (instance, [line 126](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L126))
+`Cslib.Circuits.Circuit.instDecidableFanInAtMost` (instance, [line 126](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L126))
 
 > Bounded fan-in is decidable for every concrete circuit.
 
@@ -159,14 +159,14 @@ instance Circuit.instDecidableFanInAtMost
     (r : Nat) : Decidable (c.FanInAtMost r)
 ```
 
-`Cslib.Circuits.Circuit.fanInAtMost_wiring` (theorem, [line 131](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L131))
+`Cslib.Circuits.Circuit.fanInAtMost_wiring` (theorem, [line 131](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L131))
 
 ```lean
 theorem Circuit.fanInAtMost_wiring (select : Fin outputCount → Fin inputCount)
     (r : Nat) : (Circuit.wiring σ select).FanInAtMost r
 ```
 
-`Cslib.Circuits.Circuit.outputDepths` (definition, [line 135](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L135))
+`Cslib.Circuits.Circuit.outputDepths` (definition, [line 135](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L135))
 
 > The depth of every designated output wire in a circuit.
 
@@ -175,7 +175,7 @@ def Circuit.outputDepths (c : Circuit σ inputCount outputCount) :
     Fin outputCount → Nat
 ```
 
-`Cslib.Circuits.Circuit.depth` (definition, [line 140](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L140))
+`Cslib.Circuits.Circuit.depth` (definition, [line 140](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L140))
 
 > The maximum depth of a designated output wire in a circuit.
 
@@ -183,21 +183,21 @@ def Circuit.outputDepths (c : Circuit σ inputCount outputCount) :
 def Circuit.depth (c : Circuit σ inputCount outputCount) : Nat
 ```
 
-`Cslib.Circuits.Circuit.outputDepths_wiring` (theorem, [line 144](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L144))
+`Cslib.Circuits.Circuit.outputDepths_wiring` (theorem, [line 144](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L144))
 
 ```lean
 theorem Circuit.outputDepths_wiring (select : Fin outputCount → Fin inputCount) :
     (Circuit.wiring σ select).outputDepths = fun _ => 0
 ```
 
-`Cslib.Circuits.Circuit.depth_wiring` (theorem, [line 147](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L147))
+`Cslib.Circuits.Circuit.depth_wiring` (theorem, [line 147](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L147))
 
 ```lean
 theorem Circuit.depth_wiring (select : Fin outputCount → Fin inputCount) :
     (Circuit.wiring σ select).depth = 0
 ```
 
-`Cslib.Circuits.Circuit.eval` (definition, [line 157](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L157))
+`Cslib.Circuits.Circuit.eval` (definition, [line 157](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L157))
 
 > Read the designated output wires after evaluating the program.
 
@@ -208,7 +208,7 @@ def Circuit.eval
     (x : Fin inputCount → U) : Fin outputCount → U
 ```
 
-`Cslib.Circuits.Circuit.inputSupport` (definition, [line 164](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L164))
+`Cslib.Circuits.Circuit.inputSupport` (definition, [line 164](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L164))
 
 > The original inputs that can reach a designated output.
 
@@ -217,7 +217,7 @@ def Circuit.inputSupport
     (c : Circuit σ inputCount outputCount) : Finset (Fin inputCount)
 ```
 
-`Cslib.Circuits.Circuit.mem_inputSupport` (theorem, [line 168](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L168))
+`Cslib.Circuits.Circuit.mem_inputSupport` (theorem, [line 168](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L168))
 
 ```lean
 theorem Circuit.mem_inputSupport
@@ -227,7 +227,7 @@ theorem Circuit.mem_inputSupport
       ∃ output, input ∈ c.program.wireSupport (c.outputs output)
 ```
 
-`Cslib.Circuits.Circuit.dependsOn_eval` (theorem, [line 176](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L176))
+`Cslib.Circuits.Circuit.dependsOn_eval` (theorem, [line 176](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L176))
 
 > Circuit evaluation depends only on the inputs that can reach an output.
 
@@ -238,7 +238,7 @@ theorem Circuit.dependsOn_eval
     DependsOn (c.eval interpretation) (c.inputSupport : Set (Fin inputCount))
 ```
 
-`Cslib.Circuits.Circuit.eval_wiring` (theorem, [line 187](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L187))
+`Cslib.Circuits.Circuit.eval_wiring` (theorem, [line 187](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L187))
 
 > Output `j` of a wiring circuit is input `select j`.
 
@@ -248,7 +248,7 @@ theorem Circuit.eval_wiring (select : Fin outputCount → Fin inputCount)
     (Circuit.wiring σ select).eval interpretation input = input ∘ select
 ```
 
-`Cslib.Circuits.Circuit.eval_mapInputs` (theorem, [line 192](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L192))
+`Cslib.Circuits.Circuit.eval_mapInputs` (theorem, [line 192](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L192))
 
 > Evaluating a circuit with relabeled inputs precomposes its input valuation.
 
@@ -259,7 +259,7 @@ theorem Circuit.eval_mapInputs {inputCount' : ℕ}
     (c.mapInputs f).eval i inputs = c.eval i (inputs ∘ f)
 ```
 
-`Cslib.Circuits.Circuit.eval_comapOutputs` (theorem, [line 200](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L200))
+`Cslib.Circuits.Circuit.eval_comapOutputs` (theorem, [line 200](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L200))
 
 > Selecting output wires selects the corresponding values after evaluation.
 
@@ -270,7 +270,7 @@ theorem Circuit.eval_comapOutputs {outputCount' : ℕ}
     (c.comapOutputs f).eval i inputs = c.eval i inputs ∘ f
 ```
 
-`Cslib.Circuits.Circuit.Computes` (definition, [line 206](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L206))
+`Cslib.Circuits.Circuit.Computes` (definition, [line 206](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L206))
 
 > A circuit computes `f` when its outputs agree with `f` on every input.
 
@@ -280,7 +280,7 @@ def Circuit.Computes (c : Circuit σ inputCount outputCount)
     Prop
 ```
 
-`Cslib.Circuits.single` (definition, [line 213](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L213))
+`Cslib.Circuits.single` (definition, [line 213](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L213))
 
 > A single-valued function as a function with one output, which is what a circuit with one
 > output computes.
@@ -289,14 +289,14 @@ def Circuit.Computes (c : Circuit σ inputCount outputCount)
 def single (f : (Fin inputCount → U) → U) : (Fin inputCount → U) → Fin 1 → U
 ```
 
-`Cslib.Circuits.single_apply` (theorem, [line 216](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L216))
+`Cslib.Circuits.single_apply` (theorem, [line 216](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L216))
 
 ```lean
 theorem single_apply (f : (Fin inputCount → U) → U) (x : Fin inputCount → U)
     (i : Fin 1) : single f x i = f x
 ```
 
-`Cslib.Circuits.Circuit.ComputesOn` (definition, [line 222](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L222))
+`Cslib.Circuits.Circuit.ComputesOn` (definition, [line 222](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L222))
 
 > A circuit computes `f` on the support `S` when its outputs agree with `f` on every input in
 > `S`; what `f` does outside `S` does not matter.
@@ -307,7 +307,7 @@ def Circuit.ComputesOn (c : Circuit σ inputCount outputCount)
     (f : (Fin inputCount → U) → Fin outputCount → U) : Prop
 ```
 
-`Cslib.Circuits.Circuit.computesOn_univ_iff` (theorem, [line 228](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L228))
+`Cslib.Circuits.Circuit.computesOn_univ_iff` (theorem, [line 228](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L228))
 
 > Computing on every input is computing.
 
@@ -317,7 +317,7 @@ theorem Circuit.computesOn_univ_iff (c : Circuit σ inputCount outputCount)
     c.ComputesOn interpretation Set.univ f ↔ c.Computes interpretation f
 ```
 
-`Cslib.Circuits.Circuit.Computes.computesOn` (theorem, [line 235](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L235))
+`Cslib.Circuits.Circuit.Computes.computesOn` (theorem, [line 235](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L235))
 
 > A circuit that computes `f` computes it on every support.
 
@@ -328,7 +328,7 @@ theorem Circuit.Computes.computesOn {c : Circuit σ inputCount outputCount}
     c.ComputesOn interpretation S f
 ```
 
-`Cslib.Circuits.Circuit.wiring_computes` (theorem, [line 242](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L242))
+`Cslib.Circuits.Circuit.wiring_computes` (theorem, [line 242](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L242))
 
 > A wiring circuit computes the selection of its inputs.
 
@@ -338,7 +338,7 @@ theorem Circuit.wiring_computes (select : Fin outputCount → Fin inputCount)
     (Circuit.wiring σ select).Computes interpretation fun x => x ∘ select
 ```
 
-`Cslib.Circuits.Circuit.map_eval` (theorem, [line 249](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L249))
+`Cslib.Circuits.Circuit.map_eval` (theorem, [line 249](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L249))
 
 > Evaluating a circuit commutes with a homomorphism.
 
@@ -352,7 +352,7 @@ theorem Circuit.map_eval
     h.map ∘ c.eval i₁ x = c.eval i₂ (h.map ∘ x)
 ```
 
-`Cslib.Circuits.Circuit.computation` (definition, [line 260](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L260))
+`Cslib.Circuits.Circuit.computation` (definition, [line 260](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L260))
 
 > All internal-gate values followed by the designated output values.
 
@@ -363,7 +363,7 @@ def Circuit.computation
     (x : Fin inputCount → U) : Fin (c.size + outputCount) → U
 ```
 
-`Cslib.Circuits.Circuit.trace` (definition, [line 268](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean#L268))
+`Cslib.Circuits.Circuit.trace` (definition, [line 268](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean#L268))
 
 > The input and internal-gate values followed by the designated outputs.
 
@@ -380,5 +380,5 @@ def Circuit.trace
 
 ## Sources
 
-- [Cslib/Computability/Circuit/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Basic.lean)
+- [Cslib/Computability/Circuit/Basic.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Basic.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.Circuit.Basic.json)

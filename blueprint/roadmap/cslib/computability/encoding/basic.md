@@ -7,7 +7,7 @@ proof: formalized
 
 # Default encodings
 
-`Cslib.Computability.Encoding.Basic`, in [Cslib/Computability/Encoding/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean), by Christian Reitwiessner.
+`Cslib.Computability.Encoding.Basic`, in [Cslib/Computability/Encoding/Basic.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean), by Christian Reitwiessner.
 
 > Provides default encodings and encoding combinators for basic Lean types such as natural numbers,
 > finite types, products, dependent pairs, sums, options and lists into Boolean words.
@@ -46,7 +46,7 @@ proof: formalized
 >
 > * [K. Weihrauch, *Computable Analysis*][Weihrauch2000]
 
-`Cslib.Encoding.encDelimited` (definition, [line 64](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L64))
+`Cslib.Encoding.encDelimited` (definition, [line 64](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L64))
 
 > Wraps every code word of an encoding with `delimit`, so that it can be followed by further
 > data.
@@ -57,7 +57,7 @@ def encDelimited (enc : α ↪ List Bool) : α ↪ List Bool
 
 > ### Basic types
 
-`Cslib.Encoding.encBool` (definition, [line 71](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L71))
+`Cslib.Encoding.encBool` (definition, [line 71](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L71))
 
 > A Boolean is encoded by its single bit.
 
@@ -65,7 +65,7 @@ def encDelimited (enc : α ↪ List Bool) : α ↪ List Bool
 def encBool : Bool ↪ List Bool
 ```
 
-`Cslib.Encoding.encBits` (definition, [line 76](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L76))
+`Cslib.Encoding.encBits` (definition, [line 76](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L76))
 
 > Boolean words already are codes.
 
@@ -73,7 +73,7 @@ def encBool : Bool ↪ List Bool
 def encBits : List Bool ↪ List Bool
 ```
 
-`Nat.bits_injective` (theorem, [line 79](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L79))
+`Nat.bits_injective` (theorem, [line 79](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L79))
 
 > `Nat.bits` is injective. Candidate for upstreaming to `Mathlib.Data.Nat.Bits`.
 
@@ -81,19 +81,19 @@ def encBits : List Bool ↪ List Bool
 theorem _root_.Nat.bits_injective : Function.Injective Nat.bits
 ```
 
-`Nat.bits_inj` (theorem, [line 85](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L85))
+`Nat.bits_inj` (theorem, [line 85](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L85))
 
 ```lean
 theorem _root_.Nat.bits_inj {m n : ℕ} : m.bits = n.bits ↔ m = n
 ```
 
-`Nat.bits_eq_nil` (theorem, [line 88](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L88))
+`Nat.bits_eq_nil` (theorem, [line 88](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L88))
 
 ```lean
 theorem _root_.Nat.bits_eq_nil {n : ℕ} : n.bits = [] ↔ n = 0
 ```
 
-`Cslib.Encoding.encNat` (definition, [line 93](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L93))
+`Cslib.Encoding.encNat` (definition, [line 93](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L93))
 
 > A natural number is encoded in binary, least significant bit first, as `Nat.bits`.
 
@@ -103,7 +103,7 @@ def encNat : ℕ ↪ List Bool
 
 > ### Finite types
 
-`Cslib.Encoding.encFin` (definition, [line 99](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L99))
+`Cslib.Encoding.encFin` (definition, [line 99](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L99))
 
 > `Fin n` is encoded in binary as a fixed-width code of `Nat.clog 2 n` bits, least significant
 > bit first.
@@ -112,20 +112,20 @@ def encNat : ℕ ↪ List Bool
 def encFin (n : ℕ) : Fin n ↪ List Bool
 ```
 
-`Cslib.Encoding.encFin_apply` (theorem, [line 106](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L106))
+`Cslib.Encoding.encFin_apply` (theorem, [line 106](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L106))
 
 ```lean
 theorem encFin_apply (n : ℕ) (a : Fin n) :
     encFin n a = (List.range (Nat.clog 2 n)).map (a.val.testBit ·)
 ```
 
-`Cslib.Encoding.length_encFin` (theorem, [line 110](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L110))
+`Cslib.Encoding.length_encFin` (theorem, [line 110](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L110))
 
 ```lean
 theorem length_encFin (n : ℕ) (a : Fin n) : (encFin n a).length = Nat.clog 2 n
 ```
 
-`Cslib.Encoding.getElem_encFin` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L115))
+`Cslib.Encoding.getElem_encFin` (theorem, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L115))
 
 > The `i`-th bit of the code is the `i`-th bit of the number.
 
@@ -134,7 +134,7 @@ theorem getElem_encFin (n : ℕ) (a : Fin n) (i : ℕ) (h : i < (encFin n a).len
     (encFin n a)[i] = a.val.testBit i
 ```
 
-`Cslib.Encoding.encFin_eq_nil` (theorem, [line 121](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L121))
+`Cslib.Encoding.encFin_eq_nil` (theorem, [line 121](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L121))
 
 > Types with at most one element are encoded as the empty word.
 
@@ -142,7 +142,7 @@ theorem getElem_encFin (n : ℕ) (a : Fin n) (i : ℕ) (h : i < (encFin n a).len
 theorem encFin_eq_nil {n : ℕ} (h : n ≤ 1) (a : Fin n) : encFin n a = []
 ```
 
-`Cslib.Encoding.encFintype` (definition, [line 128](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L128))
+`Cslib.Encoding.encFintype` (definition, [line 128](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L128))
 
 > A finite type is encoded with the fixed width `Nat.clog 2 (Fintype.card α)` through
 > `Fintype.equivFin`. The enumeration is not computable and depends on the `Fintype` instance, so
@@ -153,21 +153,21 @@ theorem encFin_eq_nil {n : ℕ} (h : n ≤ 1) (a : Fin n) : encFin n a = []
 noncomputable def encFintype (α : Type*) [Fintype α] : α ↪ List Bool
 ```
 
-`Cslib.Encoding.encFintype_apply` (theorem, [line 131](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L131))
+`Cslib.Encoding.encFintype_apply` (theorem, [line 131](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L131))
 
 ```lean
 theorem encFintype_apply [Fintype α] (a : α) :
     encFintype α a = encFin _ (Fintype.equivFin α a)
 ```
 
-`Cslib.Encoding.length_encFintype` (theorem, [line 135](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L135))
+`Cslib.Encoding.length_encFintype` (theorem, [line 135](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L135))
 
 ```lean
 theorem length_encFintype [Fintype α] (a : α) :
     (encFintype α a).length = Nat.clog 2 (Fintype.card α)
 ```
 
-`Cslib.Encoding.encFintype_eq_nil` (theorem, [line 141](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L141))
+`Cslib.Encoding.encFintype_eq_nil` (theorem, [line 141](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L141))
 
 > Subsingletons are encoded as the empty word via `encFintype`.
 
@@ -175,7 +175,7 @@ theorem length_encFintype [Fintype α] (a : α) :
 theorem encFintype_eq_nil [Fintype α] [Subsingleton α] (a : α) : encFintype α a = []
 ```
 
-`Cslib.Encoding.encSubsingleton` (definition, [line 147](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L147))
+`Cslib.Encoding.encSubsingleton` (definition, [line 147](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L147))
 
 > A type with at most one element, such as a proposition, is encoded as the empty word. Unlike
 > `encFintype`, this is computable and needs no `Fintype` instance.
@@ -184,7 +184,7 @@ theorem encFintype_eq_nil [Fintype α] [Subsingleton α] (a : α) : encFintype �
 def encSubsingleton (α : Sort*) [Subsingleton α] : α ↪ List Bool
 ```
 
-`Cslib.Encoding.encFintype_eq_encSubsingleton` (theorem, [line 151](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L151))
+`Cslib.Encoding.encFintype_eq_encSubsingleton` (theorem, [line 151](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L151))
 
 > On finite subsingletons, `encSubsingleton` agrees with `encFintype`.
 
@@ -195,7 +195,7 @@ theorem encFintype_eq_encSubsingleton [Fintype α] [Subsingleton α] :
 
 > ### Combinators
 
-`Cslib.Encoding.encProd` (definition, [line 161](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L161))
+`Cslib.Encoding.encProd` (definition, [line 161](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L161))
 
 > A product is encoded as the delimited first component followed by the second component.
 > Only the first component is delimited since the second one extends to the end of the code word;
@@ -205,7 +205,7 @@ theorem encFintype_eq_encSubsingleton [Fintype α] [Subsingleton α] :
 def encProd (enc₁ : α ↪ List Bool) (enc₂ : β ↪ List Bool) : α × β ↪ List Bool
 ```
 
-`Cslib.Encoding.encSigma` (definition, [line 168](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L168))
+`Cslib.Encoding.encSigma` (definition, [line 168](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L168))
 
 > A dependent pair is encoded as the delimited first component followed by the second component,
 > encoded under the encoding selected by the first component. As for `encProd`, only the first
@@ -216,7 +216,7 @@ def encSigma {β : α → Type*} (enc₁ : α ↪ List Bool) (enc₂ : ∀ a, β
     (a : α) × β a ↪ List Bool
 ```
 
-`Cslib.Encoding.encProd_eq_encSigma` (theorem, [line 178](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L178))
+`Cslib.Encoding.encProd_eq_encSigma` (theorem, [line 178](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L178))
 
 > A product is a dependent pair with a constant second type.
 
@@ -225,7 +225,7 @@ theorem encProd_eq_encSigma (enc₁ : α ↪ List Bool) (enc₂ : β ↪ List Bo
     encProd enc₁ enc₂ p = encSigma enc₁ (fun _ => enc₂) ⟨p.1, p.2⟩
 ```
 
-`Cslib.Encoding.encSum` (definition, [line 184](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L184))
+`Cslib.Encoding.encSum` (definition, [line 184](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L184))
 
 > A sum is encoded by a tag bit, `false` for `inl` and `true` for `inr`, followed by the code of
 > the component. A tag bit is used instead of a delimiter since it has a fixed length and does not
@@ -235,7 +235,7 @@ theorem encProd_eq_encSigma (enc₁ : α ↪ List Bool) (enc₂ : β ↪ List Bo
 def encSum (enc₁ : α ↪ List Bool) (enc₂ : β ↪ List Bool) : α ⊕ β ↪ List Bool
 ```
 
-`Cslib.Encoding.encOption` (definition, [line 189](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L189))
+`Cslib.Encoding.encOption` (definition, [line 189](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L189))
 
 > An option is encoded as the sum `Unit ⊕ α`: `none` is encoded as `[false]` and `some a` as
 > `true` followed by the code of `a`.
@@ -244,7 +244,7 @@ def encSum (enc₁ : α ↪ List Bool) (enc₂ : β ↪ List Bool) : α ⊕ β �
 def encOption (enc : α ↪ List Bool) : Option α ↪ List Bool
 ```
 
-`Cslib.Encoding.encList` (definition, [line 194](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L194))
+`Cslib.Encoding.encList` (definition, [line 194](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L194))
 
 > A list is encoded as the concatenation of the delimited codes of its elements.
 
@@ -252,54 +252,54 @@ def encOption (enc : α ↪ List Bool) : Option α ↪ List Bool
 def encList (enc : α ↪ List Bool) : List α ↪ List Bool
 ```
 
-`Cslib.Encoding.encSum_inl` (theorem, [line 204](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L204))
+`Cslib.Encoding.encSum_inl` (theorem, [line 204](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L204))
 
 ```lean
 theorem encSum_inl (enc₁ : α ↪ List Bool) (enc₂ : β ↪ List Bool) (a : α) :
     encSum enc₁ enc₂ (.inl a) = false :: enc₁ a
 ```
 
-`Cslib.Encoding.encSum_inr` (theorem, [line 207](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L207))
+`Cslib.Encoding.encSum_inr` (theorem, [line 207](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L207))
 
 ```lean
 theorem encSum_inr (enc₁ : α ↪ List Bool) (enc₂ : β ↪ List Bool) (b : β) :
     encSum enc₁ enc₂ (.inr b) = true :: enc₂ b
 ```
 
-`Cslib.Encoding.encOption_none` (theorem, [line 211](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L211))
+`Cslib.Encoding.encOption_none` (theorem, [line 211](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L211))
 
 ```lean
 theorem encOption_none (enc : α ↪ List Bool) : encOption enc none = [false]
 ```
 
-`Cslib.Encoding.encOption_some` (theorem, [line 213](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L213))
+`Cslib.Encoding.encOption_some` (theorem, [line 213](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L213))
 
 ```lean
 theorem encOption_some (enc : α ↪ List Bool) (a : α) :
     encOption enc (some a) = true :: enc a
 ```
 
-`Cslib.Encoding.encList_nil` (theorem, [line 216](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L216))
+`Cslib.Encoding.encList_nil` (theorem, [line 216](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L216))
 
 ```lean
 theorem encList_nil (enc : α ↪ List Bool) : encList enc [] = []
 ```
 
-`Cslib.Encoding.encList_cons` (theorem, [line 218](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L218))
+`Cslib.Encoding.encList_cons` (theorem, [line 218](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L218))
 
 ```lean
 theorem encList_cons (enc : α ↪ List Bool) (a : α) (l : List α) :
     encList enc (a :: l) = delimit (enc a) ++ encList enc l
 ```
 
-`Cslib.Encoding.encList_singleton` (theorem, [line 221](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L221))
+`Cslib.Encoding.encList_singleton` (theorem, [line 221](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L221))
 
 ```lean
 theorem encList_singleton (enc : α ↪ List Bool) (a : α) :
     encList enc [a] = delimit (enc a)
 ```
 
-`Cslib.Encoding.encList_append` (theorem, [line 225](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L225))
+`Cslib.Encoding.encList_append` (theorem, [line 225](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L225))
 
 ```lean
 theorem encList_append (enc : α ↪ List Bool) (l l' : List α) :
@@ -308,14 +308,14 @@ theorem encList_append (enc : α ↪ List Bool) (l l' : List α) :
 
 > ### Lengths
 
-`Cslib.Encoding.length_encProd` (theorem, [line 231](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L231))
+`Cslib.Encoding.length_encProd` (theorem, [line 231](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L231))
 
 ```lean
 theorem length_encProd (enc₁ : α ↪ List Bool) (enc₂ : β ↪ List Bool) (p : α × β) :
     (encProd enc₁ enc₂ p).length = 2 * (enc₁ p.1).length + 1 + (enc₂ p.2).length
 ```
 
-`Cslib.Encoding.length_encSigma` (theorem, [line 235](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L235))
+`Cslib.Encoding.length_encSigma` (theorem, [line 235](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L235))
 
 ```lean
 theorem length_encSigma {β : α → Type*} (enc₁ : α ↪ List Bool) (enc₂ : ∀ a, β a ↪ List Bool)
@@ -323,7 +323,7 @@ theorem length_encSigma {β : α → Type*} (enc₁ : α ↪ List Bool) (enc₂ 
     (encSigma enc₁ enc₂ x).length = 2 * (enc₁ x.1).length + 1 + (enc₂ x.1 x.2).length
 ```
 
-`Cslib.Encoding.length_encSum` (theorem, [line 240](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L240))
+`Cslib.Encoding.length_encSum` (theorem, [line 240](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L240))
 
 ```lean
 theorem length_encSum (enc₁ : α ↪ List Bool) (enc₂ : β ↪ List Bool) (x : α ⊕ β) :
@@ -331,27 +331,27 @@ theorem length_encSum (enc₁ : α ↪ List Bool) (enc₂ : β ↪ List Bool) (x
       x.elim (fun a => (enc₁ a).length + 1) (fun b => (enc₂ b).length + 1)
 ```
 
-`Cslib.Encoding.length_encOption` (theorem, [line 245](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L245))
+`Cslib.Encoding.length_encOption` (theorem, [line 245](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L245))
 
 ```lean
 theorem length_encOption (enc : α ↪ List Bool) (o : Option α) :
     (encOption enc o).length = o.elim 1 (fun a => (enc a).length + 1)
 ```
 
-`Cslib.Encoding.length_encOption_none` (theorem, [line 249](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L249))
+`Cslib.Encoding.length_encOption_none` (theorem, [line 249](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L249))
 
 ```lean
 theorem length_encOption_none (enc : α ↪ List Bool) : (encOption enc none).length = 1
 ```
 
-`Cslib.Encoding.length_encOption_some` (theorem, [line 251](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L251))
+`Cslib.Encoding.length_encOption_some` (theorem, [line 251](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L251))
 
 ```lean
 theorem length_encOption_some (enc : α ↪ List Bool) (a : α) :
     (encOption enc (some a)).length = (enc a).length + 1
 ```
 
-`Cslib.Encoding.length_encList` (theorem, [line 255](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L255))
+`Cslib.Encoding.length_encList` (theorem, [line 255](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L255))
 
 > Each element contributes twice the length of its code plus one delimiter bit.
 
@@ -360,7 +360,7 @@ theorem length_encList (enc : α ↪ List Bool) (l : List α) :
     (encList enc l).length = 2 * (l.map fun a => (enc a).length).sum + l.length
 ```
 
-`Cslib.Encoding.length_le_length_encList` (theorem, [line 260](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L260))
+`Cslib.Encoding.length_le_length_encList` (theorem, [line 260](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L260))
 
 > Delimiters account for at least one bit per list element, even for empty element codes.
 
@@ -371,7 +371,7 @@ theorem length_le_length_encList (enc : α ↪ List Bool) (l : List α) :
 
 > ### Realizers
 
-`Cslib.Encoding.Realizes` (definition, [line 270](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean#L270))
+`Cslib.Encoding.Realizes` (definition, [line 270](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean#L270))
 
 > A function `g` on Boolean words realizes `f` with respect to the given encodings if it maps
 > the code of every `a` to the code of `f a`. The complexity of `f` relative to these encodings is
@@ -389,5 +389,5 @@ def Realizes (g : List Bool → List Bool) (f : α → β) (encIn : α ↪ List 
 
 ## Sources
 
-- [Cslib/Computability/Encoding/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Encoding/Basic.lean)
+- [Cslib/Computability/Encoding/Basic.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Encoding/Basic.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.Encoding.Basic.json)

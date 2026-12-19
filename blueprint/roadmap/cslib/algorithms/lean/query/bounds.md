@@ -7,12 +7,12 @@ proof: formalized
 
 # Upper and Lower Bounds for Query Complexity
 
-`Cslib.Algorithms.Lean.Query.Bounds`, in [Cslib/Algorithms/Lean/Query/Bounds.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Bounds.lean), by Sebastian Graf, Kim Morrison, Shreyas Srinivas.
+`Cslib.Algorithms.Lean.Query.Bounds`, in [Cslib/Algorithms/Lean/Query/Bounds.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Bounds.lean), by Sebastian Graf, Kim Morrison, Shreyas Srinivas.
 
 > Definitions of upper and lower bounds on the number of queries a program makes,
 > quantified over oracles.
 
-`Cslib.Query.UpperBound` (definition, [line 25](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Bounds.lean#L25))
+`Cslib.Query.UpperBound` (definition, [line 25](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Bounds.lean#L25))
 
 > Upper bound: for all oracles, inputs of size ≤ n make at most `bound n` queries.
 
@@ -21,7 +21,7 @@ def UpperBound (prog : α → FreeM Q β)
     (size : α → Nat) (bound : Nat → Nat) : Prop
 ```
 
-`Cslib.Query.LowerBound` (definition, [line 32](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Bounds.lean#L32))
+`Cslib.Query.LowerBound` (definition, [line 32](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Bounds.lean#L32))
 
 > Lower bound: for every size n, there exists an input of size at most n and an oracle
 > making the program perform ≥ `bound n` queries.
@@ -31,7 +31,7 @@ def LowerBound (prog : α → FreeM Q β)
     (size : α → Nat) (bound : Nat → Nat) : Prop
 ```
 
-`Cslib.Query.UpperBound.of_pointwise` (theorem, [line 39](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Bounds.lean#L39))
+`Cslib.Query.UpperBound.of_pointwise` (theorem, [line 39](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Bounds.lean#L39))
 
 > To prove an `UpperBound` with a monotone bound function, it suffices to bound the
 > query count of each input by `bound` at its own size.
@@ -44,7 +44,7 @@ theorem UpperBound.of_pointwise {prog : α → FreeM Q β} {size : α → Nat} {
     UpperBound prog size bound
 ```
 
-`Cslib.Query.LowerBound.le_upperBound` (theorem, [line 48](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Bounds.lean#L48))
+`Cslib.Query.LowerBound.le_upperBound` (theorem, [line 48](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Bounds.lean#L48))
 
 > A lower bound for a program never exceeds an upper bound for the same program and
 > size function.
@@ -60,5 +60,5 @@ theorem LowerBound.le_upperBound {prog : α → FreeM Q β} {size : α → Nat} 
 
 ## Sources
 
-- [Cslib/Algorithms/Lean/Query/Bounds.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Bounds.lean)
+- [Cslib/Algorithms/Lean/Query/Bounds.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Bounds.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Algorithms.Lean.Query.Bounds.json)

@@ -7,7 +7,7 @@ proof: formalized
 
 # URM Execution Semantics
 
-`Cslib.Computability.URM.Execution`, in [Cslib/Computability/URM/Execution.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean), by Jesse Alama.
+`Cslib.Computability.URM.Execution`, in [Cslib/Computability/URM/Execution.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean), by Jesse Alama.
 
 > Single-step and multi-step execution semantics for URMs.
 >
@@ -37,7 +37,7 @@ proof: formalized
 > - `step_confluent`: The step relation is confluent (from determinism)
 > - `haltsWithResult_iff_eval`: `p ↓ inputs ≫ result ↔ eval p inputs = Part.some result`
 
-`Cslib.URM.Step` (inductive type, [line 61](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L61))
+`Cslib.URM.Step` (inductive type, [line 61](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L61))
 
 > Single-step execution relation for URMs.
 >
@@ -69,7 +69,7 @@ inductive Step : State → State → Prop where
       Step s ⟨s.pc + 1, s.regs⟩
 ```
 
-`Cslib.URM.Steps` (abbreviation, [line 81](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L81))
+`Cslib.URM.Steps` (abbreviation, [line 81](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L81))
 
 > Multi-step execution: the reflexive-transitive closure of `Step`.
 
@@ -77,7 +77,7 @@ inductive Step : State → State → Prop where
 abbrev Steps : State → State → Prop
 ```
 
-`Cslib.URM.Step.deterministic` (theorem, [line 89](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L89))
+`Cslib.URM.Step.deterministic` (theorem, [line 89](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L89))
 
 > The step relation is deterministic: each state has at most one successor.
 
@@ -85,7 +85,7 @@ abbrev Steps : State → State → Prop
 theorem deterministic : Relator.RightUnique (Step p)
 ```
 
-`Cslib.URM.Step.no_step_of_halted` (theorem, [line 92](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L92))
+`Cslib.URM.Step.no_step_of_halted` (theorem, [line 92](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L92))
 
 > A halted state has no successor in the step relation.
 
@@ -93,7 +93,7 @@ theorem deterministic : Relator.RightUnique (Step p)
 theorem no_step_of_halted {s s' : State} (hhalted : s.isHalted p) : ¬Step p s s'
 ```
 
-`Cslib.URM.Step.preserves_register` (theorem, [line 99](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L99))
+`Cslib.URM.Step.preserves_register` (theorem, [line 99](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L99))
 
 > A single step preserves registers not written to by the current instruction.
 >
@@ -109,7 +109,7 @@ theorem preserves_register {s s' : State} {r : ℕ}
 
 > ### Step Properties
 
-`Cslib.URM.isHalted_iff_normal` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L115))
+`Cslib.URM.isHalted_iff_normal` (theorem, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L115))
 
 > A state is halted iff it is normal (has no successor) in the reduction system.
 
@@ -118,7 +118,7 @@ theorem isHalted_iff_normal {p : Program} {s : State} :
     s.isHalted p ↔ Relation.Normal (Step p) s
 ```
 
-`Cslib.URM.step_confluent` (theorem, [line 137](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L137))
+`Cslib.URM.step_confluent` (theorem, [line 137](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L137))
 
 > The step relation is confluent.
 
@@ -126,7 +126,7 @@ theorem isHalted_iff_normal {p : Program} {s : State} :
 theorem step_confluent (p : Program) : Relation.Confluent (Step p)
 ```
 
-`Cslib.URM.Steps.preserves_register` (theorem, [line 146](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L146))
+`Cslib.URM.Steps.preserves_register` (theorem, [line 146](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L146))
 
 > Multi-step execution preserves registers not written by any executed instruction.
 
@@ -137,7 +137,7 @@ theorem preserves_register {s s' : State} {r : ℕ}
     s'.regs.read r = s.regs.read r
 ```
 
-`Cslib.URM.Steps.eq_of_halts` (theorem, [line 158](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L158))
+`Cslib.URM.Steps.eq_of_halts` (theorem, [line 158](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L158))
 
 > If two halted states are reachable from the same start, they are equal.
 >
@@ -150,7 +150,7 @@ theorem eq_of_halts {init s₁ s₂ : State}
     (h2 : Steps p init s₂) (hh2 : s₂.isHalted p) : s₁ = s₂
 ```
 
-`Cslib.URM.Halts` (definition, [line 174](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L174))
+`Cslib.URM.Halts` (definition, [line 174](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L174))
 
 > A program halts on given inputs if execution reaches a halted state.
 >
@@ -161,7 +161,7 @@ theorem eq_of_halts {init s₁ s₂ : State}
 def Halts (inputs : List ℕ) : Prop
 ```
 
-`Cslib.URM.halts_iff_normalizable` (theorem, [line 178](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L178))
+`Cslib.URM.halts_iff_normalizable` (theorem, [line 178](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L178))
 
 > Halting is equivalent to normalizability in the reduction system.
 
@@ -170,7 +170,7 @@ theorem halts_iff_normalizable {p : Program} {inputs : List ℕ} :
     Halts p inputs ↔ Relation.Normalizable (Step p) (State.init inputs)
 ```
 
-`Cslib.URM.Diverges` (definition, [line 183](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L183))
+`Cslib.URM.Diverges` (definition, [line 183](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L183))
 
 > A program diverges on given inputs if it does not halt.
 
@@ -178,7 +178,7 @@ theorem halts_iff_normalizable {p : Program} {inputs : List ℕ} :
 def Diverges (inputs : List ℕ) : Prop
 ```
 
-`Cslib.URM.HaltsWithResult` (definition, [line 186](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L186))
+`Cslib.URM.HaltsWithResult` (definition, [line 186](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L186))
 
 > A program halts on given inputs with a specific result in R[0].
 
@@ -186,7 +186,7 @@ def Diverges (inputs : List ℕ) : Prop
 def HaltsWithResult (inputs : List ℕ) (result : ℕ) : Prop
 ```
 
-`Cslib.URM.HaltsWithResult.toHalts` (theorem, [line 202](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L202))
+`Cslib.URM.HaltsWithResult.toHalts` (theorem, [line 202](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L202))
 
 > If a program halts with a result, it halts.
 
@@ -195,7 +195,7 @@ theorem toHalts {inputs : List ℕ} {result : ℕ}
     (h : p ↓ inputs ≫ result) : p ↓ inputs
 ```
 
-`Cslib.URM.evalState` (definition, [line 210](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L210))
+`Cslib.URM.evalState` (definition, [line 210](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L210))
 
 > Evaluation returning the full halting state.
 
@@ -203,7 +203,7 @@ theorem toHalts {inputs : List ℕ} {result : ℕ}
 noncomputable def evalState (inputs : List ℕ) : Part State
 ```
 
-`Cslib.URM.evalState_spec` (theorem, [line 214](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L214))
+`Cslib.URM.evalState_spec` (theorem, [line 214](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L214))
 
 > Specification: the state from evalState satisfies Steps and isHalted.
 
@@ -213,7 +213,7 @@ theorem evalState_spec {inputs : List ℕ} (h : (evalState p inputs).Dom) :
     Steps p (State.init inputs) s ∧ s.isHalted p
 ```
 
-`Cslib.URM.Halts.toHaltsWithResult` (theorem, [line 224](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L224))
+`Cslib.URM.Halts.toHaltsWithResult` (theorem, [line 224](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L224))
 
 > If a program halts, it halts with the output of the final state.
 
@@ -222,7 +222,7 @@ theorem toHaltsWithResult {inputs : List ℕ} (h : p ↓ inputs) :
     p ↓ inputs ≫ ((evalState p inputs).get h).regs.output
 ```
 
-`Cslib.URM.eval` (definition, [line 234](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L234))
+`Cslib.URM.eval` (definition, [line 234](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L234))
 
 > Evaluation as a partial function using `Part`.
 > Defined when the program halts, returning the value in register 0.
@@ -231,7 +231,7 @@ theorem toHaltsWithResult {inputs : List ℕ} (h : p ↓ inputs) :
 noncomputable def eval (inputs : List ℕ) : Part ℕ
 ```
 
-`Cslib.URM.haltsWithResult_iff_eval` (theorem, [line 238](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L238))
+`Cslib.URM.haltsWithResult_iff_eval` (theorem, [line 238](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L238))
 
 > A program halts with result `a` iff evaluation returns `Part.some a`.
 
@@ -240,7 +240,7 @@ theorem haltsWithResult_iff_eval {inputs : List ℕ} {result : ℕ} :
     p ↓ inputs ≫ result ↔ eval p inputs = Part.some result
 ```
 
-`Cslib.URM.ProgramEquiv` (definition, [line 254](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L254))
+`Cslib.URM.ProgramEquiv` (definition, [line 254](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L254))
 
 > Two programs are equivalent if they produce the same result for all inputs.
 
@@ -248,7 +248,7 @@ theorem haltsWithResult_iff_eval {inputs : List ℕ} {result : ℕ} :
 def ProgramEquiv (p q : Program) : Prop
 ```
 
-`Cslib.URM.ProgramEquiv.equivalence` (theorem, [line 258](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean#L258))
+`Cslib.URM.ProgramEquiv.equivalence` (theorem, [line 258](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean#L258))
 
 > Program equivalence is an equivalence relation.
 
@@ -267,5 +267,5 @@ theorem ProgramEquiv.equivalence : Equivalence ProgramEquiv
 
 ## Sources
 
-- [Cslib/Computability/URM/Execution.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/URM/Execution.lean)
+- [Cslib/Computability/URM/Execution.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/URM/Execution.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.URM.Execution.json)

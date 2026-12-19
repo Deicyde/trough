@@ -7,7 +7,7 @@ proof: formalized
 
 # Relations: Definitions
 
-`Cslib.Foundations.Relation.Defs`, in [Cslib/Foundations/Relation/Defs.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean), by Fabrizio Montesi, Thomas Waring, Chris Henson.
+`Cslib.Foundations.Relation.Defs`, in [Cslib/Foundations/Relation/Defs.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean), by Fabrizio Montesi, Thomas Waring, Chris Henson.
 
 > Additional properties and constructions relating to unbundled relations, extending
 > `Mathlib.Logic.Relation`. Many of these definitions have more general equivalents for relation
@@ -21,7 +21,7 @@ proof: formalized
 
 > ### Operations on relations
 
-`Relation.emptyHRelation` (definition, [line 33](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L33))
+`Relation.emptyHRelation` (definition, [line 33](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L33))
 
 > The empty (heterogeneous) relation, which always returns `False`.
 
@@ -29,7 +29,7 @@ proof: formalized
 def emptyHRelation {α : Sort u} {β : Sort v} (_ : α) (_ : β)
 ```
 
-`Relation.dom` (definition, [line 36](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L36))
+`Relation.dom` (definition, [line 36](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L36))
 
 > Domain of a relation.
 
@@ -37,7 +37,7 @@ def emptyHRelation {α : Sort u} {β : Sort v} (_ : α) (_ : β)
 def dom (r : α → β → Prop) : Set α
 ```
 
-`Relation.cod` (definition, [line 39](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L39))
+`Relation.cod` (definition, [line 39](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L39))
 
 > Codomain of a relation, aka range.
 
@@ -45,7 +45,7 @@ def dom (r : α → β → Prop) : Set α
 def cod (r : α → β → Prop) : Set β
 ```
 
-`Relation.Join₂` (definition, [line 42](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L42))
+`Relation.Join₂` (definition, [line 42](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L42))
 
 > Generalisation of `Join` to two relations.
 
@@ -53,7 +53,7 @@ def cod (r : α → β → Prop) : Set β
 def Join₂ (r₁ r₂ : α → α → Prop) (a b : α) : Prop
 ```
 
-`Relation.MJoin` (abbreviation, [line 47](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L47))
+`Relation.MJoin` (abbreviation, [line 47](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L47))
 
 > The join of the reflexive transitive closure. This is not named in Mathlib, but see
 > `#loogle Relation.Join (Relation.ReflTransGen ?r)`
@@ -62,7 +62,7 @@ def Join₂ (r₁ r₂ : α → α → Prop) (a b : α) : Prop
 abbrev MJoin (r : α → α → Prop)
 ```
 
-`Relation.UpTo` (definition, [line 50](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L50))
+`Relation.UpTo` (definition, [line 50](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L50))
 
 > The relation `r` 'up to' the relation `s`.
 
@@ -70,7 +70,7 @@ abbrev MJoin (r : α → α → Prop)
 def UpTo (r s : α → α → Prop) : α → α → Prop
 ```
 
-`Relation.Preserves` (definition, [line 53](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L53))
+`Relation.Preserves` (definition, [line 53](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L53))
 
 > Relation `r` preserves predicate `P`.
 
@@ -80,7 +80,7 @@ def Preserves (r : α → α → Prop) (P : α → Prop) : Prop
 
 > ### Confluence and commutation properties
 
-`Relation.Diamond` (abbreviation, [line 58](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L58))
+`Relation.Diamond` (abbreviation, [line 58](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L58))
 
 > A relation has the diamond property when all reductions with a common origin are joinable
 
@@ -88,7 +88,7 @@ def Preserves (r : α → α → Prop) (P : α → Prop) : Prop
 abbrev Diamond (r : α → α → Prop)
 ```
 
-`Relation.DiamondCommute` (abbreviation, [line 61](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L61))
+`Relation.DiamondCommute` (abbreviation, [line 61](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L61))
 
 > Generalization of `Diamond` to two relations.
 
@@ -96,7 +96,7 @@ abbrev Diamond (r : α → α → Prop)
 abbrev DiamondCommute (r₁ r₂ : α → α → Prop)
 ```
 
-`Relation.Confluent` (abbreviation, [line 65](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L65))
+`Relation.Confluent` (abbreviation, [line 65](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L65))
 
 > A relation is confluent when its reflexive transitive closure has the diamond property.
 
@@ -104,7 +104,7 @@ abbrev DiamondCommute (r₁ r₂ : α → α → Prop)
 abbrev Confluent (r : α → α → Prop)
 ```
 
-`Relation.Commute` (abbreviation, [line 68](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L68))
+`Relation.Commute` (abbreviation, [line 68](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L68))
 
 > Generalization of `Confluent` to two relations.
 
@@ -112,7 +112,7 @@ abbrev Confluent (r : α → α → Prop)
 abbrev Commute (r₁ r₂ : α → α → Prop)
 ```
 
-`Relation.SemiConfluent` (abbreviation, [line 72](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L72))
+`Relation.SemiConfluent` (abbreviation, [line 72](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L72))
 
 > A relation is semi-confluent when single and multiple steps with common origin
 > are multi-joinable.
@@ -121,7 +121,7 @@ abbrev Commute (r₁ r₂ : α → α → Prop)
 abbrev SemiConfluent (r : α → α → Prop)
 ```
 
-`Relation.SemiCommute` (abbreviation, [line 76](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L76))
+`Relation.SemiCommute` (abbreviation, [line 76](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L76))
 
 > Generalisation of `SemiConfluent` to two relations.
 
@@ -129,7 +129,7 @@ abbrev SemiConfluent (r : α → α → Prop)
 abbrev SemiCommute (r₁ r₂ : α → α → Prop)
 ```
 
-`Relation.ChurchRosser` (abbreviation, [line 80](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L80))
+`Relation.ChurchRosser` (abbreviation, [line 80](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L80))
 
 > A relation has the Church Rosser property when equivalence implies multi-joinability.
 
@@ -137,7 +137,7 @@ abbrev SemiCommute (r₁ r₂ : α → α → Prop)
 abbrev ChurchRosser (r : α → α → Prop)
 ```
 
-`Relation.LocallyConfluent` (abbreviation, [line 83](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L83))
+`Relation.LocallyConfluent` (abbreviation, [line 83](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L83))
 
 > A relation is locally confluent when all reductions with a common origin are multi-joinable
 
@@ -145,7 +145,7 @@ abbrev ChurchRosser (r : α → α → Prop)
 abbrev LocallyConfluent (r : α → α → Prop)
 ```
 
-`Relation.LocallyCommute` (definition, [line 87](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L87))
+`Relation.LocallyCommute` (definition, [line 87](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L87))
 
 > Generalization of `LocallyConfluent` to two relations.
 
@@ -153,7 +153,7 @@ abbrev LocallyConfluent (r : α → α → Prop)
 def LocallyCommute (r₁ r₂ : α → α → Prop)
 ```
 
-`Relation.StronglyConfluent` (abbreviation, [line 91](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L91))
+`Relation.StronglyConfluent` (abbreviation, [line 91](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L91))
 
 > A relation is strongly confluent when single steps are reflexive- and multi-joinable.
 
@@ -161,7 +161,7 @@ def LocallyCommute (r₁ r₂ : α → α → Prop)
 abbrev StronglyConfluent (r : α → α → Prop)
 ```
 
-`Relation.StronglyCommute` (definition, [line 95](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L95))
+`Relation.StronglyCommute` (definition, [line 95](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L95))
 
 > Generalization of `StronglyConfluent` to two relations.
 
@@ -171,7 +171,7 @@ def StronglyCommute (r₁ r₂ : α → α → Prop)
 
 > ### Normalization properties
 
-`Relation.Reducible` (abbreviation, [line 101](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L101))
+`Relation.Reducible` (abbreviation, [line 101](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L101))
 
 > An element is reducible with respect to a relation if there is a value it is related to.
 
@@ -179,7 +179,7 @@ def StronglyCommute (r₁ r₂ : α → α → Prop)
 abbrev Reducible (r : α → α → Prop) (x : α) : Prop
 ```
 
-`Relation.Normal` (abbreviation, [line 104](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L104))
+`Relation.Normal` (abbreviation, [line 104](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L104))
 
 > An element is normal if it is not reducible.
 
@@ -187,7 +187,7 @@ abbrev Reducible (r : α → α → Prop) (x : α) : Prop
 abbrev Normal (r : α → α → Prop) (x : α) : Prop
 ```
 
-`Relation.Normalizable` (abbreviation, [line 107](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L107))
+`Relation.Normalizable` (abbreviation, [line 107](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L107))
 
 > An element is normalizable if it is related to a normal element.
 
@@ -195,7 +195,7 @@ abbrev Normal (r : α → α → Prop) (x : α) : Prop
 abbrev Normalizable (r : α → α → Prop) (x : α) : Prop
 ```
 
-`Relation.Normalizing` (abbreviation, [line 111](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L111))
+`Relation.Normalizing` (abbreviation, [line 111](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L111))
 
 > A relation is normalizing when every element is normalizable.
 
@@ -203,7 +203,7 @@ abbrev Normalizable (r : α → α → Prop) (x : α) : Prop
 abbrev Normalizing (r : α → α → Prop) : Prop
 ```
 
-`Relation.SN` (abbreviation, [line 116](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L116))
+`Relation.SN` (abbreviation, [line 116](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L116))
 
 > An element `x` is `SN` (for strongly-normalising) for a relation `r` if it is accessible under
 > the inverse of `r`.
@@ -212,7 +212,7 @@ abbrev Normalizing (r : α → α → Prop) : Prop
 abbrev SN (r : α → α → Prop)
 ```
 
-`Relation.Terminating` (abbreviation, [line 120](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L120))
+`Relation.Terminating` (abbreviation, [line 120](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L120))
 
 > A relation is terminating when the inverse of its transitive closure is well-founded.
 > Note that this is also called Noetherian or strongly normalizing in the literature.
@@ -221,7 +221,7 @@ abbrev SN (r : α → α → Prop)
 abbrev Terminating (r : α → α → Prop)
 ```
 
-`Relation.Acyclic` (abbreviation, [line 124](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L124))
+`Relation.Acyclic` (abbreviation, [line 124](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L124))
 
 > A relation is acyclic if its transitive closure is irreflexive, equivalently if it admits no
 > nonempty cycle.
@@ -230,7 +230,7 @@ abbrev Terminating (r : α → α → Prop)
 abbrev Acyclic (r : α → α → Prop)
 ```
 
-`Relation.Convergent` (abbreviation, [line 127](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L127))
+`Relation.Convergent` (abbreviation, [line 127](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L127))
 
 > A relation is convergent when it is both confluent and terminating.
 
@@ -240,7 +240,7 @@ abbrev Convergent (r : α → α → Prop)
 
 > ### Modal properties
 
-`Relation.RightEuclidean` (class, [line 132](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L132))
+`Relation.RightEuclidean` (class, [line 132](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L132))
 
 > A relation `r` is (right) Euclidean if `r a b` and `r a c` guarantee `r b c`.
 
@@ -249,7 +249,7 @@ class RightEuclidean (r : α → α → Prop) where
   rightEuclidean : r a b → r a c → r b c
 ```
 
-`Relation.LeftEuclidean` (class, [line 136](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L136))
+`Relation.LeftEuclidean` (class, [line 136](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L136))
 
 > A relation `r` is (left) Euclidean if `r a c` and `r b c` guarantee `r a b`.
 
@@ -258,7 +258,7 @@ class LeftEuclidean (r : α → α → Prop) where
   leftEuclidean {a b c} : r a c → r b c → r a b
 ```
 
-`Relation.Serial` (class, [line 140](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L140))
+`Relation.Serial` (class, [line 140](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L140))
 
 > A relation `r` is serial if every element is `Reducible`, i.e. `Relator.LeftTotal`.
 
@@ -269,7 +269,7 @@ class Serial (r : α → α → Prop) where
 
 > ### Relations and sets in the underlying types
 
-`Relation.successors` (abbreviation, [line 146](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L146))
+`Relation.successors` (abbreviation, [line 146](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L146))
 
 > The set of successors of an element `a` in a relation `r`.
 
@@ -277,7 +277,7 @@ class Serial (r : α → α → Prop) where
 abbrev successors (r : α → β → Prop) (a : α) : Set β
 ```
 
-`Relation.predecessors` (abbreviation, [line 149](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L149))
+`Relation.predecessors` (abbreviation, [line 149](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L149))
 
 > The set of predecessors of an element `b` in a relation `r`.
 
@@ -285,7 +285,7 @@ abbrev successors (r : α → β → Prop) (a : α) : Set β
 abbrev predecessors (r : α → β → Prop) (b : β) : Set α
 ```
 
-`Relation.restrict` (definition, [line 152](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L152))
+`Relation.restrict` (definition, [line 152](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L152))
 
 > The restriction of a relation `r` to a set `s`.
 
@@ -295,7 +295,7 @@ def restrict (r : α → α → Prop) (s : Set α) : α → α → Prop
 
 > ### Interval order
 
-`Relation.IsIntervalOrder` (definition, [line 161](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L161))
+`Relation.IsIntervalOrder` (definition, [line 161](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L161))
 
 > Fishburn's theorem (see sections 6.6 and 6.7 of [KellerTrotter2017]) shows that
 > the definition below is a sufficient and necessary condition for a relation `r` to have
@@ -308,7 +308,7 @@ def IsIntervalOrder (r : α → α → Prop) : Prop
 
 > ### Properties of relations on restrictions of their (co)domain
 
-`Set.ReflOn` (definition, [line 178](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L178))
+`Set.ReflOn` (definition, [line 178](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L178))
 
 > `ReflOn s r` is true when a relation `r` is reflexive on its restriction to a set `s`.
 
@@ -316,7 +316,7 @@ def IsIntervalOrder (r : α → α → Prop) : Prop
 def ReflOn (s : Set α) (r : α → α → Prop) : Prop
 ```
 
-`Set.LeftQuasiRefl` (abbreviation, [line 184](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L184))
+`Set.LeftQuasiRefl` (abbreviation, [line 184](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L184))
 
 > `LeftQuasiRefl r` is true when a relation `r` is reflexive on its domain.
 
@@ -324,7 +324,7 @@ def ReflOn (s : Set α) (r : α → α → Prop) : Prop
 abbrev LeftQuasiRefl (r : α → α → Prop)
 ```
 
-`Set.RightQuasiRefl` (abbreviation, [line 187](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L187))
+`Set.RightQuasiRefl` (abbreviation, [line 187](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L187))
 
 > `RightQuasiRefl r` is true when a relation `r` is reflexive on its codomain.
 
@@ -332,7 +332,7 @@ abbrev LeftQuasiRefl (r : α → α → Prop)
 abbrev RightQuasiRefl (r : α → α → Prop)
 ```
 
-`Set.SymmOn` (definition, [line 190](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean#L190))
+`Set.SymmOn` (definition, [line 190](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean#L190))
 
 > `SymmOn s r` is true when a relation `r` is symmetric on its restriction to a set `s`.
 
@@ -346,5 +346,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Relation/Defs.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Defs.lean)
+- [Cslib/Foundations/Relation/Defs.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Defs.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Relation.Defs.json)

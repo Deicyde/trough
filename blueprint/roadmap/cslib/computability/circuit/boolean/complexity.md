@@ -4,7 +4,7 @@ catalog: module
 
 # Completeness of the De Morgan basis
 
-`Cslib.Computability.Circuit.Boolean.Complexity`, in [Cslib/Computability/Circuit/Boolean/Complexity.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Complexity.lean), by Samuel Schlesinger. It declares nothing public by name.
+`Cslib.Computability.Circuit.Boolean.Complexity`, in [Cslib/Computability/Circuit/Boolean/Complexity.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Complexity.lean), by Samuel Schlesinger. It declares nothing public by name.
 
 > Every Boolean function has a De Morgan circuit, by the Lupanov construction with no data
 > bits, so the basis is complete and `complexity interpretation f` is the circuit complexity of
@@ -27,5 +27,5 @@ catalog: module
 
 ## Sources
 
-- [Cslib/Computability/Circuit/Boolean/Complexity.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Complexity.lean)
+- [Cslib/Computability/Circuit/Boolean/Complexity.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Complexity.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Circuit.Boolean.Complexity.json)

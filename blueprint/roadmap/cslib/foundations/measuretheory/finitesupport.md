@@ -7,7 +7,7 @@ proof: formalized
 
 # Measures supported on finite sets
 
-`Cslib.Foundations.MeasureTheory.FiniteSupport`, in [Cslib/Foundations/MeasureTheory/FiniteSupport.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/MeasureTheory/FiniteSupport.lean), by Samuel Schlesinger, Thomas Waring.
+`Cslib.Foundations.MeasureTheory.FiniteSupport`, in [Cslib/Foundations/MeasureTheory/FiniteSupport.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/MeasureTheory/FiniteSupport.lean), by Samuel Schlesinger, Thomas Waring.
 
 > For a measure that vanishes off a finite set, every set is null-measurable if
 > singletons are measurable. Finite support is preserved by finite products of
@@ -34,7 +34,7 @@ proof: formalized
 >   singletons, every set is null-measurable for a measure with finite support,
 >   including finite products.
 
-`MeasureTheory.HasFiniteSupport` (class, [line 48](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/MeasureTheory/FiniteSupport.lean#L48))
+`MeasureTheory.HasFiniteSupport` (class, [line 48](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/MeasureTheory/FiniteSupport.lean#L48))
 
 > A measure vanishes off a finite set.
 
@@ -44,7 +44,7 @@ class HasFiniteSupport {α : Type*} [MeasurableSpace α] (μ : Measure α) : Pro
   exists_finite_measure_compl_zero : ∃ s : Set α, s.Finite ∧ μ sᶜ = 0
 ```
 
-`MeasureTheory.HasFiniteSupport.exists_eq_sum_smul_dirac` (theorem, [line 55](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/MeasureTheory/FiniteSupport.lean#L55))
+`MeasureTheory.HasFiniteSupport.exists_eq_sum_smul_dirac` (theorem, [line 55](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/MeasureTheory/FiniteSupport.lean#L55))
 
 > On a space with measurable singletons, a measure with finite support is a finite sum
 > of Dirac measures weighted by its singleton masses. This is `Measure.ae_mem_finset_iff`
@@ -56,7 +56,7 @@ theorem HasFiniteSupport.exists_eq_sum_smul_dirac {α : Type*} [MeasurableSpace 
     ∃ s : Finset α, μ = ∑ a ∈ s, μ {a} • Measure.dirac a
 ```
 
-`MeasureTheory.HasFiniteSupport.isFiniteMeasure` (instance, [line 65](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/MeasureTheory/FiniteSupport.lean#L65))
+`MeasureTheory.HasFiniteSupport.isFiniteMeasure` (instance, [line 65](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/MeasureTheory/FiniteSupport.lean#L65))
 
 > A sigma-finite measure with finite support is finite.
 
@@ -65,7 +65,7 @@ instance (priority := 100) HasFiniteSupport.isFiniteMeasure {α : Type*} [Measur
     (μ : Measure α) [HasFiniteSupport μ] [SigmaFinite μ] : IsFiniteMeasure μ
 ```
 
-`MeasureTheory.NullMeasurableSet.of_hasFiniteSupport` (theorem, [line 74](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/MeasureTheory/FiniteSupport.lean#L74))
+`MeasureTheory.NullMeasurableSet.of_hasFiniteSupport` (theorem, [line 74](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/MeasureTheory/FiniteSupport.lean#L74))
 
 > On a space with measurable singletons, every set is null-measurable for a measure
 > with finite support.
@@ -82,5 +82,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/MeasureTheory/FiniteSupport.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/MeasureTheory/FiniteSupport.lean)
+- [Cslib/Foundations/MeasureTheory/FiniteSupport.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/MeasureTheory/FiniteSupport.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.MeasureTheory.FiniteSupport.json)

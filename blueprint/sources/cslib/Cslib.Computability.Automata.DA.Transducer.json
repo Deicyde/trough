@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
+ "rev": "8279282593a9c0903f6632ff173309b06808747f",
  "module": "Cslib.Computability.Automata.DA.Transducer",
  "file": "Cslib/Computability/Automata/DA/Transducer.lean",
  "public": [
@@ -16,7 +16,8 @@
   {"name": "Cslib.Automata.SubsequentialTransducer.eval", "kind": "abbrev", "line": 115},
   {"name": "Cslib.Automata.SequentialTransducer.evalFrom", "kind": "abbrev", "line": 133},
   {"name": "Cslib.Automata.SequentialTransducer.evalFrom_unique", "kind": "theorem", "line": 137},
-  {"name": "Cslib.Automata.SequentialTransducer.eval", "kind": "abbrev", "line": 144}
+  {"name": "Cslib.Automata.SequentialTransducer.eval", "kind": "abbrev", "line": 144},
+  {"name": "Cslib.Automata.SubsequentialTransducer.evalFrom_append", "kind": "theorem", "line": 159}
  ],
  "private": [],
  "missing": [],

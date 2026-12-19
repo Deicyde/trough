@@ -7,7 +7,7 @@ proof: formalized
 
 # Counting functions computed by finite circuits
 
-`Cslib.Computability.Circuit.Counting`, in [Cslib/Computability/Circuit/Counting.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean), by Samuel Schlesinger.
+`Cslib.Computability.Circuit.Counting`, in [Cslib/Computability/Circuit/Counting.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean), by Samuel Schlesinger.
 
 > For a finite signature, only finitely many functions can be computed with a fixed gate budget,
 > even when the carrier is infinite. The set `computableFunctions I n s` of scalar functions whose
@@ -22,7 +22,7 @@ proof: formalized
 > `card_computableFunctions_full_mul_factorial_le` uses the exact full-basis line count,
 > keeping the number of operation tables explicit when the arity varies.
 
-`Cslib.Circuits.computableFunctions` (definition, [line 47](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L47))
+`Cslib.Circuits.computableFunctions` (definition, [line 47](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L47))
 
 > Scalar functions computable with at most `s` gates.
 
@@ -30,7 +30,7 @@ proof: formalized
 def computableFunctions (I : Interpretation σ U) (n s : ℕ) : Set ((Fin n → U) → U)
 ```
 
-`Cslib.Circuits.mem_computableFunctions` (theorem, [line 50](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L50))
+`Cslib.Circuits.mem_computableFunctions` (theorem, [line 50](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L50))
 
 ```lean
 theorem mem_computableFunctions {f : (Fin n → U) → U} :
@@ -38,7 +38,7 @@ theorem mem_computableFunctions {f : (Fin n → U) → U} :
       ∃ c : Circuit σ n 1, c.Computes I (single f) ∧ c.size ≤ s
 ```
 
-`Cslib.Circuits.mem_computableFunctions_iff_ecomplexity_le` (theorem, [line 56](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L56))
+`Cslib.Circuits.mem_computableFunctions_iff_ecomplexity_le` (theorem, [line 56](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L56))
 
 > The functions computable with at most `s` gates are those of complexity at most `s`.
 
@@ -47,7 +47,7 @@ theorem mem_computableFunctions_iff_ecomplexity_le {f : (Fin n → U) → U} :
     f ∈ computableFunctions I n s ↔ ecomplexity I (single f) ≤ s
 ```
 
-`Cslib.Circuits.irredundantFunctions` (definition, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L73))
+`Cslib.Circuits.irredundantFunctions` (definition, [line 73](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L73))
 
 > Functions computed by a circuit whose `g` gates compute pairwise distinct functions.
 > Permuting the gates of such a circuit, ignoring their order, gives `g!` distinct gate lists;
@@ -57,7 +57,7 @@ theorem mem_computableFunctions_iff_ecomplexity_le {f : (Fin n → U) → U} :
 def irredundantFunctions (I : Interpretation σ U) (n g : ℕ) : Set ((Fin n → U) → U)
 ```
 
-`Cslib.Circuits.mem_irredundantFunctions` (theorem, [line 76](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L76))
+`Cslib.Circuits.mem_irredundantFunctions` (theorem, [line 76](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L76))
 
 ```lean
 theorem mem_irredundantFunctions {f : (Fin n → U) → U} :
@@ -65,7 +65,7 @@ theorem mem_irredundantFunctions {f : (Fin n → U) → U} :
       ∃ c : Circuit σ n 1, c.Computes I (single f) ∧ c.Irredundant I ∧ c.size = g
 ```
 
-`Cslib.Circuits.card_irredundantFunctions_mul_factorial_le` (theorem, [line 169](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L169))
+`Cslib.Circuits.card_irredundantFunctions_mul_factorial_le` (theorem, [line 169](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L169))
 
 > Distinct functions and permutations of their irredundant gates give distinct presentations.
 
@@ -75,7 +75,7 @@ theorem card_irredundantFunctions_mul_factorial_le (I : Interpretation σ U) (n 
       card (Line σ n g) ^ g * (n + g)
 ```
 
-`Cslib.Circuits.card_computableFunctions_le_sum` (theorem, [line 178](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L178))
+`Cslib.Circuits.card_computableFunctions_le_sum` (theorem, [line 178](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L178))
 
 > Normalizing a circuit with at most `s` gates leaves an irredundant circuit with at most `s`
 > gates computing the same function.
@@ -86,7 +86,7 @@ theorem card_computableFunctions_le_sum (I : Interpretation σ U) (n s : ℕ) :
       ∑ g ∈ Finset.range (s + 1), (irredundantFunctions I n g).ncard
 ```
 
-`Cslib.Circuits.card_computableFunctions_mul_factorial_le` (theorem, [line 202](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L202))
+`Cslib.Circuits.card_computableFunctions_mul_factorial_le` (theorem, [line 202](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L202))
 
 > Bound the number of computable functions using a uniform line count `B`. The condition
 > `s ≤ B` absorbs the extra factorial factors from circuits with fewer than `s` gates.
@@ -98,7 +98,7 @@ theorem card_computableFunctions_mul_factorial_le (I : Interpretation σ U) (n s
       (s + 1) * B ^ s * (n + s)
 ```
 
-`Cslib.Circuits.card_computableFunctions_mul_factorial_le_of_arity_le` (theorem, [line 229](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L229))
+`Cslib.Circuits.card_computableFunctions_mul_factorial_le_of_arity_le` (theorem, [line 229](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L229))
 
 > A cardinality bound for any finite signature with bounded arities. The maximum also
 > covers empty signatures and signatures containing only nullary operations.
@@ -110,7 +110,7 @@ theorem card_computableFunctions_mul_factorial_le_of_arity_le
       (s + 1) * (max s (card σ.Op * (n + s + 1) ^ r)) ^ s * (n + s)
 ```
 
-`Cslib.Circuits.fullBasisLineBound` (abbreviation, [line 241](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L241))
+`Cslib.Circuits.fullBasisLineBound` (abbreviation, [line 241](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L241))
 
 > A uniform line budget for full-basis circuits with carrier size `q`, arity `k`,
 > `n` inputs, and at most `s` gates. The maximum absorbs the factorial correction.
@@ -119,7 +119,7 @@ theorem card_computableFunctions_mul_factorial_le_of_arity_le
 abbrev fullBasisLineBound (q k n s : ℕ) : ℕ
 ```
 
-`Cslib.Circuits.card_computableFunctions_full_mul_factorial_le` (theorem, [line 246](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean#L246))
+`Cslib.Circuits.card_computableFunctions_full_mul_factorial_le` (theorem, [line 246](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean#L246))
 
 > The full-basis count keeps the number of operation tables explicit, so the arity may
 > vary along with the number of inputs and the gate budget.
@@ -142,5 +142,5 @@ theorem card_computableFunctions_full_mul_factorial_le [Finite U]
 
 ## Sources
 
-- [Cslib/Computability/Circuit/Counting.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Counting.lean)
+- [Cslib/Computability/Circuit/Counting.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Counting.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.Circuit.Counting.json)

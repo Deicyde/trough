@@ -7,7 +7,7 @@ proof: formalized
 
 # Calculus of Communicating Systems (CCS)
 
-`Cslib.Languages.CCS.Basic`, in [Cslib/Languages/CCS/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean), by Fabrizio Montesi.
+`Cslib.Languages.CCS.Basic`, in [Cslib/Languages/CCS/Basic.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean), by Fabrizio Montesi.
 
 > CCS [Milner80], as presented in [Sangiorgi2011]. In the semantics (see `CCS.lts`), we adopt the
 > option of constant definitions (K = P).
@@ -25,7 +25,7 @@ proof: formalized
 > * [R. Milner, *A Calculus of Communicating Systems*][Milner80]
 > * [D. Sangiorgi, *Introduction to Bisimulation and Coinduction*][Sangiorgi2011]
 
-`Cslib.CCS.Act` (inductive type, [line 37](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L37))
+`Cslib.CCS.Act` (inductive type, [line 37](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L37))
 
 > Actions.
 
@@ -37,7 +37,7 @@ inductive Act (Name : Type u) : Type u where
 deriving DecidableEq
 ```
 
-`Cslib.CCS.Process` (inductive type, [line 44](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L44))
+`Cslib.CCS.Process` (inductive type, [line 44](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L44))
 
 > Processes.
 
@@ -58,7 +58,7 @@ inductive Process (Name : Type u) (Constant : Type v) : Type (max u v) where
 deriving DecidableEq
 ```
 
-`Cslib.CCS.Act.IsVisible` (inductive type, [line 103](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L103))
+`Cslib.CCS.Act.IsVisible` (inductive type, [line 103](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L103))
 
 > An action is visible if it a name or a coname.
 
@@ -68,7 +68,7 @@ inductive IsVisible : Act Name → Prop where
   | coname : IsVisible (Act.coname a)
 ```
 
-`Cslib.CCS.Act.isVisible_neq_τ` (theorem, [line 109](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L109))
+`Cslib.CCS.Act.isVisible_neq_τ` (theorem, [line 109](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L109))
 
 > If an action is visible, it is not `τ`.
 
@@ -76,7 +76,7 @@ inductive IsVisible : Act Name → Prop where
 theorem isVisible_neq_τ {μ : Act Name} (h : μ.IsVisible) : μ ≠ Act.τ
 ```
 
-`Cslib.CCS.Act.Co` (inductive type, [line 114](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L114))
+`Cslib.CCS.Act.Co` (inductive type, [line 114](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L114))
 
 > Checks that an action is the coaction of another.
 
@@ -86,7 +86,7 @@ inductive Co {Name : Type u} : Act Name → Act Name → Prop where
   | cn : Co (coname a) (name a)
 ```
 
-`Cslib.CCS.Act.Co.symm` (theorem, [line 120](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L120))
+`Cslib.CCS.Act.Co.symm` (theorem, [line 120](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L120))
 
 > `Act.Co` is symmetric.
 
@@ -94,7 +94,7 @@ inductive Co {Name : Type u} : Act Name → Act Name → Prop where
 theorem Co.symm (h : Act.Co μ μ') : Act.Co μ' μ
 ```
 
-`Cslib.CCS.Act.co_isVisible` (theorem, [line 124](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L124))
+`Cslib.CCS.Act.co_isVisible` (theorem, [line 124](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L124))
 
 > If two actions are one the coaction of the other, then they are both visible.
 
@@ -102,7 +102,7 @@ theorem Co.symm (h : Act.Co μ μ') : Act.Co μ' μ
 theorem co_isVisible (h : Act.Co μ μ') : μ.IsVisible ∧ μ'.IsVisible
 ```
 
-`Cslib.CCS.Act.isCo` (definition, [line 128](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L128))
+`Cslib.CCS.Act.isCo` (definition, [line 128](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L128))
 
 > Checks that an action is the coaction of another. This is the Boolean version of `Act.Co`.
 
@@ -110,13 +110,13 @@ theorem co_isVisible (h : Act.Co μ μ') : μ.IsVisible ∧ μ'.IsVisible
 def isCo [DecidableEq Name] (μ μ' : Act Name) : Bool
 ```
 
-`Cslib.CCS.Act.isCo_iff` (theorem, [line 133](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L133))
+`Cslib.CCS.Act.isCo_iff` (theorem, [line 133](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L133))
 
 ```lean
 theorem isCo_iff [DecidableEq Name] {μ μ' : Act Name} : isCo μ μ' ↔ Co μ μ'
 ```
 
-`Cslib.CCS.Context` (inductive type, [line 144](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L144))
+`Cslib.CCS.Context` (inductive type, [line 144](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L144))
 
 > Contexts.
 
@@ -132,7 +132,7 @@ inductive Context (Name : Type u) (Constant : Type v) : Type (max u v) where
 deriving DecidableEq
 ```
 
-`Cslib.CCS.Context.fill` (definition, [line 156](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L156))
+`Cslib.CCS.Context.fill` (definition, [line 156](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L156))
 
 > Replaces the hole in a `Context` with a `Process`.
 
@@ -140,7 +140,7 @@ deriving DecidableEq
 def Context.fill (c : Context Name Constant) (p : Process Name Constant) : Process Name Constant
 ```
 
-`Cslib.CCS.context_fill_def` (theorem, [line 170](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L170))
+`Cslib.CCS.context_fill_def` (theorem, [line 170](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L170))
 
 > Definition of context filling.
 
@@ -149,7 +149,7 @@ theorem context_fill_def (c : Context Name Constant) (p : Process Name Constant)
   c<[p] = c.fill p
 ```
 
-`Cslib.CCS.Context.complete` (theorem, [line 175](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean#L175))
+`Cslib.CCS.Context.complete` (theorem, [line 175](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean#L175))
 
 > Any `Process` can be obtained by filling a `Context` with an atom. This proves that `Context`
 > is a complete formalisation of syntactic contexts for CCS.
@@ -166,5 +166,5 @@ theorem Context.complete (p : Process Name Constant) :
 
 ## Sources
 
-- [Cslib/Languages/CCS/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CCS/Basic.lean)
+- [Cslib/Languages/CCS/Basic.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CCS/Basic.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Languages.CCS.Basic.json)

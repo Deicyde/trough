@@ -7,7 +7,7 @@ proof: formalized
 
 # Comparison Sorting Lower Bound
 
-`Cslib.Algorithms.Lean.Query.Sort.LowerBound`, in [Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean), by Kim Morrison, Shreyas Srinivas, Eric Wieser.
+`Cslib.Algorithms.Lean.Query.Sort.LowerBound`, in [Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean), by Kim Morrison, Shreyas Srinivas, Eric Wieser.
 
 > `IsSort.lowerBound_infinite`: any correct comparison sort on an infinite type
 > has query complexity at least `⌈log₂(n!)⌉` for every input size `n`.
@@ -21,7 +21,7 @@ proof: formalized
 
 > ## Main theorem
 
-`Cslib.Query.IsSort.lowerBound_infinite` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean#L115))
+`Cslib.Query.IsSort.lowerBound_infinite` (theorem, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean#L115))
 
 > Any correct comparison sort on an infinite type has query complexity at least `⌈log₂(n!)⌉`
 > for every input size `n`.
@@ -40,5 +40,5 @@ theorem IsSort.lowerBound_infinite [Infinite α]
 
 ## Sources
 
-- [Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean)
+- [Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/LowerBound.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Algorithms.Lean.Query.Sort.LowerBound.json)

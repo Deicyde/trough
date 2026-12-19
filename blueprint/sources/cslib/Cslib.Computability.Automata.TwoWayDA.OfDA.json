@@ -1,0 +1,18 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "8279282593a9c0903f6632ff173309b06808747f",
+ "module": "Cslib.Computability.Automata.TwoWayDA.OfDA",
+ "file": "Cslib/Computability/Automata/TwoWayDA/OfDA.lean",
+ "public": [
+  {"name": "Cslib.Automata.DA.FinAcc.toTwoWayDA", "kind": "def", "line": 33},
+  {"name": "Cslib.Automata.TwoWayDA.run_toTwoWayDA_prefix", "kind": "theorem", "line": 46},
+  {"name": "Cslib.Automata.TwoWayDA.run_toTwoWayDA_halt", "kind": "theorem", "line": 60},
+  {"name": "Cslib.Automata.TwoWayDA.accepts_toTwoWayDA_iff", "kind": "theorem", "line": 68},
+  {"name": "Cslib.Automata.TwoWayDA.language_toTwoWayDA", "kind": "theorem", "line": 76}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

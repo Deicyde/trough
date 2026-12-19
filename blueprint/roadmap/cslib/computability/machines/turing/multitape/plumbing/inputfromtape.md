@@ -7,7 +7,7 @@ proof: formalized
 
 # Reading the input from a work tape
 
-`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.InputFromTape`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean), by Christian Reitwiessner, Samuel Schlesinger.
+`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.InputFromTape`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean), by Christian Reitwiessner, Samuel Schlesinger.
 
 > `inputFromTape tm` behaves like `tm`, except that it reads its input from a work tape — the
 > *virtual input tape* — instead of the real one, which it never touches. The virtual input head
@@ -26,7 +26,7 @@ proof: formalized
 > marker on the flag tape, and leaves the real input tape unused. It is a homomorphism of step
 > relations (`inCfgHom`), so each run path of `tm` maps to a run path of the redirected machine.
 
-`Turing.MultiTapeTM.clampMove` (definition, [line 42](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L42))
+`Turing.MultiTapeTM.clampMove` (definition, [line 42](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L42))
 
 > The clamped move of the virtual input head: at the left boundary (blank under the virtual
 > head, flag marked) left moves are blocked, at the right boundary (blank on both) right moves
@@ -36,7 +36,7 @@ proof: formalized
 public def clampMove (wvip wflag : Option Symbol) (m : SignType) : SignType
 ```
 
-`Turing.MultiTapeTM.inputFromTape` (definition, [line 53](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L53))
+`Turing.MultiTapeTM.inputFromTape` (definition, [line 53](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L53))
 
 > `tm`, reading its input from the virtual input tape `Fin.natAdd k 0`, with the flag tape
 > `Fin.natAdd k 1` marking the cell left of the input. The real input tape is never read and never
@@ -47,7 +47,7 @@ public noncomputable def inputFromTape (tm : MultiTapeTM k Symbol State) :
     MultiTapeTM (k + 2) Symbol State
 ```
 
-`Turing.MultiTapeTM.inCfg` (definition, [line 69](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L69))
+`Turing.MultiTapeTM.inCfg` (definition, [line 69](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L69))
 
 > A configuration of `tm` on `input`, as the redirecting machine sees it, over an arbitrary
 > ambient input: `input` sits on the virtual input tape with the head at cell `inputPos - 1`, the flag
@@ -59,28 +59,28 @@ public def inCfg (mark : Symbol) {input : List Symbol} (c : Cfg k Symbol State i
     (outerInput : List Symbol) : Cfg (k + 2) Symbol State outerInput
 ```
 
-`Turing.MultiTapeTM.inCfg_inputPos` (lemma, [line 83](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L83))
+`Turing.MultiTapeTM.inCfg_inputPos` (lemma, [line 83](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L83))
 
 ```lean
 public lemma inCfg_inputPos (c : Cfg k Symbol State input) :
     (inCfg mark c outerInput).inputPos = 1
 ```
 
-`Turing.MultiTapeTM.inCfg_workTapes_castAdd` (lemma, [line 87](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L87))
+`Turing.MultiTapeTM.inCfg_workTapes_castAdd` (lemma, [line 87](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L87))
 
 ```lean
 public lemma inCfg_workTapes_castAdd (c : Cfg k Symbol State input) (j : Fin k) :
     (inCfg mark c outerInput).workTapes (j.castAdd 2) = c.workTapes j
 ```
 
-`Turing.MultiTapeTM.inCfg_workTapes_vip` (lemma, [line 92](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L92))
+`Turing.MultiTapeTM.inCfg_workTapes_vip` (lemma, [line 92](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L92))
 
 ```lean
 public lemma inCfg_workTapes_vip (c : Cfg k Symbol State input) :
     (inCfg mark c outerInput).workTapes (Fin.natAdd k 0) = tapeOfList input
 ```
 
-`Turing.MultiTapeTM.inCfg_workTapes_flag` (lemma, [line 97](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L97))
+`Turing.MultiTapeTM.inCfg_workTapes_flag` (lemma, [line 97](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L97))
 
 ```lean
 public lemma inCfg_workTapes_flag (c : Cfg k Symbol State input) :
@@ -88,14 +88,14 @@ public lemma inCfg_workTapes_flag (c : Cfg k Symbol State input) :
       Function.update (fun _ => none) (-1) (some mark)
 ```
 
-`Turing.MultiTapeTM.inCfg_workTapePos_castAdd` (lemma, [line 103](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L103))
+`Turing.MultiTapeTM.inCfg_workTapePos_castAdd` (lemma, [line 103](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L103))
 
 ```lean
 public lemma inCfg_workTapePos_castAdd (c : Cfg k Symbol State input) (j : Fin k) :
     (inCfg mark c outerInput).workTapePos (j.castAdd 2) = c.workTapePos j
 ```
 
-`Turing.MultiTapeTM.inCfg_workTapePos_natAdd` (lemma, [line 109](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L109))
+`Turing.MultiTapeTM.inCfg_workTapePos_natAdd` (lemma, [line 109](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L109))
 
 > The virtual input head and the flag head both stand at cell `inputPos - 1`.
 
@@ -104,14 +104,14 @@ public lemma inCfg_workTapePos_natAdd (c : Cfg k Symbol State input) (i : Fin 2)
     (inCfg mark c outerInput).workTapePos (Fin.natAdd k i) = (c.inputPos.val : ℤ) - 1
 ```
 
-`Turing.MultiTapeTM.inCfg_workTapeSymbols_castAdd` (lemma, [line 114](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L114))
+`Turing.MultiTapeTM.inCfg_workTapeSymbols_castAdd` (lemma, [line 114](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L114))
 
 ```lean
 public lemma inCfg_workTapeSymbols_castAdd (c : Cfg k Symbol State input) (j : Fin k) :
     (inCfg mark c outerInput).workTapeSymbols (j.castAdd 2) = c.workTapeSymbols j
 ```
 
-`Turing.MultiTapeTM.inCfg_workTapeSymbols_vip` (lemma, [line 121](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L121))
+`Turing.MultiTapeTM.inCfg_workTapeSymbols_vip` (lemma, [line 121](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L121))
 
 > The virtual input head reads exactly what the simulated input head reads: the word cells are
 > the input positions, the two boundary cells are blank.
@@ -121,7 +121,7 @@ public lemma inCfg_workTapeSymbols_vip (c : Cfg k Symbol State input) :
     (inCfg mark c outerInput).workTapeSymbols (Fin.natAdd k 0) = c.inputSymbol
 ```
 
-`Turing.MultiTapeTM.inCfg_workTapeSymbols_flag` (lemma, [line 136](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L136))
+`Turing.MultiTapeTM.inCfg_workTapeSymbols_flag` (lemma, [line 136](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L136))
 
 > The flag head reads the mark exactly at the left boundary.
 
@@ -131,7 +131,7 @@ public lemma inCfg_workTapeSymbols_flag (c : Cfg k Symbol State input) :
       if c.inputPos.val = 0 then some mark else none
 ```
 
-`Turing.MultiTapeTM.val_moveInputPos_sub_one_eq_clampMove` (lemma, [line 142](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L142))
+`Turing.MultiTapeTM.val_moveInputPos_sub_one_eq_clampMove` (lemma, [line 142](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L142))
 
 > The clamped move of the virtual input head tracks the simulated input head exactly.
 
@@ -143,7 +143,7 @@ public lemma val_moveInputPos_sub_one_eq_clampMove (mark : Symbol) (c : Cfg k Sy
         (clampMove c.inputSymbol (if c.inputPos.val = 0 then some mark else none) m : ℤ)
 ```
 
-`Turing.MultiTapeTM.inCfgHom` (definition, [line 163](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L163))
+`Turing.MultiTapeTM.inCfgHom` (definition, [line 163](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L163))
 
 > The redirection preserves steps, so it maps run paths of `tm` to run paths of the redirected
 > machine.
@@ -154,7 +154,7 @@ public noncomputable def inCfgHom (tm : MultiTapeTM k Symbol State)
     (tm.stepRel input).Hom (tm.inputFromTape.stepRel outerInput)
 ```
 
-`Turing.MultiTapeTM.space_map_inCfgHom_le` (lemma, [line 178](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L178))
+`Turing.MultiTapeTM.space_map_inCfgHom_le` (lemma, [line 178](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean#L178))
 
 > **Space of the input-redirected path.** The `k` inner tapes visit exactly what the original
 > path visits; the two extra tapes (virtual input, flag) each move only with the simulated input
@@ -173,5 +173,5 @@ public lemma space_map_inCfgHom_le (tm : MultiTapeTM k Symbol State) (mark : Sym
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/InputFromTape.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Plumbing.InputFromTape.json)

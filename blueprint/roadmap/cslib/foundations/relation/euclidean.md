@@ -7,7 +7,7 @@ proof: formalized
 
 # Relations: Euclidean Relations
 
-`Cslib.Foundations.Relation.Euclidean`, in [Cslib/Foundations/Relation/Euclidean.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean), by Fabrizio Montesi, Thomas Waring, Chris Henson.
+`Cslib.Foundations.Relation.Euclidean`, in [Cslib/Foundations/Relation/Euclidean.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean), by Fabrizio Montesi, Thomas Waring, Chris Henson.
 
 > This module proves basic properties about left and right Euclidean relations, which are use
 > in modal logic.
@@ -18,13 +18,13 @@ proof: formalized
 >
 > * [*Simple Laws about Nonprominent Properties of Binary Relations*][Burghardt2018]
 
-`Relation.refl_serial` (lemma, [line 45](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L45))
+`Relation.refl_serial` (lemma, [line 45](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L45))
 
 ```lean
 lemma refl_serial (r : α → α → Prop) (h : Std.Refl r) : Serial r
 ```
 
-`Relation.RightEuclidean.reflOn_cod` (theorem, [line 55](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L55))
+`Relation.RightEuclidean.reflOn_cod` (theorem, [line 55](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L55))
 
 > A `RightEuclidean` relation is reflexive on its codomain
 
@@ -32,7 +32,7 @@ lemma refl_serial (r : α → α → Prop) (h : Std.Refl r) : Serial r
 theorem reflOn_cod : (cod r).ReflOn r
 ```
 
-`Relation.RightEuclidean.leftEuclidean_swap` (theorem, [line 58](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L58))
+`Relation.RightEuclidean.leftEuclidean_swap` (theorem, [line 58](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L58))
 
 > The converse of a `RightEuclidean` relation is `LeftEuclidean`
 
@@ -40,75 +40,75 @@ theorem reflOn_cod : (cod r).ReflOn r
 theorem leftEuclidean_swap : LeftEuclidean (fun a b => r b a)
 ```
 
-`Relation.RightEuclidean.trichotomous_trans` (theorem, [line 64](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L64))
+`Relation.RightEuclidean.trichotomous_trans` (theorem, [line 64](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L64))
 
 ```lean
 theorem trichotomous_trans [Std.Trichotomous r] : IsTrans α r
 ```
 
-`Relation.RightEuclidean.antisymm_rightUnique` (theorem, [line 71](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L71))
+`Relation.RightEuclidean.antisymm_rightUnique` (theorem, [line 71](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L71))
 
 ```lean
 theorem antisymm_rightUnique [Std.Antisymm r] : Relator.RightUnique r
 ```
 
-`Relation.RightEuclidean.rightUnique_antisymm` (theorem, [line 75](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L75))
+`Relation.RightEuclidean.rightUnique_antisymm` (theorem, [line 75](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L75))
 
 ```lean
 theorem rightUnique_antisymm (h : Relator.RightUnique r) : Std.Antisymm r
 ```
 
-`Relation.RightEuclidean.rightUnique_trans` (theorem, [line 78](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L78))
+`Relation.RightEuclidean.rightUnique_trans` (theorem, [line 78](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L78))
 
 ```lean
 theorem rightUnique_trans (h : Relator.RightUnique r) : IsTrans α r
 ```
 
-`Relation.RightEuclidean.rightTotal_equiv` (theorem, [line 83](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L83))
+`Relation.RightEuclidean.rightTotal_equiv` (theorem, [line 83](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L83))
 
 ```lean
 theorem rightTotal_equiv (h : Relator.RightTotal r) : IsEquiv α r
 ```
 
-`Relation.RightEuclidean.leftTotal_rightUnique_trans` (theorem, [line 88](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L88))
+`Relation.RightEuclidean.leftTotal_rightUnique_trans` (theorem, [line 88](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L88))
 
 ```lean
 theorem leftTotal_rightUnique_trans (h₁ : LeftTotal r) (h₂ : RightUnique r) [IsTrans α r] :
     RightEuclidean r
 ```
 
-`Relation.RightEuclidean.trichotomous_antisymm_finite` (theorem, [line 107](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L107))
+`Relation.RightEuclidean.trichotomous_antisymm_finite` (theorem, [line 107](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L107))
 
 ```lean
 theorem trichotomous_antisymm_finite [Std.Trichotomous r] [Std.Antisymm r] : Finite α
 ```
 
-`Relation.RightEuclidean.trichotomous_antisymm_card` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L115))
+`Relation.RightEuclidean.trichotomous_antisymm_card` (theorem, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L115))
 
 ```lean
 theorem trichotomous_antisymm_card [Std.Trichotomous r] [Std.Antisymm r] [Fintype α] :
     Fintype.card α ≤ 2
 ```
 
-`Relation.RightEuclidean.cod_subset_dom` (theorem, [line 122](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L122))
+`Relation.RightEuclidean.cod_subset_dom` (theorem, [line 122](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L122))
 
 ```lean
 theorem cod_subset_dom : cod r ⊆ dom r
 ```
 
-`Relation.RightEuclidean.rightTotal_cod` (theorem, [line 124](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L124))
+`Relation.RightEuclidean.rightTotal_cod` (theorem, [line 124](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L124))
 
 ```lean
 theorem rightTotal_cod : Relator.RightTotal (α := cod r) (β := cod r) r
 ```
 
-`Relation.RightEuclidean.equiv_cod` (theorem, [line 127](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L127))
+`Relation.RightEuclidean.equiv_cod` (theorem, [line 127](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L127))
 
 ```lean
 theorem equiv_cod : IsEquiv (cod r) r
 ```
 
-`Relation.LeftEuclidean.reflOn_dom` (theorem, [line 136](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L136))
+`Relation.LeftEuclidean.reflOn_dom` (theorem, [line 136](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L136))
 
 > A `LeftEuclidean` relation is reflexive on its domain
 
@@ -116,7 +116,7 @@ theorem equiv_cod : IsEquiv (cod r) r
 theorem reflOn_dom : (dom r).ReflOn r
 ```
 
-`Relation.LeftEuclidean.rightEuclidean_swap` (theorem, [line 140](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L140))
+`Relation.LeftEuclidean.rightEuclidean_swap` (theorem, [line 140](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L140))
 
 > The converse of a `LeftEuclidean` relation is `RightEuclidean`
 
@@ -124,75 +124,75 @@ theorem reflOn_dom : (dom r).ReflOn r
 theorem rightEuclidean_swap : RightEuclidean (fun a b => r b a)
 ```
 
-`Relation.LeftEuclidean.trichotomous_trans` (theorem, [line 146](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L146))
+`Relation.LeftEuclidean.trichotomous_trans` (theorem, [line 146](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L146))
 
 ```lean
 theorem trichotomous_trans [Std.Trichotomous r] : IsTrans α r
 ```
 
-`Relation.LeftEuclidean.antisymm_leftUnique` (theorem, [line 153](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L153))
+`Relation.LeftEuclidean.antisymm_leftUnique` (theorem, [line 153](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L153))
 
 ```lean
 theorem antisymm_leftUnique [Std.Antisymm r] : Relator.LeftUnique r
 ```
 
-`Relation.LeftEuclidean.leftUnique_antisymm` (theorem, [line 157](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L157))
+`Relation.LeftEuclidean.leftUnique_antisymm` (theorem, [line 157](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L157))
 
 ```lean
 theorem leftUnique_antisymm (h : Relator.LeftUnique r) : Std.Antisymm r
 ```
 
-`Relation.LeftEuclidean.leftUnique_trans` (theorem, [line 160](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L160))
+`Relation.LeftEuclidean.leftUnique_trans` (theorem, [line 160](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L160))
 
 ```lean
 theorem leftUnique_trans (h : Relator.LeftUnique r) : IsTrans α r
 ```
 
-`Relation.LeftEuclidean.leftTotal_equiv` (theorem, [line 165](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L165))
+`Relation.LeftEuclidean.leftTotal_equiv` (theorem, [line 165](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L165))
 
 ```lean
 theorem leftTotal_equiv (h : Relator.LeftTotal r) : IsEquiv α r
 ```
 
-`Relation.LeftEuclidean.rightTotal_leftUnique_trans` (theorem, [line 170](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L170))
+`Relation.LeftEuclidean.rightTotal_leftUnique_trans` (theorem, [line 170](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L170))
 
 ```lean
 theorem rightTotal_leftUnique_trans (h₁ : RightTotal r) (h₂ : LeftUnique r) [IsTrans α r] :
     LeftEuclidean r
 ```
 
-`Relation.LeftEuclidean.trichotomous_antisymm_finite` (theorem, [line 178](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L178))
+`Relation.LeftEuclidean.trichotomous_antisymm_finite` (theorem, [line 178](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L178))
 
 ```lean
 theorem trichotomous_antisymm_finite [Std.Trichotomous r] [Std.Antisymm r] : Finite α
 ```
 
-`Relation.LeftEuclidean.trichotomous_antisymm_card` (theorem, [line 181](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L181))
+`Relation.LeftEuclidean.trichotomous_antisymm_card` (theorem, [line 181](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L181))
 
 ```lean
 theorem trichotomous_antisymm_card [Std.Trichotomous r] [Std.Antisymm r] [Fintype α] :
     Fintype.card α ≤ 2
 ```
 
-`Relation.LeftEuclidean.dom_subset_cod` (theorem, [line 185](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L185))
+`Relation.LeftEuclidean.dom_subset_cod` (theorem, [line 185](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L185))
 
 ```lean
 theorem dom_subset_cod : dom r ⊆ cod r
 ```
 
-`Relation.LeftEuclidean.leftTotal_dom` (theorem, [line 187](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L187))
+`Relation.LeftEuclidean.leftTotal_dom` (theorem, [line 187](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L187))
 
 ```lean
 theorem leftTotal_dom : Relator.LeftTotal (α := dom r) (β := dom r) r
 ```
 
-`Relation.LeftEuclidean.equiv_dom` (theorem, [line 190](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L190))
+`Relation.LeftEuclidean.equiv_dom` (theorem, [line 190](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L190))
 
 ```lean
 theorem equiv_dom : IsEquiv (dom r) r
 ```
 
-`Relation.symm_leftEuclidean_iff_rightEuclidean` (theorem, [line 206](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L206))
+`Relation.symm_leftEuclidean_iff_rightEuclidean` (theorem, [line 206](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L206))
 
 > For a symmetric relation, `LeftEuclidean` and `RightEuclidean` are equivalent.
 
@@ -200,7 +200,7 @@ theorem equiv_dom : IsEquiv (dom r) r
 theorem symm_leftEuclidean_iff_rightEuclidean : LeftEuclidean r ↔ RightEuclidean r
 ```
 
-`Relation.symm_leftEuclidean_iff_trans` (theorem, [line 210](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L210))
+`Relation.symm_leftEuclidean_iff_trans` (theorem, [line 210](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L210))
 
 > For a symmetric relation, `LeftEuclidean` and transitivity are equivalent.
 
@@ -208,7 +208,7 @@ theorem symm_leftEuclidean_iff_rightEuclidean : LeftEuclidean r ↔ RightEuclide
 theorem symm_leftEuclidean_iff_trans : LeftEuclidean r ↔  IsTrans α r
 ```
 
-`Relation.symm_rightEuclidean_iff_trans` (theorem, [line 214](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L214))
+`Relation.symm_rightEuclidean_iff_trans` (theorem, [line 214](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L214))
 
 > For a symmetric relation, `RightEuclidean` and transitivity are equivalent.
 
@@ -216,28 +216,28 @@ theorem symm_leftEuclidean_iff_trans : LeftEuclidean r ↔  IsTrans α r
 theorem symm_rightEuclidean_iff_trans : RightEuclidean r ↔ IsTrans α r
 ```
 
-`Relation.leftEuclidean_rightEuclidean_dom_cod_eq` (theorem, [line 219](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L219))
+`Relation.leftEuclidean_rightEuclidean_dom_cod_eq` (theorem, [line 219](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L219))
 
 ```lean
 theorem leftEuclidean_rightEuclidean_dom_cod_eq [LeftEuclidean r] [RightEuclidean r] :
     dom r = cod r
 ```
 
-`Relation.dom_cod_leftEuclidean` (theorem, [line 225](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L225))
+`Relation.dom_cod_leftEuclidean` (theorem, [line 225](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L225))
 
 ```lean
 theorem dom_cod_leftEuclidean (eq : dom r = cod r) [equiv_dom : IsEquiv (dom r) r] :
     LeftEuclidean r
 ```
 
-`Relation.dom_cod_rightEuclidean` (lemma, [line 231](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L231))
+`Relation.dom_cod_rightEuclidean` (lemma, [line 231](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L231))
 
 ```lean
 lemma dom_cod_rightEuclidean (eq : dom r = cod r) [equiv_dom : IsEquiv (dom r) r] :
     RightEuclidean r
 ```
 
-`Relation.leftEuclidean_rightEuclidean_iff_dom_cod` (theorem, [line 239](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean#L239))
+`Relation.leftEuclidean_rightEuclidean_iff_dom_cod` (theorem, [line 239](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean#L239))
 
 > A relation is both left and right Euclidean if and only if the relation is an equivalence on
 > coinciding domain and codomain.
@@ -257,5 +257,5 @@ theorem leftEuclidean_rightEuclidean_iff_dom_cod :
 
 ## Sources
 
-- [Cslib/Foundations/Relation/Euclidean.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Euclidean.lean)
+- [Cslib/Foundations/Relation/Euclidean.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Euclidean.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Relation.Euclidean.json)

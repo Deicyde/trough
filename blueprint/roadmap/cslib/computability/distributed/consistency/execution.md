@@ -7,7 +7,7 @@ proof: formalized
 
 # Concrete executions
 
-`Cslib.Computability.Distributed.Consistency.Execution`, in [Cslib/Computability/Distributed/Consistency/Execution.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean), by Ching-Tsun Chou.
+`Cslib.Computability.Distributed.Consistency.Execution`, in [Cslib/Computability/Distributed/Consistency/Execution.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean), by Ching-Tsun Chou.
 
 > A concrete execution is the sequence of events corresponding to the transitions executed
 > by a distributed system containing (potentially) multiple roles.
@@ -21,7 +21,7 @@ proof: formalized
 >
 > * [*Principles of Eventual Consistency*][Burckhardt2014]
 
-`Cslib.DistributedConsistency.ConcreteExecution` (structure, [line 36](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L36))
+`Cslib.DistributedConsistency.ConcreteExecution` (structure, [line 36](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L36))
 
 > Concrete execution structure.
 
@@ -36,7 +36,7 @@ structure ConcreteExecution (Event State Operation Value Message Process Role : 
   del : Event → Event → Prop
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.op` (abbreviation, [line 50](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L50))
+`Cslib.DistributedConsistency.ConcreteExecution.op` (abbreviation, [line 50](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L50))
 
 > The operation of an event.
 
@@ -44,7 +44,7 @@ structure ConcreteExecution (Event State Operation Value Message Process Role : 
 abbrev op (x : Event)
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.rcv` (abbreviation, [line 53](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L53))
+`Cslib.DistributedConsistency.ConcreteExecution.rcv` (abbreviation, [line 53](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L53))
 
 > The received message of an event.
 
@@ -52,7 +52,7 @@ abbrev op (x : Event)
 abbrev rcv (x : Event)
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.proc` (abbreviation, [line 56](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L56))
+`Cslib.DistributedConsistency.ConcreteExecution.proc` (abbreviation, [line 56](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L56))
 
 > The process of an event.
 
@@ -60,7 +60,7 @@ abbrev rcv (x : Event)
 abbrev proc (x : Event)
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.pre` (abbreviation, [line 59](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L59))
+`Cslib.DistributedConsistency.ConcreteExecution.pre` (abbreviation, [line 59](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L59))
 
 > The previous state of an event.
 
@@ -68,7 +68,7 @@ abbrev proc (x : Event)
 abbrev pre (x : Event)
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.post` (abbreviation, [line 62](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L62))
+`Cslib.DistributedConsistency.ConcreteExecution.post` (abbreviation, [line 62](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L62))
 
 > The next state of an event.
 
@@ -76,7 +76,7 @@ abbrev pre (x : Event)
 abbrev post (x : Event)
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.snd` (abbreviation, [line 65](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L65))
+`Cslib.DistributedConsistency.ConcreteExecution.snd` (abbreviation, [line 65](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L65))
 
 > The set of messages sent by an event.
 
@@ -84,7 +84,7 @@ abbrev post (x : Event)
 abbrev snd (x : Event)
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.rval` (abbreviation, [line 68](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L68))
+`Cslib.DistributedConsistency.ConcreteExecution.rval` (abbreviation, [line 68](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L68))
 
 > The value returned by an event.
 
@@ -92,7 +92,7 @@ abbrev snd (x : Event)
 abbrev rval (x : Event)
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.isCall` (abbreviation, [line 71](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L71))
+`Cslib.DistributedConsistency.ConcreteExecution.isCall` (abbreviation, [line 71](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L71))
 
 > An event is considered a call iff it has an operation.
 
@@ -100,7 +100,7 @@ abbrev rval (x : Event)
 abbrev isCall (x : Event)
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.isReturn` (abbreviation, [line 74](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L74))
+`Cslib.DistributedConsistency.ConcreteExecution.isReturn` (abbreviation, [line 74](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L74))
 
 > An event is considered a return iff it has a return value.
 
@@ -108,7 +108,7 @@ abbrev isCall (x : Event)
 abbrev isReturn (x : Event)
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.trajectory` (definition, [line 78](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L78))
+`Cslib.DistributedConsistency.ConcreteExecution.trajectory` (definition, [line 78](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L78))
 
 > Projecting a concrete execution on a role to obtain a trajectory.
 
@@ -117,7 +117,7 @@ noncomputable def trajectory (r : Role) :
     Trajectory {x : Event // exec.role x = r} State Operation Value Message Process
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.returnOf` (definition, [line 83](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L83))
+`Cslib.DistributedConsistency.ConcreteExecution.returnOf` (definition, [line 83](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L83))
 
 > The return event of an event according to its role's trajectory.
 
@@ -125,7 +125,7 @@ noncomputable def trajectory (r : Role) :
 noncomputable def returnOf (x : Event) : Option Event
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.callOf` (definition, [line 87](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L87))
+`Cslib.DistributedConsistency.ConcreteExecution.callOf` (definition, [line 87](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L87))
 
 > The call event of an event according to its role's trajectory.
 
@@ -133,7 +133,7 @@ noncomputable def returnOf (x : Event) : Option Event
 noncomputable def callOf (x : Event) : Option Event
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.WellFormed` (structure, [line 91](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L91))
+`Cslib.DistributedConsistency.ConcreteExecution.WellFormed` (structure, [line 91](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L91))
 
 > The well-formedness conditions on a concrete execution.
 
@@ -149,7 +149,7 @@ structure WellFormed : Prop where
   del_sender_unique (x1 x2 y : Event) : exec.del x1 y → exec.del x2 y → x1 = x2
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.isCall_eq_isReturn_returnWellFormed` (theorem, [line 103](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L103))
+`Cslib.DistributedConsistency.ConcreteExecution.isCall_eq_isReturn_returnWellFormed` (theorem, [line 103](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L103))
 
 > Lemma 7.1 of [Burckhardt2014]: if all calls return immediately,
 > then the concrete execution is return well-formed.
@@ -159,7 +159,7 @@ theorem isCall_eq_isReturn_returnWellFormed (h : exec.isCall = exec.isReturn) (r
     (exec.trajectory r).ReturnWellFormed
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.HistoryEvent` (abbreviation, [line 108](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L108))
+`Cslib.DistributedConsistency.ConcreteExecution.HistoryEvent` (abbreviation, [line 108](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L108))
 
 > A history contains only call events.
 
@@ -167,7 +167,7 @@ theorem isCall_eq_isReturn_returnWellFormed (h : exec.isCall = exec.isReturn) (r
 abbrev HistoryEvent
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.baseHistory` (definition, [line 111](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L111))
+`Cslib.DistributedConsistency.ConcreteExecution.baseHistory` (definition, [line 111](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L111))
 
 > Extracting a history from a concrete execution by restriction to call events.
 
@@ -175,58 +175,58 @@ abbrev HistoryEvent
 noncomputable def baseHistory : BaseHistory exec.HistoryEvent Operation Value Role
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.self_le_returnOf` (theorem, [line 117](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L117))
+`Cslib.DistributedConsistency.ConcreteExecution.self_le_returnOf` (theorem, [line 117](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L117))
 
 ```lean
 theorem self_le_returnOf {x z : Event} (h : exec.returnOf x = some z) : x ≤ z
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.isReturn_returnOf` (theorem, [line 126](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L126))
+`Cslib.DistributedConsistency.ConcreteExecution.isReturn_returnOf` (theorem, [line 126](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L126))
 
 ```lean
 theorem isReturn_returnOf {x z : Event} (h : exec.returnOf x = some z) : exec.isReturn z
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.rb_strict_order` (theorem, [line 135](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L135))
+`Cslib.DistributedConsistency.ConcreteExecution.rb_strict_order` (theorem, [line 135](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L135))
 
 ```lean
 theorem rb_strict_order : IsStrictOrder exec.HistoryEvent exec.baseHistory.rb
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.rb_pred_finite` (theorem, [line 142](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L142))
+`Cslib.DistributedConsistency.ConcreteExecution.rb_pred_finite` (theorem, [line 142](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L142))
 
 ```lean
 theorem rb_pred_finite (x : exec.HistoryEvent) : (predecessors exec.baseHistory.rb x).Finite
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.not_rb` (theorem, [line 148](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L148))
+`Cslib.DistributedConsistency.ConcreteExecution.not_rb` (theorem, [line 148](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L148))
 
 ```lean
 theorem not_rb {x y : exec.HistoryEvent} {z : Event}
     (hxy : ¬ exec.baseHistory.rb x y) (hx : exec.returnOf x.val = some z) : y ≤ z
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.rb_interval_order` (theorem, [line 152](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L152))
+`Cslib.DistributedConsistency.ConcreteExecution.rb_interval_order` (theorem, [line 152](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L152))
 
 ```lean
 theorem rb_interval_order : IsIntervalOrder exec.baseHistory.rb
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.rb_rval_ne_none` (theorem, [line 161](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L161))
+`Cslib.DistributedConsistency.ConcreteExecution.rb_rval_ne_none` (theorem, [line 161](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L161))
 
 ```lean
 theorem rb_rval_ne_none {x y : exec.HistoryEvent}
     (h : exec.baseHistory.rb x y) : exec.baseHistory.rval x ≠ none
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.rb_of_lt` (theorem, [line 167](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L167))
+`Cslib.DistributedConsistency.ConcreteExecution.rb_of_lt` (theorem, [line 167](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L167))
 
 ```lean
 theorem rb_of_lt (hwf : exec.WellFormed) {x y : exec.HistoryEvent}
     (hr : exec.role x.val = exec.role y.val) (hlt : x.val < y.val) : exec.baseHistory.rb x y
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.so_strict_total_order` (theorem, [line 175](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L175))
+`Cslib.DistributedConsistency.ConcreteExecution.so_strict_total_order` (theorem, [line 175](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L175))
 
 ```lean
 theorem so_strict_total_order (hwf : exec.WellFormed) (r : Role) :
@@ -234,7 +234,7 @@ theorem so_strict_total_order (hwf : exec.WellFormed) (r : Role) :
       (exec.baseHistory.so r)
 ```
 
-`Cslib.DistributedConsistency.ConcreteExecution.history` (definition, [line 192](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean#L192))
+`Cslib.DistributedConsistency.ConcreteExecution.history` (definition, [line 192](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean#L192))
 
 > The history extracted from a concrete execution by restriction to call events
 > is a well-defined history.
@@ -251,5 +251,5 @@ noncomputable def history (hwf : exec.WellFormed) :
 
 ## Sources
 
-- [Cslib/Computability/Distributed/Consistency/Execution.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Execution.lean)
+- [Cslib/Computability/Distributed/Consistency/Execution.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Execution.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Distributed.Consistency.Execution.json)

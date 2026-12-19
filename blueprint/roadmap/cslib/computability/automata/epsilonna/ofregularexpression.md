@@ -7,7 +7,7 @@ proof: formalized
 
 # The ε-NA of a regular expression
 
-`Cslib.Computability.Automata.EpsilonNA.OfRegularExpression`, in [Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean), by Yusuf Demir.
+`Cslib.Computability.Automata.EpsilonNA.OfRegularExpression`, in [Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean), by Yusuf Demir.
 
 > Thompson's construction [Thompson1968]: every regular expression is sent to an `εNA` with finitely
 > many states that accepts exactly its language, by assembling the automata of
@@ -26,7 +26,7 @@ proof: formalized
 >
 > * [K. Thompson, *Regular expression search algorithm*][Thompson1968]
 
-`RegularExpression.State` (definition, [line 43](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L43))
+`RegularExpression.State` (definition, [line 43](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L43))
 
 > The states of the automaton of a regular expression.
 
@@ -34,7 +34,7 @@ proof: formalized
 def State : RegularExpression α → Type
 ```
 
-`RegularExpression.instFiniteState` (instance, [line 52](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L52))
+`RegularExpression.instFiniteState` (instance, [line 52](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L52))
 
 > The automaton of a regular expression has finitely many states.
 
@@ -42,7 +42,7 @@ def State : RegularExpression α → Type
 instance instFiniteState : (r : RegularExpression α) → Finite r.State
 ```
 
-`RegularExpression.toEpsilonNA` (definition, [line 69](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L69))
+`RegularExpression.toEpsilonNA` (definition, [line 69](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L69))
 
 > Thompson's construction: the `εNA` of a regular expression.
 
@@ -50,7 +50,7 @@ instance instFiniteState : (r : RegularExpression α) → Finite r.State
 def toEpsilonNA : (r : RegularExpression α) → FinAcc r.State α
 ```
 
-`RegularExpression.language_toEpsilonNA` (theorem, [line 79](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L79))
+`RegularExpression.language_toEpsilonNA` (theorem, [line 79](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L79))
 
 > The automaton of a regular expression accepts exactly its language.
 
@@ -69,5 +69,5 @@ theorem language_toEpsilonNA (r : RegularExpression α) :
 
 ## Sources
 
-- [Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean)
+- [Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Automata.EpsilonNA.OfRegularExpression.json)

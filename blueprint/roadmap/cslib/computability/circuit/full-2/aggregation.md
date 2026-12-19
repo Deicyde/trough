@@ -7,7 +7,7 @@ proof: formalized
 
 # Aggregation in the full basis
 
-`Cslib.Computability.Circuit.Full.Aggregation`, in [Cslib/Computability/Circuit/Full/Aggregation.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full/Aggregation.lean), by Samuel Schlesinger.
+`Cslib.Computability.Circuit.Full.Aggregation`, in [Cslib/Computability/Circuit/Full/Aggregation.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full/Aggregation.lean), by Samuel Schlesinger.
 
 > This module synthesizes pointwise left folds over functions in a source set `s` using gates of
 > the full basis of arity `k` (`fullInterpretation (k := k)`).
@@ -40,7 +40,7 @@ proof: formalized
 > `(z - 1) ⌈/⌉ (k - 1)` for pointwise products (`full_prod`) and sums (`full_sum`), including zero
 > gates for a singleton list.
 
-`Cslib.Circuits.Synthesis.full_foldl_one` (theorem, [line 70](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full/Aggregation.lean#L70))
+`Cslib.Circuits.Synthesis.full_foldl_one` (theorem, [line 70](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full/Aggregation.lean#L70))
 
 > Synthesize a pointwise left fold of at most `k - 1` functions from `s` into `init ∈ s` using
 > a single gate of arity `k`.
@@ -69,7 +69,7 @@ theorem full_foldl_one (op : U → U → U)
       {fun x => fs.foldl (fun acc f => op acc (f x)) (init x)} 1
 ```
 
-`Cslib.Circuits.Synthesis.full_foldl_of_length_le` (theorem, [line 94](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full/Aggregation.lean#L94))
+`Cslib.Circuits.Synthesis.full_foldl_of_length_le` (theorem, [line 94](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full/Aggregation.lean#L94))
 
 > Synthesize a pointwise left fold of `fs` into `init` using at most `b` gates of arity `k`,
 > whenever `fs.length ≤ b * (k - 1)`.
@@ -85,7 +85,7 @@ theorem full_foldl_of_length_le (op : U → U → U)
       {fun x => fs.foldl (fun acc f => op acc (f x)) (init x)} b
 ```
 
-`Cslib.Circuits.Synthesis.full_foldl` (theorem, [line 139](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full/Aggregation.lean#L139))
+`Cslib.Circuits.Synthesis.full_foldl` (theorem, [line 139](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full/Aggregation.lean#L139))
 
 > Synthesize a pointwise left fold of `fs` into `init` using at most `fs.length ⌈/⌉ (k - 1)`
 > gates of arity `k > 1`. Each gate absorbs up to `k - 1` functions from `fs` into the running
@@ -99,7 +99,7 @@ theorem full_foldl (hk : 1 < k) (op : U → U → U)
       {fun x => fs.foldl (fun acc f => op acc (f x)) (init x)} (fs.length ⌈/⌉ (k - 1))
 ```
 
-`Cslib.Circuits.Synthesis.full_prod` (theorem, [line 180](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full/Aggregation.lean#L180))
+`Cslib.Circuits.Synthesis.full_prod` (theorem, [line 180](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full/Aggregation.lean#L180))
 
 > Synthesize the pointwise product of a nonempty list `fs = [f_0, f_1, ..., f_{z-1}]` of
 > functions in `s` using at most `(fs.length - 1) ⌈/⌉ (k - 1)` gates of arity `k > 1`.
@@ -133,5 +133,5 @@ theorem full_prod [Monoid U] (hk : 1 < k) (fs : List ((Fin n → U) → U))
 
 ## Sources
 
-- [Cslib/Computability/Circuit/Full/Aggregation.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full/Aggregation.lean)
+- [Cslib/Computability/Circuit/Full/Aggregation.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full/Aggregation.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Circuit.Full.Aggregation.json)

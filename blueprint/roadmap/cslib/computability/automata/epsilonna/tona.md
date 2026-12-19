@@ -7,9 +7,9 @@ proof: formalized
 
 # Translation of εNA into NA
 
-`Cslib.Computability.Automata.EpsilonNA.ToNA`, in [Cslib/Computability/Automata/EpsilonNA/ToNA.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/ToNA.lean), by Fabrizio Montesi.
+`Cslib.Computability.Automata.EpsilonNA.ToNA`, in [Cslib/Computability/Automata/EpsilonNA/ToNA.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/ToNA.lean), by Fabrizio Montesi.
 
-`Cslib.Automata.εNA.FinAcc.toNAFinAcc` (definition, [line 22](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/ToNA.lean#L22))
+`Cslib.Automata.εNA.FinAcc.toNAFinAcc` (definition, [line 22](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/ToNA.lean#L22))
 
 > Any `εNA.FinAcc` can be converted into an `NA.FinAcc` that does not use ε-transitions.
 
@@ -17,7 +17,7 @@ proof: formalized
 def toNAFinAcc (a : εNA.FinAcc State Symbol) : NA.FinAcc State Symbol
 ```
 
-`Cslib.Automata.εNA.FinAcc.toNAFinAcc_language_eq` (theorem, [line 31](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/ToNA.lean#L31))
+`Cslib.Automata.εNA.FinAcc.toNAFinAcc_language_eq` (theorem, [line 31](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/ToNA.lean#L31))
 
 > Correctness of `toNAFinAcc`.
 
@@ -33,5 +33,5 @@ theorem toNAFinAcc_language_eq {a : εNA.FinAcc State Symbol} :
 
 ## Sources
 
-- [Cslib/Computability/Automata/EpsilonNA/ToNA.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/ToNA.lean)
+- [Cslib/Computability/Automata/EpsilonNA/ToNA.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/ToNA.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Automata.EpsilonNA.ToNA.json)

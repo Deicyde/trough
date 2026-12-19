@@ -7,7 +7,7 @@ proof: formalized
 
 # Straight-line programs
 
-`Cslib.Computability.Circuit.Program`, in [Cslib/Computability/Circuit/Program.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean), by Samuel Schlesinger.
+`Cslib.Computability.Circuit.Program`, in [Cslib/Computability/Circuit/Program.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean), by Samuel Schlesinger.
 
 > A program is a topologically ordered sequence of gates. Each `Line` records an
 > operation and its argument wires. The gate-count index ensures that wires refer
@@ -30,7 +30,7 @@ proof: formalized
 > Evaluation of lines and programs commutes with homomorphisms
 > (`Line.map_eval`, `Program.map_eval`, `Program.map_trace`).
 
-`Cslib.Circuits.Line` (structure, [line 49](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L49))
+`Cslib.Circuits.Line` (structure, [line 49](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L49))
 
 > One gate together with the wires supplying its arguments.
 
@@ -42,7 +42,7 @@ structure Line (σ : Signature) (inputCount gateCount : Nat) where
   wires : Fin (σ.Arity op) → Wire inputCount gateCount
 ```
 
-`Cslib.Circuits.Line.equiv` (definition, [line 56](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L56))
+`Cslib.Circuits.Line.equiv` (definition, [line 56](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L56))
 
 > A line is an operation symbol together with a tuple of argument wires.
 
@@ -51,14 +51,14 @@ def Line.equiv (σ : Signature) (inputCount gateCount : Nat) :
     Line σ inputCount gateCount ≃ Σ op : σ.Op, Fin (σ.Arity op) → Wire inputCount gateCount
 ```
 
-`Cslib.Circuits.Line.ext` (theorem, [line 64](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L64))
+`Cslib.Circuits.Line.ext` (theorem, [line 64](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L64))
 
 ```lean
 protected theorem Line.ext {l₁ l₂ : Line σ inputCount gateCount} (hop : l₁.op = l₂.op)
     (hw : l₁.wires = hop ▸ l₂.wires) : l₁ = l₂
 ```
 
-`Cslib.Circuits.Line.mapInputs` (definition, [line 74](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L74))
+`Cslib.Circuits.Line.mapInputs` (definition, [line 74](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L74))
 
 > Map the inputs of a line through a function, if it is connected to any.
 
@@ -67,14 +67,14 @@ def Line.mapInputs {inputCount' : ℕ} (f : Fin inputCount → Fin inputCount')
     (l : Line σ inputCount gateCount) : Line σ inputCount' gateCount
 ```
 
-`Cslib.Circuits.Line.mapInputs_id` (theorem, [line 79](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L79))
+`Cslib.Circuits.Line.mapInputs_id` (theorem, [line 79](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L79))
 
 ```lean
 theorem Line.mapInputs_id :
     (Line.mapInputs id : Line σ inputCount gateCount → Line σ inputCount gateCount) = id
 ```
 
-`Cslib.Circuits.Line.mapInputs_mapInputs` (theorem, [line 85](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L85))
+`Cslib.Circuits.Line.mapInputs_mapInputs` (theorem, [line 85](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L85))
 
 ```lean
 theorem Line.mapInputs_mapInputs {inputCount' inputCount'' : ℕ}
@@ -82,7 +82,7 @@ theorem Line.mapInputs_mapInputs {inputCount' inputCount'' : ℕ}
     (l : Line σ inputCount gateCount) : (l.mapInputs f).mapInputs g = l.mapInputs (g ∘ f)
 ```
 
-`Cslib.Circuits.Line.mapWires` (definition, [line 91](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L91))
+`Cslib.Circuits.Line.mapWires` (definition, [line 91](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L91))
 
 > Apply a function to every wire read by a line.
 
@@ -93,7 +93,7 @@ def Line.mapWires
     Line σ targetInputCount targetGateCount
 ```
 
-`Cslib.Circuits.Line.mapWires_op` (theorem, [line 98](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L98))
+`Cslib.Circuits.Line.mapWires_op` (theorem, [line 98](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L98))
 
 ```lean
 theorem Line.mapWires_op
@@ -102,7 +102,7 @@ theorem Line.mapWires_op
     (line.mapWires wireMap).op = line.op
 ```
 
-`Cslib.Circuits.Line.mapWires_wires` (theorem, [line 103](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L103))
+`Cslib.Circuits.Line.mapWires_wires` (theorem, [line 103](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L103))
 
 ```lean
 theorem Line.mapWires_wires
@@ -112,7 +112,7 @@ theorem Line.mapWires_wires
     (line.mapWires wireMap).wires argument = wireMap (line.wires argument)
 ```
 
-`Cslib.Circuits.Program` (inductive type, [line 110](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L110))
+`Cslib.Circuits.Program` (inductive type, [line 110](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L110))
 
 > A topologically ordered straight-line program, indexed by its gate count.
 
@@ -124,7 +124,7 @@ inductive Program (σ : Signature.{v}) (inputCount : Nat) : Nat → Type v where
         Program σ inputCount (gateCount + 1)
 ```
 
-`Cslib.Circuits.Program.emptyEquiv` (definition, [line 117](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L117))
+`Cslib.Circuits.Program.emptyEquiv` (definition, [line 117](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L117))
 
 > The empty program is the only program with no gates.
 
@@ -132,7 +132,7 @@ inductive Program (σ : Signature.{v}) (inputCount : Nat) : Nat → Type v where
 def Program.emptyEquiv (σ : Signature) (inputCount : Nat) : Program σ inputCount 0 ≃ PUnit.{1}
 ```
 
-`Cslib.Circuits.Program.gateEquiv` (definition, [line 124](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L124))
+`Cslib.Circuits.Program.gateEquiv` (definition, [line 124](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L124))
 
 > A nonempty program is a prefix followed by its last gate.
 
@@ -142,7 +142,7 @@ def Program.gateEquiv (σ : Signature) (inputCount gateCount : Nat) :
       Program σ inputCount gateCount × Line σ inputCount gateCount
 ```
 
-`Cslib.Circuits.Program.foldl` (definition, [line 134](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L134))
+`Cslib.Circuits.Program.foldl` (definition, [line 134](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L134))
 
 > Fold the lines from the first gate to the last. The step accepts a line at any gate count,
 > retaining its original bound on references to previous gates.
@@ -152,7 +152,7 @@ def Program.foldl {gateCount : Nat} (p : Program σ inputCount gateCount)
     (f : ∀ {k : Nat}, α → Line σ inputCount k → α) (init : α) : α
 ```
 
-`Cslib.Circuits.Program.foldl_empty` (theorem, [line 140](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L140))
+`Cslib.Circuits.Program.foldl_empty` (theorem, [line 140](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L140))
 
 ```lean
 theorem Program.foldl_empty
@@ -160,7 +160,7 @@ theorem Program.foldl_empty
     (Program.empty : Program σ inputCount 0).foldl f init = init
 ```
 
-`Cslib.Circuits.Program.foldl_gate` (theorem, [line 144](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L144))
+`Cslib.Circuits.Program.foldl_gate` (theorem, [line 144](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L144))
 
 ```lean
 theorem Program.foldl_gate (p : Program σ inputCount gateCount)
@@ -169,7 +169,7 @@ theorem Program.foldl_gate (p : Program σ inputCount gateCount)
     (p.gate line).foldl f init = f (p.foldl f init) line
 ```
 
-`Cslib.Circuits.Program.foldl_rel` (theorem, [line 151](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L151))
+`Cslib.Circuits.Program.foldl_rel` (theorem, [line 151](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L151))
 
 > Two left folds preserve a relation if their initial accumulators are related and each
 > pair of steps preserves it. For example, use equality or an order relation.
@@ -183,7 +183,7 @@ theorem Program.foldl_rel (p : Program σ inputCount gateCount) (R : α → β �
       R a b → R (f a line) (f' b line)) : R (p.foldl f a) (p.foldl f' b)
 ```
 
-`Cslib.Circuits.Program.foldr` (definition, [line 163](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L163))
+`Cslib.Circuits.Program.foldr` (definition, [line 163](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L163))
 
 > Fold the lines from the last gate to the first. Each line retains its original bound on
 > references to previous gates, and the step receives the line before the accumulator.
@@ -193,7 +193,7 @@ def Program.foldr {gateCount : Nat} (p : Program σ inputCount gateCount)
     (f : ∀ {k : Nat}, Line σ inputCount k → α → α) (init : α) : α
 ```
 
-`Cslib.Circuits.Program.foldr_empty` (theorem, [line 169](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L169))
+`Cslib.Circuits.Program.foldr_empty` (theorem, [line 169](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L169))
 
 ```lean
 theorem Program.foldr_empty
@@ -201,7 +201,7 @@ theorem Program.foldr_empty
     (Program.empty : Program σ inputCount 0).foldr f init = init
 ```
 
-`Cslib.Circuits.Program.foldr_gate` (theorem, [line 173](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L173))
+`Cslib.Circuits.Program.foldr_gate` (theorem, [line 173](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L173))
 
 ```lean
 theorem Program.foldr_gate (p : Program σ inputCount gateCount)
@@ -210,7 +210,7 @@ theorem Program.foldr_gate (p : Program σ inputCount gateCount)
     (p.gate line).foldr f init = p.foldr f (f line init)
 ```
 
-`Cslib.Circuits.Program.foldr_rel` (theorem, [line 180](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L180))
+`Cslib.Circuits.Program.foldr_rel` (theorem, [line 180](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L180))
 
 > Two right folds preserve a relation if their initial accumulators are related and each
 > pair of steps preserves it.
@@ -224,7 +224,7 @@ theorem Program.foldr_rel (p : Program σ inputCount gateCount) (R : α → β �
       R a b → R (f line a) (f' line b)) : R (p.foldr f a) (p.foldr f' b)
 ```
 
-`Cslib.Circuits.Program.mapInputs` (definition, [line 191](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L191))
+`Cslib.Circuits.Program.mapInputs` (definition, [line 191](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L191))
 
 > Map the inputs of a program through a function.
 
@@ -233,14 +233,14 @@ def Program.mapInputs {gateCount inputCount' : ℕ} (f : Fin inputCount → Fin 
     Program σ inputCount gateCount → Program σ inputCount' gateCount
 ```
 
-`Cslib.Circuits.Program.mapInputs_empty` (theorem, [line 197](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L197))
+`Cslib.Circuits.Program.mapInputs_empty` (theorem, [line 197](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L197))
 
 ```lean
 theorem Program.mapInputs_empty {inputCount' : ℕ} (f : Fin inputCount → Fin inputCount') :
     (.empty : Program σ inputCount 0).mapInputs f = .empty
 ```
 
-`Cslib.Circuits.Program.mapInputs_gate` (theorem, [line 202](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L202))
+`Cslib.Circuits.Program.mapInputs_gate` (theorem, [line 202](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L202))
 
 ```lean
 theorem Program.mapInputs_gate {inputCount' : ℕ} (f : Fin inputCount → Fin inputCount')
@@ -248,7 +248,7 @@ theorem Program.mapInputs_gate {inputCount' : ℕ} (f : Fin inputCount → Fin i
     (p.gate l).mapInputs f = .gate (p.mapInputs f) (l.mapInputs f)
 ```
 
-`Cslib.Circuits.Program.mapInputs_id` (theorem, [line 207](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L207))
+`Cslib.Circuits.Program.mapInputs_id` (theorem, [line 207](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L207))
 
 ```lean
 theorem Program.mapInputs_id :
@@ -256,7 +256,7 @@ theorem Program.mapInputs_id :
       Program σ inputCount gateCount → Program σ inputCount gateCount) = id
 ```
 
-`Cslib.Circuits.Program.mapInputs_mapInputs` (theorem, [line 216](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L216))
+`Cslib.Circuits.Program.mapInputs_mapInputs` (theorem, [line 216](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L216))
 
 ```lean
 theorem Program.mapInputs_mapInputs {inputCount' inputCount'' : ℕ}
@@ -264,7 +264,7 @@ theorem Program.mapInputs_mapInputs {inputCount' inputCount'' : ℕ}
     (p : Program σ inputCount gateCount) : (p.mapInputs f).mapInputs g = p.mapInputs (g ∘ f)
 ```
 
-`Cslib.Circuits.Program.FanInAtMost` (definition, [line 222](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L222))
+`Cslib.Circuits.Program.FanInAtMost` (definition, [line 222](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L222))
 
 > Every gate in a program has at most `r` arguments.
 
@@ -272,7 +272,7 @@ theorem Program.mapInputs_mapInputs {inputCount' inputCount'' : ℕ}
 def Program.FanInAtMost {gateCount : Nat} : (program : Program σ inputCount gateCount) → Nat → Prop
 ```
 
-`Cslib.Circuits.Program.instDecidableFanInAtMost` (instance, [line 228](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L228))
+`Cslib.Circuits.Program.instDecidableFanInAtMost` (instance, [line 228](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L228))
 
 > Bounded fan-in is decidable for every concrete program.
 
@@ -282,7 +282,7 @@ instance Program.instDecidableFanInAtMost {gateCount : Nat}
     (r : Nat) : Decidable (program.FanInAtMost r)
 ```
 
-`Cslib.Circuits.Line.eval` (definition, [line 239](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L239))
+`Cslib.Circuits.Line.eval` (definition, [line 239](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L239))
 
 > Evaluate a line from the values of the inputs and preceding gates.
 
@@ -294,7 +294,7 @@ def Line.eval
     (gates : Fin gateCount → U) : U
 ```
 
-`Cslib.Circuits.Line.eval_mapWires` (theorem, [line 249](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L249))
+`Cslib.Circuits.Line.eval_mapWires` (theorem, [line 249](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L249))
 
 > Mapping a line's wires preserves evaluation when the new valuation agrees
 > with the old valuation along the map. The source and target input namespaces
@@ -315,7 +315,7 @@ theorem Line.eval_mapWires
       line.eval interpretation oldInputs oldGates
 ```
 
-`Cslib.Circuits.Line.eval_mapInputs` (theorem, [line 268](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L268))
+`Cslib.Circuits.Line.eval_mapInputs` (theorem, [line 268](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L268))
 
 > Evaluating a line with relabeled inputs precomposes its input valuation.
 
@@ -326,7 +326,7 @@ theorem Line.eval_mapInputs {inputCount' : ℕ}
     (line.mapInputs f).eval i inputs gates = line.eval i (inputs ∘ f) gates
 ```
 
-`Cslib.Circuits.Line.eval_mapRenaming` (theorem, [line 276](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L276))
+`Cslib.Circuits.Line.eval_mapRenaming` (theorem, [line 276](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L276))
 
 > Specialization of `Line.eval_mapWires` to an input-fixing wire renaming.
 
@@ -343,7 +343,7 @@ theorem Line.eval_mapRenaming
       line.eval interpretation inputs oldGates
 ```
 
-`Cslib.Circuits.Line.depth` (definition, [line 290](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L290))
+`Cslib.Circuits.Line.depth` (definition, [line 290](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L290))
 
 > The depth of a line, given the depth of every wire it may read.
 
@@ -353,7 +353,7 @@ def Line.depth
     (wireDepths : Wire inputCount gateCount → Nat) : Nat
 ```
 
-`Cslib.Circuits.Line.map_eval` (theorem, [line 297](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L297))
+`Cslib.Circuits.Line.map_eval` (theorem, [line 297](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L297))
 
 > Evaluating a line commutes with a homomorphism.
 
@@ -369,7 +369,7 @@ theorem Line.map_eval
       line.eval i₂ (h.map ∘ inputs) (h.map ∘ gates)
 ```
 
-`Cslib.Circuits.Program.evalVector` (definition, [line 313](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L313))
+`Cslib.Circuits.Program.evalVector` (definition, [line 313](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L313))
 
 > Evaluate every gate in a program into a vector in a single pass.
 
@@ -380,7 +380,7 @@ def Program.evalVector {gateCount : Nat}
     (x : Fin inputCount → U) : Vector U gateCount
 ```
 
-`Cslib.Circuits.Program.eval` (definition, [line 327](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L327))
+`Cslib.Circuits.Program.eval` (definition, [line 327](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L327))
 
 > The value of each gate. Bind `p.eval i x` once when reading several gates.
 > The first lookup computes the table, and later lookups through that valuation reuse it.
@@ -394,7 +394,7 @@ def Program.eval {gateCount : Nat}
     (x : Fin inputCount → U) : Fin gateCount → U
 ```
 
-`Cslib.Circuits.Program.eval_gate_last` (theorem, [line 334](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L334))
+`Cslib.Circuits.Program.eval_gate_last` (theorem, [line 334](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L334))
 
 ```lean
 theorem Program.eval_gate_last
@@ -406,7 +406,7 @@ theorem Program.eval_gate_last
       line.eval interpretation input (program.eval interpretation input)
 ```
 
-`Cslib.Circuits.Program.eval_gate_castSucc` (theorem, [line 343](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L343))
+`Cslib.Circuits.Program.eval_gate_castSucc` (theorem, [line 343](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L343))
 
 ```lean
 theorem Program.eval_gate_castSucc
@@ -419,7 +419,7 @@ theorem Program.eval_gate_castSucc
       program.eval interpretation input gate
 ```
 
-`Cslib.Circuits.Program.eval_mapInputs` (theorem, [line 354](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L354))
+`Cslib.Circuits.Program.eval_mapInputs` (theorem, [line 354](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L354))
 
 > Evaluating a program with relabeled inputs precomposes its input valuation.
 
@@ -430,7 +430,7 @@ theorem Program.eval_mapInputs {inputCount' : ℕ}
     (program.mapInputs f).eval i inputs = program.eval i (inputs ∘ f)
 ```
 
-`Cslib.Circuits.Program.evalVector_getElem` (theorem, [line 365](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L365))
+`Cslib.Circuits.Program.evalVector_getElem` (theorem, [line 365](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L365))
 
 > Looking up a gate in the table gives its value under `Program.eval`.
 
@@ -440,7 +440,7 @@ theorem Program.evalVector_getElem
     (j : Fin gateCount) : (p.evalVector i x)[j.val] = p.eval i x j
 ```
 
-`Cslib.Circuits.depthInterpretation` (definition, [line 371](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L371))
+`Cslib.Circuits.depthInterpretation` (definition, [line 371](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L371))
 
 > Add each operation's cost to the greatest depth of its arguments.
 > A nullary gate has depth equal to its own cost.
@@ -449,7 +449,7 @@ theorem Program.evalVector_getElem
 def depthInterpretation (cost : σ.Op → Nat) : Interpretation σ Nat
 ```
 
-`Cslib.Circuits.Program.depths` (definition, [line 375](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L375))
+`Cslib.Circuits.Program.depths` (definition, [line 375](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L375))
 
 > The depth of every gate in a program. Inputs have implicit depth zero.
 
@@ -457,7 +457,7 @@ def depthInterpretation (cost : σ.Op → Nat) : Interpretation σ Nat
 def Program.depths (p : Program σ inputCount gateCount) : Fin gateCount → Nat
 ```
 
-`Cslib.Circuits.Program.wireDepths` (definition, [line 379](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L379))
+`Cslib.Circuits.Program.wireDepths` (definition, [line 379](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L379))
 
 > The depth of every input or gate wire in a program.
 
@@ -466,7 +466,7 @@ def Program.wireDepths (p : Program σ inputCount gateCount) :
     Wire inputCount gateCount → Nat
 ```
 
-`Cslib.Circuits.Program.depth` (definition, [line 384](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L384))
+`Cslib.Circuits.Program.depth` (definition, [line 384](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L384))
 
 > The maximum depth of any gate in a program.
 
@@ -474,7 +474,7 @@ def Program.wireDepths (p : Program σ inputCount gateCount) :
 def Program.depth (p : Program σ inputCount gateCount) : Nat
 ```
 
-`Cslib.Circuits.Program.map_eval` (theorem, [line 389](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L389))
+`Cslib.Circuits.Program.map_eval` (theorem, [line 389](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L389))
 
 > Evaluating a program commutes with a homomorphism.
 
@@ -488,7 +488,7 @@ theorem Program.map_eval
     h.map ∘ p.eval i₁ x = p.eval i₂ (h.map ∘ x)
 ```
 
-`Cslib.Circuits.Program.trace` (definition, [line 403](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L403))
+`Cslib.Circuits.Program.trace` (definition, [line 403](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L403))
 
 > The value of every input and gate wire.
 
@@ -499,7 +499,7 @@ def Program.trace
     (x : Fin inputCount → U) : Wire inputCount gateCount → U
 ```
 
-`Cslib.Circuits.Program.trace_input` (theorem, [line 409](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L409))
+`Cslib.Circuits.Program.trace_input` (theorem, [line 409](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L409))
 
 ```lean
 theorem Program.trace_input
@@ -511,7 +511,7 @@ theorem Program.trace_input
       input sourceInput
 ```
 
-`Cslib.Circuits.Program.trace_gate_castSucc` (theorem, [line 417](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L417))
+`Cslib.Circuits.Program.trace_gate_castSucc` (theorem, [line 417](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L417))
 
 ```lean
 theorem Program.trace_gate_castSucc
@@ -524,7 +524,7 @@ theorem Program.trace_gate_castSucc
       program.trace interpretation input wire
 ```
 
-`Cslib.Circuits.supportInterpretation` (definition, [line 428](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L428))
+`Cslib.Circuits.supportInterpretation` (definition, [line 428](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L428))
 
 > The interpretation that computes the original inputs supporting a wire.
 
@@ -533,7 +533,7 @@ def supportInterpretation (σ : Signature) (inputCount : ℕ) :
     Interpretation σ (Finset (Fin inputCount))
 ```
 
-`Cslib.Circuits.Line.inputSupport` (definition, [line 433](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L433))
+`Cslib.Circuits.Line.inputSupport` (definition, [line 433](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L433))
 
 > The original inputs supporting a line, given the support of each wire it may read.
 
@@ -544,7 +544,7 @@ def Line.inputSupport
     Finset (Fin inputCount)
 ```
 
-`Cslib.Circuits.Line.mem_inputSupport` (theorem, [line 439](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L439))
+`Cslib.Circuits.Line.mem_inputSupport` (theorem, [line 439](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L439))
 
 ```lean
 theorem Line.mem_inputSupport
@@ -555,7 +555,7 @@ theorem Line.mem_inputSupport
       ∃ argument, input ∈ wireSupport (line.wires argument)
 ```
 
-`Cslib.Circuits.Program.wireSupport` (definition, [line 448](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L448))
+`Cslib.Circuits.Program.wireSupport` (definition, [line 448](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L448))
 
 > The original inputs that can reach a wire through the program.
 
@@ -565,7 +565,7 @@ def Program.wireSupport
     Wire inputCount gateCount → Finset (Fin inputCount)
 ```
 
-`Cslib.Circuits.Program.wireSupport_input` (theorem, [line 453](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L453))
+`Cslib.Circuits.Program.wireSupport_input` (theorem, [line 453](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L453))
 
 ```lean
 theorem Program.wireSupport_input
@@ -574,7 +574,7 @@ theorem Program.wireSupport_input
     program.wireSupport (.input input) = {input}
 ```
 
-`Cslib.Circuits.Program.wireSupport_gate_castSucc` (theorem, [line 459](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L459))
+`Cslib.Circuits.Program.wireSupport_gate_castSucc` (theorem, [line 459](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L459))
 
 ```lean
 theorem Program.wireSupport_gate_castSucc
@@ -584,7 +584,7 @@ theorem Program.wireSupport_gate_castSucc
     (program.gate line).wireSupport wire.castSucc = program.wireSupport wire
 ```
 
-`Cslib.Circuits.Program.wireSupport_gate_last` (theorem, [line 467](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L467))
+`Cslib.Circuits.Program.wireSupport_gate_last` (theorem, [line 467](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L467))
 
 ```lean
 theorem Program.wireSupport_gate_last
@@ -594,7 +594,7 @@ theorem Program.wireSupport_gate_last
       line.inputSupport program.wireSupport
 ```
 
-`Cslib.Circuits.Program.trace_congr` (theorem, [line 480](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L480))
+`Cslib.Circuits.Program.trace_congr` (theorem, [line 480](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L480))
 
 > Program traces agree on a wire when its supporting inputs agree.
 
@@ -609,7 +609,7 @@ theorem Program.trace_congr
       program.trace interpretation right wire
 ```
 
-`Cslib.Circuits.Program.map_trace` (theorem, [line 513](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L513))
+`Cslib.Circuits.Program.map_trace` (theorem, [line 513](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L513))
 
 > Evaluating every input and gate wire commutes with a homomorphism.
 
@@ -623,7 +623,7 @@ theorem Program.map_trace
     h.map ∘ p.trace i₁ x = p.trace i₂ (h.map ∘ x)
 ```
 
-`Cslib.Circuits.Program.gateFunction` (definition, [line 526](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L526))
+`Cslib.Circuits.Program.gateFunction` (definition, [line 526](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L526))
 
 > The scalar function computed by an internal gate.
 
@@ -635,7 +635,7 @@ def Program.gateFunction
     (input : Fin inputCount → U) : U
 ```
 
-`Cslib.Circuits.Program.wireFunction` (definition, [line 534](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L534))
+`Cslib.Circuits.Program.wireFunction` (definition, [line 534](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L534))
 
 > The scalar function carried by an input or internal-gate wire.
 
@@ -647,7 +647,7 @@ def Program.wireFunction
     (input : Fin inputCount → U) : U
 ```
 
-`Cslib.Circuits.Program.gateFunction_apply` (theorem, [line 541](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L541))
+`Cslib.Circuits.Program.gateFunction_apply` (theorem, [line 541](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L541))
 
 ```lean
 theorem Program.gateFunction_apply
@@ -659,7 +659,7 @@ theorem Program.gateFunction_apply
       program.eval interpretation input gate
 ```
 
-`Cslib.Circuits.Program.wireFunction_input` (theorem, [line 549](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L549))
+`Cslib.Circuits.Program.wireFunction_input` (theorem, [line 549](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L549))
 
 ```lean
 theorem Program.wireFunction_input
@@ -670,7 +670,7 @@ theorem Program.wireFunction_input
       fun input => input inputWire
 ```
 
-`Cslib.Circuits.Program.wireFunction_gate` (theorem, [line 556](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L556))
+`Cslib.Circuits.Program.wireFunction_gate` (theorem, [line 556](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L556))
 
 ```lean
 theorem Program.wireFunction_gate
@@ -681,7 +681,7 @@ theorem Program.wireFunction_gate
       program.gateFunction interpretation gate
 ```
 
-`Cslib.Circuits.Program.gateFunction_gate_last` (theorem, [line 563](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L563))
+`Cslib.Circuits.Program.gateFunction_gate_last` (theorem, [line 563](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L563))
 
 ```lean
 theorem Program.gateFunction_gate_last
@@ -693,7 +693,7 @@ theorem Program.gateFunction_gate_last
         (program.eval interpretation input)
 ```
 
-`Cslib.Circuits.Program.gateFunction_gate_castSucc` (theorem, [line 573](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L573))
+`Cslib.Circuits.Program.gateFunction_gate_castSucc` (theorem, [line 573](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L573))
 
 ```lean
 theorem Program.gateFunction_gate_castSucc
@@ -705,7 +705,7 @@ theorem Program.gateFunction_gate_castSucc
       program.gateFunction interpretation gate
 ```
 
-`Cslib.Circuits.Program.trace_gateWire` (theorem, [line 583](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L583))
+`Cslib.Circuits.Program.trace_gateWire` (theorem, [line 583](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L583))
 
 ```lean
 theorem Program.trace_gateWire
@@ -717,7 +717,7 @@ theorem Program.trace_gateWire
       program.gateFunction interpretation gate input
 ```
 
-`Cslib.Circuits.Program.lines` (definition, [line 592](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L592))
+`Cslib.Circuits.Program.lines` (definition, [line 592](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L592))
 
 > The program's lines, each widened to the final wire namespace.
 
@@ -726,7 +726,7 @@ def Program.lines {gateCount : Nat} :
     (program : Program σ inputCount gateCount) → Fin gateCount → Line σ inputCount gateCount
 ```
 
-`Cslib.Circuits.Program.lines_gate_last` (theorem, [line 600](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L600))
+`Cslib.Circuits.Program.lines_gate_last` (theorem, [line 600](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L600))
 
 ```lean
 theorem Program.lines_gate_last
@@ -736,7 +736,7 @@ theorem Program.lines_gate_last
       line.mapWires Wire.Renaming.castSucc
 ```
 
-`Cslib.Circuits.Program.lines_gate_castSucc` (theorem, [line 607](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L607))
+`Cslib.Circuits.Program.lines_gate_castSucc` (theorem, [line 607](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L607))
 
 ```lean
 theorem Program.lines_gate_castSucc
@@ -747,7 +747,7 @@ theorem Program.lines_gate_castSucc
       (program.lines gate).mapWires Wire.Renaming.castSucc
 ```
 
-`Cslib.Circuits.Program.lines_eval` (theorem, [line 616](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L616))
+`Cslib.Circuits.Program.lines_eval` (theorem, [line 616](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L616))
 
 > A widened line evaluates to the value of its corresponding program gate.
 
@@ -762,7 +762,7 @@ theorem Program.lines_eval
       program.eval interpretation input gate
 ```
 
-`Cslib.Circuits.Program.eq_eval_of_forall_lines_eval` (theorem, [line 643](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean#L643))
+`Cslib.Circuits.Program.eq_eval_of_forall_lines_eval` (theorem, [line 643](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean#L643))
 
 > A valuation satisfying every gate equation is the program's evaluation.
 
@@ -781,5 +781,5 @@ theorem Program.eq_eval_of_forall_lines_eval
 
 ## Sources
 
-- [Cslib/Computability/Circuit/Program.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Program.lean)
+- [Cslib/Computability/Circuit/Program.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Program.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.Circuit.Program.json)

@@ -7,7 +7,7 @@ proof: formalized
 
 # Truth values of Kleene's strong three-valued logic
 
-`Cslib.Logics.Kleene.Basic`, in [Cslib/Logics/Kleene/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean), by Jesse Alama.
+`Cslib.Logics.Kleene.Basic`, in [Cslib/Logics/Kleene/Basic.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean), by Jesse Alama.
 
 > The truth values of Kleene's strong three-valued logic (K3) [Kleene1952], as an algebra: a bounded
 > linear order `false < unknown < true`, the truth order, with a complement. Meet `⊓`, join `⊔` and
@@ -45,7 +45,7 @@ proof: formalized
 > - [Kleene1952] S. C. Kleene, *Introduction to Metamathematics*, §64.
 > - [Codd1979] E. F. Codd, *Extending the database relational model to capture more meaning*.
 
-`Cslib.Logic.Kleene.Value` (inductive type, [line 59](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L59))
+`Cslib.Logic.Kleene.Value` (inductive type, [line 59](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L59))
 
 > A truth value of Kleene's strong three-valued logic.
 
@@ -59,31 +59,31 @@ inductive Value where
 
 > ### The truth order
 
-`Cslib.Logic.Kleene.Value.le_def` (theorem, [line 72](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L72))
+`Cslib.Logic.Kleene.Value.le_def` (theorem, [line 72](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L72))
 
 ```lean
 theorem le_def {a b : Value} : a ≤ b ↔ a = b ∨ a = .false ∨ b = .true
 ```
 
-`Cslib.Logic.Kleene.Value.top_eq_true` (theorem, [line 90](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L90))
+`Cslib.Logic.Kleene.Value.top_eq_true` (theorem, [line 90](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L90))
 
 ```lean
 theorem top_eq_true : (⊤ : Value) = .true
 ```
 
-`Cslib.Logic.Kleene.Value.bot_eq_false` (theorem, [line 91](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L91))
+`Cslib.Logic.Kleene.Value.bot_eq_false` (theorem, [line 91](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L91))
 
 ```lean
 theorem bot_eq_false : (⊥ : Value) = .false
 ```
 
-`Cslib.Logic.Kleene.Value.false_lt_unknown` (theorem, [line 93](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L93))
+`Cslib.Logic.Kleene.Value.false_lt_unknown` (theorem, [line 93](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L93))
 
 ```lean
 theorem false_lt_unknown : (.false : Value) < .unknown
 ```
 
-`Cslib.Logic.Kleene.Value.unknown_lt_true` (theorem, [line 95](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L95))
+`Cslib.Logic.Kleene.Value.unknown_lt_true` (theorem, [line 95](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L95))
 
 ```lean
 theorem unknown_lt_true : (.unknown : Value) < .true
@@ -91,67 +91,67 @@ theorem unknown_lt_true : (.unknown : Value) < .true
 
 > ### Meet and join
 
-`Cslib.Logic.Kleene.Value.false_inf` (theorem, [line 99](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L99))
+`Cslib.Logic.Kleene.Value.false_inf` (theorem, [line 99](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L99))
 
 ```lean
 theorem false_inf (a : Value) : .false ⊓ a = .false
 ```
 
-`Cslib.Logic.Kleene.Value.inf_false` (theorem, [line 100](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L100))
+`Cslib.Logic.Kleene.Value.inf_false` (theorem, [line 100](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L100))
 
 ```lean
 theorem inf_false (a : Value) : a ⊓ .false = .false
 ```
 
-`Cslib.Logic.Kleene.Value.true_inf` (theorem, [line 101](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L101))
+`Cslib.Logic.Kleene.Value.true_inf` (theorem, [line 101](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L101))
 
 ```lean
 theorem true_inf (a : Value) : .true ⊓ a = a
 ```
 
-`Cslib.Logic.Kleene.Value.inf_true` (theorem, [line 102](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L102))
+`Cslib.Logic.Kleene.Value.inf_true` (theorem, [line 102](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L102))
 
 ```lean
 theorem inf_true (a : Value) : a ⊓ .true = a
 ```
 
-`Cslib.Logic.Kleene.Value.true_sup` (theorem, [line 104](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L104))
+`Cslib.Logic.Kleene.Value.true_sup` (theorem, [line 104](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L104))
 
 ```lean
 theorem true_sup (a : Value) : .true ⊔ a = .true
 ```
 
-`Cslib.Logic.Kleene.Value.sup_true` (theorem, [line 105](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L105))
+`Cslib.Logic.Kleene.Value.sup_true` (theorem, [line 105](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L105))
 
 ```lean
 theorem sup_true (a : Value) : a ⊔ .true = .true
 ```
 
-`Cslib.Logic.Kleene.Value.false_sup` (theorem, [line 106](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L106))
+`Cslib.Logic.Kleene.Value.false_sup` (theorem, [line 106](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L106))
 
 ```lean
 theorem false_sup (a : Value) : .false ⊔ a = a
 ```
 
-`Cslib.Logic.Kleene.Value.sup_false` (theorem, [line 107](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L107))
+`Cslib.Logic.Kleene.Value.sup_false` (theorem, [line 107](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L107))
 
 ```lean
 theorem sup_false (a : Value) : a ⊔ .false = a
 ```
 
-`Cslib.Logic.Kleene.Value.inf_eq_true_iff` (theorem, [line 109](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L109))
+`Cslib.Logic.Kleene.Value.inf_eq_true_iff` (theorem, [line 109](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L109))
 
 ```lean
 theorem inf_eq_true_iff {a b : Value} : a ⊓ b = .true ↔ a = .true ∧ b = .true
 ```
 
-`Cslib.Logic.Kleene.Value.sup_eq_true_iff` (theorem, [line 112](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L112))
+`Cslib.Logic.Kleene.Value.sup_eq_true_iff` (theorem, [line 112](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L112))
 
 ```lean
 theorem sup_eq_true_iff {a b : Value} : a ⊔ b = .true ↔ a = .true ∨ b = .true
 ```
 
-`Cslib.Logic.Kleene.Value.sup_eq_false_iff` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L115))
+`Cslib.Logic.Kleene.Value.sup_eq_false_iff` (theorem, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L115))
 
 ```lean
 theorem sup_eq_false_iff {a b : Value} : a ⊔ b = .false ↔ a = .false ∧ b = .false
@@ -159,43 +159,43 @@ theorem sup_eq_false_iff {a b : Value} : a ⊔ b = .false ↔ a = .false ∧ b =
 
 > ### Complement
 
-`Cslib.Logic.Kleene.Value.compl_true` (theorem, [line 127](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L127))
+`Cslib.Logic.Kleene.Value.compl_true` (theorem, [line 127](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L127))
 
 ```lean
 theorem compl_true : (Value.true)ᶜ = .false
 ```
 
-`Cslib.Logic.Kleene.Value.compl_false` (theorem, [line 128](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L128))
+`Cslib.Logic.Kleene.Value.compl_false` (theorem, [line 128](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L128))
 
 ```lean
 theorem compl_false : (Value.false)ᶜ = .true
 ```
 
-`Cslib.Logic.Kleene.Value.compl_unknown` (theorem, [line 129](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L129))
+`Cslib.Logic.Kleene.Value.compl_unknown` (theorem, [line 129](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L129))
 
 ```lean
 theorem compl_unknown : (Value.unknown)ᶜ = .unknown
 ```
 
-`Cslib.Logic.Kleene.Value.compl_compl` (theorem, [line 131](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L131))
+`Cslib.Logic.Kleene.Value.compl_compl` (theorem, [line 131](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L131))
 
 ```lean
 protected theorem compl_compl (a : Value) : aᶜᶜ = a
 ```
 
-`Cslib.Logic.Kleene.Value.compl_eq_true_iff` (theorem, [line 133](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L133))
+`Cslib.Logic.Kleene.Value.compl_eq_true_iff` (theorem, [line 133](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L133))
 
 ```lean
 theorem compl_eq_true_iff {a : Value} : aᶜ = .true ↔ a = .false
 ```
 
-`Cslib.Logic.Kleene.Value.compl_eq_false_iff` (theorem, [line 135](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L135))
+`Cslib.Logic.Kleene.Value.compl_eq_false_iff` (theorem, [line 135](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L135))
 
 ```lean
 theorem compl_eq_false_iff {a : Value} : aᶜ = .false ↔ a = .true
 ```
 
-`Cslib.Logic.Kleene.Value.compl_antitone` (theorem, [line 138](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L138))
+`Cslib.Logic.Kleene.Value.compl_antitone` (theorem, [line 138](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L138))
 
 > The complement reverses the truth order.
 
@@ -203,13 +203,13 @@ theorem compl_eq_false_iff {a : Value} : aᶜ = .false ↔ a = .true
 theorem compl_antitone : Antitone fun a : Value => aᶜ
 ```
 
-`Cslib.Logic.Kleene.Value.compl_inf` (theorem, [line 140](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L140))
+`Cslib.Logic.Kleene.Value.compl_inf` (theorem, [line 140](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L140))
 
 ```lean
 protected theorem compl_inf (a b : Value) : (a ⊓ b)ᶜ = aᶜ ⊔ bᶜ
 ```
 
-`Cslib.Logic.Kleene.Value.compl_sup` (theorem, [line 141](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L141))
+`Cslib.Logic.Kleene.Value.compl_sup` (theorem, [line 141](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L141))
 
 ```lean
 protected theorem compl_sup (a b : Value) : (a ⊔ b)ᶜ = aᶜ ⊓ bᶜ
@@ -217,7 +217,7 @@ protected theorem compl_sup (a b : Value) : (a ⊔ b)ᶜ = aᶜ ⊓ bᶜ
 
 > ### The embedding of `Bool`
 
-`Cslib.Logic.Kleene.Value.ofBool` (definition, [line 146](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L146))
+`Cslib.Logic.Kleene.Value.ofBool` (definition, [line 146](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L146))
 
 > The embedding of `Bool`.
 
@@ -225,55 +225,55 @@ protected theorem compl_sup (a b : Value) : (a ⊔ b)ᶜ = aᶜ ⊓ bᶜ
 def ofBool : Bool → Value
 ```
 
-`Cslib.Logic.Kleene.Value.ofBool_true` (theorem, [line 150](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L150))
+`Cslib.Logic.Kleene.Value.ofBool_true` (theorem, [line 150](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L150))
 
 ```lean
 theorem ofBool_true : ofBool Bool.true = .true
 ```
 
-`Cslib.Logic.Kleene.Value.ofBool_false` (theorem, [line 151](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L151))
+`Cslib.Logic.Kleene.Value.ofBool_false` (theorem, [line 151](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L151))
 
 ```lean
 theorem ofBool_false : ofBool Bool.false = .false
 ```
 
-`Cslib.Logic.Kleene.Value.ofBool_injective` (theorem, [line 153](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L153))
+`Cslib.Logic.Kleene.Value.ofBool_injective` (theorem, [line 153](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L153))
 
 ```lean
 theorem ofBool_injective : Function.Injective ofBool
 ```
 
-`Cslib.Logic.Kleene.Value.ofBool_inj` (theorem, [line 155](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L155))
+`Cslib.Logic.Kleene.Value.ofBool_inj` (theorem, [line 155](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L155))
 
 ```lean
 theorem ofBool_inj {a b : Bool} : ofBool a = ofBool b ↔ a = b
 ```
 
-`Cslib.Logic.Kleene.Value.ofBool_ne_unknown` (theorem, [line 157](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L157))
+`Cslib.Logic.Kleene.Value.ofBool_ne_unknown` (theorem, [line 157](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L157))
 
 ```lean
 theorem ofBool_ne_unknown (b : Bool) : ofBool b ≠ .unknown
 ```
 
-`Cslib.Logic.Kleene.Value.unknown_ne_ofBool` (theorem, [line 158](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L158))
+`Cslib.Logic.Kleene.Value.unknown_ne_ofBool` (theorem, [line 158](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L158))
 
 ```lean
 theorem unknown_ne_ofBool (b : Bool) : .unknown ≠ ofBool b
 ```
 
-`Cslib.Logic.Kleene.Value.ofBool_not` (theorem, [line 161](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L161))
+`Cslib.Logic.Kleene.Value.ofBool_not` (theorem, [line 161](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L161))
 
 ```lean
 theorem ofBool_not (b : Bool) : ofBool (!b) = (ofBool b)ᶜ
 ```
 
-`Cslib.Logic.Kleene.Value.ofBool_and` (theorem, [line 164](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L164))
+`Cslib.Logic.Kleene.Value.ofBool_and` (theorem, [line 164](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L164))
 
 ```lean
 theorem ofBool_and (a b : Bool) : ofBool (a && b) = ofBool a ⊓ ofBool b
 ```
 
-`Cslib.Logic.Kleene.Value.ofBool_or` (theorem, [line 167](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L167))
+`Cslib.Logic.Kleene.Value.ofBool_or` (theorem, [line 167](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L167))
 
 ```lean
 theorem ofBool_or (a b : Bool) : ofBool (a || b) = ofBool a ⊔ ofBool b
@@ -281,7 +281,7 @@ theorem ofBool_or (a b : Bool) : ofBool (a || b) = ofBool a ⊔ ofBool b
 
 > ### The information order
 
-`Cslib.Logic.Kleene.Value.InfoLE` (definition, [line 173](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L173))
+`Cslib.Logic.Kleene.Value.InfoLE` (definition, [line 173](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L173))
 
 > The information order: `unknown` lies below every value, and the definite values are
 > incomparable. It is distinct from the truth order `≤`.
@@ -290,31 +290,31 @@ theorem ofBool_or (a b : Bool) : ofBool (a || b) = ofBool a ⊔ ofBool b
 def InfoLE (a b : Value) : Prop
 ```
 
-`Cslib.Logic.Kleene.Value.infoLE_def` (theorem, [line 177](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L177))
+`Cslib.Logic.Kleene.Value.infoLE_def` (theorem, [line 177](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L177))
 
 ```lean
 theorem infoLE_def {a b : Value} : a ⊑ b ↔ a = .unknown ∨ a = b
 ```
 
-`Cslib.Logic.Kleene.Value.InfoLE.refl` (theorem, [line 181](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L181))
+`Cslib.Logic.Kleene.Value.InfoLE.refl` (theorem, [line 181](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L181))
 
 ```lean
 protected theorem InfoLE.refl (a : Value) : a ⊑ a
 ```
 
-`Cslib.Logic.Kleene.Value.InfoLE.trans` (theorem, [line 183](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L183))
+`Cslib.Logic.Kleene.Value.InfoLE.trans` (theorem, [line 183](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L183))
 
 ```lean
 protected theorem InfoLE.trans {a b c : Value} : a ⊑ b → b ⊑ c → a ⊑ c
 ```
 
-`Cslib.Logic.Kleene.Value.InfoLE.antisymm` (theorem, [line 185](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L185))
+`Cslib.Logic.Kleene.Value.InfoLE.antisymm` (theorem, [line 185](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L185))
 
 ```lean
 protected theorem InfoLE.antisymm {a b : Value} : a ⊑ b → b ⊑ a → a = b
 ```
 
-`Cslib.Logic.Kleene.Value.unknown_infoLE` (theorem, [line 193](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L193))
+`Cslib.Logic.Kleene.Value.unknown_infoLE` (theorem, [line 193](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L193))
 
 > `unknown` is the least informative value.
 
@@ -322,13 +322,13 @@ protected theorem InfoLE.antisymm {a b : Value} : a ⊑ b → b ⊑ a → a = b
 theorem unknown_infoLE (a : Value) : .unknown ⊑ a
 ```
 
-`Cslib.Logic.Kleene.Value.infoLE_unknown_iff` (theorem, [line 195](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L195))
+`Cslib.Logic.Kleene.Value.infoLE_unknown_iff` (theorem, [line 195](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L195))
 
 ```lean
 theorem infoLE_unknown_iff {a : Value} : a ⊑ .unknown ↔ a = .unknown
 ```
 
-`Cslib.Logic.Kleene.Value.ofBool_infoLE_iff` (theorem, [line 199](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L199))
+`Cslib.Logic.Kleene.Value.ofBool_infoLE_iff` (theorem, [line 199](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L199))
 
 > Definite values are maximal in the information order.
 
@@ -336,13 +336,13 @@ theorem infoLE_unknown_iff {a : Value} : a ⊑ .unknown ↔ a = .unknown
 theorem ofBool_infoLE_iff {x : Bool} {b : Value} : ofBool x ⊑ b ↔ b = ofBool x
 ```
 
-`Cslib.Logic.Kleene.Value.true_infoLE_iff` (theorem, [line 202](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L202))
+`Cslib.Logic.Kleene.Value.true_infoLE_iff` (theorem, [line 202](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L202))
 
 ```lean
 theorem true_infoLE_iff {b : Value} : .true ⊑ b ↔ b = .true
 ```
 
-`Cslib.Logic.Kleene.Value.false_infoLE_iff` (theorem, [line 203](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L203))
+`Cslib.Logic.Kleene.Value.false_infoLE_iff` (theorem, [line 203](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L203))
 
 ```lean
 theorem false_infoLE_iff {b : Value} : .false ⊑ b ↔ b = .false
@@ -350,20 +350,20 @@ theorem false_infoLE_iff {b : Value} : .false ⊑ b ↔ b = .false
 
 > ### Monotonicity in the information order
 
-`Cslib.Logic.Kleene.Value.InfoLE.compl` (theorem, [line 207](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L207))
+`Cslib.Logic.Kleene.Value.InfoLE.compl` (theorem, [line 207](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L207))
 
 ```lean
 protected theorem InfoLE.compl {a a' : Value} (h : a ⊑ a') : aᶜ ⊑ a'ᶜ
 ```
 
-`Cslib.Logic.Kleene.Value.InfoLE.inf` (theorem, [line 209](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L209))
+`Cslib.Logic.Kleene.Value.InfoLE.inf` (theorem, [line 209](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L209))
 
 ```lean
 protected theorem InfoLE.inf {a a' b b' : Value} (ha : a ⊑ a') (hb : b ⊑ b') :
     a ⊓ b ⊑ a' ⊓ b'
 ```
 
-`Cslib.Logic.Kleene.Value.InfoLE.sup` (theorem, [line 212](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L212))
+`Cslib.Logic.Kleene.Value.InfoLE.sup` (theorem, [line 212](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L212))
 
 ```lean
 protected theorem InfoLE.sup {a a' b b' : Value} (ha : a ⊑ a') (hb : b ⊑ b') :
@@ -372,7 +372,7 @@ protected theorem InfoLE.sup {a a' b b' : Value} (ha : a ⊑ a') (hb : b ⊑ b')
 
 > ### Greatest monotone extensions
 
-`Cslib.Logic.Kleene.Value.infoLE_compl_of_extends` (theorem, [line 219](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L219))
+`Cslib.Logic.Kleene.Value.infoLE_compl_of_extends` (theorem, [line 219](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L219))
 
 > The complement is the greatest extension of Boolean negation that is monotone in the
 > information order.
@@ -383,7 +383,7 @@ theorem infoLE_compl_of_extends {f : Value → Value}
     (ext : ∀ x : Bool, f (ofBool x) = ofBool (!x)) (a : Value) : f a ⊑ aᶜ
 ```
 
-`Cslib.Logic.Kleene.Value.eq_compl_of_extends` (theorem, [line 227](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L227))
+`Cslib.Logic.Kleene.Value.eq_compl_of_extends` (theorem, [line 227](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L227))
 
 > The complement is the only extension of Boolean negation that is monotone in the information
 > order.
@@ -394,7 +394,7 @@ theorem eq_compl_of_extends {f : Value → Value}
     (ext : ∀ x : Bool, f (ofBool x) = ofBool (!x)) (a : Value) : f a = aᶜ
 ```
 
-`Cslib.Logic.Kleene.Value.infoLE_inf_of_extends` (theorem, [line 235](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L235))
+`Cslib.Logic.Kleene.Value.infoLE_inf_of_extends` (theorem, [line 235](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L235))
 
 > The meet is the greatest extension of Boolean conjunction that is monotone in the information
 > order.
@@ -406,7 +406,7 @@ theorem infoLE_inf_of_extends {f : Value → Value → Value}
     (a b : Value) : f a b ⊑ a ⊓ b
 ```
 
-`Cslib.Logic.Kleene.Value.infoLE_sup_of_extends` (theorem, [line 245](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L245))
+`Cslib.Logic.Kleene.Value.infoLE_sup_of_extends` (theorem, [line 245](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L245))
 
 > The join is the greatest extension of Boolean disjunction that is monotone in the information
 > order.
@@ -420,7 +420,7 @@ theorem infoLE_sup_of_extends {f : Value → Value → Value}
 
 > ### The equivalence with `Option Bool`
 
-`Cslib.Logic.Kleene.Value.toOption` (definition, [line 256](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L256))
+`Cslib.Logic.Kleene.Value.toOption` (definition, [line 256](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L256))
 
 > `Kleene.Value` is `Option Bool`: the definite values as `some`, `unknown` as `none`.
 
@@ -428,64 +428,64 @@ theorem infoLE_sup_of_extends {f : Value → Value → Value}
 def toOption : Value ≃ Option Bool
 ```
 
-`Cslib.Logic.Kleene.Value.toOption_true` (theorem, [line 268](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L268))
+`Cslib.Logic.Kleene.Value.toOption_true` (theorem, [line 268](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L268))
 
 ```lean
 theorem toOption_true : toOption .true = some Bool.true
 ```
 
-`Cslib.Logic.Kleene.Value.toOption_false` (theorem, [line 269](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L269))
+`Cslib.Logic.Kleene.Value.toOption_false` (theorem, [line 269](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L269))
 
 ```lean
 theorem toOption_false : toOption .false = some Bool.false
 ```
 
-`Cslib.Logic.Kleene.Value.toOption_unknown` (theorem, [line 270](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L270))
+`Cslib.Logic.Kleene.Value.toOption_unknown` (theorem, [line 270](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L270))
 
 ```lean
 theorem toOption_unknown : toOption .unknown = none
 ```
 
-`Cslib.Logic.Kleene.Value.toOption_ofBool` (theorem, [line 271](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L271))
+`Cslib.Logic.Kleene.Value.toOption_ofBool` (theorem, [line 271](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L271))
 
 ```lean
 theorem toOption_ofBool (b : Bool) : toOption (ofBool b) = some b
 ```
 
-`Cslib.Logic.Kleene.Value.toOption_symm_some` (theorem, [line 274](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L274))
+`Cslib.Logic.Kleene.Value.toOption_symm_some` (theorem, [line 274](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L274))
 
 ```lean
 theorem toOption_symm_some (b : Bool) :
     toOption.symm (some b) = ofBool b
 ```
 
-`Cslib.Logic.Kleene.Value.toOption_symm_none` (theorem, [line 276](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L276))
+`Cslib.Logic.Kleene.Value.toOption_symm_none` (theorem, [line 276](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L276))
 
 ```lean
 theorem toOption_symm_none : toOption.symm none = .unknown
 ```
 
-`Cslib.Logic.Kleene.Value.toOption_eq_none_iff` (theorem, [line 278](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L278))
+`Cslib.Logic.Kleene.Value.toOption_eq_none_iff` (theorem, [line 278](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L278))
 
 ```lean
 theorem toOption_eq_none_iff {a : Value} : toOption a = none ↔ a = .unknown
 ```
 
-`Cslib.Logic.Kleene.Value.toOption_eq_some_iff` (theorem, [line 281](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L281))
+`Cslib.Logic.Kleene.Value.toOption_eq_some_iff` (theorem, [line 281](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L281))
 
 ```lean
 theorem toOption_eq_some_iff {a : Value} {b : Bool} :
     toOption a = some b ↔ a = ofBool b
 ```
 
-`Cslib.Logic.Kleene.Value.toOption_compl` (theorem, [line 285](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L285))
+`Cslib.Logic.Kleene.Value.toOption_compl` (theorem, [line 285](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L285))
 
 ```lean
 theorem toOption_compl (a : Value) :
     toOption aᶜ = (toOption a).map Bool.not
 ```
 
-`Cslib.Logic.Kleene.Value.toOption_symm_infoLE_iff` (theorem, [line 289](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean#L289))
+`Cslib.Logic.Kleene.Value.toOption_symm_infoLE_iff` (theorem, [line 289](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean#L289))
 
 > The information order, read through `toOption`.
 
@@ -500,5 +500,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Logics/Kleene/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Logics/Kleene/Basic.lean)
+- [Cslib/Logics/Kleene/Basic.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Logics/Kleene/Basic.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Logics.Kleene.Basic.json)

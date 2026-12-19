@@ -7,9 +7,9 @@ proof: formalized
 
 # Nondeterministic automata with ε-transitions
 
-`Cslib.Computability.Automata.EpsilonNA.Basic`, in [Cslib/Computability/Automata/EpsilonNA/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/Basic.lean), by Fabrizio Montesi, Ching-Tsun Chou.
+`Cslib.Computability.Automata.EpsilonNA.Basic`, in [Cslib/Computability/Automata/EpsilonNA/Basic.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/Basic.lean), by Fabrizio Montesi, Ching-Tsun Chou.
 
-`Cslib.Automata.εNA` (structure, [line 24](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/Basic.lean#L24))
+`Cslib.Automata.εNA` (structure, [line 24](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/Basic.lean#L24))
 
 > A nondeterministic finite automaton with ε-transitions (`εNA`) is an `NA` with an `Option`
 > symbol type. The special symbol ε is represented by the `Option.none` case.
@@ -22,7 +22,7 @@ proof: formalized
 structure εNA (State Symbol : Type*) extends NA State (Option Symbol)
 ```
 
-`Cslib.Automata.εNA.εClosure` (abbreviation, [line 36](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/Basic.lean#L36))
+`Cslib.Automata.εNA.εClosure` (abbreviation, [line 36](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/Basic.lean#L36))
 
 > The `ε`-closure of a set of states `S` is the set of states reachable by any state in `S`
 > by performing only `ε`-transitions. We use `LTS.τClosure` since `ε` (`Option.none`) is an instance
@@ -32,14 +32,14 @@ structure εNA (State Symbol : Type*) extends NA State (Option Symbol)
 abbrev εNA.εClosure (a : εNA State Symbol) (S : Set State)
 ```
 
-`Cslib.Automata.εNA.filter_ne_τ_eq_map_some` (theorem, [line 40](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/Basic.lean#L40))
+`Cslib.Automata.εNA.filter_ne_τ_eq_map_some` (theorem, [line 40](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/Basic.lean#L40))
 
 ```lean
 theorem filter_ne_τ_eq_map_some {μs : List (Option Symbol)} :
     μs.filter (· ≠ HasTau.τ) = μs.reduceOption.map some
 ```
 
-`Cslib.Automata.εNA.FinAcc` (structure, [line 47](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/Basic.lean#L47))
+`Cslib.Automata.εNA.FinAcc` (structure, [line 47](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/Basic.lean#L47))
 
 > The finite-word acceptance condition of an `εNA` is a set of accepting states.
 
@@ -49,7 +49,7 @@ structure FinAcc (State Symbol : Type*) extends εNA State Symbol where
   accept : Set State
 ```
 
-`Cslib.Automata.εNA.FinAcc.mem_language_iff` (theorem, [line 62](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/Basic.lean#L62))
+`Cslib.Automata.εNA.FinAcc.mem_language_iff` (theorem, [line 62](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/Basic.lean#L62))
 
 > A word is accepted if and only if a plain run from an initial to an accepting state reads it
 > once its `ε`s are dropped.
@@ -67,5 +67,5 @@ theorem mem_language_iff {a : FinAcc State Symbol} {xs : List Symbol} :
 
 ## Sources
 
-- [Cslib/Computability/Automata/EpsilonNA/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/EpsilonNA/Basic.lean)
+- [Cslib/Computability/Automata/EpsilonNA/Basic.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/EpsilonNA/Basic.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Automata.EpsilonNA.Basic.json)

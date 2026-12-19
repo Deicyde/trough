@@ -7,7 +7,7 @@ proof: formalized
 
 # Huntington's axioms for Boolean Algebras
 
-`Cslib.Foundations.Order.Huntington`, in [Cslib/Foundations/Order/Huntington.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Order/Huntington.lean), by Thomas Waring.
+`Cslib.Foundations.Order.Huntington`, in [Cslib/Foundations/Order/Huntington.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Order/Huntington.lean), by Thomas Waring.
 
 > In this file we derive an instance of Mathlib's `BooleanAlgebra` on an inhabited type, starting
 > from operations of binary supremum `· ⊔ ·` and complementation `·ᶜ`, obeying the three axioms
@@ -26,7 +26,7 @@ proof: formalized
 >   Reference to Whitehead and Russell's Principia Mathematica"][Huntington1933a]
 > * [E. V. Huntington, "Boolean Algebra. A Correction"][Huntington1933b]
 
-`HuntingtonAlgebra` (class, [line 35](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Order/Huntington.lean#L35))
+`HuntingtonAlgebra` (class, [line 35](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Order/Huntington.lean#L35))
 
 > A class for types obeying Huntington's axioms for Boolean algebras.
 
@@ -43,5 +43,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Order/Huntington.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Order/Huntington.lean)
+- [Cslib/Foundations/Order/Huntington.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Order/Huntington.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Order.Huntington.json)

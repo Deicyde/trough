@@ -7,7 +7,7 @@ proof: formalized
 
 # PMF Utilities
 
-`Cslib.Probability.PMF`, in [Cslib/Probability/PMF.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean), by Josha Dekker, Devon Tuma, Kexing Ying, Samuel Schlesinger.
+`Cslib.Probability.PMF`, in [Cslib/Probability/PMF.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean), by Josha Dekker, Devon Tuma, Kexing Ying, Samuel Schlesinger.
 
 > ## NB: This module is temporary
 >
@@ -32,7 +32,7 @@ proof: formalized
 >   if the output distribution does not depend on the input, conditioning does
 >   not change the prior
 
-`Cslib.Probability.PMF.uniformOfFinset` (definition, [line 52](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L52))
+`Cslib.Probability.PMF.uniformOfFinset` (definition, [line 52](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L52))
 
 > Uniform probability mass function on a nonempty finite set.
 
@@ -40,21 +40,21 @@ proof: formalized
 noncomputable def uniformOfFinset (s : Finset α) (hs : s.Nonempty) : PMF α
 ```
 
-`Cslib.Probability.PMF.uniformOfFinset_apply` (theorem, [line 64](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L64))
+`Cslib.Probability.PMF.uniformOfFinset_apply` (theorem, [line 64](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L64))
 
 ```lean
 theorem uniformOfFinset_apply (s : Finset α) (hs : s.Nonempty) (a : α) :
     uniformOfFinset s hs a = if a ∈ s then (s.card : ℝ≥0∞)⁻¹ else 0
 ```
 
-`Cslib.Probability.PMF.mem_support_uniformOfFinset_iff` (theorem, [line 68](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L68))
+`Cslib.Probability.PMF.mem_support_uniformOfFinset_iff` (theorem, [line 68](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L68))
 
 ```lean
 theorem mem_support_uniformOfFinset_iff {s : Finset α} (hs : s.Nonempty) (a : α) :
     a ∈ (uniformOfFinset s hs).support ↔ a ∈ s
 ```
 
-`Cslib.Probability.PMF.uniformOfFintype` (definition, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L73))
+`Cslib.Probability.PMF.uniformOfFintype` (definition, [line 73](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L73))
 
 > Uniform probability mass function on a nonempty finite type.
 
@@ -62,14 +62,14 @@ theorem mem_support_uniformOfFinset_iff {s : Finset α} (hs : s.Nonempty) (a : �
 noncomputable def uniformOfFintype (α : Type*) [Fintype α] [Nonempty α] : PMF α
 ```
 
-`Cslib.Probability.PMF.uniformOfFintype_apply` (theorem, [line 77](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L77))
+`Cslib.Probability.PMF.uniformOfFintype_apply` (theorem, [line 77](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L77))
 
 ```lean
 theorem uniformOfFintype_apply [Fintype α] (a : α) :
     @uniformOfFintype α _ ⟨a⟩ a = (Fintype.card α : ℝ≥0∞)⁻¹
 ```
 
-`Cslib.Probability.PMF.bind_pair_apply` (theorem, [line 83](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L83))
+`Cslib.Probability.PMF.bind_pair_apply` (theorem, [line 83](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L83))
 
 > Evaluating the "pairing" bind `(do let a ← p; return (a, ← f a))` at `(a, b)`
 > gives the product `p a * f a b`.
@@ -79,7 +79,7 @@ theorem bind_pair_apply (p : PMF α) (f : α → PMF β) (a : α) (b : β) :
     (p.bind fun a' => (f a').bind fun b' => PMF.pure (a', b')) (a, b) = p a * f a b
 ```
 
-`Cslib.Probability.PMF.bind_pair_tsum_fst` (theorem, [line 92](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L92))
+`Cslib.Probability.PMF.bind_pair_tsum_fst` (theorem, [line 92](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L92))
 
 > Summing the pairing bind over the first component gives the marginal.
 
@@ -89,7 +89,7 @@ theorem bind_pair_tsum_fst (p : PMF α) (f : α → PMF β) (b : β) :
       (p.bind f) b
 ```
 
-`Cslib.Probability.PMF.uniformOfFintype_map_equiv` (theorem, [line 98](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L98))
+`Cslib.Probability.PMF.uniformOfFintype_map_equiv` (theorem, [line 98](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L98))
 
 > A uniform distribution on a finite type is invariant under any equivalence.
 
@@ -99,7 +99,7 @@ theorem uniformOfFintype_map_equiv {γ : Type v} [Fintype α] [Fintype γ] [None
     (uniformOfFintype α).map e = @uniformOfFintype γ _ e.symm.nonempty
 ```
 
-`Cslib.Probability.PMF.uniformOfFintype_prod` (theorem, [line 107](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L107))
+`Cslib.Probability.PMF.uniformOfFintype_prod` (theorem, [line 107](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L107))
 
 > Independent uniform sampling on `α` and `β` equals uniform sampling on `α × β`.
 
@@ -111,7 +111,7 @@ theorem uniformOfFintype_prod (α β : Type*)
     PMF.uniformOfFintype (α × β)
 ```
 
-`Cslib.Probability.PMF.posteriorDist` (definition, [line 120](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L120))
+`Cslib.Probability.PMF.posteriorDist` (definition, [line 120](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L120))
 
 > The posterior distribution `Pr[A = a | B = b]` as a `PMF`,
 > given `a ← p`, `b ← f a`, and that `b` has positive marginal probability:
@@ -122,7 +122,7 @@ noncomputable def posteriorDist (p : PMF α) (f : α → PMF β) (b : β)
     (hb : b ∈ (p.bind f).support) : PMF α
 ```
 
-`Cslib.Probability.PMF.posteriorDist_apply` (theorem, [line 128](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L128))
+`Cslib.Probability.PMF.posteriorDist_apply` (theorem, [line 128](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L128))
 
 ```lean
 theorem posteriorDist_apply (p : PMF α) (f : α → PMF β) (b : β)
@@ -132,7 +132,7 @@ theorem posteriorDist_apply (p : PMF α) (f : α → PMF β) (b : β)
         (p.bind f) b
 ```
 
-`Cslib.Probability.PMF.posteriorDist_eq_prior_of_outputIndist` (theorem, [line 137](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean#L137))
+`Cslib.Probability.PMF.posteriorDist_eq_prior_of_outputIndist` (theorem, [line 137](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean#L137))
 
 > If the output distribution of a channel does not depend on the input, then
 > conditioning on any output with positive probability leaves the prior unchanged.
@@ -150,5 +150,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Probability/PMF.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Probability/PMF.lean)
+- [Cslib/Probability/PMF.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Probability/PMF.lean)
 - [Declaration ledger](../../../sources/cslib/Cslib.Probability.PMF.json)

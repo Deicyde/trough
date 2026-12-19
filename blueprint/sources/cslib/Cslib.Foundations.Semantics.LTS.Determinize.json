@@ -1,0 +1,31 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "8279282593a9c0903f6632ff173309b06808747f",
+ "module": "Cslib.Foundations.Semantics.LTS.Determinize",
+ "file": "Cslib/Foundations/Semantics/LTS/Determinize.lean",
+ "public": [
+  {"name": "Cslib.LTS.determinize", "kind": "def", "line": 31},
+  {"name": "Cslib.LTS.determinize_tr", "kind": "theorem", "line": 35},
+  {"name": "Cslib.LTS.determinize_hasOutLabel_iff_nonempty", "kind": "theorem", "line": 40},
+  {"name": "Cslib.LTS.determinize.instDeterministic", "kind": "instance", "line": 45},
+  {"name": "Cslib.LTS.determinizeTotalizeIso", "kind": "def", "line": 50},
+  {"name": "Cslib.LTS.determinizeTotalizeIso_none", "kind": "theorem", "line": 61},
+  {"name": "Cslib.LTS.determinizeTotalizeIso_some", "kind": "theorem", "line": 64},
+  {"name": "Cslib.LTS.determinizeTotalizeIso_chooseFLTS_tr", "kind": "theorem", "line": 69},
+  {"name": "Cslib.LTS.determinize_mTr", "kind": "theorem", "line": 77},
+  {"name": "Cslib.LTS.determinize_traces", "kind": "theorem", "line": 83},
+  {"name": "Cslib.LTS.determinize_traces_singleton", "kind": "theorem", "line": 94},
+  {"name": "Cslib.LTS.determinize_bisimilarity_iff", "kind": "theorem", "line": 99},
+  {"name": "Cslib.LTS.Deterministic.bisimilarity_determinize_singleton", "kind": "theorem", "line": 107},
+  {"name": "Cslib.LTS.isSimulation_mem_determinize", "kind": "theorem", "line": 112},
+  {"name": "Cslib.LTS.similarity_determinize_of_mem", "kind": "theorem", "line": 119},
+  {"name": "Cslib.LTS.similarity_determinize_singleton", "kind": "theorem", "line": 124},
+  {"name": "Cslib.LTS.IsSimulation.determinize", "kind": "theorem", "line": 130},
+  {"name": "Cslib.LTS.IsBisimulation.determinize", "kind": "theorem", "line": 143}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

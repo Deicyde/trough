@@ -7,9 +7,9 @@ proof: formalized
 
 # Temporal reasoning over infinite sequences
 
-`Cslib.Foundations.Data.OmegaSequence.Temporal`, in [Cslib/Foundations/Data/OmegaSequence/Temporal.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean), by Ching-Tsun Chou.
+`Cslib.Foundations.Data.OmegaSequence.Temporal`, in [Cslib/Foundations/Data/OmegaSequence/Temporal.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean), by Ching-Tsun Chou.
 
-`Cslib.ωSequence.Step` (definition, [line 29](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L29))
+`Cslib.ωSequence.Step` (definition, [line 29](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L29))
 
 > `Step p q` means that whenever `p` holds at a position in `xs`, `q` holds at the next position
 > in `xs`.
@@ -18,13 +18,13 @@ proof: formalized
 def Step (xs : ωSequence α) (p q : Set α) : Prop
 ```
 
-`Cslib.ωSequence.Step.mk` (theorem, [line 32](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L32))
+`Cslib.ωSequence.Step.mk` (theorem, [line 32](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L32))
 
 ```lean
 theorem Step.mk {xs : ωSequence α} (h : ∀ k, xs k ∈ p → xs (k + 1) ∈ q) : Step xs p q
 ```
 
-`Cslib.ωSequence.LeadsTo` (definition, [line 40](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L40))
+`Cslib.ωSequence.LeadsTo` (definition, [line 40](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L40))
 
 > "`p` leads to `q`" means that whenever `p` holds at a position in `xs`, `q` holds at the same
 > or a later position in `xs`.
@@ -33,14 +33,14 @@ theorem Step.mk {xs : ωSequence α} (h : ∀ k, xs k ∈ p → xs (k + 1) ∈ q
 def LeadsTo (xs : ωSequence α) (p q : Set α) : Prop
 ```
 
-`Cslib.ωSequence.LeadsTo.mk` (theorem, [line 43](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L43))
+`Cslib.ωSequence.LeadsTo.mk` (theorem, [line 43](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L43))
 
 ```lean
 theorem LeadsTo.mk {xs : ωSequence α} (h : ∀ k, xs k ∈ p → ∃ k', k ≤ k' ∧ xs k' ∈ q) :
     LeadsTo xs p q
 ```
 
-`Cslib.ωSequence.step_leadsTo` (theorem, [line 51](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L51))
+`Cslib.ωSequence.step_leadsTo` (theorem, [line 51](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L51))
 
 > `Step` implies `LeadsTo`.
 
@@ -48,7 +48,7 @@ theorem LeadsTo.mk {xs : ωSequence α} (h : ∀ k, xs k ∈ p → ∃ k', k ≤
 theorem step_leadsTo {p q : Set α} (h : xs.Step p q) : xs.LeadsTo p q
 ```
 
-`Cslib.ωSequence.leadsTo_trans` (theorem, [line 56](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L56))
+`Cslib.ωSequence.leadsTo_trans` (theorem, [line 56](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L56))
 
 > `LeadsTo` is transitive.
 
@@ -57,7 +57,7 @@ theorem leadsTo_trans {p q r : Set α}
     (h1 : xs.LeadsTo p q) (h2 : xs.LeadsTo q r) : xs.LeadsTo p r
 ```
 
-`Cslib.ωSequence.leadsTo_cases_or` (theorem, [line 61](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L61))
+`Cslib.ωSequence.leadsTo_cases_or` (theorem, [line 61](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L61))
 
 > If `p ∩ q` leads to `r` and `p ∩ qᶜ` leads to `s`, then `p` leads to `r ∪ s`.
 
@@ -66,7 +66,7 @@ theorem leadsTo_cases_or {p q r s : Set α}
     (h1 : xs.LeadsTo (p ∩ q) r) (h2 : xs.LeadsTo (p ∩ qᶜ) s) : xs.LeadsTo p (r ∪ s)
 ```
 
-`Cslib.ωSequence.until_frequently_not_leadsTo` (theorem, [line 66](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L66))
+`Cslib.ωSequence.until_frequently_not_leadsTo` (theorem, [line 66](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L66))
 
 > If `p` holds until `q` and `p` fails infinitely often, then `p` leads to `q`.
 
@@ -75,7 +75,7 @@ theorem until_frequently_not_leadsTo {p q : Set α}
     (h1 : xs.Step (p ∩ qᶜ) p) (h2 : ∃ᶠ k in atTop, xs k ∉ p) : xs.LeadsTo p q
 ```
 
-`Cslib.ωSequence.until_frequently_leadsTo_and` (theorem, [line 78](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L78))
+`Cslib.ωSequence.until_frequently_leadsTo_and` (theorem, [line 78](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L78))
 
 > If `p` holds until `q` and `q` holds infinite often, then `p` leads to `p ∩ q`.
 
@@ -84,7 +84,7 @@ theorem until_frequently_leadsTo_and {p q : Set α}
     (h1 : xs.Step (p ∩ qᶜ) p) (h2 : ∃ᶠ k in atTop, xs k ∈ q) : xs.LeadsTo p (p ∩ q)
 ```
 
-`Cslib.ωSequence.frequently_leadsTo_frequently` (theorem, [line 90](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L90))
+`Cslib.ωSequence.frequently_leadsTo_frequently` (theorem, [line 90](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L90))
 
 > If `p` holds infinitely often and `p` leads to `q`, then `q` holds infinite often as well.
 
@@ -93,7 +93,7 @@ theorem frequently_leadsTo_frequently {p q : Set α}
     (h1 : ∃ᶠ k in atTop, xs k ∈ p) (h2 : xs.LeadsTo p q) : ∃ᶠ k in atTop, xs k ∈ q
 ```
 
-`Cslib.ωSequence.drop_frequently_iff_frequently` (theorem, [line 97](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L97))
+`Cslib.ωSequence.drop_frequently_iff_frequently` (theorem, [line 97](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean#L97))
 
 ```lean
 theorem drop_frequently_iff_frequently {p : Set α} (n : ℕ) :
@@ -110,5 +110,5 @@ theorem drop_frequently_iff_frequently {p : Set α} (n : ℕ) :
 
 ## Sources
 
-- [Cslib/Foundations/Data/OmegaSequence/Temporal.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/OmegaSequence/Temporal.lean)
+- [Cslib/Foundations/Data/OmegaSequence/Temporal.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/OmegaSequence/Temporal.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Data.OmegaSequence.Temporal.json)

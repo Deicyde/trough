@@ -7,7 +7,7 @@ proof: formalized
 
 # Evaluation results
 
-`Cslib.Languages.CombinatoryLogic.Evaluation`, in [Cslib/Languages/CombinatoryLogic/Evaluation.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean), by Thomas Waring.
+`Cslib.Languages.CombinatoryLogic.Evaluation`, in [Cslib/Languages/CombinatoryLogic/Evaluation.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean), by Thomas Waring.
 
 > This file formalises evaluation and normal forms of SKI terms.
 >
@@ -29,7 +29,7 @@ proof: formalized
 >
 > This file draws heavily from <https://gist.github.com/b-mehta/e412c837818223b8f16ca0b4aa19b166>.
 
-`Cslib.SKI.RedexFree` (definition, [line 48](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L48))
+`Cslib.SKI.RedexFree` (definition, [line 48](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L48))
 
 > The predicate that a term has no reducible sub-terms.
 
@@ -37,7 +37,7 @@ proof: formalized
 def RedexFree : SKI → Prop
 ```
 
-`Cslib.SKI.evalStep` (definition, [line 67](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L67))
+`Cslib.SKI.evalStep` (definition, [line 67](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L67))
 
 > One-step evaluation as a function: either it returns a term that has been reduced by one step,
 > or a proof that the term is redex free. Uses normal-order reduction.
@@ -46,7 +46,7 @@ def RedexFree : SKI → Prop
 def evalStep : (x : SKI) → PLift (x.RedexFree) ⊕ SKI
 ```
 
-`Cslib.SKI.evalStep_right_correct` (theorem, [line 93](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L93))
+`Cslib.SKI.evalStep_right_correct` (theorem, [line 93](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L93))
 
 > The normal-order reduction implemented by `evalStep` indeed computes a one-step reduction.
 
@@ -54,19 +54,19 @@ def evalStep : (x : SKI) → PLift (x.RedexFree) ⊕ SKI
 theorem evalStep_right_correct : (x y : SKI) → (x.evalStep = Sum.inr y) → x ⭢ y
 ```
 
-`Cslib.SKI.redexFree_of_normal_red` (theorem, [line 137](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L137))
+`Cslib.SKI.redexFree_of_normal_red` (theorem, [line 137](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L137))
 
 ```lean
 theorem redexFree_of_normal_red {x : SKI} (h : Normal Red x) : x.RedexFree
 ```
 
-`Cslib.SKI.RedexFree.normal_red` (theorem, [line 142](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L142))
+`Cslib.SKI.RedexFree.normal_red` (theorem, [line 142](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L142))
 
 ```lean
 theorem RedexFree.normal_red {x : SKI} (hx : x.RedexFree) : Normal Red x
 ```
 
-`Cslib.SKI.redexFree_iff` (theorem, [line 154](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L154))
+`Cslib.SKI.redexFree_iff` (theorem, [line 154](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L154))
 
 > A term is redex free iff it has no one-step reductions.
 
@@ -74,13 +74,13 @@ theorem RedexFree.normal_red {x : SKI} (hx : x.RedexFree) : Normal Red x
 theorem redexFree_iff {x : SKI} : x.RedexFree ↔ Normal Red x
 ```
 
-`Cslib.SKI.redexFree_iff_evalStep` (theorem, [line 157](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L157))
+`Cslib.SKI.redexFree_iff_evalStep` (theorem, [line 157](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L157))
 
 ```lean
 theorem redexFree_iff_evalStep {x : SKI} : x.RedexFree ↔ (x.evalStep).isLeft = true
 ```
 
-`Cslib.SKI.redexFree_iff_mred_eq` (theorem, [line 173](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L173))
+`Cslib.SKI.redexFree_iff_mred_eq` (theorem, [line 173](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L173))
 
 > A term is redex free iff its only many-step reduction is itself.
 
@@ -88,7 +88,7 @@ theorem redexFree_iff_evalStep {x : SKI} : x.RedexFree ↔ (x.evalStep).isLeft =
 theorem redexFree_iff_mred_eq {x : SKI} : x.RedexFree ↔ ∀ y, (x ↠ y) ↔ x = y
 ```
 
-`Cslib.SKI.join_mRed_redexFree` (theorem, [line 184](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L184))
+`Cslib.SKI.join_mRed_redexFree` (theorem, [line 184](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L184))
 
 > If a term has a common reduct with a normal term, it in fact reduces to that term.
 
@@ -97,13 +97,13 @@ theorem join_mRed_redexFree {x y : SKI} (hy : y.RedexFree) (h : Join (ReflTransG
     x ↠ y
 ```
 
-`Cslib.SKI.mJoin_red_redexFree` (alias, [line 189](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L189))
+`Cslib.SKI.mJoin_red_redexFree` (alias, [line 189](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L189))
 
 ```lean
 alias mJoin_red_redexFree
 ```
 
-`Cslib.SKI.confluent_redexFree` (lemma, [line 192](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L192))
+`Cslib.SKI.confluent_redexFree` (lemma, [line 192](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L192))
 
 > If `x` reduces to both `y` and `z`, and `z` is not reducible, then `y` reduces to `z`.
 
@@ -111,7 +111,7 @@ alias mJoin_red_redexFree
 lemma confluent_redexFree {x y z : SKI} (hxy : x ↠ y) (hxz : x ↠ z) (hz : RedexFree z) : y ↠ z
 ```
 
-`Cslib.SKI.unique_normal_form` (lemma, [line 199](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L199))
+`Cslib.SKI.unique_normal_form` (lemma, [line 199](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L199))
 
 > If `x` reduces to both `y` and `z`, and both `y` and `z` are in normal form, then they are equal.
 
@@ -120,7 +120,7 @@ lemma unique_normal_form {x y z : SKI}
     (hxy : x ↠ y) (hxz : x ↠ z) (hy : y.RedexFree) (hz : RedexFree z) : y = z
 ```
 
-`Cslib.SKI.eq_of_join_mRed_redexFree` (lemma, [line 204](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L204))
+`Cslib.SKI.eq_of_join_mRed_redexFree` (lemma, [line 204](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L204))
 
 > If `x` and `y` are normal and have a common reduct, then they are equal.
 
@@ -129,7 +129,7 @@ lemma eq_of_join_mRed_redexFree {x y : SKI} (h : Join (ReflTransGen Red) x y)
     (hx : x.RedexFree) (hy : y.RedexFree) : x = y
 ```
 
-`Cslib.SKI.eq_of_mJoin_red_redexFree` (alias, [line 208](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L208))
+`Cslib.SKI.eq_of_mJoin_red_redexFree` (alias, [line 208](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L208))
 
 ```lean
 alias eq_of_mJoin_red_redexFree
@@ -137,13 +137,13 @@ alias eq_of_mJoin_red_redexFree
 
 > ### Injectivity for datatypes
 
-`Cslib.SKI.sk_nequiv` (lemma, [line 213](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L213))
+`Cslib.SKI.sk_nequiv` (lemma, [line 213](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L213))
 
 ```lean
 lemma sk_nequiv : ¬ Join (ReflTransGen Red) S K
 ```
 
-`Cslib.SKI.isBool_injective` (theorem, [line 221](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L221))
+`Cslib.SKI.isBool_injective` (theorem, [line 221](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L221))
 
 > Injectivity for booleans.
 
@@ -152,13 +152,13 @@ theorem isBool_injective (x y : SKI) (u v : Bool) (hx : IsBool u x) (hy : IsBool
     (hxy : Join (ReflTransGen Red) x y) : u = v
 ```
 
-`Cslib.SKI.TF_nequiv` (lemma, [line 234](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L234))
+`Cslib.SKI.TF_nequiv` (lemma, [line 234](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L234))
 
 ```lean
 lemma TF_nequiv : ¬ Join (ReflTransGen Red) TT FF
 ```
 
-`Cslib.SKI.churchK` (definition, [line 238](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L238))
+`Cslib.SKI.churchK` (definition, [line 238](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L238))
 
 > A specialisation of `Church : Nat → SKI`.
 
@@ -166,31 +166,31 @@ lemma TF_nequiv : ¬ Join (ReflTransGen Red) TT FF
 def churchK : Nat → SKI
 ```
 
-`Cslib.SKI.churchK_church` (lemma, [line 242](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L242))
+`Cslib.SKI.churchK_church` (lemma, [line 242](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L242))
 
 ```lean
 lemma churchK_church : (n : Nat) → churchK n = Church n K K
 ```
 
-`Cslib.SKI.churchK_redexFree` (lemma, [line 246](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L246))
+`Cslib.SKI.churchK_redexFree` (lemma, [line 246](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L246))
 
 ```lean
 lemma churchK_redexFree : (n : Nat) → RedexFree (churchK n)
 ```
 
-`Cslib.SKI.churchK_size` (lemma, [line 251](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L251))
+`Cslib.SKI.churchK_size` (lemma, [line 251](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L251))
 
 ```lean
 lemma churchK_size : (n : Nat) → (churchK n).size = n+1
 ```
 
-`Cslib.SKI.churchK_injective` (lemma, [line 255](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L255))
+`Cslib.SKI.churchK_injective` (lemma, [line 255](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L255))
 
 ```lean
 lemma churchK_injective : Function.Injective churchK
 ```
 
-`Cslib.SKI.isChurch_injective` (theorem, [line 259](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L259))
+`Cslib.SKI.isChurch_injective` (theorem, [line 259](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L259))
 
 > Injectivity for Church numerals
 
@@ -199,7 +199,7 @@ theorem isChurch_injective (x y : SKI) (n m : Nat) (hx : IsChurch n x) (hy : IsC
     (hxy : Join (ReflTransGen Red) x y) : n = m
 ```
 
-`Cslib.SKI.rice` (theorem, [line 281](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L281))
+`Cslib.SKI.rice` (theorem, [line 281](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L281))
 
 > **Rice's theorem**: no SKI term is a non-trivial predicate.
 >
@@ -214,7 +214,7 @@ theorem rice {P : SKI} (hP : ∀ x : SKI, ((P ⬝ x) ↠ TT) ∨ (P ⬝ x) ↠ F
     (hxt : ∃ x : SKI, (P ⬝ x) ↠ TT) (hxf : ∃ x : SKI, (P ⬝ x) ↠ FF) : False
 ```
 
-`Cslib.SKI.rice'` (theorem, [line 312](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L312))
+`Cslib.SKI.rice'` (theorem, [line 312](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean#L312))
 
 > **Rice's theorem**: any SKI predicate is trivial.
 >
@@ -237,5 +237,5 @@ theorem rice' {P : SKI} (hP : ∀ x : SKI, ((P ⬝ x) ↠ TT) ∨ (P ⬝ x) ↠ 
 
 ## Sources
 
-- [Cslib/Languages/CombinatoryLogic/Evaluation.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Evaluation.lean)
+- [Cslib/Languages/CombinatoryLogic/Evaluation.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Evaluation.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Languages.CombinatoryLogic.Evaluation.json)

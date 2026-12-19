@@ -7,13 +7,13 @@ proof: formalized
 
 # βη-Confluence for the λ-calculus (FullBetaEta)
 
-`Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.FullBetaEta`, in [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean), by Maximiliano Onofre Martínez, Yijun Leng.
+`Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.FullBetaEta`, in [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean), by Maximiliano Onofre Martínez, Yijun Leng.
 
 > ## Reference
 >
 > * [T. Nipkow, *More Church-Rosser Proofs (in Isabelle/HOL)*][Nipkow2001]
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.FullBetaEta` (abbreviation, [line 40](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean#L40))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.FullBetaEta` (abbreviation, [line 40](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean#L40))
 
 > Full βη-reduction.
 
@@ -21,13 +21,13 @@ proof: formalized
 abbrev FullBetaEta : Term Var → Term Var → Prop
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.FullBetaEta.redex_app_l_cong` (theorem, [line 44](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean#L44))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.FullBetaEta.redex_app_l_cong` (theorem, [line 44](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean#L44))
 
 ```lean
 theorem redex_app_l_cong (redex : M ↠βηᶠ M') (lc_N : LC N) : app M N ↠βηᶠ app M' N
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.FullBetaEta.redex_app_r_cong` (theorem, [line 53](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean#L53))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.FullBetaEta.redex_app_r_cong` (theorem, [line 53](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean#L53))
 
 ```lean
 theorem redex_app_r_cong (redex : M ↠βηᶠ M') (lc_N : LC N) : app N M ↠βηᶠ app N M'
@@ -44,5 +44,5 @@ theorem redex_app_r_cong (redex : M ↠βηᶠ M') (lc_N : LC N) : app N M ↠β
 
 ## Sources
 
-- [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean)
+- [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEta.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.FullBetaEta.json)

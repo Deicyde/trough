@@ -7,13 +7,13 @@ proof: formalized
 
 # βη-Confluence for the λ-calculus (FullBetaEtaConfluence)
 
-`Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.FullBetaEtaConfluence`, in [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean), by Maximiliano Onofre Martínez.
+`Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.FullBetaEtaConfluence`, in [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean), by Maximiliano Onofre Martínez.
 
 > ## Reference
 >
 > * [T. Nipkow, *More Church-Rosser Proofs (in Isabelle/HOL)*][Nipkow2001]
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.stronglyCommute_eta_beta` (lemma, [line 41](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean#L41))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.stronglyCommute_eta_beta` (lemma, [line 41](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean#L41))
 
 > η-reduction and β-reduction strongly commute.
 
@@ -21,7 +21,7 @@ proof: formalized
 lemma stronglyCommute_eta_beta : StronglyCommute (@FullEta Var) FullBeta
 ```
 
-`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.confluent_beta_eta` (theorem, [line 99](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean#L99))
+`Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.confluent_beta_eta` (theorem, [line 99](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean#L99))
 
 > βη-reduction is confluent.
 
@@ -41,5 +41,5 @@ theorem confluent_beta_eta : Confluent (@FullBetaEta Var)
 
 ## Sources
 
-- [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean)
+- [Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/LocallyNameless/Untyped/FullBetaEtaConfluence.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.FullBetaEtaConfluence.json)

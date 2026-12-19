@@ -7,14 +7,14 @@ proof: formalized
 
 # Merge Sort: Combined Bounds
 
-`Cslib.Algorithms.Lean.Query.Sort.Merge.Bounds`, in [Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean), by Kim Morrison.
+`Cslib.Algorithms.Lean.Query.Sort.Merge.Bounds`, in [Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean), by Kim Morrison.
 
 > Instantiating the general comparison-sorting lower bound at `mergeSort`, and comparing it
 > with the `n * ⌈log₂ n⌉` upper bound. Since `LowerBound.le_upperBound` makes the two
 > bounds meet, the purely arithmetic fact `⌈log₂ n!⌉ ≤ n * ⌈log₂ n⌉` falls out of the
 > framework with no further work.
 
-`Cslib.Query.mergeSort_lowerBound` (theorem, [line 32](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean#L32))
+`Cslib.Query.mergeSort_lowerBound` (theorem, [line 32](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean#L32))
 
 > Merge sort has worst-case query complexity at least `⌈log₂(n!)⌉`.
 
@@ -23,7 +23,7 @@ theorem mergeSort_lowerBound [Infinite α] :
     LowerBound (mergeSort (α := α)) List.length (fun n => Nat.clog 2 (Nat.factorial n))
 ```
 
-`Cslib.Query.clog_factorial_le_mul_clog` (theorem, [line 38](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean#L38))
+`Cslib.Query.clog_factorial_le_mul_clog` (theorem, [line 38](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean#L38))
 
 > Sanity check that the bounds compose: comparing merge sort's upper and lower bounds
 > yields this arithmetic fact with no further work.
@@ -45,5 +45,5 @@ theorem clog_factorial_le_mul_clog (n : ℕ) :
 
 ## Sources
 
-- [Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean)
+- [Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Bounds.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Algorithms.Lean.Query.Sort.Merge.Bounds.json)

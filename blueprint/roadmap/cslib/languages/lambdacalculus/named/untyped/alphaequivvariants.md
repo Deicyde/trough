@@ -7,7 +7,7 @@ proof: formalized
 
 # Variants of α-equivalence
 
-`Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquivVariants`, in [Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean), by Chris Anto Fröschl.
+`Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquivVariants`, in [Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean), by Chris Anto Fröschl.
 
 > Five definitions of α-equivalence from [Crole2012], each capturing the same equivalence
 > relation on expressions:
@@ -60,7 +60,7 @@ proof: formalized
 > | `E{a'/a}`     | `m.subst a (var a')`|
 > | `π · E`       | `m.permute π`       |
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivPFresh` (inductive type, [line 80](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L80))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivPFresh` (inductive type, [line 80](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L80))
 
 > **Definition 3.2** [Crole2012]: `∼p#`, α-equivalence by swapping with a fresh atom.
 >
@@ -80,7 +80,7 @@ inductive AlphaEquivPFresh : Term Var → Term Var → Prop where
     AlphaEquivPFresh (app m1 m2) (app n1 n2)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivP1` (inductive type, [line 98](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L98))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivP1` (inductive type, [line 98](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L98))
 
 > **Definition 3.3** [Crole2012]: `∼¹p`, α-equivalence by swapping, with no condition
 > relating the new atom to the binders.
@@ -103,7 +103,7 @@ inductive AlphaEquivP1 : Term Var → Term Var → Prop where
     AlphaEquivP1 (app m1 m2) (app n1 n2)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivR` (inductive type, [line 113](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L113))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivR` (inductive type, [line 113](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L113))
 
 > **Definition 3.4** [Crole2012]: `∼r`, the textbook α-equivalence.
 >
@@ -127,7 +127,7 @@ inductive AlphaEquivR : Term Var → Term Var → Prop where
     AlphaEquivR (abs x m) (abs x' (m.subst x (var x')))
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivRFresh` (inductive type, [line 133](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L133))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivRFresh` (inductive type, [line 133](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L133))
 
 > **Definition 3.5** [Crole2012]: `∼r#`, the textbook α-equivalence with a fresh atom.
 >
@@ -155,7 +155,7 @@ inductive AlphaEquivRFresh : Term Var → Term Var → Prop where
     AlphaEquivRFresh (abs x m) (abs x' (m.subst x (var x')))
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.alphaEquivPFresh_of_alphaEquiv` (lemma, [line 153](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L153))
+`Cslib.LambdaCalculus.Named.Untyped.Term.alphaEquivPFresh_of_alphaEquiv` (lemma, [line 153](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L153))
 
 > Non-occurrence obviously implies freshness, and the `swap` operation coincides with
 > `rename` when the target variable does not occur in the term.
@@ -164,7 +164,7 @@ inductive AlphaEquivRFresh : Term Var → Term Var → Prop where
 lemma alphaEquivPFresh_of_alphaEquiv {m n : Term Var} (h : m =α n) : AlphaEquivPFresh m n
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.alphaEquiv_of_alphaEquivPFresh` (lemma, [line 166](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L166))
+`Cslib.LambdaCalculus.Named.Untyped.Term.alphaEquiv_of_alphaEquivPFresh` (lemma, [line 166](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L166))
 
 > The converse direction: each abstraction is α-equivalent to its body swapped to the fresh
 > witness `u` of the rule `pi#`, by Lemma 6.2 part 2 [Crole2012].
@@ -173,7 +173,7 @@ lemma alphaEquivPFresh_of_alphaEquiv {m n : Term Var} (h : m =α n) : AlphaEquiv
 lemma alphaEquiv_of_alphaEquivPFresh {m n : Term Var} (h : AlphaEquivPFresh m n) : m =α n
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.alphaEquiv_iff_alphaEquivPFresh` (theorem, [line 177](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L177))
+`Cslib.LambdaCalculus.Named.Untyped.Term.alphaEquiv_iff_alphaEquivPFresh` (theorem, [line 177](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean#L177))
 
 > **Theorem 4.1** [Crole2012]: `∼p` and `∼p#` are the same relation.
 
@@ -191,5 +191,5 @@ theorem alphaEquiv_iff_alphaEquivPFresh (m n : Term Var) : m =α n ↔ AlphaEqui
 
 ## Sources
 
-- [Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean)
+- [Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquivVariants.json)

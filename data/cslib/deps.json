@@ -1,14 +1,14 @@
 {"stats":
- {"theorems_with_proof": 12711,
-  "theorems": 12711,
-  "statement_edges": 941,
-  "requested": 5504,
-  "proof_edges": 279,
+ {"theorems_with_proof": 13441,
+  "theorems": 13441,
+  "statement_edges": 970,
+  "requested": 5644,
+  "proof_edges": 281,
   "private": 59,
-  "modules": 341,
+  "modules": 350,
   "missing": 0},
  "schema": "trough-library-deps/v1",
- "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
+ "rev": "8279282593a9c0903f6632ff173309b06808747f",
  "private":
  ["HuntingtonAlgebra.bot_sup",
   "HuntingtonAlgebra.bot_sup_bot",
@@ -677,6 +677,18 @@
     "Cslib.Foundations.Semantics.LTS.HasTau",
     "Cslib.Foundations.Semantics.LTS.OmegaExecution"],
    "proof": []},
+  "Cslib.Foundations.Semantics.LTS.Determinize":
+  {"statement":
+   ["Cslib.Foundations.Data.Set.Nonempty",
+    "Cslib.Foundations.Semantics.FLTS.Basic",
+    "Cslib.Foundations.Semantics.FLTS.LTSToFLTS",
+    "Cslib.Foundations.Semantics.LTS.Basic",
+    "Cslib.Foundations.Semantics.LTS.Bisimulation",
+    "Cslib.Foundations.Semantics.LTS.Iso",
+    "Cslib.Foundations.Semantics.LTS.SetImage",
+    "Cslib.Foundations.Semantics.LTS.Simulation",
+    "Cslib.Foundations.Semantics.LTS.Total"],
+   "proof": []},
   "Cslib.Foundations.Semantics.LTS.Bisimulation":
   {"statement":
    ["Cslib.Foundations.Relation.Defs",
@@ -702,8 +714,10 @@
   "Cslib.Foundations.Semantics.FLTS.LTSToFLTS":
   {"statement":
    ["Cslib.Foundations.Semantics.FLTS.Basic",
+    "Cslib.Foundations.Semantics.FLTS.FLTSToLTS",
     "Cslib.Foundations.Semantics.LTS.Basic",
-    "Cslib.Foundations.Semantics.LTS.SetImage"],
+    "Cslib.Foundations.Semantics.LTS.SetImage",
+    "Cslib.Foundations.Semantics.LTS.Total"],
    "proof": []},
   "Cslib.Foundations.Semantics.FLTS.FLTSToLTS":
   {"statement": ["Cslib.Foundations.Semantics.FLTS.Basic", "Cslib.Foundations.Semantics.LTS.Basic"],
@@ -815,6 +829,7 @@
   "Cslib.Foundations.Data.StackTape": {"statement": [], "proof": []},
   "Cslib.Foundations.Data.SetRel": {"statement": [], "proof": []},
   "Cslib.Foundations.Data.Set.Saturation": {"statement": [], "proof": []},
+  "Cslib.Foundations.Data.Set.Nonempty": {"statement": [], "proof": []},
   "Cslib.Foundations.Data.Polynomial.Monotone": {"statement": [], "proof": []},
   "Cslib.Foundations.Data.PFunctor.Free.W":
   {"statement": ["Cslib.Foundations.Data.PFunctor.Free"], "proof": []},
@@ -935,6 +950,18 @@
    "proof": []},
   "Cslib.Computability.QueryComplexity.Defs":
   {"statement": ["Cslib.Foundations.Data.BitString"], "proof": []},
+  "Cslib.Computability.Machines.WordRAM.Operations":
+  {"statement": ["Cslib.Computability.Circuit.Signature"], "proof": []},
+  "Cslib.Computability.Machines.WordRAM.Execution":
+  {"statement":
+   ["Cslib.Computability.Circuit.Signature",
+    "Cslib.Computability.Machines.WordRAM.Defs",
+    "Cslib.Computability.Machines.WordRAM.Operations"],
+   "proof": []},
+  "Cslib.Computability.Machines.WordRAM.Defs":
+  {"statement":
+   ["Cslib.Computability.Circuit.Signature", "Cslib.Computability.Machines.WordRAM.Operations"],
+   "proof": []},
   "Cslib.Computability.Machines.Turing.SingleTape.NonDeterministic":
   {"statement":
    ["Cslib.Computability.Automata.Acceptors.Acceptor",
@@ -952,14 +979,11 @@
   {"statement": ["Cslib.Foundations.Data.BiTape"], "proof": []},
   "Cslib.Computability.Machines.Turing.MultiTape.Transducer":
   {"statement":
-   ["Cslib.Computability.Automata.DA.Basic",
-    "Cslib.Computability.Automata.DA.Transducer",
-    "Cslib.Computability.Machines.Turing.MultiTape.Configuration",
-    "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
-    "Cslib.Foundations.Semantics.FLTS.Basic"],
+   ["Cslib.Computability.Automata.DA.Transducer",
+    "Cslib.Computability.Machines.Turing.MultiTape.Deterministic"],
    "proof":
-   ["Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"]},
+   ["Cslib.Computability.Machines.Turing.MultiTape.Combinators.Id",
+    "Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput"]},
   "Cslib.Computability.Machines.Turing.MultiTape.TapeLemmas":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
@@ -1119,6 +1143,15 @@
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Space"],
    "proof": ["Cslib.Computability.Machines.Turing.MultiTape.TapeLemmas"]},
+  "Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput":
+  {"statement":
+   ["Cslib.Computability.Automata.DA.Basic",
+    "Cslib.Computability.Automata.DA.Transducer",
+    "Cslib.Computability.Machines.Turing.MultiTape.Configuration",
+    "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
+    "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
+    "Cslib.Foundations.Semantics.FLTS.Basic"],
+   "proof": ["Cslib.Computability.Machines.Turing.MultiTape.Space"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Id":
   {"statement": ["Cslib.Computability.Machines.Turing.MultiTape.Deterministic"],
    "proof":
@@ -1185,6 +1218,8 @@
    ["Cslib.Computability.Automata.Acceptors.OmegaAcceptor",
     "Cslib.Computability.Automata.DA.Basic",
     "Cslib.Computability.Automata.NA.Basic",
+    "Cslib.Computability.Languages.Congruences.Basic",
+    "Cslib.Computability.Languages.Congruences.BuchiCongruence",
     "Cslib.Computability.Languages.OmegaLanguage",
     "Cslib.Foundations.Data.OmegaSequence.Defs",
     "Cslib.Foundations.Data.Set.Saturation"],
@@ -1199,8 +1234,6 @@
     "Cslib.Computability.Automata.NA.Pair",
     "Cslib.Computability.Automata.NA.Reindex",
     "Cslib.Computability.Automata.NA.Sum",
-    "Cslib.Computability.Languages.Congruences.Basic",
-    "Cslib.Computability.Languages.Congruences.BuchiCongruence",
     "Cslib.Computability.Languages.ExampleEventuallyZero",
     "Cslib.Computability.Languages.RegularLanguage",
     "Cslib.Foundations.Data.OmegaSequence.Flatten",
@@ -1292,10 +1325,10 @@
    ["Cslib.Computability.Distributed.FLP.Algorithm",
     "Cslib.Computability.Distributed.FLP.CanReachVia",
     "Cslib.Computability.Distributed.FLP.Consensus",
-    "Cslib.Computability.Distributed.FLP.FairScheduler"],
+    "Cslib.Computability.Distributed.FLP.FairScheduler",
+    "Cslib.Foundations.Data.OmegaSequence.Defs"],
    "proof":
-   ["Cslib.Foundations.Data.OmegaSequence.Defs",
-    "Cslib.Foundations.Data.OmegaSequence.Flatten",
+   ["Cslib.Foundations.Data.OmegaSequence.Flatten",
     "Cslib.Foundations.Data.OmegaSequence.Init",
     "Cslib.Foundations.Semantics.LTS.Basic",
     "Cslib.Foundations.Semantics.LTS.OmegaExecution"]},
@@ -1541,6 +1574,21 @@
     "Cslib.Computability.Automata.NA.Basic",
     "Cslib.Foundations.Semantics.LTS.Basic"],
    "proof": []},
+  "Cslib.Computability.Automata.TwoWayDA.ToTwoWayNA":
+  {"statement":
+   ["Cslib.Computability.Automata.Acceptors.Acceptor",
+    "Cslib.Computability.Automata.TwoWayDA.Basic",
+    "Cslib.Computability.Automata.TwoWayNA.Basic"],
+   "proof": ["Cslib.Computability.Automata.NA.Basic", "Cslib.Foundations.Semantics.LTS.Basic"]},
+  "Cslib.Computability.Automata.TwoWayDA.OfDA":
+  {"statement":
+   ["Cslib.Computability.Automata.Acceptors.Acceptor",
+    "Cslib.Computability.Automata.DA.Basic",
+    "Cslib.Computability.Automata.TwoWayDA.Basic",
+    "Cslib.Foundations.Semantics.FLTS.Basic"],
+   "proof": []},
+  "Cslib.Computability.Automata.TwoWayDA.Basic":
+  {"statement": ["Cslib.Computability.Automata.Acceptors.Acceptor"], "proof": []},
   "Cslib.Computability.Automata.Transducers.Transducer": {"statement": [], "proof": []},
   "Cslib.Computability.Automata.NA.Total":
   {"statement":
@@ -1638,15 +1686,15 @@
     "Cslib.Computability.Languages.OmegaLanguage",
     "Cslib.Foundations.Data.OmegaSequence.Defs",
     "Cslib.Foundations.Data.OmegaSequence.Flatten",
-    "Cslib.Foundations.Semantics.LTS.Basic",
-    "Cslib.Foundations.Semantics.LTS.Total"],
+    "Cslib.Foundations.Semantics.LTS.Basic"],
    "proof":
    ["Cslib.Computability.Languages.Language",
     "Cslib.Foundations.Data.OmegaSequence.InfOcc",
     "Cslib.Foundations.Data.OmegaSequence.Init",
     "Cslib.Foundations.Data.OmegaSequence.Temporal",
     "Cslib.Foundations.Semantics.LTS.Execution",
-    "Cslib.Foundations.Semantics.LTS.OmegaExecution"]},
+    "Cslib.Foundations.Semantics.LTS.OmegaExecution",
+    "Cslib.Foundations.Semantics.LTS.Total"]},
   "Cslib.Computability.Automata.NA.Hist":
   {"statement":
    ["Cslib.Computability.Automata.NA.Basic",
@@ -1668,13 +1716,13 @@
     "Cslib.Computability.Automata.NA.Total",
     "Cslib.Computability.Languages.OmegaLanguage",
     "Cslib.Foundations.Data.OmegaSequence.Defs",
-    "Cslib.Foundations.Semantics.LTS.Basic",
-    "Cslib.Foundations.Semantics.LTS.Total"],
+    "Cslib.Foundations.Semantics.LTS.Basic"],
    "proof":
    ["Cslib.Foundations.Data.OmegaSequence.Init",
     "Cslib.Foundations.Data.OmegaSequence.Temporal",
     "Cslib.Foundations.Semantics.LTS.Execution",
-    "Cslib.Foundations.Semantics.LTS.OmegaExecution"]},
+    "Cslib.Foundations.Semantics.LTS.OmegaExecution",
+    "Cslib.Foundations.Semantics.LTS.Total"]},
   "Cslib.Computability.Automata.NA.BuchiInter":
   {"statement":
    ["Cslib.Computability.Automata.Acceptors.OmegaAcceptor",
@@ -1909,7 +1957,7 @@
     "Cslib.Logics.Modal.Semantics"],
    "proof": []}},
  "missing": [],
- "lean_githash": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+ "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
  "built":
  ["Cslib.Algorithms.CCS.VendingMachine",
   "Cslib.Algorithms.Lean.MergeSort.MergeSort",
@@ -1962,6 +2010,9 @@
   "Cslib.Computability.Automata.NA.ToEpsilonNA",
   "Cslib.Computability.Automata.NA.Total",
   "Cslib.Computability.Automata.Transducers.Transducer",
+  "Cslib.Computability.Automata.TwoWayDA.Basic",
+  "Cslib.Computability.Automata.TwoWayDA.OfDA",
+  "Cslib.Computability.Automata.TwoWayDA.ToTwoWayNA",
   "Cslib.Computability.Automata.TwoWayNA.Basic",
   "Cslib.Computability.Automata.TwoWayNA.ComplToNA",
   "Cslib.Computability.Automata.TwoWayNA.OfNA",
@@ -2023,6 +2074,7 @@
   "Cslib.Computability.Machines.Turing.MultiTape.Combinators.AlmostConstant",
   "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Concatenate",
   "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Id",
+  "Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput",
   "Cslib.Computability.Machines.Turing.MultiTape.ConfigBound",
   "Cslib.Computability.Machines.Turing.MultiTape.Configuration",
   "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
@@ -2049,6 +2101,9 @@
   "Cslib.Computability.Machines.Turing.SingleTape.Defs",
   "Cslib.Computability.Machines.Turing.SingleTape.Deterministic",
   "Cslib.Computability.Machines.Turing.SingleTape.NonDeterministic",
+  "Cslib.Computability.Machines.WordRAM.Defs",
+  "Cslib.Computability.Machines.WordRAM.Execution",
+  "Cslib.Computability.Machines.WordRAM.Operations",
   "Cslib.Computability.QueryComplexity.Defs",
   "Cslib.Computability.QueryComplexity.Measures",
   "Cslib.Computability.URM.Basic",
@@ -2104,6 +2159,7 @@
   "Cslib.Foundations.Data.PFunctor.Free.Fold",
   "Cslib.Foundations.Data.PFunctor.Free.W",
   "Cslib.Foundations.Data.Polynomial.Monotone",
+  "Cslib.Foundations.Data.Set.Nonempty",
   "Cslib.Foundations.Data.Set.Saturation",
   "Cslib.Foundations.Data.SetRel",
   "Cslib.Foundations.Data.StackTape",
@@ -2149,6 +2205,7 @@
   "Cslib.Foundations.Semantics.Frame.LTS",
   "Cslib.Foundations.Semantics.LTS.Basic",
   "Cslib.Foundations.Semantics.LTS.Bisimulation",
+  "Cslib.Foundations.Semantics.LTS.Determinize",
   "Cslib.Foundations.Semantics.LTS.Divergence",
   "Cslib.Foundations.Semantics.LTS.ExampleTermination",
   "Cslib.Foundations.Semantics.LTS.Execution",

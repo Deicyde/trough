@@ -7,7 +7,7 @@ proof: formalized
 
 # Consistency specifications
 
-`Cslib.Computability.Distributed.Consistency.Specification`, in [Cslib/Computability/Distributed/Consistency/Specification.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean), by Ching-Tsun Chou.
+`Cslib.Computability.Distributed.Consistency.Specification`, in [Cslib/Computability/Distributed/Consistency/Specification.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean), by Ching-Tsun Chou.
 
 > We formalize several notions of consistency for replicated data types defined in [Burckhardt2014],
 > listed below in decreasing order of strength:
@@ -33,7 +33,7 @@ proof: formalized
 >
 > * [*Principles of Eventual Consistency*][Burckhardt2014]
 
-`Cslib.DistributedConsistency.BaseHistory` (structure, [line 47](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L47))
+`Cslib.DistributedConsistency.BaseHistory` (structure, [line 47](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L47))
 
 > `BaseHistory` is an auxiliary definition containing all data fields of `History` below.
 
@@ -50,7 +50,7 @@ structure BaseHistory (Event Operation Value Session : Type*) where
   rb : Event → Event → Prop
 ```
 
-`Cslib.DistributedConsistency.BaseHistory.so` (definition, [line 59](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L59))
+`Cslib.DistributedConsistency.BaseHistory.so` (definition, [line 59](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L59))
 
 > `so` (for "session order") is `rb` restricted to a single session.
 
@@ -58,7 +58,7 @@ structure BaseHistory (Event Operation Value Session : Type*) where
 def BaseHistory.so (h : BaseHistory Event Operation Value Session) (s : Session)
 ```
 
-`Cslib.DistributedConsistency.History` (structure, [line 63](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L63))
+`Cslib.DistributedConsistency.History` (structure, [line 63](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L63))
 
 > `History` extends `BaseHistory` with well-formedness conditions.
 
@@ -77,7 +77,7 @@ structure History (Event Operation Value Session : Type*)
   so_strict_total_order : ∀ s, IsStrictTotalOrder {x | se x = s} (bh.so s)
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution` (structure, [line 78](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L78))
+`Cslib.DistributedConsistency.AbstractExecution` (structure, [line 78](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L78))
 
 > `AbstractExecution` extends `History` with two more orders and additional
 > well-formedness conditions.
@@ -97,7 +97,7 @@ structure AbstractExecution (Event Operation Value Session : Type*)
   ar_strict_total_order : IsStrictTotalOrder Event ar
 ```
 
-`Cslib.DistributedConsistency.History.Satisfies` (definition, [line 93](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L93))
+`Cslib.DistributedConsistency.History.Satisfies` (definition, [line 93](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L93))
 
 > A history satisfies a predicte `p` on abstract executions iff it can be extended
 > to an abstract execution satisfying `p`.
@@ -107,7 +107,7 @@ def History.Satisfies (h : History Event Operation Value Session)
     (p : AbstractExecution Event Operation Value Session → Prop) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.ReadMyWrites` (definition, [line 101](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L101))
+`Cslib.DistributedConsistency.AbstractExecution.ReadMyWrites` (definition, [line 101](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L101))
 
 > `ReadMyWrites` says that if two events are ordered by `so`,
 > then they are also ordered by `vis`.
@@ -116,7 +116,7 @@ def History.Satisfies (h : History Event Operation Value Session)
 def ReadMyWrites (a : AbstractExecution Event Operation Value Session) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.MonotonicReads` (definition, [line 106](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L106))
+`Cslib.DistributedConsistency.AbstractExecution.MonotonicReads` (definition, [line 106](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L106))
 
 > `MonotonicReads` says that if `x` is visible to `y`, then `x` is also visible to all
 > successors of `y` under the `so` order.
@@ -125,7 +125,7 @@ def ReadMyWrites (a : AbstractExecution Event Operation Value Session) : Prop
 def MonotonicReads (a : AbstractExecution Event Operation Value Session) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.ConsistentPrefix` (definition, [line 111](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L111))
+`Cslib.DistributedConsistency.AbstractExecution.ConsistentPrefix` (definition, [line 111](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L111))
 
 > `ConsistentPrefix` says that if `x` is visible to `y` in a different session,
 > then all predecessors of `x` in the arbitration order are also visible to `y`.
@@ -134,7 +134,7 @@ def MonotonicReads (a : AbstractExecution Event Operation Value Session) : Prop
 def ConsistentPrefix (a : AbstractExecution Event Operation Value Session) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.hb` (definition, [line 116](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L116))
+`Cslib.DistributedConsistency.AbstractExecution.hb` (definition, [line 116](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L116))
 
 > The `happens before` order is transitive closure of the union of the `vis` order
 > and the `so s` orders for all sessions `s`.
@@ -143,7 +143,7 @@ def ConsistentPrefix (a : AbstractExecution Event Operation Value Session) : Pro
 def hb (a : AbstractExecution Event Operation Value Session) : Event → Event → Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.NoCircularCausality` (definition, [line 120](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L120))
+`Cslib.DistributedConsistency.AbstractExecution.NoCircularCausality` (definition, [line 120](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L120))
 
 > `NoCircularCausality` says that the `hb` order is acyclic.
 
@@ -151,7 +151,7 @@ def hb (a : AbstractExecution Event Operation Value Session) : Event → Event �
 def NoCircularCausality (a : AbstractExecution Event Operation Value Session) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.CausalArbitration` (definition, [line 125](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L125))
+`Cslib.DistributedConsistency.AbstractExecution.CausalArbitration` (definition, [line 125](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L125))
 
 > `CausalArbitration` says that if two events are ordered by `hb`,
 > then they are also ordered by `ar`.
@@ -160,7 +160,7 @@ def NoCircularCausality (a : AbstractExecution Event Operation Value Session) : 
 def CausalArbitration (a : AbstractExecution Event Operation Value Session) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.CausalVisibility` (definition, [line 130](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L130))
+`Cslib.DistributedConsistency.AbstractExecution.CausalVisibility` (definition, [line 130](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L130))
 
 > `CausalVisibility` says that if two events are ordered by `hb`,
 > then they are also ordered by `vis`.
@@ -169,7 +169,7 @@ def CausalArbitration (a : AbstractExecution Event Operation Value Session) : Pr
 def CausalVisibility (a : AbstractExecution Event Operation Value Session) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.Causality` (definition, [line 134](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L134))
+`Cslib.DistributedConsistency.AbstractExecution.Causality` (definition, [line 134](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L134))
 
 > `Causality` is the conjunction of `CausalArbitration` and `CausalVisibility`.
 
@@ -177,7 +177,7 @@ def CausalVisibility (a : AbstractExecution Event Operation Value Session) : Pro
 def Causality (a : AbstractExecution Event Operation Value Session) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.SingleOrder` (definition, [line 139](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L139))
+`Cslib.DistributedConsistency.AbstractExecution.SingleOrder` (definition, [line 139](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L139))
 
 > `SingleOrder` says that `vis` and `ar` are the same order except that there may be
 > a set of events which never returns and are not visible.
@@ -186,7 +186,7 @@ def Causality (a : AbstractExecution Event Operation Value Session) : Prop
 def SingleOrder (a : AbstractExecution Event Operation Value Session) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.RealTime` (definition, [line 144](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L144))
+`Cslib.DistributedConsistency.AbstractExecution.RealTime` (definition, [line 144](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L144))
 
 > `RealTime` says that if two events are ordered by `rb`, then they are also ordered by `ar`.
 
@@ -194,7 +194,7 @@ def SingleOrder (a : AbstractExecution Event Operation Value Session) : Prop
 def RealTime (a : AbstractExecution Event Operation Value Session) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.nonVisibleEvents` (definition, [line 149](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L149))
+`Cslib.DistributedConsistency.AbstractExecution.nonVisibleEvents` (definition, [line 149](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L149))
 
 > `a.nonVisibleEvents x s` is the set of events in session `s` which returns after `x`
 > but does not see `x`.
@@ -204,7 +204,7 @@ def nonVisibleEvents (a : AbstractExecution Event Operation Value Session)
     (x : Event) (s : Session) : Set Event
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.EventualVisibility` (definition, [line 156](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L156))
+`Cslib.DistributedConsistency.AbstractExecution.EventualVisibility` (definition, [line 156](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L156))
 
 > `EventualVisibility` says that for any event `x` and any session `s`, there can be at most
 > finitely many events in `s` that return after `x` and do not see `x`.
@@ -213,7 +213,7 @@ def nonVisibleEvents (a : AbstractExecution Event Operation Value Session)
 def EventualVisibility (a : AbstractExecution Event Operation Value Session) : Prop
 ```
 
-`Cslib.DistributedConsistency.OperationContext` (structure, [line 163](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L163))
+`Cslib.DistributedConsistency.OperationContext` (structure, [line 163](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L163))
 
 > An `OperationContext` is the data used by a replicated data type to determine the
 > return value of an operation.  It is an abstraction of the notion of states.
@@ -230,7 +230,7 @@ structure OperationContext (Event Operation : Type*) where
   ar : Event → Event → Prop
 ```
 
-`Cslib.DistributedConsistency.OperationContext.Equiv` (structure, [line 176](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L176))
+`Cslib.DistributedConsistency.OperationContext.Equiv` (structure, [line 176](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L176))
 
 > The notion of equivalence on `OperationContext`, which is essentially an isomorphism
 > that ignores the identities of events and the behavior of `op`, `vis`, and `ar` outside
@@ -248,7 +248,7 @@ structure OperationContext.Equiv (c1 c2 : OperationContext Event Operation) wher
   ar_equiv : ∀ x y, c1.ar x.val y.val ↔ c2.ar (equiv x).val (equiv y).val
 ```
 
-`Cslib.DistributedConsistency.ReplicatedDataType` (structure, [line 187](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L187))
+`Cslib.DistributedConsistency.ReplicatedDataType` (structure, [line 187](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L187))
 
 > The notion of a replicated data type.
 
@@ -260,7 +260,7 @@ structure ReplicatedDataType (Event Operation Value : Type*) where
   rval_equiv : ∀ o c1 c2, ∀ _ : c1.Equiv c2, rval o c1 = rval o c2
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.context` (definition, [line 196](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L196))
+`Cslib.DistributedConsistency.AbstractExecution.context` (definition, [line 196](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L196))
 
 > `a.context xs` is the operation context obtained by restricting `a` to `xs`.
 
@@ -269,7 +269,7 @@ def context (a : AbstractExecution Event Operation Value Session)
     (xs : Set Event) : OperationContext Event Operation
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.RVal` (definition, [line 206](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L206))
+`Cslib.DistributedConsistency.AbstractExecution.RVal` (definition, [line 206](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L206))
 
 > `a.RVal d` says that the return value of any event in the abstract execution `a` is
 > the same as the value returned by the replicated data type `d` in the context consisting of
@@ -280,7 +280,7 @@ def RVal (a : AbstractExecution Event Operation Value Session)
     (d : ReplicatedDataType Event Operation Value) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.Linearizability` (definition, [line 211](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L211))
+`Cslib.DistributedConsistency.AbstractExecution.Linearizability` (definition, [line 211](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L211))
 
 > `Linearizability` is the conjunction of `SingleOrder`, `RealTime`, and `RVal`.
 
@@ -289,7 +289,7 @@ def Linearizability (a : AbstractExecution Event Operation Value Session)
     (d : ReplicatedDataType Event Operation Value) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.SequentialConsistency` (definition, [line 216](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L216))
+`Cslib.DistributedConsistency.AbstractExecution.SequentialConsistency` (definition, [line 216](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L216))
 
 > `SequentialConsistency` is the conjunction of `SingleOrder`, `ReadMyWrites`, and `RVal`.
 
@@ -298,7 +298,7 @@ def SequentialConsistency (a : AbstractExecution Event Operation Value Session)
     (d : ReplicatedDataType Event Operation Value) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.CausalConsistency` (definition, [line 221](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L221))
+`Cslib.DistributedConsistency.AbstractExecution.CausalConsistency` (definition, [line 221](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L221))
 
 > `CausalConsistency` is the conjunction of `EventualVisibility`, `Causality`, and `RVal`.
 
@@ -307,7 +307,7 @@ def CausalConsistency (a : AbstractExecution Event Operation Value Session)
     (d : ReplicatedDataType Event Operation Value) : Prop
 ```
 
-`Cslib.DistributedConsistency.AbstractExecution.BasicEventualConsistency` (definition, [line 227](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean#L227))
+`Cslib.DistributedConsistency.AbstractExecution.BasicEventualConsistency` (definition, [line 227](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean#L227))
 
 > `BasicEventualConsistency` is the conjunction of `EventualVisibility`, `NoCircularCausality`,
 > and `RVal`.
@@ -323,5 +323,5 @@ def BasicEventualConsistency (a : AbstractExecution Event Operation Value Sessio
 
 ## Sources
 
-- [Cslib/Computability/Distributed/Consistency/Specification.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Distributed/Consistency/Specification.lean)
+- [Cslib/Computability/Distributed/Consistency/Specification.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Distributed/Consistency/Specification.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Distributed.Consistency.Specification.json)

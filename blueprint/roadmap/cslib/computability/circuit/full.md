@@ -7,7 +7,7 @@ proof: formalized
 
 # Circuits over the full basis
 
-`Cslib.Computability.Circuit.Full`, in [Cslib/Computability/Circuit/Full.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full.lean), by Samuel Schlesinger.
+`Cslib.Computability.Circuit.Full`, in [Cslib/Computability/Circuit/Full.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full.lean), by Samuel Schlesinger.
 
 > The full basis of arity `k` contains every constant and every operation with `k` arguments.
 > Each takes one gate, and so does every operation with at most `k` arguments: a nullary
@@ -30,7 +30,7 @@ proof: formalized
 > single element that determines them, and one more gate decodes it and applies the function.
 > Larger arities follow by simulation.
 
-`Cslib.Circuits.Synthesis.full_const` (theorem, [line 49](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full.lean#L49))
+`Cslib.Circuits.Synthesis.full_const` (theorem, [line 49](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full.lean#L49))
 
 > A constant can be synthesized with one gate of the full basis.
 
@@ -39,7 +39,7 @@ theorem full_const (value : U) :
     Synthesis (fullInterpretation (k := k)) s {fun _ => value} 1
 ```
 
-`Cslib.Circuits.Synthesis.full_gate` (theorem, [line 55](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full.lean#L55))
+`Cslib.Circuits.Synthesis.full_gate` (theorem, [line 55](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full.lean#L55))
 
 > Apply any operation with at most `k` arguments to available functions using one gate.
 > Nullary operations use a constant gate; other operations pad their arguments by repetition.
@@ -50,7 +50,7 @@ theorem full_gate {r : ℕ} (hr : r ≤ k) (op : (Fin r → U) → U)
     Synthesis (fullInterpretation (k := k)) s {fun x => op (fun i => args i x)} 1
 ```
 
-`Cslib.Circuits.Synthesis.full_gate_of_syntheses` (theorem, [line 69](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full.lean#L69))
+`Cslib.Circuits.Synthesis.full_gate_of_syntheses` (theorem, [line 69](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full.lean#L69))
 
 > Construct the arguments of an operation of arity at most `k`, then apply it with one
 > further gate. All functions computed while constructing the arguments remain available.
@@ -63,7 +63,7 @@ theorem full_gate_of_syntheses {r : ℕ} (hr : r ≤ k) (op : (Fin r → U) → 
       ((∑ i, cost i) + 1)
 ```
 
-`Cslib.Circuits.Synthesis.full_binary` (theorem, [line 77](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full.lean#L77))
+`Cslib.Circuits.Synthesis.full_binary` (theorem, [line 77](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full.lean#L77))
 
 > Apply any binary operation to synthesized functions in the binary full basis.
 
@@ -74,7 +74,7 @@ theorem full_binary {f g : (Fin n → U) → U}
     Synthesis (fullInterpretation (k := 2)) s {fun x => op (f x) (g x)} (a + b + 1)
 ```
 
-`Cslib.Circuits.fullInterpretation_simulatesWithCost` (theorem, [line 87](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full.lean#L87))
+`Cslib.Circuits.fullInterpretation_simulatesWithCost` (theorem, [line 87](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full.lean#L87))
 
 > The full basis simulates operations of arity at most `k` with a budget of one gate each.
 
@@ -84,7 +84,7 @@ theorem fullInterpretation_simulatesWithCost {σ : Signature.{v}} (I : Interpret
     (fullInterpretation (k := k)).SimulatesWithCost I (fun _ => 1)
 ```
 
-`Cslib.Circuits.fullInterpretation_simulates` (theorem, [line 95](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full.lean#L95))
+`Cslib.Circuits.fullInterpretation_simulates` (theorem, [line 95](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full.lean#L95))
 
 > The full basis simulates any interpretation whose operations have arity at most `k`.
 
@@ -93,7 +93,7 @@ theorem fullInterpretation_simulates {σ : Signature.{v}} (I : Interpretation σ
     (h : ∀ op, σ.Arity op ≤ k) : (fullInterpretation (k := k)).Simulates I
 ```
 
-`Cslib.Circuits.fullInterpretation_isComplete` (theorem, [line 177](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full.lean#L177))
+`Cslib.Circuits.fullInterpretation_isComplete` (theorem, [line 177](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full.lean#L177))
 
 > Every full basis of arity at least two is complete.
 
@@ -108,5 +108,5 @@ theorem fullInterpretation_isComplete (hk : 2 ≤ k) :
 
 ## Sources
 
-- [Cslib/Computability/Circuit/Full.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Full.lean)
+- [Cslib/Computability/Circuit/Full.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Full.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.Circuit.Full.json)

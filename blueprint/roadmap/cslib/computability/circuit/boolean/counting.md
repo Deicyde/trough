@@ -7,12 +7,12 @@ proof: formalized
 
 # Counting De Morgan circuits
 
-`Cslib.Computability.Circuit.Boolean.Counting`, in [Cslib/Computability/Circuit/Boolean/Counting.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Counting.lean), by Samuel Schlesinger.
+`Cslib.Computability.Circuit.Boolean.Counting`, in [Cslib/Computability/Circuit/Boolean/Counting.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Counting.lean), by Samuel Schlesinger.
 
 > This file specializes the generic circuit counting bound to the five De Morgan operations,
 > all of arity at most two. The resulting factorial correction is used in Shannon's lower bound.
 
-`Cslib.Circuits.Boolean.computableFunctions` (abbreviation, [line 30](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Counting.lean#L30))
+`Cslib.Circuits.Boolean.computableFunctions` (abbreviation, [line 30](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Counting.lean#L30))
 
 > Boolean functions on `n` inputs computable with at most `s` De Morgan gates.
 
@@ -20,7 +20,7 @@ proof: formalized
 abbrev computableFunctions (n s : ℕ) : Set (BooleanFunction n)
 ```
 
-`Cslib.Circuits.Boolean.mem_computableFunctions` (theorem, [line 33](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Counting.lean#L33))
+`Cslib.Circuits.Boolean.mem_computableFunctions` (theorem, [line 33](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Counting.lean#L33))
 
 ```lean
 theorem mem_computableFunctions {f : BooleanFunction n} :
@@ -28,7 +28,7 @@ theorem mem_computableFunctions {f : BooleanFunction n} :
       ∃ c : Circuit signature n 1, c.Computes interpretation (single f) ∧ c.size ≤ s
 ```
 
-`Cslib.Circuits.Boolean.card_computableFunctions_mul_factorial_le` (theorem, [line 39](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Counting.lean#L39))
+`Cslib.Circuits.Boolean.card_computableFunctions_mul_factorial_le` (theorem, [line 39](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Counting.lean#L39))
 
 > The De Morgan counting bound, accounting for gate relabelings.
 
@@ -46,5 +46,5 @@ theorem card_computableFunctions_mul_factorial_le (n s : ℕ) :
 
 ## Sources
 
-- [Cslib/Computability/Circuit/Boolean/Counting.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Counting.lean)
+- [Cslib/Computability/Circuit/Boolean/Counting.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Counting.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Circuit.Boolean.Counting.json)

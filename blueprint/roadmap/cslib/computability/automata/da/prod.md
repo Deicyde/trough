@@ -7,9 +7,9 @@ proof: formalized
 
 # Product of deterministic automata
 
-`Cslib.Computability.Automata.DA.Prod`, in [Cslib/Computability/Automata/DA/Prod.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/DA/Prod.lean), by Fabrizio Montesi, Ching-Tsun Chou.
+`Cslib.Computability.Automata.DA.Prod`, in [Cslib/Computability/Automata/DA/Prod.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/DA/Prod.lean), by Fabrizio Montesi, Ching-Tsun Chou.
 
-`Cslib.Automata.DA.prod` (definition, [line 27](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/DA/Prod.lean#L27))
+`Cslib.Automata.DA.prod` (definition, [line 27](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/DA/Prod.lean#L27))
 
 > The product of two deterministic automata.
 
@@ -17,7 +17,7 @@ proof: formalized
 def prod (da1 : DA State1 Symbol) (da2 : DA State2 Symbol) : DA (State1 × State2) Symbol
 ```
 
-`Cslib.Automata.DA.prod_mtr_eq` (theorem, [line 34](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/DA/Prod.lean#L34))
+`Cslib.Automata.DA.prod_mtr_eq` (theorem, [line 34](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/DA/Prod.lean#L34))
 
 > A state is reachable by the product automaton iff its components are reachable by
 > the respective automaton components.
@@ -35,5 +35,5 @@ theorem prod_mtr_eq (da1 : DA State1 Symbol) (da2 : DA State2 Symbol)
 
 ## Sources
 
-- [Cslib/Computability/Automata/DA/Prod.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/DA/Prod.lean)
+- [Cslib/Computability/Automata/DA/Prod.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/DA/Prod.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Automata.DA.Prod.json)

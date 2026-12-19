@@ -7,7 +7,7 @@ proof: formalized
 
 # SKI reduction is confluent
 
-`Cslib.Languages.CombinatoryLogic.Confluence`, in [Cslib/Languages/CombinatoryLogic/Confluence.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean), by Thomas Waring.
+`Cslib.Languages.CombinatoryLogic.Confluence`, in [Cslib/Languages/CombinatoryLogic/Confluence.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean), by Thomas Waring.
 
 > This file proves the **Church-Rosser** theorem for the SKI calculus, that is, if `a ↠ b` and
 > `a ↠ c`, `b ↠ d` and `c ↠ d` for some term `d`. More strongly (though equivalently), we show
@@ -34,7 +34,7 @@ proof: formalized
 > for its reflexive-transitive closure. This closure is exactly `↠`, which implies the
 > **Church-Rosser** theorem as sketched above.
 
-`Cslib.SKI.ParallelReduction` (inductive type, [line 56](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L56))
+`Cslib.SKI.ParallelReduction` (inductive type, [line 56](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L56))
 
 > A reduction step allowing simultaneous reduction of disjoint redexes
 
@@ -51,7 +51,7 @@ inductive ParallelReduction : SKI → SKI → Prop
       ParallelReduction a a' → ParallelReduction b b' → ParallelReduction (a ⬝ b) (a' ⬝ b')
 ```
 
-`Cslib.SKI.ParallelReduction.le_reflTransGen_red` (theorem, [line 68](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L68))
+`Cslib.SKI.ParallelReduction.le_reflTransGen_red` (theorem, [line 68](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L68))
 
 > The inclusion `(· ⭢ₚ ·) ≤ (· ↠ ·)`.
 
@@ -60,7 +60,7 @@ theorem ParallelReduction.le_reflTransGen_red :
     (· ⭢ₚ ·) ≤ (· ↠ ·)
 ```
 
-`Cslib.SKI.Red.le_parallelReduction` (theorem, [line 82](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L82))
+`Cslib.SKI.Red.le_parallelReduction` (theorem, [line 82](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L82))
 
 > The inclusion `(· ⭢ ·) ≤ (· ⭢ₚ ·)`.
 
@@ -69,7 +69,7 @@ theorem Red.le_parallelReduction :
     (· ⭢ ·) ≤ (· ⭢ₚ ·)
 ```
 
-`Cslib.SKI.reflTransGen_parallelReduction_mRed` (theorem, [line 99](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L99))
+`Cslib.SKI.reflTransGen_parallelReduction_mRed` (theorem, [line 99](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L99))
 
 > The relations `⭢` and `⭢ₚ` have the same reflexive-transitive closure.
 
@@ -82,44 +82,44 @@ theorem reflTransGen_parallelReduction_mRed :
 >
 > …
 
-`Cslib.SKI.I_irreducible` (lemma, [line 111](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L111))
+`Cslib.SKI.I_irreducible` (lemma, [line 111](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L111))
 
 ```lean
 lemma I_irreducible (a : SKI) (h : I ⭢ₚ a) : a = I
 ```
 
-`Cslib.SKI.K_irreducible` (lemma, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L115))
+`Cslib.SKI.K_irreducible` (lemma, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L115))
 
 ```lean
 lemma K_irreducible (a : SKI) (h : K ⭢ₚ a) : a = K
 ```
 
-`Cslib.SKI.Ka_irreducible` (lemma, [line 119](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L119))
+`Cslib.SKI.Ka_irreducible` (lemma, [line 119](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L119))
 
 ```lean
 lemma Ka_irreducible (a c : SKI) (h : (K ⬝ a) ⭢ₚ c) : ∃ a', a ⭢ₚ a' ∧ c = K ⬝ a'
 ```
 
-`Cslib.SKI.S_irreducible` (lemma, [line 124](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L124))
+`Cslib.SKI.S_irreducible` (lemma, [line 124](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L124))
 
 ```lean
 lemma S_irreducible (a : SKI) (h : S ⭢ₚ a) : a = S
 ```
 
-`Cslib.SKI.Sa_irreducible` (lemma, [line 128](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L128))
+`Cslib.SKI.Sa_irreducible` (lemma, [line 128](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L128))
 
 ```lean
 lemma Sa_irreducible (a c : SKI) (h : (S ⬝ a) ⭢ₚ c) : ∃ a', a ⭢ₚ a' ∧ c = S ⬝ a'
 ```
 
-`Cslib.SKI.Sab_irreducible` (lemma, [line 134](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L134))
+`Cslib.SKI.Sab_irreducible` (lemma, [line 134](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L134))
 
 ```lean
 lemma Sab_irreducible (a b c : SKI) (h : (S ⬝ a ⬝ b) ⭢ₚ c) :
     ∃ a' b', a ⭢ₚ a' ∧ b ⭢ₚ b' ∧ c = S ⬝ a' ⬝ b'
 ```
 
-`Cslib.SKI.parallelReduction_diamond` (theorem, [line 147](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L147))
+`Cslib.SKI.parallelReduction_diamond` (theorem, [line 147](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L147))
 
 > The key result: the Church-Rosser property holds for `⭢ₚ`. The proof is a lengthy case analysis
 > on the reductions `a ⭢ₚ a₁` and `a ⭢ₚ a₂`, but is entirely mechanical.
@@ -128,14 +128,14 @@ lemma Sab_irreducible (a b c : SKI) (h : (S ⬝ a ⬝ b) ⭢ₚ c) :
 theorem parallelReduction_diamond : Diamond ParallelReduction
 ```
 
-`Cslib.SKI.join_parallelReduction_equivalence` (theorem, [line 212](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L212))
+`Cslib.SKI.join_parallelReduction_equivalence` (theorem, [line 212](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L212))
 
 ```lean
 theorem join_parallelReduction_equivalence :
     Equivalence (Join (ReflTransGen ParallelReduction))
 ```
 
-`Cslib.SKI.join_mRed_equivalence` (theorem, [line 217](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L217))
+`Cslib.SKI.join_mRed_equivalence` (theorem, [line 217](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L217))
 
 > The **Church-Rosser** theorem in its general form.
 
@@ -143,7 +143,7 @@ theorem join_parallelReduction_equivalence :
 theorem join_mRed_equivalence : Equivalence (Join (ReflTransGen Red))
 ```
 
-`Cslib.SKI.MRed.diamond` (theorem, [line 222](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean#L222))
+`Cslib.SKI.MRed.diamond` (theorem, [line 222](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean#L222))
 
 > The **Church-Rosser** theorem in the form it is usually stated.
 
@@ -162,5 +162,5 @@ theorem MRed.diamond : Confluent Red
 
 ## Sources
 
-- [Cslib/Languages/CombinatoryLogic/Confluence.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/CombinatoryLogic/Confluence.lean)
+- [Cslib/Languages/CombinatoryLogic/Confluence.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/CombinatoryLogic/Confluence.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Languages.CombinatoryLogic.Confluence.json)

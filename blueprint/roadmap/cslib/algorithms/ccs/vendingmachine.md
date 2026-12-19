@@ -7,7 +7,7 @@ proof: formalized
 
 # Milner's Vending Machine
 
-`Cslib.Algorithms.CCS.VendingMachine`, in [Cslib/Algorithms/CCS/VendingMachine.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean), by Fabrizio Montesi.
+`Cslib.Algorithms.CCS.VendingMachine`, in [Cslib/Algorithms/CCS/VendingMachine.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean), by Fabrizio Montesi.
 
 > This file formalises Milner's vending machine example for CCS.
 >
@@ -22,7 +22,7 @@ proof: formalized
 
 > Action names.
 
-`Cslib.Algorithms.CCS.VendingMachine.Coin` (abbreviation, [line 36](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L36))
+`Cslib.Algorithms.CCS.VendingMachine.Coin` (abbreviation, [line 36](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L36))
 
 > Insert a coin.
 
@@ -30,7 +30,7 @@ proof: formalized
 abbrev Coin
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.Tea` (abbreviation, [line 39](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L39))
+`Cslib.Algorithms.CCS.VendingMachine.Tea` (abbreviation, [line 39](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L39))
 
 > Tea request.
 
@@ -38,7 +38,7 @@ abbrev Coin
 abbrev Tea
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.Coffee` (abbreviation, [line 42](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L42))
+`Cslib.Algorithms.CCS.VendingMachine.Coffee` (abbreviation, [line 42](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L42))
 
 > Coffee request.
 
@@ -46,7 +46,7 @@ abbrev Tea
 abbrev Coffee
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.Constant` (inductive type, [line 45](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L45))
+`Cslib.Algorithms.CCS.VendingMachine.Constant` (inductive type, [line 45](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L45))
 
 > Constants.
 
@@ -55,7 +55,7 @@ inductive Constant
   | vm
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.vm` (definition, [line 50](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L50))
+`Cslib.Algorithms.CCS.VendingMachine.vm` (definition, [line 50](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L50))
 
 > The vending machine process.
 
@@ -65,7 +65,7 @@ def vm : Process String Constant
 
 > ## Deterministic vending machine
 
-`Cslib.Algorithms.CCS.VendingMachine.vendingDefs` (definition, [line 56](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L56))
+`Cslib.Algorithms.CCS.VendingMachine.vendingDefs` (definition, [line 56](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L56))
 
 > Constant definitions: vm = coin.(tea.VM + coffee.VM)
 
@@ -73,7 +73,7 @@ def vm : Process String Constant
 def vendingDefs : Constant → Option (Process String Constant)
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.ltsD` (abbreviation, [line 60](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L60))
+`Cslib.Algorithms.CCS.VendingMachine.ltsD` (abbreviation, [line 60](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L60))
 
 > The LTS of CCS for the deterministic vending machine.
 
@@ -83,7 +83,7 @@ abbrev ltsD
 
 > ## Nondeterministic vending machine
 
-`Cslib.Algorithms.CCS.VendingMachine.vendingDefsND` (definition, [line 69](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L69))
+`Cslib.Algorithms.CCS.VendingMachine.vendingDefsND` (definition, [line 69](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L69))
 
 > vm = coin.tea.VM + coin.coffee.VM
 
@@ -91,7 +91,7 @@ abbrev ltsD
 def vendingDefsND : Constant → Option (Process String Constant)
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.ltsND` (abbreviation, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L73))
+`Cslib.Algorithms.CCS.VendingMachine.ltsND` (abbreviation, [line 73](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L73))
 
 > The LTS of CCS for the nondeterministic vending machine.
 
@@ -99,7 +99,7 @@ def vendingDefsND : Constant → Option (Process String Constant)
 abbrev ltsND
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.vm_ltsD_ltsND_not_bisim` (theorem, [line 78](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L78))
+`Cslib.Algorithms.CCS.VendingMachine.vm_ltsD_ltsND_not_bisim` (theorem, [line 78](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L78))
 
 > The deterministic and nondeterministic vending machines are not bisimilar.
 
@@ -109,7 +109,7 @@ theorem vm_ltsD_ltsND_not_bisim : ¬(vm ~[ltsD, ltsND] vm)
 
 > ## Trace equivalence of the two vending machines
 
-`Cslib.Algorithms.CCS.VendingMachine.vm_ltsD_ltsND_traceEq` (theorem, [line 149](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L149))
+`Cslib.Algorithms.CCS.VendingMachine.vm_ltsD_ltsND_traceEq` (theorem, [line 149](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L149))
 
 > The deterministic and nondeterministic vending machines are trace equivalent.
 
@@ -119,7 +119,7 @@ theorem vm_ltsD_ltsND_traceEq : vm ~tr[ltsD, ltsND] vm
 
 > ## HML properties of the two vending machines
 
-`Cslib.Algorithms.CCS.VendingMachine.modelD` (definition, [line 160](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L160))
+`Cslib.Algorithms.CCS.VendingMachine.modelD` (definition, [line 160](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L160))
 
 > HML model for the deterministic machine with no atomic propositions.
 
@@ -127,7 +127,7 @@ theorem vm_ltsD_ltsND_traceEq : vm ~tr[ltsD, ltsND] vm
 def modelD : HML.Model (Process String Constant) (Act String) Empty
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.modelND` (definition, [line 164](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L164))
+`Cslib.Algorithms.CCS.VendingMachine.modelND` (definition, [line 164](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L164))
 
 > HML model for the nondeterministic machine with no atomic propositions.
 
@@ -135,7 +135,7 @@ def modelD : HML.Model (Process String Constant) (Act String) Empty
 def modelND : HML.Model (Process String Constant) (Act String) Empty
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.choiceAfterCoin` (definition, [line 169](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L169))
+`Cslib.Algorithms.CCS.VendingMachine.choiceAfterCoin` (definition, [line 169](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L169))
 
 > After inserting a coin, it is possible to choose between tea and coffee.
 
@@ -143,13 +143,13 @@ def modelND : HML.Model (Process String Constant) (Act String) Empty
 def choiceAfterCoin : HML.Proposition (Act String) Empty
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.vm_modelD_choiceAfterCoin` (theorem, [line 171](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L171))
+`Cslib.Algorithms.CCS.VendingMachine.vm_modelD_choiceAfterCoin` (theorem, [line 171](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L171))
 
 ```lean
 theorem vm_modelD_choiceAfterCoin : ⇓HML[modelD,vm ⊨ choiceAfterCoin]
 ```
 
-`Cslib.Algorithms.CCS.VendingMachine.vm_modelND_not_choiceAfterCoin` (theorem, [line 176](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean#L176))
+`Cslib.Algorithms.CCS.VendingMachine.vm_modelND_not_choiceAfterCoin` (theorem, [line 176](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean#L176))
 
 ```lean
 theorem vm_modelND_not_choiceAfterCoin : ¬⇓HML[modelND,vm ⊨ choiceAfterCoin]
@@ -162,5 +162,5 @@ theorem vm_modelND_not_choiceAfterCoin : ¬⇓HML[modelND,vm ⊨ choiceAfterCoin
 
 ## Sources
 
-- [Cslib/Algorithms/CCS/VendingMachine.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/CCS/VendingMachine.lean)
+- [Cslib/Algorithms/CCS/VendingMachine.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/CCS/VendingMachine.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Algorithms.CCS.VendingMachine.json)

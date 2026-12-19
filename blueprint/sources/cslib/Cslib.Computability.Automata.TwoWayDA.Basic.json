@@ -1,0 +1,31 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "8279282593a9c0903f6632ff173309b06808747f",
+ "module": "Cslib.Computability.Automata.TwoWayDA.Basic",
+ "file": "Cslib/Computability/Automata/TwoWayDA/Basic.lean",
+ "public": [
+  {"name": "Cslib.Automata.TwoWayDA.TapeSymbol", "kind": "inductive", "line": 60},
+  {"name": "Cslib.Automata.TwoWayDA.Direction", "kind": "inductive", "line": 70},
+  {"name": "Cslib.Automata.TwoWayDA", "kind": "structure", "line": 85},
+  {"name": "Cslib.Automata.TwoWayDACfg", "kind": "structure", "line": 103},
+  {"name": "Cslib.Automata.TwoWayDACfg.IsHalted", "kind": "def", "line": 114},
+  {"name": "Cslib.Automata.TwoWayDACfg.IsAccepting", "kind": "def", "line": 118},
+  {"name": "Cslib.Automata.TwoWayDA.tape", "kind": "def", "line": 130},
+  {"name": "Cslib.Automata.TwoWayDA.step", "kind": "def", "line": 136},
+  {"name": "Cslib.Automata.TwoWayDA.initCfg", "kind": "def", "line": 146},
+  {"name": "Cslib.Automata.TwoWayDA.run", "kind": "def", "line": 150},
+  {"name": "Cslib.Automata.TwoWayDA.tape_zero", "kind": "theorem", "line": 161},
+  {"name": "Cslib.Automata.TwoWayDA.tape_succ_lt", "kind": "theorem", "line": 166},
+  {"name": "Cslib.Automata.TwoWayDA.tape_last", "kind": "theorem", "line": 172},
+  {"name": "Cslib.Automata.TwoWayDA.run_zero", "kind": "theorem", "line": 178},
+  {"name": "Cslib.Automata.TwoWayDA.run_succ", "kind": "theorem", "line": 184},
+  {"name": "Cslib.Automata.TwoWayDA.step_of_isHalted", "kind": "theorem", "line": 190},
+  {"name": "Cslib.Automata.TwoWayDA.run_eq_of_isHalted_of_le", "kind": "theorem", "line": 197},
+  {"name": "Cslib.Automata.TwoWayDA.accepts_iff_of_isHalted", "kind": "theorem", "line": 207}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

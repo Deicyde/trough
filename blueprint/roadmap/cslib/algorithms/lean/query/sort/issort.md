@@ -7,13 +7,13 @@ proof: formalized
 
 # IsSort: Specification for Comparison Sorts
 
-`Cslib.Algorithms.Lean.Query.Sort.IsSort`, in [Cslib/Algorithms/Lean/Query/Sort/IsSort.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/IsSort.lean), by Kim Morrison, Shreyas Srinivas.
+`Cslib.Algorithms.Lean.Query.Sort.IsSort`, in [Cslib/Algorithms/Lean/Query/Sort/IsSort.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/IsSort.lean), by Kim Morrison, Shreyas Srinivas.
 
 > `IsSort sort` asserts that `sort` is a correct comparison sort when viewed as a `FreeM`
 > over `LEQuery α`. Correctness means: for any oracle, the result is a permutation of the
 > input; and for any oracle implementing a total order, the result is sorted.
 
-`Cslib.Query.IsSort` (structure, [line 25](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/IsSort.lean#L25))
+`Cslib.Query.IsSort` (structure, [line 25](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/IsSort.lean#L25))
 
 > A `FreeM`-based function is a correct comparison sort if it always produces a permutation
 > of its input, and produces a sorted list when the oracle implements a total order.
@@ -30,7 +30,7 @@ structure IsSort (sort : List α → FreeM (LEQuery α) (List α)) : Prop where
     ((sort xs).eval oracle).Pairwise r
 ```
 
-`Cslib.Query.IsSort.eval_eq` (theorem, [line 37](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/IsSort.lean#L37))
+`Cslib.Query.IsSort.eval_eq` (theorem, [line 37](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/IsSort.lean#L37))
 
 > `IsSort` determines the output: under an oracle implementing an antisymmetric total
 > transitive relation, all correct comparison sorts produce the same list.
@@ -50,5 +50,5 @@ theorem IsSort.eval_eq {sort₁ sort₂ : List α → FreeM (LEQuery α) (List �
 
 ## Sources
 
-- [Cslib/Algorithms/Lean/Query/Sort/IsSort.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/IsSort.lean)
+- [Cslib/Algorithms/Lean/Query/Sort/IsSort.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/IsSort.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Algorithms.Lean.Query.Sort.IsSort.json)

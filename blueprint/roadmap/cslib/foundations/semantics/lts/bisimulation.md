@@ -7,7 +7,7 @@ proof: formalized
 
 # Bisimulation and Bisimilarity
 
-`Cslib.Foundations.Semantics.LTS.Bisimulation`, in [Cslib/Foundations/Semantics/LTS/Bisimulation.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean), by Fabrizio Montesi, Thomas Waring.
+`Cslib.Foundations.Semantics.LTS.Bisimulation`, in [Cslib/Foundations/Semantics/LTS/Bisimulation.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean), by Fabrizio Montesi, Thomas Waring.
 
 > A bisimulation is a binary relation on the states of two `LTS`s, which establishes a tight semantic
 > correspondence. More specifically, if two states `s₁` and `s₂` are related by a bisimulation, then
@@ -71,7 +71,7 @@ proof: formalized
 > - `WeakBisimilarity.weakBisim_eq_swBisim`: weak bisimulation and sw-bisimulation coincide.
 > - `HomWeakBisimilarity.eqv`: homogeneous weak bisimilarity is an equivalence relation.
 
-`Cslib.LTS.IsBisimulation` (definition, [line 95](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L95))
+`Cslib.LTS.IsBisimulation` (definition, [line 95](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L95))
 
 > A relation is a bisimulation if, whenever it relates two states,
 > the transitions originating from these states mimic each other and the reached
@@ -84,7 +84,7 @@ def IsBisimulation (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Label)
 
 > ## Relation to simulation
 
-`Cslib.LTS.IsBisimulation.isSimulation` (theorem, [line 106](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L106))
+`Cslib.LTS.IsBisimulation.isSimulation` (theorem, [line 106](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L106))
 
 > Any bisimulation is also a simulation.
 
@@ -92,7 +92,7 @@ def IsBisimulation (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Label)
 theorem IsBisimulation.isSimulation : IsBisimulation lts₁ lts₂ r → IsSimulation lts₁ lts₂ r
 ```
 
-`Cslib.LTS.IsBisimulation.flip_isSimulation` (theorem, [line 110](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L110))
+`Cslib.LTS.IsBisimulation.flip_isSimulation` (theorem, [line 110](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L110))
 
 > The inverse of a bisimulation is a simulation.
 
@@ -101,7 +101,7 @@ theorem IsBisimulation.flip_isSimulation :
     IsBisimulation lts₁ lts₂ r → IsSimulation lts₂ lts₁ (flip r)
 ```
 
-`Cslib.LTS.IsBisimulation.isSimulation_iff` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L115))
+`Cslib.LTS.IsBisimulation.isSimulation_iff` (theorem, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L115))
 
 > A relation is a bisimulation iff both it and its inverse are simulations.
 
@@ -110,7 +110,7 @@ theorem IsBisimulation.isSimulation_iff :
     IsBisimulation lts₁ lts₂ r ↔ (IsSimulation lts₁ lts₂ r ∧ IsSimulation lts₂ lts₁ (flip r))
 ```
 
-`Cslib.LTS.IsBisimulation.follow_fst` (theorem, [line 121](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L121))
+`Cslib.LTS.IsBisimulation.follow_fst` (theorem, [line 121](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L121))
 
 > Helper for following a transition by the first state in a pair of a `Bisimulation`.
 
@@ -120,7 +120,7 @@ theorem IsBisimulation.follow_fst
     ∃ s₂', lts₂.Tr s₂ μ s₂' ∧ r s₁' s₂'
 ```
 
-`Cslib.LTS.IsBisimulation.follow_snd` (theorem, [line 127](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L127))
+`Cslib.LTS.IsBisimulation.follow_snd` (theorem, [line 127](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L127))
 
 > Helper for following a transition by the second state in a pair of a `Bisimulation`.
 
@@ -130,7 +130,7 @@ theorem IsBisimulation.follow_snd
     ∃ s₁', lts₁.Tr s₁ μ s₁' ∧ r s₁' s₂'
 ```
 
-`Cslib.LTS.IsBisimulation.match_deterministic` (theorem, [line 134](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L134))
+`Cslib.LTS.IsBisimulation.match_deterministic` (theorem, [line 134](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L134))
 
 > If the unique transition of a state is matched by a related state in a bisimulation,
 > then the derivatives are still in the bisimulation.
@@ -144,7 +144,7 @@ theorem IsBisimulation.match_deterministic
     (htr₂ : lts₂.Tr s₂ μ s₂') : r s₁' s₂'
 ```
 
-`Cslib.LTS.IsBisimulation.match_deterministic₂` (theorem, [line 145](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L145))
+`Cslib.LTS.IsBisimulation.match_deterministic₂` (theorem, [line 145](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L145))
 
 > If the unique transition of a state is matched by a related state in the inverse of a
 > bisimulation, then the derivatives are still in the bisimulation.
@@ -158,7 +158,7 @@ theorem IsBisimulation.match_deterministic₂
     (htr₂ : lts₂.Tr s₂ μ s₂') : r s₁' s₂'
 ```
 
-`Cslib.LTS.IsBisimulation.follow_fst_deterministic` (theorem, [line 155](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L155))
+`Cslib.LTS.IsBisimulation.follow_fst_deterministic` (theorem, [line 155](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L155))
 
 > If a state is deterministic for `μ`, then any transition made by a related state in a
 > bisimulation is matched by a unique transition (left variant).
@@ -169,7 +169,7 @@ theorem IsBisimulation.follow_fst_deterministic (hb : IsBisimulation lts₁ lts�
     ∃! s₂', lts₂.Tr s₂ μ s₂' ∧ r s₁' s₂'
 ```
 
-`Cslib.LTS.IsBisimulation.follow_snd_deterministic` (theorem, [line 162](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L162))
+`Cslib.LTS.IsBisimulation.follow_snd_deterministic` (theorem, [line 162](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L162))
 
 > If a state is deterministic for `μ`, then any transition made by a related state in a
 > bisimulation is matched by a unique transition (right variant).
@@ -182,7 +182,7 @@ theorem IsBisimulation.follow_snd_deterministic
     (htr : lts₂.Tr s₂ μ s₂') : ∃! s₁', lts₁.Tr s₁ μ s₁' ∧ r s₁' s₂'
 ```
 
-`Cslib.LTS.IsHomBisimulation` (abbreviation, [line 170](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L170))
+`Cslib.LTS.IsHomBisimulation` (abbreviation, [line 170](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L170))
 
 > A homogeneous bisimulation is a bisimulation where the underlying LTSs are the same.
 
@@ -190,7 +190,7 @@ theorem IsBisimulation.follow_snd_deterministic
 abbrev IsHomBisimulation (lts : LTS State Label)
 ```
 
-`Cslib.LTS.Bisimilarity` (definition, [line 174](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L174))
+`Cslib.LTS.Bisimilarity` (definition, [line 174](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L174))
 
 > Two states are bisimilar if they are related by some bisimulation.
 
@@ -198,7 +198,7 @@ abbrev IsHomBisimulation (lts : LTS State Label)
 def Bisimilarity (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Label) : State₁ → State₂ → Prop
 ```
 
-`Cslib.LTS.HomBisimilarity` (abbreviation, [line 186](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L186))
+`Cslib.LTS.HomBisimilarity` (abbreviation, [line 186](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L186))
 
 > Homogeneous bisimilarity is bisimilarity where the underlying LTSs are the same.
 
@@ -206,7 +206,7 @@ def Bisimilarity (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Label) : S
 abbrev HomBisimilarity (lts : LTS State Label)
 ```
 
-`Cslib.LTS.Bisimilarity.follow_fst` (theorem, [line 192](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L192))
+`Cslib.LTS.Bisimilarity.follow_fst` (theorem, [line 192](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L192))
 
 > Helper for following a transition by the first state in a pair of a `Bisimilarity`.
 
@@ -215,7 +215,7 @@ theorem Bisimilarity.follow_fst (hr : s₁ ~[lts₁,lts₂] s₂) (htr : lts₁.
     ∃ s₂', lts₂.Tr s₂ μ s₂' ∧ s₁' ~[lts₁,lts₂ ] s₂'
 ```
 
-`Cslib.LTS.Bisimilarity.follow_snd` (theorem, [line 196](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L196))
+`Cslib.LTS.Bisimilarity.follow_snd` (theorem, [line 196](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L196))
 
 > Helper for following a transition by the second state in a pair of a `Bisimilarity`.
 
@@ -224,7 +224,7 @@ theorem Bisimilarity.follow_snd (hr : s₁ ~[lts₁,lts₂] s₂) (htr : lts₂.
     ∃ s₁', lts₁.Tr s₁ μ s₁' ∧ s₁' ~[lts₁,lts₂] s₂'
 ```
 
-`Cslib.LTS.HomBisimilarity.refl` (theorem, [line 201](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L201))
+`Cslib.LTS.HomBisimilarity.refl` (theorem, [line 201](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L201))
 
 > Homogeneous bisimilarity is reflexive.
 
@@ -232,7 +232,7 @@ theorem Bisimilarity.follow_snd (hr : s₁ ~[lts₁,lts₂] s₂) (htr : lts₂.
 theorem HomBisimilarity.refl (s : State) : s ~[lts] s
 ```
 
-`Cslib.LTS.HomBisimilarity.of_image_eq` (theorem, [line 206](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L206))
+`Cslib.LTS.HomBisimilarity.of_image_eq` (theorem, [line 206](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L206))
 
 > States with the same image function are bisimilar.
 
@@ -241,7 +241,7 @@ theorem HomBisimilarity.of_image_eq {lts : LTS State Label} {s₁ s₂ : State}
     (h : lts.image s₁ = lts.image s₂) : s₁ ~[lts] s₂
 ```
 
-`Cslib.LTS.IsBisimulation.inv` (theorem, [line 217](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L217))
+`Cslib.LTS.IsBisimulation.inv` (theorem, [line 217](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L217))
 
 > The inverse of a bisimulation is a bisimulation.
 
@@ -250,7 +250,7 @@ theorem IsBisimulation.inv (h : IsBisimulation lts₁ lts₂ r) :
   IsBisimulation lts₂ lts₁ (flip r)
 ```
 
-`Cslib.LTS.Bisimilarity.symm` (theorem, [line 223](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L223))
+`Cslib.LTS.Bisimilarity.symm` (theorem, [line 223](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L223))
 
 > Bisimilarity is symmetric.
 
@@ -260,7 +260,7 @@ theorem Bisimilarity.symm {State₁ State₂ : Type*}
     (h : s₁ ~[lts₁,lts₂] s₂) : s₂ ~[lts₂,lts₁] s₁
 ```
 
-`Cslib.LTS.IsBisimulation.comp` (theorem, [line 230](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L230))
+`Cslib.LTS.IsBisimulation.comp` (theorem, [line 230](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L230))
 
 > The composition of two bisimulations is a bisimulation.
 
@@ -270,7 +270,7 @@ theorem IsBisimulation.comp
   IsBisimulation lts₁ lts₃ (Relation.Comp r1 r2)
 ```
 
-`Cslib.LTS.Bisimilarity.trans` (theorem, [line 236](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L236))
+`Cslib.LTS.Bisimilarity.trans` (theorem, [line 236](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L236))
 
 > Bisimilarity is transitive.
 
@@ -280,7 +280,7 @@ theorem Bisimilarity.trans
   s₁ ~[lts₁,lts₃] s₃
 ```
 
-`Cslib.LTS.HomBisimilarity.eqv` (theorem, [line 245](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L245))
+`Cslib.LTS.HomBisimilarity.eqv` (theorem, [line 245](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L245))
 
 > Homogeneous bisimilarity is an equivalence relation.
 
@@ -289,7 +289,7 @@ theorem HomBisimilarity.eqv :
   Equivalence (· ~[lts] ·)
 ```
 
-`Cslib.LTS.IsBisimulation.simulationEquiv` (theorem, [line 258](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L258))
+`Cslib.LTS.IsBisimulation.simulationEquiv` (theorem, [line 258](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L258))
 
 > Bisimulation implies simulation equivalence.
 
@@ -298,7 +298,7 @@ theorem IsBisimulation.simulationEquiv (h : IsBisimulation lts₁ lts₂ r) (hre
     s₁ ≤≥[lts₁,lts₂] s₂
 ```
 
-`Cslib.LTS.IsBisimulation.sup` (theorem, [line 263](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L263))
+`Cslib.LTS.IsBisimulation.sup` (theorem, [line 263](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L263))
 
 > The union of two bisimulations is a bisimulation.
 
@@ -307,7 +307,7 @@ theorem IsBisimulation.sup (hrb : IsBisimulation lts₁ lts₂ r) (hsb : IsBisim
     IsBisimulation lts₁ lts₂ (r ⊔ s)
 ```
 
-`Cslib.LTS.Bisimilarity.isBisimulation` (theorem, [line 271](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L271))
+`Cslib.LTS.Bisimilarity.isBisimulation` (theorem, [line 271](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L271))
 
 > Bisimilarity is a bisimulation.
 
@@ -316,7 +316,7 @@ theorem Bisimilarity.isBisimulation (lts₁ : LTS State₁ Label) (lts₂ : LTS 
   IsBisimulation lts₁ lts₂ (· ~[lts₁,lts₂] ·)
 ```
 
-`Cslib.LTS.IsBisimulation.le_bisimilarity` (theorem, [line 276](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L276))
+`Cslib.LTS.IsBisimulation.le_bisimilarity` (theorem, [line 276](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L276))
 
 > Bisimilarity is the largest bisimulation.
 
@@ -325,7 +325,7 @@ theorem IsBisimulation.le_bisimilarity (h : IsBisimulation lts₁ lts₂ r) :
     r ≤ (· ~[lts₁,lts₂] ·)
 ```
 
-`Cslib.LTS.Bisimilarity.gfp` (theorem, [line 283](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L283))
+`Cslib.LTS.Bisimilarity.gfp` (theorem, [line 283](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L283))
 
 > The union of bisimilarity with any bisimulation is bisimilarity.
 
@@ -340,7 +340,7 @@ theorem Bisimilarity.gfp (r : State₁ → State₂ → Prop) (h : IsBisimulatio
 > transitions into the preceding stratum at successors. Limit ordinals intersect earlier strata;
 > the added top ordinal `⊤` intersects all ordinal strata and equals bisimilarity.
 
-`Cslib.LTS.bisimulationStep` (definition, [line 298](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L298))
+`Cslib.LTS.bisimulationStep` (definition, [line 298](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L298))
 
 > The one-step bisimulation operator.
 
@@ -349,14 +349,14 @@ def bisimulationStep (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Label)
     (State₁ → State₂ → Prop) →o (State₁ → State₂ → Prop)
 ```
 
-`Cslib.LTS.isBisimulation_iff_le_bisimulationStep` (theorem, [line 307](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L307))
+`Cslib.LTS.isBisimulation_iff_le_bisimulationStep` (theorem, [line 307](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L307))
 
 ```lean
 theorem isBisimulation_iff_le_bisimulationStep :
     IsBisimulation lts₁ lts₂ r ↔ r ≤ bisimulationStep lts₁ lts₂ r
 ```
 
-`Cslib.LTS.bisimulationStep_gfp` (theorem, [line 311](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L311))
+`Cslib.LTS.bisimulationStep_gfp` (theorem, [line 311](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L311))
 
 > The greatest fixed point of the one-step operator is bisimilarity.
 
@@ -364,7 +364,7 @@ theorem isBisimulation_iff_le_bisimulationStep :
 theorem bisimulationStep_gfp : (bisimulationStep lts₁ lts₂).gfp = (· ~[lts₁,lts₂] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox` (definition, [line 321](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L321))
+`Cslib.LTS.BisimilarityApprox` (definition, [line 321](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L321))
 
 > The approximation of bisimilarity indexed by ordinals with an added top endpoint.
 > Ordinal stages use `OrdinalApprox.gfpApprox`; at `⊤` we intersect all ordinal stages,
@@ -375,7 +375,7 @@ def BisimilarityApprox (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Labe
     WithTop Ordinal → State₁ → State₂ → Prop
 ```
 
-`Cslib.LTS.HomBisimilarityApprox` (abbreviation, [line 331](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L331))
+`Cslib.LTS.HomBisimilarityApprox` (abbreviation, [line 331](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L331))
 
 > The ordinal-indexed approximation of bisimilarity within one LTS.
 
@@ -383,7 +383,7 @@ def BisimilarityApprox (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Labe
 abbrev HomBisimilarityApprox (lts : LTS State Label) (o : WithTop Ordinal)
 ```
 
-`Cslib.LTS.BisimilarityApprox.coe_eq` (theorem, [line 338](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L338))
+`Cslib.LTS.BisimilarityApprox.coe_eq` (theorem, [line 338](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L338))
 
 > At an ordinal index, the approximation is mathlib's greatest-fixed-point approximant.
 
@@ -392,7 +392,7 @@ theorem BisimilarityApprox.coe_eq (o : Ordinal) :
     (· ~[lts₁,lts₂;o] ·) = OrdinalApprox.gfpApprox (bisimulationStep lts₁ lts₂) ⊤ o
 ```
 
-`Cslib.LTS.BisimilarityApprox.top_eq_iInf` (theorem, [line 342](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L342))
+`Cslib.LTS.BisimilarityApprox.top_eq_iInf` (theorem, [line 342](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L342))
 
 > The top endpoint intersects all ordinal strata.
 
@@ -401,7 +401,7 @@ theorem BisimilarityApprox.top_eq_iInf :
     (· ~[lts₁,lts₂;⊤] ·) = ⨅ o : Ordinal, (· ~[lts₁,lts₂;o] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.top_iff` (theorem, [line 346](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L346))
+`Cslib.LTS.BisimilarityApprox.top_iff` (theorem, [line 346](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L346))
 
 > Membership at the top endpoint means membership at every ordinal stage.
 
@@ -410,7 +410,7 @@ theorem BisimilarityApprox.top_iff : s₁ ~[lts₁,lts₂;⊤] s₂ ↔
     ∀ o : Ordinal, s₁ ~[lts₁,lts₂;o] s₂
 ```
 
-`Cslib.LTS.BisimilarityApprox.top_eq_bisimilarity` (theorem, [line 351](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L351))
+`Cslib.LTS.BisimilarityApprox.top_eq_bisimilarity` (theorem, [line 351](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L351))
 
 > The intersection of all ordinal strata is bisimilarity, for arbitrary LTSs.
 
@@ -419,7 +419,7 @@ theorem BisimilarityApprox.top_eq_bisimilarity (lts₁ : LTS State₁ Label)
     (lts₂ : LTS State₂ Label) : (· ~[lts₁,lts₂;⊤] ·) = (· ~[lts₁,lts₂] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.top_iff_bisimilarity` (theorem, [line 358](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L358))
+`Cslib.LTS.BisimilarityApprox.top_iff_bisimilarity` (theorem, [line 358](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L358))
 
 > Membership at the top endpoint is bisimilarity, for arbitrary LTSs.
 
@@ -428,7 +428,7 @@ theorem BisimilarityApprox.top_iff_bisimilarity :
     s₁ ~[lts₁,lts₂;⊤] s₂ ↔ s₁ ~[lts₁,lts₂] s₂
 ```
 
-`Cslib.LTS.BisimilarityApprox.zero_eq` (theorem, [line 363](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L363))
+`Cslib.LTS.BisimilarityApprox.zero_eq` (theorem, [line 363](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L363))
 
 > The zeroth stratum is the universal relation.
 
@@ -436,7 +436,7 @@ theorem BisimilarityApprox.top_iff_bisimilarity :
 theorem BisimilarityApprox.zero_eq : (· ~[lts₁,lts₂;0] ·) = ⊤
 ```
 
-`Cslib.LTS.BisimilarityApprox.succ` (theorem, [line 367](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L367))
+`Cslib.LTS.BisimilarityApprox.succ` (theorem, [line 367](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L367))
 
 > A successor stratum applies the one-step operator to the preceding stratum.
 
@@ -446,7 +446,7 @@ theorem BisimilarityApprox.succ {o : WithTop Ordinal} :
       bisimulationStep lts₁ lts₂ (· ~[lts₁,lts₂;o] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.zero` (theorem, [line 378](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L378))
+`Cslib.LTS.BisimilarityApprox.zero` (theorem, [line 378](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L378))
 
 > Every pair of states belongs to the zeroth stratum.
 
@@ -454,7 +454,7 @@ theorem BisimilarityApprox.succ {o : WithTop Ordinal} :
 theorem BisimilarityApprox.zero : s₁ ~[lts₁,lts₂;0] s₂
 ```
 
-`Cslib.LTS.BisimilarityApprox.succ_iff` (theorem, [line 381](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L381))
+`Cslib.LTS.BisimilarityApprox.succ_iff` (theorem, [line 381](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L381))
 
 > Membership in a successor stratum is given by matching transitions into the previous one.
 
@@ -467,7 +467,7 @@ theorem BisimilarityApprox.succ_iff {o : WithTop Ordinal} : s₁ ~[lts₁,lts₂
         ∃ s₁', lts₁.Tr s₁ μ s₁' ∧ s₁' ~[lts₁,lts₂;o] s₂')
 ```
 
-`Cslib.LTS.BisimilarityApprox.follow_fst` (theorem, [line 390](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L390))
+`Cslib.LTS.BisimilarityApprox.follow_fst` (theorem, [line 390](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L390))
 
 > Follow a transition by the first state, consuming one level of approximation.
 
@@ -477,7 +477,7 @@ theorem BisimilarityApprox.follow_fst {o : WithTop Ordinal} (h : s₁ ~[lts₁,l
     ∃ s₂', lts₂.Tr s₂ μ s₂' ∧ s₁' ~[lts₁,lts₂;o] s₂'
 ```
 
-`Cslib.LTS.BisimilarityApprox.follow_snd` (theorem, [line 396](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L396))
+`Cslib.LTS.BisimilarityApprox.follow_snd` (theorem, [line 396](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L396))
 
 > Follow a transition by the second state, consuming one level of approximation.
 
@@ -487,7 +487,7 @@ theorem BisimilarityApprox.follow_snd {o : WithTop Ordinal} (h : s₁ ~[lts₁,l
     ∃ s₁', lts₁.Tr s₁ μ s₁' ∧ s₁' ~[lts₁,lts₂;o] s₂'
 ```
 
-`Cslib.LTS.BisimilarityApprox.antitone` (theorem, [line 402](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L402))
+`Cslib.LTS.BisimilarityApprox.antitone` (theorem, [line 402](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L402))
 
 > The strata decrease with the ordinal index.
 
@@ -495,7 +495,7 @@ theorem BisimilarityApprox.follow_snd {o : WithTop Ordinal} (h : s₁ ~[lts₁,l
 theorem BisimilarityApprox.antitone : Antitone (fun o => (· ~[lts₁,lts₂;o] ·))
 ```
 
-`Cslib.LTS.BisimilarityApprox.antitone_nat` (theorem, [line 412](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L412))
+`Cslib.LTS.BisimilarityApprox.antitone_nat` (theorem, [line 412](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L412))
 
 > The restriction to natural-number indices is decreasing.
 
@@ -503,7 +503,7 @@ theorem BisimilarityApprox.antitone : Antitone (fun o => (· ~[lts₁,lts₂;o] 
 theorem BisimilarityApprox.antitone_nat : Antitone (fun n : ℕ => (· ~[lts₁,lts₂;n] ·))
 ```
 
-`Cslib.LTS.BisimilarityApprox.of_ge` (theorem, [line 417](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L417))
+`Cslib.LTS.BisimilarityApprox.of_ge` (theorem, [line 417](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L417))
 
 > Membership in a stratum implies membership in every earlier stratum.
 
@@ -512,7 +512,7 @@ theorem BisimilarityApprox.of_ge {o o' : WithTop Ordinal}
     (h : s₁ ~[lts₁,lts₂;o'] s₂) (hoo' : o ≤ o') : s₁ ~[lts₁,lts₂;o] s₂
 ```
 
-`Cslib.LTS.BisimilarityApprox.of_ge_nat` (theorem, [line 422](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L422))
+`Cslib.LTS.BisimilarityApprox.of_ge_nat` (theorem, [line 422](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L422))
 
 > `BisimilarityApprox.of_ge` for natural number indices.
 
@@ -521,7 +521,7 @@ theorem BisimilarityApprox.of_ge_nat {m n : ℕ}
     (h : s₁ ~[lts₁,lts₂;n] s₂) (hmn : m ≤ n) : s₁ ~[lts₁,lts₂;m] s₂
 ```
 
-`Cslib.LTS.BisimilarityApprox.succ_le` (theorem, [line 427](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L427))
+`Cslib.LTS.BisimilarityApprox.succ_le` (theorem, [line 427](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L427))
 
 > Each successor stratum is contained in the preceding stratum.
 
@@ -530,21 +530,21 @@ theorem BisimilarityApprox.succ_le (o : Ordinal) :
     (· ~[lts₁,lts₂;o + 1] ·) ≤ (· ~[lts₁,lts₂;o] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.limit_iff` (theorem, [line 431](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L431))
+`Cslib.LTS.BisimilarityApprox.limit_iff` (theorem, [line 431](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L431))
 
 ```lean
 theorem BisimilarityApprox.limit_iff {o : Ordinal} (ho : Order.IsSuccLimit o) :
     s₁ ~[lts₁,lts₂;o] s₂ ↔ ∀ o' < o, s₁ ~[lts₁,lts₂;o'] s₂
 ```
 
-`Cslib.LTS.BisimilarityApprox.natCast_eq_iterate` (theorem, [line 435](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L435))
+`Cslib.LTS.BisimilarityApprox.natCast_eq_iterate` (theorem, [line 435](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L435))
 
 ```lean
 theorem BisimilarityApprox.natCast_eq_iterate (n : ℕ) :
     (· ~[lts₁,lts₂;n] ·) = (bisimulationStep lts₁ lts₂)^[n] ⊤
 ```
 
-`Cslib.LTS.BisimilarityApprox.omega_iff` (theorem, [line 444](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L444))
+`Cslib.LTS.BisimilarityApprox.omega_iff` (theorem, [line 444](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L444))
 
 > The omega stratum is the intersection of the finite strata.
 
@@ -553,7 +553,7 @@ theorem BisimilarityApprox.omega_iff : s₁ ~[lts₁,lts₂;ω] s₂ ↔
     ∀ n : ℕ, s₁ ~[lts₁,lts₂;n] s₂
 ```
 
-`Cslib.LTS.Bisimilarity.approx` (theorem, [line 449](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L449))
+`Cslib.LTS.Bisimilarity.approx` (theorem, [line 449](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L449))
 
 > Bisimilar states belong to every ordinal stratum.
 
@@ -562,7 +562,7 @@ theorem Bisimilarity.approx (h : s₁ ~[lts₁,lts₂] s₂) (o : WithTop Ordina
     s₁ ~[lts₁,lts₂;o] s₂
 ```
 
-`Cslib.LTS.BisimilarityApprox.exists_eq_bisimilarity` (theorem, [line 454](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L454))
+`Cslib.LTS.BisimilarityApprox.exists_eq_bisimilarity` (theorem, [line 454](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L454))
 
 > For all LTSs, some ordinal stratum coincides with bisimilarity.
 
@@ -572,7 +572,7 @@ theorem BisimilarityApprox.exists_eq_bisimilarity (lts₁ : LTS State₁ Label)
     ∃ o : Ordinal, (· ~[lts₁,lts₂;o] ·) = (· ~[lts₁,lts₂] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.eq_bisimilarity_of_le` (theorem, [line 461](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L461))
+`Cslib.LTS.BisimilarityApprox.eq_bisimilarity_of_le` (theorem, [line 461](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L461))
 
 > Once a stratum reaches bisimilarity, every later stratum equals bisimilarity.
 
@@ -582,7 +582,7 @@ theorem BisimilarityApprox.eq_bisimilarity_of_le {o o' : WithTop Ordinal} (hoo' 
     (· ~[lts₁,lts₂;o'] ·) = (· ~[lts₁,lts₂] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.stabilizes` (theorem, [line 470](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L470))
+`Cslib.LTS.BisimilarityApprox.stabilizes` (theorem, [line 470](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L470))
 
 > The ordinal stratification eventually stabilizes at bisimilarity.
 
@@ -592,7 +592,7 @@ theorem BisimilarityApprox.stabilizes (lts₁ : LTS State₁ Label) (lts₂ : LT
       (· ~[lts₁,lts₂;o'] ·) = (· ~[lts₁,lts₂] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.symm` (theorem, [line 478](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L478))
+`Cslib.LTS.BisimilarityApprox.symm` (theorem, [line 478](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L478))
 
 > Each ordinal stratum is symmetric.
 
@@ -603,7 +603,7 @@ theorem BisimilarityApprox.symm {State₁ State₂ : Type*}
     s₂ ~[lts₂,lts₁;o] s₁
 ```
 
-`Cslib.LTS.BisimilarityApprox.trans` (theorem, [line 496](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L496))
+`Cslib.LTS.BisimilarityApprox.trans` (theorem, [line 496](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L496))
 
 > Ordinal strata compose across LTSs in a common state universe at the same ordinal index.
 
@@ -616,7 +616,7 @@ theorem BisimilarityApprox.trans {State₁ State₂ State₃ : Type u}
     s₁ ~[lts₁,lts₃;o] s₃
 ```
 
-`Cslib.LTS.BisimilarityApprox.trans_nat` (theorem, [line 516](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L516))
+`Cslib.LTS.BisimilarityApprox.trans_nat` (theorem, [line 516](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L516))
 
 > Finite strata compose even when the state types inhabit different universes.
 
@@ -627,7 +627,7 @@ theorem BisimilarityApprox.trans_nat {n : ℕ}
     s₁ ~[lts₁,lts₃;n] s₃
 ```
 
-`Cslib.LTS.HomBisimilarityApprox.refl` (theorem, [line 534](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L534))
+`Cslib.LTS.HomBisimilarityApprox.refl` (theorem, [line 534](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L534))
 
 > Homogeneous ordinal strata are reflexive.
 
@@ -636,7 +636,7 @@ theorem HomBisimilarityApprox.refl (o : WithTop Ordinal) (s : State) :
     s ~[lts;o] s
 ```
 
-`Cslib.LTS.HomBisimilarityApprox.eqv` (theorem, [line 538](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L538))
+`Cslib.LTS.HomBisimilarityApprox.eqv` (theorem, [line 538](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L538))
 
 > Each homogeneous ordinal stratum is an equivalence relation.
 
@@ -644,14 +644,14 @@ theorem HomBisimilarityApprox.refl (o : WithTop Ordinal) (s : State) :
 theorem HomBisimilarityApprox.eqv (o : WithTop Ordinal) : Equivalence (· ~[lts;o] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.trans_omega` (theorem, [line 543](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L543))
+`Cslib.LTS.BisimilarityApprox.trans_omega` (theorem, [line 543](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L543))
 
 ```lean
 theorem BisimilarityApprox.trans_omega (h₁ : s₁ ~[lts₁,lts₂;ω] s₂)
     (h₂ : s₂ ~[lts₂,lts₃;ω] s₃) : s₁ ~[lts₁,lts₃;ω] s₃
 ```
 
-`Cslib.LTS.BisimilarityApprox.isSimulation_omega` (theorem, [line 549](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L549))
+`Cslib.LTS.BisimilarityApprox.isSimulation_omega` (theorem, [line 549](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L549))
 
 > If the second LTS is image-finite, the omega approximation is a simulation.
 
@@ -660,7 +660,7 @@ theorem BisimilarityApprox.isSimulation_omega [lts₂.ImageFinite] :
     IsSimulation lts₁ lts₂ (· ~[lts₁,lts₂;ω] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.flip_isSimulation_omega` (theorem, [line 566](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L566))
+`Cslib.LTS.BisimilarityApprox.flip_isSimulation_omega` (theorem, [line 566](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L566))
 
 > If the first LTS is image-finite, the inverse of the omega approximation is a simulation.
 
@@ -669,7 +669,7 @@ theorem BisimilarityApprox.flip_isSimulation_omega [lts₁.ImageFinite] :
     IsSimulation lts₂ lts₁ (flip (· ~[lts₁,lts₂;ω] ·))
 ```
 
-`Cslib.LTS.BisimilarityApprox.isBisimulation_omega` (theorem, [line 573](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L573))
+`Cslib.LTS.BisimilarityApprox.isBisimulation_omega` (theorem, [line 573](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L573))
 
 > On image-finite LTSs, the omega approximation is a bisimulation.
 > This is the image-finite stratification result in [Sangiorgi2011].
@@ -679,7 +679,7 @@ theorem BisimilarityApprox.isBisimulation_omega [lts₁.ImageFinite] [lts₂.Ima
     IsBisimulation lts₁ lts₂ (· ~[lts₁,lts₂;ω] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.follow_fst_omega` (theorem, [line 579](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L579))
+`Cslib.LTS.BisimilarityApprox.follow_fst_omega` (theorem, [line 579](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L579))
 
 > If the second LTS is image-finite, a transition by the first state has a matching
 > derivative related at every finite depth.
@@ -690,7 +690,7 @@ theorem BisimilarityApprox.follow_fst_omega [lts₂.ImageFinite]
     ∃ s₂', lts₂.Tr s₂ μ s₂' ∧ s₁' ~[lts₁,lts₂;ω] s₂'
 ```
 
-`Cslib.LTS.BisimilarityApprox.follow_snd_omega` (theorem, [line 586](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L586))
+`Cslib.LTS.BisimilarityApprox.follow_snd_omega` (theorem, [line 586](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L586))
 
 > If the first LTS is image-finite, a transition by the second state has a matching
 > derivative related at every finite depth.
@@ -701,7 +701,7 @@ theorem BisimilarityApprox.follow_snd_omega [lts₁.ImageFinite]
     ∃ s₁', lts₁.Tr s₁ μ s₁' ∧ s₁' ~[lts₁,lts₂;ω] s₂'
 ```
 
-`Cslib.LTS.BisimilarityApprox.bisimilarity_of_omega` (theorem, [line 592](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L592))
+`Cslib.LTS.BisimilarityApprox.bisimilarity_of_omega` (theorem, [line 592](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L592))
 
 > On image-finite LTSs, membership in every finite stratum implies bisimilarity.
 
@@ -710,7 +710,7 @@ theorem BisimilarityApprox.bisimilarity_of_omega [lts₁.ImageFinite] [lts₂.Im
     (h : s₁ ~[lts₁,lts₂;ω] s₂) : s₁ ~[lts₁,lts₂] s₂
 ```
 
-`Cslib.LTS.BisimilarityApprox.omega_iff_bisimilarity` (theorem, [line 598](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L598))
+`Cslib.LTS.BisimilarityApprox.omega_iff_bisimilarity` (theorem, [line 598](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L598))
 
 > On image-finite LTSs, membership in the omega approximation is bisimilarity.
 
@@ -719,7 +719,7 @@ theorem BisimilarityApprox.omega_iff_bisimilarity [lts₁.ImageFinite] [lts₂.I
     s₁ ~[lts₁,lts₂;ω] s₂ ↔ s₁ ~[lts₁,lts₂] s₂
 ```
 
-`Cslib.LTS.BisimilarityApprox.omega_eq_bisimilarity` (theorem, [line 603](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L603))
+`Cslib.LTS.BisimilarityApprox.omega_eq_bisimilarity` (theorem, [line 603](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L603))
 
 > On image-finite LTSs, the omega approximation coincides with bisimilarity.
 
@@ -729,7 +729,7 @@ theorem BisimilarityApprox.omega_eq_bisimilarity (lts₁ : LTS State₁ Label)
     (· ~[lts₁,lts₂;ω] ·) = (· ~[lts₁,lts₂] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.eq_bisimilarity` (theorem, [line 610](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L610))
+`Cslib.LTS.BisimilarityApprox.eq_bisimilarity` (theorem, [line 610](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L610))
 
 > On image-finite LTSs, every stratum at or beyond omega is bisimilarity.
 
@@ -739,7 +739,7 @@ theorem BisimilarityApprox.eq_bisimilarity [lts₁.ImageFinite] [lts₂.ImageFin
     (· ~[lts₁,lts₂;o] ·) = (· ~[lts₁,lts₂] ·)
 ```
 
-`Cslib.LTS.BisimilarityApprox.iff_bisimilarity` (theorem, [line 616](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L616))
+`Cslib.LTS.BisimilarityApprox.iff_bisimilarity` (theorem, [line 616](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L616))
 
 > On image-finite LTSs, membership in any stratum at or beyond omega is bisimilarity.
 
@@ -751,14 +751,14 @@ theorem BisimilarityApprox.iff_bisimilarity [lts₁.ImageFinite] [lts₂.ImageFi
 
 > ## Order properties
 
-`Cslib.LTS.coe_sup` (lemma, [line 628](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L628))
+`Cslib.LTS.coe_sup` (lemma, [line 628](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L628))
 
 ```lean
 lemma coe_sup (r s : {r // IsBisimulation lts₁ lts₂ r}) :
     (↑(r ⊔ s) : State₁ → State₂ → Prop) = (r : State₁ → State₂ → Prop) ⊔ s
 ```
 
-`Cslib.LTS.IsBisimulation.bot` (theorem, [line 640](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L640))
+`Cslib.LTS.IsBisimulation.bot` (theorem, [line 640](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L640))
 
 > The empty (heterogeneous) relation is a bisimulation.
 
@@ -768,7 +768,7 @@ theorem IsBisimulation.bot : IsBisimulation lts₁ lts₂ Relation.emptyHRelatio
 
 > ## Bisimulation up-to
 
-`Cslib.LTS.UpToHomBisimilarity` (definition, [line 667](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L667))
+`Cslib.LTS.UpToHomBisimilarity` (definition, [line 667](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L667))
 
 > The closure of `r` under bisimilarity in each LTS: `s₁` and `s₂` are related if there are
 > `t₁` and `t₂` with `s₁ ~[lts₁] t₁`, `r t₁ t₂`, and `t₂ ~[lts₂] s₂`.
@@ -778,7 +778,7 @@ def UpToHomBisimilarity (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Lab
     (r : State₁ → State₂ → Prop) : State₁ → State₂ → Prop
 ```
 
-`Cslib.LTS.IsBisimulationUpTo` (definition, [line 674](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L674))
+`Cslib.LTS.IsBisimulationUpTo` (definition, [line 674](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L674))
 
 > A relation `r` is a bisimulation up to homogeneous bisimilarity if, whenever it relates two
 > states, their transitions can be matched with derivatives related by
@@ -789,7 +789,7 @@ def IsBisimulationUpTo (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Labe
     (r : State₁ → State₂ → Prop) : Prop
 ```
 
-`Cslib.LTS.IsBisimulationUpTo.isBisimulation` (theorem, [line 687](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L687))
+`Cslib.LTS.IsBisimulationUpTo.isBisimulation` (theorem, [line 687](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L687))
 
 > If `r` is a bisimulation up to bisimilarity, its closure
 > `UpToHomBisimilarity lts₁ lts₂ r` is a bisimulation.
@@ -799,7 +799,7 @@ theorem IsBisimulationUpTo.isBisimulation (h : IsBisimulationUpTo lts₁ lts₂ 
     IsBisimulation lts₁ lts₂ (UpToHomBisimilarity lts₁ lts₂ r)
 ```
 
-`Cslib.LTS.IsBisimulationUpTo.le_bisimilarity` (theorem, [line 712](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L712))
+`Cslib.LTS.IsBisimulationUpTo.le_bisimilarity` (theorem, [line 712](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L712))
 
 > A bisimulation up to bisimilarity relates only bisimilar states.
 
@@ -808,7 +808,7 @@ theorem IsBisimulationUpTo.le_bisimilarity (h : IsBisimulationUpTo lts₁ lts₂
     r ≤ (· ~[lts₁,lts₂] ·)
 ```
 
-`Cslib.LTS.IsBisimulation.bisim_trace` (theorem, [line 720](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L720))
+`Cslib.LTS.IsBisimulation.bisim_trace` (theorem, [line 720](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L720))
 
 > If two states are related by a bisimulation, they can mimic each other's multi-step
 > transitions.
@@ -820,7 +820,7 @@ theorem IsBisimulation.bisim_trace (hb : IsBisimulation lts₁ lts₂ r) (hr : r
 
 > ## Relation to trace equivalence
 
-`Cslib.LTS.IsBisimulation.traceEq` (theorem, [line 728](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L728))
+`Cslib.LTS.IsBisimulation.traceEq` (theorem, [line 728](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L728))
 
 > Any bisimulation implies trace equivalence.
 
@@ -829,7 +829,7 @@ theorem IsBisimulation.traceEq (hb : IsBisimulation lts₁ lts₂ r) (hr : r s�
     s₁ ~tr[lts₁,lts₂] s₂
 ```
 
-`Cslib.LTS.Bisimilarity.le_traceEq` (theorem, [line 733](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L733))
+`Cslib.LTS.Bisimilarity.le_traceEq` (theorem, [line 733](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L733))
 
 > Bisimilarity is included in trace equivalence.
 
@@ -837,7 +837,7 @@ theorem IsBisimulation.traceEq (hb : IsBisimulation lts₁ lts₂ r) (hr : r s�
 theorem Bisimilarity.le_traceEq : (· ~[lts₁,lts₂] ·) ≤ TraceEq lts₁ lts₂
 ```
 
-`Cslib.LTS.IsBisimulation.traceEq_not_bisim` (theorem, [line 753](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L753))
+`Cslib.LTS.IsBisimulation.traceEq_not_bisim` (theorem, [line 753](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L753))
 
 > In general, trace equivalence is not a bisimulation (extra conditions are needed, see for
 > example `Bisimulation.deterministic_trace_eq_is_bisim`).
@@ -848,7 +848,7 @@ theorem IsBisimulation.traceEq_not_bisim :
       ¬(IsHomBisimulation lts (HomTraceEq lts))
 ```
 
-`Cslib.LTS.Bisimilarity.bisimilarity_neq_traceEq` (theorem, [line 803](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L803))
+`Cslib.LTS.Bisimilarity.bisimilarity_neq_traceEq` (theorem, [line 803](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L803))
 
 > In general, bisimilarity and trace equivalence are distinct.
 
@@ -858,7 +858,7 @@ theorem Bisimilarity.bisimilarity_neq_traceEq :
       (· ~[lts] ·) ≠ HomTraceEq lts
 ```
 
-`Cslib.LTS.IsBisimulation.deterministic_traceEq_isBisimulation` (theorem, [line 810](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L810))
+`Cslib.LTS.IsBisimulation.deterministic_traceEq_isBisimulation` (theorem, [line 810](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L810))
 
 > In any deterministic LTS, trace equivalence is a bisimulation.
 
@@ -869,7 +869,7 @@ theorem IsBisimulation.deterministic_traceEq_isBisimulation
     (IsBisimulation lts₁ lts₂ (TraceEq lts₁ lts₂))
 ```
 
-`Cslib.LTS.Bisimilarity.deterministic_traceEq_bisim` (theorem, [line 818](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L818))
+`Cslib.LTS.Bisimilarity.deterministic_traceEq_bisim` (theorem, [line 818](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L818))
 
 > In deterministic LTSs, trace equivalence implies bisimilarity.
 
@@ -879,7 +879,7 @@ theorem Bisimilarity.deterministic_traceEq_bisim {lts₁ : LTS State₁ Label} {
     (s₁ ~[lts₁,lts₂] s₂)
 ```
 
-`Cslib.LTS.Deterministic.bisim_tfae` (theorem, [line 825](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L825))
+`Cslib.LTS.Deterministic.bisim_tfae` (theorem, [line 825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L825))
 
 > In a deterministic lts, bisimilarity, trace equivalence, and simulation equivalence are
 > equivalent to one-another.
@@ -890,7 +890,7 @@ theorem Deterministic.bisim_tfae {lts₁ : LTS State₁ Label} {lts₂ : LTS Sta
     [s₁ ~[lts₁,lts₂] s₂, s₁ ~tr[lts₁,lts₂] s₂, s₁ ≤≥[lts₁,lts₂] s₂].TFAE
 ```
 
-`Cslib.LTS.Bisimilarity.deterministic_bisim_eq_traceEq` (theorem, [line 834](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L834))
+`Cslib.LTS.Bisimilarity.deterministic_bisim_eq_traceEq` (theorem, [line 834](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L834))
 
 > In deterministic LTSs, bisimilarity and trace equivalence coincide.
 
@@ -900,7 +900,7 @@ theorem Bisimilarity.deterministic_bisim_eq_traceEq
     [lts₁.Deterministic] [lts₂.Deterministic] : (· ~[lts₁,lts₂] ·) = TraceEq lts₁ lts₂
 ```
 
-`Cslib.LTS.HomBisimilarity.symm_simulation` (theorem, [line 841](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L841))
+`Cslib.LTS.HomBisimilarity.symm_simulation` (theorem, [line 841](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L841))
 
 > Homogeneous bisimilarity can also be characterized through symmetric simulations.
 
@@ -912,7 +912,7 @@ theorem HomBisimilarity.symm_simulation :
 
 > ## Weak bisimulation and weak bisimilarity
 
-`Cslib.LTS.IsWeakBisimulation` (definition, [line 862](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L862))
+`Cslib.LTS.IsWeakBisimulation` (definition, [line 862](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L862))
 
 > A weak bisimulation is similar to a `Bisimulation`, but allows for the related processes to do
 > internal work. Technically, this is defined as a `Bisimulation` on the saturation of the LTSs.
@@ -922,7 +922,7 @@ def IsWeakBisimulation [HasTau Label] (lts₁ : LTS State₁ Label) (lts₂ : LT
     (r : State₁ → State₂ → Prop)
 ```
 
-`Cslib.LTS.IsHomWeakBisimulation` (abbreviation, [line 868](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L868))
+`Cslib.LTS.IsHomWeakBisimulation` (abbreviation, [line 868](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L868))
 
 > A homogeneous weak bisimulation is a weak bisimulation where the underlying LTSs are the same.
 
@@ -930,7 +930,7 @@ def IsWeakBisimulation [HasTau Label] (lts₁ : LTS State₁ Label) (lts₂ : LT
 abbrev IsHomWeakBisimulation [HasTau Label] (lts : LTS State Label)
 ```
 
-`Cslib.LTS.WeakBisimilarity` (definition, [line 871](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L871))
+`Cslib.LTS.WeakBisimilarity` (definition, [line 871](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L871))
 
 > Two states are weakly bisimilar if they are related by some weak bisimulation.
 
@@ -939,7 +939,7 @@ def WeakBisimilarity [HasTau Label] (lts₁ : LTS State₁ Label) (lts₂ : LTS 
     State₁ → State₂ → Prop
 ```
 
-`Cslib.LTS.HomWeakBisimilarity` (abbreviation, [line 880](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L880))
+`Cslib.LTS.HomWeakBisimilarity` (abbreviation, [line 880](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L880))
 
 > Homogeneous weak bisimilarity is weak bisimilarity where the underlying LTSs are the same.
 
@@ -947,7 +947,7 @@ def WeakBisimilarity [HasTau Label] (lts₁ : LTS State₁ Label) (lts₂ : LTS 
 abbrev HomWeakBisimilarity [HasTau Label] (lts : LTS State Label)
 ```
 
-`Cslib.LTS.IsSWBisimulation` (definition, [line 888](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L888))
+`Cslib.LTS.IsSWBisimulation` (definition, [line 888](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L888))
 
 > An `SWBisimulation` is a more convenient definition of weak bisimulation, because the challenge
 > is a single transition. We prove later that this technique is sound, following a strategy inspired
@@ -958,21 +958,21 @@ def IsSWBisimulation [HasTau Label] (lts₁ : LTS State₁ Label) (lts₂ : LTS 
     (r : State₁ → State₂ → Prop) : Prop
 ```
 
-`Cslib.LTS.IsSWBisimulation.isSimulation` (lemma, [line 896](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L896))
+`Cslib.LTS.IsSWBisimulation.isSimulation` (lemma, [line 896](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L896))
 
 ```lean
 lemma IsSWBisimulation.isSimulation [HasTau Label] (h : IsSWBisimulation lts₁ lts₂ r) :
     IsSimulation lts₁ lts₂.saturate r
 ```
 
-`Cslib.LTS.IsSWBisimulation.isSimulation_flip` (lemma, [line 901](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L901))
+`Cslib.LTS.IsSWBisimulation.isSimulation_flip` (lemma, [line 901](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L901))
 
 ```lean
 lemma IsSWBisimulation.isSimulation_flip [HasTau Label] (h : IsSWBisimulation lts₁ lts₂ r) :
     IsSimulation lts₂ lts₁.saturate (flip r)
 ```
 
-`Cslib.LTS.IsSWBisimulation.iff_isSimulation` (theorem, [line 906](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L906))
+`Cslib.LTS.IsSWBisimulation.iff_isSimulation` (theorem, [line 906](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L906))
 
 ```lean
 theorem IsSWBisimulation.iff_isSimulation [HasTau Label] :
@@ -980,7 +980,7 @@ theorem IsSWBisimulation.iff_isSimulation [HasTau Label] :
       IsSimulation lts₁ lts₂.saturate r ∧ IsSimulation lts₂ lts₁.saturate (flip r)
 ```
 
-`Cslib.LTS.isWeakBisimulation_iff_isSWBisimulation` (theorem, [line 915](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L915))
+`Cslib.LTS.isWeakBisimulation_iff_isSWBisimulation` (theorem, [line 915](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L915))
 
 > We can now prove that any relation is a `WeakBisimulation` iff it is an `SWBisimulation`.
 > This formalises lemma 4.2.10 in [Sangiorgi2011].
@@ -991,7 +991,7 @@ theorem isWeakBisimulation_iff_isSWBisimulation
     IsWeakBisimulation lts₁ lts₂ r ↔ IsSWBisimulation lts₁ lts₂ r
 ```
 
-`Cslib.LTS.IsWeakBisimulation.isSwBisimulation` (theorem, [line 930](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L930))
+`Cslib.LTS.IsWeakBisimulation.isSwBisimulation` (theorem, [line 930](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L930))
 
 ```lean
 theorem IsWeakBisimulation.isSwBisimulation
@@ -1000,7 +1000,7 @@ theorem IsWeakBisimulation.isSwBisimulation
   IsSWBisimulation lts₁ lts₂ r
 ```
 
-`Cslib.LTS.IsSWBisimulation.isWeakBisimulation` (theorem, [line 935](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L935))
+`Cslib.LTS.IsSWBisimulation.isWeakBisimulation` (theorem, [line 935](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L935))
 
 ```lean
 theorem IsSWBisimulation.isWeakBisimulation
@@ -1009,7 +1009,7 @@ theorem IsSWBisimulation.isWeakBisimulation
   IsWeakBisimulation lts₁ lts₂ r
 ```
 
-`Cslib.LTS.WeakBisimilarity.weakBisim_eq_swBisim` (theorem, [line 942](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L942))
+`Cslib.LTS.WeakBisimilarity.weakBisim_eq_swBisim` (theorem, [line 942](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L942))
 
 > Weak bisimilarity can also be characterized through sw-bisimulations.
 
@@ -1020,7 +1020,7 @@ theorem WeakBisimilarity.weakBisim_eq_swBisim [HasTau Label]
       fun s₁ s₂ => ∃ r : State₁ → State₂ → Prop, r s₁ s₂ ∧ IsSWBisimulation lts₁ lts₂ r
 ```
 
-`Cslib.LTS.HomWeakBisimilarity.refl` (theorem, [line 952](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L952))
+`Cslib.LTS.HomWeakBisimilarity.refl` (theorem, [line 952](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L952))
 
 > Homogeneous weak bisimilarity is reflexive.
 
@@ -1029,7 +1029,7 @@ theorem HomWeakBisimilarity.refl [HasTau Label] {lts : LTS State Label} (s : Sta
     s ≈[lts] s
 ```
 
-`Cslib.LTS.IsWeakBisimulation.inv` (theorem, [line 956](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L956))
+`Cslib.LTS.IsWeakBisimulation.inv` (theorem, [line 956](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L956))
 
 > The inverse of a weak bisimulation is a weak bisimulation.
 
@@ -1040,7 +1040,7 @@ theorem IsWeakBisimulation.inv [HasTau Label]
     IsWeakBisimulation lts₂ lts₁ (flip r)
 ```
 
-`Cslib.LTS.WeakBisimilarity.symm` (theorem, [line 962](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L962))
+`Cslib.LTS.WeakBisimilarity.symm` (theorem, [line 962](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L962))
 
 > Weak bisimilarity is symmetric.
 
@@ -1049,7 +1049,7 @@ theorem WeakBisimilarity.symm [HasTau Label] {lts₁ : LTS State₁ Label} {lts�
     (h : s₁ ≈[lts₁,lts₂] s₂) : s₂ ≈[lts₂,lts₁] s₁
 ```
 
-`Cslib.LTS.IsWeakBisimulation.comp` (theorem, [line 966](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L966))
+`Cslib.LTS.IsWeakBisimulation.comp` (theorem, [line 966](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L966))
 
 > The composition of two weak bisimulations is a weak bisimulation.
 
@@ -1060,7 +1060,7 @@ theorem IsWeakBisimulation.comp
     IsWeakBisimulation lts₁ lts₃ (Relation.Comp r1 r2)
 ```
 
-`Cslib.LTS.IsSWBisimulation.comp` (theorem, [line 972](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L972))
+`Cslib.LTS.IsSWBisimulation.comp` (theorem, [line 972](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L972))
 
 > The composition of two sw-bisimulations is an sw-bisimulation.
 
@@ -1071,7 +1071,7 @@ theorem IsSWBisimulation.comp
     IsSWBisimulation lts₁ lts₃ (Relation.Comp r1 r2)
 ```
 
-`Cslib.LTS.WeakBisimilarity.trans` (theorem, [line 980](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L980))
+`Cslib.LTS.WeakBisimilarity.trans` (theorem, [line 980](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L980))
 
 > Weak bisimilarity is transitive.
 
@@ -1081,7 +1081,7 @@ theorem WeakBisimilarity.trans [HasTau Label]
     (h1 : s₁ ≈[lts₁,lts₂] s₂) (h2 : s₂ ≈[lts₂,lts₃] s₃) : s₁ ≈[lts₁,lts₃] s₃
 ```
 
-`Cslib.LTS.HomWeakBisimilarity.eqv` (theorem, [line 986](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L986))
+`Cslib.LTS.HomWeakBisimilarity.eqv` (theorem, [line 986](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean#L986))
 
 > Homogeneous weak bisimilarity is an equivalence relation.
 
@@ -1101,5 +1101,5 @@ theorem HomWeakBisimilarity.eqv [HasTau Label] {lts : LTS State Label} :
 
 ## Sources
 
-- [Cslib/Foundations/Semantics/LTS/Bisimulation.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/Bisimulation.lean)
+- [Cslib/Foundations/Semantics/LTS/Bisimulation.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/Bisimulation.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Semantics.LTS.Bisimulation.json)

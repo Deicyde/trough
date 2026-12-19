@@ -1,13 +1,13 @@
 ---
 catalog: module
-lean: Cslib.Crypto.Protocols.SecretSharing.Shamir.Params, Cslib.Crypto.Protocols.SecretSharing.Shamir.Randomness, Cslib.Crypto.Protocols.SecretSharing.Shamir.authorized, Cslib.Crypto.Protocols.SecretSharing.Shamir.authorized_univ, Cslib.Crypto.Protocols.SecretSharing.Shamir.share, Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct, Cslib.Crypto.Protocols.SecretSharing.Shamir.TailSampler, Cslib.Crypto.Protocols.SecretSharing.Shamir.uniformTailSampler, Cslib.Crypto.Protocols.SecretSharing.Shamir.view_indist_of_tailSampler, Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith, Cslib.Crypto.Protocols.SecretSharing.Shamir.scheme, Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith_authorized_iff, Cslib.Crypto.Protocols.SecretSharing.Shamir.scheme_authorized_iff, Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith_share_eq, Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct_view_eq_secret
+lean: Cslib.Crypto.Protocols.SecretSharing.Shamir.Params, Cslib.Crypto.Protocols.SecretSharing.Shamir.Randomness, Cslib.Crypto.Protocols.SecretSharing.Shamir.authorized, Cslib.Crypto.Protocols.SecretSharing.Shamir.authorized_univ, Cslib.Crypto.Protocols.SecretSharing.Shamir.share, Cslib.Crypto.Protocols.SecretSharing.Shamir.share_add, Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct, Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct_share_eq_secret, Cslib.Crypto.Protocols.SecretSharing.Shamir.TailSampler, Cslib.Crypto.Protocols.SecretSharing.Shamir.uniformTailSampler, Cslib.Crypto.Protocols.SecretSharing.Shamir.view_indist_of_tailSampler, Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith, Cslib.Crypto.Protocols.SecretSharing.Shamir.scheme, Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith_authorized_iff, Cslib.Crypto.Protocols.SecretSharing.Shamir.scheme_authorized_iff, Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith_share_eq, Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct_view_eq_secret
 statement: formalized
 proof: formalized
 ---
 
 # Shamir Secret Sharing
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir`, in [Cslib/Crypto/Protocols/SecretSharing/Shamir.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean), by Samuel Schlesinger.
+`Cslib.Crypto.Protocols.SecretSharing.Shamir`, in [Cslib/Crypto/Protocols/SecretSharing/Shamir.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean), by Samuel Schlesinger.
 
 > This module presents a secure-by-construction API for finite-party Shamir secret
 > sharing through the abstract `SecretSharing.Scheme` interface.
@@ -36,10 +36,14 @@ proof: formalized
 >
 > ## Main results
 >
+> - `Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct_share_eq_secret`:
+>   any authorized coalition reconstructs the secret, for any tail coefficients
 > - `Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct_view_eq_secret`:
 >   any authorized coalition reconstructs the secret
 > - `Cslib.Crypto.Protocols.SecretSharing.Shamir.authorized_univ`:
 >   the full party set is always authorized
+> - `Cslib.Crypto.Protocols.SecretSharing.Shamir.share_add`:
+>   sharing is linear: the sum of two sharings is a sharing of the sum
 >
 > ## Notes
 >
@@ -51,7 +55,7 @@ proof: formalized
 > * [Adi Shamir, *How to Share a Secret*][Shamir1979]
 > * [J. Katz, Y. Lindell, *Introduction to Modern Cryptography*][KatzLindell2020]
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.Params` (structure, [line 72](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L72))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.Params` (structure, [line 76](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L76))
 
 > Public parameters for a finite Shamir secret-sharing instance. The threshold
 > is bundled with the evaluation points so the API can enforce the standard
@@ -72,7 +76,7 @@ structure Params (F : Type*) [Zero F] (Party : Type*) [Fintype Party] where
   point_nonzero : ∀ i : Party, point i ≠ 0
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.Randomness` (abbreviation, [line 86](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L86))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.Randomness` (abbreviation, [line 90](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L90))
 
 > The random coefficients of the degree-`threshold - 1` tail polynomial.
 
@@ -80,7 +84,7 @@ structure Params (F : Type*) [Zero F] (Party : Type*) [Fintype Party] where
 abbrev Randomness (params : Params F Party)
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.authorized` (definition, [line 90](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L90))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.authorized` (definition, [line 94](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L94))
 
 > A coalition is authorized exactly when it contains at least
 > `params.threshold + 1` parties.
@@ -89,7 +93,7 @@ abbrev Randomness (params : Params F Party)
 def authorized (params : Params F Party) (s : Finset Party) : Prop
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.authorized_univ` (theorem, [line 95](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L95))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.authorized_univ` (theorem, [line 99](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L99))
 
 > Because `params.threshold < |Party|`, the full party set can always
 > reconstruct the secret.
@@ -100,7 +104,7 @@ theorem authorized_univ {F Party : Type*} [Field F] [Fintype Party]
     authorized params (Finset.univ : Finset Party)
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.share` (definition, [line 101](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L101))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.share` (definition, [line 105](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L105))
 
 > The Shamir share value sent to one party.
 
@@ -109,7 +113,19 @@ noncomputable def share (params : Params F Party)
     (coeffs : Randomness params) (secretValue : F) (i : Party) : F
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct` (definition, [line 107](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L107))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.share_add` (theorem, [line 112](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L112))
+
+> Shamir sharing is linear: adding two sharings, secrets and tail coefficients
+> alike, gives a sharing of the sum of the secrets.
+
+```lean
+theorem share_add (params : Params F Party) (coeffs₁ coeffs₂ : Randomness params)
+    (secret₁ secret₂ : F) (i : Party) :
+    share params (coeffs₁ + coeffs₂) (secret₁ + secret₂) i =
+      share params coeffs₁ secret₁ i + share params coeffs₂ secret₂ i
+```
+
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct` (definition, [line 121](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L121))
 
 > Reconstruct the secret from one coalition's Shamir shares.
 
@@ -118,7 +134,19 @@ noncomputable def reconstruct (params : Params F Party)
     (s : Finset Party) (σ : s → F) : F
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.TailSampler` (structure, [line 114](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L114))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct_share_eq_secret` (theorem, [line 127](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L127))
+
+> Any authorized coalition reconstructs the secret from its Shamir shares, whatever the
+> tail coefficients are.
+
+```lean
+theorem reconstruct_share_eq_secret (params : Params F Party)
+    (coeffs : Randomness params) (secretValue : F) {s : Finset Party}
+    (hs : authorized params s) :
+    reconstruct params s (fun i => share params coeffs secretValue i) = secretValue
+```
+
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.TailSampler` (structure, [line 139](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L139))
 
 > A sampler on Shamir tail coefficients is privacy-compatible when its
 > distribution is invariant under translation by any coefficient vector. This is
@@ -132,7 +160,7 @@ structure TailSampler (params : Params F Party) where
   map_add_eq_self : ∀ δ : Randomness params, gen.map (fun coeffs => coeffs + δ) = gen
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.uniformTailSampler` (definition, [line 121](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L121))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.uniformTailSampler` (definition, [line 146](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L146))
 
 > Uniform tail coefficients form the canonical privacy-compatible sampler.
 
@@ -141,7 +169,7 @@ noncomputable def uniformTailSampler (params : Params F Party)
     [Fintype F] [Nonempty F] : TailSampler params
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.view_indist_of_tailSampler` (theorem, [line 207](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L207))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.view_indist_of_tailSampler` (theorem, [line 232](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L232))
 
 > Translation-invariant Shamir tail samplers induce secret-independent views
 > for unauthorized coalitions.
@@ -154,7 +182,7 @@ theorem view_indist_of_tailSampler (params : Params F Party)
         viewDistOf sampler.gen (share params) s secret₁
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith` (definition, [line 242](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L242))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith` (definition, [line 267](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L267))
 
 > Shamir's scheme built from a privacy-compatible tail sampler.
 
@@ -164,7 +192,7 @@ noncomputable def schemeWith (params : Params F Party) (sampler : TailSampler pa
     SecretSharing.Scheme F (Randomness params) Party F
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.scheme` (definition, [line 280](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L280))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.scheme` (definition, [line 281](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L281))
 
 > The canonical finite-field Shamir scheme with uniformly sampled tail
 > coefficients.
@@ -175,7 +203,7 @@ noncomputable def scheme (params : Params F Party)
     SecretSharing.Scheme F (Randomness params) Party F
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith_authorized_iff` (theorem, [line 286](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L286))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith_authorized_iff` (theorem, [line 287](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L287))
 
 ```lean
 theorem schemeWith_authorized_iff (params : Params F Party)
@@ -183,7 +211,7 @@ theorem schemeWith_authorized_iff (params : Params F Party)
     (schemeWith params sampler).authorized s ↔ params.threshold + 1 ≤ s.card
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.scheme_authorized_iff` (theorem, [line 292](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L292))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.scheme_authorized_iff` (theorem, [line 293](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L293))
 
 ```lean
 theorem scheme_authorized_iff (params : Params F Party)
@@ -191,7 +219,7 @@ theorem scheme_authorized_iff (params : Params F Party)
     (scheme params).authorized s ↔ params.threshold + 1 ≤ s.card
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith_share_eq` (theorem, [line 298](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L298))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.schemeWith_share_eq` (theorem, [line 299](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L299))
 
 ```lean
 theorem schemeWith_share_eq (params : Params F Party)
@@ -201,7 +229,7 @@ theorem schemeWith_share_eq (params : Params F Party)
       share params coeffs secretValue i
 ```
 
-`Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct_view_eq_secret` (theorem, [line 306](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L306))
+`Cslib.Crypto.Protocols.SecretSharing.Shamir.reconstruct_view_eq_secret` (theorem, [line 307](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean#L307))
 
 > Any authorized coalition reconstructs the secret from the shares it sees.
 
@@ -222,5 +250,5 @@ theorem reconstruct_view_eq_secret
 
 ## Sources
 
-- [Cslib/Crypto/Protocols/SecretSharing/Shamir.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean)
+- [Cslib/Crypto/Protocols/SecretSharing/Shamir.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Crypto/Protocols/SecretSharing/Shamir.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Crypto.Protocols.SecretSharing.Shamir.json)

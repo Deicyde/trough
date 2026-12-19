@@ -7,7 +7,7 @@ proof: formalized
 
 # Relations: Domain and Codomain
 
-`Cslib.Foundations.Relation.Domain`, in [Cslib/Foundations/Relation/Domain.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean), by Fabrizio Montesi, Thomas Waring, Chris Henson.
+`Cslib.Foundations.Relation.Domain`, in [Cslib/Foundations/Relation/Domain.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean), by Fabrizio Montesi, Thomas Waring, Chris Henson.
 
 > This module proves basic properties of the domain and codomain of relations.
 >
@@ -15,98 +15,98 @@ proof: formalized
 >
 > * [*Simple Laws about Nonprominent Properties of Binary Relations*][Burghardt2018]
 
-`Relation.emptyHRelation_emptyRelation` (theorem, [line 26](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L26))
+`Relation.emptyHRelation_emptyRelation` (theorem, [line 26](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L26))
 
 ```lean
 theorem emptyHRelation_emptyRelation : (emptyHRelation : α → α → Prop) = emptyRelation
 ```
 
-`Relation.emptyHrelation_apply` (theorem, [line 29](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L29))
+`Relation.emptyHrelation_apply` (theorem, [line 29](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L29))
 
 ```lean
 theorem emptyHrelation_apply (a : α) (b : β) : emptyHRelation a b ↔ False
 ```
 
-`Relation.mem_dom` (lemma, [line 33](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L33))
+`Relation.mem_dom` (lemma, [line 33](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L33))
 
 ```lean
 lemma mem_dom : a ∈ dom r ↔ ∃ b, r a b
 ```
 
-`Relation.mem_cod` (lemma, [line 34](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L34))
+`Relation.mem_cod` (lemma, [line 34](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L34))
 
 ```lean
 lemma mem_cod : b ∈ cod r ↔ ∃ a, r a b
 ```
 
-`Relation.of_dom` (theorem, [line 36](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L36))
+`Relation.of_dom` (theorem, [line 36](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L36))
 
 ```lean
 theorem of_dom (hab : r a b) : a ∈ dom r
 ```
 
-`Relation.of_cod` (theorem, [line 37](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L37))
+`Relation.of_cod` (theorem, [line 37](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L37))
 
 ```lean
 theorem of_cod (hab : r a b) : b ∈ cod r
 ```
 
-`Relation.dom_mono` (lemma, [line 39](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L39))
+`Relation.dom_mono` (lemma, [line 39](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L39))
 
 ```lean
 lemma dom_mono (h : r₁ ≤ r₂) : dom r₁ ⊆ dom r₂
 ```
 
-`Relation.cod_mono` (lemma, [line 40](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L40))
+`Relation.cod_mono` (lemma, [line 40](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L40))
 
 ```lean
 lemma cod_mono (h : r₁ ≤ r₂) : cod r₁ ⊆ cod r₂
 ```
 
-`Relation.dom_empty` (lemma, [line 43](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L43))
+`Relation.dom_empty` (lemma, [line 43](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L43))
 
 ```lean
 lemma dom_empty : dom (emptyHRelation : α → β → Prop) = ∅
 ```
 
-`Relation.cod_empty` (lemma, [line 46](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L46))
+`Relation.cod_empty` (lemma, [line 46](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L46))
 
 ```lean
 lemma cod_empty : cod (emptyHRelation : α → β → Prop) = ∅
 ```
 
-`Relation.dom_eq_empty_iff` (lemma, [line 49](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L49))
+`Relation.dom_eq_empty_iff` (lemma, [line 49](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L49))
 
 ```lean
 lemma dom_eq_empty_iff : dom r = ∅ ↔ r = emptyHRelation
 ```
 
-`Relation.cod_eq_empty_iff` (lemma, [line 56](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L56))
+`Relation.cod_eq_empty_iff` (lemma, [line 56](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L56))
 
 ```lean
 lemma cod_eq_empty_iff : cod r = ∅ ↔ r = emptyHRelation
 ```
 
-`Relation.cod_inv` (lemma, [line 63](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L63))
+`Relation.cod_inv` (lemma, [line 63](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L63))
 
 ```lean
 lemma cod_inv : cod (fun a b => r b a) = dom r
 ```
 
-`Relation.dom_inv` (lemma, [line 66](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L66))
+`Relation.dom_inv` (lemma, [line 66](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L66))
 
 ```lean
 lemma dom_inv : dom (fun a b => r b a) = cod r
 ```
 
-`Std.Trichotomous.subsingleton_cod` (theorem, [line 68](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L68))
+`Std.Trichotomous.subsingleton_cod` (theorem, [line 68](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L68))
 
 ```lean
 theorem _root_.Std.Trichotomous.subsingleton_cod (r : α → α → Prop) [Std.Trichotomous r] :
     Subsingleton ((cod r)ᶜ : Set α)
 ```
 
-`Std.Trichotomous.subsingleton_dom` (theorem, [line 75](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean#L75))
+`Std.Trichotomous.subsingleton_dom` (theorem, [line 75](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean#L75))
 
 ```lean
 theorem _root_.Std.Trichotomous.subsingleton_dom (r : α → α → Prop) [Std.Trichotomous r] :
@@ -119,5 +119,5 @@ theorem _root_.Std.Trichotomous.subsingleton_dom (r : α → α → Prop) [Std.T
 
 ## Sources
 
-- [Cslib/Foundations/Relation/Domain.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Domain.lean)
+- [Cslib/Foundations/Relation/Domain.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Domain.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Relation.Domain.json)

@@ -7,7 +7,7 @@ proof: formalized
 
 # Trace Equivalence
 
-`Cslib.Foundations.Semantics.LTS.TraceEq`, in [Cslib/Foundations/Semantics/LTS/TraceEq.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean), by Fabrizio Montesi.
+`Cslib.Foundations.Semantics.LTS.TraceEq`, in [Cslib/Foundations/Semantics/LTS/TraceEq.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean), by Fabrizio Montesi.
 
 > Definitions and results on trace equivalence for `LTS`s.
 >
@@ -26,7 +26,7 @@ proof: formalized
 > - `Deterministic.isSimulation_traceEq`: in any deterministic `LTS`, trace equivalence is a
 >   simulation.
 
-`Cslib.LTS.IsSimulation.traces_subset` (theorem, [line 40](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L40))
+`Cslib.LTS.IsSimulation.traces_subset` (theorem, [line 40](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L40))
 
 > If `s₁` is simulated by `s₂` all of `s₁`'s traces are also traces of `s₂`.
 
@@ -35,7 +35,7 @@ theorem IsSimulation.traces_subset (hr : IsSimulation lts₁ lts₂ r) (hrel : r
     lts₁.traces s₁ ⊆ lts₂.traces s₂
 ```
 
-`Cslib.LTS.TraceEq` (definition, [line 47](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L47))
+`Cslib.LTS.TraceEq` (definition, [line 47](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L47))
 
 > Two states are trace equivalent if they have the same set of traces.
 
@@ -44,7 +44,7 @@ def TraceEq (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Label)
     (s₁ : State₁) (s₂ : State₂)
 ```
 
-`Cslib.LTS.HomTraceEq` (abbreviation, [line 60](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L60))
+`Cslib.LTS.HomTraceEq` (abbreviation, [line 60](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L60))
 
 > Homogeneous trace equivalence compares states on the same LTS.
 
@@ -52,7 +52,7 @@ def TraceEq (lts₁ : LTS State₁ Label) (lts₂ : LTS State₂ Label)
 abbrev HomTraceEq (lts : LTS State Label)
 ```
 
-`Cslib.LTS.HomTraceEq.refl` (theorem, [line 66](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L66))
+`Cslib.LTS.HomTraceEq.refl` (theorem, [line 66](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L66))
 
 > Homogeneous trace equivalence is reflexive.
 
@@ -60,13 +60,13 @@ abbrev HomTraceEq (lts : LTS State Label)
 theorem HomTraceEq.refl (s : State) : s ~tr[lts] s
 ```
 
-`Cslib.LTS.TraceEq.flip_eq` (theorem, [line 68](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L68))
+`Cslib.LTS.TraceEq.flip_eq` (theorem, [line 68](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L68))
 
 ```lean
 theorem TraceEq.flip_eq : flip (TraceEq lts₁ lts₂) = TraceEq lts₂ lts₁
 ```
 
-`Cslib.LTS.TraceEq.symm` (theorem, [line 72](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L72))
+`Cslib.LTS.TraceEq.symm` (theorem, [line 72](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L72))
 
 > Trace equivalence is symmetric.
 
@@ -74,7 +74,7 @@ theorem TraceEq.flip_eq : flip (TraceEq lts₁ lts₂) = TraceEq lts₂ lts₁
 theorem TraceEq.symm (h : s₁ ~tr[lts₁,lts₂] s₂) : s₂ ~tr[lts₂,lts₁] s₁
 ```
 
-`Cslib.LTS.TraceEq.trans` (theorem, [line 76](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L76))
+`Cslib.LTS.TraceEq.trans` (theorem, [line 76](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L76))
 
 > Trace equivalence is transitive.
 
@@ -83,7 +83,7 @@ theorem TraceEq.trans (h1 : s₁ ~tr[lts₁,lts₂] s₂) (h2 : s₂ ~tr[lts₂,
     s₁ ~tr[lts₁,lts₃] s₃
 ```
 
-`Cslib.LTS.HomTraceEq.eqv` (theorem, [line 80](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L80))
+`Cslib.LTS.HomTraceEq.eqv` (theorem, [line 80](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L80))
 
 > Homogeneous trace equivalence is an equivalence relation.
 
@@ -91,7 +91,7 @@ theorem TraceEq.trans (h1 : s₁ ~tr[lts₁,lts₂] s₂) (h2 : s₂ ~tr[lts₂,
 theorem HomTraceEq.eqv : Equivalence (· ~tr[lts] ·)
 ```
 
-`Cslib.LTS.TraceEq.exists_mTr_of_mTr` (theorem, [line 90](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L90))
+`Cslib.LTS.TraceEq.exists_mTr_of_mTr` (theorem, [line 90](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L90))
 
 > For trace-equivalent states, any multistep transition of one can be mimicked by the other.
 
@@ -100,7 +100,7 @@ theorem TraceEq.exists_mTr_of_mTr {lts₁ : LTS State₁ Label} {lts₂ : LTS St
     (h : s₁ ~tr[lts₁,lts₂] s₂) (htr : lts₁.MTr s₁ μs s₁') : ∃ s₂', lts₂.MTr s₂ μs s₂'
 ```
 
-`Cslib.LTS.TraceEq.exists_tr_of_tr` (theorem, [line 96](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L96))
+`Cslib.LTS.TraceEq.exists_tr_of_tr` (theorem, [line 96](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L96))
 
 > For trace-equivalent states, any single-step transition of one can be mimicked by the other.
 
@@ -109,7 +109,7 @@ theorem TraceEq.exists_tr_of_tr {lts₁ : LTS State₁ Label} {lts₂ : LTS Stat
     (h : s₁ ~tr[lts₁,lts₂] s₂) (htr : lts₁.Tr s₁ μ s₁') : ∃ s₂', lts₂.Tr s₂ μ s₂'
 ```
 
-`Cslib.LTS.TraceEq.traceEq_of_tr_of_tr` (theorem, [line 103](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L103))
+`Cslib.LTS.TraceEq.traceEq_of_tr_of_tr` (theorem, [line 103](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L103))
 
 > For deterministic lts's, trace equivalence is preserved by respective transitions with the same
 > label.
@@ -120,7 +120,7 @@ theorem TraceEq.traceEq_of_tr_of_tr {lts₁ : LTS State₁ Label} {lts₂ : LTS 
     (htr₁ : lts₁.Tr s₁ μ s₁') (htr₂ : lts₂.Tr s₂ μ s₂') : s₁' ~tr[lts₁,lts₂] s₂'
 ```
 
-`Cslib.LTS.Deterministic.isSimulation_traceEq` (theorem, [line 110](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L110))
+`Cslib.LTS.Deterministic.isSimulation_traceEq` (theorem, [line 110](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L110))
 
 > In deterministic LTSs, trace equivalence is a simulation.
 
@@ -130,7 +130,7 @@ theorem Deterministic.isSimulation_traceEq {lts₁ : LTS State₁ Label} {lts₂
     IsSimulation lts₁ lts₂ (TraceEq lts₁ lts₂)
 ```
 
-`Cslib.LTS.SimulationEquiv.traceEq` (theorem, [line 118](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L118))
+`Cslib.LTS.SimulationEquiv.traceEq` (theorem, [line 118](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L118))
 
 > Simulation equivalence implies trace equivalence.
 
@@ -138,7 +138,7 @@ theorem Deterministic.isSimulation_traceEq {lts₁ : LTS State₁ Label} {lts₂
 theorem SimulationEquiv.traceEq (h : s₁ ≤≥[lts₁,lts₂] s₂) : s₁ ~tr[lts₁,lts₂] s₂
 ```
 
-`Cslib.LTS.Deterministic.traceEq_iff_simulationEquiv` (theorem, [line 123](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L123))
+`Cslib.LTS.Deterministic.traceEq_iff_simulationEquiv` (theorem, [line 123](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean#L123))
 
 > Simulation equivalence and trace equivalence are equivalence for detemrinistic lts's.
 
@@ -154,5 +154,5 @@ theorem Deterministic.traceEq_iff_simulationEquiv {lts₁ : LTS State₁ Label}
 
 ## Sources
 
-- [Cslib/Foundations/Semantics/LTS/TraceEq.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/LTS/TraceEq.lean)
+- [Cslib/Foundations/Semantics/LTS/TraceEq.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/LTS/TraceEq.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Semantics.LTS.TraceEq.json)

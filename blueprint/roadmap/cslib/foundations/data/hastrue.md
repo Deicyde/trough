@@ -7,11 +7,11 @@ proof: formalized
 
 # Types with a designated true value
 
-`Cslib.Foundations.Data.HasTrue`, in [Cslib/Foundations/Data/HasTrue.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/HasTrue.lean), by Fabrizio Montesi.
+`Cslib.Foundations.Data.HasTrue`, in [Cslib/Foundations/Data/HasTrue.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/HasTrue.lean), by Fabrizio Montesi.
 
 > `HasTrue α` designates a value of `α` as true.
 
-`Cslib.HasTrue` (class, [line 23](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/HasTrue.lean#L23))
+`Cslib.HasTrue` (class, [line 23](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/HasTrue.lean#L23))
 
 > A type with a designated true value.
 
@@ -21,19 +21,19 @@ class HasTrue (α : Type u) where
   true : α
 ```
 
-`Cslib.HasTrue.true_bool` (theorem, [line 36](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/HasTrue.lean#L36))
+`Cslib.HasTrue.true_bool` (theorem, [line 36](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/HasTrue.lean#L36))
 
 ```lean
 theorem true_bool : (HasTrue.true : Bool) = Bool.true
 ```
 
-`Cslib.HasTrue.true_prop` (theorem, [line 39](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/HasTrue.lean#L39))
+`Cslib.HasTrue.true_prop` (theorem, [line 39](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/HasTrue.lean#L39))
 
 ```lean
 theorem true_prop : (HasTrue.true : Prop) = True
 ```
 
-`Cslib.HasTrue.true_ulift` (theorem, [line 42](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/HasTrue.lean#L42))
+`Cslib.HasTrue.true_ulift` (theorem, [line 42](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/HasTrue.lean#L42))
 
 ```lean
 theorem true_ulift {α : Type u} [HasTrue α] :
@@ -46,5 +46,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Data/HasTrue.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/HasTrue.lean)
+- [Cslib/Foundations/Data/HasTrue.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/HasTrue.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Data.HasTrue.json)

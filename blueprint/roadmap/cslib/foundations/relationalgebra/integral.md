@@ -7,15 +7,15 @@ proof: formalized
 
 # Integral relation algebras
 
-`Cslib.Foundations.RelationAlgebra.Integral`, in [Cslib/Foundations/RelationAlgebra/Integral.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Integral.lean), by Thomas Waring.
+`Cslib.Foundations.RelationAlgebra.Integral`, in [Cslib/Foundations/RelationAlgebra/Integral.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/RelationAlgebra/Integral.lean), by Thomas Waring.
 
-`Cslib.RelationAlgebra.IsIntegral.relDom_eq_one` (lemma, [line 21](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Integral.lean#L21))
+`Cslib.RelationAlgebra.IsIntegral.relDom_eq_one` (lemma, [line 21](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/RelationAlgebra/Integral.lean#L21))
 
 ```lean
 lemma IsIntegral.relDom_eq_one (h : IsIntegral α) (ha : a ≠ ⊥) : relDom a = 1
 ```
 
-`Cslib.RelationAlgebra.isIntegral_iff_forall_relDom` (theorem, [line 27](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Integral.lean#L27))
+`Cslib.RelationAlgebra.isIntegral_iff_forall_relDom` (theorem, [line 27](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/RelationAlgebra/Integral.lean#L27))
 
 > A relation algebra is integral iff it is nontrivial, and every non-bot element has full
 > domain.
@@ -25,13 +25,13 @@ theorem isIntegral_iff_forall_relDom :
     IsIntegral α ↔ Nontrivial α ∧ ∀ a : α, a ≠ ⊥ → relDom a = 1
 ```
 
-`Cslib.RelationAlgebra.IsIntegral.relCod_eq_one` (lemma, [line 37](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Integral.lean#L37))
+`Cslib.RelationAlgebra.IsIntegral.relCod_eq_one` (lemma, [line 37](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/RelationAlgebra/Integral.lean#L37))
 
 ```lean
 lemma IsIntegral.relCod_eq_one (h : IsIntegral α) (ha : a ≠ ⊥) : relCod a = 1
 ```
 
-`Cslib.RelationAlgebra.isIntegral_iff_forall_relCod` (theorem, [line 43](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Integral.lean#L43))
+`Cslib.RelationAlgebra.isIntegral_iff_forall_relCod` (theorem, [line 43](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/RelationAlgebra/Integral.lean#L43))
 
 > A relation algebra is integral iff it is nontrivial, and every non-bot element has full
 > codomain.
@@ -41,13 +41,13 @@ theorem isIntegral_iff_forall_relCod :
     IsIntegral α ↔ Nontrivial α ∧ ∀ a : α, a ≠ ⊥ → relCod a = 1
 ```
 
-`Cslib.RelationAlgebra.IsIntegral.mul_eq_bot_iff` (lemma, [line 49](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Integral.lean#L49))
+`Cslib.RelationAlgebra.IsIntegral.mul_eq_bot_iff` (lemma, [line 49](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/RelationAlgebra/Integral.lean#L49))
 
 ```lean
 lemma IsIntegral.mul_eq_bot_iff (h : IsIntegral α) : a * b = ⊥ ↔ a = ⊥ ∨ b = ⊥
 ```
 
-`Cslib.RelationAlgebra.isIntegral_tfae` (theorem, [line 59](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Integral.lean#L59))
+`Cslib.RelationAlgebra.isIntegral_tfae` (theorem, [line 59](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/RelationAlgebra/Integral.lean#L59))
 
 ```lean
 theorem isIntegral_tfae (α : Type*) [RelationAlgebra α] [Nontrivial α] :
@@ -62,5 +62,5 @@ theorem isIntegral_tfae (α : Type*) [RelationAlgebra α] [Nontrivial α] :
 
 ## Sources
 
-- [Cslib/Foundations/RelationAlgebra/Integral.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/RelationAlgebra/Integral.lean)
+- [Cslib/Foundations/RelationAlgebra/Integral.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/RelationAlgebra/Integral.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.RelationAlgebra.Integral.json)

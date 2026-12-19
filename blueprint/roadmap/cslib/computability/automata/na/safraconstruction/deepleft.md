@@ -7,7 +7,7 @@ proof: formalized
 
 # The deep-left order
 
-`Cslib.Computability.Automata.NA.SafraConstruction.DeepLeft`, in [Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean), by Ching-Tsun Chou.
+`Cslib.Computability.Automata.NA.SafraConstruction.DeepLeft`, in [Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean), by Ching-Tsun Chou.
 
 > The main goal of this file is to define the `DeepLeft` order on `List α` (where `α` is
 > linearly ordered) and prove some results about it.  Think of the lists in `List α` as
@@ -17,7 +17,7 @@ proof: formalized
 > a key role in the Safra construction, though that fact is not immediately obvious from
 > [Safra1988] and [Schewe2009].
 
-`List.take_le_take_of_le` (lemma, [line 35](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L35))
+`List.take_le_take_of_le` (lemma, [line 35](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L35))
 
 > If `x ≤ y` lexicographically, then any same-length prefixes of `x` and `y`
 > are lexicographically ordered by `≤`.
@@ -26,7 +26,7 @@ proof: formalized
 lemma take_le_take_of_le (h : x ≤ y) (n : ℕ) : x.take n ≤ y.take n
 ```
 
-`List.LeftOf` (structure, [line 46](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L46))
+`List.LeftOf` (structure, [line 46](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L46))
 
 > `LeftOf x y` means that `x` is to the left of `y` in the tree of lists, namely,
 > `x < y` lexicographically and `x` is not a prefix of `y`.
@@ -37,7 +37,7 @@ structure LeftOf (x y : List α) : Prop where
   left_not_prefix : ¬ x <+: y
 ```
 
-`List.LeftOf.of_append_cons` (theorem, [line 52](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L52))
+`List.LeftOf.of_append_cons` (theorem, [line 52](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L52))
 
 > Two lists that agree up to a position where the first has a smaller element are in the
 > `LeftOf` relation.
@@ -47,7 +47,7 @@ theorem LeftOf.of_append_cons {a b : α} (x y z : List α) (hab : a < b) :
     LeftOf (x ++ a :: y) (x ++ b :: z)
 ```
 
-`List.LeftOf.right_not_prefix` (theorem, [line 57](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L57))
+`List.LeftOf.right_not_prefix` (theorem, [line 57](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L57))
 
 > If `x` is to the left of `y`, then `y` is not a prefix of `x`.
 
@@ -55,7 +55,7 @@ theorem LeftOf.of_append_cons {a b : α} (x y z : List α) (hab : a < b) :
 theorem LeftOf.right_not_prefix (hlo : LeftOf x y) : ¬ y <+: x
 ```
 
-`List.LeftOf.proper_prefix` (theorem, [line 63](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L63))
+`List.LeftOf.proper_prefix` (theorem, [line 63](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L63))
 
 > When `x` is to the left of `y`, the two lists share a common prefix `z` and then their
 > respective next elements `a` and `b` satisfy `a < b`.
@@ -65,7 +65,7 @@ theorem LeftOf.proper_prefix (hlo : LeftOf x y) :
     ∃ z a b x' y', a < b ∧ x = z ++ a :: x' ∧ y = z ++ b :: y'
 ```
 
-`List.LeftOf.left_is_prefix_lt` (theorem, [line 76](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L76))
+`List.LeftOf.left_is_prefix_lt` (theorem, [line 76](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L76))
 
 > When `x` is to the left of `y`, the two lists differ at a position inside `x`, which is
 > therefore also a position at which any extension `z` of `x` is less than `y`.
@@ -74,7 +74,7 @@ theorem LeftOf.proper_prefix (hlo : LeftOf x y) :
 theorem LeftOf.left_is_prefix_lt (hlo : LeftOf x y) (hp : x <+: z) : z < y
 ```
 
-`List.LeftOf.right_has_prefix` (theorem, [line 84](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L84))
+`List.LeftOf.right_has_prefix` (theorem, [line 84](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L84))
 
 > When `x` is to the left of `y`, any prefix `z` of `y` is either a prefix of `x` (if it ends
 > before the position where `x` and `y` differ) or else `x` is to the left of `z`.
@@ -84,7 +84,7 @@ theorem LeftOf.right_has_prefix (hlo : LeftOf x y) (hp : z <+: y) :
     z <+: x ∨ LeftOf x z
 ```
 
-`List.LeftOf.right_is_prefix_leftOf` (theorem, [line 95](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L95))
+`List.LeftOf.right_is_prefix_leftOf` (theorem, [line 95](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L95))
 
 > When `x` is to the left of `y`, `x` is also to the left of any extension `z` of `y`.
 
@@ -92,7 +92,7 @@ theorem LeftOf.right_has_prefix (hlo : LeftOf x y) (hp : z <+: y) :
 theorem LeftOf.right_is_prefix_leftOf (hlo : LeftOf x y) (hp : y <+: z) : LeftOf x z
 ```
 
-`List.LeftOf.right_leftOf_not_prefix` (theorem, [line 103](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L103))
+`List.LeftOf.right_leftOf_not_prefix` (theorem, [line 103](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L103))
 
 > `LeftOf` is transitive: the prefix part. (The `<` part is just `lt_trans`.)
 
@@ -101,7 +101,7 @@ theorem LeftOf.right_leftOf_not_prefix (hloxy : LeftOf x y) (hloyz : LeftOf y z)
     ¬ x <+: z
 ```
 
-`List.LeftOf.prefix_right_leftOf` (theorem, [line 119](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L119))
+`List.LeftOf.prefix_right_leftOf` (theorem, [line 119](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L119))
 
 > When `y` is to the left of `z`, any prefix `x` of `y` is either a prefix of `z` or else
 > `x` is to the left of `z`.
@@ -111,7 +111,7 @@ theorem LeftOf.prefix_right_leftOf (hp : x <+: y) (hlo : LeftOf y z) :
     x <+: z ∨ LeftOf x z
 ```
 
-`List.DeepLeft` (definition, [line 132](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L132))
+`List.DeepLeft` (definition, [line 132](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L132))
 
 > `DeepLeft x y` iff either `x` is an extension of `y` (corresponding to `Deep`),
 > or `x` is to the left of `y` (corresponding to `Left`).
@@ -120,7 +120,7 @@ theorem LeftOf.prefix_right_leftOf (hp : x <+: y) (hlo : LeftOf y z) :
 def DeepLeft (x y : List α) : Prop
 ```
 
-`List.deepLeft_total` (theorem, [line 136](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L136))
+`List.deepLeft_total` (theorem, [line 136](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L136))
 
 > `DeepLeft` is a total order.
 
@@ -129,7 +129,7 @@ theorem deepLeft_total (x y : List α) :
     DeepLeft x y ∨ DeepLeft y x
 ```
 
-`List.deepLeft_refl` (theorem, [line 141](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L141))
+`List.deepLeft_refl` (theorem, [line 141](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L141))
 
 > `DeepLeft` is reflexive.
 
@@ -137,7 +137,7 @@ theorem deepLeft_total (x y : List α) :
 theorem deepLeft_refl (p : List α) : DeepLeft p p
 ```
 
-`List.deepLeft_antisymm` (theorem, [line 145](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L145))
+`List.deepLeft_antisymm` (theorem, [line 145](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L145))
 
 > `DeepLeft` is antisymmetric.
 
@@ -145,7 +145,7 @@ theorem deepLeft_refl (p : List α) : DeepLeft p p
 theorem deepLeft_antisymm (hxy : DeepLeft x y) (hyx : DeepLeft y x) : x = y
 ```
 
-`List.deepLeft_trans` (theorem, [line 149](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L149))
+`List.deepLeft_trans` (theorem, [line 149](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L149))
 
 > `DeepLeft` is transitive.
 
@@ -153,7 +153,7 @@ theorem deepLeft_antisymm (hxy : DeepLeft x y) (hyx : DeepLeft y x) : x = y
 theorem deepLeft_trans (hxy : DeepLeft x y) (hyz : DeepLeft y z) : DeepLeft x z
 ```
 
-`List.deepLeft_min_exists` (theorem, [line 164](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L164))
+`List.deepLeft_min_exists` (theorem, [line 164](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L164))
 
 > Every finite nonempty set of lists has a least element with respect to `DeepLeft`.
 
@@ -162,7 +162,7 @@ theorem deepLeft_min_exists (s : Set (List α)) (hf : s.Finite) (hne : s.Nonempt
     ∃ m ∈ s, ∀ y ∈ s, DeepLeft m y
 ```
 
-`List.deepLeftMin` (definition, [line 183](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L183))
+`List.deepLeftMin` (definition, [line 183](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L183))
 
 > The `DeepLeft` minimum of a finite nonempty set of lists.
 > NOTE: What we really would like to have is a version of `Finset.min'` for unbundled linear orders.
@@ -171,21 +171,21 @@ theorem deepLeft_min_exists (s : Set (List α)) (hf : s.Finite) (hne : s.Nonempt
 noncomputable def deepLeftMin (s : Set (List α)) (hf : s.Finite) (hne : s.Nonempty) : List α
 ```
 
-`List.deepLeftMin_mem` (theorem, [line 186](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L186))
+`List.deepLeftMin_mem` (theorem, [line 186](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L186))
 
 ```lean
 theorem deepLeftMin_mem (s : Set (List α)) (hf : s.Finite) (hne : s.Nonempty) :
     deepLeftMin s hf hne ∈ s
 ```
 
-`List.le_deepLeftMin` (theorem, [line 190](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L190))
+`List.le_deepLeftMin` (theorem, [line 190](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L190))
 
 ```lean
 theorem le_deepLeftMin (s : Set (List α)) (hf : s.Finite) {y : List α}
     (hy : y ∈ s) : DeepLeft (deepLeftMin s hf ⟨y, hy⟩) y
 ```
 
-`List.take_le_take_of_deepLeft` (theorem, [line 196](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L196))
+`List.take_le_take_of_deepLeft` (theorem, [line 196](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L196))
 
 > If `DeepLeft x y`, then any same-length prefixes of `x` and `y` up to `y.length`
 > are lexicographically ordered by `≤`.
@@ -195,7 +195,7 @@ theorem take_le_take_of_deepLeft {n : ℕ} (hl : n ≤ y.length)
     (h : DeepLeft x y) : x.take n ≤ y.take n
 ```
 
-`List.prefix_deepLeft` (theorem, [line 203](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L203))
+`List.prefix_deepLeft` (theorem, [line 203](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L203))
 
 > A prefix of a list that is `DeepLeft` of `z` is either a prefix of `z` or `DeepLeft` of `z`.
 
@@ -204,7 +204,7 @@ theorem prefix_deepLeft (ht : x <+: y) (h : DeepLeft y z) :
     x <+: z ∨ DeepLeft x z
 ```
 
-`List.prefix_deepLeft_has_prefix` (theorem, [line 215](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L215))
+`List.prefix_deepLeft_has_prefix` (theorem, [line 215](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean#L215))
 
 > If `y` is `DeepLeft` of `z`, then any prefix of `y` is `DeepLeft` of the prefix of `z` of the
 > same length.
@@ -224,5 +224,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean)
+- [Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/NA/SafraConstruction/DeepLeft.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Computability.Automata.NA.SafraConstruction.DeepLeft.json)

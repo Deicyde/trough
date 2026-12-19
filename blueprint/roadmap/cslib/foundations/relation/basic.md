@@ -7,233 +7,233 @@ proof: formalized
 
 # Basic properties of relations
 
-`Cslib.Foundations.Relation.Basic`, in [Cslib/Foundations/Relation/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean), by Fabrizio Montesi, Thomas Waring, Chris Henson.
+`Cslib.Foundations.Relation.Basic`, in [Cslib/Foundations/Relation/Basic.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean), by Fabrizio Montesi, Thomas Waring, Chris Henson.
 
 > …
 
-`WellFounded.ofTransGen` (theorem, [line 25](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L25))
+`WellFounded.ofTransGen` (theorem, [line 25](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L25))
 
 ```lean
 theorem WellFounded.ofTransGen (trans_wf : WellFounded (Relation.TransGen r)) : WellFounded r
 ```
 
-`WellFounded.iff_transGen` (theorem, [line 29](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L29))
+`WellFounded.iff_transGen` (theorem, [line 29](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L29))
 
 ```lean
 theorem WellFounded.iff_transGen : WellFounded (Relation.TransGen r) ↔ WellFounded r
 ```
 
-`Relation.transLeftRight` (definition, [line 38](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L38))
+`Relation.transLeftRight` (theorem, [line 37](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L37))
 
 > A pair of subrelations lifts to transitivity on the relation.
 
 ```lean
-def transLeftRight (s s' r : α → α → Prop) [IsTrans α r] (h : s ≤ r) (h' : s' ≤ r) :
+theorem transLeftRight (s s' r : α → α → Prop) [IsTrans α r] (h : s ≤ r) (h' : s' ≤ r) :
     Trans s s' r
 ```
 
-`Relation.transLeft` (definition, [line 44](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L44))
+`Relation.transLeft` (theorem, [line 42](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L42))
 
 > A subrelation lifts to transitivity on the left of the relation.
 
 ```lean
-def transLeft (s r : α → α → Prop) [IsTrans α r] (h : s ≤ r) : Trans s r r
+theorem transLeft (s r : α → α → Prop) [IsTrans α r] (h : s ≤ r) : Trans s r r
 ```
 
-`Relation.transRight` (definition, [line 49](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L49))
+`Relation.transRight` (theorem, [line 46](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L46))
 
 > A subrelation lifts to transitivity on the right of the relation.
 
 ```lean
-def transRight (s r : α → α → Prop) [IsTrans α r] (h : s ≤ r) : Trans r s r
+theorem transRight (s r : α → α → Prop) [IsTrans α r] (h : s ≤ r) : Trans r s r
 ```
 
-`Relation.comp_le_comp` (theorem, [line 53](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L53))
+`Relation.comp_le_comp` (theorem, [line 50](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L50))
 
 ```lean
 theorem comp_le_comp {s s' r r' : α → α → Prop} (hs : s ≤ s') (hr : r ≤ r') :
     Comp s r ≤ Comp s' r'
 ```
 
-`Relation.comp_self_le` (theorem, [line 56](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L56))
+`Relation.comp_self_le` (theorem, [line 53](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L53))
 
 ```lean
 theorem comp_self_le (r : α → α → Prop) [IsTrans α r] : Comp r r ≤ r
 ```
 
-`Relation.swap_le_iff_le_swap` (theorem, [line 59](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L59))
+`Relation.swap_le_iff_le_swap` (theorem, [line 56](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L56))
 
 ```lean
 theorem swap_le_iff_le_swap {r₁ r₂ : α → α → Prop} : swap r₁ ≤ r₂ ↔ r₁ ≤ swap r₂
 ```
 
-`Relation.ReflGen.le_reflGen` (theorem, [line 65](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L65))
+`Relation.ReflGen.le_reflGen` (theorem, [line 62](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L62))
 
 ```lean
 theorem ReflGen.le_reflGen : r ≤ ReflGen r
 ```
 
-`Relation.ReflGen.to_eqvGen` (theorem, [line 67](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L67))
+`Relation.ReflGen.to_eqvGen` (theorem, [line 64](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L64))
 
 ```lean
 theorem ReflGen.to_eqvGen (h : ReflGen r a b) : EqvGen r a b
 ```
 
-`Relation.TransGen.le_transGen` (theorem, [line 71](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L71))
+`Relation.TransGen.le_transGen` (theorem, [line 68](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L68))
 
 ```lean
 theorem TransGen.le_transGen : r ≤ TransGen r
 ```
 
-`Relation.TransGen.to_eqvGen` (theorem, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L73))
+`Relation.TransGen.to_eqvGen` (theorem, [line 70](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L70))
 
 ```lean
 theorem TransGen.to_eqvGen (h : TransGen r a b) : EqvGen r a b
 ```
 
-`Relation.ReflTransGen.to_eqvGen` (theorem, [line 76](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L76))
+`Relation.ReflTransGen.to_eqvGen` (theorem, [line 73](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L73))
 
 ```lean
 theorem ReflTransGen.to_eqvGen (h : ReflTransGen r a b) : EqvGen r a b
 ```
 
-`Relation.SymmGen.le_symmGen` (theorem, [line 80](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L80))
+`Relation.SymmGen.le_symmGen` (theorem, [line 77](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L77))
 
 ```lean
 theorem SymmGen.le_symmGen : r ≤ SymmGen r
 ```
 
-`Relation.SymmGen.to_eqvGen` (theorem, [line 82](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L82))
+`Relation.SymmGen.to_eqvGen` (theorem, [line 79](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L79))
 
 ```lean
 theorem SymmGen.to_eqvGen (h : SymmGen r a b) : EqvGen r a b
 ```
 
-`Relation.sup_swap_eq_symmGen` (theorem, [line 85](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L85))
+`Relation.sup_swap_eq_symmGen` (theorem, [line 82](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L82))
 
 ```lean
 theorem sup_swap_eq_symmGen : r ⊔ Function.swap r = SymmGen r
 ```
 
-`Relation.EqvGen.le_eqvGen` (theorem, [line 88](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L88))
+`Relation.EqvGen.le_eqvGen` (theorem, [line 85](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L85))
 
 ```lean
 theorem EqvGen.le_eqvGen : r ≤ EqvGen r
 ```
 
-`Equivalence.eqvGen_le` (theorem, [line 90](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L90))
+`Equivalence.eqvGen_le` (theorem, [line 87](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L87))
 
 ```lean
 theorem _root_.Equivalence.eqvGen_le (h : Equivalence r₂) (hle : r₁ ≤ r₂) : EqvGen r₁ ≤ r₂
 ```
 
-`Relation.Join.single` (theorem, [line 97](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L97))
+`Relation.Join.single` (theorem, [line 94](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L94))
 
 ```lean
 theorem Join.single [Std.Refl r] (h : r a b) : Join r a b
 ```
 
-`Relation.join₂_eq_join` (theorem, [line 99](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L99))
+`Relation.join₂_eq_join` (theorem, [line 96](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L96))
 
 ```lean
 theorem join₂_eq_join : Join₂ r r = Join r
 ```
 
-`Relation.join₂_eq_comp_swap` (theorem, [line 101](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L101))
+`Relation.join₂_eq_comp_swap` (theorem, [line 98](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L98))
 
 ```lean
 theorem join₂_eq_comp_swap : Join₂ r₁ r₂ = Comp r₁ (swap r₂)
 ```
 
-`Relation.Join₂.single_left` (theorem, [line 106](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L106))
+`Relation.Join₂.single_left` (theorem, [line 103](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L103))
 
 ```lean
 theorem Join₂.single_left [Std.Refl r₂] (h : r₁ a b) : Join₂ r₁ r₂ a b
 ```
 
-`Relation.Join₂.single_right` (theorem, [line 108](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L108))
+`Relation.Join₂.single_right` (theorem, [line 105](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L105))
 
 ```lean
 theorem Join₂.single_right [Std.Refl r₁] (h : r₂ a b) : Join₂ r₁ r₂ b a
 ```
 
-`Relation.Join₂.join₂_le` (theorem, [line 110](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L110))
+`Relation.Join₂.join₂_le` (theorem, [line 107](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L107))
 
 ```lean
 theorem Join₂.join₂_le [IsTrans α r] (h₁ : r₁ ≤ r) (h₂ : swap r₂ ≤ r) : Join₂ r₁ r₂ ≤ r
 ```
 
-`Relation.Join₂.swap_iff` (theorem, [line 113](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L113))
+`Relation.Join₂.swap_iff` (theorem, [line 110](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L110))
 
 ```lean
 theorem Join₂.swap_iff {a b : α} : Join₂ r₁ r₂ b a ↔ Join₂ r₂ r₁ a b
 ```
 
-`Relation.Join₂.mono` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L115))
+`Relation.Join₂.mono` (theorem, [line 112](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L112))
 
 ```lean
 protected theorem Join₂.mono (h₁ : r₁ ≤ r₁') (h₂ : r₂ ≤ r₂') : Join₂ r₁ r₂ ≤ Join₂ r₁' r₂'
 ```
 
-`Relation.MJoin.refl` (theorem, [line 119](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L119))
+`Relation.MJoin.refl` (theorem, [line 116](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L116))
 
 ```lean
 theorem MJoin.refl (a : α) : MJoin r a a
 ```
 
-`Relation.MJoin.single` (theorem, [line 122](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L122))
+`Relation.MJoin.single` (theorem, [line 119](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L119))
 
 ```lean
 theorem MJoin.single (h : ReflTransGen r a b) : MJoin r a b
 ```
 
-`Equivalence.join_reflTransGen_le` (theorem, [line 124](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L124))
+`Equivalence.join_reflTransGen_le` (theorem, [line 121](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L121))
 
 ```lean
 theorem _root_.Equivalence.join_reflTransGen_le (h : Equivalence r₂) (hle : r₁ ≤ r₂) :
     Join (ReflTransGen r₁) ≤ r₂
 ```
 
-`Relation.join_reflTransGen_le_eqvGen` (theorem, [line 129](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L129))
+`Relation.join_reflTransGen_le_eqvGen` (theorem, [line 126](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L126))
 
 ```lean
 theorem join_reflTransGen_le_eqvGen : Join (ReflTransGen r) ≤ EqvGen r
 ```
 
-`Relation.join₂_reflTransGen_le` (theorem, [line 132](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L132))
+`Relation.join₂_reflTransGen_le` (theorem, [line 129](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L129))
 
 ```lean
 theorem join₂_reflTransGen_le [Std.Refl r] [IsTrans α r] (h₁ : r₁ ≤ r) (h₂ : swap r₂ ≤ r) :
     Join₂ (ReflTransGen r₁) (ReflTransGen r₂) ≤ r
 ```
 
-`Relation.join₂_reflTransGen_le_of_isEquiv` (theorem, [line 137](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L137))
+`Relation.join₂_reflTransGen_le_of_isEquiv` (theorem, [line 134](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L134))
 
 ```lean
 theorem join₂_reflTransGen_le_of_isEquiv [IsEquiv α r] (h₁ : r₁ ≤ r) (h₂ : r₂ ≤ r) :
     Join₂ (ReflTransGen r₁) (ReflTransGen r₂) ≤ r
 ```
 
-`Equivalence.join₂_reflTransGen_le` (theorem, [line 141](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L141))
+`Equivalence.join₂_reflTransGen_le` (theorem, [line 138](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L138))
 
 ```lean
 theorem _root_.Equivalence.join₂_reflTransGen_le (h : Equivalence r) (h₁ : r₁ ≤ r) (h₂ : r₂ ≤ r) :
     Join₂ (ReflTransGen r₁) (ReflTransGen r₂) ≤ r
 ```
 
-`Relation.left_le_join₂_reflTransGen` (theorem, [line 146](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L146))
+`Relation.left_le_join₂_reflTransGen` (theorem, [line 143](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L143))
 
 ```lean
 theorem left_le_join₂_reflTransGen : r₁ ≤ Join₂ (ReflTransGen r₁) (ReflTransGen r₂)
 ```
 
-`Relation.swap_right_le_join₂_reflTransGen` (theorem, [line 149](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L149))
+`Relation.swap_right_le_join₂_reflTransGen` (theorem, [line 146](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L146))
 
 ```lean
 theorem swap_right_le_join₂_reflTransGen : swap r₂ ≤ Join₂ (ReflTransGen r₁) (ReflTransGen r₂)
 ```
 
-`Relation.reflTransGen_mono_closed` (theorem, [line 153](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L153))
+`Relation.reflTransGen_mono_closed` (theorem, [line 150](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L150))
 
 > If a relation is squeezed by a relation and its multi-step closure, they are multi-step equal
 
@@ -242,37 +242,37 @@ theorem reflTransGen_mono_closed (h₁ : r₁ ≤ r₂) (h₂ : r₂ ≤ ReflTra
     ReflTransGen r₁ = ReflTransGen r₂
 ```
 
-`Relation.ReflGen.symmGen_symm` (lemma, [line 159](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L159))
+`Relation.ReflGen.symmGen_symm` (lemma, [line 156](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L156))
 
 ```lean
 lemma ReflGen.symmGen_symm : ReflGen (SymmGen r) a b → ReflGen (SymmGen r) b a
 ```
 
-`Relation.join_inl` (theorem, [line 165](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L165))
+`Relation.join_inl` (theorem, [line 162](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L162))
 
 ```lean
 theorem join_inl (r₁_ab : r₁ a b) : (r₁ ⊔ r₂) a b
 ```
 
-`Relation.join_inr` (theorem, [line 169](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L169))
+`Relation.join_inr` (theorem, [line 166](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L166))
 
 ```lean
 theorem join_inr (r₂_ab : r₂ a b) : (r₁ ⊔ r₂) a b
 ```
 
-`Relation.join_inl_reflTransGen` (theorem, [line 173](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L173))
+`Relation.join_inl_reflTransGen` (theorem, [line 170](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L170))
 
 ```lean
 theorem join_inl_reflTransGen (r₁_ab : ReflTransGen r₁ a b) : ReflTransGen (r₁ ⊔ r₂) a b
 ```
 
-`Relation.join_inr_reflTransGen` (theorem, [line 177](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L177))
+`Relation.join_inr_reflTransGen` (theorem, [line 174](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L174))
 
 ```lean
 theorem join_inr_reflTransGen (r₂_ab : ReflTransGen r₂ a b) : ReflTransGen (r₁ ⊔ r₂) a b
 ```
 
-`Relation.acyclic_le` (theorem, [line 180](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean#L180))
+`Relation.acyclic_le` (theorem, [line 177](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean#L177))
 
 ```lean
 theorem acyclic_le {r s : α → α → Prop}
@@ -285,5 +285,5 @@ theorem acyclic_le {r s : α → α → Prop}
 
 ## Sources
 
-- [Cslib/Foundations/Relation/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Relation/Basic.lean)
+- [Cslib/Foundations/Relation/Basic.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Relation/Basic.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Relation.Basic.json)

@@ -7,7 +7,7 @@ proof: formalized
 
 # Polynomial Functors
 
-`Cslib.Foundations.Data.PFunctor.Basic`, in [Cslib/Foundations/Data/PFunctor/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean), by Fabrizio Montesi, Devon Tuma, Quang Dao.
+`Cslib.Foundations.Data.PFunctor.Basic`, in [Cslib/Foundations/Data/PFunctor/Basic.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean), by Fabrizio Montesi, Devon Tuma, Quang Dao.
 
 > Definitions of common `PFunctor` constructions:
 > - `monomial A B`: constant direction `B` for any shape `a : A`
@@ -20,7 +20,7 @@ proof: formalized
 >
 > The child-map API includes `const`, `Unary`, and `DecidableEqChildren`.
 
-`PFunctor.ext` (theorem, [line 37](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L37))
+`PFunctor.ext` (theorem, [line 37](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L37))
 
 > Two polynomial functors are equal if their head types are equal and their child types
 > agree over that equality.
@@ -30,7 +30,7 @@ theorem ext {P Q : PFunctor.{uA, uB}} (h : P.A = Q.A) (h' : ∀ a, P.B a = Q.B (
     P = Q
 ```
 
-`PFunctor.const` (definition, [line 43](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L43))
+`PFunctor.const` (definition, [line 43](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L43))
 
 > The constant child map for `a`.
 
@@ -38,13 +38,13 @@ theorem ext {P Q : PFunctor.{uA, uB}} (h : P.A = Q.A) (h' : ∀ a, P.B a = Q.B (
 def const {P : PFunctor} (a : P.A) (x : α) : P.B a → α
 ```
 
-`PFunctor.const_apply` (theorem, [line 46](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L46))
+`PFunctor.const_apply` (theorem, [line 46](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L46))
 
 ```lean
 theorem const_apply {P : PFunctor} (a : P.A) (x : α) (i : P.B a) : PFunctor.const a x i = x
 ```
 
-`PFunctor.monomial` (abbreviation, [line 51](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L51))
+`PFunctor.monomial` (abbreviation, [line 51](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L51))
 
 > The monomial `PFunctor` with head type `A` and constant `B` for any `a : A`.
 
@@ -52,20 +52,20 @@ theorem const_apply {P : PFunctor} (a : P.A) (x : α) (i : P.B a) : PFunctor.con
 abbrev monomial (A : Type uA) (B : Type uB) : PFunctor
 ```
 
-`PFunctor.monomial_A` (lemma, [line 55](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L55))
+`PFunctor.monomial_A` (lemma, [line 55](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L55))
 
 ```lean
 lemma monomial_A (A : Type uA) (B : Type uB) : (monomial A B).A = A
 ```
 
-`PFunctor.monomial_B` (lemma, [line 57](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L57))
+`PFunctor.monomial_B` (lemma, [line 57](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L57))
 
 ```lean
 lemma monomial_B (A : Type uA) (B : Type uB) (a : (monomial A B).A) :
     (monomial A B).B a = B
 ```
 
-`PFunctor.instZeroPFunctor` (instance, [line 66](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L66))
+`PFunctor.instZeroPFunctor` (instance, [line 66](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L66))
 
 > The zero polynomial functor, defined as `A = PEmpty` and `B _ = PEmpty`, is the identity with
 > respect to sum (up to equivalence).
@@ -74,13 +74,13 @@ lemma monomial_B (A : Type uA) (B : Type uB) (a : (monomial A B).A) :
 instance instZeroPFunctor : Zero PFunctor
 ```
 
-`PFunctor.instIsEmptyZeroPFunctor` (instance, [line 70](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L70))
+`PFunctor.instIsEmptyZeroPFunctor` (instance, [line 70](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L70))
 
 ```lean
 instance instIsEmptyZeroPFunctor : IsEmpty (0 : PFunctor.{uA, 0}).A
 ```
 
-`PFunctor.instOnePFunctor` (instance, [line 79](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L79))
+`PFunctor.instOnePFunctor` (instance, [line 79](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L79))
 
 > The unit polynomial functor, defined as `A = PUnit` and `B _ = PEmpty`, is the identity with
 > respect to product (up to equivalence).
@@ -89,19 +89,19 @@ instance instIsEmptyZeroPFunctor : IsEmpty (0 : PFunctor.{uA, 0}).A
 instance instOnePFunctor : One PFunctor
 ```
 
-`PFunctor.instUniqueOneA` (instance, [line 81](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L81))
+`PFunctor.instUniqueOneA` (instance, [line 81](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L81))
 
 ```lean
 instance instUniqueOneA : Unique (1 : PFunctor.{uA, 0}).A
 ```
 
-`PFunctor.instIsEmptyOneB` (instance, [line 83](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L83))
+`PFunctor.instIsEmptyOneB` (instance, [line 83](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L83))
 
 ```lean
 instance instIsEmptyOneB (a : (1 : PFunctor.{uA, uB}).A) : IsEmpty ((1 : PFunctor.{uA, uB}).B a)
 ```
 
-`PFunctor.C` (abbreviation, [line 89](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L89))
+`PFunctor.C` (abbreviation, [line 89](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L89))
 
 > The constant polynomial functor `P(y) = A y^ PEmpty = A`.
 
@@ -109,7 +109,7 @@ instance instIsEmptyOneB (a : (1 : PFunctor.{uA, uB}).A) : IsEmpty ((1 : PFuncto
 abbrev C (A : Type uA) : PFunctor
 ```
 
-`PFunctor.linear` (abbreviation, [line 92](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L92))
+`PFunctor.linear` (abbreviation, [line 92](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L92))
 
 > The linear polynomial functor `P(y) = A y`.
 
@@ -117,7 +117,7 @@ abbrev C (A : Type uA) : PFunctor
 abbrev linear (A : Type uA) : PFunctor
 ```
 
-`PFunctor.selfMonomial` (abbreviation, [line 95](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L95))
+`PFunctor.selfMonomial` (abbreviation, [line 95](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L95))
 
 > The self-monomial polynomial functor `P(y) = S y^ S`.
 
@@ -125,7 +125,7 @@ abbrev linear (A : Type uA) : PFunctor
 abbrev selfMonomial (S : Type uA) : PFunctor.{uA, uA}
 ```
 
-`PFunctor.purePower` (abbreviation, [line 98](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L98))
+`PFunctor.purePower` (abbreviation, [line 98](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L98))
 
 > The pure-power polynomial functor `y^ B`, representable on `B`.
 
@@ -133,7 +133,7 @@ abbrev selfMonomial (S : Type uA) : PFunctor.{uA, uA}
 abbrev purePower (B : Type uB) : PFunctor
 ```
 
-`PFunctor.y` (abbreviation, [line 104](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L104))
+`PFunctor.y` (abbreviation, [line 104](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L104))
 
 > The indeterminate polynomial functor `P(y) = y`, the identity with respect to
 > composition and tensor product (up to equivalence).
@@ -142,37 +142,37 @@ abbrev purePower (B : Type uB) : PFunctor
 abbrev y : PFunctor
 ```
 
-`PFunctor.C_pempty` (lemma, [line 111](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L111))
+`PFunctor.C_pempty` (lemma, [line 111](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L111))
 
 ```lean
 lemma C_pempty : C PEmpty = 0
 ```
 
-`PFunctor.C_punit` (lemma, [line 113](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L113))
+`PFunctor.C_punit` (lemma, [line 113](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L113))
 
 ```lean
 lemma C_punit : C PUnit = 1
 ```
 
-`PFunctor.linear_punit` (lemma, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L115))
+`PFunctor.linear_punit` (lemma, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L115))
 
 ```lean
 lemma linear_punit : linear PUnit = y
 ```
 
-`PFunctor.selfMonomial_punit` (lemma, [line 117](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L117))
+`PFunctor.selfMonomial_punit` (lemma, [line 117](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L117))
 
 ```lean
 lemma selfMonomial_punit : selfMonomial PUnit = y
 ```
 
-`PFunctor.purePower_punit` (lemma, [line 119](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L119))
+`PFunctor.purePower_punit` (lemma, [line 119](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L119))
 
 ```lean
 lemma purePower_punit : purePower PUnit = y
 ```
 
-`PFunctor.add` (definition, [line 128](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L128))
+`PFunctor.add` (definition, [line 128](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L128))
 
 > The sum of two polynomial functors `P` and `Q`, written as `P + Q`,
 > defined as the sum of the head types and the dependent sum recursor for the child types.
@@ -185,21 +185,21 @@ def add (P : PFunctor.{uA₁, uB}) (Q : PFunctor.{uA₂, uB}) :
     PFunctor.{max uA₁ uA₂, uB}
 ```
 
-`PFunctor.instHAddPFunctor` (instance, [line 132](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L132))
+`PFunctor.instHAddPFunctor` (instance, [line 132](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L132))
 
 ```lean
 instance instHAddPFunctor :
     HAdd PFunctor.{uA₁, uB} PFunctor.{uA₂, uB} PFunctor.{max uA₁ uA₂, uB}
 ```
 
-`PFunctor.add_eq_add` (lemma, [line 138](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L138))
+`PFunctor.add_eq_add` (lemma, [line 138](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L138))
 
 ```lean
 lemma add_eq_add (P : PFunctor.{uA₁, uB}) (Q : PFunctor.{uA₂, uB}) :
     P.add Q = P + Q
 ```
 
-`PFunctor.prod` (definition, [line 147](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L147))
+`PFunctor.prod` (definition, [line 147](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L147))
 
 > The product of two polynomial functors `P` and `Q`, written as `P * Q`,
 > defined as the product of the head types and the sum of the child types.
@@ -209,21 +209,21 @@ def prod (P : PFunctor.{uA₁, uB₁}) (Q : PFunctor.{uA₂, uB₂}) :
     PFunctor.{max uA₁ uA₂, max uB₁ uB₂}
 ```
 
-`PFunctor.instHMulPFunctor` (instance, [line 150](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L150))
+`PFunctor.instHMulPFunctor` (instance, [line 150](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L150))
 
 ```lean
 instance instHMulPFunctor :
     HMul PFunctor.{uA₁, uB₁} PFunctor.{uA₂, uB₂} PFunctor.{max uA₁ uA₂, max uB₁ uB₂}
 ```
 
-`PFunctor.prod_eq_mul` (lemma, [line 154](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L154))
+`PFunctor.prod_eq_mul` (lemma, [line 154](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L154))
 
 ```lean
 lemma prod_eq_mul (P : PFunctor.{uA₁, uB₁}) (Q : PFunctor.{uA₂, uB₂}) :
     P.prod Q = P * Q
 ```
 
-`PFunctor.Unary` (class, [line 162](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L162))
+`PFunctor.Unary` (class, [line 162](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L162))
 
 > A polynomial functor is unary if all child types have exactly one element.
 
@@ -232,14 +232,14 @@ class Unary (P : PFunctor) where
   unary (a : P.A) : Unique (P.B a)
 ```
 
-`PFunctor.Unary.fun_eq_const` (theorem, [line 167](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L167))
+`PFunctor.Unary.fun_eq_const` (theorem, [line 167](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L167))
 
 ```lean
 theorem Unary.fun_eq_const [Unary P]
     (a : P.A) (f : P.B a → α) : f = fun _ => f default
 ```
 
-`PFunctor.DecidableEqChildren` (class, [line 173](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L173))
+`PFunctor.DecidableEqChildren` (class, [line 173](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L173))
 
 > A polynomial functor has children with decidable equality.
 
@@ -248,7 +248,7 @@ class DecidableEqChildren (P : PFunctor) where
   decidableEq (a : P.A) : DecidableEq (P.B a)
 ```
 
-`PFunctor.mkUnary` (abbreviation, [line 183](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean#L183))
+`PFunctor.mkUnary` (abbreviation, [line 183](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean#L183))
 
 > Constructs a unary polynomial functor.
 
@@ -262,5 +262,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Data/PFunctor/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Data/PFunctor/Basic.lean)
+- [Cslib/Foundations/Data/PFunctor/Basic.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Data/PFunctor/Basic.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Data.PFunctor.Basic.json)

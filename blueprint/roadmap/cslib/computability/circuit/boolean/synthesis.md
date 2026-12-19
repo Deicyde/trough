@@ -7,13 +7,13 @@ proof: formalized
 
 # Boolean synthesis
 
-`Cslib.Computability.Circuit.Boolean.Synthesis`, in [Cslib/Computability/Circuit/Boolean/Synthesis.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Synthesis.lean), by Samuel Schlesinger.
+`Cslib.Computability.Circuit.Boolean.Synthesis`, in [Cslib/Computability/Circuit/Boolean/Synthesis.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Synthesis.lean), by Samuel Schlesinger.
 
 > The generic synthesis rules specialize to the De Morgan basis: constants, negation, conjunction,
 > and disjunction. Finite conjunctions and disjunctions use the generic fold bound, and
 > `synthesis_minterm` combines literals to test a specified tuple of input bits.
 
-`Cslib.Circuits.Synthesis.const` (theorem, [line 36](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L36))
+`Cslib.Circuits.Synthesis.const` (theorem, [line 36](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L36))
 
 > Constants cost one gate.
 
@@ -21,7 +21,7 @@ proof: formalized
 theorem const (value : Bool) : Synthesis interpretation s {fun _ => value} 1
 ```
 
-`Cslib.Circuits.Synthesis.not` (theorem, [line 40](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L40))
+`Cslib.Circuits.Synthesis.not` (theorem, [line 40](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L40))
 
 > Apply negation to a synthesized function.
 
@@ -30,7 +30,7 @@ theorem not (h : Synthesis interpretation s {f} a) :
     Synthesis interpretation s {fun x => !f x} (a + 1)
 ```
 
-`Cslib.Circuits.Synthesis.and` (theorem, [line 45](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L45))
+`Cslib.Circuits.Synthesis.and` (theorem, [line 45](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L45))
 
 > Binary conjunction costs one gate beyond its arguments.
 
@@ -39,7 +39,7 @@ theorem and (hf : Synthesis interpretation s {f} a) (hg : Synthesis interpretati
     Synthesis interpretation s {fun x => f x && g x} (a + b + 1)
 ```
 
-`Cslib.Circuits.Synthesis.or` (theorem, [line 50](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L50))
+`Cslib.Circuits.Synthesis.or` (theorem, [line 50](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L50))
 
 > Binary disjunction costs one gate beyond its arguments.
 
@@ -48,7 +48,7 @@ theorem or (hf : Synthesis interpretation s {f} a) (hg : Synthesis interpretatio
     Synthesis interpretation s {fun x => f x || g x} (a + b + 1)
 ```
 
-`Cslib.Circuits.Synthesis.exists_mem` (theorem, [line 55](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L55))
+`Cslib.Circuits.Synthesis.exists_mem` (theorem, [line 55](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L55))
 
 > Disjoin a finite family of functions. The extra gate supplies the empty disjunction.
 
@@ -59,7 +59,7 @@ theorem exists_mem (indices : Finset ι) (f : ι → BooleanFunction n) (cost : 
       ((∑ i ∈ indices, (cost i + 1)) + 1)
 ```
 
-`Cslib.Circuits.Synthesis.forall_mem` (theorem, [line 70](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L70))
+`Cslib.Circuits.Synthesis.forall_mem` (theorem, [line 70](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L70))
 
 > Conjoin a finite family of functions. The extra gate supplies the empty conjunction.
 
@@ -70,7 +70,7 @@ theorem forall_mem (indices : Finset ι) (f : ι → BooleanFunction n) (cost : 
       ((∑ i ∈ indices, (cost i + 1)) + 1)
 ```
 
-`Cslib.Circuits.Boolean.synthesis_minterm` (theorem, [line 89](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L89))
+`Cslib.Circuits.Boolean.synthesis_minterm` (theorem, [line 89](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Synthesis.lean#L89))
 
 > A conjunction testing a specified tuple of input bits.
 
@@ -88,5 +88,5 @@ theorem synthesis_minterm {k : ℕ} (wires : Fin k → Fin n) (value : Fin k →
 
 ## Sources
 
-- [Cslib/Computability/Circuit/Boolean/Synthesis.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Computability/Circuit/Boolean/Synthesis.lean)
+- [Cslib/Computability/Circuit/Boolean/Synthesis.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Circuit/Boolean/Synthesis.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Circuit.Boolean.Synthesis.json)

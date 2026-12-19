@@ -7,9 +7,9 @@ proof: formalized
 
 # Local expressions
 
-`Cslib.Languages.Mech.Common.Expr.Basic`, in [Cslib/Languages/Mech/Common/Expr/Basic.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean), by Fabrizio Montesi.
+`Cslib.Languages.Mech.Common.Expr.Basic`, in [Cslib/Languages/Mech/Common/Expr/Basic.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean), by Fabrizio Montesi.
 
-`Cslib.Mech.LocalSig.Expr` (inductive type, [line 21](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L21))
+`Cslib.Mech.LocalSig.Expr` (inductive type, [line 21](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L21))
 
 > A local expression.
 
@@ -27,7 +27,7 @@ inductive Expr (L : LocalSig.{u, v}) : Type v → Type (max u (v + 1))
   | call {α β} (r : α → β → Prop) (arg : L.Expr α) : L.Expr β
 ```
 
-`Cslib.Mech.LocalSig.Expr.map` (definition, [line 37](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L37))
+`Cslib.Mech.LocalSig.Expr.map` (definition, [line 37](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L37))
 
 > Apply a Lean function to an expression: the call of its graph.
 
@@ -35,7 +35,7 @@ inductive Expr (L : LocalSig.{u, v}) : Type v → Type (max u (v + 1))
 def Expr.map {L : LocalSig} {α β} (f : α → β) (e : L.Expr α) : L.Expr β
 ```
 
-`Cslib.Mech.LocalSig.Expr.map₂` (definition, [line 41](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L41))
+`Cslib.Mech.LocalSig.Expr.map₂` (definition, [line 41](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L41))
 
 > Apply a binary Lean function to two expressions.
 
@@ -43,7 +43,7 @@ def Expr.map {L : LocalSig} {α β} (f : α → β) (e : L.Expr α) : L.Expr β
 def Expr.map₂ {L : LocalSig} {α β γ} (f : α → β → γ) (a : L.Expr α) (b : L.Expr β) : L.Expr γ
 ```
 
-`Cslib.Mech.LocalSig.Expr.varNames` (definition, [line 51](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L51))
+`Cslib.Mech.LocalSig.Expr.varNames` (definition, [line 51](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L51))
 
 > The names of the variables read by an expression.
 
@@ -51,40 +51,40 @@ def Expr.map₂ {L : LocalSig} {α β γ} (f : α → β → γ) (a : L.Expr α)
 def Expr.varNames {L : LocalSig} {α} : L.Expr α → Finset L.VarName
 ```
 
-`Cslib.Mech.LocalSig.Expr.varNames_val` (theorem, [line 58](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L58))
+`Cslib.Mech.LocalSig.Expr.varNames_val` (theorem, [line 58](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L58))
 
 ```lean
 theorem Expr.varNames_val {L : LocalSig} {α} (v : α) : (Expr.val (L := L) v).varNames = ∅
 ```
 
-`Cslib.Mech.LocalSig.Expr.varNames_var` (theorem, [line 61](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L61))
+`Cslib.Mech.LocalSig.Expr.varNames_var` (theorem, [line 61](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L61))
 
 ```lean
 theorem Expr.varNames_var {L : LocalSig} {α} (x : L.Var α) : (Expr.var x).varNames = {x.name}
 ```
 
-`Cslib.Mech.LocalSig.Expr.varNames_pair` (theorem, [line 65](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L65))
+`Cslib.Mech.LocalSig.Expr.varNames_pair` (theorem, [line 65](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L65))
 
 ```lean
 theorem Expr.varNames_pair {L : LocalSig} {α β} (left : L.Expr α) (right : L.Expr β) :
     (Expr.pair left right).varNames = left.varNames ∪ right.varNames
 ```
 
-`Cslib.Mech.LocalSig.Expr.varNames_call` (theorem, [line 69](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L69))
+`Cslib.Mech.LocalSig.Expr.varNames_call` (theorem, [line 69](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L69))
 
 ```lean
 theorem Expr.varNames_call {L : LocalSig} {α β} (r : α → β → Prop) (arg : L.Expr α) :
     (Expr.call r arg).varNames = arg.varNames
 ```
 
-`Cslib.Mech.LocalSig.Expr.varNames_map` (theorem, [line 73](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L73))
+`Cslib.Mech.LocalSig.Expr.varNames_map` (theorem, [line 73](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L73))
 
 ```lean
 theorem Expr.varNames_map {L : LocalSig} {α β} (f : α → β) (e : L.Expr α) :
     (e.map f).varNames = e.varNames
 ```
 
-`Cslib.Mech.LocalSig.Expr.Eval` (inductive type, [line 78](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L78))
+`Cslib.Mech.LocalSig.Expr.Eval` (inductive type, [line 78](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L78))
 
 > Evaluation of expressions relative to a local store: `e.Eval σ v` states that `e` may evaluate
 > to `v`.
@@ -103,7 +103,7 @@ inductive Expr.Eval.{u, v} {L : LocalSig.{u, v}} (σ : L.Store) : {α : Type v} 
       (harg : Eval σ arg a) (hr : r a b) : Eval σ (.call r arg) b
 ```
 
-`Cslib.Mech.LocalSig.Expr.Eval.var_iff` (theorem, [line 92](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L92))
+`Cslib.Mech.LocalSig.Expr.Eval.var_iff` (theorem, [line 92](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L92))
 
 > A variable has the value stored at its name.
 
@@ -112,7 +112,7 @@ theorem Expr.Eval.var_iff {L : LocalSig} (σ : L.Store) {α} (x : L.Var α) (v :
     Expr.Eval σ (.var x) v ↔ v = σ[x]
 ```
 
-`Cslib.Mech.LocalSig.Expr.Eval.call_iff` (theorem, [line 99](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L99))
+`Cslib.Mech.LocalSig.Expr.Eval.call_iff` (theorem, [line 99](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L99))
 
 > A call evaluates exactly to the results related to a value of its argument.
 
@@ -121,7 +121,7 @@ theorem Expr.Eval.call_iff {L : LocalSig} (σ : L.Store) {α β} (r : α → β 
     (arg : L.Expr α) (b : β) : Expr.Eval σ (.call r arg) b ↔ ∃ a, arg.Eval σ a ∧ r a b
 ```
 
-`Cslib.Mech.LocalSig.Expr.Eval.map_iff` (theorem, [line 110](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L110))
+`Cslib.Mech.LocalSig.Expr.Eval.map_iff` (theorem, [line 110](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L110))
 
 > Applying a Lean function evaluates to its value on a value of the argument.
 
@@ -130,7 +130,7 @@ theorem Expr.Eval.map_iff {L : LocalSig} (σ : L.Store) {α β} (f : α → β)
     (arg : L.Expr α) (b : β) : (arg.map f).Eval σ b ↔ ∃ a, arg.Eval σ a ∧ b = f a
 ```
 
-`Cslib.Mech.LocalSig.Expr.Eval.of_agreeOn` (theorem, [line 115](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L115))
+`Cslib.Mech.LocalSig.Expr.Eval.of_agreeOn` (theorem, [line 115](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L115))
 
 > The values of an expression depend only on the variables it reads.
 
@@ -139,7 +139,7 @@ theorem Expr.Eval.of_agreeOn {L : LocalSig} {σ₁ σ₂ : L.Store} {α} {e : L.
     (h : σ₁.AgreeOn σ₂ e.varNames) (he : e.Eval σ₁ v) : e.Eval σ₂ v
 ```
 
-`Cslib.Mech.LocalSig.Expr.Eval.congr` (theorem, [line 125](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L125))
+`Cslib.Mech.LocalSig.Expr.Eval.congr` (theorem, [line 125](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L125))
 
 > Stores that agree on the variables read by an expression give it the same values.
 
@@ -148,7 +148,7 @@ theorem Expr.Eval.congr {L : LocalSig} {σ₁ σ₂ : L.Store} {α} {e : L.Expr 
     (h : σ₁.AgreeOn σ₂ e.varNames) : e.Eval σ₁ v ↔ e.Eval σ₂ v
 ```
 
-`Cslib.Mech.Sig.Expr` (abbreviation, [line 134](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean#L134))
+`Cslib.Mech.Sig.Expr` (abbreviation, [line 134](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean#L134))
 
 > A local expression of type `α` of process `p`.
 
@@ -162,5 +162,5 @@ abbrev Expr {Pid} (S : Sig Pid) (p : Pid) (α : Type*)
 
 ## Sources
 
-- [Cslib/Languages/Mech/Common/Expr/Basic.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Languages/Mech/Common/Expr/Basic.lean)
+- [Cslib/Languages/Mech/Common/Expr/Basic.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Languages/Mech/Common/Expr/Basic.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Languages.Mech.Common.Expr.Basic.json)

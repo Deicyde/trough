@@ -1,9 +1,10 @@
 # LTS
 
-19 modules under `Cslib/Foundations/Semantics/LTS/`, with 393 public declarations.
+20 modules under `Cslib/Foundations/Semantics/LTS/`, with 423 public declarations.
 
 - [Labelled Transition System (LTS)](basic.md)
 - [Bisimulation and Bisimilarity](bisimulation.md)
+- [Determinisation of LTSs](determinize.md)
 - [Divergence of LTS](divergence.md)
 - [Examples separating boundedness, termination, and acyclicity](exampletermination.md)
 - [Finite executions of LTS](execution.md)

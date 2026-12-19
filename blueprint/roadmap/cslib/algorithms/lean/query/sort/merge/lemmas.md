@@ -7,7 +7,7 @@ proof: formalized
 
 # Merge Sort: Correctness and Upper Bound
 
-`Cslib.Algorithms.Lean.Query.Sort.Merge.Lemmas`, in [Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean), by Kim Morrison, Shreyas Srinivas, Eric Wieser, Sorrachai Yingchareonthawornchai.
+`Cslib.Algorithms.Lean.Query.Sort.Merge.Lemmas`, in [Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean), by Kim Morrison, Shreyas Srinivas, Eric Wieser, Sorrachai Yingchareonthawornchai.
 
 > Proofs that `mergeSort` is a correct comparison sort and uses at most `n * ⌈log₂ n⌉` queries.
 >
@@ -19,7 +19,7 @@ proof: formalized
 
 > ## Evaluation
 
-`Cslib.Query.eval_merge` (theorem, [line 38](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L38))
+`Cslib.Query.eval_merge` (theorem, [line 38](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L38))
 
 > Evaluating the query-based merge agrees with `List.merge` using the relation supplied
 > by the oracle.
@@ -29,7 +29,7 @@ theorem eval_merge (oracle : {ι : Type} → LEQuery α ι → ι) (xs ys : List
     (merge xs ys).eval oracle = xs.merge ys (fun a b => oracle (.le a b))
 ```
 
-`Cslib.Query.eval_mergeSort` (theorem, [line 48](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L48))
+`Cslib.Query.eval_mergeSort` (theorem, [line 48](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L48))
 
 > Evaluating query-based merge sort agrees with `List.mergeSort` using the relation
 > supplied by the oracle.
@@ -45,14 +45,14 @@ theorem eval_mergeSort (oracle : {ι : Type} → LEQuery α ι → ι) (xs : Lis
 
 > ## Correctness, transferred from the `List.mergeSort` API
 
-`Cslib.Query.mergeSort_perm` (theorem, [line 54](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L54))
+`Cslib.Query.mergeSort_perm` (theorem, [line 54](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L54))
 
 ```lean
 theorem mergeSort_perm (oracle : {ι : Type} → LEQuery α ι → ι) (xs : List α) :
     (mergeSort xs).eval oracle ~ xs
 ```
 
-`Cslib.Query.mergeSort_sorted` (theorem, [line 59](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L59))
+`Cslib.Query.mergeSort_sorted` (theorem, [line 59](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L59))
 
 ```lean
 theorem mergeSort_sorted
@@ -65,21 +65,21 @@ theorem mergeSort_sorted
 
 > ## Query count simp lemmas
 
-`Cslib.Query.countQueries_merge_nil_left` (theorem, [line 76](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L76))
+`Cslib.Query.countQueries_merge_nil_left` (theorem, [line 76](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L76))
 
 ```lean
 theorem countQueries_merge_nil_left (oracle : {ι : Type} → LEQuery α ι → ι) (ys : List α) :
     (merge ([] : List α) ys).countQueries oracle = 0
 ```
 
-`Cslib.Query.countQueries_merge_nil_right` (theorem, [line 80](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L80))
+`Cslib.Query.countQueries_merge_nil_right` (theorem, [line 80](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L80))
 
 ```lean
 theorem countQueries_merge_nil_right (oracle : {ι : Type} → LEQuery α ι → ι) (xs : List α) :
     (merge xs ([] : List α)).countQueries oracle = 0
 ```
 
-`Cslib.Query.countQueries_merge_cons_cons` (theorem, [line 84](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L84))
+`Cslib.Query.countQueries_merge_cons_cons` (theorem, [line 84](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L84))
 
 ```lean
 theorem countQueries_merge_cons_cons (oracle : {ι : Type} → LEQuery α ι → ι)
@@ -90,21 +90,21 @@ theorem countQueries_merge_cons_cons (oracle : {ι : Type} → LEQuery α ι →
       else (merge (x :: xs') ys').countQueries oracle
 ```
 
-`Cslib.Query.countQueries_mergeSort_nil` (theorem, [line 92](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L92))
+`Cslib.Query.countQueries_mergeSort_nil` (theorem, [line 92](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L92))
 
 ```lean
 theorem countQueries_mergeSort_nil (oracle : {ι : Type} → LEQuery α ι → ι) :
     (mergeSort (α := α) []).countQueries oracle = 0
 ```
 
-`Cslib.Query.countQueries_mergeSort_singleton` (theorem, [line 96](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L96))
+`Cslib.Query.countQueries_mergeSort_singleton` (theorem, [line 96](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L96))
 
 ```lean
 theorem countQueries_mergeSort_singleton (oracle : {ι : Type} → LEQuery α ι → ι) (x : α) :
     (mergeSort [x]).countQueries oracle = 0
 ```
 
-`Cslib.Query.countQueries_mergeSort_cons_cons` (theorem, [line 101](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L101))
+`Cslib.Query.countQueries_mergeSort_cons_cons` (theorem, [line 101](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L101))
 
 ```lean
 theorem countQueries_mergeSort_cons_cons (oracle : {ι : Type} → LEQuery α ι → ι)
@@ -119,7 +119,7 @@ theorem countQueries_mergeSort_cons_cons (oracle : {ι : Type} → LEQuery α ι
 
 > ## Query count proofs
 
-`Cslib.Query.merge_countQueries_le` (theorem, [line 114](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L114))
+`Cslib.Query.merge_countQueries_le` (theorem, [line 114](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L114))
 
 ```lean
 theorem merge_countQueries_le (oracle : {ι : Type} → LEQuery α ι → ι)
@@ -127,7 +127,7 @@ theorem merge_countQueries_le (oracle : {ι : Type} → LEQuery α ι → ι)
     (merge xs ys).countQueries oracle ≤ xs.length + ys.length
 ```
 
-`Cslib.Query.mergeSort_countQueries_le` (theorem, [line 144](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L144))
+`Cslib.Query.mergeSort_countQueries_le` (theorem, [line 144](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L144))
 
 ```lean
 theorem mergeSort_countQueries_le (oracle : {ι : Type} → LEQuery α ι → ι)
@@ -137,14 +137,14 @@ theorem mergeSort_countQueries_le (oracle : {ι : Type} → LEQuery α ι → ι
 
 > ## UpperBound and IsSort instances
 
-`Cslib.Query.mergeSort_upperBound` (theorem, [line 166](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L166))
+`Cslib.Query.mergeSort_upperBound` (theorem, [line 166](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L166))
 
 ```lean
 theorem mergeSort_upperBound :
     UpperBound (mergeSort (α := α)) List.length (fun n => n * Nat.clog 2 n)
 ```
 
-`Cslib.Query.mergeSort_isSort` (theorem, [line 172](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L172))
+`Cslib.Query.mergeSort_isSort` (theorem, [line 172](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean#L172))
 
 ```lean
 theorem mergeSort_isSort : IsSort (mergeSort (α := α))
@@ -158,5 +158,5 @@ theorem mergeSort_isSort : IsSort (mergeSort (α := α))
 
 ## Sources
 
-- [Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean)
+- [Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Algorithms/Lean/Query/Sort/Merge/Lemmas.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Algorithms.Lean.Query.Sort.Merge.Lemmas.json)

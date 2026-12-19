@@ -2,19 +2,12 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
+ "rev": "8279282593a9c0903f6632ff173309b06808747f",
  "module": "Cslib.Computability.Machines.Turing.MultiTape.Transducer",
  "file": "Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean",
  "public": [
-  {"name": "Turing.MultiTapeTM.emitChunk", "kind": "def", "line": 57},
-  {"name": "Turing.MultiTapeTM.ofSubsequential", "kind": "def", "line": 97},
-  {"name": "Turing.MultiTapeTM.transducerCfg", "kind": "def", "line": 105},
-  {"name": "Turing.MultiTapeTM.transducerHaltCfg", "kind": "def", "line": 111},
-  {"name": "Turing.MultiTapeTM.runFrom_ofSubsequential_tr", "kind": "theorem", "line": 115},
-  {"name": "Turing.MultiTapeTM.runFrom_ofSubsequential", "kind": "theorem", "line": 135},
-  {"name": "Turing.MultiTapeTM.computesInTimeAndSpace_ofSubsequential", "kind": "theorem", "line": 161},
-  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_of_subsequential", "kind": "theorem", "line": 176},
-  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_of_sequential", "kind": "theorem", "line": 187}
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_of_subsequential", "kind": "theorem", "line": 31},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_of_sequential", "kind": "theorem", "line": 42}
  ],
  "private": [],
  "missing": [],

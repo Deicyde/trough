@@ -1,58 +1,120 @@
 ---
 catalog: module
-lean: Cslib.LTS.toFLTS, Cslib.LTS.toFLTS_mem_tr, Cslib.LTS.toFLTS_mem_mtr, Cslib.LTS.toFLTS_mtr_setImageMultistep
+lean: Cslib.LTS.chooseFLTS_tr_eq_iff, Cslib.LTS.chooseFLTS_toLTS, Cslib.FLTS.toLTS_chooseFLTS, Cslib.LTS.functionalEquivFLTS, Cslib.LTS.functionalEquivFLTS_apply, Cslib.LTS.functionalEquivFLTS_symm_apply, Cslib.LTS.toSubsetFLTS, Cslib.LTS.toSubsetFLTS_toLTS, Cslib.LTS.toSubsetLTS_chooseFLTS, Cslib.LTS.toSubsetFLTS_mem_tr, Cslib.LTS.toSubsetFLTS_mem_mtr, Cslib.LTS.toSubsetFLTS_mtr_setImageMultistep
 statement: formalized
 proof: formalized
 ---
 
-# LTSToFLTS
+# Converting from `LTS` to `FLTS`
 
-`Cslib.Foundations.Semantics.FLTS.LTSToFLTS`, in [Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean), by Fabrizio Montesi.
+`Cslib.Foundations.Semantics.FLTS.LTSToFLTS`, in [Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean), by Fabrizio Montesi.
 
-> Converting from `LTS` to `FLTS`
+`Cslib.LTS.chooseFLTS_tr_eq_iff` (theorem, [line 26](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L26))
 
-`Cslib.LTS.toFLTS` (definition, [line 22](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L22))
-
-> Converts an `LTS` into an `FLTS` using the subset construction.
+> In a functional `LTS`, the transition function chosen by `chooseFLTS` is characterised by the
+> transitions of the `LTS`.
 
 ```lean
-def toFLTS (lts : LTS State Label) : FLTS (Set State) Label
+theorem chooseFLTS_tr_eq_iff [lts.Functional] {s s' : State} {μ : Label} :
+    lts.chooseFLTS.tr s μ = s' ↔ lts.Tr s μ s'
 ```
 
-`Cslib.LTS.toFLTS_mem_tr` (theorem, [line 27](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L27))
+`Cslib.LTS.chooseFLTS_toLTS` (theorem, [line 32](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L32))
 
-> Characterisation of transitions in `LTS.toFLTS` wrt transitions in the original `LTS`.
+> A functional `LTS` is the `LTS` of the `FLTS` chosen by `chooseFLTS`.
 
 ```lean
-theorem toFLTS_mem_tr {lts : LTS State Label} {S : Set State} {s' : State} {μ : Label} :
-  s' ∈ lts.toFLTS.tr S μ ↔ ∃ s ∈ S, lts.Tr s μ s'
+theorem chooseFLTS_toLTS [lts.Functional] : lts.chooseFLTS.toLTS = lts
 ```
 
-`Cslib.LTS.toFLTS_mem_mtr` (theorem, [line 35](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L35))
+`Cslib.FLTS.toLTS_chooseFLTS` (theorem, [line 42](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L42))
 
-> Characterisation of multistep transitions in `LTS.toFLTS` wrt multistep transitions in the
-> original `LTS`.
+> The `FLTS` chosen for the `LTS` of an `FLTS` is the `FLTS` itself.
 
 ```lean
-theorem toFLTS_mem_mtr {lts : LTS State Label} {S : Set State} {s' : State} {μs : List Label} :
-    s' ∈ lts.toFLTS.mtr S μs ↔ ∃ s ∈ S, lts.MTr s μs s'
+theorem toLTS_chooseFLTS (flts : FLTS State Label) : flts.toLTS.chooseFLTS = flts
 ```
 
-`Cslib.LTS.toFLTS_mtr_setImageMultistep` (theorem, [line 41](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L41))
+`Cslib.LTS.functionalEquivFLTS` (definition, [line 54](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L54))
 
-> Characterisation of multistep transitions in `LTS.toFLTS` as image transitions in `LTS`.
+> Functional `LTS`s and `FLTS`s are equivalent. This proves that `FLTS` is just a convenient
+> representation of a functional LTS.
 
 ```lean
-theorem toFLTS_mtr_setImageMultistep {lts : LTS State Label} :
-  lts.toFLTS.mtr = lts.setImageMultistep
+noncomputable def functionalEquivFLTS :
+    {lts : LTS State Label // lts.Functional} ≃ FLTS State Label
+```
+
+`Cslib.LTS.functionalEquivFLTS_apply` (theorem, [line 62](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L62))
+
+```lean
+theorem functionalEquivFLTS_apply (lts : LTS State Label) [h : lts.Functional] :
+    functionalEquivFLTS ⟨lts, h⟩ = lts.chooseFLTS
+```
+
+`Cslib.LTS.functionalEquivFLTS_symm_apply` (theorem, [line 66](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L66))
+
+```lean
+theorem functionalEquivFLTS_symm_apply (flts : FLTS State Label) :
+    (functionalEquivFLTS.symm flts : LTS State Label) = flts.toLTS
+```
+
+`Cslib.LTS.toSubsetFLTS` (definition, [line 72](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L72))
+
+> The subset construction, presented as an `FLTS`: a set of states moves along `μ` to its
+> `μ`-image.
+
+```lean
+def toSubsetFLTS (lts : LTS State Label) : FLTS (Set State) Label
+```
+
+`Cslib.LTS.toSubsetFLTS_toLTS` (theorem, [line 76](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L76))
+
+```lean
+theorem toSubsetFLTS_toLTS : lts.toSubsetFLTS.toLTS = lts.toSubsetLTS
+```
+
+`Cslib.LTS.toSubsetLTS_chooseFLTS` (theorem, [line 79](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L79))
+
+```lean
+theorem toSubsetLTS_chooseFLTS : lts.toSubsetLTS.chooseFLTS = lts.toSubsetFLTS
+```
+
+`Cslib.LTS.toSubsetFLTS_mem_tr` (theorem, [line 85](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L85))
+
+> Characterisation of transitions in `LTS.toSubsetFLTS` wrt transitions in the original `LTS`.
+
+```lean
+theorem toSubsetFLTS_mem_tr {S : Set State} {s' : State} {μ : Label} :
+    s' ∈ lts.toSubsetFLTS.tr S μ ↔ ∃ s ∈ S, lts.Tr s μ s'
+```
+
+`Cslib.LTS.toSubsetFLTS_mem_mtr` (theorem, [line 93](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L93))
+
+> Characterisation of multistep transitions in `LTS.toSubsetFLTS` wrt multistep transitions in
+> the original `LTS`.
+
+```lean
+theorem toSubsetFLTS_mem_mtr {S : Set State} {s' : State} {μs : List Label} :
+    s' ∈ lts.toSubsetFLTS.mtr S μs ↔ ∃ s ∈ S, lts.MTr s μs s'
+```
+
+`Cslib.LTS.toSubsetFLTS_mtr_setImageMultistep` (theorem, [line 100](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean#L100))
+
+> Characterisation of multistep transitions in `LTS.toSubsetFLTS` as image transitions in
+> `LTS`.
+
+```lean
+theorem toSubsetFLTS_mtr_setImageMultistep : lts.toSubsetFLTS.mtr = lts.setImageMultistep
 ```
 
 ## Depends on
 
-- [Functional Labelled Transition System (FLTS)](basic.md)
+- [Converting from `FLTS` to `LTS`](fltstolts.md)
 - [Images of sets of states](../lts/setimage.md)
+- [Total LTS](../lts/total.md)
 
 ## Sources
 
-- [Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean at 131fe0f9](https://github.com/leanprover/cslib/blob/131fe0f921d4eefd1ba65be460cd4036ded60763/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean)
+- [Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Foundations/Semantics/FLTS/LTSToFLTS.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Semantics.FLTS.LTSToFLTS.json)
