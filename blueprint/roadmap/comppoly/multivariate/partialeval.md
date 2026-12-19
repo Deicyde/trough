@@ -7,7 +7,7 @@ proof: formalized
 
 # Partial evaluation of the first variable of a `CMvPolynomial`
 
-`CompPoly.Multivariate.PartialEval`, in [CompPoly/Multivariate/PartialEval.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean), by Cody Gunton.
+`CompPoly.Multivariate.PartialEval`, in [CompPoly/Multivariate/PartialEval.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean), by Cody Gunton.
 
 > `partialEvalFirst a p` fixes variable `0` of a multivariate computable
 > polynomial to a scalar value, together with its evaluation lemma and the
@@ -27,7 +27,7 @@ proof: formalized
 
 > ## Core operation
 
-`CPoly.CMvPolynomial.partialEvalFirst` (definition, [line 126](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L126))
+`CPoly.CMvPolynomial.partialEvalFirst` (definition, [line 126](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L126))
 
 > Fix variable 0 of a multivariate polynomial to a scalar value `a`.
 
@@ -35,7 +35,7 @@ proof: formalized
 def partialEvalFirst (a : R) (p : CMvPolynomial (n + 1) R) : CMvPolynomial n R
 ```
 
-`CPoly.CMvPolynomial.partialEvalFirstHom` (definition, [line 130](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L130))
+`CPoly.CMvPolynomial.partialEvalFirstHom` (definition, [line 130](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L130))
 
 > `partialEvalFirst a` bundled as a ring homomorphism.
 
@@ -43,7 +43,7 @@ def partialEvalFirst (a : R) (p : CMvPolynomial (n + 1) R) : CMvPolynomial n R
 def partialEvalFirstHom (a : R) : CMvPolynomial (n + 1) R →+* CMvPolynomial n R
 ```
 
-`CPoly.CMvPolynomial.partialEvalFirstHom_apply` (theorem, [line 139](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L139))
+`CPoly.CMvPolynomial.partialEvalFirstHom_apply` (theorem, [line 139](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L139))
 
 > The ring homomorphism `partialEvalFirstHom a` computes `partialEvalFirst a`.
 >
@@ -58,7 +58,7 @@ theorem partialEvalFirstHom_apply (a : R) (p : CMvPolynomial (n + 1) R) :
 
 > ## Action on ring operations and generators
 
-`CPoly.CMvPolynomial.partialEvalFirst_zero` (theorem, [line 148](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L148))
+`CPoly.CMvPolynomial.partialEvalFirst_zero` (theorem, [line 148](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L148))
 
 > Fixing variable `0` sends `0` to `0`.
 
@@ -67,7 +67,7 @@ theorem partialEvalFirst_zero (a : R) :
     partialEvalFirst a (0 : CMvPolynomial (n + 1) R) = 0
 ```
 
-`CPoly.CMvPolynomial.partialEvalFirst_one` (theorem, [line 154](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L154))
+`CPoly.CMvPolynomial.partialEvalFirst_one` (theorem, [line 154](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L154))
 
 > Fixing variable `0` sends `1` to `1`.
 
@@ -76,7 +76,7 @@ theorem partialEvalFirst_one (a : R) :
     partialEvalFirst a (1 : CMvPolynomial (n + 1) R) = 1
 ```
 
-`CPoly.CMvPolynomial.partialEvalFirst_add` (theorem, [line 160](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L160))
+`CPoly.CMvPolynomial.partialEvalFirst_add` (theorem, [line 160](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L160))
 
 > Fixing variable `0` commutes with addition.
 
@@ -85,7 +85,7 @@ theorem partialEvalFirst_add (a : R) (p q : CMvPolynomial (n + 1) R) :
     partialEvalFirst a (p + q) = partialEvalFirst a p + partialEvalFirst a q
 ```
 
-`CPoly.CMvPolynomial.partialEvalFirst_mul` (theorem, [line 166](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L166))
+`CPoly.CMvPolynomial.partialEvalFirst_mul` (theorem, [line 166](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L166))
 
 > Fixing variable `0` commutes with multiplication.
 
@@ -94,7 +94,7 @@ theorem partialEvalFirst_mul (a : R) (p q : CMvPolynomial (n + 1) R) :
     partialEvalFirst a (p * q) = partialEvalFirst a p * partialEvalFirst a q
 ```
 
-`CPoly.CMvPolynomial.partialEvalFirst_C` (theorem, [line 172](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L172))
+`CPoly.CMvPolynomial.partialEvalFirst_C` (theorem, [line 172](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L172))
 
 > Fixing variable `0` leaves a constant unchanged.
 
@@ -103,7 +103,7 @@ theorem partialEvalFirst_C (a c : R) :
     partialEvalFirst a (C c : CMvPolynomial (n + 1) R) = C c
 ```
 
-`CPoly.CMvPolynomial.partialEvalFirst_X_zero` (theorem, [line 178](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L178))
+`CPoly.CMvPolynomial.partialEvalFirst_X_zero` (theorem, [line 178](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L178))
 
 > Fixing variable `0` to `a` turns `X 0` into the constant `a`.
 
@@ -112,7 +112,7 @@ theorem partialEvalFirst_X_zero (a : R) :
     partialEvalFirst a (X 0 : CMvPolynomial (n + 1) R) = C a
 ```
 
-`CPoly.CMvPolynomial.partialEvalFirst_X_succ` (theorem, [line 184](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L184))
+`CPoly.CMvPolynomial.partialEvalFirst_X_succ` (theorem, [line 184](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L184))
 
 > Fixing variable `0` shifts every other variable down by one.
 
@@ -121,7 +121,7 @@ theorem partialEvalFirst_X_succ (a : R) (j : Fin n) :
     partialEvalFirst a (X j.succ : CMvPolynomial (n + 1) R) = X j
 ```
 
-`CPoly.CMvPolynomial.partialEvalFirst_neg` (theorem, [line 194](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L194))
+`CPoly.CMvPolynomial.partialEvalFirst_neg` (theorem, [line 194](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L194))
 
 > Fixing variable `0` commutes with negation.
 
@@ -130,7 +130,7 @@ theorem partialEvalFirst_neg (a : R) (p : CMvPolynomial (n + 1) R) :
     partialEvalFirst a (-p) = -partialEvalFirst a p
 ```
 
-`CPoly.CMvPolynomial.partialEvalFirst_sub` (theorem, [line 200](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L200))
+`CPoly.CMvPolynomial.partialEvalFirst_sub` (theorem, [line 200](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L200))
 
 > Fixing variable `0` commutes with subtraction.
 
@@ -141,7 +141,7 @@ theorem partialEvalFirst_sub (a : R) (p q : CMvPolynomial (n + 1) R) :
 
 > ## Evaluation lemma
 
-`CPoly.CMvPolynomial.partialEvalFirst_eval` (theorem, [line 209](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L209))
+`CPoly.CMvPolynomial.partialEvalFirst_eval` (theorem, [line 209](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L209))
 
 > `partialEvalFirst a p` correctly implements partial evaluation.
 
@@ -152,7 +152,7 @@ theorem partialEvalFirst_eval (a : R) (p : CMvPolynomial (n + 1) R) (v : Fin n �
 
 > ## Degree preservation
 
-`CPoly.CMvPolynomial.partialEvalFirst_degreeOf_le` (theorem, [line 236](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L236))
+`CPoly.CMvPolynomial.partialEvalFirst_degreeOf_le` (theorem, [line 236](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L236))
 
 > `partialEvalFirst` preserves degree bounds for each remaining variable.
 
@@ -163,7 +163,7 @@ theorem partialEvalFirst_degreeOf_le [Nontrivial R] {deg : ℕ} (a : R)
     ∀ mono ∈ Lawful.monomials (partialEvalFirst a p), mono.degreeOf i ≤ deg
 ```
 
-`CPoly.CMvPolynomial.degreeOf_partialEvalFirst_le` (theorem, [line 276](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean#L276))
+`CPoly.CMvPolynomial.degreeOf_partialEvalFirst_le` (theorem, [line 276](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean#L276))
 
 > Fixing variable `0` does not raise the degree of a remaining variable: the degree of
 > `partialEvalFirst a p` in variable `j` is at most the degree of `p` in variable `j.succ`.
@@ -179,5 +179,5 @@ theorem degreeOf_partialEvalFirst_le (a : R) (j : Fin n) (p : CMvPolynomial (n +
 
 ## Sources
 
-- [CompPoly/Multivariate/PartialEval.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/PartialEval.lean)
+- [CompPoly/Multivariate/PartialEval.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/PartialEval.lean)
 - [Declaration ledger](../../../sources/comppoly/CompPoly.Multivariate.PartialEval.json)

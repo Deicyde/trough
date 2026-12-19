@@ -7,9 +7,9 @@ proof: formalized
 
 # Bit-reversal identities for interleaving reversed blocks
 
-`CompPoly.Univariate.NTTFast.Packed.BitReversal`, in [CompPoly/Univariate/NTTFast/Packed/BitReversal.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/BitReversal.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.BitReversal`, in [CompPoly/Univariate/NTTFast/Packed/BitReversal.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/BitReversal.lean), by Gregor Mitscha-Baude.
 
-`CompPoly.CPolynomial.NTTFast.Packed.bitRevNat_concat` (theorem, [line 17](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/BitReversal.lean#L17))
+`CompPoly.CPolynomial.NTTFast.Packed.bitRevNat_concat` (theorem, [line 17](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/BitReversal.lean#L17))
 
 > Reversing concatenated low and high bit groups reverses each group and swaps their positions.
 
@@ -29,5 +29,5 @@ theorem bitRevNat_concat (high low x y : Nat) (hy : y < 2 ^ low) :
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/BitReversal.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/BitReversal.lean)
+- [CompPoly/Univariate/NTTFast/Packed/BitReversal.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/BitReversal.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.BitReversal.json)

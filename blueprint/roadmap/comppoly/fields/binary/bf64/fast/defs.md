@@ -7,7 +7,7 @@ proof: formalized
 
 # Fast `GF(2^64)` arithmetic: runtime definitions (zero-import)
 
-`CompPoly.Fields.Binary.BF64.Fast.Defs`, in [CompPoly/Fields/Binary/BF64/Fast/Defs.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean), by Quang Dao.
+`CompPoly.Fields.Binary.BF64.Fast.Defs`, in [CompPoly/Fields/Binary/BF64/Fast/Defs.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean), by Quang Dao.
 
 > The runtime kernel behind `BF64`. An element of `GF(2)[X] / (X^64 + X^4 + X^3 + X + 1)` is a
 > `UInt64` word whose bit `i` is the coefficient of `X^i`.
@@ -27,7 +27,7 @@ proof: formalized
 > `CompPoly.Fields.Binary.Common.WordDefs`, so a native executable can link the kernel without
 > compiling Mathlib to C.
 
-`BF64.Fast.foldLo` (definition, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L39))
+`BF64.Fast.foldLo` (definition, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L39))
 
 > The low 64 bits of the product of `h` with `X^4 + X^3 + X + 1`.
 
@@ -35,7 +35,7 @@ proof: formalized
 def foldLo (h : UInt64) : UInt64
 ```
 
-`BF64.Fast.foldHi` (definition, [line 43](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L43))
+`BF64.Fast.foldHi` (definition, [line 43](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L43))
 
 > The bits of the product of `h` with `X^4 + X^3 + X + 1` above bit 63, shifted down by 64.
 > The result is below `2 ^ 4`.
@@ -44,7 +44,7 @@ def foldLo (h : UInt64) : UInt64
 def foldHi (h : UInt64) : UInt64
 ```
 
-`BF64.Fast.reduce` (definition, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L46))
+`BF64.Fast.reduce` (definition, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L46))
 
 > Reduce the 128-bit carry-less product `lo + hi X^64` modulo `X^64 + X^4 + X^3 + X + 1`.
 
@@ -52,7 +52,7 @@ def foldHi (h : UInt64) : UInt64
 def reduce (lo hi : UInt64) : UInt64
 ```
 
-`BF64.Fast.mul` (definition, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L49))
+`BF64.Fast.mul` (definition, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L49))
 
 > Multiplication: the low and high words of the carry-less product, then `reduce`.
 
@@ -60,7 +60,7 @@ def reduce (lo hi : UInt64) : UInt64
 def mul (a b : UInt64) : UInt64
 ```
 
-`BF64.Fast.square` (definition, [line 54](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L54))
+`BF64.Fast.square` (definition, [line 54](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L54))
 
 > Squaring: spread each 32-bit half of the word into one word of the carry-less square,
 > then `reduce`.
@@ -69,7 +69,7 @@ def mul (a b : UInt64) : UInt64
 def square (a : UInt64) : UInt64
 ```
 
-`BF64.Fast.powTwoPow` (definition, [line 57](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L57))
+`BF64.Fast.powTwoPow` (definition, [line 57](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L57))
 
 > `a ^ (2 ^ k)`, by repeated squaring.
 
@@ -77,7 +77,7 @@ def square (a : UInt64) : UInt64
 def powTwoPow (a : UInt64) : Nat → UInt64
 ```
 
-`BF64.Fast.inv` (definition, [line 63](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L63))
+`BF64.Fast.inv` (definition, [line 63](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L63))
 
 > Inversion by the Itoh–Tsujii addition chain of `BF64.invItohTsujii`. Zero maps to zero,
 > and a nonzero `a` maps to `a ^ (2 ^ 64 - 2)`.
@@ -86,7 +86,7 @@ def powTwoPow (a : UInt64) : Nat → UInt64
 def inv (a : UInt64) : UInt64
 ```
 
-`BF64.Fast.npowGo` (definition, [line 79](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L79))
+`BF64.Fast.npowGo` (definition, [line 79](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L79))
 
 > `acc * base ^ n`, by binary exponentiation from the low bit of `n`.
 
@@ -94,7 +94,7 @@ def inv (a : UInt64) : UInt64
 def npowGo (acc base : UInt64) (n : Nat) : UInt64
 ```
 
-`BF64.Fast.npow` (definition, [line 87](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L87))
+`BF64.Fast.npow` (definition, [line 87](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean#L87))
 
 > `a ^ n`, by binary exponentiation.
 
@@ -108,5 +108,5 @@ def npow (a : UInt64) (n : Nat) : UInt64
 
 ## Sources
 
-- [CompPoly/Fields/Binary/BF64/Fast/Defs.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Fast/Defs.lean)
+- [CompPoly/Fields/Binary/BF64/Fast/Defs.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Fast/Defs.lean)
 - [Declaration ledger](../../../../../../sources/comppoly/CompPoly.Fields.Binary.BF64.Fast.Defs.json)

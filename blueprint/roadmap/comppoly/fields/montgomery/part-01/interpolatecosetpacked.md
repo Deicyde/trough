@@ -7,7 +7,7 @@ proof: formalized
 
 # Coset interpolation over packed words
 
-`CompPoly.Fields.Montgomery.InterpolateCosetPacked`, in [CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean), by Gregor Mitscha-Baude.
+`CompPoly.Fields.Montgomery.InterpolateCosetPacked`, in [CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean), by Gregor Mitscha-Baude.
 
 > `Montgomery.Native32.interpolateCosetPacked` is `interpolateCoset` on a row-major matrix of
 > Montgomery words in a `ByteArray`, Plonky3's layout, for any `Mont32Field p` with a quartic
@@ -31,7 +31,7 @@ proof: formalized
 > `interpolateCosetPacked_eq` proves the result equal to `interpolateCoset` on the decoded words for
 > every point off the coset.
 
-`Montgomery.Native32.Ext4.normK0` (definition, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L46))
+`Montgomery.Native32.Ext4.normK0` (definition, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L46))
 
 > `W z₂² - 2 W z₁ z₃`: `g₀(z - x) = t² + k₀` for `t = z₀ - x`.
 
@@ -39,7 +39,7 @@ proof: formalized
 def normK0 (z : Ext4 p) : FastField p
 ```
 
-`Montgomery.Native32.Ext4.normK1` (definition, [line 50](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L50))
+`Montgomery.Native32.Ext4.normK1` (definition, [line 50](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L50))
 
 > `-z₁² - W z₃²`: `g₁(z - x) = 2 z₂ t + k₁` for `t = z₀ - x`.
 
@@ -47,7 +47,7 @@ def normK0 (z : Ext4 p) : FastField p
 def normK1 (z : Ext4 p) : FastField p
 ```
 
-`Montgomery.Native32.Ext4.normAt` (definition, [line 54](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L54))
+`Montgomery.Native32.Ext4.normAt` (definition, [line 54](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L54))
 
 > The norm `g₀² - W g₁²` of `z - x` from `t = z₀ - x`, `t2 = t²` and the constants `k₀`, `k₁`
 > and `2 z₂`.
@@ -56,7 +56,7 @@ def normK1 (z : Ext4 p) : FastField p
 def normAt (k0 k1 z2x2 t t2 : FastField p) : FastField p
 ```
 
-`Montgomery.Native32.Ext4.twoW` (definition, [line 60](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L60))
+`Montgomery.Native32.Ext4.twoW` (definition, [line 60](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L60))
 
 > `2 W a`.
 
@@ -64,7 +64,7 @@ def normAt (k0 k1 z2x2 t t2 : FastField p) : FastField p
 def twoW (a : FastField p) : FastField p
 ```
 
-`Montgomery.Native32.Ext4.adj0` (definition, [line 63](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L63))
+`Montgomery.Native32.Ext4.adj0` (definition, [line 63](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L63))
 
 > `b₀` in `σ(z - x) (g₀ - g₁ X²) = b₀ + t b₁ + t² b₂ + t³`.
 
@@ -72,7 +72,7 @@ def twoW (a : FastField p) : FastField p
 def adj0 (z : Ext4 p) : Ext4 p
 ```
 
-`Montgomery.Native32.Ext4.adj1` (definition, [line 68](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L68))
+`Montgomery.Native32.Ext4.adj1` (definition, [line 68](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L68))
 
 > `b₁` in `σ(z - x) (g₀ - g₁ X²) = b₀ + t b₁ + t² b₂ + t³`.
 
@@ -80,7 +80,7 @@ def adj0 (z : Ext4 p) : Ext4 p
 def adj1 (z : Ext4 p) : Ext4 p
 ```
 
-`Montgomery.Native32.Ext4.adj2` (definition, [line 72](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L72))
+`Montgomery.Native32.Ext4.adj2` (definition, [line 72](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L72))
 
 > `b₂` in `σ(z - x) (g₀ - g₁ X²) = b₀ + t b₁ + t² b₂ + t³`.
 
@@ -88,7 +88,7 @@ def adj1 (z : Ext4 p) : Ext4 p
 def adj2 (z : Ext4 p) : Ext4 p
 ```
 
-`Montgomery.Native32.Quad` (structure, [line 84](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L84))
+`Montgomery.Native32.Quad` (structure, [line 84](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L84))
 
 > Four base-field sums: a column sum's coordinates over `b₀, b₁, b₂, 1`.
 
@@ -100,7 +100,7 @@ structure Quad (p : ℕ) [Mont32Field p] where
   s3 : FastField p
 ```
 
-`Montgomery.Native32.Quad.combine` (definition, [line 97](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L97))
+`Montgomery.Native32.Quad.combine` (definition, [line 97](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L97))
 
 > `s₀ b₀ + s₁ b₁ + s₂ b₂ + s₃` for the point `z`.
 
@@ -108,7 +108,7 @@ structure Quad (p : ℕ) [Mont32Field p] where
 def combine [Binomial4 p] (z : Ext4 p) (q : Quad p) : Ext4 p
 ```
 
-`Montgomery.Native32.decodeWords` (definition, [line 104](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L104))
+`Montgomery.Native32.decodeWords` (definition, [line 104](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L104))
 
 > The words of a byte array, as residues.
 
@@ -116,7 +116,7 @@ def combine [Binomial4 p] (z : Ext4 p) (q : Quad p) : Ext4 p
 def decodeWords (p : ℕ) [Mont32Field p] (b : ByteArray) : Array (FastField p)
 ```
 
-`Montgomery.Native32.InterpolatePacked.Acc` (abbreviation, [line 110](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L110))
+`Montgomery.Native32.InterpolatePacked.Acc` (abbreviation, [line 110](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L110))
 
 > A lazy column-sum accumulator.
 
@@ -124,7 +124,7 @@ def decodeWords (p : ℕ) [Mont32Field p] (b : ByteArray) : Array (FastField p)
 abbrev Acc (p : ℕ) [Mont32Field p] : Type
 ```
 
-`Montgomery.Native32.InterpolatePacked.blockRows` (definition, [line 113](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L113))
+`Montgomery.Native32.InterpolatePacked.blockRows` (definition, [line 113](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L113))
 
 > Rows per block.
 
@@ -132,7 +132,7 @@ abbrev Acc (p : ℕ) [Mont32Field p] : Type
 def blockRows : ℕ
 ```
 
-`Montgomery.Native32.InterpolatePacked.wordField` (definition, [line 116](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L116))
+`Montgomery.Native32.InterpolatePacked.wordField` (definition, [line 116](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L116))
 
 > A stored residue; a word from the modulus up reads as zero.
 
@@ -140,13 +140,13 @@ def blockRows : ℕ
 def wordField (p : ℕ) [P : Mont32Field p] (x : UInt32) : FastField p
 ```
 
-`Montgomery.Native32.InterpolatePacked.wordField_val` (theorem, [line 121](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L121))
+`Montgomery.Native32.InterpolatePacked.wordField_val` (theorem, [line 121](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L121))
 
 ```lean
 theorem wordField_val (x : FastField p) : wordField p x.val = x
 ```
 
-`Montgomery.Native32.InterpolatePacked.readField` (definition, [line 127](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L127))
+`Montgomery.Native32.InterpolatePacked.readField` (definition, [line 127](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L127))
 
 > Word `i + o` of a buffer of residues.
 
@@ -155,7 +155,7 @@ def readField (p : ℕ) [Mont32Field p] (b : @& ByteArray) (i o : USize)
     (h : 4 * (i.toNat + o.toNat) + 3 < b.size ∧ b.size < USize.size) : FastField p
 ```
 
-`Montgomery.Native32.InterpolatePacked.forward` (definition, [line 135](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L135))
+`Montgomery.Native32.InterpolatePacked.forward` (definition, [line 135](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L135))
 
 > `n` rows from row `i` of a block, from node `x`: store `x`, `t²`, the norm `N` of `z - x` and
 > the product `acc` of the norms before it at words `4 i, …, 4 i + 3`. Returns the buffer, the
@@ -167,7 +167,7 @@ def forward [Binomial4 p]
     ByteArray × FastField p × FastField p
 ```
 
-`Montgomery.Native32.InterpolatePacked.size_forward` (theorem, [line 146](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L146))
+`Montgomery.Native32.InterpolatePacked.size_forward` (theorem, [line 146](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L146))
 
 ```lean
 theorem size_forward [Binomial4 p] (ω z0 k0 k1 z2x2 : FastField p) (n : ℕ) (i : USize)
@@ -175,21 +175,21 @@ theorem size_forward [Binomial4 p] (ω z0 k0 k1 z2x2 : FastField p) (n : ℕ) (i
     (buf : ByteArray) : (forward ω z0 k0 k1 z2x2 n i x acc buf).1.size = buf.size
 ```
 
-`Montgomery.Native32.InterpolatePacked.usize_four_mul` (theorem, [line 153](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L153))
+`Montgomery.Native32.InterpolatePacked.usize_four_mul` (theorem, [line 153](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L153))
 
 ```lean
 theorem usize_four_mul (j : USize) (n : ℕ) (h : 16 * j.toNat ≤ n) (hn : n < USize.size) :
     (4 * j).toNat = 4 * j.toNat
 ```
 
-`Montgomery.Native32.InterpolatePacked.usize_add_lt` (theorem, [line 159](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L159))
+`Montgomery.Native32.InterpolatePacked.usize_add_lt` (theorem, [line 159](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L159))
 
 ```lean
 theorem usize_add_lt (a b : USize) (h : a.toNat + b.toNat < USize.size) :
     (a + b).toNat = a.toNat + b.toNat
 ```
 
-`Montgomery.Native32.InterpolatePacked.backward` (definition, [line 168](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L168))
+`Montgomery.Native32.InterpolatePacked.backward` (definition, [line 168](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L168))
 
 > `n` rows back from row `i` of a block: `inv` inverts the product of the norms before row `i`.
 > Row `i - 1`'s norm inverse is `inv` times its prefix product; its words become its weights
@@ -200,7 +200,7 @@ def backward (z0 : FastField p) : (n : ℕ) → (i : USize) → FastField p → 
     16 * i.toNat ≤ buf.size ∧ buf.size < USize.size ∧ n ≤ i.toNat → ByteArray
 ```
 
-`Montgomery.Native32.InterpolatePacked.size_backward` (theorem, [line 190](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L190))
+`Montgomery.Native32.InterpolatePacked.size_backward` (theorem, [line 190](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L190))
 
 ```lean
 theorem size_backward (z0 : FastField p) (n : ℕ) (i : USize) (inv : FastField p) (buf : ByteArray)
@@ -208,7 +208,7 @@ theorem size_backward (z0 : FastField p) (n : ℕ) (i : USize) (inv : FastField 
     (backward z0 n i inv buf h).size = buf.size
 ```
 
-`Montgomery.Native32.InterpolatePacked.dot1` (definition, [line 200](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L200))
+`Montgomery.Native32.InterpolatePacked.dot1` (definition, [line 200](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L200))
 
 > One column of `n` block rows: `e` steps through the column's words by `width`, `w` through
 > the rows' weights.
@@ -221,7 +221,7 @@ def dot1 (p : ℕ) [Mont32Field p] (evals buf : @& ByteArray) (width : USize) : 
       4 * (w.toNat + 4 * n) ≤ buf.size ∧ buf.size < USize.size → Quad p
 ```
 
-`Montgomery.Native32.InterpolatePacked.dot4` (definition, [line 233](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L233))
+`Montgomery.Native32.InterpolatePacked.dot4` (definition, [line 233](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L233))
 
 > Four adjacent columns of `n` block rows, sharing each row's weights.
 
@@ -234,20 +234,20 @@ def dot4 (p : ℕ) [Mont32Field p] (evals buf : @& ByteArray) (width : USize) : 
     Quad p × Quad p × Quad p × Quad p
 ```
 
-`Montgomery.Native32.InterpolatePacked.dot_bound` (theorem, [line 273](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L273))
+`Montgomery.Native32.InterpolatePacked.dot_bound` (theorem, [line 273](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L273))
 
 ```lean
 theorem dot_bound (row b width c r k : ℕ) (hr : r < b) (hc : c + k + 1 ≤ width) :
     row * width + c + r * width + k < (row + b) * width
 ```
 
-`Montgomery.Native32.InterpolatePacked.toUSize_toNat_of_lt` (theorem, [line 280](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L280))
+`Montgomery.Native32.InterpolatePacked.toUSize_toNat_of_lt` (theorem, [line 280](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L280))
 
 ```lean
 theorem toUSize_toNat_of_lt (a n : ℕ) (h : a < n) (hn : n < USize.size) : a.toUSize.toNat = a
 ```
 
-`Montgomery.Native32.InterpolatePacked.BlockFits` (definition, [line 285](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L285))
+`Montgomery.Native32.InterpolatePacked.BlockFits` (definition, [line 285](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L285))
 
 > The block's evaluation words and weights fit: rows `row, …, row + b - 1` of a
 > `width`-column matrix in `evals`, and `b` rows of weights in `buf`.
@@ -256,7 +256,7 @@ theorem toUSize_toNat_of_lt (a n : ℕ) (h : a < n) (hn : n < USize.size) : a.to
 def BlockFits (evals buf : ByteArray) (width row b : ℕ) : Prop
 ```
 
-`Montgomery.Native32.InterpolatePacked.blockFits_dot` (theorem, [line 289](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L289))
+`Montgomery.Native32.InterpolatePacked.blockFits_dot` (theorem, [line 289](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L289))
 
 ```lean
 theorem blockFits_dot {evals buf : ByteArray} {width row b : ℕ}
@@ -266,7 +266,7 @@ theorem blockFits_dot {evals buf : ByteArray} {width row b : ℕ}
       buf.size < USize.size
 ```
 
-`Montgomery.Native32.InterpolatePacked.addColumns4` (definition, [line 306](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L306))
+`Montgomery.Native32.InterpolatePacked.addColumns4` (definition, [line 306](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L306))
 
 > Add the block's sums of the four columns from `c` into `sums`.
 
@@ -276,7 +276,7 @@ def addColumns4 (p : ℕ) [Mont32Field p] (evals buf : @& ByteArray) (width row 
     Array (Quad p)
 ```
 
-`Montgomery.Native32.InterpolatePacked.columns4` (definition, [line 317](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L317))
+`Montgomery.Native32.InterpolatePacked.columns4` (definition, [line 317](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L317))
 
 > Add the block's sums of `g` groups of four columns from column `c` into `sums`.
 
@@ -286,7 +286,7 @@ def columns4 (p : ℕ) [Mont32Field p] (evals buf : @& ByteArray) (width row b :
     (g c : ℕ) → c + 4 * g ≤ width → Array (Quad p) → Array (Quad p)
 ```
 
-`Montgomery.Native32.InterpolatePacked.addColumn` (definition, [line 327](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L327))
+`Montgomery.Native32.InterpolatePacked.addColumn` (definition, [line 327](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L327))
 
 > Add the block's sum of column `c` into `sums`.
 
@@ -296,7 +296,7 @@ def addColumn (p : ℕ) [Mont32Field p] (evals buf : @& ByteArray) (width row b 
     Array (Quad p)
 ```
 
-`Montgomery.Native32.InterpolatePacked.columns1` (definition, [line 338](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L338))
+`Montgomery.Native32.InterpolatePacked.columns1` (definition, [line 338](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L338))
 
 > Add the block's sums of `k` single columns from column `c` into `sums`.
 
@@ -306,7 +306,7 @@ def columns1 (p : ℕ) [Mont32Field p] (evals buf : @& ByteArray) (width row b :
     (k c : ℕ) → c + k ≤ width → Array (Quad p) → Array (Quad p)
 ```
 
-`Montgomery.Native32.InterpolatePacked.blocks` (definition, [line 348](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L348))
+`Montgomery.Native32.InterpolatePacked.blocks` (definition, [line 348](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L348))
 
 > Blocks of rows from `row` up to `hi`, `k` of them, from node `x`.
 
@@ -317,7 +317,7 @@ def blocks [Binomial4 p] (evals : @& ByteArray) (ω z0 k0 k1 z2x2 : FastField p)
       buf.size = 16 * blockRows → Array (Quad p)
 ```
 
-`Montgomery.Native32.InterpolatePacked.leaf` (definition, [line 378](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L378))
+`Montgomery.Native32.InterpolatePacked.leaf` (definition, [line 378](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L378))
 
 > The column sums of rows `lo, …, hi - 1`.
 
@@ -326,7 +326,7 @@ def leaf [Binomial4 p] (evals : @& ByteArray) (ω s : FastField p) (z : Ext4 p) 
     (h : lo ≤ hi ∧ 4 * (hi * width) ≤ evals.size ∧ evals.size < USize.size) : Array (Quad p)
 ```
 
-`Montgomery.Native32.InterpolatePacked.join` (definition, [line 386](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L386))
+`Montgomery.Native32.InterpolatePacked.join` (definition, [line 386](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L386))
 
 > Add the lower half's sums, computed by the caller, to the upper half's task.
 
@@ -335,7 +335,7 @@ def join (upper : Task (Array (Quad p))) (low : Unit → Array
     (Quad p)) : Array (Quad p)
 ```
 
-`Montgomery.Native32.InterpolatePacked.tree` (definition, [line 394](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L394))
+`Montgomery.Native32.InterpolatePacked.tree` (definition, [line 394](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L394))
 
 > The column sums of rows `lo, …, hi - 1` over `2 ^ depth` tasks; the caller takes the lowest
 > range.
@@ -345,7 +345,7 @@ def tree [Binomial4 p] (evals : ByteArray) (ω s : FastField p) (z : Ext4 p) (wi
     (h : lo ≤ hi ∧ 4 * (hi * width) ≤ evals.size ∧ evals.size < USize.size) : ℕ → Array (Quad p)
 ```
 
-`Montgomery.Native32.InterpolatePacked.run` (definition, [line 407](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L407))
+`Montgomery.Native32.InterpolatePacked.run` (definition, [line 407](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L407))
 
 > `interpolateCoset` on a row-major `2^logN × width` matrix of Montgomery words, over up to
 > `2 ^ logTasks` tasks.
@@ -355,7 +355,7 @@ def run [Binomial4 p] (logN : ℕ) (ω s : FastField p) (width : ℕ) (evals : B
     (z : Ext4 p) (logTasks : ℕ) : Array (Ext4 p)
 ```
 
-`Montgomery.Native32.PackedInterpolation` (class, [line 420](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L420))
+`Montgomery.Native32.PackedInterpolation` (class, [line 420](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L420))
 
 > `InterpolatePacked.run` as compiled for one field: an instance sets `run` to it at the
 > field's concrete modulus, where the compiler specializes the loops.
@@ -367,7 +367,7 @@ class PackedInterpolation (p : ℕ) [Mont32Field p] [Binomial4 p] where
   run_eq : run = InterpolatePacked.run := by rfl
 ```
 
-`Montgomery.Native32.interpolateCosetPacked` (definition, [line 429](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L429))
+`Montgomery.Native32.interpolateCosetPacked` (definition, [line 429](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean#L429))
 
 > `interpolateCoset` on a row-major `2^logN × width` matrix of Montgomery words, over up to
 > `2 ^ logTasks` tasks, with the field's compiled loops. Like `interpolateCoset`, it requires `z` off
@@ -385,5 +385,5 @@ def interpolateCosetPacked [Binomial4 p] [PackedInterpolation p] (logN : ℕ) (�
 
 ## Sources
 
-- [CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean)
+- [CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCosetPacked.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.Montgomery.InterpolateCosetPacked.json)

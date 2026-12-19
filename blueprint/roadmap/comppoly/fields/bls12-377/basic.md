@@ -7,24 +7,24 @@ proof: formalized
 
 # The BLS12-377 scalar prime field
 
-`CompPoly.Fields.BLS12_377.Basic`, in [CompPoly/Fields/BLS12_377/Basic.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Basic.lean), by Quang Dao.
+`CompPoly.Fields.BLS12_377.Basic`, in [CompPoly/Fields/BLS12_377/Basic.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/BLS12_377/Basic.lean), by Quang Dao.
 
 > `r` of the BLS12-377 curve, 253-bit, 2-adicity 47
 > ([Zexe, BCGMMW18](https://eprint.iacr.org/2018/962)).
 
-`BLS12_377.scalarFieldSize` (definition, [line 22](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Basic.lean#L22))
+`BLS12_377.scalarFieldSize` (definition, [line 22](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/BLS12_377/Basic.lean#L22))
 
 ```lean
 def scalarFieldSize : Nat
 ```
 
-`BLS12_377.ScalarField` (abbreviation, [line 25](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Basic.lean#L25))
+`BLS12_377.ScalarField` (abbreviation, [line 25](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/BLS12_377/Basic.lean#L25))
 
 ```lean
 abbrev ScalarField
 ```
 
-`BLS12_377.ScalarField_is_prime` (theorem, [line 27](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Basic.lean#L27))
+`BLS12_377.ScalarField_is_prime` (theorem, [line 27](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/BLS12_377/Basic.lean#L27))
 
 ```lean
 theorem ScalarField_is_prime : Nat.Prime scalarFieldSize
@@ -40,5 +40,5 @@ Its statements use no other CompPoly module's declarations.
 
 ## Sources
 
-- [CompPoly/Fields/BLS12_377/Basic.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/BLS12_377/Basic.lean)
+- [CompPoly/Fields/BLS12_377/Basic.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/BLS12_377/Basic.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Fields.BLS12_377.Basic.json)

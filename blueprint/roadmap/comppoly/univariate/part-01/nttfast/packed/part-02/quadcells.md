@@ -7,9 +7,9 @@ proof: formalized
 
 # Explicit-length batches of independent radix-four cells
 
-`CompPoly.Univariate.NTTFast.Packed.QuadCells`, in [CompPoly/Univariate/NTTFast/Packed/QuadCells.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.QuadCells`, in [CompPoly/Univariate/NTTFast/Packed/QuadCells.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean), by Gregor Mitscha-Baude.
 
-`CompPoly.CPolynomial.NTTFast.Packed.quadCells` (definition, [line 18](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean#L18))
+`CompPoly.CPolynomial.NTTFast.Packed.quadCells` (definition, [line 18](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean#L18))
 
 > Execute an explicit number of cells while keeping the twiddle stride fixed.
 
@@ -18,7 +18,7 @@ def quadCells [Zero R] [Add R] [Sub R] [Mul R]
     (th tl : Array R) (q j i0 i1 i2 i3 : Nat) (a : Array R) : Nat → Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.size_quadCells` (theorem, [line 28](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean#L28))
+`CompPoly.CPolynomial.NTTFast.Packed.size_quadCells` (theorem, [line 28](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean#L28))
 
 > Executing a batch preserves the working array's size.
 
@@ -28,7 +28,7 @@ theorem size_quadCells [Zero R] [Add R] [Sub R] [Mul R]
     (quadCells th tl q j i0 i1 i2 i3 a count).size = a.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_quadCells` (theorem, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean#L36))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_quadCells` (theorem, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean#L36))
 
 > A disjoint batch has the independent-cell coordinate formula.
 
@@ -41,7 +41,7 @@ theorem getD_quadCells [Field R] (th tl : Array R) (q j i0 i1 i2 i3 : Nat)
       quadValue th tl q j i0 i1 i2 i3 count a k
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.butterflyDIFRadix4Inner_eq_quadCells` (theorem, [line 50](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean#L50))
+`CompPoly.CPolynomial.NTTFast.Packed.butterflyDIFRadix4Inner_eq_quadCells` (theorem, [line 50](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean#L50))
 
 > The ordinary inner loop executes exactly its remaining number of cells.
 
@@ -52,7 +52,7 @@ theorem butterflyDIFRadix4Inner_eq_quadCells [Field R] (th tl : Array R)
       quadCells th tl q j i0 i1 i2 i3 a (q - j)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.quadCells_add` (theorem, [line 68](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean#L68))
+`CompPoly.CPolynomial.NTTFast.Packed.quadCells_add` (theorem, [line 68](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean#L68))
 
 > Splitting a batch after a fixed number of cells changes only the loop counters.
 
@@ -70,5 +70,5 @@ theorem quadCells_add [Zero R] [Add R] [Sub R] [Mul R] (th tl : Array R)
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/QuadCells.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean)
+- [CompPoly/Univariate/NTTFast/Packed/QuadCells.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/QuadCells.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.QuadCells.json)

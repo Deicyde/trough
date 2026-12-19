@@ -7,9 +7,9 @@ proof: formalized
 
 # Shape and identity invariants of twiddle tables
 
-`CompPoly.Univariate.NTTFast.Packed.Twiddles`, in [CompPoly/Univariate/NTTFast/Packed/Twiddles.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.Twiddles`, in [CompPoly/Univariate/NTTFast/Packed/Twiddles.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean), by Gregor Mitscha-Baude.
 
-`CompPoly.CPolynomial.NTTFast.Packed.TwiddleSizes` (definition, [line 21](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean#L21))
+`CompPoly.CPolynomial.NTTFast.Packed.TwiddleSizes` (definition, [line 21](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean#L21))
 
 > Every stored twiddle table has its stage's butterfly width.
 
@@ -17,7 +17,7 @@ proof: formalized
 def TwiddleSizes (logN : Nat) (tw : Array (Array (FastField p))) : Prop
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.TwiddleOnes` (definition, [line 25](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean#L25))
+`CompPoly.CPolynomial.NTTFast.Packed.TwiddleOnes` (definition, [line 25](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean#L25))
 
 > Every twiddle stage starts at the multiplicative identity.
 
@@ -25,7 +25,7 @@ def TwiddleSizes (logN : Nat) (tw : Array (Array (FastField p))) : Prop
 def TwiddleOnes (logN : Nat) (tw : Array (Array (FastField p))) : Prop
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.twiddle_zero_eq_one` (theorem, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean#L29))
+`CompPoly.CPolynomial.NTTFast.Packed.twiddle_zero_eq_one` (theorem, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean#L29))
 
 > A one-coordinate twiddle table beginning at one is the identity table.
 
@@ -34,7 +34,7 @@ theorem twiddle_zero_eq_one (tw : Array (FastField p))
     (hs : tw.size = 1) (hone : tw.getD 0 0 = 1) : tw = #[1]
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.twiddleTable_invariants` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean#L39))
+`CompPoly.CPolynomial.NTTFast.Packed.twiddleTable_invariants` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean#L39))
 
 > Ordinary cached domain twiddles satisfy both packed-stage invariants.
 
@@ -55,5 +55,5 @@ theorem twiddleTable_invariants (D : NTT.Domain (FastField p)) :
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/Twiddles.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean)
+- [CompPoly/Univariate/NTTFast/Packed/Twiddles.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Twiddles.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.Twiddles.json)

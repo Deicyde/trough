@@ -7,9 +7,9 @@ proof: formalized
 
 # Representation-preserving packed folds
 
-`CompPoly.Univariate.NTTFast.Packed.Folds`, in [CompPoly/Univariate/NTTFast/Packed/Folds.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Folds.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.Folds`, in [CompPoly/Univariate/NTTFast/Packed/Folds.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Folds.lean), by Gregor Mitscha-Baude.
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_map_encode` (theorem, [line 21](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Folds.lean#L21))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_map_encode` (theorem, [line 21](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Folds.lean#L21))
 
 > Reading a packed twiddle table agrees with packing the corresponding field table entry.
 
@@ -18,7 +18,7 @@ theorem getD_map_encode (tw : Array (Array (FastField p))) (stage : Nat) :
     (tw.map encode).getD stage ByteArray.empty = encode (tw.getD stage #[])
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.foldl_encode` (theorem, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Folds.lean#L29))
+`CompPoly.CPolynomial.NTTFast.Packed.foldl_encode` (theorem, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Folds.lean#L29))
 
 > A fold transports through packing while its field-array invariant is preserved.
 
@@ -33,7 +33,7 @@ theorem foldl_encode (xs : List Nat)
     xs.foldl raw (encode a) = encode (xs.foldl field a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.foldl_invariant` (theorem, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Folds.lean#L46))
+`CompPoly.CPolynomial.NTTFast.Packed.foldl_invariant` (theorem, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Folds.lean#L46))
 
 > A sequential fold preserves any invariant maintained by each visited step.
 
@@ -49,5 +49,5 @@ theorem foldl_invariant (xs : List ι) (p : α → Prop) (f : α → ι → α)
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/Folds.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Folds.lean)
+- [CompPoly/Univariate/NTTFast/Packed/Folds.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Folds.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.Folds.json)

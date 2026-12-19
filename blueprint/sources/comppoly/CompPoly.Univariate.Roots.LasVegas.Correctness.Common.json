@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CompPoly",
  "repo": "Verified-zkEVM/CompPoly",
- "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
  "module": "CompPoly.Univariate.Roots.LasVegas.Correctness.Common",
  "file": "CompPoly/Univariate/Roots/LasVegas/Correctness/Common.lean",
  "public": [

@@ -2,7 +2,7 @@
 
 27 modules under `CompPoly/Fields/Binary/Tower/`, with 731 public declarations.
 
-These modules declare nothing public by name, so they have no article: [`CompPoly.Fields.Binary.Tower.Basic`](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Tower/Basic.lean), [`CompPoly.Fields.Binary.Tower.Impl`](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Tower/Impl.lean), [`CompPoly.Fields.Binary.Tower.Prelude`](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Tower/Prelude.lean) and [`CompPoly.Fields.Binary.Tower.TensorAlgebra`](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Tower/TensorAlgebra.lean).
+These modules declare nothing public by name, so they have no article: [`CompPoly.Fields.Binary.Tower.Basic`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Tower/Basic.lean), [`CompPoly.Fields.Binary.Tower.Impl`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Tower/Impl.lean), [`CompPoly.Fields.Binary.Tower.Prelude`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Tower/Prelude.lean) and [`CompPoly.Fields.Binary.Tower.TensorAlgebra`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Tower/TensorAlgebra.lean).
 
 - [Abstract](abstract/README.md)
 - [Serialization of the binary tower](bytes.md)

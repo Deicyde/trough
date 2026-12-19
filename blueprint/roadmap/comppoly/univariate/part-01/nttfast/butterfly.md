@@ -7,12 +7,12 @@ proof: formalized
 
 # Bounds-proved radix-four DIF butterflies
 
-`CompPoly.Univariate.NTTFast.Butterfly`, in [CompPoly/Univariate/NTTFast/Butterfly.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Butterfly`, in [CompPoly/Univariate/NTTFast/Butterfly.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean), by Gregor Mitscha-Baude.
 
 > Check array ranges once per stage and use machine-word indices inside the loop.
 > The refinement theorems preserve the existing total functions, including invalid ranges.
 
-`CompPoly.CPolynomial.NTTFast.Plan.boundedDIF` (definition, [line 21](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L21))
+`CompPoly.CPolynomial.NTTFast.Plan.boundedDIF` (definition, [line 21](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L21))
 
 > DIF inner loop with array bounds checked once by its caller.
 
@@ -23,7 +23,7 @@ def boundedDIF [Add R] [Sub R] [Mul R] (th tl : Array R) (limit j i0 i1 i2 i3 : 
       i2 + (limit - j) ≤ a.size ∧ i3 + (limit - j) ≤ a.size) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.boundedDIF_eq` (theorem, [line 52](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L52))
+`CompPoly.CPolynomial.NTTFast.Plan.boundedDIF_eq` (theorem, [line 52](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L52))
 
 > Bounds proofs change execution costs, not butterfly results.
 
@@ -36,14 +36,14 @@ theorem boundedDIF_eq [Field R] (th tl : Array R) (limit j i0 i1 i2 i3 : Nat) (a
       butterflyDIFRadix4Inner th tl limit j i0 i1 i2 i3 a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.usize_add_one` (theorem, [line 80](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L80))
+`CompPoly.CPolynomial.NTTFast.Plan.usize_add_one` (theorem, [line 80](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L80))
 
 ```lean
 theorem usize_add_one (i : USize) (h : i.toNat + 1 < USize.size) :
     (i + 1).toNat = i.toNat + 1
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.boundedUDIF` (definition, [line 85](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L85))
+`CompPoly.CPolynomial.NTTFast.Plan.boundedUDIF` (definition, [line 85](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L85))
 
 > Machine-word indices for the bounds-proved butterfly loop.
 
@@ -58,7 +58,7 @@ def boundedUDIF [Add R] [Sub R] [Mul R] (th tl : Array R)
     (hu : a.size < USize.size ∧ th.size < USize.size) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.boundedUDIF_eq` (theorem, [line 129](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L129))
+`CompPoly.CPolynomial.NTTFast.Plan.boundedUDIF_eq` (theorem, [line 129](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L129))
 
 > Machine indices refine the natural-index implementation.
 
@@ -74,7 +74,7 @@ theorem boundedUDIF_eq [Field R] (th tl : Array R) (limit j i0 i1 i2 i3 : USize)
       boundedDIF th tl limit.toNat j.toNat i0.toNat i1.toNat i2.toNat i3.toNat a ht ha
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.checkedDIF` (definition, [line 160](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L160))
+`CompPoly.CPolynomial.NTTFast.Plan.checkedDIF` (definition, [line 160](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L160))
 
 > Use the checked loop for valid ranges, preserving the general API otherwise.
 
@@ -83,7 +83,7 @@ def checkedDIF [Field R] (th tl : Array R)
     (limit j i0 i1 i2 i3 : Nat) (a : Array R) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.checkedDIF_eq` (theorem, [line 176](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L176))
+`CompPoly.CPolynomial.NTTFast.Plan.checkedDIF_eq` (theorem, [line 176](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L176))
 
 > The range-checked entry point preserves the existing total function.
 
@@ -94,7 +94,7 @@ theorem checkedDIF_eq [Field R] (th tl : Array R)
       butterflyDIFRadix4Inner th tl limit j i0 i1 i2 i3 a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.checkedBlocks` (definition, [line 192](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L192))
+`CompPoly.CPolynomial.NTTFast.Plan.checkedBlocks` (definition, [line 192](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L192))
 
 > Process independent radix-four blocks through the checked inner loop.
 
@@ -103,7 +103,7 @@ def checkedBlocks [Field R] (th tl : Array R) (blockSize quarter blocks block : 
     (a : Array R) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.checkedBlocks_eq` (theorem, [line 204](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L204))
+`CompPoly.CPolynomial.NTTFast.Plan.checkedBlocks_eq` (theorem, [line 204](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L204))
 
 > Block traversal retains the original butterfly schedule.
 
@@ -113,7 +113,7 @@ theorem checkedBlocks_eq [Field R] (th tl : Array R) (blockSize quarter blocks b
       butterflyDIFRadix4Blocks th tl blockSize quarter blocks block a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.size_boundedUDIF` (theorem, [line 215](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L215))
+`CompPoly.CPolynomial.NTTFast.Plan.size_boundedUDIF` (theorem, [line 215](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L215))
 
 > Machine-index butterflies preserve the array length.
 
@@ -123,7 +123,7 @@ theorem size_boundedUDIF [Add R] [Sub R] [Mul R] (th tl : Array R)
     (boundedUDIF th tl limit j i0 i1 i2 i3 a ht ha hu).size = a.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.stageUBlocksDIF` (definition, [line 230](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L230))
+`CompPoly.CPolynomial.NTTFast.Plan.stageUBlocksDIF` (definition, [line 230](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L230))
 
 > Machine-index block traversal, with the complete stage range checked once.
 
@@ -134,7 +134,7 @@ def stageUBlocksDIF [Add R] [Sub R] [Mul R] (th tl : Array R) (q base : USize) (
     (remaining : Nat) (ha : base.toNat + remaining * (4 * q.toNat) ≤ a.size) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.stageUBlocksDIF_eq` (theorem, [line 264](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L264))
+`CompPoly.CPolynomial.NTTFast.Plan.stageUBlocksDIF_eq` (theorem, [line 264](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L264))
 
 > Hoisting range checks preserves the complete block traversal.
 
@@ -146,7 +146,7 @@ theorem stageUBlocksDIF_eq [Field R] (th tl : Array R) (q base : USize) (a : Arr
       butterflyDIFRadix4Blocks th tl (4 * q.toNat) q.toNat (block + remaining) block a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.unitUBlocksDIF` (definition, [line 299](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L299))
+`CompPoly.CPolynomial.NTTFast.Plan.unitUBlocksDIF` (definition, [line 299](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L299))
 
 > Radix-four blocks with the three unit-twiddle products removed.
 
@@ -156,7 +156,7 @@ def unitUBlocksDIF [Add R] [Sub R] [Mul R] (w : R) (base : USize) (a : Array R)
     (ha : base.toNat + 4 * remaining ≤ a.size) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.unitUBlocksDIF_eq` (theorem, [line 337](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L337))
+`CompPoly.CPolynomial.NTTFast.Plan.unitUBlocksDIF_eq` (theorem, [line 337](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L337))
 
 > Unit-twiddle blocks compute the same checked butterflies.
 
@@ -170,7 +170,7 @@ theorem unitUBlocksDIF_eq [Field R] (th tl : Array R) (base : USize) (a : Array 
         (by simpa only [USize.toNat_one, Nat.mul_comm] using ha)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.stageBlocksDIF` (definition, [line 366](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L366))
+`CompPoly.CPolynomial.NTTFast.Plan.stageBlocksDIF` (definition, [line 366](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L366))
 
 > Check a complete radix-four stage before its machine-index traversal.
 
@@ -179,7 +179,7 @@ def stageBlocksDIF [Field R] [DecidableEq R] (th tl : Array R)
     (blockSize quarter blocks block : Nat) (a : Array R) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.stageBlocksDIF_eq` (theorem, [line 392](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L392))
+`CompPoly.CPolynomial.NTTFast.Plan.stageBlocksDIF_eq` (theorem, [line 392](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L392))
 
 ```lean
 theorem stageBlocksDIF_eq [Field R] [DecidableEq R] (th tl : Array R)
@@ -188,7 +188,7 @@ theorem stageBlocksDIF_eq [Field R] [DecidableEq R] (th tl : Array R)
       checkedBlocks th tl blockSize quarter blocks block a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.checkedStages` (definition, [line 417](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L417))
+`CompPoly.CPolynomial.NTTFast.Plan.checkedStages` (definition, [line 417](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L417))
 
 > …
 
@@ -197,7 +197,7 @@ def checkedStages [Field R] [DecidableEq R] (D : NTT.Domain R) (tw : Array (Arra
     (a : Array R) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Plan.checkedStages_eq` (theorem, [line 432](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean#L432))
+`CompPoly.CPolynomial.NTTFast.Plan.checkedStages_eq` (theorem, [line 432](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean#L432))
 
 > …
 
@@ -213,5 +213,5 @@ theorem checkedStages_eq [Field R] [DecidableEq R] (D : NTT.Domain R)
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Butterfly.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Butterfly.lean)
+- [CompPoly/Univariate/NTTFast/Butterfly.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Butterfly.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Butterfly.json)

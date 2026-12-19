@@ -1,14 +1,14 @@
 {"stats":
- {"theorems_with_proof": 20500,
-  "theorems": 20500,
-  "statement_edges": 1749,
-  "requested": 7808,
-  "proof_edges": 849,
+ {"theorems_with_proof": 21340,
+  "theorems": 21340,
+  "statement_edges": 1759,
+  "requested": 7834,
+  "proof_edges": 843,
   "private": 23,
-  "modules": 482,
+  "modules": 485,
   "missing": 0},
  "schema": "trough-library-deps/v1",
- "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
  "private":
  ["CompPoly.CPolynomial.NTTFast.Packed.Unrolled.Dialect",
   "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.add",
@@ -764,8 +764,7 @@
     "CompPoly.Univariate.NTTFast.Packed.CosetLde",
     "CompPoly.Univariate.NTTFast.Packed.Native"],
    "proof":
-   ["CompPoly.Univariate.NTT.Transform",
-    "CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
+   ["CompPoly.Univariate.NTTFast.Packed.ArrayLemmas",
     "CompPoly.Univariate.NTTFast.Packed.FieldStorage",
     "CompPoly.Univariate.NTTFast.Packed.NativeOrder",
     "CompPoly.Univariate.NTTFast.Packed.NativeOrderCorrectness",
@@ -1456,6 +1455,8 @@
     "CompPoly.ToMathlib.MvPolynomial.Nullstellensatz"]},
   "CompPoly.Multilinear.TransformEquiv":
   {"statement": ["CompPoly.Multilinear.Basic"], "proof": ["CompPoly.Data.Nat.Bitwise"]},
+  "CompPoly.Multilinear.Restriction":
+  {"statement": ["CompPoly.Data.Vector.Basic", "CompPoly.Multilinear.Basic"], "proof": []},
   "CompPoly.Multilinear.ManyEval.Correctness":
   {"statement": ["CompPoly.Multilinear.Basic", "CompPoly.Multilinear.ManyEval.Basic"], "proof": []},
   "CompPoly.Multilinear.ManyEval.Basic": {"statement": ["CompPoly.Multilinear.Basic"], "proof": []},
@@ -1533,10 +1534,10 @@
     "CompPoly.LinearAlgebra.PolynomialMatrix.Degree",
     "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohann",
     "CompPoly.LinearAlgebra.PolynomialMatrix.RowSpan",
+    "CompPoly.LinearAlgebra.PolynomialMatrix.Shifted",
     "CompPoly.Univariate.Basic"],
    "proof":
-   ["CompPoly.LinearAlgebra.PolynomialMatrix.Shifted",
-    "CompPoly.Univariate.ToPoly.Core",
+   ["CompPoly.Univariate.ToPoly.Core",
     "CompPoly.Univariate.ToPoly.Equiv",
     "CompPoly.Univariate.ToPoly.Impl"]},
   "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.Reduction":
@@ -1606,7 +1607,8 @@
     "CompPoly.LinearAlgebra.PolynomialMatrix.ShiftedReduction",
     "CompPoly.Univariate.Basic"],
    "proof":
-   ["CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.Minimal",
+   ["CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.Conflict",
+    "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.Minimal",
     "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.Reduction",
     "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.RowOps",
     "CompPoly.LinearAlgebra.PolynomialMatrix.RowSpan"]},
@@ -1616,7 +1618,7 @@
     "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohann",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Shifted",
     "CompPoly.Univariate.Basic"],
-   "proof": []},
+   "proof": ["CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.RowOps"]},
   "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.Combinations":
   {"statement":
    ["CompPoly.LinearAlgebra.PolynomialMatrix.Basic",
@@ -1653,13 +1655,13 @@
     "CompPoly.LinearAlgebra.PolynomialMatrix.Basic",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Degree",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Operations",
+    "CompPoly.LinearAlgebra.PolynomialMatrix.Shifted",
     "CompPoly.Univariate.Basic",
     "CompPoly.Univariate.Context",
     "CompPoly.Univariate.ToPoly.Core"],
    "proof":
    ["CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.RowOps",
     "CompPoly.LinearAlgebra.PolynomialMatrix.RowSpan",
-    "CompPoly.LinearAlgebra.PolynomialMatrix.Shifted",
     "CompPoly.LinearAlgebra.PolynomialMatrix.StrassenCorrectness",
     "CompPoly.Univariate.Raw.Core",
     "CompPoly.Univariate.ToPoly.Equiv",
@@ -1680,6 +1682,7 @@
    ["CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.KernelLeaf",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Basic",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Degree",
+    "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohann",
     "CompPoly.LinearAlgebra.PolynomialMatrix.RowSpan",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Shifted",
     "CompPoly.Univariate.Basic"],
@@ -1687,7 +1690,6 @@
    ["CompPoly.LinearAlgebra.Dense.RowArrayCorrectness",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.KernelLeafSoundness",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.XAdicSoundness",
-    "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohann",
     "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.Leading",
     "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.MatrixRows",
     "CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness.Measure",
@@ -1750,6 +1752,7 @@
   "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.Correctness":
   {"statement":
    ["CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.Basic",
+    "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.KernelLeaf",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.Recursion",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.XAdicSoundness",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Basic",
@@ -1761,7 +1764,6 @@
     "CompPoly.Univariate.Context"],
    "proof":
    ["CompPoly.LinearAlgebra.Dense.RowArrayCorrectness",
-    "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.KernelLeaf",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.KernelLeafCompleteness",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.KernelLeafSoundness",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.PMBasis.KernelLeafSpan",
@@ -1854,6 +1856,7 @@
    "proof": []},
   "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant": {"statement": [], "proof": []},
   "CompPoly.LinearAlgebra.PolynomialMatrix": {"statement": [], "proof": []},
+  "CompPoly.LinearAlgebra.Dense.Solve": {"statement": [], "proof": []},
   "CompPoly.LinearAlgebra.Dense.RrefShape":
   {"statement": ["CompPoly.LinearAlgebra.Dense.Basic", "CompPoly.LinearAlgebra.Dense.RowOps"],
    "proof":
@@ -2095,7 +2098,8 @@
   {"statement": ["CompPoly.Data.Polynomial.RabinCertificate"], "proof": []},
   "CompPoly.Fields.KoalaBear.Ext6.GaloisField":
   {"statement":
-   ["CompPoly.Fields.Extension.Bridge",
+   ["CompPoly.Fields.Extension.Arithmetic",
+    "CompPoly.Fields.Extension.Bridge",
     "CompPoly.Fields.Extension.Cardinality",
     "CompPoly.Fields.Extension.Field",
     "CompPoly.Fields.KoalaBear.Basic",
@@ -2535,6 +2539,8 @@
    ["CompPoly.Data.Fin.BigOperators",
     "CompPoly.Data.Polynomial.Frobenius",
     "CompPoly.Data.Polynomial.MonomialBasis"]},
+  "CompPoly.Fields.Binary.AdditiveNTT.MulX":
+  {"statement": ["CompPoly.Fields.Binary.AdditiveNTT.Coset"], "proof": []},
   "CompPoly.Fields.Binary.AdditiveNTT.Intermediate":
   {"statement":
    ["CompPoly.Data.Nat.Bitwise",
@@ -2793,7 +2799,6 @@
     "CompPoly.Bivariate.ToPoly",
     "CompPoly.Data.Array.Lemmas",
     "CompPoly.Data.List.Lemmas",
-    "CompPoly.LinearAlgebra.Dense.RowOpsCorrectness",
     "CompPoly.Univariate.Raw.Core",
     "CompPoly.Univariate.ToPoly.Core",
     "CompPoly.Univariate.ToPoly.Equiv",
@@ -2970,6 +2975,7 @@
    ["CompPoly.Bivariate.Basic",
     "CompPoly.Bivariate.GuruswamiSudan.Context",
     "CompPoly.Bivariate.GuruswamiSudan.Interpolation.LeeOSullivan.Algorithm",
+    "CompPoly.LinearAlgebra.PolynomialMatrix.Basic",
     "CompPoly.LinearAlgebra.PolynomialMatrix.ShiftedReduction",
     "CompPoly.Univariate.BatchEval.Context",
     "CompPoly.Univariate.Vanishing"],
@@ -2984,7 +2990,6 @@
     "CompPoly.Bivariate.GuruswamiSudan.Interpolation.LeeOSullivan.Correctness.Rows",
     "CompPoly.Bivariate.GuruswamiSudan.Interpolation.LeeOSullivan.Correctness.Selection",
     "CompPoly.Bivariate.GuruswamiSudan.Polynomial",
-    "CompPoly.LinearAlgebra.PolynomialMatrix.Basic",
     "CompPoly.LinearAlgebra.PolynomialMatrix.RowSpan",
     "CompPoly.LinearAlgebra.PolynomialMatrix.Shifted",
     "CompPoly.Univariate.Basic",
@@ -3025,11 +3030,11 @@
   {"statement":
    ["CompPoly.Bivariate.Basic",
     "CompPoly.Bivariate.GuruswamiSudan.Context",
+    "CompPoly.Bivariate.GuruswamiSudan.Interpolation.Basic",
     "CompPoly.Bivariate.GuruswamiSudan.Interpolation.LeeOSullivan.Algorithm",
     "CompPoly.Bivariate.GuruswamiSudan.Polynomial"],
    "proof":
    ["CompPoly.Bivariate.Deriv",
-    "CompPoly.Bivariate.GuruswamiSudan.Interpolation.Basic",
     "CompPoly.Bivariate.GuruswamiSudan.Interpolation.Dense.Correctness",
     "CompPoly.Bivariate.GuruswamiSudan.PolynomialCorrectness",
     "CompPoly.LinearAlgebra.Dense.Basic"]},
@@ -3504,7 +3509,7 @@
    ["CompPoly.Univariate.Basic", "CompPoly.Univariate.Raw.Core", "CompPoly.Univariate.Raw.Ops"],
    "proof": []}},
  "missing": [],
- "lean_githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+ "lean_githash": "8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
  "built":
  ["CompPoly.Bivariate.Basic",
   "CompPoly.Bivariate.Bytes",
@@ -3630,6 +3635,7 @@
   "CompPoly.Fields.Binary.AdditiveNTT.Executable",
   "CompPoly.Fields.Binary.AdditiveNTT.Impl",
   "CompPoly.Fields.Binary.AdditiveNTT.Intermediate",
+  "CompPoly.Fields.Binary.AdditiveNTT.MulX",
   "CompPoly.Fields.Binary.AdditiveNTT.NovelPolynomialBasis",
   "CompPoly.Fields.Binary.Aes.Arithmetic",
   "CompPoly.Fields.Binary.Aes.Basic",
@@ -3765,6 +3771,7 @@
   "CompPoly.LinearAlgebra.Dense.RowOpsCorrectness",
   "CompPoly.LinearAlgebra.Dense.RrefSemantics",
   "CompPoly.LinearAlgebra.Dense.RrefShape",
+  "CompPoly.LinearAlgebra.Dense.Solve",
   "CompPoly.LinearAlgebra.PolynomialMatrix",
   "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant",
   "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.Basic",
@@ -3809,6 +3816,7 @@
   "CompPoly.Multilinear.ManyEval",
   "CompPoly.Multilinear.ManyEval.Basic",
   "CompPoly.Multilinear.ManyEval.Correctness",
+  "CompPoly.Multilinear.Restriction",
   "CompPoly.Multilinear.TransformEquiv",
   "CompPoly.Multilinear.Unique",
   "CompPoly.Multivariate.Basic",

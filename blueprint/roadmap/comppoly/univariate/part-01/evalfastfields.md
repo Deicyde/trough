@@ -7,9 +7,9 @@ proof: formalized
 
 # Lazy arithmetic for parallel polynomial evaluation
 
-`CompPoly.Univariate.EvalFastFields`, in [CompPoly/Univariate/EvalFastFields.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.EvalFastFields`, in [CompPoly/Univariate/EvalFastFields.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean), by Gregor Mitscha-Baude.
 
-`Goldilocks.Fast.evalStep` (definition, [line 24](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L24))
+`Goldilocks.Fast.evalStep` (definition, [line 24](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L24))
 
 > Multiply a redundant accumulator by the point and add a canonical coefficient.
 
@@ -17,7 +17,7 @@ proof: formalized
 def evalStep (x : Field) (a : Field) (acc : UInt64) : UInt64
 ```
 
-`Goldilocks.Fast.evalLazyRange` (definition, [line 31](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L31))
+`Goldilocks.Fast.evalLazyRange` (definition, [line 31](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L31))
 
 > Normalize once, after evaluating the entire leaf.
 
@@ -25,7 +25,7 @@ def evalStep (x : Field) (a : Field) (acc : UInt64) : UInt64
 def evalLazyRange (p : Array Field) (x : Field) (lo hi : Nat) : Field
 ```
 
-`Goldilocks.Fast.evalLazyRange_eq` (theorem, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L46))
+`Goldilocks.Fast.evalLazyRange_eq` (theorem, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L46))
 
 > Lazy leaves represent the same field value as canonical Horner evaluation.
 
@@ -34,7 +34,7 @@ theorem evalLazyRange_eq (p : Array Field) (x : Field) (lo hi : Nat) :
     evalLazyRange p x lo hi = CompPoly.CPolynomial.evalRange p x lo hi
 ```
 
-`Montgomery.Native32.Eval.step` (definition, [line 71](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L71))
+`Montgomery.Native32.Eval.step` (definition, [line 71](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L71))
 
 > Bounded redundant Montgomery multiply-add on native words.
 
@@ -42,7 +42,7 @@ theorem evalLazyRange_eq (p : Array Field) (x : Field) (lo hi : Nat) :
 def step (p twice : UInt64) (ni : UInt32) (x a acc : UInt32) : UInt32
 ```
 
-`Montgomery.Native32.Eval.step_nat` (theorem, [line 79](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L79))
+`Montgomery.Native32.Eval.step_nat` (theorem, [line 79](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L79))
 
 > The native multiply-add agrees with its natural-number formula.
 
@@ -55,7 +55,7 @@ theorem step_nat (p twice : UInt64) (ni x a acc : UInt32)
       u + a.toNat else u + a.toNat - p.toNat
 ```
 
-`KoalaBear.Fast.evalStep` (definition, [line 132](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L132))
+`KoalaBear.Fast.evalStep` (definition, [line 132](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L132))
 
 > One Horner step with the accumulator below twice the modulus.
 
@@ -63,7 +63,7 @@ theorem step_nat (p twice : UInt64) (ni x a acc : UInt32)
 def evalStep (x a : Field) (acc : UInt32) : UInt32
 ```
 
-`KoalaBear.Fast.evalLazyRange` (definition, [line 206](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L206))
+`KoalaBear.Fast.evalLazyRange` (definition, [line 206](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L206))
 
 > Lazy KoalaBear leaf: one range correction per step and one final normalization.
 
@@ -71,7 +71,7 @@ def evalStep (x a : Field) (acc : UInt32) : UInt32
 def evalLazyRange (p : Array Field) (x : Field) (lo hi : Nat) : Field
 ```
 
-`KoalaBear.Fast.evalLazyRange_eq` (theorem, [line 214](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L214))
+`KoalaBear.Fast.evalLazyRange_eq` (theorem, [line 214](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L214))
 
 > Lazy evaluation agrees with canonical Horner evaluation.
 
@@ -80,7 +80,7 @@ theorem evalLazyRange_eq (p : Array Field) (x : Field) (lo hi : Nat) :
     evalLazyRange p x lo hi = CompPoly.CPolynomial.evalRange p x lo hi
 ```
 
-`BN254.Fast.evalProduct` (definition, [line 235](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L235))
+`BN254.Fast.evalProduct` (definition, [line 235](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L235))
 
 > Four Montgomery rounds without final normalization. The point stays canonical.
 
@@ -88,7 +88,7 @@ theorem evalLazyRange_eq (p : Array Field) (x : Field) (lo hi : Nat) :
 def evalProduct (x : ScalarField) (acc : Limbs4) : Limbs4
 ```
 
-`BN254.Fast.evalStep` (definition, [line 241](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L241))
+`BN254.Fast.evalStep` (definition, [line 241](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L241))
 
 > The product is below `2p`; adding a canonical coefficient stays below `3p < 2^256`.
 
@@ -96,7 +96,7 @@ def evalProduct (x : ScalarField) (acc : Limbs4) : Limbs4
 def evalStep (x a : ScalarField) (acc : Limbs4) : Limbs4
 ```
 
-`BN254.Fast.evalScalarLoop` (definition, [line 355](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L355))
+`BN254.Fast.evalScalarLoop` (definition, [line 355](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L355))
 
 > Horner loop with machine-word indices and scalar accumulator arguments.
 > Keep the modulus as parameters and this function out of line: embedding constant modulus
@@ -108,7 +108,7 @@ def evalScalarLoop (q : Limbs4) (ni : UInt64) (p : Array ScalarField) (x : Scala
     (i : USize) (hi : i.toNat ≤ p.size) (a0 a1 a2 a3 : UInt64) : Limbs4
 ```
 
-`BN254.Fast.evalScalarRange` (definition, [line 381](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L381))
+`BN254.Fast.evalScalarRange` (definition, [line 381](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L381))
 
 > Use native indices when the range fits a machine word.
 
@@ -116,7 +116,7 @@ def evalScalarLoop (q : Limbs4) (ni : UInt64) (p : Array ScalarField) (x : Scala
 def evalScalarRange (p : Array ScalarField) (x : ScalarField) (lo hi : Nat) : Limbs4
 ```
 
-`BN254.Fast.evalLazyRange` (definition, [line 467](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L467))
+`BN254.Fast.evalLazyRange` (definition, [line 467](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L467))
 
 > Normalize only at the leaf boundary, using at most two subtractions.
 
@@ -124,7 +124,7 @@ def evalScalarRange (p : Array ScalarField) (x : ScalarField) (lo hi : Nat) : Li
 def evalLazyRange (p : Array ScalarField) (x : ScalarField) (lo hi : Nat) : ScalarField
 ```
 
-`BN254.Fast.evalLazyRange_eq` (theorem, [line 476](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean#L476))
+`BN254.Fast.evalLazyRange_eq` (theorem, [line 476](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean#L476))
 
 > Lazy evaluation agrees with canonical Horner evaluation.
 
@@ -142,5 +142,5 @@ theorem evalLazyRange_eq (p : Array ScalarField) (x : ScalarField) (lo hi : Nat)
 
 ## Sources
 
-- [CompPoly/Univariate/EvalFastFields.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFastFields.lean)
+- [CompPoly/Univariate/EvalFastFields.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFastFields.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Univariate.EvalFastFields.json)

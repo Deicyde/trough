@@ -1,6 +1,6 @@
 # Dense
 
-12 modules under `CompPoly/LinearAlgebra/Dense/`, with 195 public declarations.
+13 modules under `CompPoly/LinearAlgebra/Dense/`, with 201 public declarations.
 
 - [Dense Row-Major Matrices](basic.md)
 - [Dense Homogeneous Kernels](kernel.md)
@@ -14,3 +14,4 @@
 - [Dense Row-Operation Correctness](rowopscorrectness.md)
 - [Dense RREF Semantic Correctness](rrefsemantics.md)
 - [Dense RREF Shape Correctness](rrefshape.md)
+- [Gaussian elimination for square systems](solve.md)

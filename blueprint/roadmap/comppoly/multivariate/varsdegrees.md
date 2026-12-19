@@ -7,7 +7,7 @@ proof: formalized
 
 # Lemmas for `CMvPolynomial.vars` and `CMvPolynomial.degrees`
 
-`CompPoly.Multivariate.VarsDegrees`, in [CompPoly/Multivariate/VarsDegrees.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean), by Fawad Haider.
+`CompPoly.Multivariate.VarsDegrees`, in [CompPoly/Multivariate/VarsDegrees.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean), by Fawad Haider.
 
 > Correctness lemmas relating `vars`, `degrees`, and `degreeOf` to Mathlib's `MvPolynomial`.
 >
@@ -25,7 +25,7 @@ proof: formalized
 >
 > …
 
-`CPoly.mem_vars_iff_degreeOf_pos` (lemma, [line 41](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L41))
+`CPoly.mem_vars_iff_degreeOf_pos` (lemma, [line 41](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L41))
 
 > `i ∈ p.vars` iff `0 < p.degreeOf i`.
 
@@ -35,7 +35,7 @@ lemma mem_vars_iff_degreeOf_pos [Zero R]
     i ∈ p.vars ↔ 0 < p.degreeOf i
 ```
 
-`CPoly.degrees_equiv` (lemma, [line 47](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L47))
+`CPoly.degrees_equiv` (lemma, [line 47](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L47))
 
 > `degrees` agrees with `MvPolynomial.degrees` via `fromCMvPolynomial`.
 
@@ -45,7 +45,7 @@ lemma degrees_equiv [CommSemiring R] [BEq R] [LawfulBEq R]
     p.degrees = (fromCMvPolynomial p).degrees
 ```
 
-`CPoly.vars_equiv` (lemma, [line 56](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L56))
+`CPoly.vars_equiv` (lemma, [line 56](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L56))
 
 > `vars` agrees with `MvPolynomial.vars` via `fromCMvPolynomial`.
 
@@ -55,7 +55,7 @@ lemma vars_equiv [CommSemiring R] [BEq R] [LawfulBEq R]
     p.vars = (fromCMvPolynomial p).vars
 ```
 
-`CPoly.degreeOf_zero` (lemma, [line 69](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L69))
+`CPoly.degreeOf_zero` (lemma, [line 69](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L69))
 
 > `(0 : CMvPolynomial n R).degreeOf i = 0`.
 
@@ -65,7 +65,7 @@ lemma degreeOf_zero [Zero R] [BEq R] [LawfulBEq R]
     (0 : CMvPolynomial n R).degreeOf i = 0
 ```
 
-`CPoly.degrees_zero` (lemma, [line 80](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L80))
+`CPoly.degrees_zero` (lemma, [line 80](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L80))
 
 > `(0 : CMvPolynomial n R).degrees = 0`.
 
@@ -74,7 +74,7 @@ lemma degrees_zero [Zero R] [BEq R] [LawfulBEq R] :
     (0 : CMvPolynomial n R).degrees = 0
 ```
 
-`CPoly.vars_zero` (lemma, [line 86](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L86))
+`CPoly.vars_zero` (lemma, [line 86](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L86))
 
 > `(0 : CMvPolynomial n R).vars = ∅`.
 
@@ -83,7 +83,7 @@ lemma vars_zero [Zero R] [BEq R] [LawfulBEq R] :
     (0 : CMvPolynomial n R).vars = ∅
 ```
 
-`CPoly.degrees_one` (lemma, [line 92](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L92))
+`CPoly.degrees_one` (lemma, [line 92](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L92))
 
 > `(1 : CMvPolynomial n R).degrees = 0`.
 
@@ -92,7 +92,7 @@ lemma degrees_one [CommSemiring R] [BEq R] [LawfulBEq R] :
     (1 : CMvPolynomial n R).degrees = 0
 ```
 
-`CPoly.vars_add_subset` (lemma, [line 97](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L97))
+`CPoly.vars_add_subset` (lemma, [line 97](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L97))
 
 > `(p + q).vars ⊆ p.vars ∪ q.vars`.
 
@@ -108,7 +108,7 @@ lemma vars_add_subset [CommSemiring R] [BEq R] [LawfulBEq R]
 
 > ### Degree bounds
 
-`CPoly.degreeOf_C` (lemma, [line 163](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L163))
+`CPoly.degreeOf_C` (lemma, [line 163](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L163))
 
 > A constant has degree `0` in every variable.
 
@@ -117,7 +117,7 @@ lemma degreeOf_C [Zero R] [BEq R] [LawfulBEq R] (c : R) (i : Fin n) :
     (CMvPolynomial.C c : CMvPolynomial n R).degreeOf i = 0
 ```
 
-`CPoly.degreeOf_X` (lemma, [line 176](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L176))
+`CPoly.degreeOf_X` (lemma, [line 176](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L176))
 
 > The variable `X j` has degree `1` in variable `j` and degree `0` in every other variable.
 
@@ -126,7 +126,7 @@ lemma degreeOf_X [Zero R] [One R] [NeZero (1 : R)] [BEq R] [LawfulBEq R] (i j : 
     (CMvPolynomial.X j : CMvPolynomial n R).degreeOf i = if i = j then 1 else 0
 ```
 
-`CPoly.degreeOf_add_le` (lemma, [line 204](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L204))
+`CPoly.degreeOf_add_le` (lemma, [line 204](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L204))
 
 > The degree of a sum in variable `i` is at most the larger of the two degrees.
 
@@ -136,7 +136,7 @@ lemma degreeOf_add_le [Zero R] [Add R] [BEq R] [LawfulBEq R] (i : Fin n)
     (p + q).degreeOf i ≤ max (p.degreeOf i) (q.degreeOf i)
 ```
 
-`CPoly.degreeOf_mul_le` (lemma, [line 213](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L213))
+`CPoly.degreeOf_mul_le` (lemma, [line 213](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L213))
 
 > The degree of a product in variable `i` is at most the sum of the two degrees.
 
@@ -146,7 +146,7 @@ lemma degreeOf_mul_le [Zero R] [Add R] [Mul R] [BEq R] [LawfulBEq R] (i : Fin n)
     (p * q).degreeOf i ≤ p.degreeOf i + q.degreeOf i
 ```
 
-`CPoly.degreeOf_pow_le` (lemma, [line 234](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean#L234))
+`CPoly.degreeOf_pow_le` (lemma, [line 234](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean#L234))
 
 > The degree of `p ^ k` in variable `i` is at most `k` times the degree of `p`.
 
@@ -166,5 +166,5 @@ lemma degreeOf_pow_le [Zero R] [Add R] [Mul R] [NatCast R] [BEq R] [LawfulBEq R]
 
 ## Sources
 
-- [CompPoly/Multivariate/VarsDegrees.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multivariate/VarsDegrees.lean)
+- [CompPoly/Multivariate/VarsDegrees.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multivariate/VarsDegrees.lean)
 - [Declaration ledger](../../../sources/comppoly/CompPoly.Multivariate.VarsDegrees.json)

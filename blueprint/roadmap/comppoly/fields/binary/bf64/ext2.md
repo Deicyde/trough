@@ -7,7 +7,7 @@ proof: formalized
 
 # The degree-2 extension of `GF(2^64)`
 
-`CompPoly.Fields.Binary.BF64.Ext2`, in [CompPoly/Fields/Binary/BF64/Ext2.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean), by CompPoly Contributors.
+`CompPoly.Fields.Binary.BF64.Ext2`, in [CompPoly/Fields/Binary/BF64/Ext2.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean), by CompPoly Contributors.
 
 > ```text
 > GF(2^64)[y] / (y^2 + x·y + 1),   giving GF(2^128)
@@ -52,7 +52,7 @@ proof: formalized
 
 > ## The defining quadratic
 
-`BF64.ext2Poly` (definition, [line 67](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L67))
+`BF64.ext2Poly` (definition, [line 67](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L67))
 
 > The extension modulus `y^2 + x·y + 1` over `GF(2^64)`, with `x` the word `0x2`.
 
@@ -60,7 +60,7 @@ proof: formalized
 noncomputable def ext2Poly : Polynomial BF64
 ```
 
-`BF64.ext2Poly_natDegree` (theorem, [line 70](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L70))
+`BF64.ext2Poly_natDegree` (theorem, [line 70](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L70))
 
 > The quadratic has degree `2`.
 
@@ -68,7 +68,7 @@ noncomputable def ext2Poly : Polynomial BF64
 theorem ext2Poly_natDegree : ext2Poly.natDegree = 2
 ```
 
-`BF64.ext2Poly_degree` (theorem, [line 74](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L74))
+`BF64.ext2Poly_degree` (theorem, [line 74](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L74))
 
 > `ext2Poly_natDegree` in `degree` form.
 
@@ -76,7 +76,7 @@ theorem ext2Poly_natDegree : ext2Poly.natDegree = 2
 theorem ext2Poly_degree : ext2Poly.degree = (2 : ℕ)
 ```
 
-`BF64.ext2Poly_monic` (theorem, [line 78](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L78))
+`BF64.ext2Poly_monic` (theorem, [line 78](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L78))
 
 > The quadratic is monic, as the extension framework requires.
 
@@ -90,7 +90,7 @@ theorem ext2Poly_monic : ext2Poly.Monic
 > absolute trace `Tr(r) = ∑_{i < 64} r^(2^i)` is additive with `Tr(r^2) = Tr(r)`, so
 > `Tr(t^2 + t) = t^(2^64) + t = 0`. The kernel computes `Tr(s) = 1`, a contradiction.
 
-`BF64.ext2TraceIter` (definition, [line 90](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L90))
+`BF64.ext2TraceIter` (definition, [line 90](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L90))
 
 > `n` terms of the trace sum `∑ t^(2^i)`, added to `acc` by repeated squaring. This is the form
 > the kernel evaluates.
@@ -99,7 +99,7 @@ theorem ext2Poly_monic : ext2Poly.Monic
 def ext2TraceIter : ℕ → BF64 → BF64 → BF64
 ```
 
-`BF64.ext2TraceIter_eq` (theorem, [line 95](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L95))
+`BF64.ext2TraceIter_eq` (theorem, [line 95](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L95))
 
 > `ext2TraceIter` computes the partial trace sum.
 
@@ -108,7 +108,7 @@ theorem ext2TraceIter_eq (n : ℕ) (t acc : BF64) :
     ext2TraceIter n t acc = acc + ∑ i ∈ Finset.range n, t ^ 2 ^ i
 ```
 
-`BF64.ext2_x_mul_inv` (theorem, [line 106](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L106))
+`BF64.ext2_x_mul_inv` (theorem, [line 106](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L106))
 
 > `x⁻¹ = x^63 + x^3 + x^2 + 1`, since `x^64 + x^4 + x^3 + x = 1` modulo the base polynomial.
 
@@ -117,7 +117,7 @@ theorem ext2_x_mul_inv :
     ofBitVec 0x2 * ofBitVec 0x800000000000000D = 1
 ```
 
-`BF64.ext2TraceIter_inv_sq` (theorem, [line 111](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L111))
+`BF64.ext2TraceIter_inv_sq` (theorem, [line 111](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L111))
 
 > The absolute trace of `x⁻²` is one.
 
@@ -126,7 +126,7 @@ theorem ext2TraceIter_inv_sq :
     ext2TraceIter 64 (ofBitVec 0x800000000000000D * ofBitVec 0x800000000000000D) 0 = 1
 ```
 
-`BF64.trace_sq_add_self` (theorem, [line 117](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L117))
+`BF64.trace_sq_add_self` (theorem, [line 117](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L117))
 
 > In characteristic two the trace of `t^2 + t` vanishes: the sum telescopes to
 > `t^(2^64) + t = 0`.
@@ -135,7 +135,7 @@ theorem ext2TraceIter_inv_sq :
 theorem trace_sq_add_self (t : BF64) : ∑ i ∈ Finset.range 64, (t ^ 2 + t) ^ 2 ^ i = 0
 ```
 
-`BF64.ext2Poly_no_root` (theorem, [line 140](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L140))
+`BF64.ext2Poly_no_root` (theorem, [line 140](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L140))
 
 > The quadratic has no root in `GF(2^64)`.
 >
@@ -146,7 +146,7 @@ theorem trace_sq_add_self (t : BF64) : ∑ i ∈ Finset.range 64, (t ^ 2 + t) ^ 
 theorem ext2Poly_no_root (a : BF64) : ¬ext2Poly.IsRoot a
 ```
 
-`BF64.ext2Poly_irreducible` (theorem, [line 161](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L161))
+`BF64.ext2Poly_irreducible` (theorem, [line 161](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L161))
 
 > The quadratic `y^2 + x·y + 1` is irreducible over `GF(2^64)`.
 
@@ -156,7 +156,7 @@ theorem ext2Poly_irreducible : Irreducible ext2Poly
 
 > ## The extension field
 
-`BF64.ext2Params` (definition, [line 171](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L171))
+`BF64.ext2Params` (definition, [line 171](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L171))
 
 > Parameters of `GF(2^64)[y] / (y^2 + x·y + 1)`: degree two, with lower coefficients
 > `(1, x)` encoding `x·y + 1` below the leading `y^2`.
@@ -165,7 +165,7 @@ theorem ext2Poly_irreducible : Irreducible ext2Poly
 def ext2Params : ExtensionParams BF64
 ```
 
-`BF64.ext2Params_d` (theorem, [line 181](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L181))
+`BF64.ext2Params_d` (theorem, [line 181](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L181))
 
 > The extension has degree two.
 
@@ -173,7 +173,7 @@ def ext2Params : ExtensionParams BF64
 theorem ext2Params_d : ext2Params.d = 2
 ```
 
-`BF64.ext2Params_q` (theorem, [line 183](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L183))
+`BF64.ext2Params_q` (theorem, [line 183](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L183))
 
 > The base field has `2 ^ 64` elements.
 
@@ -181,7 +181,7 @@ theorem ext2Params_d : ext2Params.d = 2
 theorem ext2Params_q : ext2Params.q = 2 ^ 64
 ```
 
-`BF64.ext2Params_poly` (theorem, [line 186](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L186))
+`BF64.ext2Params_poly` (theorem, [line 186](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L186))
 
 > The parameters' defining polynomial is the quadratic.
 
@@ -189,7 +189,7 @@ theorem ext2Params_q : ext2Params.q = 2 ^ 64
 theorem ext2Params_poly : ext2Params.poly = ext2Poly
 ```
 
-`BF64.Ext2` (abbreviation, [line 203](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L203))
+`BF64.Ext2` (abbreviation, [line 203](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L203))
 
 > `GF(2^128)`, the degree-two extension `GF(2^64)[y] / (y^2 + x·y + 1)`.
 >
@@ -199,7 +199,7 @@ theorem ext2Params_poly : ext2Params.poly = ext2Poly
 abbrev Ext2 : Type
 ```
 
-`BF64.ext2Gen` (definition, [line 210](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L210))
+`BF64.ext2Gen` (definition, [line 210](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L210))
 
 > The adjoined root `y` of `y^2 + x·y + 1`, as an element of `Ext2`.
 
@@ -207,7 +207,7 @@ abbrev Ext2 : Type
 def ext2Gen : Ext2
 ```
 
-`BF64.ext2Gen_eq_gen` (theorem, [line 218](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L218))
+`BF64.ext2Gen_eq_gen` (theorem, [line 218](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L218))
 
 > `ext2Gen` is the framework's `Ext.gen`.
 >
@@ -218,7 +218,7 @@ def ext2Gen : Ext2
 theorem ext2Gen_eq_gen : ext2Gen = Ext.gen
 ```
 
-`BF64.toQuot_ext2Gen` (theorem, [line 221](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L221))
+`BF64.toQuot_ext2Gen` (theorem, [line 221](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L221))
 
 > `ext2Gen` maps to the adjoined root of the specification.
 
@@ -226,7 +226,7 @@ theorem ext2Gen_eq_gen : ext2Gen = Ext.gen
 theorem toQuot_ext2Gen : Ext.toQuot ext2Gen = Ext.rt ext2Params
 ```
 
-`BF64.aeval_ext2Gen` (theorem, [line 224](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L224))
+`BF64.aeval_ext2Gen` (theorem, [line 224](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L224))
 
 > `ext2Gen` is a root of `y^2 + x·y + 1`, in the form `aeval` expects.
 
@@ -234,7 +234,7 @@ theorem toQuot_ext2Gen : Ext.toQuot ext2Gen = Ext.rt ext2Params
 theorem aeval_ext2Gen : aeval ext2Gen ext2Params.poly = 0
 ```
 
-`BF64.ext2Gen_sq` (theorem, [line 227](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L227))
+`BF64.ext2Gen_sq` (theorem, [line 227](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L227))
 
 > **The defining relation**: the adjoined root satisfies `y^2 = x·y + 1`.
 
@@ -242,7 +242,7 @@ theorem aeval_ext2Gen : aeval ext2Gen ext2Params.poly = 0
 theorem ext2Gen_sq : ext2Gen ^ 2 = Ext.ofBase (ofBitVec 0x2) * ext2Gen + 1
 ```
 
-`BF64.nat_card_ext2` (theorem, [line 235](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L235))
+`BF64.nat_card_ext2` (theorem, [line 235](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L235))
 
 > `Ext2` has `2 ^ 128` elements, independently of an enumeration.
 
@@ -250,7 +250,7 @@ theorem ext2Gen_sq : ext2Gen ^ 2 = Ext.ofBase (ofBitVec 0x2) * ext2Gen + 1
 theorem nat_card_ext2 : Nat.card Ext2 = 2 ^ 128
 ```
 
-`BF64.card_ext2` (theorem, [line 241](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean#L241))
+`BF64.card_ext2` (theorem, [line 241](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean#L241))
 
 > Any enumeration of `Ext2` has `2 ^ 128` elements.
 
@@ -265,5 +265,5 @@ theorem card_ext2 [Fintype Ext2] : Fintype.card Ext2 = 2 ^ 128
 
 ## Sources
 
-- [CompPoly/Fields/Binary/BF64/Ext2.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Ext2.lean)
+- [CompPoly/Fields/Binary/BF64/Ext2.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Ext2.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.Binary.BF64.Ext2.json)

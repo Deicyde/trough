@@ -7,7 +7,7 @@ proof: formalized
 
 # Rabin's irreducibility test
 
-`CompPoly.Data.Polynomial.Rabin`, in [CompPoly/Data/Polynomial/Rabin.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/Rabin.lean), by Derek Sorensen.
+`CompPoly.Data.Polynomial.Rabin`, in [CompPoly/Data/Polynomial/Rabin.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Polynomial/Rabin.lean), by Derek Sorensen.
 
 > A polynomial `f` of degree `d` over a finite field `F` with `q = |F|` elements is irreducible
 > exactly when
@@ -35,7 +35,7 @@ proof: formalized
 > * [Rabin80] Michael O. Rabin, *Probabilistic Algorithms in Finite Fields*,
 >   SIAM Journal on Computing 9(2), 1980.
 
-`Nat.exists_primeFactor_dvd_div_of_dvd` (theorem, [line 53](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/Rabin.lean#L53))
+`Nat.exists_primeFactor_dvd_div_of_dvd` (theorem, [line 53](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Polynomial/Rabin.lean#L53))
 
 > If `m` is a proper divisor of a nonzero `d`, then `m` divides `d / ℓ` for some prime factor `ℓ`
 > of `d`.
@@ -64,7 +64,7 @@ theorem exists_primeFactor_dvd_div_of_dvd {m d : ℕ} (hd : d ≠ 0) (hmd : m �
 > `docs/wiki/field-extensions.md` records the history, and
 > `CompPoly/Data/Polynomial/RabinCertificate.lean` packages these tests at concrete degrees.
 
-`Polynomial.irreducible_of_rabin` (theorem, [line 107](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/Rabin.lean#L107))
+`Polynomial.irreducible_of_rabin` (theorem, [line 107](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Polynomial/Rabin.lean#L107))
 
 > **Rabin's irreducibility test (soundness).**
 >
@@ -79,7 +79,7 @@ theorem irreducible_of_rabin {f : F[X]} {d q : ℕ} (hcard : Fintype.card F = q)
     Irreducible f
 ```
 
-`Polynomial.rabin_of_irreducible` (theorem, [line 135](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/Rabin.lean#L135))
+`Polynomial.rabin_of_irreducible` (theorem, [line 135](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Polynomial/Rabin.lean#L135))
 
 > **Rabin's irreducibility test (completeness).**
 >
@@ -92,7 +92,7 @@ theorem rabin_of_irreducible {f : F[X]} {d q : ℕ} (hcard : Fintype.card F = q)
       ∀ ℓ ∈ d.primeFactors, IsCoprime f (X ^ (q ^ (d / ℓ)) - X)
 ```
 
-`Polynomial.irreducible_iff_rabin` (theorem, [line 156](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/Rabin.lean#L156))
+`Polynomial.irreducible_iff_rabin` (theorem, [line 156](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Polynomial/Rabin.lean#L156))
 
 > **Rabin's irreducibility test.** For a polynomial of positive degree `d` over a finite field
 > with `q` elements, irreducibility is equivalent to the two Rabin conditions.
@@ -116,5 +116,5 @@ Its statements use no other CompPoly module's declarations.
 
 ## Sources
 
-- [CompPoly/Data/Polynomial/Rabin.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Polynomial/Rabin.lean)
+- [CompPoly/Data/Polynomial/Rabin.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Polynomial/Rabin.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Data.Polynomial.Rabin.json)

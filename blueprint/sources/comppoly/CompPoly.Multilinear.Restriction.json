@@ -1,0 +1,25 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
+ "module": "CompPoly.Multilinear.Restriction",
+ "file": "CompPoly/Multilinear/Restriction.lean",
+ "public": [
+  {"name": "CompPoly.CMlPolynomialEval.cast", "kind": "def", "line": 31},
+  {"name": "CompPoly.CMlPolynomialEval.bindTop", "kind": "def", "line": 39},
+  {"name": "CompPoly.CMlPolynomialEval.restrictTop", "kind": "def", "line": 44},
+  {"name": "CompPoly.CMlPolynomialEval.bindTop_get", "kind": "theorem", "line": 50},
+  {"name": "CompPoly.CMlPolynomialEval.bindBot", "kind": "abbrev", "line": 67},
+  {"name": "CompPoly.CMlPolynomialEval.restrictBot", "kind": "def", "line": 71},
+  {"name": "CompPoly.CMlPolynomialEval.bindBot_get", "kind": "theorem", "line": 77},
+  {"name": "CompPoly.CMlPolynomialEval.bindBot_bindTop", "kind": "theorem", "line": 83},
+  {"name": "CompPoly.CMlPolynomialEval.evalMle_bindTop", "kind": "theorem", "line": 92},
+  {"name": "CompPoly.CMlPolynomialEval.evalMle_bindBot", "kind": "theorem", "line": 110},
+  {"name": "CompPoly.CMlPolynomialEval.evalMle_restrictTop", "kind": "theorem", "line": 115},
+  {"name": "CompPoly.CMlPolynomialEval.evalMle_restrictBot", "kind": "theorem", "line": 132}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

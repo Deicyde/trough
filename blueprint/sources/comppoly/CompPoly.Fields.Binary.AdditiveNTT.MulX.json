@@ -1,0 +1,21 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
+ "module": "CompPoly.Fields.Binary.AdditiveNTT.MulX",
+ "file": "CompPoly/Fields/Binary/AdditiveNTT/MulX.lean",
+ "public": [
+  {"name": "AdditiveNTT.Coset.novelBasisRatio", "kind": "def", "line": 39},
+  {"name": "AdditiveNTT.Coset.normalized_sq_eq", "kind": "theorem", "line": 43},
+  {"name": "AdditiveNTT.Coset.novelBasisRatio_cantor", "kind": "theorem", "line": 55},
+  {"name": "AdditiveNTT.Coset.novelBasisMulWTerms", "kind": "def", "line": 64},
+  {"name": "AdditiveNTT.Coset.novelBasisMulXColumn", "kind": "def", "line": 78},
+  {"name": "AdditiveNTT.Coset.novelBasisMulXMatrix", "kind": "def", "line": 83},
+  {"name": "AdditiveNTT.Coset.novelBasisMulXLin", "kind": "def", "line": 87},
+  {"name": "AdditiveNTT.Coset.novelBasisMulX_eval", "kind": "theorem", "line": 223}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

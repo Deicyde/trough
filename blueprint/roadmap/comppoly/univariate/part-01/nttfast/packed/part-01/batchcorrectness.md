@@ -7,9 +7,9 @@ proof: formalized
 
 # Mathematical refinement of sixteen-lane butterfly batches
 
-`CompPoly.Univariate.NTTFast.Packed.BatchCorrectness`, in [CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.BatchCorrectness`, in [CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean), by Gregor Mitscha-Baude.
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.getD_step16Field` (theorem, [line 20](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean#L20))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.getD_step16Field` (theorem, [line 20](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean#L20))
 
 > The batched field kernel executes sixteen independent radix-four cells.
 
@@ -23,7 +23,7 @@ theorem getD_step16Field [Field R] (th tl : Array R) (q : Nat)
       quadValue th tl q j.toNat i0.toNat i1.toNat i2.toNat i3.toNat 16 a k
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.step16Field_eq_quadCells` (theorem, [line 80](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean#L80))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.step16Field_eq_quadCells` (theorem, [line 80](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean#L80))
 
 > The batched expression graph equals the explicit-length scalar batch.
 
@@ -48,5 +48,5 @@ theorem step16Field_eq_quadCells [Field R] (th tl : Array R) (q : Nat)
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean)
+- [CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/BatchCorrectness.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.BatchCorrectness.json)

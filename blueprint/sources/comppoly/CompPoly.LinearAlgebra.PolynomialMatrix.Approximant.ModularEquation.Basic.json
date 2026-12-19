@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CompPoly",
  "repo": "Verified-zkEVM/CompPoly",
- "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
  "module": "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.ModularEquation.Basic",
  "file": "CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation/Basic.lean",
  "public": [
@@ -60,9 +60,9 @@
   {"name": "CompPoly.PolynomialMatrix.Approximant.rowSatisfiesModularBool_of_mem_filterModularSolutionRows", "kind": "theorem", "line": 632},
   {"name": "CompPoly.PolynomialMatrix.Approximant.adaptiveSolutionRound_filtered_sound", "kind": "theorem", "line": 646},
   {"name": "CompPoly.PolynomialMatrix.Approximant.adaptiveSolutionLoop_filtered_sound", "kind": "theorem", "line": 664},
-  {"name": "CompPoly.PolynomialMatrix.Approximant.adaptiveSolutionBasis_filtered_sound", "kind": "theorem", "line": 699},
-  {"name": "CompPoly.PolynomialMatrix.Approximant.filteredSolutionBasisViaPMBasis_sound", "kind": "theorem", "line": 713},
-  {"name": "CompPoly.PolynomialMatrix.Approximant.ModularSolutionBasisContext", "kind": "structure", "line": 742}
+  {"name": "CompPoly.PolynomialMatrix.Approximant.adaptiveSolutionBasis_filtered_sound", "kind": "theorem", "line": 698},
+  {"name": "CompPoly.PolynomialMatrix.Approximant.filteredSolutionBasisViaPMBasis_sound", "kind": "theorem", "line": 712},
+  {"name": "CompPoly.PolynomialMatrix.Approximant.ModularSolutionBasisContext", "kind": "structure", "line": 741}
  ],
  "private": [],
  "missing": [],

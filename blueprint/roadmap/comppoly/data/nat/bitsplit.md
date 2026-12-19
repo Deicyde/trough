@@ -7,13 +7,13 @@ proof: formalized
 
 # Splitting a natural number at a bit
 
-`CompPoly.Data.Nat.BitSplit`, in [CompPoly/Data/Nat/BitSplit.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Nat/BitSplit.lean), by Quang Dao.
+`CompPoly.Data.Nat.BitSplit`, in [CompPoly/Data/Nat/BitSplit.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Nat/BitSplit.lean), by Quang Dao.
 
 > `Nat.mod_two_pow_xor_shiftRight_shiftLeft` splits a natural number at bit `k` into its low `k`
 > bits and its bits from `k` upward. The module imports only Lean core, so the carry-less
 > kernels can use the lemma without importing `CompPoly.Data.Nat.Bitwise`.
 
-`Nat.mod_two_pow_xor_shiftRight_shiftLeft` (theorem, [line 23](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Nat/BitSplit.lean#L23))
+`Nat.mod_two_pow_xor_shiftRight_shiftLeft` (theorem, [line 23](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Nat/BitSplit.lean#L23))
 
 > Splitting a natural number at bit `k`: its low `k` bits, exclusive-or its bits from `k`
 > upward. This is `num_eq_highBits_xor_lowBits` with `%` and shifts in place of `getLowBits` and
@@ -30,5 +30,5 @@ Its statements use no other CompPoly module's declarations.
 
 ## Sources
 
-- [CompPoly/Data/Nat/BitSplit.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Nat/BitSplit.lean)
+- [CompPoly/Data/Nat/BitSplit.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Nat/BitSplit.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Data.Nat.BitSplit.json)

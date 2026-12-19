@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CompPoly",
  "repo": "Verified-zkEVM/CompPoly",
- "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
  "module": "CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.ModularEquation.Completeness",
  "file": "CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation/Completeness.lean",
  "public": [
@@ -10,9 +10,9 @@
   {"name": "CompPoly.PolynomialMatrix.Approximant.me_rowShiftedDegree_isSome", "kind": "theorem", "line": 183},
   {"name": "CompPoly.PolynomialMatrix.Approximant.me_filterModularSolutionRows_subset", "kind": "theorem", "line": 414},
   {"name": "CompPoly.PolynomialMatrix.Approximant.me_principalSolutionRows_width", "kind": "theorem", "line": 462},
-  {"name": "CompPoly.PolynomialMatrix.Approximant.me_adaptiveBasis_width", "kind": "theorem", "line": 537},
-  {"name": "CompPoly.PolynomialMatrix.Approximant.me_prodRow_facts", "kind": "theorem", "line": 551},
-  {"name": "CompPoly.PolynomialMatrix.Approximant.me_verification_dominates", "kind": "theorem", "line": 614}
+  {"name": "CompPoly.PolynomialMatrix.Approximant.me_adaptiveBasis_width", "kind": "theorem", "line": 536},
+  {"name": "CompPoly.PolynomialMatrix.Approximant.me_prodRow_facts", "kind": "theorem", "line": 550},
+  {"name": "CompPoly.PolynomialMatrix.Approximant.me_verification_dominates", "kind": "theorem", "line": 613}
  ],
  "private": [],
  "missing": [],

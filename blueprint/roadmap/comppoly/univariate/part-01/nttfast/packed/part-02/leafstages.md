@@ -7,13 +7,13 @@ proof: formalized
 
 # The final DIF layers one at a time
 
-`CompPoly.Univariate.NTTFast.Packed.LeafStages`, in [CompPoly/Univariate/NTTFast/Packed/LeafStages.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.LeafStages`, in [CompPoly/Univariate/NTTFast/Packed/LeafStages.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean), by Gregor Mitscha-Baude.
 
 > The stage kernels run each of the four final DIF layers over all sixteen-word blocks of a leaf
 > before the next, each block stored as two halves of eight words. Each stage's field model, a
 > block's two halves spliced in by `splice8`, is the layer (`leafStage8Field_eq` and its siblings).
 
-`CompPoly.CPolynomial.NTTFast.Packed.splice8` (definition, [line 26](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L26))
+`CompPoly.CPolynomial.NTTFast.Packed.splice8` (definition, [line 26](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L26))
 
 > Entries `i, …, i + 7` replaced by `v0, …, v7` where they exist: an eight-entry splice that keeps
 > the size.
@@ -22,14 +22,14 @@ proof: formalized
 def splice8 (a : Array α) (i : Nat) (v0 v1 v2 v3 v4 v5 v6 v7 : α) : Array α
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.size_splice8` (theorem, [line 31](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L31))
+`CompPoly.CPolynomial.NTTFast.Packed.size_splice8` (theorem, [line 31](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L31))
 
 ```lean
 theorem size_splice8 (a : Array α) (i : Nat) (v0 v1 v2 v3 v4 v5 v6 v7 : α) :
     (splice8 a i v0 v1 v2 v3 v4 v5 v6 v7).size = a.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_splice8_in` (theorem, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L36))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_splice8_in` (theorem, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L36))
 
 > Inside its range, an in-bounds `splice8` reads its values.
 
@@ -40,7 +40,7 @@ theorem getD_splice8_in (a : Array α) (i : Nat) (v0 v1 v2 v3 v4 v5 v6 v7 : α)
       #[v0, v1, v2, v3, v4, v5, v6, v7].getD (k - i) d
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_splice8_out` (theorem, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L49))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_splice8_out` (theorem, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L49))
 
 > Outside its range, `splice8` keeps the entries.
 
@@ -50,7 +50,7 @@ theorem getD_splice8_out (a : Array α) (i : Nat) (v0 v1 v2 v3 v4 v5 v6 v7 : α)
     (splice8 a i v0 v1 v2 v3 v4 v5 v6 v7).getD k d = a.getD k d
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.size_literal8` (theorem, [line 56](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L56))
+`CompPoly.CPolynomial.NTTFast.Packed.size_literal8` (theorem, [line 56](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L56))
 
 > An eight-entry literal has eight entries.
 
@@ -59,7 +59,7 @@ theorem size_literal8 (v0 v1 v2 v3 v4 v5 v6 v7 : α) :
     (#[v0, v1, v2, v3, v4, v5, v6, v7]).size = 8
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.splice8_eq_splice` (theorem, [line 60](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L60))
+`CompPoly.CPolynomial.NTTFast.Packed.splice8_eq_splice` (theorem, [line 60](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L60))
 
 > In bounds, `splice8` is the splice of its eight values.
 
@@ -69,7 +69,7 @@ theorem splice8_eq_splice (a : Array α) (i : Nat) (v0 v1 v2 v3 v4 v5 v6 v7 : α
     splice8 a i v0 v1 v2 v3 v4 v5 v6 v7 = splice a i #[v0, v1, v2, v3, v4, v5, v6, v7]
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage8Field` (definition, [line 76](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L76))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage8Field` (definition, [line 76](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L76))
 
 > The first of the four final DIF layers on the sixteen-coordinate block at `base`, as the stage
 > kernel computes it.
@@ -79,7 +79,7 @@ def leafStage8Field [Zero R] [Add R] [Sub R] [Mul R] (t : Array R) (base : Nat) 
     Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage4Field` (definition, [line 81](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L81))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage4Field` (definition, [line 81](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L81))
 
 > The second of the four final DIF layers on the block at `base`.
 
@@ -88,7 +88,7 @@ def leafStage4Field [Zero R] [Add R] [Sub R] [Mul R] (t : Array R) (base : Nat) 
     Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage2Field` (definition, [line 86](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L86))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage2Field` (definition, [line 86](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L86))
 
 > The third of the four final DIF layers on the block at `base`.
 
@@ -97,7 +97,7 @@ def leafStage2Field [Zero R] [Add R] [Sub R] [Mul R] (t : Array R) (base : Nat) 
     Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage1Field` (definition, [line 91](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L91))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage1Field` (definition, [line 91](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L91))
 
 > The last DIF layer on the block at `base`.
 
@@ -105,14 +105,14 @@ def leafStage2Field [Zero R] [Add R] [Sub R] [Mul R] (t : Array R) (base : Nat) 
 def leafStage1Field [Zero R] [Add R] [Sub R] (base : Nat) (b : Array R) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage8Field` (theorem, [line 94](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L94))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage8Field` (theorem, [line 94](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L94))
 
 ```lean
 theorem size_leafStage8Field [Zero R] [Add R] [Sub R] [Mul R] (t b : Array R)
     (base : Nat) : (leafStage8Field t base b).size = b.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage8Field_eq` (theorem, [line 100](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L100))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage8Field_eq` (theorem, [line 100](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L100))
 
 > The first stage's model is the first of the four final layers.
 
@@ -121,14 +121,14 @@ theorem leafStage8Field_eq [Field R] (t b : Array R) (base : Nat) (hs : base + 1
     leafStage8Field t base b = layer16_8 t b base
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage4Field` (theorem, [line 118](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L118))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage4Field` (theorem, [line 118](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L118))
 
 ```lean
 theorem size_leafStage4Field [Zero R] [Add R] [Sub R] [Mul R] (t b : Array R)
     (base : Nat) : (leafStage4Field t base b).size = b.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage4Field_eq` (theorem, [line 124](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L124))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage4Field_eq` (theorem, [line 124](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L124))
 
 > The second stage's model is the second of the four final layers.
 
@@ -137,14 +137,14 @@ theorem leafStage4Field_eq [Field R] (t b : Array R) (base : Nat) (hs : base + 1
     leafStage4Field t base b = layer16_4 t b base
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage2Field` (theorem, [line 142](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L142))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage2Field` (theorem, [line 142](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L142))
 
 ```lean
 theorem size_leafStage2Field [Zero R] [Add R] [Sub R] [Mul R] (t b : Array R)
     (base : Nat) : (leafStage2Field t base b).size = b.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage2Field_eq` (theorem, [line 148](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L148))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage2Field_eq` (theorem, [line 148](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L148))
 
 > The third stage's model is the third of the four final layers.
 
@@ -153,14 +153,14 @@ theorem leafStage2Field_eq [Field R] (t b : Array R) (base : Nat) (hs : base + 1
     leafStage2Field t base b = layer16_2 t b base
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage1Field` (theorem, [line 166](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L166))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leafStage1Field` (theorem, [line 166](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L166))
 
 ```lean
 theorem size_leafStage1Field [Zero R] [Add R] [Sub R] (b : Array R)
     (base : Nat) : (leafStage1Field base b).size = b.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage1Field_eq` (theorem, [line 172](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L172))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leafStage1Field_eq` (theorem, [line 172](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean#L172))
 
 > The last stage's model is the last of the four final layers.
 
@@ -176,5 +176,5 @@ theorem leafStage1Field_eq [Field R] (b : Array R) (base : Nat) (hs : base + 16 
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/LeafStages.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean)
+- [CompPoly/Univariate/NTTFast/Packed/LeafStages.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LeafStages.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.LeafStages.json)

@@ -7,7 +7,7 @@ proof: formalized
 
 # Polynomials of bounded degree
 
-`CompPoly.Univariate.DegreeLT`, in [CompPoly/Univariate/DegreeLT.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean), by Quang Dao.
+`CompPoly.Univariate.DegreeLT`, in [CompPoly/Univariate/DegreeLT.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean), by Quang Dao.
 
 > This file gives the polynomials of degree less than `n` a short name and an API: the Mathlib view,
 > evaluation, closure under ring operations, Lagrange interpolation and division by a monic
@@ -49,7 +49,7 @@ proof: formalized
 > The membership and evaluation lemmas of the interpolant, `CLagrange.interpolate_mem_degreeLT` and
 > `CLagrange.eval_interpolate_at_node`, are in `CompPoly.Univariate.Lagrange`.
 
-`CompPoly.CPolynomial.DegreeLT` (abbreviation, [line 67](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L67))
+`CompPoly.CPolynomial.DegreeLT` (abbreviation, [line 67](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L67))
 
 > `DegreeLT R n` is the type of computable polynomials of degree less than `n`. It is a
 > reducible name for the subtype `↥(degreeLT n)`, so the instances on that subtype apply to it.
@@ -61,7 +61,7 @@ abbrev DegreeLT (R : Type*) [Zero R] (n : ℕ) : Type _
 
 > ### Closure under ring operations
 
-`CompPoly.CPolynomial.neg_mem_degreeLT` (theorem, [line 73](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L73))
+`CompPoly.CPolynomial.neg_mem_degreeLT` (theorem, [line 73](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L73))
 
 > `degreeLT n` is closed under negation.
 
@@ -70,7 +70,7 @@ theorem neg_mem_degreeLT {R : Type*} [Ring R] [BEq R] [LawfulBEq R] {n : ℕ} {p
     (hp : p ∈ degreeLT (R := R) n) : -p ∈ degreeLT (R := R) n
 ```
 
-`CompPoly.CPolynomial.sub_mem_degreeLT` (theorem, [line 80](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L80))
+`CompPoly.CPolynomial.sub_mem_degreeLT` (theorem, [line 80](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L80))
 
 > `degreeLT n` is closed under subtraction.
 
@@ -80,7 +80,7 @@ theorem sub_mem_degreeLT {R : Type*} [Ring R] [BEq R] [LawfulBEq R] {n : ℕ}
     p - q ∈ degreeLT (R := R) n
 ```
 
-`CompPoly.CPolynomial.mul_mem_degreeLT` (theorem, [line 90](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L90))
+`CompPoly.CPolynomial.mul_mem_degreeLT` (theorem, [line 90](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L90))
 
 > The product of a polynomial of degree less than `m` and a polynomial of degree less than `n`
 > has degree less than `m + n - 1`. The bound also holds when `m` or `n` is zero, because a factor
@@ -94,7 +94,7 @@ theorem mul_mem_degreeLT {R : Type*} [Semiring R] [BEq R] [LawfulBEq R] {m n : �
 
 > ### Division by a monic polynomial
 
-`CompPoly.CPolynomial.divByMonic_mem_degreeLT` (theorem, [line 111](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L111))
+`CompPoly.CPolynomial.divByMonic_mem_degreeLT` (theorem, [line 111](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L111))
 
 > The quotient of a polynomial of degree less than `n` by a monic polynomial `q` has degree
 > less than `n - q.natDegree`. If `q.natDegree ≥ n`, the quotient is zero.
@@ -107,7 +107,7 @@ theorem divByMonic_mem_degreeLT {R : Type*} [CommRing R] [BEq R] [LawfulBEq R] [
 
 > ### Changing the cutoff
 
-`CompPoly.CPolynomial.DegreeLT.castLE` (definition, [line 135](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L135))
+`CompPoly.CPolynomial.DegreeLT.castLE` (definition, [line 135](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L135))
 
 > `castLE h p` is the polynomial of `p`, viewed at the cutoff `m ≥ n`. It is computable and
 > keeps the underlying polynomial. Use it to move a quotient at cutoff `n - q.natDegree` or an
@@ -117,7 +117,7 @@ theorem divByMonic_mem_degreeLT {R : Type*} [CommRing R] [BEq R] [LawfulBEq R] [
 def castLE {R : Type*} [Zero R] {n m : ℕ} (h : n ≤ m) (p : DegreeLT R n) : DegreeLT R m
 ```
 
-`CompPoly.CPolynomial.DegreeLT.val_castLE` (theorem, [line 140](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L140))
+`CompPoly.CPolynomial.DegreeLT.val_castLE` (theorem, [line 140](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L140))
 
 > The polynomial of `castLE h p` is the polynomial of `p`.
 
@@ -128,7 +128,7 @@ theorem val_castLE {R : Type*} [Zero R] {n m : ℕ} (h : n ≤ m) (p : DegreeLT 
 
 > ### The Mathlib view
 
-`CompPoly.CPolynomial.DegreeLT.toPoly` (definition, [line 152](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L152))
+`CompPoly.CPolynomial.DegreeLT.toPoly` (definition, [line 152](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L152))
 
 > The Mathlib view of a polynomial of degree less than `n`, as an element of
 > `Polynomial.degreeLT R n`. It is noncomputable and serves only in proofs.
@@ -137,7 +137,7 @@ theorem val_castLE {R : Type*} [Zero R] {n m : ℕ} (h : n ≤ m) (p : DegreeLT 
 noncomputable def toPoly (p : DegreeLT R n) : Polynomial.degreeLT R n
 ```
 
-`CompPoly.CPolynomial.DegreeLT.coe_toPoly` (theorem, [line 157](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L157))
+`CompPoly.CPolynomial.DegreeLT.coe_toPoly` (theorem, [line 157](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L157))
 
 > Coercing `p.toPoly` to `Polynomial R` gives `p.1.toPoly`.
 
@@ -145,7 +145,7 @@ noncomputable def toPoly (p : DegreeLT R n) : Polynomial.degreeLT R n
 theorem coe_toPoly (p : DegreeLT R n) : (p.toPoly : R[X]) = p.1.toPoly
 ```
 
-`CompPoly.CPolynomial.DegreeLT.toPoly_injective` (theorem, [line 161](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L161))
+`CompPoly.CPolynomial.DegreeLT.toPoly_injective` (theorem, [line 161](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L161))
 
 > The Mathlib view is injective.
 
@@ -153,7 +153,7 @@ theorem coe_toPoly (p : DegreeLT R n) : (p.toPoly : R[X]) = p.1.toPoly
 theorem toPoly_injective : Function.Injective (toPoly (R := R) (n := n))
 ```
 
-`CompPoly.CPolynomial.DegreeLT.toPoly_surjective` (theorem, [line 166](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L166))
+`CompPoly.CPolynomial.DegreeLT.toPoly_surjective` (theorem, [line 166](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L166))
 
 > Every Mathlib polynomial of degree less than `n` is the view of a computable one.
 
@@ -161,7 +161,7 @@ theorem toPoly_injective : Function.Injective (toPoly (R := R) (n := n))
 theorem toPoly_surjective : Function.Surjective (toPoly (R := R) (n := n))
 ```
 
-`CompPoly.CPolynomial.DegreeLT.eval_eq_eval_toPoly` (theorem, [line 173](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L173))
+`CompPoly.CPolynomial.DegreeLT.eval_eq_eval_toPoly` (theorem, [line 173](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L173))
 
 > Evaluating a polynomial of degree less than `n` agrees with evaluating its Mathlib view.
 
@@ -172,7 +172,7 @@ theorem eval_eq_eval_toPoly (p : DegreeLT R n) (z : R) :
 
 > ### Interpolation and division into the carrier
 
-`CompPoly.CPolynomial.DegreeLT.interpolate` (definition, [line 184](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L184))
+`CompPoly.CPolynomial.DegreeLT.interpolate` (definition, [line 184](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L184))
 
 > The Lagrange interpolant of the values `y` at the nodes `x` on `s`, as a polynomial of degree
 > less than `#s`. The nodes must be injective on `s`. The interpolant is computable.
@@ -182,7 +182,7 @@ def interpolate {R : Type*} [Field R] [BEq R] [LawfulBEq R] {ι : Type*} [Decida
     (s : Finset ι) (x : ι → R) (hx : Set.InjOn x s) (y : ι → R) : DegreeLT R s.card
 ```
 
-`CompPoly.CPolynomial.DegreeLT.val_interpolate` (theorem, [line 190](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L190))
+`CompPoly.CPolynomial.DegreeLT.val_interpolate` (theorem, [line 190](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L190))
 
 > The polynomial of `DegreeLT.interpolate s x hx y` is `CLagrange.interpolate s x y`.
 
@@ -192,7 +192,7 @@ theorem val_interpolate {R : Type*} [Field R] [BEq R] [LawfulBEq R] {ι : Type*}
     (interpolate s x hx y).1 = CLagrange.interpolate s x y
 ```
 
-`CompPoly.CPolynomial.DegreeLT.divByMonic` (definition, [line 197](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L197))
+`CompPoly.CPolynomial.DegreeLT.divByMonic` (definition, [line 197](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L197))
 
 > The quotient of `p` by a monic polynomial `q`, as a polynomial of degree less than
 > `n - q.natDegree`. The quotient is computable.
@@ -202,7 +202,7 @@ def divByMonic {R : Type*} [CommRing R] [BEq R] [LawfulBEq R] [Nontrivial R] {n 
     (p : DegreeLT R n) (q : CPolynomial R) (hq : q.monic) : DegreeLT R (n - q.natDegree)
 ```
 
-`CompPoly.CPolynomial.DegreeLT.val_divByMonic` (theorem, [line 203](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean#L203))
+`CompPoly.CPolynomial.DegreeLT.val_divByMonic` (theorem, [line 203](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean#L203))
 
 > The polynomial of `p.divByMonic q hq` is `p.1.divByMonic q`.
 
@@ -222,5 +222,5 @@ theorem val_divByMonic {R : Type*} [CommRing R] [BEq R] [LawfulBEq R] [Nontrivia
 
 ## Sources
 
-- [CompPoly/Univariate/DegreeLT.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/DegreeLT.lean)
+- [CompPoly/Univariate/DegreeLT.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/DegreeLT.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Univariate.DegreeLT.json)

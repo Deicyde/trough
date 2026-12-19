@@ -7,11 +7,11 @@ proof: formalized
 
 # Multilinear Many-Polynomial Evaluation Correctness
 
-`CompPoly.Multilinear.ManyEval.Correctness`, in [CompPoly/Multilinear/ManyEval/Correctness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Correctness.lean), by Valerii Huhnin.
+`CompPoly.Multilinear.ManyEval.Correctness`, in [CompPoly/Multilinear/ManyEval/Correctness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Correctness.lean), by Valerii Huhnin.
 
 > Correctness theorem statements for many-polynomial multilinear evaluation.
 
-`CompPoly.CMlPolynomialEval.evalManyMle_eq_map_evalMle` (theorem, [line 256](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Correctness.lean#L256))
+`CompPoly.CMlPolynomialEval.evalManyMle_eq_map_evalMle` (theorem, [line 256](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Correctness.lean#L256))
 
 > Iterated many-MLE evaluation agrees with scalar `evalMle` on each table.
 
@@ -21,7 +21,7 @@ theorem evalManyMle_eq_map_evalMle [CommRing R]
     evalManyMle polys x = polys.map (fun p ↦ evalMle p x)
 ```
 
-`CompPoly.CMlPolynomialEval.evalManyMleByLayers_eq_map_evalMle` (theorem, [line 263](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Correctness.lean#L263))
+`CompPoly.CMlPolynomialEval.evalManyMleByLayers_eq_map_evalMle` (theorem, [line 263](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Correctness.lean#L263))
 
 > Layer-by-layer many-MLE evaluation agrees with scalar `evalMle` on each table.
 
@@ -31,7 +31,7 @@ theorem evalManyMleByLayers_eq_map_evalMle [CommRing R]
     evalManyMleByLayers polys x = polys.map (fun p ↦ evalMle p x)
 ```
 
-`CompPoly.CMlPolynomialEval.evalManyMleByLayers_eq_evalManyMle` (theorem, [line 290](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Correctness.lean#L290))
+`CompPoly.CMlPolynomialEval.evalManyMleByLayers_eq_evalManyMle` (theorem, [line 290](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Correctness.lean#L290))
 
 > Layer-by-layer many-MLE evaluation agrees with iterated many-MLE evaluation.
 
@@ -47,5 +47,5 @@ theorem evalManyMleByLayers_eq_evalManyMle [CommRing R]
 
 ## Sources
 
-- [CompPoly/Multilinear/ManyEval/Correctness.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Correctness.lean)
+- [CompPoly/Multilinear/ManyEval/Correctness.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Correctness.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Multilinear.ManyEval.Correctness.json)

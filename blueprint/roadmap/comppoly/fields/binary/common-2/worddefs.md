@@ -7,7 +7,7 @@ proof: formalized
 
 # 64-bit carry-less word kernels: runtime definitions (zero-import)
 
-`CompPoly.Fields.Binary.Common.WordDefs`, in [CompPoly/Fields/Binary/Common/WordDefs.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/WordDefs.lean), by Quang Dao.
+`CompPoly.Fields.Binary.Common.WordDefs`, in [CompPoly/Fields/Binary/Common/WordDefs.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Common/WordDefs.lean), by Quang Dao.
 
 > Carry-less arithmetic on `UInt64` words, shared by the binary fields that store their
 > polynomial-basis coordinates in machine words. A word denotes a binary polynomial: bit `i` is
@@ -36,7 +36,7 @@ proof: formalized
 >
 > * Pornin, T., BearSSL, `src/hash/ghash_ctmul64.c`. https://bearssl.org/
 
-`BinaryField.bmul64` (definition, [line 70](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/WordDefs.lean#L70))
+`BinaryField.bmul64` (definition, [line 70](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Common/WordDefs.lean#L70))
 
 > The low 64 bits of the carry-less product of two words, from sixteen integer
 > multiplications of operands masked to every fourth bit.
@@ -45,7 +45,7 @@ proof: formalized
 def bmul64 (x y : UInt64) : UInt64
 ```
 
-`BinaryField.swapBits` (definition, [line 94](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/WordDefs.lean#L94))
+`BinaryField.swapBits` (definition, [line 94](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Common/WordDefs.lean#L94))
 
 > Exchange each bit selected by `m` with the bit `k` places above it. The result is a
 > permutation of `x` only when every bit moves: each bit is either selected by `m` and moves
@@ -57,7 +57,7 @@ def bmul64 (x y : UInt64) : UInt64
 def swapBits (x k m : UInt64) : UInt64
 ```
 
-`BinaryField.rev64` (definition, [line 98](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/WordDefs.lean#L98))
+`BinaryField.rev64` (definition, [line 98](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Common/WordDefs.lean#L98))
 
 > Reverse the 64 bits of a word: bit `i` of the result is bit `63 - i` of `x`.
 
@@ -65,7 +65,7 @@ def swapBits (x k m : UInt64) : UInt64
 def rev64 (x : UInt64) : UInt64
 ```
 
-`BinaryField.bmul64Hi` (definition, [line 108](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/WordDefs.lean#L108))
+`BinaryField.bmul64Hi` (definition, [line 108](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Common/WordDefs.lean#L108))
 
 > The high 64 bits of the carry-less product of `x` and `y`, given their bit reversals
 > `xr` and `yr`.
@@ -74,7 +74,7 @@ def rev64 (x : UInt64) : UInt64
 def bmul64Hi (xr yr : UInt64) : UInt64
 ```
 
-`BinaryField.spread32` (definition, [line 114](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/WordDefs.lean#L114))
+`BinaryField.spread32` (definition, [line 114](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Common/WordDefs.lean#L114))
 
 > Spread the low 32 bits of a word to the even positions: bit `i` moves to bit `2 i`, and
 > the odd bits are zero. Each stage moves the upper half of every block up by half the block
@@ -84,7 +84,7 @@ def bmul64Hi (xr yr : UInt64) : UInt64
 def spread32 (x : UInt64) : UInt64
 ```
 
-`BinaryField.lowWord` (definition, [line 128](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/WordDefs.lean#L128))
+`BinaryField.lowWord` (definition, [line 128](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Common/WordDefs.lean#L128))
 
 > The low 64 bits of `n`. When `n < 2 ^ 64` on a 64-bit platform it reads them through
 > `Nat.toUSize`, and otherwise through `Nat.toUInt64`. The guard matters: without GMP, the
@@ -103,5 +103,5 @@ Its statements use no other CompPoly module's declarations.
 
 ## Sources
 
-- [CompPoly/Fields/Binary/Common/WordDefs.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Common/WordDefs.lean)
+- [CompPoly/Fields/Binary/Common/WordDefs.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Common/WordDefs.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.Binary.Common.WordDefs.json)

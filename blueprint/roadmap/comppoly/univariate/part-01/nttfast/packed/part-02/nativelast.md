@@ -7,7 +7,7 @@ proof: formalized
 
 # Fused final leaf layers and leaf reversal
 
-`CompPoly.Univariate.NTTFast.Packed.NativeLast`, in [CompPoly/Univariate/NTTFast/Packed/NativeLast.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.NativeLast`, in [CompPoly/Univariate/NTTFast/Packed/NativeLast.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean), by Gregor Mitscha-Baude.
 
 > The last four DIF layers of a leaf act inside sixteen-word blocks, and the leaf reversal then
 > reads one word from each of sixteen blocks `L` words apart, `L = 2 ^ (m - 4)`. `lastHalf` runs
@@ -17,7 +17,7 @@ proof: formalized
 > The layers above run as radix-four passes from the top; an odd leaf first runs its single
 > radix-two layer, so every leaf of at least `2 ^ 8` words ends with the fused final layers.
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.one_shiftLeft_toNat` (theorem, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L29))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.one_shiftLeft_toNat` (theorem, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L29))
 
 > `1 <<< k` on machine words, for `k < 32`.
 
@@ -26,7 +26,7 @@ theorem one_shiftLeft_toNat (k : USize) (hk : k.toNat < 32) :
     ((1 : USize) <<< k).toNat = 2 ^ k.toNat
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.lastHalf_check` (theorem, [line 38](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L38))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.lastHalf_check` (theorem, [line 38](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L38))
 
 > The output check of `lastHalf` in natural numbers.
 
@@ -38,7 +38,7 @@ theorem lastHalf_check {out : ByteArray} {shift : UInt32} {half : USize}
       64 * 2 ^ (32 - shift.toNat) ≤ out.usize.toNat
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.lastHalf_store` (theorem, [line 56](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L56))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.lastHalf_store` (theorem, [line 56](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L56))
 
 > Lines `y >>> shift` of sixteen words fit an output of `2 ^ (32 - shift)` lines.
 
@@ -51,7 +51,7 @@ theorem lastHalf_store {out : ByteArray} {shift : UInt32} {half : USize}
       (4 * (16 * (y >>> shift).toUSize + 8 * half)).toNat + 4 * 8 < USize.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.lastHalf_usize` (theorem, [line 84](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L84))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.lastHalf_usize` (theorem, [line 84](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L84))
 
 > An output with room for one line has room for the touched last word.
 
@@ -62,7 +62,7 @@ theorem lastHalf_usize {out : ByteArray} {shift : UInt32} {half : USize}
     4 ≤ out.usize
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.lastHalf` (definition, [line 100](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L100))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.lastHalf` (definition, [line 100](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L100))
 
 > The last four DIF layers of the eight blocks at `i0, …, i7`, written to `out` as
 > half `half` of the natural-order lines `bitrev (16 c + t)`: lane `k` supplies word
@@ -90,7 +90,7 @@ def lastHalf (p : ℕ) [Mont32Field p] (t3 t2 t1 b : @& ByteArray) (i0 i1 i2 i3 
     ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.laneBound` (theorem, [line 124](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L124))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.laneBound` (theorem, [line 124](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L124))
 
 > Block `v`'s word index at batch `c` stays in range.
 
@@ -100,7 +100,7 @@ theorem laneBound (v : USize) (hv : v.toNat < 16) (Lw c : USize) (b : ByteArray)
     (hc : 16 * c.toNat + 16 ≤ Lw.toNat) : 4 * ((v * Lw + 16 * c).toNat + 15) + 3 < b.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.lastRevGo` (definition, [line 137](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L137))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.lastRevGo` (definition, [line 137](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L137))
 
 > Batches `c, …, c + n - 1` of sixteen block columns, both halves each.
 
@@ -112,7 +112,7 @@ def lastRevGo (p : ℕ) [Mont32Field p] (t3 t2 t1 b : @& ByteArray) (Lw : USize)
     Nat → USize → ByteArray → ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.lastRev` (definition, [line 178](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L178))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.lastRev` (definition, [line 178](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L178))
 
 > The last four DIF layers of a `2 ^ m`-word leaf whose earlier layers are done, in natural
 > order, optionally scaled. The output starts as a copy of the input, which the first store makes
@@ -124,7 +124,7 @@ def lastRev (p : ℕ) [Mont32Field p] (t3 t2 t1 b : @& ByteArray) (m : Nat) (fac
     ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.radix4Blocks` (definition, [line 191](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L191))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.radix4Blocks` (definition, [line 191](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L191))
 
 > `blocks` radix-four blocks of quarter `q`, the first at word `0`: for quarters of whole
 > sixteen-cell batches one range check covers all blocks, otherwise each block checks its own.
@@ -134,7 +134,7 @@ def radix4Blocks (p : ℕ) [Mont32Field p] (th tl : @& ByteArray) (q blocks : Na
     (a : ByteArray) : ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafLayers` (definition, [line 208](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L208))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafLayers` (definition, [line 208](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L208))
 
 > The leading layers of a `2 ^ m`-word leaf: for odd `m` the radix-two top layer, then `count`
 > radix-four passes.
@@ -144,7 +144,7 @@ def leafLayers (p : ℕ) [Mont32Field p] (tw : @& Array ByteArray) (m count : Na
     (a : ByteArray) : ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafNatural` (definition, [line 220](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L220))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafNatural` (definition, [line 220](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L220))
 
 > A complete `2 ^ m`-word leaf in natural order, optionally scaled. Leaves of at least `2 ^ 8`
 > words end with the fused final layers, smaller ones with a scalar reversal.
@@ -155,7 +155,7 @@ def leafNatural (p : ℕ) [Mont32Field p] (tw : Array ByteArray) (m : Nat) (fact
     (a : ByteArray) : ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leaf16` (definition, [line 232](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L232))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leaf16` (definition, [line 232](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L232))
 
 > The last four DIF layers of the sixteen-word block at `i`, in place: the block's outputs stay
 > in DIF (bit-reversed) order.
@@ -167,7 +167,7 @@ def leaf16 (p : ℕ) [Mont32Field p] (t3 t2 t1 : @& ByteArray) (i : USize) (b : 
       7 < t1.size ∧ t1.size < USize.size) : ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.LeafStageFits` (abbreviation, [line 240](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L240))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.LeafStageFits` (abbreviation, [line 240](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L240))
 
 > Four sixteen-word blocks from word `i` of `b`, and `K` twiddles in `t`: the range checks of a
 > stage kernel.
@@ -176,7 +176,7 @@ def leaf16 (p : ℕ) [Mont32Field p] (t3 t2 t1 : @& ByteArray) (i : USize) (b : 
 abbrev LeafStageFits (b t : ByteArray) (i : USize) (K : Nat) : Prop
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage_touch` (theorem, [line 244](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L244))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage_touch` (theorem, [line 244](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L244))
 
 > A stage kernel's buffer has room for the touched last word.
 
@@ -185,7 +185,7 @@ theorem leafStage_touch {b t : ByteArray} {i : USize} {K : Nat} (h : LeafStageFi
     4 ≤ b.usize
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage_read` (theorem, [line 253](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L253))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage_read` (theorem, [line 253](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L253))
 
 > Word `k` of a stage kernel's blocks fits its buffer, of the same size as `b`.
 
@@ -195,7 +195,7 @@ theorem leafStage_read {b t o : ByteArray} {i : USize} {K : Nat} (h : LeafStageF
     4 * (i.toNat + (OfNat.ofNat k : USize).toNat) + 3 < o.size ∧ o.size < USize.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage_twiddle` (theorem, [line 261](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L261))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage_twiddle` (theorem, [line 261](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L261))
 
 > Twiddle `k < K` of a stage kernel fits its table.
 
@@ -206,7 +206,7 @@ theorem leafStage_twiddle {b t : ByteArray} {i : USize} {K : Nat} (h : LeafStage
       t.size < USize.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage_store` (theorem, [line 270](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L270))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage_store` (theorem, [line 270](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L270))
 
 > The eight words from word `i + c` of a stage kernel's blocks fit its buffer.
 
@@ -217,7 +217,7 @@ theorem leafStage_store {b t : ByteArray} {i : USize} {K : Nat} (h : LeafStageFi
       ((i + OfNat.ofNat c) * 4).toNat + 4 * 8 < USize.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage8` (definition, [line 284](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L284))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage8` (definition, [line 284](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L284))
 
 > The first of the four final DIF layers in place on the four blocks from word `i`: words `k` and
 > `k + 8` of a block, the difference times twiddle `k` of `t3`.
@@ -227,7 +227,7 @@ def leafStage8 (p : ℕ) [Mont32Field p] (t : @& ByteArray) (i : USize) (b : Byt
     (h : LeafStageFits b t i 8) : Buf b.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage4` (definition, [line 293](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L293))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage4` (definition, [line 293](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L293))
 
 > The second of the four final DIF layers in place: words `k` and `k + 4` of a half block, the
 > difference times twiddle `k` of `t2`.
@@ -237,7 +237,7 @@ def leafStage4 (p : ℕ) [Mont32Field p] (t : @& ByteArray) (i : USize) (b : Byt
     (h : LeafStageFits b t i 4) : Buf b.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage2` (definition, [line 302](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L302))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage2` (definition, [line 302](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L302))
 
 > The third of the four final DIF layers in place: words `k` and `k + 2` of a quarter block, the
 > difference times twiddle `k` of `t1`.
@@ -247,7 +247,7 @@ def leafStage2 (p : ℕ) [Mont32Field p] (t : @& ByteArray) (i : USize) (b : Byt
     (h : LeafStageFits b t i 2) : Buf b.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage1` (definition, [line 310](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L310))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage1` (definition, [line 310](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L310))
 
 > The last DIF layer in place: words `2 k` and `2 k + 1`, without twiddles.
 
@@ -256,7 +256,7 @@ def leafStage1 (p : ℕ) [Mont32Field p] (t : @& ByteArray) (i : USize) (b : Byt
     (h : LeafStageFits b t i 0) : Buf b.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStageLoop` (definition, [line 317](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L317))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStageLoop` (definition, [line 317](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L317))
 
 > `count` groups of four blocks from word `i` through the stage kernel `k`, after one range
 > check.
@@ -269,7 +269,7 @@ def leafStageLoop (K : Nat)
       t.size < USize.size → ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.size_leafStageLoop` (theorem, [line 331](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L331))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.size_leafStageLoop` (theorem, [line 331](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L331))
 
 > The stage loop keeps the buffer size.
 
@@ -280,7 +280,7 @@ theorem size_leafStageLoop (K : Nat)
     (leafStageLoop K k t count i b h).size = b.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leaf16Blocks` (definition, [line 342](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L342))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leaf16Blocks` (definition, [line 342](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L342))
 
 > `leaf16` on the blocks at words `0, 16, …, 16 * (blocks - 1)`: the four layers each in one pass
 > over the groups of four blocks, after one range check, then the remaining blocks one by one.
@@ -290,7 +290,7 @@ def leaf16Blocks (p : ℕ) [Mont32Field p] (t3 t2 t1 : @& ByteArray) (blocks : N
     (a : ByteArray) : ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafReversed` (definition, [line 369](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L369))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafReversed` (definition, [line 369](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean#L369))
 
 > A complete `2 ^ m`-word leaf in DIF order, the natural order with bit-reversed indices: from
 > `2 ^ 4` words its last four layers run in place on sixteen-word blocks.
@@ -306,5 +306,5 @@ def leafReversed (p : ℕ) [Mont32Field p] (tw : @& Array ByteArray) (m : Nat)
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/NativeLast.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean)
+- [CompPoly/Univariate/NTTFast/Packed/NativeLast.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeLast.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.NativeLast.json)

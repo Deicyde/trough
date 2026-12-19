@@ -7,9 +7,9 @@ proof: formalized
 
 # Packed radix-four pass refinement
 
-`CompPoly.Univariate.NTTFast.Packed.PassRefinement`, in [CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.PassRefinement`, in [CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean), by Gregor Mitscha-Baude.
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fold_inner16_encode` (theorem, [line 23](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean#L23))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fold_inner16_encode` (theorem, [line 23](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean#L23))
 
 > All vectorized blocks of one pass agree with the ordinary radix-four block loop.
 
@@ -27,7 +27,7 @@ theorem Native.fold_inner16_encode (th tl : Array (FastField p))
       encode (Plan.butterflyDIFRadix4Blocks th tl (4 * q) q blocks 0 a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.blocks16Loop_congr` (theorem, [line 52](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean#L52))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.blocks16Loop_congr` (theorem, [line 52](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean#L52))
 
 > The checked block loop depends only on the buffer's value.
 
@@ -38,7 +38,7 @@ theorem Native.blocks16Loop_congr {th tl : ByteArray} {n : Nat} {q : USize} {cou
       Native.blocks16Loop p th tl n q count base b' (e ▸ h)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.blocks16Loop_encode` (theorem, [line 60](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean#L60))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.blocks16Loop_encode` (theorem, [line 60](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean#L60))
 
 > The block loop checked once runs the ordinary radix-four blocks `block, …`.
 
@@ -53,7 +53,7 @@ theorem Native.blocks16Loop_encode (th tl : Array (FastField p)) (n : Nat) (q : 
           (blk * (4 * q.toNat) + 3 * q.toNat) acc) a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.blocks16Loop_encode_pass` (theorem, [line 97](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean#L97))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.blocks16Loop_encode_pass` (theorem, [line 97](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean#L97))
 
 > The block loop checked once runs a whole radix-four pass.
 
@@ -78,5 +78,5 @@ theorem Native.blocks16Loop_encode_pass (th tl : Array (FastField p)) (n : Nat) 
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean)
+- [CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/PassRefinement.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.PassRefinement.json)

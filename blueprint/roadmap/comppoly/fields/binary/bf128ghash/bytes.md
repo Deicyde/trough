@@ -7,7 +7,7 @@ proof: formalized
 
 # Serialization of the GHASH field
 
-`CompPoly.Fields.Binary.BF128Ghash.Bytes`, in [CompPoly/Fields/Binary/BF128Ghash/Bytes.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Bytes.lean), by Derek Sorensen.
+`CompPoly.Fields.Binary.BF128Ghash.Bytes`, in [CompPoly/Fields/Binary/BF128Ghash/Bytes.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF128Ghash/Bytes.lean), by Derek Sorensen.
 
 > A `ConcreteBF128Ghash` element is a bit pattern in the polynomial basis of
 > `GF(2)[X] / (X^128 + X^7 + X^2 + X + 1)`, bit `i` the coefficient of `X^i`. Its canonical
@@ -15,20 +15,20 @@ proof: formalized
 > the word. This is the field's own presentation; GCM's big-endian, bit-reflected block format
 > is a separate wire codec and is not provided here.
 
-`BF128Ghash.ConcreteBF128Ghash.canonicalNat_bound` (theorem, [line 34](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Bytes.lean#L34))
+`BF128Ghash.ConcreteBF128Ghash.canonicalNat_bound` (theorem, [line 34](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF128Ghash/Bytes.lean#L34))
 
 ```lean
 theorem canonicalNat_bound : CanonicalNat.bound ConcreteBF128Ghash = 2 ^ 128
 ```
 
-`BF128Ghash.ConcreteBF128Ghash.canonicalNat_toNat` (theorem, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Bytes.lean#L36))
+`BF128Ghash.ConcreteBF128Ghash.canonicalNat_toNat` (theorem, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF128Ghash/Bytes.lean#L36))
 
 ```lean
 theorem canonicalNat_toNat (x : ConcreteBF128Ghash) :
     CanonicalNat.toNat x = x.toBitVec.toNat
 ```
 
-`BF128Ghash.ConcreteBF128Ghash.byteCodec_width` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Bytes.lean#L39))
+`BF128Ghash.ConcreteBF128Ghash.byteCodec_width` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF128Ghash/Bytes.lean#L39))
 
 ```lean
 theorem byteCodec_width : ByteCodec.width ConcreteBF128Ghash = 16
@@ -46,5 +46,5 @@ theorem byteCodec_width : ByteCodec.width ConcreteBF128Ghash = 16
 
 ## Sources
 
-- [CompPoly/Fields/Binary/BF128Ghash/Bytes.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF128Ghash/Bytes.lean)
+- [CompPoly/Fields/Binary/BF128Ghash/Bytes.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF128Ghash/Bytes.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.Binary.BF128Ghash.Bytes.json)

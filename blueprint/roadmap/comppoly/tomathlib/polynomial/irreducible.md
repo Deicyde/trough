@@ -7,7 +7,7 @@ proof: formalized
 
 # Small-factor extraction for reducible polynomials
 
-`CompPoly.ToMathlib.Polynomial.Irreducible`, in [CompPoly/ToMathlib/Polynomial/Irreducible.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/ToMathlib/Polynomial/Irreducible.lean), by Derek Sorensen.
+`CompPoly.ToMathlib.Polynomial.Irreducible`, in [CompPoly/ToMathlib/Polynomial/Irreducible.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/ToMathlib/Polynomial/Irreducible.lean), by Derek Sorensen.
 
 > A reducible polynomial of degree `n` always has an irreducible factor of degree at most
 > `n / 2`: it splits as a product of two non-units whose degrees sum to `n`, and the smaller
@@ -22,7 +22,7 @@ proof: formalized
 > * `Polynomial.exists_factor_natDegree_le_of_reducible`: a reducible polynomial of degree `n`
 >   has an irreducible factor of degree at most `n / 2`.
 
-`Polynomial.exists_factor_natDegree_le_of_reducible` (theorem, [line 41](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/ToMathlib/Polynomial/Irreducible.lean#L41))
+`Polynomial.exists_factor_natDegree_le_of_reducible` (theorem, [line 41](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/ToMathlib/Polynomial/Irreducible.lean#L41))
 
 > A reducible polynomial of positive degree `n` has an irreducible factor of degree at most
 > `n / 2`.
@@ -42,5 +42,5 @@ Its statements use no other CompPoly module's declarations.
 
 ## Sources
 
-- [CompPoly/ToMathlib/Polynomial/Irreducible.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/ToMathlib/Polynomial/Irreducible.lean)
+- [CompPoly/ToMathlib/Polynomial/Irreducible.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/ToMathlib/Polynomial/Irreducible.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.ToMathlib.Polynomial.Irreducible.json)

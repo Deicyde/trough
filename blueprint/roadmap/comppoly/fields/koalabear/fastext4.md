@@ -7,14 +7,14 @@ proof: formalized
 
 # The degree-4 extension of KoalaBear over the fast carrier
 
-`CompPoly.Fields.KoalaBear.FastExt4`, in [CompPoly/Fields/KoalaBear/FastExt4.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/KoalaBear/FastExt4.lean), by Gregor Mitscha-Baude.
+`CompPoly.Fields.KoalaBear.FastExt4`, in [CompPoly/Fields/KoalaBear/FastExt4.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/KoalaBear/FastExt4.lean), by Gregor Mitscha-Baude.
 
 > `KoalaBear.Fast.Ext4` is `Montgomery.Native32.Ext4` for KoalaBear and the binomial `X^4 - 3`, the
 > same field as Plonky3's `BinomialExtensionField<KoalaBear, 4>`. Multiplication by `W = 3` is
 > `x + x + x`. Irreducibility is the spec certificate `KoalaBear.ext4Params_poly_irreducible`,
 > transferred from `KoalaBear.Field` to the fast carrier along `ringEquiv`.
 
-`KoalaBear.Fast.irreducible_X_pow_four_sub_three` (theorem, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/KoalaBear/FastExt4.lean#L29))
+`KoalaBear.Fast.irreducible_X_pow_four_sub_three` (theorem, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/KoalaBear/FastExt4.lean#L29))
 
 > `X^4 - 3` is irreducible over the fast carrier.
 
@@ -22,7 +22,7 @@ proof: formalized
 theorem irreducible_X_pow_four_sub_three : Irreducible (X ^ 4 - C 3 : Field[X])
 ```
 
-`KoalaBear.Fast.instBinomial4` (instance, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/KoalaBear/FastExt4.lean#L36))
+`KoalaBear.Fast.instBinomial4` (instance, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/KoalaBear/FastExt4.lean#L36))
 
 > KoalaBear's quartic extension is `X^4 - 3`. Inlined, so that specialized code multiplies by
 > `W` directly.
@@ -31,7 +31,7 @@ theorem irreducible_X_pow_four_sub_three : Irreducible (X ^ 4 - C 3 : Field[X])
 instance instBinomial4 : Binomial4 KoalaBear.fieldSize
 ```
 
-`KoalaBear.Fast.Ext4` (abbreviation, [line 43](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/KoalaBear/FastExt4.lean#L43))
+`KoalaBear.Fast.Ext4` (abbreviation, [line 43](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/KoalaBear/FastExt4.lean#L43))
 
 > The degree-4 extension of KoalaBear with fast coefficients.
 
@@ -39,7 +39,7 @@ instance instBinomial4 : Binomial4 KoalaBear.fieldSize
 abbrev Ext4 : Type
 ```
 
-`KoalaBear.Fast.Ext4.ringEquivZMod` (definition, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/KoalaBear/FastExt4.lean#L46))
+`KoalaBear.Fast.Ext4.ringEquivZMod` (definition, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/KoalaBear/FastExt4.lean#L46))
 
 > The fast quartic extension is isomorphic to the quartic extension over `KoalaBear.Field`.
 
@@ -56,5 +56,5 @@ noncomputable def Ext4.ringEquivZMod : Ext4 ≃+* KoalaBear.Ext4
 
 ## Sources
 
-- [CompPoly/Fields/KoalaBear/FastExt4.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/KoalaBear/FastExt4.lean)
+- [CompPoly/Fields/KoalaBear/FastExt4.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/KoalaBear/FastExt4.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Fields.KoalaBear.FastExt4.json)

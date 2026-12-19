@@ -7,9 +7,9 @@ proof: formalized
 
 # Auxiliary lemmas for `Option`
 
-`CompPoly.Data.Option.Lemmas`, in [CompPoly/Data/Option/Lemmas.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Option/Lemmas.lean), by Frantisek Silvasi, Julian Sutherland, Andrei Burdușa.
+`CompPoly.Data.Option.Lemmas`, in [CompPoly/Data/Option/Lemmas.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Option/Lemmas.lean), by Frantisek Silvasi, Julian Sutherland, Andrei Burdușa.
 
-`Option.filter_eq_self` (theorem, [line 20](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Option/Lemmas.lean#L20))
+`Option.filter_eq_self` (theorem, [line 20](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Option/Lemmas.lean#L20))
 
 > `Option.filter` leaves its argument alone exactly when the predicate holds of the contained
 > value. The `Option` analogue of `List.filter_eq_self` and `Array.filter_eq_self`.
@@ -25,5 +25,5 @@ Its statements use no other CompPoly module's declarations.
 
 ## Sources
 
-- [CompPoly/Data/Option/Lemmas.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Data/Option/Lemmas.lean)
+- [CompPoly/Data/Option/Lemmas.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/Option/Lemmas.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Data.Option.Lemmas.json)

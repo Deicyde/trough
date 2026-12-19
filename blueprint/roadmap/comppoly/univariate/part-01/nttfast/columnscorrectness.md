@@ -7,13 +7,13 @@ proof: formalized
 
 # Correctness of the column-parallel transform
 
-`CompPoly.Univariate.NTTFast.ColumnsCorrectness`, in [CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.ColumnsCorrectness`, in [CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean), by Gregor Mitscha-Baude.
 
 > The copies are characterized by their entries. Each radix-four pass has a coordinate formula
 > in row/column form, so the top two passes commute with gathering a column range: the column
 > tasks compute exactly the gathered columns of the global passes.
 
-`CompPoly.CPolynomial.NTTFast.Columns.uget_eq_getD` (theorem, [line 30](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L30))
+`CompPoly.CPolynomial.NTTFast.Columns.uget_eq_getD` (theorem, [line 30](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L30))
 
 > An unchecked read is the entry at its index.
 
@@ -22,7 +22,7 @@ theorem uget_eq_getD (a : Array α) (j : USize) (h : j.toNat < a.size) (d : α) 
     (hn : j.toNat = n) : a.uget j h = a.getD n d
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.getD_uset` (theorem, [line 37](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L37))
+`CompPoly.CPolynomial.NTTFast.Columns.getD_uset` (theorem, [line 37](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L37))
 
 > An unchecked write changes exactly its index.
 
@@ -31,7 +31,7 @@ theorem getD_uset (a : Array α) (j : USize) (v : α) (h : j.toNat < a.size) (i 
     (a.uset j v h).getD i d = if j.toNat = i then v else a.getD i d
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.copyGo_spec` (theorem, [line 43](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L43))
+`CompPoly.CPolynomial.NTTFast.Columns.copyGo_spec` (theorem, [line 43](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L43))
 
 > The copy loop keeps the size and writes the remaining range.
 
@@ -45,7 +45,7 @@ theorem copyGo_spec (src : Array α) (si di cnt : USize) (d : α) :
         else dst.getD i d
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.copyRange_getD` (theorem, [line 83](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L83))
+`CompPoly.CPolynomial.NTTFast.Columns.copyRange_getD` (theorem, [line 83](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L83))
 
 > A guarded range copy writes exactly its range.
 
@@ -57,7 +57,7 @@ theorem copyRange_getD (src : Array α) (si : Nat) (dst : Array α) (di cnt : Na
       if di ≤ i ∧ i < di + cnt then src.getD (si + (i - di)) d else dst.getD i d
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.size_copyGo` (theorem, [line 99](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L99))
+`CompPoly.CPolynomial.NTTFast.Columns.size_copyGo` (theorem, [line 99](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L99))
 
 > The copy loop keeps the destination size.
 
@@ -67,7 +67,7 @@ theorem size_copyGo (src : Array α) (si di cnt : USize) :
       (copyGo src si di cnt k dst hk hs hd hu).size = dst.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.size_copyRange` (theorem, [line 121](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L121))
+`CompPoly.CPolynomial.NTTFast.Columns.size_copyRange` (theorem, [line 121](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L121))
 
 > A range copy keeps the destination size.
 
@@ -76,7 +76,7 @@ theorem size_copyRange (src : Array α) (si : Nat) (dst : Array α) (di cnt : Na
     (copyRange src si dst di cnt).size = dst.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.foldl_rows_spec` (theorem, [line 129](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L129))
+`CompPoly.CPolynomial.NTTFast.Columns.foldl_rows_spec` (theorem, [line 129](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L129))
 
 > Filling row `k` of a fresh `r × cs` array by `op k`, for every `k < r`.
 
@@ -91,7 +91,7 @@ theorem foldl_rows_spec [Zero α] (op : Nat → Array α → Array α) (val : Na
           (k * cs + c) 0 = val k c
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.gatherRows_spec` (theorem, [line 165](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L165))
+`CompPoly.CPolynomial.NTTFast.Columns.gatherRows_spec` (theorem, [line 165](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L165))
 
 > Gathered rows have the requested shape and entries.
 
@@ -104,7 +104,7 @@ theorem gatherRows_spec [Zero α] (src : Array α) (M j0 cs r : Nat)
         src.getD (k * M + (j0 + c)) 0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.qsel` (definition, [line 181](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L181))
+`CompPoly.CPolynomial.NTTFast.Columns.qsel` (definition, [line 181](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L181))
 
 > Component `t` of a radix-four cell's outputs.
 
@@ -112,7 +112,7 @@ theorem gatherRows_spec [Zero α] (src : Array α) (M j0 cs r : Nat)
 def qsel (t : Nat) (o : R × R × R × R) : R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.inner_getD` (theorem, [line 190](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L190))
+`CompPoly.CPolynomial.NTTFast.Columns.inner_getD` (theorem, [line 190](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L190))
 
 > Output `t` at lane `o` of one block of radix-four cells.
 
@@ -125,7 +125,7 @@ theorem inner_getD [Field R] (th tl : Array R) (q base : Nat) (a : Array R)
         (a.getD (base + q + o) 0) (a.getD (base + 2 * q + o) 0) (a.getD (base + 3 * q + o) 0))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.inner_frame` (theorem, [line 214](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L214))
+`CompPoly.CPolynomial.NTTFast.Columns.inner_frame` (theorem, [line 214](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L214))
 
 > One block of radix-four cells leaves every entry outside the block unchanged.
 
@@ -136,7 +136,7 @@ theorem inner_frame [Field R] (th tl : Array R) (q base : Nat) (a : Array R)
       a).getD k 0 = a.getD k 0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.blocks_getD` (theorem, [line 227](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L227))
+`CompPoly.CPolynomial.NTTFast.Columns.blocks_getD` (theorem, [line 227](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L227))
 
 > Coordinates of a run of radix-four blocks of `4 * q` entries: output `t` at lane `o` of
 > block `b ≥ block` is the cell of block `b`'s quarters; earlier blocks are unchanged.
@@ -154,7 +154,7 @@ theorem blocks_getD [Field R] (th tl : Array R) (q blocks : Nat) :
         (Plan.butterflyDIFRadix4Blocks th tl (4 * q) q blocks block a).getD k 0 = a.getD k 0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.passA_getD` (theorem, [line 271](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L271))
+`CompPoly.CPolynomial.NTTFast.Columns.passA_getD` (theorem, [line 271](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L271))
 
 > The first top pass in row/column coordinates: sixteen rows of length `L`, entry
 > `(4 u + v, col)` is output `u` of the cell on rows `v, v + 4, v + 8, v + 12`.
@@ -168,7 +168,7 @@ theorem passA_getD [Field R] [DecidableEq R] (th tl Z : Array R) (L : Nat)
         (Z.getD ((v + 8) * L + col) 0) (Z.getD ((v + 12) * L + col) 0))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.passB_getD` (theorem, [line 292](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L292))
+`CompPoly.CPolynomial.NTTFast.Columns.passB_getD` (theorem, [line 292](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L292))
 
 > The second top pass in row/column coordinates: entry `(4 u + v, col)` is output `v` of
 > the cell on rows `4 u, …, 4 u + 3`.
@@ -183,7 +183,7 @@ theorem passB_getD [Field R] [DecidableEq R] (th tl Z : Array R) (L : Nat)
         (Z.getD ((4 * u + 2) * L + col) 0) (Z.getD ((4 * u + 3) * L + col) 0))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.ColAgree` (definition, [line 311](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L311))
+`CompPoly.CPolynomial.NTTFast.Columns.ColAgree` (definition, [line 311](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L311))
 
 > `l` holds rows `0, …, rows - 1` of the `M`-column matrix `g`, restricted to the columns
 > `j0, …, j0 + cs - 1`.
@@ -192,7 +192,7 @@ theorem passB_getD [Field R] [DecidableEq R] (th tl Z : Array R) (L : Nat)
 def ColAgree [Zero α] (l g : Array α) (rows cs M j0 : Nat) : Prop
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.passA_col` (theorem, [line 315](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L315))
+`CompPoly.CPolynomial.NTTFast.Columns.passA_col` (theorem, [line 315](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L315))
 
 > The first top pass commutes with restricting to a column range.
 
@@ -205,7 +205,7 @@ theorem passA_col [Field R] [DecidableEq R] (thl tll Zl thg tlg Zg : Array R) (c
       (Plan.stageBlocksDIF thg tlg (4 * (4 * M)) (4 * M) 1 0 Zg) 16 cs M j0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.passB_col` (theorem, [line 330](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L330))
+`CompPoly.CPolynomial.NTTFast.Columns.passB_col` (theorem, [line 330](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L330))
 
 > The second top pass commutes with restricting to a column range.
 
@@ -218,7 +218,7 @@ theorem passB_col [Field R] [DecidableEq R] (thl tll Zl thg tlg Zg : Array R) (c
       (Plan.stageBlocksDIF thg tlg (4 * M) M 4 0 Zg) 16 cs M j0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.size_stageBlocksDIF` (theorem, [line 344](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L344))
+`CompPoly.CPolynomial.NTTFast.Columns.size_stageBlocksDIF` (theorem, [line 344](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L344))
 
 ```lean
 theorem size_stageBlocksDIF [Field R] [DecidableEq R] (th tl : Array R)
@@ -226,7 +226,7 @@ theorem size_stageBlocksDIF [Field R] [DecidableEq R] (th tl : Array R)
     (Plan.stageBlocksDIF th tl blockSize quarter blocks block a).size = a.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.topPasses` (definition, [line 350](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L350))
+`CompPoly.CPolynomial.NTTFast.Columns.topPasses` (definition, [line 350](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L350))
 
 > The top two passes of the whole transform, as a function of the input.
 
@@ -235,7 +235,7 @@ def topPasses [Field R] [DecidableEq R] (tw : Array (Array R)) (logN : Nat) (x :
     Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.columnTask_col` (theorem, [line 355](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L355))
+`CompPoly.CPolynomial.NTTFast.Columns.columnTask_col` (theorem, [line 355](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L355))
 
 > A column task computes its column range of the top two passes.
 
@@ -249,21 +249,21 @@ theorem columnTask_col [Field R] [DecidableEq R] (x : Array R) (tw : Array (Arra
         (2 ^ (logN - 4)) j0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.getD_set!` (theorem, [line 418](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L418))
+`CompPoly.CPolynomial.NTTFast.Columns.getD_set!` (theorem, [line 418](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L418))
 
 ```lean
 theorem getD_set! (a : Array α) (i : Nat) (v : α) (k : Nat) (d : α) :
     (a.set! i v).getD k d = if i = k ∧ i < a.size then v else a.getD k d
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.getD_extract` (theorem, [line 431](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L431))
+`CompPoly.CPolynomial.NTTFast.Columns.getD_extract` (theorem, [line 431](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L431))
 
 ```lean
 theorem getD_extract [Zero α] (a : Array α) (i j k : Nat) (hk : k < j - i) (hj : j ≤ a.size) :
     (a.extract i j).getD k 0 = a.getD (i + k) 0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.runPasses_extract` (theorem, [line 437](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L437))
+`CompPoly.CPolynomial.NTTFast.Columns.runPasses_extract` (theorem, [line 437](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L437))
 
 > Later passes run independently on each aligned block of `M` entries.
 
@@ -275,7 +275,7 @@ theorem runPasses_extract [Field R] [DecidableEq R] (tw : Array (Array R)) (rest
       (Parallel.runPasses tw rest Y).extract (l * M) ((l + 1) * M)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.getD_of_size_le` (theorem, [line 481](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L481))
+`CompPoly.CPolynomial.NTTFast.Columns.getD_of_size_le` (theorem, [line 481](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L481))
 
 ```lean
 theorem getD_of_size_le [Zero α] (a : Array α) (k : Nat) (hk : a.size ≤ k) : a.getD k 0 = 0
@@ -283,7 +283,7 @@ theorem getD_of_size_le [Zero α] (a : Array α) (k : Nat) (hk : a.size ≤ k) :
 
 > ### The radix-two layer of odd sizes
 
-`CompPoly.CPolynomial.NTTFast.Columns.pairValue` (definition, [line 487](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L487))
+`CompPoly.CPolynomial.NTTFast.Columns.pairValue` (definition, [line 487](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L487))
 
 > The value of entry `k` after the pair butterflies of `a`.
 
@@ -291,7 +291,7 @@ theorem getD_of_size_le [Zero α] (a : Array α) (k : Nat) (hk : a.size ≤ k) :
 def pairValue [Field R] (tw0 : Array R) (a : Array R) (k : Nat) : R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.butterflyDIFBlocks_pairs_getD` (theorem, [line 491](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L491))
+`CompPoly.CPolynomial.NTTFast.Columns.butterflyDIFBlocks_pairs_getD` (theorem, [line 491](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L491))
 
 ```lean
 theorem butterflyDIFBlocks_pairs_getD [Field R] (tw0 : Array R) (a : Array R) :
@@ -301,7 +301,7 @@ theorem butterflyDIFBlocks_pairs_getD [Field R] (tw0 : Array R) (a : Array R) :
         if 2 * block ≤ k ∧ k < 2 * (a.size / 2) then pairValue tw0 a k else acc.getD k 0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.lastPair_getD` (theorem, [line 547](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L547))
+`CompPoly.CPolynomial.NTTFast.Columns.lastPair_getD` (theorem, [line 547](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L547))
 
 ```lean
 theorem lastPair_getD [Field R] (tw0 a : Array R) (k : Nat) :
@@ -309,14 +309,14 @@ theorem lastPair_getD [Field R] (tw0 a : Array R) (k : Nat) :
       if k < 2 * (a.size / 2) then pairValue tw0 a k else a.getD k 0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.size_lastPair` (theorem, [line 553](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L553))
+`CompPoly.CPolynomial.NTTFast.Columns.size_lastPair` (theorem, [line 553](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L553))
 
 ```lean
 theorem size_lastPair [Field R] (tw0 a : Array R) :
     (Columns.lastPair tw0 a).size = a.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.lastPair_extract` (theorem, [line 558](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L558))
+`CompPoly.CPolynomial.NTTFast.Columns.lastPair_extract` (theorem, [line 558](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L558))
 
 > Pair butterflies on an even-aligned slice are the slice of the pair butterflies.
 
@@ -326,7 +326,7 @@ theorem lastPair_extract [Field R] (tw0 Y : Array R) (i j : Nat) (hi : i % 2 = 0
     Columns.lastPair tw0 (Y.extract i j) = (Columns.lastPair tw0 Y).extract i j
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.leafPasses_extract` (theorem, [line 580](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L580))
+`CompPoly.CPolynomial.NTTFast.Columns.leafPasses_extract` (theorem, [line 580](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L580))
 
 > The leaf layers of block `l` are block `l` of the leaf layers of the whole array.
 
@@ -338,7 +338,7 @@ theorem leafPasses_extract [Field R] [DecidableEq R] (tw : Array (Array R)) (res
       (leafPasses tw rest odd Y).extract (l * M) ((l + 1) * M)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.runPasses_topPasses` (theorem, [line 595](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L595))
+`CompPoly.CPolynomial.NTTFast.Columns.runPasses_topPasses` (theorem, [line 595](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L595))
 
 > The first two forward passes are the column transform's top passes.
 
@@ -350,7 +350,7 @@ theorem runPasses_topPasses [Field R] [DecidableEq R] (D : NTT.Domain R) (tw : A
         Parallel.runPasses tw (Parallel.forwardPasses D) a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.lastPair_eq` (theorem, [line 610](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L610))
+`CompPoly.CPolynomial.NTTFast.Columns.lastPair_eq` (theorem, [line 610](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L610))
 
 > The pair butterflies of an odd transform are its last radix-two stage.
 
@@ -359,7 +359,7 @@ theorem lastPair_eq [Field R] (D : NTT.Domain R) (tw0 a : Array R) (ha : a.size 
     Columns.lastPair tw0 a = Plan.butterflyStageDIFWithTwiddles D 0 tw0 a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.leafPasses_topPasses` (theorem, [line 616](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L616))
+`CompPoly.CPolynomial.NTTFast.Columns.leafPasses_topPasses` (theorem, [line 616](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L616))
 
 > The leaf layers after the top passes complete the scalar forward stages.
 
@@ -370,7 +370,7 @@ theorem leafPasses_topPasses [Field R] [DecidableEq R] (D : NTT.Domain R) (tw : 
       (Columns.topPasses tw D.logN a) = Plan.checkedStages D tw a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Columns.dvd_of_mem_forwardPasses_drop` (theorem, [line 629](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L629))
+`CompPoly.CPolynomial.NTTFast.Columns.dvd_of_mem_forwardPasses_drop` (theorem, [line 629](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean#L629))
 
 > Every leaf pass after the top two divides a `2 ^ (logN - 4)`-entry leaf into whole blocks.
 
@@ -386,5 +386,5 @@ theorem dvd_of_mem_forwardPasses_drop [Field R] (D : NTT.Domain R) (low : Nat)
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean)
+- [CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/ColumnsCorrectness.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.ColumnsCorrectness.json)

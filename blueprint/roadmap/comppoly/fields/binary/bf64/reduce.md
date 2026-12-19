@@ -7,7 +7,7 @@ proof: formalized
 
 # Reducing a carry-less product modulo the `GF(2^64)` modulus
 
-`CompPoly.Fields.Binary.BF64.Reduce`, in [CompPoly/Fields/Binary/BF64/Reduce.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean), by Nicolas Schleicher.
+`CompPoly.Fields.Binary.BF64.Reduce`, in [CompPoly/Fields/Binary/BF64/Reduce.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean), by Nicolas Schleicher.
 
 > A product of two 64-bit values occupies 128 bits. Because `x^64 ≡ x^4 + x^3 + x + 1`
 > (`BF64.mul_pow_reduce`), the high half can be folded back down by a single carry-less
@@ -35,7 +35,7 @@ proof: formalized
 
 > ## Halves of a double-width value
 
-`BF64.highHalf` (definition, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L49))
+`BF64.highHalf` (definition, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L49))
 
 > The high 64 bits of a 128-bit value.
 
@@ -43,7 +43,7 @@ proof: formalized
 def highHalf (x : BitVec 128) : BitVec 64
 ```
 
-`BF64.lowHalf` (definition, [line 52](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L52))
+`BF64.lowHalf` (definition, [line 52](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L52))
 
 > The low 64 bits of a 128-bit value.
 
@@ -51,7 +51,7 @@ def highHalf (x : BitVec 128) : BitVec 64
 def lowHalf (x : BitVec 128) : BitVec 64
 ```
 
-`BF64.highHalf_testBit` (theorem, [line 55](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L55))
+`BF64.highHalf_testBit` (theorem, [line 55](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L55))
 
 > Bit `i` of the high half is bit `64 + i` of the whole.
 
@@ -60,7 +60,7 @@ theorem highHalf_testBit (x : BitVec 128) (i : ℕ) (h : i < 64) :
     (highHalf x).toNat.testBit i = x.toNat.testBit (64 + i)
 ```
 
-`BF64.lowHalf_testBit` (theorem, [line 62](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L62))
+`BF64.lowHalf_testBit` (theorem, [line 62](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L62))
 
 > Bit `i` of the low half is bit `i` of the whole.
 
@@ -69,7 +69,7 @@ theorem lowHalf_testBit (x : BitVec 128) (i : ℕ) (h : i < 64) :
     (lowHalf x).toNat.testBit i = x.toNat.testBit i
 ```
 
-`BF64.toPoly_halves` (theorem, [line 69](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L69))
+`BF64.toPoly_halves` (theorem, [line 69](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L69))
 
 > Splitting a 128-bit value into `high * x^64 + low`.
 
@@ -78,7 +78,7 @@ theorem toPoly_halves (x : BitVec 128) :
     toPoly x = toPoly (highHalf x) * X ^ 64 + toPoly (lowHalf x)
 ```
 
-`BF64.highHalf_lt` (theorem, [line 87](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L87))
+`BF64.highHalf_lt` (theorem, [line 87](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L87))
 
 > If `x < 2 ^ (64 + d)` then its high half is below `2 ^ d`.
 
@@ -87,7 +87,7 @@ theorem highHalf_lt (x : BitVec 128) {d : ℕ} (hx : x.toNat < 2 ^ (64 + d)) :
     (highHalf x).toNat < 2 ^ d
 ```
 
-`BF64.lowHalf_lt` (theorem, [line 96](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L96))
+`BF64.lowHalf_lt` (theorem, [line 96](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L96))
 
 > The low half is always below `2 ^ 64`, being 64 bits wide.
 
@@ -95,7 +95,7 @@ theorem highHalf_lt (x : BitVec 128) {d : ℕ} (hx : x.toNat < 2 ^ (64 + d)) :
 theorem lowHalf_lt (x : BitVec 128) : (lowHalf x).toNat < 2 ^ 64
 ```
 
-`BF64.carryLessMul_lt` (theorem, [line 99](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L99))
+`BF64.carryLessMul_lt` (theorem, [line 99](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L99))
 
 > A carry-less product of values below `2 ^ p` and `2 ^ q` is below `2 ^ (p + q)`.
 
@@ -107,7 +107,7 @@ theorem carryLessMul_lt {v w : ℕ} (a b : BitVec v) {p q : ℕ}
 
 > ## The reduction fold
 
-`BF64.reductionConstant` (definition, [line 119](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L119))
+`BF64.reductionConstant` (definition, [line 119](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L119))
 
 > The reduction constant `0x1B`: the modulus below its leading term,
 > `x^4 + x^3 + x + 1`.
@@ -116,7 +116,7 @@ theorem carryLessMul_lt {v w : ℕ} (a b : BitVec v) {p q : ℕ}
 def reductionConstant : BitVec 64
 ```
 
-`BF64.toPoly_reductionConstant` (theorem, [line 125](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L125))
+`BF64.toPoly_reductionConstant` (theorem, [line 125](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L125))
 
 > **The reduction constant is the right one**: `0x1B` denotes `x^4 + x^3 + x + 1`.
 >
@@ -127,7 +127,7 @@ def reductionConstant : BitVec 64
 theorem toPoly_reductionConstant : toPoly reductionConstant = baseTail
 ```
 
-`BF64.reductionConstant_lt` (theorem, [line 137](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L137))
+`BF64.reductionConstant_lt` (theorem, [line 137](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L137))
 
 > The reduction constant fits in five bits, which bounds how much a fold can grow.
 
@@ -135,7 +135,7 @@ theorem toPoly_reductionConstant : toPoly reductionConstant = baseTail
 theorem reductionConstant_lt : reductionConstant.toNat < 2 ^ 5
 ```
 
-`BF64.foldStep` (definition, [line 140](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L140))
+`BF64.foldStep` (definition, [line 140](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L140))
 
 > One reduction fold: replace the high half's factor of `x^64` by `baseTail`.
 
@@ -143,7 +143,7 @@ theorem reductionConstant_lt : reductionConstant.toNat < 2 ^ 5
 def foldStep (x : BitVec 128) : BitVec 128
 ```
 
-`BF64.foldStep_mod` (theorem, [line 144](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L144))
+`BF64.foldStep_mod` (theorem, [line 144](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L144))
 
 > A fold preserves the residue modulo the modulus.
 
@@ -152,7 +152,7 @@ theorem foldStep_mod (x : BitVec 128) :
     toPoly (foldStep x) % basePoly = toPoly x % basePoly
 ```
 
-`BF64.foldStep_lt` (theorem, [line 154](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L154))
+`BF64.foldStep_lt` (theorem, [line 154](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L154))
 
 > A fold of a value below `2 ^ (64 + d)` lands below `2 ^ (max 64 (d + 5))`.
 
@@ -163,7 +163,7 @@ theorem foldStep_lt (x : BitVec 128) {d : ℕ} (hx : x.toNat < 2 ^ (64 + d)) :
 
 > ## Full reduction
 
-`BF64.reduce` (definition, [line 170](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L170))
+`BF64.reduce` (definition, [line 170](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L170))
 
 > Reduce a 128-bit carry-less product into the base field: two folds, then truncate.
 
@@ -171,7 +171,7 @@ theorem foldStep_lt (x : BitVec 128) {d : ℕ} (hx : x.toNat < 2 ^ (64 + d)) :
 def reduce (x : BitVec 128) : BitVec 64
 ```
 
-`BF64.foldStep_foldStep_lt` (theorem, [line 173](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L173))
+`BF64.foldStep_foldStep_lt` (theorem, [line 173](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L173))
 
 > Two folds bring any 128-bit value below `2 ^ 64`.
 
@@ -179,7 +179,7 @@ def reduce (x : BitVec 128) : BitVec 64
 theorem foldStep_foldStep_lt (x : BitVec 128) : (foldStep (foldStep x)).toNat < 2 ^ 64
 ```
 
-`BF64.toPoly_lowHalf_of_lt` (theorem, [line 179](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L179))
+`BF64.toPoly_lowHalf_of_lt` (theorem, [line 179](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L179))
 
 > Truncation is faithful on values already below `2 ^ 64`.
 
@@ -188,7 +188,7 @@ theorem toPoly_lowHalf_of_lt (x : BitVec 128) (h : x.toNat < 2 ^ 64) :
     toPoly (lowHalf x) = toPoly x
 ```
 
-`BF64.toPoly_reduce` (theorem, [line 189](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L189))
+`BF64.toPoly_reduce` (theorem, [line 189](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L189))
 
 > `reduce` computes the remainder of the denoted polynomial modulo the modulus.
 
@@ -199,7 +199,7 @@ theorem toPoly_reduce (x : BitVec 128) :
 
 > ## The reduction on natural numbers
 
-`BF64.toNat_foldStep` (theorem, [line 203](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L203))
+`BF64.toNat_foldStep` (theorem, [line 203](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L203))
 
 > One fold is `Fast.bf64FoldNat` of the high half, added to the low half.
 
@@ -208,7 +208,7 @@ theorem toNat_foldStep (x : BitVec 128) :
     (foldStep x).toNat = Fast.bf64FoldNat (x.toNat >>> 64) ^^^ x.toNat % 2 ^ 64
 ```
 
-`BF64.toNat_reduce` (theorem, [line 219](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean#L219))
+`BF64.toNat_reduce` (theorem, [line 219](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean#L219))
 
 > `reduce` is `Fast.bf64ReduceNat` on the word's natural number.
 
@@ -224,5 +224,5 @@ theorem toNat_reduce (x : BitVec 128) : (reduce x).toNat = Fast.bf64ReduceNat x.
 
 ## Sources
 
-- [CompPoly/Fields/Binary/BF64/Reduce.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/BF64/Reduce.lean)
+- [CompPoly/Fields/Binary/BF64/Reduce.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/BF64/Reduce.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.Binary.BF64.Reduce.json)

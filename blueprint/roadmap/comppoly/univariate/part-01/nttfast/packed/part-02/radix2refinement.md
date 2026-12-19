@@ -7,12 +7,12 @@ proof: formalized
 
 # Refinement of the packed radix-two loop
 
-`CompPoly.Univariate.NTTFast.Packed.Radix2Refinement`, in [CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.Radix2Refinement`, in [CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean), by Gregor Mitscha-Baude.
 
 > `Native.pairs` runs `Plan.butterflyDIFInner` on packed words: sixteen-butterfly batches with
 > `pair16`, then the scalar `pairInner`.
 
-`CompPoly.CPolynomial.NTTFast.Packed.butterflyDIFInner_succ` (theorem, [line 32](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L32))
+`CompPoly.CPolynomial.NTTFast.Packed.butterflyDIFInner_succ` (theorem, [line 32](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L32))
 
 > One step of the inner DIF loop.
 
@@ -25,7 +25,7 @@ theorem butterflyDIFInner_succ [Field R] (tw : Array R) (limit j i0 i1 : Nat) (a
           (tw.getD j 0 * (a.getD i0 0 - a.getD i1 0)))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.butterflyDIFInner_split` (theorem, [line 42](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L42))
+`CompPoly.CPolynomial.NTTFast.Packed.butterflyDIFInner_split` (theorem, [line 42](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L42))
 
 > An inner DIF loop runs its first `k` butterflies, then the rest.
 
@@ -37,7 +37,7 @@ theorem butterflyDIFInner_split [Field R] (tw : Array R) (limit : Nat) :
           (Plan.butterflyDIFInner tw (j + k) j i0 i1 a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.pair16Field` (definition, [line 63](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L63))
+`CompPoly.CPolynomial.NTTFast.Packed.pair16Field` (definition, [line 63](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L63))
 
 > The field-array semantics of sixteen radix-two butterflies.
 
@@ -45,7 +45,7 @@ theorem butterflyDIFInner_split [Field R] (tw : Array R) (limit : Nat) :
 def pair16Field (w : Array F) (j i0 i1 : Nat) (a : Array F) : Array F
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.pair16_encode` (theorem, [line 68](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L68))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.pair16_encode` (theorem, [line 68](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L68))
 
 > The radix-two word kernel is its field-array semantics.
 
@@ -55,7 +55,7 @@ theorem Native.pair16_encode (w a : Array F) (j i0 i1 : USize) (h) :
       encode (pair16Field w j.toNat i0.toNat i1.toNat a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.pair16Field_eq` (theorem, [line 83](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L83))
+`CompPoly.CPolynomial.NTTFast.Packed.pair16Field_eq` (theorem, [line 83](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L83))
 
 > Sixteen disjoint radix-two butterflies are sixteen steps of the inner DIF loop.
 
@@ -65,7 +65,7 @@ theorem pair16Field_eq (w a : Array F) (j i0 i1 : Nat) (h01 : i0 + 16 ≤ i1)
     pair16Field w j i0 i1 a = Plan.butterflyDIFInner w (j + 16) j i0 i1 a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.pair16Loop_congr` (theorem, [line 119](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L119))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.pair16Loop_congr` (theorem, [line 119](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L119))
 
 > The hoisted batch loop depends only on the buffer's value.
 
@@ -75,7 +75,7 @@ theorem Native.pair16Loop_congr {w : ByteArray} {n : Nat} {j i0 i1 : USize} {b b
     Native.pair16Loop p w n j i0 i1 b h = Native.pair16Loop p w n j i0 i1 b' (e ▸ h)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.pair16Loop_encode` (theorem, [line 126](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L126))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.pair16Loop_encode` (theorem, [line 126](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L126))
 
 > The batch loop runs `16 * n` butterflies of the inner DIF loop.
 
@@ -87,7 +87,7 @@ theorem Native.pair16Loop_encode (w : Array F) :
         encode (Plan.butterflyDIFInner w (j.toNat + 16 * n) j.toNat i0.toNat i1.toNat a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.pairInner_encode` (theorem, [line 151](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L151))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.pairInner_encode` (theorem, [line 151](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L151))
 
 > The scalar radix-two loop agrees with the ordinary inner DIF loop.
 
@@ -99,7 +99,7 @@ theorem Native.pairInner_encode (w a : Array F) (q j i0 i1 : Nat)
       encode (Plan.butterflyDIFInner w q j i0 i1 a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.pairs_encode` (theorem, [line 171](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L171))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.pairs_encode` (theorem, [line 171](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean#L171))
 
 > The packed radix-two loop agrees with the ordinary inner DIF loop.
 
@@ -125,5 +125,5 @@ theorem Native.pairs_encode (w a : Array F) (q j i0 i1 : Nat)
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean)
+- [CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Radix2Refinement.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.Radix2Refinement.json)

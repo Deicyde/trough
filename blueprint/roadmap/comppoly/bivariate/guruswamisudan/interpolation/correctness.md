@@ -7,11 +7,11 @@ proof: formalized
 
 # Shared Guruswami-Sudan Interpolation Correctness
 
-`CompPoly.Bivariate.GuruswamiSudan.Interpolation.Correctness`, in [CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean), by Valerii Huhnin.
+`CompPoly.Bivariate.GuruswamiSudan.Interpolation.Correctness`, in [CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean), by Valerii Huhnin.
 
 > Backend-neutral correctness facts for executable interpolation helpers.
 
-`CompPoly.GuruswamiSudan.interpolationWitnessIsValidBool_iff` (theorem, [line 26](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean#L26))
+`CompPoly.GuruswamiSudan.interpolationWitnessIsValidBool_iff` (theorem, [line 26](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean#L26))
 
 > The executable witness recognizer is equivalent to the semantic witness contract.
 
@@ -23,7 +23,7 @@ theorem interpolationWitnessIsValidBool_iff {F : Type*}
       ValidInterpolationWitness points params Q
 ```
 
-`CompPoly.GuruswamiSudan.lowMessageDegreeInterpolation_sound` (theorem, [line 287](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean#L287))
+`CompPoly.GuruswamiSudan.lowMessageDegreeInterpolation_sound` (theorem, [line 287](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean#L287))
 
 > Constructive low-message interpolation returns a semantic GS interpolation witness.
 
@@ -46,5 +46,5 @@ theorem lowMessageDegreeInterpolation_sound {F : Type*}
 
 ## Sources
 
-- [CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean)
+- [CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Bivariate/GuruswamiSudan/Interpolation/Correctness.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Bivariate.GuruswamiSudan.Interpolation.Correctness.json)

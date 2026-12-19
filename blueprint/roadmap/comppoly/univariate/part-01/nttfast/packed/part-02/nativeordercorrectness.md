@@ -7,13 +7,13 @@ proof: formalized
 
 # Correctness of the parallel natural-order output
 
-`CompPoly.Univariate.NTTFast.Packed.NativeOrderCorrectness`, in [CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.NativeOrderCorrectness`, in [CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean), by Gregor Mitscha-Baude.
 
 > Every loop of `NativeOrder` appends sixteen words at a time. Their results are stated as
 > `rows`, a concatenation of sixteen-word literals with a single indexing lemma, so the
 > tile, leaf-reversal and join proofs reduce to index arithmetic.
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.lineFits_encodeWords` (theorem, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L36))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.lineFits_encodeWords` (theorem, [line 36](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L36))
 
 > A line inside a packed word array that fits machine indices passes the range check.
 
@@ -22,7 +22,7 @@ theorem lineFits_encodeWords (v : Array UInt32) (q : USize) (h : q.toNat + 16 �
     (hs : (encode v).size < USize.size) : LineFits (encode v) q
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.line_encodeWords` (theorem, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L49))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.line_encodeWords` (theorem, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L49))
 
 > One aligned line of a packed word array.
 
@@ -36,7 +36,7 @@ theorem line_encodeWords (v : Array UInt32) (q : USize) (hl) :
       v.getD (q.toNat + 15) 0⟩
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.sel16` (definition, [line 68](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L68))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.sel16` (definition, [line 68](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L68))
 
 > The `c`-th of sixteen word arrays.
 
@@ -45,7 +45,7 @@ def sel16 (v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 : Array UInt32)
     Array UInt32
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.extract_literal16` (theorem, [line 73](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L73))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.extract_literal16` (theorem, [line 73](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L73))
 
 > A sixteen-element literal is its own leading segment.
 
@@ -55,7 +55,7 @@ theorem extract_literal16 (x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15
       0 16 = #[x0, x1, x2, x3, x4, x5, x6, x7, x8, x9, x10, x11, x12, x13, x14, x15]
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.write16U_pack_cursor` (theorem, [line 79](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L79))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.write16U_pack_cursor` (theorem, [line 79](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L79))
 
 > A sixteen-word store at the end of a written prefix extends the prefix.
 
@@ -68,7 +68,7 @@ theorem write16U_pack_cursor (o Z : Array UInt32) (p : USize) (hp : p.toNat = o.
         Z.extract 16 Z.size)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.usize_add_numeral` (theorem, [line 100](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L100))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.usize_add_numeral` (theorem, [line 100](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L100))
 
 > Adding a small numeral to a machine index that cannot wrap.
 
@@ -77,7 +77,7 @@ theorem usize_add_numeral (q : USize) (k : Nat) (hk : k < 4294967296)
     (h : q.toNat + k < USize.size) : (q + OfNat.ofNat k).toNat = q.toNat + k
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.transposeStep_encodeWords` (theorem, [line 107](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L107))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.transposeStep_encodeWords` (theorem, [line 107](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L107))
 
 > One transposed tile stores rows `q, …, q + 15` of the sixteen-stream interleave at output
 > word `p`, the end of the written prefix.
@@ -100,7 +100,7 @@ theorem transposeStep_encodeWords (v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13
         16 ++ Z.extract 256 Z.size)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.transposeGo_encodeWords` (theorem, [line 166](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L166))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.transposeGo_encodeWords` (theorem, [line 166](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L166))
 
 > Repeated transposed tiles append consecutive interleave rows to a written prefix.
 
@@ -123,7 +123,7 @@ theorem transposeGo_encodeWords (v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v
         (16 * count))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.sel16_bitRev` (theorem, [line 212](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L212))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.sel16_bitRev` (theorem, [line 212](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L212))
 
 > The interleave streams are the reversed leaves in four-bit reversed order.
 
@@ -133,7 +133,7 @@ theorem sel16_bitRev (V : Nat → Array UInt32) (c : Nat) (hc : c < 16) :
       (V 11) (V 7) (V 15) c = V (NTT.Transform.bitRevNat 4 c)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.interleaveRange_encodeWords` (theorem, [line 218](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L218))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.interleaveRange_encodeWords` (theorem, [line 218](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L218))
 
 > One interleave block: rows `q` up to `q + 16 * count` of the sixteen reversed leaves.
 
@@ -144,7 +144,7 @@ theorem interleaveRange_encodeWords (V : Nat → Array UInt32) (M q count : Nat)
       encode (rows (fun u c ↦ (V (NTT.Transform.bitRevNat 4 c)).getD (q + u) 0) (16 * count))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.foldl_blocks` (theorem, [line 245](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L245))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.foldl_blocks` (theorem, [line 245](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L245))
 
 > Joining the interleave blocks in task order concatenates their rows.
 
@@ -156,7 +156,7 @@ theorem foldl_blocks (g : Nat → Nat → UInt32) (B : Nat → ByteArray) (count
       encode (o ++ rows g (16 * count * k))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.naturalLeaves_encodeWords` (theorem, [line 263](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L263))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.naturalLeaves_encodeWords` (theorem, [line 263](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L263))
 
 > Interleaving sixteen reversed leaves: output word `16 * q + c` is word `q` of leaf
 > `bitrev₄ c`.
@@ -169,7 +169,7 @@ theorem naturalLeaves_encodeWords (V : Nat → Array UInt32) (logN : Nat) (h12 :
         (V (NTT.Transform.bitRevNat 4 (i % 16))).getD (i / 16) 0)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.naturalLeaves_encode` (theorem, [line 300](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L300))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.naturalLeaves_encode` (theorem, [line 300](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean#L300))
 
 > Interleaving the natural-order reads of sixteen blocks reads the whole array in natural
 > order.
@@ -196,5 +196,5 @@ theorem naturalLeaves_encode (S : Array (FastField p)) (logN : Nat)
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean)
+- [CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/NativeOrderCorrectness.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.NativeOrderCorrectness.json)

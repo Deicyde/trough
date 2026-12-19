@@ -7,14 +7,14 @@ proof: formalized
 
 # Packed binary-tower product accumulation
 
-`CompPoly.Fields.Binary.Tower.Fast.Multilinear`, in [CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean), by CompPoly Contributors.
+`CompPoly.Fields.Binary.Tower.Fast.Multilinear`, in [CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean), by CompPoly Contributors.
 
 > The eager `FastBT128` backend uses its ordinary field multiplication and addition, with
 > identity reduction. Its existing ring equivalence transports arbitrary product accumulations
 > and coefficient-form multilinear evaluations to the concrete tower. No unreduced product
 > representation or delayed-reduction algorithm is introduced.
 
-`ConcreteBinaryTower.Fast.FastBT128.toConcrete_accumulateProducts` (theorem, [line 28](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean#L28))
+`ConcreteBinaryTower.Fast.FastBT128.toConcrete_accumulateProducts` (theorem, [line 28](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean#L28))
 
 > Converting an eager product accumulation to the concrete tower preserves its initial
 > accumulator and the dot product of its two vectors.
@@ -26,7 +26,7 @@ theorem toConcrete_accumulateProducts {n : ℕ} (init : FastBT128)
       toConcrete init + Vector.dotProduct (a.map toConcrete) (b.map toConcrete)
 ```
 
-`ConcreteBinaryTower.Fast.FastBT128.toConcrete_evalWithProducts` (theorem, [line 37](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean#L37))
+`ConcreteBinaryTower.Fast.FastBT128.toConcrete_evalWithProducts` (theorem, [line 37](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean#L37))
 
 > Eager packed coefficient evaluation, followed by conversion to the concrete tower,
 > agrees with evaluating the converted coefficients at the converted point.
@@ -45,5 +45,5 @@ theorem toConcrete_evalWithProducts {n : ℕ} (p : CMlPolynomial FastBT128 n)
 
 ## Sources
 
-- [CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean)
+- [CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Tower/Fast/Multilinear.lean)
 - [Declaration ledger](../../../../../../sources/comppoly/CompPoly.Fields.Binary.Tower.Fast.Multilinear.json)

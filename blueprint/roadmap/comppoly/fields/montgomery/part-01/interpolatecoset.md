@@ -7,7 +7,7 @@ proof: formalized
 
 # Evaluating polynomials from coset values at an extension point
 
-`CompPoly.Fields.Montgomery.InterpolateCoset`, in [CompPoly/Fields/Montgomery/InterpolateCoset.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean), by Gregor Mitscha-Baude.
+`CompPoly.Fields.Montgomery.InterpolateCoset`, in [CompPoly/Fields/Montgomery/InterpolateCoset.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean), by Gregor Mitscha-Baude.
 
 > `Montgomery.Native32.interpolateCoset` is Plonky3's `interpolate_coset` for a 32-bit Montgomery
 > field `FastField p` and its quartic binomial extension `Ext4 p`. Given a row-major `2^logN × width`
@@ -19,7 +19,7 @@ proof: formalized
 > The weights `xᵢ / (z - xᵢ)` are shared by all columns and need one batch inversion.
 > `toSpec_interpolateCoset` proves the result equal to `aeval z pⱼ`.
 
-`Montgomery.Native32.Ext4.powTwo` (definition, [line 35](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L35))
+`Montgomery.Native32.Ext4.powTwo` (definition, [line 35](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L35))
 
 > `z ^ 2 ^ k`, by squaring.
 
@@ -27,20 +27,20 @@ proof: formalized
 def powTwo (z : Ext4 p) : ℕ → Ext4 p
 ```
 
-`Montgomery.Native32.Ext4.toSpec_powTwo` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L39))
+`Montgomery.Native32.Ext4.toSpec_powTwo` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L39))
 
 ```lean
 theorem toSpec_powTwo (z : Ext4 p) (k : ℕ) : toSpec (powTwo z k) = toSpec z ^ 2 ^ k
 ```
 
-`Montgomery.Native32.Ext4.toSpec_foldl_add` (theorem, [line 47](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L47))
+`Montgomery.Native32.Ext4.toSpec_foldl_add` (theorem, [line 47](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L47))
 
 ```lean
 theorem toSpec_foldl_add (n : ℕ) (g : Fin n → Ext4 p) (a : Ext4 p) :
     toSpec (Fin.foldl n (fun acc i ↦ acc + g i) a) = toSpec a + ∑ i, toSpec (g i)
 ```
 
-`Montgomery.Native32.cosetNodes` (definition, [line 64](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L64))
+`Montgomery.Native32.cosetNodes` (definition, [line 64](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L64))
 
 > The nodes `s, s ω, s ω², …` of a coset.
 
@@ -48,7 +48,7 @@ theorem toSpec_foldl_add (n : ℕ) (g : Fin n → Ext4 p) (a : Ext4 p) :
 def cosetNodes (ω s : FastField p) (n : ℕ) : List (FastField p)
 ```
 
-`Montgomery.Native32.cosetWeights` (definition, [line 69](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L69))
+`Montgomery.Native32.cosetWeights` (definition, [line 69](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L69))
 
 > The weights `xᵢ / (z - xᵢ)` of the coset nodes, with one batch inversion.
 
@@ -56,7 +56,7 @@ def cosetNodes (ω s : FastField p) (n : ℕ) : List (FastField p)
 def cosetWeights (ω s : FastField p) (n : ℕ) (z : Ext4 p) : List (Ext4 p)
 ```
 
-`Montgomery.Native32.cosetFactor` (definition, [line 75](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L75))
+`Montgomery.Native32.cosetFactor` (definition, [line 75](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L75))
 
 > The scale `(zⁿ - sⁿ) / (n sⁿ)` for `n = 2^logN`.
 
@@ -64,7 +64,7 @@ def cosetWeights (ω s : FastField p) (n : ℕ) (z : Ext4 p) : List (Ext4 p)
 def cosetFactor (logN : ℕ) (s : FastField p) (z : Ext4 p) : Ext4 p
 ```
 
-`Montgomery.Native32.interpolateCoset` (definition, [line 83](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L83))
+`Montgomery.Native32.interpolateCoset` (definition, [line 83](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L83))
 
 > Evaluate each column of a row-major `2^logN × width` matrix of values on the coset `s · ⟨ω⟩`
 > at `z`. The barycentric formula requires `z` off the coset, `zⁿ ≠ sⁿ`, as in
@@ -78,7 +78,7 @@ def interpolateCoset (logN : ℕ) (ω s : FastField p) (width : ℕ) (evals : Ar
 
 > ### Correctness
 
-`Montgomery.Native32.getElem_prefixProducts_replicate` (theorem, [line 99](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L99))
+`Montgomery.Native32.getElem_prefixProducts_replicate` (theorem, [line 99](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L99))
 
 ```lean
 theorem getElem_prefixProducts_replicate (q w : M) (n i : ℕ)
@@ -86,27 +86,27 @@ theorem getElem_prefixProducts_replicate (q w : M) (n i : ℕ)
     (List.prefixProducts q (List.replicate n w))[i] = q * w ^ i
 ```
 
-`Montgomery.Native32.length_cosetNodes` (theorem, [line 115](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L115))
+`Montgomery.Native32.length_cosetNodes` (theorem, [line 115](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L115))
 
 ```lean
 theorem length_cosetNodes (ω s : FastField p) (n : ℕ) : (cosetNodes ω s n).length = n
 ```
 
-`Montgomery.Native32.getElem_cosetNodes` (theorem, [line 119](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L119))
+`Montgomery.Native32.getElem_cosetNodes` (theorem, [line 119](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L119))
 
 ```lean
 theorem getElem_cosetNodes (ω s : FastField p) (n i : ℕ) (hi : i < (cosetNodes ω s n).length) :
     (cosetNodes ω s n)[i] = s * ω ^ i
 ```
 
-`Montgomery.Native32.length_cosetWeights` (theorem, [line 123](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L123))
+`Montgomery.Native32.length_cosetWeights` (theorem, [line 123](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L123))
 
 ```lean
 theorem length_cosetWeights (ω s : FastField p) (n : ℕ) (z : Ext4 p) :
     (cosetWeights ω s n z).length = n
 ```
 
-`Montgomery.Native32.toSpec_getElem_cosetWeights` (theorem, [line 128](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L128))
+`Montgomery.Native32.toSpec_getElem_cosetWeights` (theorem, [line 128](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L128))
 
 ```lean
 theorem toSpec_getElem_cosetWeights (ω s : FastField p) (n : ℕ) (z : Ext4 p)
@@ -116,7 +116,7 @@ theorem toSpec_getElem_cosetWeights (ω s : FastField p) (n : ℕ) (z : Ext4 p)
       Ext.ofBase (s * ω ^ i) * (Ext4.toSpec z - Ext.ofBase (s * ω ^ i))⁻¹
 ```
 
-`Montgomery.Native32.size_interpolateCoset` (theorem, [line 158](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L158))
+`Montgomery.Native32.size_interpolateCoset` (theorem, [line 158](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L158))
 
 ```lean
 theorem size_interpolateCoset (logN : ℕ) (ω s : FastField p) (width : ℕ) (evals : Array
@@ -124,7 +124,7 @@ theorem size_interpolateCoset (logN : ℕ) (ω s : FastField p) (width : ℕ) (e
     (z : Ext4 p) : (interpolateCoset logN ω s width evals z).size = width
 ```
 
-`Montgomery.Native32.toSpec_getElem_interpolateCoset` (theorem, [line 165](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L165))
+`Montgomery.Native32.toSpec_getElem_interpolateCoset` (theorem, [line 165](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L165))
 
 > Each output of `interpolateCoset` is the scale times a sum over the rows, for `z` off the
 > nodes.
@@ -140,7 +140,7 @@ theorem toSpec_getElem_interpolateCoset (logN : ℕ) (ω s : FastField p) (width
           (Ext.ofBase (s * ω ^ i) * (Ext4.toSpec z - Ext.ofBase (s * ω ^ i))⁻¹)
 ```
 
-`Montgomery.Native32.toSpec_ne_cosetNode` (theorem, [line 187](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L187))
+`Montgomery.Native32.toSpec_ne_cosetNode` (theorem, [line 187](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L187))
 
 > A point whose `n`-th power differs from `sⁿ` is off every node of the coset `s · ⟨ω⟩`.
 
@@ -151,7 +151,7 @@ theorem toSpec_ne_cosetNode (D : CPolynomial.NTT.Domain (FastField p)) (s : Fast
     ∀ i < D.n, Ext4.toSpec z ≠ Ext.ofBase (s * D.omega ^ i)
 ```
 
-`Montgomery.Native32.toSpec_interpolateCoset` (theorem, [line 199](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L199))
+`Montgomery.Native32.toSpec_interpolateCoset` (theorem, [line 199](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean#L199))
 
 > **Correctness of `interpolateCoset`.** If column `j` holds the values of `pⱼ`, of degree below
 > `n`, on the coset `s · ⟨ω⟩`, and `z` lies outside the coset, then output `j` is `pⱼ(z)`.
@@ -181,5 +181,5 @@ theorem toSpec_interpolateCoset (D : CPolynomial.NTT.Domain (FastField p)) (s : 
 
 ## Sources
 
-- [CompPoly/Fields/Montgomery/InterpolateCoset.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/InterpolateCoset.lean)
+- [CompPoly/Fields/Montgomery/InterpolateCoset.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/InterpolateCoset.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.Montgomery.InterpolateCoset.json)

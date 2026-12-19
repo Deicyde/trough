@@ -7,7 +7,7 @@ proof: formalized
 
 # Correctness of the batched coset low-degree extension
 
-`CompPoly.Univariate.NTTFast.Packed.CosetLdeCorrectness`, in [CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.CosetLdeCorrectness`, in [CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean), by Gregor Mitscha-Baude.
 
 > Each column's coefficients are the unnormalized inverse transform of the column, and block `t`
 > of its extension is the DIF transform of the coefficients scaled by coset table `bitrev t`. In
@@ -16,7 +16,7 @@ proof: formalized
 
 > ### Kernels
 
-`CompPoly.CPolynomial.NTTFast.Packed.forIn_dite_yield` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L39))
+`CompPoly.CPolynomial.NTTFast.Packed.forIn_dite_yield` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L39))
 
 > A loop whose body guards a single update is a fold of the guarded update.
 
@@ -28,7 +28,7 @@ theorem forIn_dite_yield {α β : Type} (L : List α) (init : β) (c : α → β
       pure (L.foldl (fun b x ↦ if h : c x b then f x b h else b) init)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leaf16_encode` (theorem, [line 51](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L51))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leaf16_encode` (theorem, [line 51](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L51))
 
 > The in-place final-layer word kernel agrees with its field expression graph.
 
@@ -39,7 +39,7 @@ theorem Native.leaf16_encode (t3 t2 t1 : Array (FastField p)) (i : USize) (a : A
       encode (leaf16Field t3 t2 t1 i a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leaf16_correct` (theorem, [line 65](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L65))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leaf16_correct` (theorem, [line 65](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L65))
 
 > The in-place final-layer kernel runs the four last DIF layers of its block.
 
@@ -51,7 +51,7 @@ theorem Native.leaf16_correct (t3 t2 t1 : Array (FastField p)) (i : USize) (a : 
       encode (Expressions.leaf16Stages t3 t2 t1 a i.toNat)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.storeWords8_encode` (theorem, [line 78](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L78))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.storeWords8_encode` (theorem, [line 78](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L78))
 
 > An eight-word store into encoded field values splices the values in.
 
@@ -63,7 +63,7 @@ theorem Native.storeWords8_encode (a : Array (FastField p)) (off : USize) (i : N
       0 0 0 0 0 0 0 0 = encode (splice a i #[x0, x1, x2, x3, x4, x5, x6, x7])
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.storeWords8_encode_at` (theorem, [line 91](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L91))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.storeWords8_encode_at` (theorem, [line 91](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L91))
 
 > An eight-word store from word `i + c` of encoded field values splices the values in.
 
@@ -76,7 +76,7 @@ theorem Native.storeWords8_encode_at (a : Array (FastField p)) (i c : USize)
       encode (splice8 a (i.toNat + c.toNat) x0 x1 x2 x3 x4 x5 x6 x7)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage8_encode` (theorem, [line 104](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L104))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage8_encode` (theorem, [line 104](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L104))
 
 > The first stage kernel runs the first layer's model on its four blocks in turn.
 
@@ -89,7 +89,7 @@ theorem Native.leafStage8_encode (t a : Array (FastField p)) (i : USize) (h) :
             (Expressions.leafStage8Field t i.toNat a))))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage4_encode` (theorem, [line 128](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L128))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage4_encode` (theorem, [line 128](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L128))
 
 > The second stage kernel runs the second layer's model on its four blocks in turn.
 
@@ -102,7 +102,7 @@ theorem Native.leafStage4_encode (t a : Array (FastField p)) (i : USize) (h) :
             (Expressions.leafStage4Field t i.toNat a))))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage2_encode` (theorem, [line 152](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L152))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage2_encode` (theorem, [line 152](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L152))
 
 > The third stage kernel runs the third layer's model on its four blocks in turn.
 
@@ -115,7 +115,7 @@ theorem Native.leafStage2_encode (t a : Array (FastField p)) (i : USize) (h) :
             (Expressions.leafStage2Field t i.toNat a))))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage1_encode` (theorem, [line 176](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L176))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage1_encode` (theorem, [line 176](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L176))
 
 > The last stage kernel runs the last layer's model on its four blocks in turn.
 
@@ -128,7 +128,7 @@ theorem Native.leafStage1_encode (t : ByteArray) (a : Array (FastField p)) (i : 
             (Expressions.leafStage1Field i.toNat a))))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStageLoop_congr` (theorem, [line 198](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L198))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStageLoop_congr` (theorem, [line 198](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L198))
 
 > The stage loop depends only on the buffer's value.
 
@@ -140,7 +140,7 @@ theorem Native.leafStageLoop_congr {K : Nat}
     Native.leafStageLoop K k t count i b h = Native.leafStageLoop K k t count i b' (e ▸ h)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStageLoop_encode` (theorem, [line 208](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L208))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStageLoop_encode` (theorem, [line 208](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L208))
 
 > A stage loop whose kernel runs `F` on its four blocks in turn runs `F` on blocks
 > `4 g, …, 4 (g + count) - 1`.
@@ -157,7 +157,7 @@ theorem Native.leafStageLoop_encode {K : Nat}
         encode ((List.range' (4 * g) (4 * count)).foldl (fun b blk ↦ F b (blk * 16)) b)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.foldl_blocks_congr` (theorem, [line 238](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L238))
+`CompPoly.CPolynomial.NTTFast.Packed.foldl_blocks_congr` (theorem, [line 238](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L238))
 
 > A fold of block operations agreeing with `G` on arrays of the original size is the fold of
 > `G`.
@@ -171,7 +171,7 @@ theorem foldl_blocks_congr (F G : Array (FastField p) → Nat → Array (FastFie
       (List.range n).foldl (fun b blk ↦ G b (blk * 16)) a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage8Loop_encode` (theorem, [line 258](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L258))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage8Loop_encode` (theorem, [line 258](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L258))
 
 > The first stage's pass over `4 count` blocks is the first final layer on each block.
 
@@ -181,7 +181,7 @@ theorem Native.leafStage8Loop_encode (t a : Array (FastField p)) (count : Nat) (
       encode ((List.range (4 * count)).foldl (fun b blk ↦ layer16_8 t b (blk * 16)) a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage4Loop_encode` (theorem, [line 271](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L271))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage4Loop_encode` (theorem, [line 271](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L271))
 
 > The second stage's pass over `4 count` blocks is the second final layer on each block.
 
@@ -191,7 +191,7 @@ theorem Native.leafStage4Loop_encode (t a : Array (FastField p)) (count : Nat) (
       encode ((List.range (4 * count)).foldl (fun b blk ↦ layer16_4 t b (blk * 16)) a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage2Loop_encode` (theorem, [line 284](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L284))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage2Loop_encode` (theorem, [line 284](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L284))
 
 > The third stage's pass over `4 count` blocks is the third final layer on each block.
 
@@ -201,7 +201,7 @@ theorem Native.leafStage2Loop_encode (t a : Array (FastField p)) (count : Nat) (
       encode ((List.range (4 * count)).foldl (fun b blk ↦ layer16_2 t b (blk * 16)) a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage1Loop_encode` (theorem, [line 297](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L297))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafStage1Loop_encode` (theorem, [line 297](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L297))
 
 > The last stage's pass over `4 count` blocks is the last final layer on each block.
 
@@ -211,7 +211,7 @@ theorem Native.leafStage1Loop_encode (t : ByteArray) (a : Array (FastField p)) (
       encode ((List.range (4 * count)).foldl (fun b blk ↦ layer16_1 #[1] b (blk * 16)) a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leaf16Blocks_encode` (theorem, [line 310](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L310))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leaf16Blocks_encode` (theorem, [line 310](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L310))
 
 > The final layers of `blocks` sixteen-word blocks.
 
@@ -226,7 +226,7 @@ theorem Native.leaf16Blocks_encode (t3 t2 t1 : Array (FastField p)) (blocks : Na
         Expressions.leaf16Stages t3 t2 t1 b (block * 16)) a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafReversed_encode` (theorem, [line 355](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L355))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafReversed_encode` (theorem, [line 355](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L355))
 
 > A DIF-order leaf is the mixed radix-four DIF stages.
 
@@ -239,7 +239,7 @@ theorem Native.leafReversed_encode (D : NTT.Domain (FastField p)) (tw : Array (A
       encode (Plan.runStagesDIFRadix4WithTwiddles D tw X)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_mul16` (theorem, [line 395](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L395))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_mul16` (theorem, [line 395](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L395))
 
 > The sixteen-word product kernel fills its words with the products.
 
@@ -251,7 +251,7 @@ theorem Native.fill_mul16 (t a : Array (FastField p)) (i : USize) (N : Nat)
       N (fun b ↦ Native.mul16 p (encode t) (encode a) i b h)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_mul16Loop` (theorem, [line 406](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L406))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_mul16Loop` (theorem, [line 406](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L406))
 
 > The checked product loop fills its `16 * count` words with the products.
 
@@ -263,7 +263,7 @@ theorem Native.fill_mul16Loop (t a : Array (FastField p)) (N : Nat) (hN : 4 * N 
       (fun b ↦ Native.mul16Loop p (encode t) (encode a) count i b h)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.mulWords_encode` (theorem, [line 432](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L432))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.mulWords_encode` (theorem, [line 432](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L432))
 
 > Products of the first `n` coordinates.
 
@@ -275,7 +275,7 @@ theorem Native.mulWords_encode (t a : Array (FastField p)) (n : Nat) (ht : n ≤
       encode (Array.ofFn (n := n) fun i ↦ t.getD i.val 0 * a.getD i.val 0)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.pair16Scaled_eq` (theorem, [line 466](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L466))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.pair16Scaled_eq` (theorem, [line 466](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L466))
 
 > The scaled out-of-place radix-two kernel stores its sixteen sums and sixteen differences.
 
@@ -292,7 +292,7 @@ theorem Native.pair16Scaled_eq (w T c : Array (FastField p)) (j i0 i1 : USize) (
         (d 5) (d 6) (d 7) (d 8) (d 9) (d 10) (d 11) (d 12) (d 13) (d 14) (d 15)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_firstLayer` (theorem, [line 480](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L480))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_firstLayer` (theorem, [line 480](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L480))
 
 > The coordinates of the first radix-two DIF layer of `X` with half `h`.
 
@@ -304,7 +304,7 @@ theorem getD_firstLayer (w X : Array (FastField p)) (h : Nat) (hX : X.size = 2 *
       else 0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.scaledCoeffs` (abbreviation, [line 494](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L494))
+`CompPoly.CPolynomial.NTTFast.Packed.scaledCoeffs` (abbreviation, [line 494](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L494))
 
 > The products `T ⊙ c` of the first `n` coordinates.
 
@@ -312,14 +312,14 @@ theorem getD_firstLayer (w X : Array (FastField p)) (h : Nat) (hX : X.size = 2 *
 abbrev scaledCoeffs (T c : Array (FastField p)) (n : Nat) : Array (FastField p)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_scaledCoeffs` (theorem, [line 497](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L497))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_scaledCoeffs` (theorem, [line 497](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L497))
 
 ```lean
 theorem getD_scaledCoeffs (T c : Array (FastField p)) (n i : Nat) (hi : i < n) :
     (scaledCoeffs T c n).getD i 0 = T.getD i 0 * c.getD i 0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_pair16Scaled` (theorem, [line 502](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L502))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_pair16Scaled` (theorem, [line 502](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L502))
 
 > The scaled radix-two kernel at butterfly `j` fills its words of the first layer of `T ⊙ c`.
 
@@ -333,7 +333,7 @@ theorem Native.fill_pair16Scaled (w T c : Array (FastField p)) (h N : Nat) (hU j
       (fun b ↦ Native.pair16Scaled p (encode w) (encode T) (encode c) j j (j + hU) b hb)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_pair16ScaledLoop` (theorem, [line 530](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L530))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_pair16ScaledLoop` (theorem, [line 530](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L530))
 
 > The checked scaled radix-two loop fills its butterflies' words of the first layer of
 > `T ⊙ c`.
@@ -349,7 +349,7 @@ theorem Native.fill_pair16ScaledLoop (w T c : Array (FastField p)) (h N : Nat) (
       (fun b ↦ Native.pair16ScaledLoop p (encode w) (encode T) (encode c) hU n j b hb)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.pairsScaled_encode` (theorem, [line 564](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L564))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.pairsScaled_encode` (theorem, [line 564](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L564))
 
 > The scaled out-of-place radix-two pass is the first DIF layer of `T ⊙ c`.
 
@@ -361,7 +361,7 @@ theorem Native.pairsScaled_encode (w T c : Array (FastField p)) (h : Nat) (hw : 
       encode (Plan.butterflyDIFInner w h 0 0 h (scaledCoeffs T c (2 * h)))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.leafReversed_odd` (theorem, [line 633](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L633))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.leafReversed_odd` (theorem, [line 633](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L633))
 
 > An odd leaf in DIF order is its radix-two layer, then `leafReversedOdd`.
 
@@ -374,7 +374,7 @@ theorem Native.leafReversed_odd (tw : Array ByteArray) (m : Nat) (hm : m % 2 = 1
 
 > ### Column transforms
 
-`CompPoly.CPolynomial.NTTFast.Packed.LdePlan.low` (abbreviation, [line 644](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L644))
+`CompPoly.CPolynomial.NTTFast.Packed.LdePlan.low` (abbreviation, [line 644](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L644))
 
 > The subgroup of order `2 ^ logH`, the domain of the input columns.
 
@@ -382,7 +382,7 @@ theorem Native.leafReversed_odd (tw : Array ByteArray) (m : Nat) (hm : m % 2 = 1
 abbrev LdePlan.low (P : LdePlan p) : NTT.Domain (FastField p)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.LdePlan.byte_bound_low` (theorem, [line 647](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L647))
+`CompPoly.CPolynomial.NTTFast.Packed.LdePlan.byte_bound_low` (theorem, [line 647](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L647))
 
 > Packed columns fit machine indices.
 
@@ -390,7 +390,7 @@ abbrev LdePlan.low (P : LdePlan p) : NTT.Domain (FastField p)
 theorem LdePlan.byte_bound_low (P : LdePlan p) : 4 * P.low.n < USize.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.LdePlan.byte_bound_inverse` (theorem, [line 653](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L653))
+`CompPoly.CPolynomial.NTTFast.Packed.LdePlan.byte_bound_inverse` (theorem, [line 653](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L653))
 
 > Packed columns fit machine indices, stated for the inverse domain.
 
@@ -398,7 +398,7 @@ theorem LdePlan.byte_bound_low (P : LdePlan p) : 4 * P.low.n < USize.size
 theorem LdePlan.byte_bound_inverse (P : LdePlan p) : 4 * P.low.inverse.n < USize.size
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.columnCoefficients_encode` (theorem, [line 660](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L660))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.columnCoefficients_encode` (theorem, [line 660](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L660))
 
 > A column's coefficients, scaled by `h`, are its unnormalized inverse transform.
 
@@ -409,7 +409,7 @@ theorem Native.columnCoefficients_encode (P : LdePlan p) (col : Array (FastField
       encode (NTT.Forward.forwardSpec P.low.inverse col)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.size_cosetTable` (theorem, [line 674](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L674))
+`CompPoly.CPolynomial.NTTFast.Packed.size_cosetTable` (theorem, [line 674](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L674))
 
 > The coset tables have one entry per row.
 
@@ -419,7 +419,7 @@ theorem size_cosetTable (D : NTT.Domain (FastField p)) (bits : Nat) (shift : Fas
     (cosetTable D bits shift c).size = 2 ^ (D.logN - bits)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.cosetBlock_encode` (theorem, [line 681](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L681))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.cosetBlock_encode` (theorem, [line 681](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L681))
 
 > Block `t` of a column's extension is the DIF transform of its coefficients, scaled by coset
 > table `bitrev t`.
@@ -434,7 +434,7 @@ theorem Native.cosetBlock_encode (P : LdePlan p) (c : Array (FastField p))
 
 > ### Values on the coset
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_cosetTable` (theorem, [line 728](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L728))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_cosetTable` (theorem, [line 728](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L728))
 
 > Coset table `c` holds `(1 / h) · (shift · ω ^ c) ^ l`.
 
@@ -446,7 +446,7 @@ theorem getD_cosetTable (D : NTT.Domain (FastField p)) (bits : Nat) (shift : Fas
       ((2 ^ (D.logN - bits) : Nat) : FastField p)⁻¹ * (shift * D.omega ^ c) ^ l
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_block` (theorem, [line 739](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L739))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_block` (theorem, [line 739](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L739))
 
 > Entry `i` of block `t` of a column's extension is the column's interpolant on the subgroup
 > of order `h` at `shift · ω ^ bitrev (h t + i)`.
@@ -464,7 +464,7 @@ theorem getD_block (P : LdePlan p) (col : Vector (FastField p) (2 ^ P.logH)) (t 
 
 > ### Specification
 
-`CompPoly.CPolynomial.NTTFast.Packed.column` (definition, [line 792](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L792))
+`CompPoly.CPolynomial.NTTFast.Packed.column` (definition, [line 792](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L792))
 
 > Column `j` of a row-major matrix of width `w` with `h` rows.
 
@@ -472,7 +472,7 @@ theorem getD_block (P : LdePlan p) (col : Vector (FastField p) (2 ^ P.logH)) (t 
 def column (M : Array (FastField p)) (w h j : Nat) : Vector (FastField p) h
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.ldeSpec` (definition, [line 798](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L798))
+`CompPoly.CPolynomial.NTTFast.Packed.ldeSpec` (definition, [line 798](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L798))
 
 > The low-degree extension of a row-major matrix `M` of width `w` in commitment order: entry
 > `(r, j)` is column `j`'s interpolant on the subgroup of order `h = 2 ^ logH` at
@@ -484,7 +484,7 @@ def ldeSpec (P : LdePlan p) (w : Nat) (M : Array (FastField p)) : Array (FastFie
 
 > ### Assembly
 
-`CompPoly.CPolynomial.NTTFast.Packed.flatMap_range_map` (theorem, [line 807](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L807))
+`CompPoly.CPolynomial.NTTFast.Packed.flatMap_range_map` (theorem, [line 807](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L807))
 
 > A grid of tasks in row order.
 
@@ -494,7 +494,7 @@ theorem flatMap_range_map {α : Type*} (a b : Nat) (f : Nat → Nat → α) :
       (Array.range (a * b)).map fun c ↦ f (c / b) (c % b)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.joinRows_extract` (theorem, [line 826](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L826))
+`CompPoly.CPolynomial.NTTFast.Packed.joinRows_extract` (theorem, [line 826](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L826))
 
 > Joining consecutive ranges of an array packs the array.
 
@@ -504,7 +504,7 @@ theorem joinRows_extract (S : Array (FastField p)) (K L : Nat) (hS : S.size = K 
       encode S
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.pow_div_mul_pow_min` (theorem, [line 846](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L846))
+`CompPoly.CPolynomial.NTTFast.Packed.pow_div_mul_pow_min` (theorem, [line 846](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L846))
 
 > A power of two split into `2 ^ min k a` equal parts.
 
@@ -512,7 +512,7 @@ theorem joinRows_extract (S : Array (FastField p)) (K L : Nat) (hS : S.size = K 
 theorem pow_div_mul_pow_min (a k : Nat) : 2 ^ a / 2 ^ min k a * 2 ^ min k a = 2 ^ a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.gatherColumn_eq_column` (theorem, [line 851](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L851))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.gatherColumn_eq_column` (theorem, [line 851](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L851))
 
 > Column `c0 + j` from the transposed row ranges of columns `c0, …, c0 + n - 1` of a packed
 > matrix.
@@ -526,7 +526,7 @@ theorem Native.gatherColumn_eq_column (M : Array (FastField p)) (w c0 n h R rows
       encode (column M w h (c0 + j)).toArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_extract_map_val` (theorem, [line 866](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L866))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_extract_map_val` (theorem, [line 866](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L866))
 
 > Entry `i` of a slice is entry `a + i` of the array, inside the slice.
 
@@ -536,7 +536,7 @@ theorem getD_extract_map_val (M : Array (FastField p)) (a b i : Nat) (hb : b ≤
     ((M.extract a b).map Subtype.val).getD i 0 = (M.map Subtype.val).getD (a + i) 0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.rangesPerChunk_spec` (theorem, [line 877](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L877))
+`CompPoly.CPolynomial.NTTFast.Packed.rangesPerChunk_spec` (theorem, [line 877](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L877))
 
 > The split of `2 ^ k` input chunks into `2 ^ k · q` row ranges of `rows` rows: `2 ^ r` ranges
 > for `r = max k (min 4 logH)`.
@@ -550,7 +550,7 @@ theorem rangesPerChunk_spec (logH k : Nat) (hk : k ≤ logH) :
         (2 ^ logH / (2 ^ k * Native.rangesPerChunk logH (2 ^ k))) = 2 ^ (logH - k)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.transposeRows_rowChunks` (theorem, [line 894](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L894))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.transposeRows_rowChunks` (theorem, [line 894](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L894))
 
 > A row range of a chunk transposes as the same rows of the whole matrix.
 
@@ -563,7 +563,7 @@ theorem Native.transposeRows_rowChunks (M : Array (FastField p)) (w c0 n logH k 
       (j % q * rows) rows = Native.transposeRows (encode M) w c0 n (j * rows) rows
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.cosetLde_eq` (theorem, [line 954](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L954))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.cosetLde_eq` (theorem, [line 954](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L954))
 
 > The extension of a packed row-major matrix `M` of width `w`, given in `2 ^ k` chunks of rows,
 > is the packed specification, in row chunks: chunk `c` holds rows `c · L, …` with
@@ -580,7 +580,7 @@ theorem Native.cosetLde_eq (P : LdePlan p) (w : Nat) (M : Array (FastField p)) (
             2 ^ P.logH / Native.chunkCount P.logH * w))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.joinRows_cosetLde` (theorem, [line 1077](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L1077))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.joinRows_cosetLde` (theorem, [line 1077](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L1077))
 
 > **The batched coset LDE is correct.** Joined, the row chunks of the extension of a packed
 > row-major matrix `M` of width `w` and `2 ^ logH` rows, given in `2 ^ k` chunks of rows, are the
@@ -596,7 +596,7 @@ theorem Native.joinRows_cosetLde (P : LdePlan p) (w : Nat) (M : Array (FastField
       encode (ldeSpec P w M)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.LdePlan.joinRows_cosetLde` (theorem, [line 1094](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L1094))
+`CompPoly.CPolynomial.NTTFast.Packed.LdePlan.joinRows_cosetLde` (theorem, [line 1094](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean#L1094))
 
 > `Native.joinRows_cosetLde` for the compiled extension.
 
@@ -621,5 +621,5 @@ theorem LdePlan.joinRows_cosetLde [PackedCosetLde p] (P : LdePlan p) (w : Nat)
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean)
+- [CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeCorrectness.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.CosetLdeCorrectness.json)

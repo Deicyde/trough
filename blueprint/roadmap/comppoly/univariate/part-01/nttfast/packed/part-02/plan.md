@@ -7,7 +7,7 @@ proof: formalized
 
 # Proved parallel transforms with packed native storage
 
-`CompPoly.Univariate.NTTFast.Packed.Plan`, in [CompPoly/Univariate/NTTFast/Packed/Plan.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Plan.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.Plan`, in [CompPoly/Univariate/NTTFast/Packed/Plan.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Plan.lean), by Gregor Mitscha-Baude.
 
 > The transforms work over the fast carrier `FastField p` of any `Mont32Field p`. The kernels are
 > generic and `@[specialize]`d; `PackedNTT p` holds the kernel compiled for one modulus, so that a
@@ -20,7 +20,7 @@ proof: formalized
 > `forwardPacked`/`inversePacked` take and return packed Montgomery words: `encode` packs a field
 > array and `decode` reads one back.
 
-`CompPoly.CPolynomial.NTTFast.Packed.PackedNTT` (class, [line 34](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L34))
+`CompPoly.CPolynomial.NTTFast.Packed.PackedNTT` (class, [line 34](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L34))
 
 > The packed transform `Native.run p` as compiled for one modulus: an instance sets `run` to
 > `Native.run p` at its concrete `p`, where the compiler specializes the kernels.
@@ -32,7 +32,7 @@ class PackedNTT (p : ℕ) [Mont32Field p] where
   run_eq : run = Native.run p := by rfl
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Plan` (structure, [line 41](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L41))
+`CompPoly.CPolynomial.NTTFast.Packed.Plan` (structure, [line 41](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L41))
 
 > Precomputed data for packed transforms of one size: the domain, `1/n` and both twiddle tables
 > in packed words, with the bounds that the kernels' machine-word indices need.
@@ -50,7 +50,7 @@ structure Plan (p : ℕ) [Mont32Field p] where
   inverse_eq : inverseTwiddles = (NTTFast.Plan.twiddleTable domain.inverse).map encode
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Plan.ofDomain` (definition, [line 55](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L55))
+`CompPoly.CPolynomial.NTTFast.Packed.Plan.ofDomain` (definition, [line 55](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L55))
 
 > Precompute the data for transforms over `D`, encoding both twiddle tables once.
 
@@ -59,7 +59,7 @@ def ofDomain (D : NTT.Domain (FastField p)) (h32 : D.logN ≤ 32)
     (hu : 4 * D.n < USize.size) : Plan p
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Plan.forwardPacked` (definition, [line 76](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L76))
+`CompPoly.CPolynomial.NTTFast.Packed.Plan.forwardPacked` (definition, [line 76](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L76))
 
 > Natural-order forward transform of `n` packed Montgomery words: if `parallel`, from `2 ^ 15`
 > words, column tasks run the top two radix-four passes and sixteen leaf tasks the rest; otherwise,
@@ -70,7 +70,7 @@ def forwardPacked [PackedNTT p] (P : Plan p) (a : ByteArray) (parallel : Bool :=
     ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Plan.inversePacked` (definition, [line 81](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L81))
+`CompPoly.CPolynomial.NTTFast.Packed.Plan.inversePacked` (definition, [line 81](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L81))
 
 > Natural-order inverse transform of `n` packed Montgomery words, including normalization.
 
@@ -79,7 +79,7 @@ def inversePacked [PackedNTT p] (P : Plan p) (a : ByteArray) (parallel : Bool :=
     ByteArray
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Plan.forwardPacked_correct` (theorem, [line 104](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L104))
+`CompPoly.CPolynomial.NTTFast.Packed.Plan.forwardPacked_correct` (theorem, [line 104](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L104))
 
 > The packed forward transform equals the mathematical DFT of every domain-sized input.
 
@@ -89,7 +89,7 @@ theorem forwardPacked_correct [PackedNTT p] (P : Plan p) (a : Array (FastField p
     P.forwardPacked (encode a) parallel = encode (NTT.Forward.forwardSpec P.domain a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Plan.inversePacked_correct` (theorem, [line 111](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L111))
+`CompPoly.CPolynomial.NTTFast.Packed.Plan.inversePacked_correct` (theorem, [line 111](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Plan.lean#L111))
 
 > The packed inverse transform equals the normalized inverse DFT of every domain-sized input.
 
@@ -110,5 +110,5 @@ theorem inversePacked_correct [PackedNTT p] (P : Plan p) (a : Array (FastField p
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/Plan.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Plan.lean)
+- [CompPoly/Univariate/NTTFast/Packed/Plan.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Plan.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.Plan.json)

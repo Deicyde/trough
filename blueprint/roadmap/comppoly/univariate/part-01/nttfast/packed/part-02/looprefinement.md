@@ -7,9 +7,9 @@ proof: formalized
 
 # Packed scalar loop refinement
 
-`CompPoly.Univariate.NTTFast.Packed.LoopRefinement`, in [CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.LoopRefinement`, in [CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean), by Gregor Mitscha-Baude.
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.inner_encode` (theorem, [line 25](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean#L25))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.inner_encode` (theorem, [line 25](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean#L25))
 
 > The packed scalar radix-four tail agrees with the ordinary field-array loop.
 
@@ -25,7 +25,7 @@ theorem Native.inner_encode (th tl : Array (FastField p)) (q j i0 i1 i2 i3 : Nat
       encode (Plan.butterflyDIFRadix4Inner th tl q j i0 i1 i2 i3 a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.inner16Loop_congr` (theorem, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean#L49))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.inner16Loop_congr` (theorem, [line 49](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean#L49))
 
 > The hoisted batch loop depends only on the buffer's value.
 
@@ -36,7 +36,7 @@ theorem Native.inner16Loop_congr {th tl : ByteArray} {n : Nat} {j j1 i0 i1 i2 i3
       Native.inner16Loop p th tl n j j1 i0 i1 i2 i3 b' (e ▸ h)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.inner16Loop_encode` (theorem, [line 57](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean#L57))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.inner16Loop_encode` (theorem, [line 57](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean#L57))
 
 > The hoisted batch loop executes `16 * n` cells.
 
@@ -49,7 +49,7 @@ theorem Native.inner16Loop_encode (th tl : Array (FastField p)) (q : Nat) :
       encode (quadCells th tl q j.toNat i0.toNat i1.toNat i2.toNat i3.toNat a (16 * n))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.inner16_encode` (theorem, [line 86](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean#L86))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.inner16_encode` (theorem, [line 86](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean#L86))
 
 > Batched dispatch and the scalar tail together execute the ordinary inner loop.
 
@@ -79,5 +79,5 @@ theorem Native.inner16_encode (th tl : Array (FastField p)) (q j i0 i1 i2 i3 : N
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean)
+- [CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LoopRefinement.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.LoopRefinement.json)

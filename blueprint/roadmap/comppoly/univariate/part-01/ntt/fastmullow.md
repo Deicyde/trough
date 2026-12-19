@@ -7,12 +7,12 @@ proof: formalized
 
 # Low Product via NTT
 
-`CompPoly.Univariate.NTT.FastMulLow`, in [CompPoly/Univariate/NTT/FastMulLow.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTT/FastMulLow.lean), by Valerii Huhnin.
+`CompPoly.Univariate.NTT.FastMulLow`, in [CompPoly/Univariate/NTT/FastMulLow.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTT/FastMulLow.lean), by Valerii Huhnin.
 
 > This file exposes an NTT-backed `Raw.MulLowContext` for computing the low
 > coefficients of a raw polynomial product.
 
-`CompPoly.CPolynomial.NTT.FastMulLow.run` (definition, [line 48](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTT/FastMulLow.lean#L48))
+`CompPoly.CPolynomial.NTT.FastMulLow.run` (definition, [line 48](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTT/FastMulLow.lean#L48))
 
 ```lean
 def run
@@ -21,7 +21,7 @@ def run
     (k : Nat) (p q : CPolynomial.Raw R) : CPolynomial.Raw R
 ```
 
-`CompPoly.CPolynomial.NTT.FastMulLow.withFallback` (definition, [line 69](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTT/FastMulLow.lean#L69))
+`CompPoly.CPolynomial.NTT.FastMulLow.withFallback` (definition, [line 69](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTT/FastMulLow.lean#L69))
 
 > NTT-backed low-product context with low-convolution as a fallback.
 >
@@ -44,5 +44,5 @@ def withFallback
 
 ## Sources
 
-- [CompPoly/Univariate/NTT/FastMulLow.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTT/FastMulLow.lean)
+- [CompPoly/Univariate/NTT/FastMulLow.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTT/FastMulLow.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Univariate.NTT.FastMulLow.json)

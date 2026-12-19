@@ -7,7 +7,7 @@ proof: formalized
 
 # Four-limb inversion: runtime definitions (Mathlib-free)
 
-`CompPoly.Fields.Montgomery.Native64x4InvDefs`, in [CompPoly/Fields/Montgomery/Native64x4InvDefs.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean), by Georgios Raikos, Gregor Mitscha-Baude.
+`CompPoly.Fields.Montgomery.Native64x4InvDefs`, in [CompPoly/Fields/Montgomery/Native64x4InvDefs.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean), by Georgios Raikos, Gregor Mitscha-Baude.
 
 > The Pornin binary-GCD inverse candidate over `Limbs4` and its checked wrapper
 > (`invGcdRaw`), Mathlib-free for `precompileModules` consumers.  The word-sized divstep loop
@@ -16,7 +16,7 @@ proof: formalized
 
 > ## Per-field schedule
 
-`Montgomery.Native64x4.GcdData` (class, [line 28](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L28))
+`Montgomery.Native64x4.GcdData` (class, [line 28](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L28))
 
 > Per-field schedule of the binary-GCD inverse candidate; every obligation defaults to
 > `decide`.
@@ -34,7 +34,7 @@ class GcdData (modulus : Nat) where
 
 > ## Five-word arithmetic
 
-`Montgomery.Native64x4.mulWord` (definition, [line 40](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L40))
+`Montgomery.Native64x4.mulWord` (definition, [line 40](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L40))
 
 > `x * k` as five words.
 
@@ -42,7 +42,7 @@ class GcdData (modulus : Nat) where
 def mulWord (x : Limbs4) (k : UInt64) : UInt64 × UInt64 × UInt64 × UInt64 × UInt64
 ```
 
-`Montgomery.Native64x4.add5` (definition, [line 48](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L48))
+`Montgomery.Native64x4.add5` (definition, [line 48](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L48))
 
 > Five-word add: the sum words and the carry out.
 
@@ -51,7 +51,7 @@ def add5 (a0 a1 a2 a3 a4 b0 b1 b2 b3 b4 : UInt64) :
     UInt64 × UInt64 × UInt64 × UInt64 × UInt64 × UInt64
 ```
 
-`Montgomery.Native64x4.sub5` (definition, [line 58](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L58))
+`Montgomery.Native64x4.sub5` (definition, [line 58](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L58))
 
 > Five-word subtract: the difference words and the borrow out.
 
@@ -62,7 +62,7 @@ def sub5 (a0 a1 a2 a3 a4 b0 b1 b2 b3 b4 : UInt64) :
 
 > ## Linear combinations
 
-`Montgomery.Native64x4.gcdLinearCombDiv` (definition, [line 70](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L70))
+`Montgomery.Native64x4.gcdLinearCombDiv` (definition, [line 70](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L70))
 
 > `(f·a + g·b) / 2^31` as magnitude and sign.  Requires `|f| + |g| ≤ 2^31`.
 
@@ -70,7 +70,7 @@ def sub5 (a0 a1 a2 a3 a4 b0 b1 b2 b3 b4 : UInt64) :
 def gcdLinearCombDiv (a b : Limbs4) (f g : Int) : Limbs4 × Int
 ```
 
-`Montgomery.Native64x4.negMod` (definition, [line 99](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L99))
+`Montgomery.Native64x4.negMod` (definition, [line 99](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L99))
 
 > `n - u` as limbs, for `u < n`.
 
@@ -78,7 +78,7 @@ def gcdLinearCombDiv (a b : Limbs4) (f g : Int) : Limbs4 × Int
 def negMod (q u : Limbs4) : Limbs4
 ```
 
-`Montgomery.Native64x4.lincombTail` (definition, [line 105](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L105))
+`Montgomery.Native64x4.lincombTail` (definition, [line 105](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L105))
 
 > The Montgomery linear combination on magnitudes: `(F·uS + G·vS) · 2^-64 mod q`, reduced
 > once through `condSubWide`.  Requires `F + G ≤ 2^31` and `uS, vS ≤ q`.
@@ -88,7 +88,7 @@ def lincombTail (q : Limbs4) (negInv : UInt64) (uS vS : Limbs4) (F G : UInt64) :
     Limbs4
 ```
 
-`Montgomery.Native64x4.gcdLinearCombMontyRed` (definition, [line 116](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L116))
+`Montgomery.Native64x4.gcdLinearCombMontyRed` (definition, [line 116](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L116))
 
 > `(f·u + g·v) · 2^-64 mod q`, canonical.  Requires `|f| + |g| ≤ 2^31` and `u, v < q`.
 
@@ -99,7 +99,7 @@ def gcdLinearCombMontyRed (q : Limbs4) (negInv : UInt64) (u v : Limbs4)
 
 > ## Approximation: one word at the shared bit length
 
-`Montgomery.Native64x4.gcdLimb` (definition, [line 124](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L124))
+`Montgomery.Native64x4.gcdLimb` (definition, [line 124](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L124))
 
 > Read limb `i` (out-of-range indices read the top limb).
 
@@ -107,7 +107,7 @@ def gcdLinearCombMontyRed (q : Limbs4) (negInv : UInt64) (u v : Limbs4)
 def gcdLimb (v : Limbs4) : Nat → UInt64
 ```
 
-`Montgomery.Native64x4.gcdNumBits` (definition, [line 132](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L132))
+`Montgomery.Native64x4.gcdNumBits` (definition, [line 132](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L132))
 
 > Highest nonzero limb index among limbs 1-3 of `a ||| b` and its bit length; `(0, 0)`
 > when all are zero.
@@ -116,7 +116,7 @@ def gcdLimb (v : Limbs4) : Nat → UInt64
 def gcdNumBits (a b : Limbs4) : Nat × Nat
 ```
 
-`Montgomery.Native64x4.gcdApprox` (definition, [line 142](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L142))
+`Montgomery.Native64x4.gcdApprox` (definition, [line 142](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L142))
 
 > One-word approximation: the top 33 bits at the shared bit length above the bottom 31;
 > exact once both values fit one word.
@@ -127,7 +127,7 @@ def gcdApprox (val : Limbs4) (limbIdx bits : Nat) : UInt64
 
 > ## Main loop and candidate
 
-`Montgomery.Native64x4.gcdMainLoop` (definition, [line 157](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L157))
+`Montgomery.Native64x4.gcdMainLoop` (definition, [line 157](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L157))
 
 > The outer rounds: 31 divsteps on one-word approximations, then the transition matrix
 > applied to both tracks.
@@ -139,7 +139,7 @@ def gcdMainLoop (q : Limbs4) (negInv : UInt64) (rounds : Nat) (a u b v : Limbs4)
     Limbs4 × Limbs4 × Limbs4 × Limbs4
 ```
 
-`Montgomery.Native64x4.gcdFinalChunks` (definition, [line 179](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L179))
+`Montgomery.Native64x4.gcdFinalChunks` (definition, [line 179](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L179))
 
 > The final divsteps as two mac-width chunks, folding the Montgomery pair.
 
@@ -150,7 +150,7 @@ def gcdFinalChunks (q : Limbs4) (negInv : UInt64) (finalRounds : Nat)
       UInt64 × UInt64 × Int × Int × Int × Int := gcdInner) : Limbs4
 ```
 
-`Montgomery.Native64x4.gcdInvCandidate` (definition, [line 192](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L192))
+`Montgomery.Native64x4.gcdInvCandidate` (definition, [line 192](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L192))
 
 > Pornin binary-GCD candidate for the Montgomery inverse, canonical nonzero `x·R mod p`
 > to `x⁻¹·R mod p`; proof-free, callers verify.
@@ -164,7 +164,7 @@ def gcdInvCandidate (modulus : Nat) [P : GcdData modulus] (q : Limbs4)
 
 > ## Checked inversion over raw limbs
 
-`Montgomery.Native64x4.montPow` (definition, [line 202](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L202))
+`Montgomery.Native64x4.montPow` (definition, [line 202](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L202))
 
 > `acc · x^n` in Montgomery form by binary powering.
 
@@ -172,7 +172,7 @@ def gcdInvCandidate (modulus : Nat) [P : GcdData modulus] (q : Limbs4)
 def montPow (q : Limbs4) (negInv : UInt64) (acc x : Limbs4) (n : Nat) : Limbs4
 ```
 
-`Montgomery.Native64x4.invGcdRaw` (definition, [line 211](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L211))
+`Montgomery.Native64x4.invGcdRaw` (definition, [line 211](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean#L211))
 
 > The GCD candidate, accepted only if it verifies (`z · x = 1`); else Fermat `montPow`.
 
@@ -188,5 +188,5 @@ def invGcdRaw (modulus : Nat) [GcdData modulus] (q : Limbs4) (negInv : UInt64)
 
 ## Sources
 
-- [CompPoly/Fields/Montgomery/Native64x4InvDefs.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean)
+- [CompPoly/Fields/Montgomery/Native64x4InvDefs.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Montgomery/Native64x4InvDefs.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.Montgomery.Native64x4InvDefs.json)

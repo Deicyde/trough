@@ -2,7 +2,7 @@
 
 39 modules under `CompPoly/Univariate/NTTFast/Packed/`, with 454 public declarations.
 
-This module declares nothing public by name, so it has no article: [`CompPoly.Univariate.NTTFast.Packed.Unrolled`](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/Unrolled.lean).
+This module declares nothing public by name, so it has no article: [`CompPoly.Univariate.NTTFast.Packed.Unrolled`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/Unrolled.lean).
 
 ## [Raw Montgomery words for the… to Refinement of packed arithmetic…](part-01/README.md)
 

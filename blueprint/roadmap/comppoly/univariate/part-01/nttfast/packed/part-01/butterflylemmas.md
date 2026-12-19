@@ -7,9 +7,9 @@ proof: formalized
 
 # Coordinate semantics of disjoint DIF butterflies
 
-`CompPoly.Univariate.NTTFast.Packed.ButterflyLemmas`, in [CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.ButterflyLemmas`, in [CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean), by Gregor Mitscha-Baude.
 
-`CompPoly.CPolynomial.NTTFast.Packed.difValue` (definition, [line 17](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean#L17))
+`CompPoly.CPolynomial.NTTFast.Packed.difValue` (definition, [line 17](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean#L17))
 
 > Coordinate formula for a consecutive range of independent DIF butterflies.
 
@@ -17,7 +17,7 @@ proof: formalized
 def difValue [Field R] (tw : Array R) (j i0 i1 count : Nat) (a : Array R) (k : Nat) : R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner` (theorem, [line 54](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean#L54))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner` (theorem, [line 54](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean#L54))
 
 > An ordinary DIF inner loop has the pointwise formula for disjoint butterfly pairs.
 
@@ -28,7 +28,7 @@ theorem getD_butterflyDIFInner [Field R] (tw : Array R) (limit j i0 i1 : Nat) (a
       difValue tw j i0 i1 (limit - j) a k
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner_left` (theorem, [line 71](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean#L71))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner_left` (theorem, [line 71](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean#L71))
 
 > A completed lower-half butterfly coordinate is the sum of its original pair.
 
@@ -41,7 +41,7 @@ theorem getD_butterflyDIFInner_left [Field R] (tw : Array R) (limit j i0 i1 : Na
       a.getD k 0 + a.getD (i1 + (k - i0)) 0
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner_right` (theorem, [line 81](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean#L81))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner_right` (theorem, [line 81](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean#L81))
 
 > A completed upper-half coordinate is the twiddle-scaled difference of its pair.
 
@@ -54,7 +54,7 @@ theorem getD_butterflyDIFInner_right [Field R] (tw : Array R) (limit j i0 i1 : N
       tw.getD (j + (k - i1)) 0 * (a.getD (i0 + (k - i1)) 0 - a.getD k 0)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner_outside` (theorem, [line 92](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean#L92))
+`CompPoly.CPolynomial.NTTFast.Packed.getD_butterflyDIFInner_outside` (theorem, [line 92](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean#L92))
 
 > All coordinates outside the completed pair ranges are unchanged.
 
@@ -78,5 +78,5 @@ theorem getD_butterflyDIFInner_outside [Field R] (tw : Array R) (limit j i0 i1 :
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean)
+- [CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/ButterflyLemmas.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.ButterflyLemmas.json)

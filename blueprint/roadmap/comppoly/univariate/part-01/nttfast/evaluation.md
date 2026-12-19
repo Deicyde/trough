@@ -7,12 +7,12 @@ proof: formalized
 
 # NTTFast and Evaluation
 
-`CompPoly.Univariate.NTTFast.Evaluation`, in [CompPoly/Univariate/NTTFast/Evaluation.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Evaluation.lean), by Valerii Huhnin.
+`CompPoly.Univariate.NTTFast.Evaluation`, in [CompPoly/Univariate/NTTFast/Evaluation.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Evaluation.lean), by Valerii Huhnin.
 
 > Bridge theorem declarations deriving NTTFast evaluation facts from the shared NTT
 > specification layer.
 
-`CompPoly.CPolynomial.NTTFast.Plan.forwardImpl_eq_bitRevPermute_evalOnDomain` (theorem, [line 33](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Evaluation.lean#L33))
+`CompPoly.CPolynomial.NTTFast.Plan.forwardImpl_eq_bitRevPermute_evalOnDomain` (theorem, [line 33](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Evaluation.lean#L33))
 
 > …
 
@@ -35,5 +35,5 @@ theorem forwardImpl_eq_bitRevPermute_evalOnDomain
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Evaluation.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Evaluation.lean)
+- [CompPoly/Univariate/NTTFast/Evaluation.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Evaluation.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Evaluation.json)

@@ -7,7 +7,7 @@ proof: formalized
 
 # Correctness of the coset LDE transposes
 
-`CompPoly.Univariate.NTTFast.Packed.CosetLdeTransposes`, in [CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.CosetLdeTransposes`, in [CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean), by Gregor Mitscha-Baude.
 
 > The transposes write every output word once or more, and every write stores the word's final
 > value. `Fill T S N g` says that `g` overwrites words of an `N`-word buffer only with their
@@ -17,7 +17,7 @@ proof: formalized
 
 > ### Fills
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.Fills` (definition, [line 35](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L35))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.Fills` (definition, [line 35](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L35))
 
 > `o'` is `o` with words overwritten by their targets `T`, among them every word in `S`.
 
@@ -25,7 +25,7 @@ proof: formalized
 def Fills (T : Nat → UInt32) (S : Nat → Prop) (o o' : Array UInt32) : Prop
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill` (definition, [line 40](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L40))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill` (definition, [line 40](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L40))
 
 > `g` maps every packed `N`-word buffer to one that fills `S` with targets `T`.
 
@@ -33,7 +33,7 @@ def Fills (T : Nat → UInt32) (S : Nat → Prop) (o o' : Array UInt32) : Prop
 def Fill (T : Nat → UInt32) (S : Nat → Prop) (N : Nat) (g : ByteArray → ByteArray) : Prop
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.id` (theorem, [line 44](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L44))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.id` (theorem, [line 44](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L44))
 
 > The identity fills nothing.
 
@@ -41,7 +41,7 @@ def Fill (T : Nat → UInt32) (S : Nat → Prop) (N : Nat) (g : ByteArray → By
 theorem Fill.id (T : Nat → UInt32) (N : Nat) : Fill T (fun _ ↦ False) N id
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.comp` (theorem, [line 48](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L48))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.comp` (theorem, [line 48](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L48))
 
 > One fill after another fills both sets.
 
@@ -50,7 +50,7 @@ theorem Fill.comp {T : Nat → UInt32} {S S' : Nat → Prop} {N : Nat} {g g' : B
     (h : Fill T S N g) (h' : Fill T S' N g') : Fill T (fun k ↦ S k ∨ S' k) N (g' ∘ g)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.mono` (theorem, [line 59](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L59))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.mono` (theorem, [line 59](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L59))
 
 > A fill fills every subset of its set.
 
@@ -59,7 +59,7 @@ theorem Fill.mono {T : Nat → UInt32} {S S' : Nat → Prop} {N : Nat} {g : Byte
     (h : Fill T S N g) (hS : ∀ k, S' k → S k) : Fill T S' N g
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.congr` (theorem, [line 66](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L66))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.congr` (theorem, [line 66](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L66))
 
 > Fills transfer along pointwise equal functions.
 
@@ -68,7 +68,7 @@ theorem Fill.congr {T : Nat → UInt32} {S : Nat → Prop} {N : Nat} {g g' : Byt
     (h : Fill T S N g) (he : ∀ b, g b = g' b) : Fill T S N g'
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.congr_encode` (theorem, [line 73](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L73))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.congr_encode` (theorem, [line 73](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L73))
 
 > Fills transfer along functions equal on packed `N`-word buffers.
 
@@ -78,7 +78,7 @@ theorem Fill.congr_encode {T : Nat → UInt32} {S : Nat → Prop} {N : Nat}
     (he : ∀ o : Array UInt32, o.size = N → g (encode o) = g' (encode o)) : Fill T S N g'
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.foldl` (theorem, [line 81](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L81))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.foldl` (theorem, [line 81](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L81))
 
 > A fold of fills fills the union of their sets.
 
@@ -88,7 +88,7 @@ theorem Fill.foldl {ι : Type*} (T : Nat → UInt32) (S : ι → Nat → Prop) (
     Fill T (fun k ↦ ∃ x ∈ L, S x k) N (fun b ↦ L.foldl f b)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.eq_ofFn` (theorem, [line 95](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L95))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.Fill.eq_ofFn` (theorem, [line 95](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L95))
 
 > A fill that covers every word computes the buffer of targets.
 
@@ -98,7 +98,7 @@ theorem Fill.eq_ofFn {T : Nat → UInt32} {S : Nat → Prop} {N : Nat} {g : Byte
     g (encode o) = encode (Array.ofFn (n := N) fun k ↦ T k.val)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fills_splice` (theorem, [line 109](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L109))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fills_splice` (theorem, [line 109](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L109))
 
 > A splice of target values fills its range.
 
@@ -110,7 +110,7 @@ theorem fills_splice (T : Nat → UInt32) (o V : Array UInt32) (i : Nat)
 
 > ### Word stores
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.write16U_encodeWords` (theorem, [line 126](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L126))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.write16U_encodeWords` (theorem, [line 126](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L126))
 
 > A sixteen-word store splices the words in.
 
@@ -123,7 +123,7 @@ theorem write16U_encodeWords (o : Array UInt32) (i : USize) (hs : 4 * o.size < U
         #[v0, v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15])
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.storeWords8_encodeWords` (theorem, [line 142](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L142))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.storeWords8_encodeWords` (theorem, [line 142](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L142))
 
 > An eight-word store splices the words in.
 
@@ -135,7 +135,7 @@ theorem storeWords8_encodeWords (o : Array UInt32) (off : USize) (i : Nat)
       encode (splice o i #[v0, v1, v2, v3, v4, v5, v6, v7])
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.write_encodeWords` (theorem, [line 152](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L152))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.write_encodeWords` (theorem, [line 152](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L152))
 
 > A single-word store sets the word.
 
@@ -145,7 +145,7 @@ theorem write_encodeWords (o : Array UInt32) (i : Nat) (v : UInt32)
     write (encode o) i v = encode (splice o i #[v])
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_write` (theorem, [line 168](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L168))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_write` (theorem, [line 168](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L168))
 
 > A single-word store of the target fills the word.
 
@@ -154,7 +154,7 @@ theorem fill_write (T : Nat → UInt32) (N i : Nat) (v : UInt32) (hs : 4 * N < U
     (hi : i < N) (hv : v = T i) : Fill T (· = i) N (fun b ↦ write b i v)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_write16U` (theorem, [line 179](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L179))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_write16U` (theorem, [line 179](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L179))
 
 > A sixteen-word store of targets fills its range.
 
@@ -165,7 +165,7 @@ theorem fill_write16U (T : Nat → UInt32) (N : Nat) (i : USize) (g : Nat → UI
       (g 3) (g 4) (g 5) (g 6) (g 7) (g 8) (g 9) (g 10) (g 11) (g 12) (g 13) (g 14) (g 15))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_storeWords8` (theorem, [line 189](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L189))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_storeWords8` (theorem, [line 189](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L189))
 
 > An eight-word store of targets fills its range.
 
@@ -179,7 +179,7 @@ theorem fill_storeWords8 (T : Nat → UInt32) (N : Nat) (off : USize) (i : Nat) 
 
 > ### Tile kernels
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.usize_add_mul_numeral` (theorem, [line 205](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L205))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.usize_add_mul_numeral` (theorem, [line 205](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L205))
 
 > A machine offset `p + u * ps` that cannot wrap.
 
@@ -189,7 +189,7 @@ theorem usize_add_mul_numeral (p ps : USize) (u : Nat) (hu : u < 4294967296)
     (p + OfNat.ofNat u * ps).toNat = p.toNat + u * ps.toNat
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.tileStrided_eq_foldl` (theorem, [line 213](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L213))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.tileStrided_eq_foldl` (theorem, [line 213](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L213))
 
 > The strided tile kernel stores its sixteen transposed lines one after another.
 
@@ -203,7 +203,7 @@ theorem tileStrided_eq_foldl (src : Array UInt32) (q qs : USize) (out : ByteArra
         (g 9) (g 10) (g 11) (g 12) (g 13) (g 14) (g 15)) out
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_tileStrided` (theorem, [line 231](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L231))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_tileStrided` (theorem, [line 231](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L231))
 
 > The strided tile kernel fills the transposed tile with its targets.
 
@@ -219,7 +219,7 @@ theorem fill_tileStrided (T : Nat → UInt32) (N : Nat) (src : Array UInt32) (q 
 
 > ### Input transpose
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.divMod_add` (theorem, [line 269](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L269))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.divMod_add` (theorem, [line 269](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L269))
 
 > Quotient and remainder of `a * n + b`, `b < n`.
 
@@ -227,7 +227,7 @@ theorem fill_tileStrided (T : Nat → UInt32) (N : Nat) (src : Array UInt32) (q 
 theorem divMod_add (a b n : Nat) (hb : b < n) : (a * n + b) / n = a ∧ (a * n + b) % n = b
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.transposeRows_encodeWords` (theorem, [line 276](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L276))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.transposeRows_encodeWords` (theorem, [line 276](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L276))
 
 > Rows `r0, …, r0 + rows - 1` of columns `c0, …, c0 + n - 1` of a row-major matrix of width
 > `w`, transposed: word `j * rows + r` is entry `(r0 + r, c0 + j)`.
@@ -241,7 +241,7 @@ theorem transposeRows_encodeWords (M : Array UInt32) (w c0 n r0 rows : Nat) (hn 
 
 > ### Output transpose
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.line8Fits_readAt` (theorem, [line 353](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L353))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.line8Fits_readAt` (theorem, [line 353](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L353))
 
 > A checked line of eight words reads as the bounds-proved load.
 
@@ -250,7 +250,7 @@ theorem line8Fits_readAt {b : ByteArray} {q : USize} (h : Line8Fits b q) (k : Na
     (hp) : b.ugetUInt32LE ((q + OfNat.ofNat k) * 4) hp = readAt b q (OfNat.ofNat k)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.tile8_eq_foldl` (theorem, [line 360](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L360))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.tile8_eq_foldl` (theorem, [line 360](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L360))
 
 > The eight-source tile kernel stores its eight transposed lines one after another.
 
@@ -264,7 +264,7 @@ theorem tile8_eq_foldl (s : Nat → ByteArray) (q : USize) (out : ByteArray) (p 
           (g 7) 0 0 0 0 0 0 0 0) out
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_tile8` (theorem, [line 380](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L380))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_tile8` (theorem, [line 380](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L380))
 
 > The eight-source tile kernel fills the transposed tile with its targets.
 
@@ -278,7 +278,7 @@ theorem fill_tile8 (T : Nat → UInt32) (N : Nat) (s : Nat → ByteArray) (V : N
       (fun b ↦ tile8 (s 0) (s 1) (s 2) (s 3) (s 4) (s 5) (s 6) (s 7) q b p ps)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_rowsTiles` (theorem, [line 432](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L432))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.fill_rowsTiles` (theorem, [line 432](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L432))
 
 > `count` tiles fill `count` consecutive tiles of eight output rows.
 
@@ -294,7 +294,7 @@ theorem fill_rowsTiles (T : Nat → UInt32) (N : Nat) (s : Nat → ByteArray)
       N (fun b ↦ rowsTiles (s 0) (s 1) (s 2) (s 3) (s 4) (s 5) (s 6) (s 7) w count q p b)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.getD_map_encodeWords` (theorem, [line 480](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L480))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.getD_map_encodeWords` (theorem, [line 480](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L480))
 
 > Packed word arrays keep the empty default.
 
@@ -303,7 +303,7 @@ theorem getD_map_encodeWords (C : Array (Array UInt32)) (j : Nat) :
     (C.map encode).getD j ByteArray.empty = encode (C.getD j #[])
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.rowsOfColumns_encodeWords` (theorem, [line 488](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L488))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.rowsOfColumns_encodeWords` (theorem, [line 488](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L488))
 
 > Rows `r0, …, r0 + rows - 1` of the matrix with columns `C`: word `r * C.size + j` is word
 > `r0 + r` of column `j`. A block size dividing the rows, `rows < 512 ∨ 512 ∣ rows`, lets the tiles
@@ -319,7 +319,7 @@ theorem rowsOfColumns_encodeWords (C : Array (Array UInt32)) (r0 rows : Nat)
 
 > ### Input columns
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.copySlice_encodeWords` (theorem, [line 595](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L595))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.copySlice_encodeWords` (theorem, [line 595](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L595))
 
 > Appending one range of words of a packed array.
 
@@ -329,7 +329,7 @@ theorem copySlice_encodeWords (a o : Array UInt32) (i c : Nat) :
       encode (o ++ a.extract i (i + c))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.gatherColumn_encodeWords` (theorem, [line 601](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L601))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.gatherColumn_encodeWords` (theorem, [line 601](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L601))
 
 > Gathering word range `j` of every piece concatenates the ranges.
 
@@ -341,7 +341,7 @@ theorem gatherColumn_encodeWords (P : Nat → Array UInt32) (R rows j : Nat)
         (P (i.val / rows)).getD (j * rows + i.val % rows) 0)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Native.gatherColumn_transposeRows` (theorem, [line 641](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L641))
+`CompPoly.CPolynomial.NTTFast.Packed.Native.gatherColumn_transposeRows` (theorem, [line 641](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean#L641))
 
 > The columns of a matrix from its transposed row ranges of columns `c0, …, c0 + n - 1`: entry
 > `i` of column `j` is entry `(i, c0 + j)` of the matrix.
@@ -363,5 +363,5 @@ theorem gatherColumn_transposeRows (M : Array UInt32) (w c0 n R rows j : Nat) (h
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean)
+- [CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/CosetLdeTransposes.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.CosetLdeTransposes.json)

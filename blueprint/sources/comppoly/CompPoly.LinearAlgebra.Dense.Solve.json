@@ -1,0 +1,19 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
+ "module": "CompPoly.LinearAlgebra.Dense.Solve",
+ "file": "CompPoly/LinearAlgebra/Dense/Solve.lean",
+ "public": [
+  {"name": "CompPoly.DenseMatrix.solveLinearMulti", "kind": "def", "line": 200},
+  {"name": "CompPoly.DenseMatrix.solveLinearMulti_spec", "kind": "theorem", "line": 206},
+  {"name": "CompPoly.DenseMatrix.solveLinearMulti_of_singular", "kind": "theorem", "line": 214},
+  {"name": "CompPoly.DenseMatrix.solveLinear", "kind": "def", "line": 224},
+  {"name": "CompPoly.DenseMatrix.solveLinear_spec", "kind": "theorem", "line": 230},
+  {"name": "CompPoly.DenseMatrix.solveLinear_of_singular", "kind": "theorem", "line": 238}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

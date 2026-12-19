@@ -7,12 +7,12 @@ proof: formalized
 
 # Many Multilinear Evaluations
 
-`CompPoly.Multilinear.ManyEval.Basic`, in [CompPoly/Multilinear/ManyEval/Basic.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Basic.lean), by Valerii Huhnin.
+`CompPoly.Multilinear.ManyEval.Basic`, in [CompPoly/Multilinear/ManyEval/Basic.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Basic.lean), by Valerii Huhnin.
 
 > Executable evaluators for many dense hypercube-form multilinear polynomials at
 > one shared point.
 
-`CompPoly.CMlPolynomialEval.evalManyMleLoop` (definition, [line 26](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Basic.lean#L26))
+`CompPoly.CMlPolynomialEval.evalManyMleLoop` (definition, [line 26](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Basic.lean#L26))
 
 > Evaluate each hypercube table independently with `evalMle`.
 
@@ -21,7 +21,7 @@ def evalManyMleLoop [CommRing R] (polys : Array (CMlPolynomialEval R n))
     (x : Vector R n) (i : Nat) (acc : Array R) : Array R
 ```
 
-`CompPoly.CMlPolynomialEval.evalManyMle` (definition, [line 38](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Basic.lean#L38))
+`CompPoly.CMlPolynomialEval.evalManyMle` (definition, [line 38](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Basic.lean#L38))
 
 > Evaluate many hypercube tables by running scalar `evalMle` for each table.
 
@@ -30,7 +30,7 @@ def evalManyMle [CommRing R] (polys : Array (CMlPolynomialEval R n)) (x : Vector
     Array R
 ```
 
-`CompPoly.CMlPolynomialEval.valuesByPolynomial` (definition, [line 43](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Basic.lean#L43))
+`CompPoly.CMlPolynomialEval.valuesByPolynomial` (definition, [line 43](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Basic.lean#L43))
 
 > Flatten polynomial values in polynomial-major order by hypercube index.
 
@@ -38,7 +38,7 @@ def evalManyMle [CommRing R] (polys : Array (CMlPolynomialEval R n)) (x : Vector
 def valuesByPolynomial (polys : Array (CMlPolynomialEval R n)) : Array R
 ```
 
-`CompPoly.CMlPolynomialEval.foldLayeredPolyLoop` (definition, [line 52](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Basic.lean#L52))
+`CompPoly.CMlPolynomialEval.foldLayeredPolyLoop` (definition, [line 52](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Basic.lean#L52))
 
 > Fold one polynomial row for one MLE layer.
 
@@ -47,7 +47,7 @@ def foldLayeredPolyLoop [CommRing R] (current : Array R) (width nextWidth : Nat)
     (lo hi : R) (polyIdx pairIdx : Nat) (acc : Array R) : Array R
 ```
 
-`CompPoly.CMlPolynomialEval.foldLayeredLayerLoop` (definition, [line 66](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Basic.lean#L66))
+`CompPoly.CMlPolynomialEval.foldLayeredLayerLoop` (definition, [line 66](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Basic.lean#L66))
 
 > Fold one MLE layer across all polynomials.
 
@@ -57,7 +57,7 @@ def foldLayeredLayerLoop [CommRing R] (current : Array R)
     Array R
 ```
 
-`CompPoly.CMlPolynomialEval.evalManyMleByLayersLoop` (definition, [line 79](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Basic.lean#L79))
+`CompPoly.CMlPolynomialEval.evalManyMleByLayersLoop` (definition, [line 79](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Basic.lean#L79))
 
 > Fold all MLE layers over a flattened polynomial-major batch.
 
@@ -66,7 +66,7 @@ def evalManyMleByLayersLoop [CommRing R] :
     {m : Nat} → Vector R m → Nat → Nat → Array R → Array R
 ```
 
-`CompPoly.CMlPolynomialEval.evalManyMleByLayers` (definition, [line 92](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Basic.lean#L92))
+`CompPoly.CMlPolynomialEval.evalManyMleByLayers` (definition, [line 92](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Basic.lean#L92))
 
 > Evaluate many hypercube tables together by folding one MLE layer at a time.
 
@@ -81,5 +81,5 @@ def evalManyMleByLayers [CommRing R] (polys : Array (CMlPolynomialEval R n))
 
 ## Sources
 
-- [CompPoly/Multilinear/ManyEval/Basic.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Multilinear/ManyEval/Basic.lean)
+- [CompPoly/Multilinear/ManyEval/Basic.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Multilinear/ManyEval/Basic.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Multilinear.ManyEval.Basic.json)

@@ -7,9 +7,9 @@ proof: formalized
 
 # Mathematical correctness of the fused final layers
 
-`CompPoly.Univariate.NTTFast.Packed.KernelCorrectness`, in [CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.KernelCorrectness`, in [CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean), by Gregor Mitscha-Baude.
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leaf16Stages` (definition, [line 18](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean#L18))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leaf16Stages` (definition, [line 18](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean#L18))
 
 > The four final DIF layers on one sixteen-coordinate block.
 
@@ -18,7 +18,7 @@ def leaf16Stages [Field R] (t3 t2 t1 : Array R) (a : Array R)
     (base : Nat) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leaf16Field_eq_stages` (theorem, [line 25](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean#L25))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.leaf16Field_eq_stages` (theorem, [line 25](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean#L25))
 
 > The fused final-layer expression graph equals four ordinary DIF stages.
 
@@ -29,7 +29,7 @@ theorem leaf16Field_eq_stages [Field R] (t3 t2 t1 : Array R)
     leaf16Field t3 t2 t1 i a = leaf16Stages t3 t2 t1 a i.toNat
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leaf16Stages` (theorem, [line 62](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean#L62))
+`CompPoly.CPolynomial.NTTFast.Packed.Expressions.size_leaf16Stages` (theorem, [line 62](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean#L62))
 
 > Local final layers preserve the working array's length.
 
@@ -49,5 +49,5 @@ theorem size_leaf16Stages [Field R] (t3 t2 t1 : Array R) (a : Array R)
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean)
+- [CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/KernelCorrectness.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.KernelCorrectness.json)

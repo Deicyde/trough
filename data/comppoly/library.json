@@ -1,6 +1,6 @@
 {
  "schema": "trough-comppoly/v1",
- "rev": "ab99722d732540d50314d07589c202266ed0b845",
+ "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
  "readme": [
   "A formally verified library for computable polynomial operations over finite fields and general rings, supporting univariate, multivariate, multilinear, and bivariate polynomials."
  ],
@@ -11437,7 +11437,7 @@
     {
      "name": "AlgebraTowerEquiv.toAlgEquivOverRight",
      "kind": "def",
-     "line": 196,
+     "line": 185,
      "doc": "",
      "statement": "def AlgebraTowerEquiv.toAlgEquivOverRight (e : AlgebraTowerEquiv A B) (i j : ι) (h : i ≤ j) :\n    letI : Algebra (B i) (B j) := by exact AlgebraTower.toAlgebra h\n    letI : Algebra (B i) (A j) := by exact e.toAlgebraOverRight i j h\n    AlgEquiv (B i) (B j) (A j)",
      "sorry": false
@@ -14887,6 +14887,80 @@
      "line": 1218,
      "doc": "",
      "statement": "lemma intermediate_poly_P_base (h_ℓ : ℓ ≤ r) (coeffs : Fin (2 ^ ℓ) → L) :\n    intermediateEvaluationPoly 𝔽q β h_ℓ_add_R_rate (i := 0)\n    (h_i := by simp only [Fin.coe_ofNat_eq_mod, Nat.zero_mod, zero_le]) coeffs =\n    polynomialFromNovelCoeffs 𝔽q β ℓ h_ℓ coeffs",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "CompPoly.Fields.Binary.AdditiveNTT.MulX",
+   "file": "CompPoly/Fields/Binary/AdditiveNTT/MulX.lean",
+   "copyright": "CompPoly Contributors",
+   "authors": "Quang Dao",
+   "title": "Multiplication by `X` in the novel polynomial basis",
+   "doc": "In the novel polynomial basis of [LCH14], each set bit `l` of `w` contributes a factor\n`Ŵ_l` to `X_w`. Since `X = β 0 · Ŵ_0`, multiplying by `X` starts at the lowest bit.\nAt each set bit, `normalized_sq_eq` replaces `Ŵ_l²` by `Ŵ_l + a_l Ŵ_{l+1}`. The first\nterm keeps the current index. The second clears bit `l` and carries to the next bit.\n\n`novelBasisMulXMatrix` drops the term of index `2 ^ c` in the last column.\n`novelBasisMulX_eval` proves that in characteristic 2, under `Independent β c`, the\nmatrix multiplies the value at `x` by `x` when the last input coefficient is zero.\n\n## References\n\n* [Lin, S.-J., Chung, W.-H., and Han, Y. S., *Novel polynomial basis and its application\n    to Reed-Solomon erasure codes*][LCH14]",
+   "items": [
+    {
+     "name": "AdditiveNTT.Coset.novelBasisRatio",
+     "kind": "def",
+     "line": 39,
+     "doc": "The coefficient of `Ŵ_{l+1}` in the expansion of `Ŵ_l²`.",
+     "statement": "def novelBasisRatio (β : ℕ → F) (l : ℕ) : F",
+     "sorry": false
+    },
+    {
+     "name": "AdditiveNTT.Coset.normalized_sq_eq",
+     "kind": "theorem",
+     "line": 43,
+     "doc": "Squaring a normalized subspace polynomial gives a linear combination of it and the next.",
+     "statement": "theorem normalized_sq_eq [CharP F 2] {β : ℕ → F} {c l : ℕ} (hβ : Independent β c)\n    (hl : l + 1 < c) (x : F) :\n    normalized β l x ^ 2 =\n      normalized β l x + novelBasisRatio β l * normalized β (l + 1) x",
+     "sorry": false
+    },
+    {
+     "name": "AdditiveNTT.Coset.novelBasisRatio_cantor",
+     "kind": "theorem",
+     "line": 55,
+     "doc": "On a Cantor basis, both normalization factors equal one.",
+     "statement": "theorem novelBasisRatio_cantor [CharP F 2] {β : ℕ → F} {l : ℕ} (hβ : IsCantor β (l + 2)) :\n    novelBasisRatio β l = 1",
+     "sorry": false
+    },
+    {
+     "name": "AdditiveNTT.Coset.novelBasisMulWTerms",
+     "kind": "def",
+     "line": 64,
+     "doc": "Carry expansion of `Ŵ_l · X_w` as pairs of indices and coefficients.\nIn characteristic 2, when `Independent β c`, `fuel + l = c`, and `w + 2 ^ l < 2 ^ c`, the\nsum of `p.2 * novel β c p.1 x` over the returned list equals `normalized β l x * novel β c w x`.\nEach carry consumes one unit of fuel, so `fuel` covers all carries up to bit `l + fuel - 1`.",
+     "statement": "def novelBasisMulWTerms (β : ℕ → F) : (fuel l w : ℕ) → List (ℕ × F)",
+     "sorry": false
+    },
+    {
+     "name": "AdditiveNTT.Coset.novelBasisMulXColumn",
+     "kind": "def",
+     "line": 78,
+     "doc": "Carry expansion of `X · X_w` scaled by `X = β 0 · Ŵ_0`, with fuel `c`.\nIn characteristic 2, when `Independent β c` and `w + 1 < 2 ^ c`, every term has index\nbelow `2 ^ c` and the list evaluates to `x * novel β c w x`. For the boundary index\n`w = 2 ^ c - 1`, the overflow term at index `2 ^ c` is only guaranteed to represent the\nuntruncated product when `Independent β (c + 1)` holds; `novelBasisMulXMatrix` drops that\noverflow entry.",
+     "statement": "def novelBasisMulXColumn (β : ℕ → F) (c w : ℕ) : List (ℕ × F)",
+     "sorry": false
+    },
+    {
+     "name": "AdditiveNTT.Coset.novelBasisMulXMatrix",
+     "kind": "def",
+     "line": 83,
+     "doc": "Column `w` gives the coefficients of `X · X_w` with indices below `2 ^ c`, dropping the\noverflow term of index `2 ^ c` in column `2 ^ c - 1`.",
+     "statement": "def novelBasisMulXMatrix (c : ℕ) (β : ℕ → F) : Matrix (Fin (2 ^ c)) (Fin (2 ^ c)) F",
+     "sorry": false
+    },
+    {
+     "name": "AdditiveNTT.Coset.novelBasisMulXLin",
+     "kind": "def",
+     "line": 87,
+     "doc": "Multiplication by `X` on novel-basis coefficients, truncated to `2 ^ c` terms.",
+     "statement": "def novelBasisMulXLin (c : ℕ) (β : ℕ → F) :\n    (Fin (2 ^ c) → F) →ₗ[F] (Fin (2 ^ c) → F)",
+     "sorry": false
+    },
+    {
+     "name": "AdditiveNTT.Coset.novelBasisMulX_eval",
+     "kind": "theorem",
+     "line": 223,
+     "doc": "In characteristic two, if the first `c` basis elements are independent and the last\ncoefficient is zero, the shifted coefficients evaluate to `x` times the original value.",
+     "statement": "theorem novelBasisMulX_eval [CharP F 2] {β : ℕ → F} {c : ℕ} (hβ : Independent β c)\n    (m : Fin (2 ^ c) → F) (hm : m ⟨2 ^ c - 1, Nat.sub_lt (Nat.two_pow_pos c) Nat.one_pos⟩ = 0)\n    (x : F) :\n    ∑ i : Fin (2 ^ c), (novelBasisMulXMatrix c β).mulVec m i * novel β c i.val x =\n      x * ∑ w : Fin (2 ^ c), m w * novel β c w.val x",
      "sorry": false
     }
    ]
@@ -38582,7 +38656,7 @@
    "copyright": "CompPoly Contributors",
    "authors": "Valerii Huhnin",
    "title": "Dense Linear Algebra",
-   "doc": "Facade module for dense row-major matrices, row operations, homogeneous-kernel\nextraction, and their correctness contracts.",
+   "doc": "Facade module for dense row-major matrices, row operations, homogeneous-kernel\nextraction, square linear solvers, and their correctness contracts.",
    "items": []
   },
   {
@@ -40334,6 +40408,64 @@
    ]
   },
   {
+   "module": "CompPoly.LinearAlgebra.Dense.Solve",
+   "file": "CompPoly/LinearAlgebra/Dense/Solve.lean",
+   "copyright": "CompPoly Contributors",
+   "authors": "Quang Dao",
+   "title": "Gaussian elimination for square systems",
+   "doc": "`solveLinearMulti` solves several systems with the same coefficient matrix in one\nGauss-Jordan reduction. `solveLinear` handles a single right-hand side.\n\nThe loop stores the matrix by columns. After each pivot, the processed columns agree\nwith the identity matrix. If the next column has no pivot, it is a linear combination\nof the processed columns, contradicting injectivity. Each pivot applies the same\ninvertible row operation to the coefficient matrix and all right-hand sides.\n\nEach step materializes both blocks as vectors of vectors. This lets the evaluator read\neach entry directly without recomputing earlier row operations.",
+   "items": [
+    {
+     "name": "CompPoly.DenseMatrix.solveLinearMulti",
+     "kind": "def",
+     "line": 200,
+     "doc": "Solve `∑ w, A i w * X j w = B j i` for all `j` in one Gauss-Jordan reduction.\nThe first index of `B` and `X` selects the right-hand side. Return `none` if `A` is singular.",
+     "statement": "def solveLinearMulti [Zero F] [Mul F] [Sub F] [Inv F] [DecidableEq F]\n    (A : Fin N → Fin N → F) (B : Fin M → Fin N → F) :\n    Option (Fin M → Fin N → F)",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.DenseMatrix.solveLinearMulti_spec",
+     "kind": "theorem",
+     "line": 206,
+     "doc": "For an injective coefficient matrix, the solver returns the given simultaneous solution.",
+     "statement": "theorem solveLinearMulti_spec [DivisionRing F] [DecidableEq F]\n    (A : Fin N → Fin N → F) (B X : Fin M → Fin N → F)\n    (hinj : Function.Injective (fun x : Fin N → F ↦ fun i ↦ ∑ j, A i j * x j))\n    (hs : ∀ r i, ∑ j, A i j * X r j = B r i) :\n    solveLinearMulti A B = some X",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.DenseMatrix.solveLinearMulti_of_singular",
+     "kind": "theorem",
+     "line": 214,
+     "doc": "A singular matrix yields no result, even when all right-hand sides are consistent.",
+     "statement": "theorem solveLinearMulti_of_singular [DivisionRing F] [DecidableEq F]\n    (A : Fin N → Fin N → F) (B : Fin M → Fin N → F)\n    (hs : ¬ Function.Injective (fun x : Fin N → F ↦ fun i ↦ ∑ j, A i j * x j)) :\n    solveLinearMulti A B = none",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.DenseMatrix.solveLinear",
+     "kind": "def",
+     "line": 224,
+     "doc": "Solve a square system with one right-hand side. Return `none` if `A` is singular.",
+     "statement": "def solveLinear [Zero F] [Mul F] [Sub F] [Inv F] [DecidableEq F]\n    (A : Fin N → Fin N → F) (b : Fin N → F) :\n    Option (Fin N → F)",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.DenseMatrix.solveLinear_spec",
+     "kind": "theorem",
+     "line": 230,
+     "doc": "For an injective coefficient matrix, `solveLinear` recovers the given solution.",
+     "statement": "theorem solveLinear_spec [DivisionRing F] [DecidableEq F] (A : Fin N → Fin N → F) (b x : Fin N → F)\n    (hinj : Function.Injective (fun y : Fin N → F ↦ fun i ↦ ∑ j, A i j * y j))\n    (hs : ∀ i, ∑ j, A i j * x j = b i) :\n    solveLinear A b = some x",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.DenseMatrix.solveLinear_of_singular",
+     "kind": "theorem",
+     "line": 238,
+     "doc": "A singular matrix yields no result for any right-hand side.",
+     "statement": "theorem solveLinear_of_singular [DivisionRing F] [DecidableEq F] (A : Fin N → Fin N → F)\n    (b : Fin N → F)\n    (hs : ¬ Function.Injective (fun x : Fin N → F ↦ fun i ↦ ∑ j, A i j * x j)) :\n    solveLinear A b = none",
+     "sorry": false
+    }
+   ]
+  },
+  {
    "module": "CompPoly.LinearAlgebra.PolynomialMatrix",
    "file": "CompPoly/LinearAlgebra/PolynomialMatrix.lean",
    "copyright": "CompPoly Contributors",
@@ -40912,7 +41044,7 @@
     {
      "name": "CompPoly.PolynomialMatrix.Approximant.adaptiveSolutionBasis_filtered_sound",
      "kind": "theorem",
-     "line": 699,
+     "line": 698,
      "doc": "Rows accumulated by the adaptive solver satisfy the modular predicate.",
      "statement": "theorem adaptiveSolutionBasis_filtered_sound\n    {mulCtx : CPolynomial.MulContext F} {modCtx : CPolynomial.ModContext F}\n    {pmCtx : PMBasisContext F} {equation : ModularEquation F}\n    {shift : Array Nat} {degreeBound? : Option Nat} :\n    ∀ row ∈ MatrixRows\n        (adaptiveSolutionBasis mulCtx modCtx pmCtx equation shift\n          degreeBound?).filtered,\n      rowSatisfiesModularBool mulCtx modCtx row equation.matrix equation.moduli = true",
      "sorry": false
@@ -40920,7 +41052,7 @@
     {
      "name": "CompPoly.PolynomialMatrix.Approximant.filteredSolutionBasisViaPMBasis_sound",
      "kind": "theorem",
-     "line": 713,
+     "line": 712,
      "doc": "Every row returned by the filtered PM-basis modular solver satisfies the\noriginal diagonal modular equation.",
      "statement": "theorem filteredSolutionBasisViaPMBasis_sound\n    {mulCtx : CPolynomial.MulContext F} {modCtx : CPolynomial.ModContext F}\n    {pmCtx : PMBasisContext F} {equation : ModularEquation F}\n    {shift : Array Nat} {degreeBound? : Option Nat} {row : PolynomialRow F}\n    (hrow : row ∈ MatrixRows\n      (filteredSolutionBasisViaPMBasis mulCtx modCtx pmCtx equation shift\n        degreeBound?)) :\n    rowSatisfiesModularBool mulCtx modCtx row equation.matrix equation.moduli = true",
      "sorry": false
@@ -40928,7 +41060,7 @@
     {
      "name": "CompPoly.PolynomialMatrix.Approximant.ModularSolutionBasisContext",
      "kind": "structure",
-     "line": 742,
+     "line": 741,
      "doc": "Modular-equation solution-basis context with theorem fields.\n\nThe solver takes an optional caller-supplied degree bound.  The\ncompleteness/minimality contract is bound-relative: for any nonzero in-width\nsolution row of the diagonal modular equation whose shifted degree fits the\nbound (vacuous for `none`), the returned basis stays inside the principal\nwidth and contains a row whose shifted degree does not exceed the bound — the\ngiven solution's own degree when no bound is supplied.  The contract assumes\nmonic moduli, a relation matrix wide enough to expose every modular column to\nthe executable row predicate, and a shift aligned with the principal solution\nwidth.",
      "statement": "structure ModularSolutionBasisContext (F : Type*) [Field F] [BEq F] [LawfulBEq F] where\n  mulContext : CPolynomial.MulContext F\n  modContext : CPolynomial.ModContext F\n  solutionBasis : ModularEquation F → Array Nat → Option Nat → PolynomialMatrix F\n  sound :\n    ∀ equation shift degreeBound? row,\n      row ∈ MatrixRows (solutionBasis equation shift degreeBound?) →\n        rowSatisfiesModularBool mulContext modContext row equation.matrix equation.moduli = true\n  complete_minimal :\n    ∀ equation shift degreeBound? row rowDegree,\n      (∀ b, b < equation.moduli.size → (equation.moduli.getD b 0).monic) →\n      equation.moduli.size ≤ MatrixWidth equation.matrix →\n      shift.size = equation.solutionWidth →\n      rowSatisfiesModularBool mulContext modContext row equation.matrix\n          equation.moduli = true →\n      rowIsZero row = false →\n      row.size ≤ equation.solutionWidth →\n      rowShiftedDegree? row shift = some rowDegree →\n      (∀ bound, degreeBound? = some bound → rowDegree ≤ bound) →\n        (∀ basisRow,\n          basisRow ∈ MatrixRows (solutionBasis equation shift degreeBound?) →\n            basisRow.size ≤ equation.solutionWidth) ∧\n        ∃ basisRow degree,\n          basisRow ∈ MatrixRows (solutionBasis equation shift degreeBound?) ∧\n          rowShiftedDegree? basisRow shift = some degree ∧\n          degree ≤ degreeBound?.getD rowDegree",
      "sorry": false
@@ -41006,31 +41138,31 @@
     {
      "name": "CompPoly.PolynomialMatrix.Approximant.me_adaptiveBasis_width",
      "kind": "theorem",
-     "line": 537,
+     "line": 536,
      "doc": "Every adaptive solution-basis row has the linearized width.",
      "statement": "theorem me_adaptiveBasis_width\n    {mulCtx : CPolynomial.MulContext F} {modCtx : CPolynomial.ModContext F}\n    {pmCtx : PMBasisContext F} {equation : ModularEquation F}\n    {shift : Array Nat} {degreeBound? : Option Nat} :\n    ∀ r ∈ MatrixRows\n        (adaptiveSolutionBasis mulCtx modCtx pmCtx equation shift\n          degreeBound?).filtered,\n      r.size = equation.solutionWidth",
      "sorry": false
     },
     {
-     "line": 548,
+     "line": 547,
      "note": "### The fallback solution `e_p * prod(moduli)`"
     },
     {
      "name": "CompPoly.PolynomialMatrix.Approximant.me_prodRow_facts",
      "kind": "theorem",
-     "line": 551,
+     "line": 550,
      "doc": "Structure of the fallback row `e_p * prod(moduli)`.",
      "statement": "theorem me_prodRow_facts (mulCtx : CPolynomial.MulContext F)\n    (modCtx : CPolynomial.ModContext F) (equation : ModularEquation F)\n    (shift : Array Nat) {p : Nat}\n    (hmonic : ∀ b, b < equation.moduli.size → (equation.moduli.getD b 0).monic)\n    (hcols : equation.moduli.size ≤ MatrixWidth equation.matrix)\n    (hp : p < equation.solutionWidth) :\n    ∃ (prow : PolynomialRow F) (e : Nat),\n      rowSatisfiesModularBool mulCtx modCtx prow equation.matrix\n        equation.moduli = true ∧\n      rowIsZero prow = false ∧\n      prow.size = equation.solutionWidth ∧\n      rowShiftedDegree? prow shift = some e ∧\n      e ≤ pivotWindowCap equation + maxShiftDegree shift",
      "sorry": false
     },
     {
-     "line": 609,
+     "line": 608,
      "note": "### The certified verification window"
     },
     {
      "name": "CompPoly.PolynomialMatrix.Approximant.me_verification_dominates",
      "kind": "theorem",
-     "line": 614,
+     "line": 613,
      "doc": "Certified-window domination: any nonzero in-width modular solution row\nwhose shifted degree fits inside the verification window `bound` is\ndegree-dominated by a row of the filtered verification basis.",
      "statement": "theorem me_verification_dominates\n    (mulCtx : CPolynomial.MulContext F) (modCtx : CPolynomial.ModContext F)\n    (pmCtx : PMBasisContext F) (equation : ModularEquation F)\n    (shift : Array Nat) (bound : Nat) {rowStar : PolynomialRow F} {e : Nat}\n    (hmonic : ∀ b, b < equation.moduli.size → (equation.moduli.getD b 0).monic)\n    (hcols : equation.moduli.size ≤ MatrixWidth equation.matrix)\n    (hshift : shift.size = equation.solutionWidth)\n    (hpos : 0 < equation.solutionWidth)\n    (hsat : rowSatisfiesModularBool mulCtx modCtx rowStar equation.matrix\n      equation.moduli = true)\n    (hnz : rowIsZero rowStar = false)\n    (hwidth : rowStar.size ≤ equation.solutionWidth)\n    (hdeg : rowShiftedDegree? rowStar shift = some e)\n    (hebound : e ≤ bound) :\n    ∃ basisRow degree,\n      basisRow ∈ MatrixRows (filterModularSolutionRows mulCtx modCtx equation\n        (compactNonzeroRows (principalSolutionRows equation.solutionWidth\n          (pmCtx.basis (fullWindowExactNullspaceProblem modCtx equation bound)\n            (exactNullspaceShift shift equation.modularWidth bound))))) ∧\n      rowShiftedDegree? basisRow shift = some degree ∧ degree ≤ e",
      "sorry": false
@@ -45921,7 +46053,7 @@
     {
      "name": "CompPoly.CMlPolynomialEval.toMvPolynomial",
      "kind": "def",
-     "line": 337,
+     "line": 338,
      "doc": "Converts a hypercube-evaluation representation to a Mathlib multivariate polynomial by first\nrecovering the monomial-basis representation.",
      "statement": "def toMvPolynomial (p : CMlPolynomialEval R n) : MvPolynomial (Fin n) R",
      "sorry": false
@@ -45929,7 +46061,7 @@
     {
      "name": "CompPoly.CMlPolynomialEval.toMvPolynomialDeg1",
      "kind": "def",
-     "line": 342,
+     "line": 343,
      "doc": "Converts a hypercube-evaluation representation to a Mathlib restricted-degree multivariate\npolynomial.",
      "statement": "def toMvPolynomialDeg1 (p : CMlPolynomialEval R n) :\n    MvPolynomial.restrictDegree (Fin n) R 1",
      "sorry": false
@@ -45937,7 +46069,7 @@
     {
      "name": "CompPoly.CMlPolynomialEval.eqPolynomial",
      "kind": "def",
-     "line": 347,
+     "line": 348,
      "doc": "The multilinear equality polynomial centered at `w`.",
      "statement": "def eqPolynomial (w : Vector R n) : MvPolynomial (Fin n) R",
      "sorry": false
@@ -45945,7 +46077,7 @@
     {
      "name": "CompPoly.CMlPolynomialEval.eqPolynomialDeg1",
      "kind": "def",
-     "line": 351,
+     "line": 352,
      "doc": "The restricted-degree multilinear equality polynomial centered at `w`.",
      "statement": "def eqPolynomialDeg1 (w : Vector R n) :\n    MvPolynomial.restrictDegree (Fin n) R 1",
      "sorry": false
@@ -46057,6 +46189,112 @@
      "line": 290,
      "doc": "Layer-by-layer many-MLE evaluation agrees with iterated many-MLE evaluation.",
      "statement": "theorem evalManyMleByLayers_eq_evalManyMle [CommRing R]\n    (polys : Array (CMlPolynomialEval R n)) (x : Vector R n) :\n    evalManyMleByLayers polys x = evalManyMle polys x",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "CompPoly.Multilinear.Restriction",
+   "file": "CompPoly/Multilinear/Restriction.lean",
+   "copyright": "CompPoly Contributors",
+   "authors": "Quang Dao",
+   "title": "Restricting a multilinear evaluation table",
+   "doc": "Fixing one coordinate of a multilinear extension halves the size of its evaluation table.\nIn little-endian order, `bindTop` interpolates between the two halves of the table, and\n`bindBot` interpolates between adjacent entries.\n\n`restrictTop` and `restrictBot` repeat these operations in challenge order. For example,\ngiven challenges `#v[a, b]` and a remaining point `#v[x]`, the original evaluation point\nis `#v[x, b, a]` for top restriction and `#v[a, b, x]` for bottom restriction.\n`evalMle_restrictTop` and `evalMle_restrictBot` prove these identities for any number of\nchallenges and remaining coordinates.",
+   "items": [
+    {
+     "name": "CompPoly.CMlPolynomialEval.cast",
+     "kind": "def",
+     "line": 31,
+     "doc": "View a table at an equal number of variables without changing its entries.",
+     "statement": "def cast {n n' : ℕ} (h : n = n') (t : CMlPolynomialEval R n) : CMlPolynomialEval R n'",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.bindTop",
+     "kind": "def",
+     "line": 39,
+     "doc": "Set the highest coordinate to `r` by interpolating entries that differ in the highest bit.",
+     "statement": "def bindTop {n : ℕ} (t : CMlPolynomialEval R (n + 1)) (r : R) : CMlPolynomialEval R n",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.restrictTop",
+     "kind": "def",
+     "line": 44,
+     "doc": "Set the highest `j` coordinates, starting with `c[0]` at the highest coordinate.",
+     "statement": "def restrictTop : {k : ℕ} → (j : ℕ) → CMlPolynomialEval R (k + j) → Vector R j →\n    CMlPolynomialEval R k",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.bindTop_get",
+     "kind": "theorem",
+     "line": 50,
+     "doc": "Entry `i` interpolates between the entries at offset `i` in each half of the table.",
+     "statement": "theorem bindTop_get {n : ℕ} (t : CMlPolynomialEval R (n + 1)) (r : R) (i : ℕ)\n    (hi : i < 2 ^ n) :\n    (bindTop t r)[i] = (1 - r) * t[i]'(by omega) + r * t[i + 2 ^ n]'(by omega)",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.bindBot",
+     "kind": "abbrev",
+     "line": 67,
+     "doc": "Set the lowest coordinate to `r` using the first interpolation layer of `evalMle`.",
+     "statement": "abbrev bindBot {n : ℕ} (t : CMlPolynomialEval R (n + 1)) (r : R) : CMlPolynomialEval R n",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.restrictBot",
+     "kind": "def",
+     "line": 71,
+     "doc": "Set the lowest `j` coordinates, starting with `c[0]` at the lowest coordinate.",
+     "statement": "def restrictBot : {k : ℕ} → (j : ℕ) → CMlPolynomialEval R (k + j) → Vector R j →\n    CMlPolynomialEval R k",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.bindBot_get",
+     "kind": "theorem",
+     "line": 77,
+     "doc": "Entry `i` interpolates between the adjacent entries at `2 * i` and `2 * i + 1`.",
+     "statement": "theorem bindBot_get {n : ℕ} (t : CMlPolynomialEval R (n + 1)) (r : R) (i : ℕ)\n    (hi : i < 2 ^ n) :\n    (bindBot t r)[i] = (1 - r) * t[2 * i]'(by omega) + r * t[2 * i + 1]'(by omega)",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.bindBot_bindTop",
+     "kind": "theorem",
+     "line": 83,
+     "doc": "Fixing the highest and lowest coordinates gives the same table in either order.",
+     "statement": "theorem bindBot_bindTop {n : ℕ} (t : CMlPolynomialEval R (n + 1 + 1)) (r s : R) :\n    bindBot (bindTop t r) s = bindTop (bindBot t s) r",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.evalMle_bindTop",
+     "kind": "theorem",
+     "line": 92,
+     "doc": "Evaluating after fixing the highest coordinate appends `r` to the evaluation point.",
+     "statement": "theorem evalMle_bindTop {n : ℕ} (t : CMlPolynomialEval R (n + 1)) (r : R) (z : Vector R n) :\n    evalMle (bindTop t r) z = evalMle t (z.push r)",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.evalMle_bindBot",
+     "kind": "theorem",
+     "line": 110,
+     "doc": "Evaluating after fixing the lowest coordinate prepends `r` to the evaluation point.",
+     "statement": "theorem evalMle_bindBot {n : ℕ} (t : CMlPolynomialEval R (n + 1)) (r : R) (z : Vector R n) :\n    evalMle (bindBot t r) z = evalMle t (Vector.cons r z)",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.evalMle_restrictTop",
+     "kind": "theorem",
+     "line": 115,
+     "doc": "Top restriction appends the challenges to the evaluation point in reverse order.",
+     "statement": "theorem evalMle_restrictTop {k : ℕ} (j : ℕ) (t : CMlPolynomialEval R (k + j)) (c : Vector R j)\n    (z : Vector R k) :\n    evalMle (restrictTop j t c) z = evalMle t (z ++ c.reverse)",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CMlPolynomialEval.evalMle_restrictBot",
+     "kind": "theorem",
+     "line": 132,
+     "doc": "Bottom restriction prepends the challenges to the evaluation point in their given order.",
+     "statement": "theorem evalMle_restrictBot {k : ℕ} (j : ℕ) (t : CMlPolynomialEval R (k + j)) (c : Vector R j)\n    (z : Vector R k) :\n    evalMle (restrictBot j t c) z = evalMle t (Vector.cast (Nat.add_comm j k) (c ++ z))",
      "sorry": false
     }
    ]
@@ -68344,7 +68582,7 @@
     {
      "name": "CompPoly.CPolynomial.C_toPoly",
      "kind": "theorem",
-     "line": 43,
+     "line": 44,
      "doc": "CPolynomial.C is correct wrt the Mathlib spec.",
      "statement": "theorem C_toPoly [BEq R] [LawfulBEq R] (r : R) : (C r).toPoly = Polynomial.C r",
      "sorry": false
@@ -68352,7 +68590,7 @@
     {
      "name": "CompPoly.CPolynomial.C_one",
      "kind": "theorem",
-     "line": 50,
+     "line": 51,
      "doc": "The constant polynomial `C 1` is `1`.",
      "statement": "theorem C_one [BEq R] [LawfulBEq R] [Nontrivial R] : (C 1 : CPolynomial R) = 1",
      "sorry": false
@@ -68360,7 +68598,7 @@
     {
      "name": "CompPoly.CPolynomial.X_toPoly",
      "kind": "theorem",
-     "line": 55,
+     "line": 56,
      "doc": "CPolynomial.X is correct wrt the Mathlib spec.",
      "statement": "theorem X_toPoly [BEq R] [LawfulBEq R] [Nontrivial R] :\n    (X : CPolynomial R).toPoly = Polynomial.X",
      "sorry": false
@@ -68368,7 +68606,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_toPoly",
      "kind": "theorem",
-     "line": 61,
+     "line": 62,
      "doc": "CPolynomial.eval is correct wrt the Mathlib spec.",
      "statement": "theorem eval_toPoly [BEq R] [LawfulBEq R] (x : R) (p : CPolynomial R) :\n    eval x p = p.toPoly.eval x",
      "sorry": false
@@ -68376,7 +68614,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_C",
      "kind": "theorem",
-     "line": 68,
+     "line": 69,
      "doc": "Evaluation of a constant computable polynomial.",
      "statement": "theorem eval_C [BEq R] [LawfulBEq R] (a c : R) :\n    CPolynomial.eval a (CPolynomial.C c) = c",
      "sorry": false
@@ -68384,7 +68622,7 @@
     {
      "name": "CompPoly.CPolynomial.Raw.eval₂_toPoly",
      "kind": "theorem",
-     "line": 73,
+     "line": 74,
      "doc": "Raw.eval₂ is correct wrt the Mathlib spec.",
      "statement": "theorem Raw.eval₂_toPoly {S : Type*} [Semiring S]\n    (f : R →+* S) (x : S) (p : CPolynomial.Raw R) :\n    p.eval₂ f x = p.toPoly.eval₂ f x",
      "sorry": false
@@ -68392,7 +68630,7 @@
     {
      "name": "CompPoly.CPolynomial.eval₂_toPoly",
      "kind": "theorem",
-     "line": 86,
+     "line": 87,
      "doc": "CPolynomial.eval₂ is correct wrt the Mathlib spec.",
      "statement": "theorem eval₂_toPoly {S : Type*} [Semiring S]\n    (f : R →+* S) (x : S) (p : CPolynomial R) :\n    eval₂ f x p = p.toPoly.eval₂ f x",
      "sorry": false
@@ -68400,7 +68638,7 @@
     {
      "name": "CompPoly.CPolynomial.coeff_toPoly",
      "kind": "theorem",
-     "line": 94,
+     "line": 95,
      "doc": "CPolynomial.coeff is correct wrt the Mathlib spec.",
      "statement": "theorem coeff_toPoly [BEq R] [LawfulBEq R] (p : CPolynomial R) (i : ℕ) :\n    p.coeff i = p.toPoly.coeff i",
      "sorry": false
@@ -68408,7 +68646,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_zero_eq_coeff_zero",
      "kind": "theorem",
-     "line": 100,
+     "line": 101,
      "doc": "Evaluation at zero returns the constant coefficient.",
      "statement": "theorem eval_zero_eq_coeff_zero [BEq R] [LawfulBEq R]\n    (p : CPolynomial R) : CPolynomial.eval 0 p = p.coeff 0",
      "sorry": false
@@ -68416,7 +68654,7 @@
     {
      "name": "CompPoly.CPolynomial.divX_toPoly",
      "kind": "theorem",
-     "line": 107,
+     "line": 108,
      "doc": "CPolynomial.divX is correct wrt the Mathlib spec.",
      "statement": "theorem divX_toPoly [BEq R] [LawfulBEq R] (p : CPolynomial R) :\n    (divX p).toPoly = p.toPoly.divX",
      "sorry": false
@@ -68424,7 +68662,7 @@
     {
      "name": "CompPoly.CPolynomial.support_toPoly",
      "kind": "theorem",
-     "line": 114,
+     "line": 115,
      "doc": "CPolynomial.support is correct wrt the Mathlib spec.",
      "statement": "theorem support_toPoly [BEq R] [LawfulBEq R] (p : CPolynomial R) :\n    p.support = p.toPoly.support",
      "sorry": false
@@ -68432,7 +68670,7 @@
     {
      "name": "CompPoly.CPolynomial.degree_toPoly",
      "kind": "theorem",
-     "line": 137,
+     "line": 138,
      "doc": "CPolynomial.degree is correct wrt the Mathlib spec.",
      "statement": "theorem degree_toPoly [BEq R] [LawfulBEq R] (p : CPolynomial R) :\n    p.degree = p.toPoly.degree",
      "sorry": false
@@ -68440,7 +68678,7 @@
     {
      "name": "CompPoly.CPolynomial.natDegree_toPoly",
      "kind": "theorem",
-     "line": 154,
+     "line": 155,
      "doc": "CPolynomial.natDegree is correct wrt the Mathlib spec.",
      "statement": "theorem natDegree_toPoly [BEq R] [LawfulBEq R] (p : CPolynomial R) :\n    p.natDegree = p.toPoly.natDegree",
      "sorry": false
@@ -68448,7 +68686,7 @@
     {
      "name": "CompPoly.CPolynomial.leadingCoeff_toPoly",
      "kind": "theorem",
-     "line": 176,
+     "line": 177,
      "doc": "CPolynomial.leadingCoeff is correct wrt the Mathlib spec.",
      "statement": "theorem leadingCoeff_toPoly [BEq R] [LawfulBEq R] (p : CPolynomial R) :\n    p.leadingCoeff = p.toPoly.leadingCoeff",
      "sorry": false
@@ -68456,7 +68694,7 @@
     {
      "name": "CompPoly.CPolynomial.monic_toPoly_iff",
      "kind": "theorem",
-     "line": 196,
+     "line": 197,
      "doc": "CPolynomial.monic is correct wrt the Mathlib spec",
      "statement": "theorem monic_toPoly_iff [BEq R] [LawfulBEq R] (p : CPolynomial R) :\n    p.monic ↔ p.toPoly.Monic",
      "sorry": false
@@ -68464,7 +68702,7 @@
     {
      "name": "CompPoly.CPolynomial.erase_toPoly",
      "kind": "theorem",
-     "line": 201,
+     "line": 202,
      "doc": "CPolynomial.erase is correct wrt the Mathlib spec.",
      "statement": "theorem erase_toPoly {R : Type*} [Ring R] [BEq R] [LawfulBEq R] [DecidableEq R]\n    (n : ℕ) (p : CPolynomial R) :\n    (erase n p).toPoly = p.toPoly.erase n",
      "sorry": false
@@ -68472,7 +68710,7 @@
     {
      "name": "CompPoly.CPolynomial.C_mul_X_pow_toPoly",
      "kind": "theorem",
-     "line": 208,
+     "line": 209,
      "doc": "CPolynomial.C r mul CPolynomial.X ^ n is correct wrt the Mathlib spec.",
      "statement": "theorem C_mul_X_pow_toPoly [BEq R] [LawfulBEq R] [DecidableEq R] [Nontrivial R] (r : R) (n : ℕ) :\n    (C r * X ^ n).toPoly = Polynomial.monomial n r",
      "sorry": false
@@ -68480,7 +68718,7 @@
     {
      "name": "CompPoly.CPolynomial.lcoeff_toPoly",
      "kind": "theorem",
-     "line": 214,
+     "line": 215,
      "doc": "CPolynomial.lcoeff is correct wrt the Mathlib spec.",
      "statement": "theorem lcoeff_toPoly [BEq R] [LawfulBEq R] (n : ℕ) (p : CPolynomial R) :\n    lcoeff (R := R) n p = Polynomial.lcoeff R n (toPoly p)",
      "sorry": false
@@ -68488,7 +68726,7 @@
     {
      "name": "CompPoly.CPolynomial.degreeLE_toPoly",
      "kind": "theorem",
-     "line": 219,
+     "line": 220,
      "doc": "CPolynomial.degreeLE is correct wrt the Mathlib spec.",
      "statement": "theorem degreeLE_toPoly {n : WithBot ℕ} [BEq R] [LawfulBEq R] {p : CPolynomial R} :\n    p ∈ degreeLE (R := R) n ↔ p.toPoly ∈ Polynomial.degreeLE R n",
      "sorry": false
@@ -68496,7 +68734,7 @@
     {
      "name": "CompPoly.CPolynomial.degreeLT_toPoly",
      "kind": "theorem",
-     "line": 226,
+     "line": 227,
      "doc": "CPolynomial.degreeLT is correct wrt the Mathlib spec.",
      "statement": "theorem degreeLT_toPoly {n : ℕ} [BEq R] [LawfulBEq R] {p : CPolynomial R} :\n    p ∈ degreeLT (R := R) n ↔ p.toPoly ∈ Polynomial.degreeLT R n",
      "sorry": false
@@ -68504,7 +68742,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_mul",
      "kind": "theorem",
-     "line": 240,
+     "line": 241,
      "doc": "Evaluation preserves multiplication.",
      "statement": "theorem eval_mul [CommSemiring R] [BEq R] [LawfulBEq R]\n    (p q : CPolynomial R) (x : R) :\n    (p * q).eval x = p.eval x * q.eval x",
      "sorry": false
@@ -68512,7 +68750,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_ext",
      "kind": "theorem",
-     "line": 251,
+     "line": 252,
      "doc": "**Univariate eval-extensionality (degree-bounded).** Two `CPolynomial`s\nover an integral domain that agree on more than $d$ points of a `Finset S` are\nequal, when $d$ bounds the natural degree of their difference.\n\nThe degree bound is needed over finite fields, where two distinct polynomials\nmay agree on every field element.",
      "statement": "theorem eval_ext\n    [CommRing R] [DecidableEq R] [BEq R] [LawfulBEq R] [IsDomain R]\n    {p q : CPolynomial R} {d : ℕ} {S : Finset R}\n    (hdeg : (p - q).natDegree ≤ d)\n    (hagree :\n      d < (S.filter\n              (fun r ↦ p.eval r = q.eval r)).card) :\n    p = q",
      "sorry": false
@@ -68520,7 +68758,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_sub",
      "kind": "theorem",
-     "line": 283,
+     "line": 284,
      "doc": "Evaluation preserves subtraction.",
      "statement": "theorem eval_sub [Ring R] [BEq R] [LawfulBEq R]\n    (a : R) (p q : CPolynomial R) :\n    CPolynomial.eval a (p - q) = CPolynomial.eval a p - CPolynomial.eval a q",
      "sorry": false
@@ -68528,19 +68766,19 @@
     {
      "name": "CompPoly.CPolynomial.eval_one",
      "kind": "theorem",
-     "line": 291,
+     "line": 292,
      "doc": "Evaluation of the constant one computable polynomial.",
      "statement": "theorem eval_one [Semiring R] [BEq R] [LawfulBEq R] [Nontrivial R]\n    (a : R) : CPolynomial.eval a (1 : CPolynomial R) = 1",
      "sorry": false
     },
     {
-     "line": 295,
+     "line": 296,
      "note": "### Cast-oriented forms of the lift lemmas\n\nThe lift lemmas (`eval_toPoly`, `coeff_toPoly`, …) rewrite a `CPolynomial` query into a\nMathlib one. These are the same facts in the orientation `norm_cast` wants, with the coercion\non the left, so that `exact_mod_cast` pulls a Mathlib statement about `↑p` back to one about\n`p`."
     },
     {
      "name": "CompPoly.CPolynomial.toPoly_eval",
      "kind": "theorem",
-     "line": 303,
+     "line": 304,
      "doc": "",
      "statement": "theorem toPoly_eval [Semiring R] [BEq R] [LawfulBEq R] (p : CPolynomial R) (x : R) :\n    (p : Polynomial R).eval x = p.eval x",
      "sorry": false
@@ -68548,7 +68786,7 @@
     {
      "name": "CompPoly.CPolynomial.toPoly_coeff",
      "kind": "theorem",
-     "line": 308,
+     "line": 309,
      "doc": "",
      "statement": "theorem toPoly_coeff [Semiring R] [BEq R] [LawfulBEq R] (p : CPolynomial R) (i : ℕ) :\n    (p : Polynomial R).coeff i = p.coeff i",
      "sorry": false
@@ -68556,7 +68794,7 @@
     {
      "name": "CompPoly.CPolynomial.toPoly_degree",
      "kind": "theorem",
-     "line": 313,
+     "line": 314,
      "doc": "",
      "statement": "theorem toPoly_degree [Semiring R] [BEq R] [LawfulBEq R] (p : CPolynomial R) :\n    (p : Polynomial R).degree = p.degree",
      "sorry": false
@@ -68564,7 +68802,7 @@
     {
      "name": "CompPoly.CPolynomial.toPoly_natDegree",
      "kind": "theorem",
-     "line": 318,
+     "line": 319,
      "doc": "",
      "statement": "theorem toPoly_natDegree [Semiring R] [BEq R] [LawfulBEq R] (p : CPolynomial R) :\n    (p : Polynomial R).natDegree = p.natDegree",
      "sorry": false
@@ -68572,7 +68810,7 @@
     {
      "name": "CompPoly.CPolynomial.toPoly_leadingCoeff",
      "kind": "theorem",
-     "line": 323,
+     "line": 324,
      "doc": "",
      "statement": "theorem toPoly_leadingCoeff [Semiring R] [BEq R] [LawfulBEq R] (p : CPolynomial R) :\n    (p : Polynomial R).leadingCoeff = p.leadingCoeff",
      "sorry": false
@@ -68580,7 +68818,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_zero",
      "kind": "theorem",
-     "line": 329,
+     "line": 330,
      "doc": "Evaluation of the zero polynomial.",
      "statement": "theorem eval_zero [Semiring R] [BEq R] [LawfulBEq R] (a : R) :\n    CPolynomial.eval a (0 : CPolynomial R) = 0",
      "sorry": false
@@ -68588,7 +68826,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_add",
      "kind": "theorem",
-     "line": 335,
+     "line": 336,
      "doc": "Evaluation preserves addition.",
      "statement": "theorem eval_add [Semiring R] [BEq R] [LawfulBEq R] (a : R) (p q : CPolynomial R) :\n    CPolynomial.eval a (p + q) = CPolynomial.eval a p + CPolynomial.eval a q",
      "sorry": false
@@ -68596,7 +68834,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_neg",
      "kind": "theorem",
-     "line": 342,
+     "line": 343,
      "doc": "Evaluation preserves negation.",
      "statement": "theorem eval_neg [Ring R] [BEq R] [LawfulBEq R] (a : R) (p : CPolynomial R) :\n    CPolynomial.eval a (-p) = -CPolynomial.eval a p",
      "sorry": false
@@ -68604,7 +68842,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_X",
      "kind": "theorem",
-     "line": 349,
+     "line": 350,
      "doc": "Evaluation of the variable.",
      "statement": "theorem eval_X [Semiring R] [BEq R] [LawfulBEq R] [Nontrivial R] (a : R) :\n    CPolynomial.eval a (CPolynomial.X : CPolynomial R) = a",
      "sorry": false
@@ -68612,7 +68850,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_pow",
      "kind": "theorem",
-     "line": 355,
+     "line": 356,
      "doc": "Evaluation preserves powers.",
      "statement": "theorem eval_pow [CommSemiring R] [BEq R] [LawfulBEq R] [Nontrivial R] (a : R)\n    (p : CPolynomial R) (n : ℕ) :\n    CPolynomial.eval a (p ^ n) = CPolynomial.eval a p ^ n",
      "sorry": false
@@ -68620,7 +68858,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_monomial",
      "kind": "theorem",
-     "line": 363,
+     "line": 364,
      "doc": "Evaluation of a monomial.",
      "statement": "theorem eval_monomial [Semiring R] [BEq R] [LawfulBEq R] [DecidableEq R] (a c : R) (n : ℕ) :\n    CPolynomial.eval a (CPolynomial.monomial n c) = c * a ^ n",
      "sorry": false
@@ -68628,7 +68866,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_divX_eq_zero_of_ne_zero_root",
      "kind": "theorem",
-     "line": 368,
+     "line": 369,
      "doc": "Dividing by `X` preserves a nonzero root when the constant coefficient vanishes.",
      "statement": "theorem eval_divX_eq_zero_of_ne_zero_root [Field R] [BEq R] [LawfulBEq R]\n    {p : CPolynomial R} {a : R} (ha : a ≠ 0)\n    (hcoeff : p.coeff 0 = 0) (hroot : CPolynomial.eval a p = 0) :\n    CPolynomial.eval a (CPolynomial.divX p) = 0",
      "sorry": false
@@ -68636,7 +68874,7 @@
     {
      "name": "CompPoly.CPolynomial.divX_ne_zero_of_ne_zero_coeff_zero",
      "kind": "theorem",
-     "line": 388,
+     "line": 389,
      "doc": "If a nonzero polynomial has zero constant coefficient, its quotient by `X` is nonzero.",
      "statement": "theorem divX_ne_zero_of_ne_zero_coeff_zero [Field R] [BEq R] [LawfulBEq R]\n    {p : CPolynomial R} (hp : p ≠ 0) (hcoeff : p.coeff 0 = 0) :\n    CPolynomial.divX p ≠ 0",
      "sorry": false
@@ -68644,7 +68882,7 @@
     {
      "name": "CompPoly.CPolynomial.Raw.eval_sub_C_mul_X_pow_trim_eq_self_of_eval_eq_zero",
      "kind": "theorem",
-     "line": 403,
+     "line": 404,
      "doc": "",
      "statement": "theorem eval_sub_C_mul_X_pow_trim_eq_self_of_eval_eq_zero\n    [Field R] [BEq R] [LawfulBEq R] (p q : CPolynomial.Raw R) (scale : R)\n    (shift : ℕ) {x : R} (hq : q.eval x = 0) :\n    ((p - C scale * (q * X ^ shift)).trim).eval x = p.eval x",
      "sorry": false
@@ -68652,7 +68890,7 @@
     {
      "name": "CompPoly.CPolynomial.Raw.eval_divModByMonicAux_go_snd_eq_self_of_eval_eq_zero",
      "kind": "theorem",
-     "line": 414,
+     "line": 415,
      "doc": "",
      "statement": "theorem eval_divModByMonicAux_go_snd_eq_self_of_eval_eq_zero\n    [Field R] [BEq R] [LawfulBEq R] :\n    ∀ (fuel : ℕ) (p q : CPolynomial.Raw R) {x : R}, q.eval x = 0 →\n      (divModByMonicAux.go fuel p q).2.eval x = p.eval x",
      "sorry": false
@@ -68660,7 +68898,7 @@
     {
      "name": "CompPoly.CPolynomial.Raw.eval_modByMonic_eq_self_of_eval_eq_zero",
      "kind": "theorem",
-     "line": 435,
+     "line": 436,
      "doc": "Reducing by a polynomial that vanishes at `x` preserves evaluation at `x`.",
      "statement": "theorem eval_modByMonic_eq_self_of_eval_eq_zero\n    [Field R] [BEq R] [LawfulBEq R] (p q : CPolynomial.Raw R) {x : R}\n    (hq : q.eval x = 0) :\n    (modByMonic p q).eval x = p.eval x",
      "sorry": false
@@ -68668,7 +68906,7 @@
     {
      "name": "CompPoly.CPolynomial.eval_modByMonic_eq_self_of_eval_eq_zero",
      "kind": "theorem",
-     "line": 444,
+     "line": 445,
      "doc": "Reducing by a polynomial that vanishes at `x` preserves evaluation at `x`.",
      "statement": "theorem eval_modByMonic_eq_self_of_eval_eq_zero\n    [Field R] [BEq R] [LawfulBEq R] (p q : CPolynomial R) {x : R}\n    (hq : q.eval x = 0) :\n    (CPolynomial.modByMonic p q).eval x = p.eval x",
      "sorry": false

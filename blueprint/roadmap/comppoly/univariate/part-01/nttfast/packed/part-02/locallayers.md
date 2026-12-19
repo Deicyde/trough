@@ -7,9 +7,9 @@ proof: formalized
 
 # Local layer independence and global stage fusion
 
-`CompPoly.Univariate.NTTFast.Packed.LocalLayers`, in [CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.NTTFast.Packed.LocalLayers`, in [CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean), by Gregor Mitscha-Baude.
 
-`CompPoly.CPolynomial.NTTFast.Packed.localLayer` (definition, [line 17](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L17))
+`CompPoly.CPolynomial.NTTFast.Packed.localLayer` (definition, [line 17](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L17))
 
 > A consecutive group of ordinary radix-two butterfly blocks, at an explicit offset.
 
@@ -17,7 +17,7 @@ proof: formalized
 def localLayer [Field R] (tw : Array R) (half blocks base : Nat) (a : Array R) : Array R
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.localLayer_comm` (theorem, [line 23](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L23))
+`CompPoly.CPolynomial.NTTFast.Packed.localLayer_comm` (theorem, [line 23](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L23))
 
 > Nonoverlapping local layers can be scheduled in either order.
 
@@ -28,7 +28,7 @@ theorem localLayer_comm [Field R] (ta tb : Array R) (ha na ba hb nb bb : Nat)
       localLayer tb hb nb bb (localLayer ta ha na ba a)
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.layer16_8_eq_localLayer` (theorem, [line 38](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L38))
+`CompPoly.CPolynomial.NTTFast.Packed.layer16_8_eq_localLayer` (theorem, [line 38](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L38))
 
 > The unrolled half-width-eight leaf layer is one ordinary offset block.
 
@@ -37,7 +37,7 @@ theorem layer16_8_eq_localLayer [Field R] (tw : Array R) (a : Array R) (base : N
     layer16_8 tw a base = localLayer tw 8 1 base a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.layer16_4_eq_localLayer` (theorem, [line 42](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L42))
+`CompPoly.CPolynomial.NTTFast.Packed.layer16_4_eq_localLayer` (theorem, [line 42](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L42))
 
 > The unrolled half-width-four leaf layer is two ordinary offset blocks.
 
@@ -46,7 +46,7 @@ theorem layer16_4_eq_localLayer [Field R] (tw : Array R) (a : Array R) (base : N
     layer16_4 tw a base = localLayer tw 4 2 base a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.layer16_2_eq_localLayer` (theorem, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L46))
+`CompPoly.CPolynomial.NTTFast.Packed.layer16_2_eq_localLayer` (theorem, [line 46](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L46))
 
 > The unrolled half-width-two leaf layer is four ordinary offset blocks.
 
@@ -55,7 +55,7 @@ theorem layer16_2_eq_localLayer [Field R] (tw : Array R) (a : Array R) (base : N
     layer16_2 tw a base = localLayer tw 2 4 base a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.layer16_1_eq_localLayer` (theorem, [line 50](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L50))
+`CompPoly.CPolynomial.NTTFast.Packed.layer16_1_eq_localLayer` (theorem, [line 50](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L50))
 
 > The unrolled half-width-one leaf layer is eight ordinary offset blocks.
 
@@ -64,7 +64,7 @@ theorem layer16_1_eq_localLayer [Field R] (tw : Array R) (a : Array R) (base : N
     layer16_1 tw a base = localLayer tw 1 8 base a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.foldl_range_groups` (theorem, [line 54](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L54))
+`CompPoly.CPolynomial.NTTFast.Packed.foldl_range_groups` (theorem, [line 54](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L54))
 
 > Consecutive groups of indexed operations traverse the same full interval.
 
@@ -75,7 +75,7 @@ theorem foldl_range_groups (f : α → Nat → α) (count blocks : Nat) (a : α)
       (List.range (count * blocks)).foldl f a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.fold_localLayer` (theorem, [line 68](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L68))
+`CompPoly.CPolynomial.NTTFast.Packed.fold_localLayer` (theorem, [line 68](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L68))
 
 > Traversing local layers in consecutive sixteen-coordinate blocks is one global stage.
 
@@ -86,7 +86,7 @@ theorem fold_localLayer [Field R] (tw : Array R) (half count blocks : Nat)
       Plan.butterflyDIFBlocks tw (2 * half) half (count * blocks) 0 a
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.fold_leaf16Stages` (theorem, [line 84](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L84))
+`CompPoly.CPolynomial.NTTFast.Packed.fold_leaf16Stages` (theorem, [line 84](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L84))
 
 > Interleaving all four local final layers is equivalent to four whole-array stages.
 
@@ -100,7 +100,7 @@ theorem fold_leaf16Stages [Field R] (t3 t2 t1 : Array R) (blocks : Nat) (a : Arr
             (Plan.butterflyDIFBlocks t3 16 8 blocks 0 a)))
 ```
 
-`CompPoly.CPolynomial.NTTFast.Packed.fold_leaf16Stages_eq_radix4` (theorem, [line 102](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L102))
+`CompPoly.CPolynomial.NTTFast.Packed.fold_leaf16Stages_eq_radix4` (theorem, [line 102](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean#L102))
 
 > Fusing the final sixteen-coordinate blocks is exactly two ordinary radix-four passes.
 
@@ -123,5 +123,5 @@ theorem fold_leaf16Stages_eq_radix4 [Field R] (t3 t2 t1 : Array R) (blocks : Nat
 
 ## Sources
 
-- [CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean)
+- [CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Packed/LocalLayers.lean)
 - [Declaration ledger](../../../../../../../sources/comppoly/CompPoly.Univariate.NTTFast.Packed.LocalLayers.json)

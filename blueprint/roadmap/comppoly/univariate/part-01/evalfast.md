@@ -7,7 +7,7 @@ proof: formalized
 
 # Parallel evaluation at one point
 
-`CompPoly.Univariate.EvalFast`, in [CompPoly/Univariate/EvalFast.lean](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean), by Gregor Mitscha-Baude.
+`CompPoly.Univariate.EvalFast`, in [CompPoly/Univariate/EvalFast.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean), by Gregor Mitscha-Baude.
 
 > Split a coefficient array into contiguous blocks without copying it. Leaves run Horner;
 > internal nodes evaluate the halves concurrently and combine their values. `logWorkers`
@@ -20,7 +20,7 @@ proof: formalized
 > are in `CompPoly.Univariate.EvalFastFields`. A caller that imports only this module gets the
 > generic kernel for those fields too: the result is the same, but the leaves are slower.
 
-`CompPoly.CPolynomial.evalRange` (definition, [line 33](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L33))
+`CompPoly.CPolynomial.evalRange` (definition, [line 33](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L33))
 
 > Horner evaluation of the coefficient range `[lo, hi)`, without allocating a slice.
 
@@ -28,7 +28,7 @@ proof: formalized
 def evalRange [Semiring R] (p : Array R) (x : R) (lo hi : Nat) : R
 ```
 
-`CompPoly.CPolynomial.EvalKernel` (class, [line 37](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L37))
+`CompPoly.CPolynomial.EvalKernel` (class, [line 37](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L37))
 
 > A field-specific leaf evaluator, with its agreement with Horner evaluation.
 
@@ -41,7 +41,7 @@ class EvalKernel (R : Type*) [Semiring R] where
   minLeaf : Nat := 8192
 ```
 
-`CompPoly.CPolynomial.evalPower` (definition, [line 51](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L51))
+`CompPoly.CPolynomial.evalPower` (definition, [line 51](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L51))
 
 > Explicit square-and-multiply for the powers of `x` that join two coefficient ranges.
 
@@ -49,7 +49,7 @@ class EvalKernel (R : Type*) [Semiring R] where
 def evalPower [Monoid R] (x : R) (n : Nat) : R
 ```
 
-`CompPoly.CPolynomial.evalPower_eq_pow` (theorem, [line 59](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L59))
+`CompPoly.CPolynomial.evalPower_eq_pow` (theorem, [line 59](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L59))
 
 > `evalPower` computes the usual natural power.
 
@@ -57,7 +57,7 @@ def evalPower [Monoid R] (x : R) (n : Nat) : R
 theorem evalPower_eq_pow [Monoid R] (x : R) (n : Nat) : evalPower x n = x ^ n
 ```
 
-`CompPoly.CPolynomial.evalParallelTask` (definition, [line 76](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L76))
+`CompPoly.CPolynomial.evalParallelTask` (definition, [line 76](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L76))
 
 > Build a dependency tree: worker threads never block waiting for child tasks.
 
@@ -65,7 +65,7 @@ theorem evalPower_eq_pow [Monoid R] (x : R) (n : Nat) : evalPower x n = x ^ n
 def evalParallelTask [Semiring R] [EvalKernel R] (p : Array R) (x : R) (lo hi : Nat) : Nat → Task R
 ```
 
-`CompPoly.CPolynomial.evalJoin` (definition, [line 89](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L89))
+`CompPoly.CPolynomial.evalJoin` (definition, [line 89](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L89))
 
 > Join a spawned upper subtree with the lower range, which the calling thread evaluates
 > itself. Taking the task as an argument spawns it before the inline work starts.
@@ -74,7 +74,7 @@ def evalParallelTask [Semiring R] [EvalKernel R] (p : Array R) (x : R) (lo hi : 
 def evalJoin [Semiring R] (upper : Task R) (low : Unit → R) (x : R) (n : Nat) : R
 ```
 
-`CompPoly.CPolynomial.evalParallel` (definition, [line 98](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L98))
+`CompPoly.CPolynomial.evalParallel` (definition, [line 98](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L98))
 
 > Parallel range evaluation. The calling thread spawns the upper subtrees along the tree's
 > lower edge and evaluates the lowest leaf itself, so `2 ^ depth` leaves occupy `2 ^ depth - 1`
@@ -85,7 +85,7 @@ def evalJoin [Semiring R] (upper : Task R) (low : Unit → R) (x : R) (n : Nat) 
 def evalParallel [Semiring R] [EvalKernel R] (p : Array R) (x : R) (lo hi : Nat) : Nat → R
 ```
 
-`CompPoly.CPolynomial.evalFast` (definition, [line 109](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L109))
+`CompPoly.CPolynomial.evalFast` (definition, [line 109](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L109))
 
 > Evaluate one polynomial at one point using up to `2 ^ logWorkers` concurrent blocks, none
 > smaller than the kernel's `minLeaf` coefficients.
@@ -94,7 +94,7 @@ def evalParallel [Semiring R] [EvalKernel R] (p : Array R) (x : R) (lo hi : Nat)
 def evalFast [Semiring R] [EvalKernel R] (x : R) (p : CPolynomial R) (logWorkers : Nat := 4) : R
 ```
 
-`CompPoly.CPolynomial.evalParallelTask_get_eq_evalRange` (theorem, [line 137](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L137))
+`CompPoly.CPolynomial.evalParallelTask_get_eq_evalRange` (theorem, [line 137](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L137))
 
 > Every task subtree agrees with sequential evaluation of its coefficient range.
 
@@ -104,7 +104,7 @@ theorem evalParallelTask_get_eq_evalRange [Semiring R] [EvalKernel R] (p : Array
     (evalParallelTask p x lo hi depth).get = evalRange p x lo hi
 ```
 
-`CompPoly.CPolynomial.evalParallel_eq_evalRange` (theorem, [line 152](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L152))
+`CompPoly.CPolynomial.evalParallel_eq_evalRange` (theorem, [line 152](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L152))
 
 > Parallel range evaluation agrees with sequential evaluation of its range.
 
@@ -114,7 +114,7 @@ theorem evalParallel_eq_evalRange [Semiring R] [EvalKernel R] (p : Array R) (x :
     evalParallel p x lo hi depth = evalRange p x lo hi
 ```
 
-`CompPoly.CPolynomial.evalFast_eq_evalHorner` (theorem, [line 167](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L167))
+`CompPoly.CPolynomial.evalFast_eq_evalHorner` (theorem, [line 167](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L167))
 
 > Parallel evaluation computes exactly the existing Horner evaluator.
 
@@ -123,7 +123,7 @@ theorem evalFast_eq_evalHorner [Semiring R] [EvalKernel R] (x : R) (p : CPolynom
     (logWorkers : Nat) : evalFast x p logWorkers = p.evalHorner x
 ```
 
-`CompPoly.CPolynomial.evalFast_eq_eval` (theorem, [line 173](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean#L173))
+`CompPoly.CPolynomial.evalFast_eq_eval` (theorem, [line 173](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean#L173))
 
 > Parallel evaluation agrees with the mathematical polynomial evaluation API.
 
@@ -139,5 +139,5 @@ theorem evalFast_eq_eval [Semiring R] [EvalKernel R] (x : R) (p : CPolynomial R)
 
 ## Sources
 
-- [CompPoly/Univariate/EvalFast.lean at ab99722d](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/CompPoly/Univariate/EvalFast.lean)
+- [CompPoly/Univariate/EvalFast.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EvalFast.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Univariate.EvalFast.json)
