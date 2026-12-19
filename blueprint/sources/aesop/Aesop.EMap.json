@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "Aesop",
  "repo": "leanprover-community/aesop",
- "rev": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+ "rev": "f87ccd51e281863b9c2122609584fed4e6146ead",
  "module": "Aesop.EMap",
  "file": "Aesop/EMap.lean",
  "public": [

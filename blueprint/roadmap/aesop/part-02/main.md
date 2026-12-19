@@ -7,9 +7,9 @@ proof: formalized
 
 # Aesop/Main
 
-`Aesop.Main`, in [Aesop/Main.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Main.lean), by Jannis Limperg.
+`Aesop.Main`, in [Aesop/Main.lean](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Main.lean), by Jannis Limperg.
 
-`Aesop.evalAesop` (definition, [line 21](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Main.lean#L21))
+`Aesop.evalAesop` (definition, [line 21](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Main.lean#L21))
 
 ```lean
 meta def evalAesop : Tactic
@@ -27,5 +27,5 @@ meta def evalAesop : Tactic
 
 ## Sources
 
-- [Aesop/Main.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Main.lean)
+- [Aesop/Main.lean at f87ccd51](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Main.lean)
 - [Declaration ledger](../../../sources/aesop/Aesop.Main.json)

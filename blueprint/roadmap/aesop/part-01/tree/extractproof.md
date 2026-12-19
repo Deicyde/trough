@@ -7,27 +7,27 @@ proof: formalized
 
 # ExtractProof
 
-`Aesop.Tree.ExtractProof`, in [Aesop/Tree/ExtractProof.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/ExtractProof.lean), by Jannis Limperg.
+`Aesop.Tree.ExtractProof`, in [Aesop/Tree/ExtractProof.lean](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Tree/ExtractProof.lean), by Jannis Limperg.
 
-`Aesop.Goal.extractProof` (definition, [line 176](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/ExtractProof.lean#L176))
+`Aesop.Goal.extractProof` (definition, [line 176](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Tree/ExtractProof.lean#L176))
 
 ```lean
 def Goal.extractProof (root : Goal) : MetaM Unit
 ```
 
-`Aesop.extractProof` (definition, [line 179](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/ExtractProof.lean#L179))
+`Aesop.extractProof` (definition, [line 179](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Tree/ExtractProof.lean#L179))
 
 ```lean
 def extractProof : TreeM Unit
 ```
 
-`Aesop.Goal.extractSafePrefix` (definition, [line 182](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/ExtractProof.lean#L182))
+`Aesop.Goal.extractSafePrefix` (definition, [line 182](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Tree/ExtractProof.lean#L182))
 
 ```lean
 def Goal.extractSafePrefix (root : Goal) : MetaM (Array MVarId)
 ```
 
-`Aesop.extractSafePrefix` (definition, [line 186](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/ExtractProof.lean#L186))
+`Aesop.extractSafePrefix` (definition, [line 186](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Tree/ExtractProof.lean#L186))
 
 ```lean
 def extractSafePrefix : TreeM (Array MVarId)
@@ -39,5 +39,5 @@ def extractSafePrefix : TreeM (Array MVarId)
 
 ## Sources
 
-- [Aesop/Tree/ExtractProof.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/ExtractProof.lean)
+- [Aesop/Tree/ExtractProof.lean at f87ccd51](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Tree/ExtractProof.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Tree.ExtractProof.json)

@@ -7,15 +7,15 @@ proof: formalized
 
 # Constants
 
-`Aesop.Constants`, in [Aesop/Constants.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Constants.lean), by Jannis Limperg.
+`Aesop.Constants`, in [Aesop/Constants.lean](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Constants.lean), by Jannis Limperg.
 
-`Aesop.unificationGoalPenalty` (definition, [line 14](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Constants.lean#L14))
+`Aesop.unificationGoalPenalty` (definition, [line 14](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Constants.lean#L14))
 
 ```lean
 def unificationGoalPenalty : Percent
 ```
 
-`Aesop.postponedSafeRuleSuccessProbability` (definition, [line 17](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Constants.lean#L17))
+`Aesop.postponedSafeRuleSuccessProbability` (definition, [line 17](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Constants.lean#L17))
 
 ```lean
 def postponedSafeRuleSuccessProbability : Percent
@@ -27,5 +27,5 @@ def postponedSafeRuleSuccessProbability : Percent
 
 ## Sources
 
-- [Aesop/Constants.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Constants.lean)
+- [Aesop/Constants.lean at f87ccd51](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Constants.lean)
 - [Declaration ledger](../../../sources/aesop/Aesop.Constants.json)

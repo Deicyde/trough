@@ -7,9 +7,9 @@ proof: formalized
 
 # Expansion/Basic
 
-`Aesop.Search.Expansion.Basic`, in [Aesop/Search/Expansion/Basic.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Basic.lean), by Jannis Limperg.
+`Aesop.Search.Expansion.Basic`, in [Aesop/Search/Expansion/Basic.lean](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Search/Expansion/Basic.lean), by Jannis Limperg.
 
-`Aesop.runRuleTac` (definition, [line 17](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Basic.lean#L17))
+`Aesop.runRuleTac` (definition, [line 17](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Search/Expansion/Basic.lean#L17))
 
 ```lean
 def runRuleTac (tac : RuleTac) (ruleName : RuleName)
@@ -23,5 +23,5 @@ def runRuleTac (tac : RuleTac) (ruleName : RuleName)
 
 ## Sources
 
-- [Aesop/Search/Expansion/Basic.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Basic.lean)
+- [Aesop/Search/Expansion/Basic.lean at f87ccd51](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Search/Expansion/Basic.lean)
 - [Declaration ledger](../../../../../sources/aesop/Aesop.Search.Expansion.Basic.json)

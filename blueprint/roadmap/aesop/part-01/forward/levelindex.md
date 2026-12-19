@@ -7,9 +7,9 @@ proof: formalized
 
 # LevelIndex
 
-`Aesop.Forward.LevelIndex`, in [Aesop/Forward/LevelIndex.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/LevelIndex.lean), by Jannis Limperg.
+`Aesop.Forward.LevelIndex`, in [Aesop/Forward/LevelIndex.lean](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Forward/LevelIndex.lean), by Jannis Limperg.
 
-`Aesop.LevelIndex` (structure, [line 12](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/LevelIndex.lean#L12))
+`Aesop.LevelIndex` (structure, [line 12](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Forward/LevelIndex.lean#L12))
 
 ```lean
 structure LevelIndex where
@@ -23,5 +23,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/Forward/LevelIndex.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/LevelIndex.lean)
+- [Aesop/Forward/LevelIndex.lean at f87ccd51](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Forward/LevelIndex.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Forward.LevelIndex.json)

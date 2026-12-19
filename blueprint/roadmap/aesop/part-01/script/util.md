@@ -7,16 +7,16 @@ proof: formalized
 
 # Util
 
-`Aesop.Script.Util`, in [Aesop/Script/Util.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/Util.lean), by Jannis Limperg.
+`Aesop.Script.Util`, in [Aesop/Script/Util.lean](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Script/Util.lean), by Jannis Limperg.
 
-`Aesop.Script.findFirstStep?` (definition, [line 20](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/Util.lean#L20))
+`Aesop.Script.findFirstStep?` (definition, [line 20](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Script/Util.lean#L20))
 
 ```lean
 def findFirstStep? {α β : Type} (goals : Array α) (step? : α → Option β)
      (stepOrder : β → Nat) : Option (Nat × α × β)
 ```
 
-`Aesop.Script.matchGoals` (definition, [line 35](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/Util.lean#L35))
+`Aesop.Script.matchGoals` (definition, [line 35](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Script/Util.lean#L35))
 
 ```lean
 def matchGoals (postState₁ postState₂ : Meta.SavedState)
@@ -33,5 +33,5 @@ def matchGoals (postState₁ postState₂ : Meta.SavedState)
 
 ## Sources
 
-- [Aesop/Script/Util.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/Util.lean)
+- [Aesop/Script/Util.lean at f87ccd51](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Script/Util.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Script.Util.json)

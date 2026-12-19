@@ -1,6 +1,6 @@
 {
  "schema": "trough-aesop/v1",
- "rev": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+ "rev": "f87ccd51e281863b9c2122609584fed4e6146ead",
  "readme": [
   "Aesop (Automated Extensible Search for Obvious Proofs) is a proof search tactic for Lean 4. It is broadly similar to Isabelle's `auto`."
  ],
@@ -1672,7 +1672,7 @@
     {
      "name": "Aesop.ClusterState.slot!",
      "kind": "def",
-     "line": 405,
+     "line": 408,
      "doc": "Get the slot with the given index. Panic if the index is invalid.",
      "statement": "def slot! (cs : ClusterState) (slot : SlotIndex) : Slot",
      "sorry": false
@@ -1680,7 +1680,7 @@
     {
      "name": "Aesop.ClusterState.findSlot?",
      "kind": "def",
-     "line": 409,
+     "line": 412,
      "doc": "Get the slot with the given premise index.",
      "statement": "def findSlot? (cs : ClusterState) (i : PremiseIndex) : Option Slot",
      "sorry": false
@@ -1688,7 +1688,7 @@
     {
      "name": "Aesop.ClusterState.matchPremise?",
      "kind": "def",
-     "line": 414,
+     "line": 417,
      "doc": "Match hypothesis `hyp` against the slot with index `slot` in `cs` (which\nmust be a valid index).",
      "statement": "def matchPremise? (premises : Array MVarId) (lmvarIds : Array LMVarId)\n    (cs : ClusterState) (slot : SlotIndex) (hyp : FVarId) :\n    BaseM (Option Substitution)",
      "sorry": false
@@ -1696,7 +1696,7 @@
     {
      "name": "Aesop.ClusterState.AddM.Context",
      "kind": "structure",
-     "line": 457,
+     "line": 460,
      "doc": "Context for the `AddM` monad.",
      "statement": "structure AddM.Context where\n  /-- Metavariables for the premises of the rule for which a hyp or match is\n  being added. When adding hyps, they are unified with these metavariables. -/\n  premiseMVars : Array MVarId\n  /-- Metavariables for level parameters appearing in the rule's premises. -/\n  premiseLMVars : Array LMVarId",
      "sorry": false
@@ -1704,7 +1704,7 @@
     {
      "name": "Aesop.ClusterState.AddM",
      "kind": "abbrev",
-     "line": 467,
+     "line": 470,
      "doc": "A monad for operations that add hyps or matches to a cluster state. The\nmonad's state is an array of complete matches discovered while adding\nhyps/matches.",
      "statement": "abbrev AddM",
      "sorry": false
@@ -1712,7 +1712,7 @@
     {
      "name": "Aesop.ClusterState.AddM.run",
      "kind": "def",
-     "line": 470,
+     "line": 473,
      "doc": "Run an `AddM` action.",
      "statement": "def AddM.run (premiseMVars : Array MVarId) (premiseLMVars : Array LMVarId)\n    (x : AddM α) : BaseM (α × Array Match)",
      "sorry": false
@@ -1720,7 +1720,7 @@
     {
      "name": "Aesop.ClusterState.addMatch",
      "kind": "def",
-     "line": 476,
+     "line": 479,
      "doc": "Add a match to the cluster state.",
      "statement": "partial def addMatch (cs : ClusterState) (m : Match) : AddM ClusterState",
      "sorry": false
@@ -1728,7 +1728,7 @@
     {
      "name": "Aesop.ClusterState.addHyp",
      "kind": "def",
-     "line": 503,
+     "line": 506,
      "doc": "Add a hypothesis to the cluster state. `hyp.subst` must be the substitution\nthat results from applying `h` to `slot`.",
      "statement": "partial def addHyp (cs : ClusterState) (slot : Slot) (h : Hyp) :\n    AddM ClusterState",
      "sorry": false
@@ -1736,7 +1736,7 @@
     {
      "name": "Aesop.ClusterState.addRawHyp",
      "kind": "def",
-     "line": 523,
+     "line": 526,
      "doc": "Add a hypothesis or pattern substitution to the cluster state.",
      "statement": "partial def addRawHyp (h : RawHyp) (slot : Slot) (cs : ClusterState) :\n    AddM ClusterState",
      "sorry": false
@@ -1744,7 +1744,7 @@
     {
      "name": "Aesop.ClusterState.addQueuedRawHyps",
      "kind": "def",
-     "line": 538,
+     "line": 541,
      "doc": "Insert the raw hyps from `slot`'s queue into the variable map.",
      "statement": "partial def addQueuedRawHyps (slot : Slot) (cs : ClusterState) :\n    AddM ClusterState",
      "sorry": false
@@ -1752,7 +1752,7 @@
     {
      "name": "Aesop.ClusterState.enqueueRawHyp",
      "kind": "def",
-     "line": 551,
+     "line": 554,
      "doc": "Add a hypothesis or pattern substitution to the queue for its slot.",
      "statement": "def enqueueRawHyp (h : RawHyp) (pi : PremiseIndex) (cs : ClusterState) :\n    ClusterState",
      "sorry": false
@@ -1760,7 +1760,7 @@
     {
      "name": "Aesop.ClusterState.eraseEnqueuedRawHyp",
      "kind": "def",
-     "line": 565,
+     "line": 568,
      "doc": "Erase a `RawHyp` from the slot queue of the given slot.",
      "statement": "def eraseEnqueuedRawHyp (h : RawHyp) (slot : Slot) (cs : ClusterState) :\n    ClusterState",
      "sorry": false
@@ -1768,7 +1768,7 @@
     {
      "name": "Aesop.ClusterState.eraseHyp",
      "kind": "def",
-     "line": 579,
+     "line": 582,
      "doc": "Erase a hypothesis from the cluster state's variable map.",
      "statement": "def eraseHyp (h : FVarId) (pi : PremiseIndex) (cs : ClusterState) :\n    ClusterState",
      "sorry": false
@@ -1776,7 +1776,7 @@
     {
      "name": "Aesop.ClusterState.erasePatSubst",
      "kind": "def",
-     "line": 594,
+     "line": 597,
      "doc": "Erase a pattern substitution from the cluster state.",
      "statement": "def erasePatSubst (subst : Substitution) (pi : PremiseIndex) (cs : ClusterState) :\n    ClusterState",
      "sorry": false
@@ -1784,7 +1784,7 @@
     {
      "name": "Aesop.ClusterState.update",
      "kind": "def",
-     "line": 609,
+     "line": 612,
      "doc": "Update a cluster change, adding any enqueued hypotheses. This may result in\nnew complete matches.",
      "statement": "def update (cs : ClusterState) : AddM ClusterState",
      "sorry": false
@@ -1792,7 +1792,7 @@
     {
      "name": "Aesop.ClusterState.stats",
      "kind": "def",
-     "line": 615,
+     "line": 618,
      "doc": "Extract stats from a `ClusterState`.",
      "statement": "def stats (cs : ClusterState) : ForwardClusterStateStats",
      "sorry": false
@@ -1800,7 +1800,7 @@
     {
      "name": "Aesop.PatSubstSource",
      "kind": "inductive",
-     "line": 623,
+     "line": 626,
      "doc": "The source of a pattern substitution. The same substitution can have\nmultiple sources.",
      "statement": "inductive PatSubstSource\n  /-- The pattern substitution came from the given hypothesis. -/\n  | hyp (fvarId : FVarId)\n  /-- The pattern substitution came from the goal's target. -/\n  | target\n  deriving Inhabited, Hashable, BEq",
      "sorry": false
@@ -1808,7 +1808,7 @@
     {
      "name": "Aesop.RuleState",
      "kind": "structure",
-     "line": 634,
+     "line": 637,
      "doc": "Forward state for one rule. Updates are lazy: when adding a hyp or pattern\nsubst to the rule, it is initially only enqueued in the cluster states. The\n`update` method must be called to actually make the corresponding changes,\nwhich result in new complete matches for the rule.",
      "statement": "structure RuleState where\n  /-- The rule to which this state belongs. -/\n  rule : ForwardRule\n  /-- States for each of the rule's slot clusters. -/\n  clusterStates : Array ClusterState\n  /-- The sources of all pattern substitutions present in the\n  `clusterStates`. Invariant: each pattern substitution in the cluster states\n  is associated with a nonempty set. -/\n  patSubstSources : PHashMap Substitution (PHashSet PatSubstSource)\n  deriving Inhabited",
      "sorry": false
@@ -1816,7 +1816,7 @@
     {
      "name": "Aesop.ForwardRule.initialRuleState",
      "kind": "def",
-     "line": 652,
+     "line": 655,
      "doc": "The initial (empty) rule state for a given forward rule.",
      "statement": "def ForwardRule.initialRuleState (r : ForwardRule) : RuleState",
      "sorry": false
@@ -1824,7 +1824,7 @@
     {
      "name": "Aesop.RuleState.enqueueRawHyp",
      "kind": "def",
-     "line": 669,
+     "line": 672,
      "doc": "Add a hypothesis or pattern substitution to the rule state. The\nhypothesis's type does not necessarily need to match the given premise. If it\ndoes not, this is detected by `update` and the hyp is not added.",
      "statement": "def enqueueRawHyp (hyp : RawHyp) (pi : PremiseIndex) (rs : RuleState) : RuleState",
      "sorry": false
@@ -1832,7 +1832,7 @@
     {
      "name": "Aesop.RuleState.erasePatSubst",
      "kind": "def",
-     "line": 673,
+     "line": 676,
      "doc": "Erase a pattern substitution that was obtained from the given source.",
      "statement": "def erasePatSubst (subst : Substitution) (source : PatSubstSource)\n    (rs : RuleState) : RuleState",
      "sorry": false
@@ -1840,7 +1840,7 @@
     {
      "name": "Aesop.RuleState.eraseHyp",
      "kind": "def",
-     "line": 694,
+     "line": 697,
      "doc": "Erase a hypothesis from the rule state.",
      "statement": "def eraseHyp (h : FVarId) (pi : PremiseIndex) (rs : RuleState) : RuleState",
      "sorry": false
@@ -1848,7 +1848,7 @@
     {
      "name": "Aesop.RuleState.update",
      "kind": "def",
-     "line": 700,
+     "line": 703,
      "doc": "Add any enqueued hyps to the rule state, potentially generating new\ncomplete matches in the process.",
      "statement": "def update (goal : MVarId) (rs : RuleState) : BaseM (RuleState × Array ForwardRuleMatch)",
      "sorry": false
@@ -1856,7 +1856,7 @@
     {
      "name": "Aesop.RuleState.stats",
      "kind": "def",
-     "line": 758,
+     "line": 761,
      "doc": "Extract stats from a `RuleState`.",
      "statement": "def stats (rs : RuleState) : ForwardRuleStateStats",
      "sorry": false
@@ -1864,7 +1864,7 @@
     {
      "name": "Aesop.ForwardState",
      "kind": "structure",
-     "line": 766,
+     "line": 769,
      "doc": "State representing the non-complete matches of a given set of forward rules\nin a given local context.",
      "statement": "structure ForwardState where\n  /-- Map from each rule's name to its `RuleState`-/\n  ruleStates : PHashMap RuleName RuleState\n  /-- A map from hypotheses to the rules and premises that they matched against\n  when they were initially added to the rule state. Invariant: the rule states\n  in which a hypothesis `h` appear are exactly those identified by the rule\n  names in `hyps[h]`. Furthermore, `h` only appears in slots with premise\n  indices greater than or equal to those in `hyps[h]`. -/\n  hyps : PHashMap FVarId (PArray (RuleName × PremiseIndex))\n  /-- The pattern substitutions present in the rule states. Invariant:\n  `patSubsts` maps the source `s` to a rule name `r` and pattern substitution `i`\n  iff the rule state of `r` contains `i` with source `s`. -/\n  patSubsts : PHashMap PatSubstSource (PArray (RuleName × Substitution))\n deriving Inhabited",
      "sorry": false
@@ -1872,7 +1872,7 @@
     {
      "name": "Aesop.ForwardState.enqueueHyp",
      "kind": "def",
-     "line": 806,
+     "line": 809,
      "doc": "Add a hypothesis to the forward state. If `fs` represents a local context\n`lctx`, then `fs.addHyp h ms` represents `lctx` with `h` added. `ms` must\noverapproximate the rules for which `h` may unify with a maximal premise.",
      "statement": "def enqueueHyp (h : FVarId) (ms : Array (ForwardRule × PremiseIndex))\n    (fs : ForwardState) : ForwardState",
      "sorry": false
@@ -1880,7 +1880,7 @@
     {
      "name": "Aesop.ForwardState.enqueuePatSubst",
      "kind": "def",
-     "line": 817,
+     "line": 820,
      "doc": "Add a pattern substitution to the forward state.",
      "statement": "def enqueuePatSubst (r : ForwardRule) (patSubst : Substitution)\n    (source : PatSubstSource) (fs : ForwardState) : ForwardState",
      "sorry": false
@@ -1888,7 +1888,7 @@
     {
      "name": "Aesop.ForwardState.enqueuePatSubsts",
      "kind": "def",
-     "line": 836,
+     "line": 839,
      "doc": "Add multiple pattern substitutions to the forward state.",
      "statement": "def enqueuePatSubsts (source : PatSubstSource)\n    (patSubsts : Array (ForwardRule × Substitution))\n    (fs : ForwardState) : ForwardState",
      "sorry": false
@@ -1896,7 +1896,7 @@
     {
      "name": "Aesop.ForwardState.enqueueHypWithPatSubsts",
      "kind": "def",
-     "line": 844,
+     "line": 847,
      "doc": "Add a hypothesis and to the forward state, along with any rule pattern\nsubstitutions obtained from it.",
      "statement": "def enqueueHypWithPatSubsts (h : FVarId)\n    (ms : Array (ForwardRule × PremiseIndex))\n    (patSubsts : Array (ForwardRule × Substitution)) (fs : ForwardState) :\n    ForwardState",
      "sorry": false
@@ -1904,7 +1904,7 @@
     {
      "name": "Aesop.ForwardState.erasePatSubsts",
      "kind": "def",
-     "line": 852,
+     "line": 855,
      "doc": "Erase pattern substitutions with the given source.",
      "statement": "def erasePatSubsts (source : PatSubstSource) (fs : ForwardState) :\n    ForwardState",
      "sorry": false
@@ -1912,7 +1912,7 @@
     {
      "name": "Aesop.ForwardState.eraseHyp",
      "kind": "def",
-     "line": 864,
+     "line": 867,
      "doc": "Remove a hypothesis from the forward state. If `fs` represents a local\ncontext `lctx`, then `fs.eraseHyp h` represents `lctx` with `h` removed.",
      "statement": "def eraseHyp (h : FVarId) (fs : ForwardState) : ForwardState",
      "sorry": false
@@ -1920,7 +1920,7 @@
     {
      "name": "Aesop.ForwardState.eraseTargetPatSubsts",
      "kind": "def",
-     "line": 875,
+     "line": 878,
      "doc": "Erase all pattern substitutions whose source is the target.",
      "statement": "def eraseTargetPatSubsts (fs : ForwardState) : ForwardState",
      "sorry": false
@@ -1928,7 +1928,7 @@
     {
      "name": "Aesop.ForwardState.enqueueTargetPatSubsts",
      "kind": "def",
-     "line": 881,
+     "line": 884,
      "doc": "Update the pattern substitutions after the goal's target changed.\n`goal` is the new goal. `newPatSubsts` are the new target's pattern\nsubstitutions.",
      "statement": "def enqueueTargetPatSubsts (newPatSubsts : Array (ForwardRule × Substitution))\n    (fs : ForwardState) : ForwardState",
      "sorry": false
@@ -1936,7 +1936,7 @@
     {
      "name": "Aesop.ForwardState.update",
      "kind": "def",
-     "line": 891,
+     "line": 894,
      "doc": "Update the forward state. This applies any previously enqueued changes to\nall rule states, potentially generating new complete matches in the process.\nIf a phase is given, only rules from that phase are updated.",
      "statement": "def update (goal : MVarId) (fs : ForwardState) (phase? : Option PhaseName) :\n    BaseM (ForwardState × Array ForwardRuleMatch)",
      "sorry": false
@@ -1944,7 +1944,7 @@
     {
      "name": "Aesop.ForwardState.stats",
      "kind": "def",
-     "line": 916,
+     "line": 919,
      "doc": "Extract stats from a `ForwardState`.",
      "statement": "def stats (fs : ForwardState) : ForwardStateStats",
      "sorry": false
@@ -7946,7 +7946,7 @@
     {
      "name": "Aesop.RuleStatsTotals",
      "kind": "structure",
-     "line": 115,
+     "line": 125,
      "doc": "",
      "statement": "structure RuleStatsTotals where\n  /--\n  Number of successful applications of a rule.\n  -/\n  numSuccessful : Nat\n  /--\n  Number of failed applications of a rule.\n  -/\n  numFailed : Nat\n  /--\n  Total elapsed time of successful applications of a rule.\n  -/\n  elapsedSuccessful : Nanos\n  /--\n  Total elapsed time of failed applications of a rule.\n  -/\n  elapsedFailed : Nanos",
      "sorry": false
@@ -7954,7 +7954,7 @@
     {
      "name": "Aesop.RuleStatsTotals.empty",
      "kind": "def",
-     "line": 135,
+     "line": 145,
      "doc": "",
      "statement": "protected def empty : RuleStatsTotals",
      "sorry": false
@@ -7962,7 +7962,7 @@
     {
      "name": "Aesop.RuleStatsTotals.compareByTotalElapsed",
      "kind": "def",
-     "line": 144,
+     "line": 154,
      "doc": "",
      "statement": "def compareByTotalElapsed : (x y : RuleStatsTotals) → Ordering",
      "sorry": false
@@ -7970,7 +7970,7 @@
     {
      "name": "Aesop.Stats.ruleStatsTotals",
      "kind": "def",
-     "line": 152,
+     "line": 162,
      "doc": "",
      "statement": "def ruleStatsTotals (p : Stats)\n    (init : Std.HashMap DisplayRuleName RuleStatsTotals := ∅) :\n    Std.HashMap DisplayRuleName RuleStatsTotals",
      "sorry": false
@@ -7978,7 +7978,7 @@
     {
      "name": "Aesop.sortRuleStatsTotals",
      "kind": "def",
-     "line": 169,
+     "line": 179,
      "doc": "",
      "statement": "def _root_.Aesop.sortRuleStatsTotals\n    (ts : Array (DisplayRuleName × RuleStatsTotals)) :\n    Array (DisplayRuleName × RuleStatsTotals)",
      "sorry": false
@@ -7986,7 +7986,7 @@
     {
      "name": "Aesop.Stats.trace",
      "kind": "def",
-     "line": 178,
+     "line": 188,
      "doc": "",
      "statement": "def trace (p : Stats) (opt : TraceOption) : CoreM Unit",
      "sorry": false
@@ -7994,7 +7994,7 @@
     {
      "name": "Aesop.StatsRef",
      "kind": "abbrev",
-     "line": 202,
+     "line": 212,
      "doc": "",
      "statement": "abbrev StatsRef",
      "sorry": false
@@ -8002,7 +8002,7 @@
     {
      "name": "Aesop.MonadStats",
      "kind": "class",
-     "line": 204,
+     "line": 214,
      "doc": "",
      "statement": "class MonadStats (m) extends MonadOptions m where\n  modifyGetStats : (Stats → α × Stats) → m α\n  getStats : m Stats :=\n    modifyGetStats λ s => (s, s)\n  modifyStats : (Stats → Stats) → m Unit :=\n    λ f => modifyGetStats λ s => ((), f s)",
      "sorry": false
@@ -8010,7 +8010,7 @@
     {
      "name": "Aesop.enableStatsCollection",
      "kind": "def",
-     "line": 231,
+     "line": 241,
      "doc": "",
      "statement": "def enableStatsCollection [MonadOptions m] : m Bool",
      "sorry": false
@@ -8018,7 +8018,7 @@
     {
      "name": "Aesop.enableStatsTracing",
      "kind": "def",
-     "line": 235,
+     "line": 245,
      "doc": "",
      "statement": "def enableStatsTracing [MonadOptions m] : m Bool",
      "sorry": false
@@ -8026,7 +8026,7 @@
     {
      "name": "Aesop.enableStatsFile",
      "kind": "def",
-     "line": 239,
+     "line": 249,
      "doc": "",
      "statement": "def enableStatsFile [MonadOptions m] : m Bool",
      "sorry": false
@@ -8034,7 +8034,7 @@
     {
      "name": "Aesop.enableStats",
      "kind": "def",
-     "line": 243,
+     "line": 253,
      "doc": "",
      "statement": "def enableStats [MonadOptions m] : m Bool",
      "sorry": false
@@ -8042,7 +8042,7 @@
     {
      "name": "Aesop.profiling",
      "kind": "def",
-     "line": 249,
+     "line": 259,
      "doc": "",
      "statement": "def profiling (recordStats : Stats → α → Nanos → Stats) (x : m α) : m α",
      "sorry": false
@@ -8050,7 +8050,7 @@
     {
      "name": "Aesop.profilingRuleSelection",
      "kind": "def",
-     "line": 258,
+     "line": 268,
      "doc": "",
      "statement": "def profilingRuleSelection : m α → m α",
      "sorry": false
@@ -8058,7 +8058,7 @@
     {
      "name": "Aesop.profilingRule",
      "kind": "def",
-     "line": 263,
+     "line": 273,
      "doc": "",
      "statement": "def profilingRule (rule : DisplayRuleName) (wasSuccessful : α → Bool) :\n    m α → m α",
      "sorry": false
@@ -8066,7 +8066,7 @@
     {
      "name": "Aesop.profilingForwardState",
      "kind": "def",
-     "line": 270,
+     "line": 280,
      "doc": "",
      "statement": "def profilingForwardState : m α → m α",
      "sorry": false
@@ -8074,7 +8074,7 @@
     {
      "name": "Aesop.modifyStatsIfEnabled",
      "kind": "def",
-     "line": 274,
+     "line": 284,
      "doc": "",
      "statement": "def modifyStatsIfEnabled (f : Stats → Stats) : m Unit",
      "sorry": false
@@ -8082,7 +8082,7 @@
     {
      "name": "Aesop.recordScriptGenerated",
      "kind": "def",
-     "line": 278,
+     "line": 288,
      "doc": "",
      "statement": "def recordScriptGenerated (x : ScriptGenerated) : m Unit",
      "sorry": false
@@ -8993,7 +8993,7 @@
     {
      "name": "Aesop.treeImpl",
      "kind": "def",
-     "line": 411,
+     "line": 419,
      "doc": "",
      "statement": "unsafe def treeImpl : TreeSpec",
      "sorry": false
@@ -9001,7 +9001,7 @@
     {
      "name": "Aesop.tree",
      "kind": "opaque",
-     "line": 423,
+     "line": 431,
      "doc": "",
      "statement": "opaque tree : TreeSpec",
      "sorry": false
@@ -9009,7 +9009,7 @@
     {
      "name": "Aesop.Goal",
      "kind": "def",
-     "line": 425,
+     "line": 433,
      "doc": "",
      "statement": "def Goal",
      "sorry": false
@@ -9017,7 +9017,7 @@
     {
      "name": "Aesop.Rapp",
      "kind": "def",
-     "line": 426,
+     "line": 434,
      "doc": "",
      "statement": "def Rapp",
      "sorry": false
@@ -9025,7 +9025,7 @@
     {
      "name": "Aesop.MVarCluster",
      "kind": "def",
-     "line": 427,
+     "line": 435,
      "doc": "",
      "statement": "def MVarCluster",
      "sorry": false
@@ -9033,7 +9033,7 @@
     {
      "name": "Aesop.GoalRef",
      "kind": "abbrev",
-     "line": 429,
+     "line": 437,
      "doc": "",
      "statement": "abbrev GoalRef",
      "sorry": false
@@ -9041,7 +9041,7 @@
     {
      "name": "Aesop.RappRef",
      "kind": "abbrev",
-     "line": 430,
+     "line": 438,
      "doc": "",
      "statement": "abbrev RappRef",
      "sorry": false
@@ -9049,7 +9049,7 @@
     {
      "name": "Aesop.MVarClusterRef",
      "kind": "abbrev",
-     "line": 431,
+     "line": 439,
      "doc": "",
      "statement": "abbrev MVarClusterRef",
      "sorry": false
@@ -9057,7 +9057,7 @@
     {
      "name": "Aesop.MVarCluster.mk",
      "kind": "def",
-     "line": 437,
+     "line": 445,
      "doc": "",
      "statement": "protected def mk : MVarClusterData Goal Rapp → MVarCluster",
      "sorry": false
@@ -9065,7 +9065,7 @@
     {
      "name": "Aesop.MVarCluster.elim",
      "kind": "def",
-     "line": 444,
+     "line": 452,
      "doc": "",
      "statement": "protected def elim : MVarCluster → MVarClusterData Goal Rapp",
      "sorry": false
@@ -9073,7 +9073,7 @@
     {
      "name": "Aesop.MVarCluster.modify",
      "kind": "def",
-     "line": 448,
+     "line": 456,
      "doc": "",
      "statement": "protected def modify (f : MVarClusterData Goal Rapp → MVarClusterData Goal Rapp)\n    (c : MVarCluster) : MVarCluster",
      "sorry": false
@@ -9081,7 +9081,7 @@
     {
      "name": "Aesop.MVarCluster.parent?",
      "kind": "def",
-     "line": 453,
+     "line": 461,
      "doc": "",
      "statement": "def parent? (c : MVarCluster) : Option RappRef",
      "sorry": false
@@ -9089,7 +9089,7 @@
     {
      "name": "Aesop.MVarCluster.setParent",
      "kind": "def",
-     "line": 457,
+     "line": 465,
      "doc": "",
      "statement": "def setParent (parent? : Option RappRef) (c : MVarCluster) : MVarCluster",
      "sorry": false
@@ -9097,7 +9097,7 @@
     {
      "name": "Aesop.MVarCluster.goals",
      "kind": "def",
-     "line": 461,
+     "line": 469,
      "doc": "",
      "statement": "def goals (c : MVarCluster) : Array GoalRef",
      "sorry": false
@@ -9105,7 +9105,7 @@
     {
      "name": "Aesop.MVarCluster.setGoals",
      "kind": "def",
-     "line": 465,
+     "line": 473,
      "doc": "",
      "statement": "def setGoals (goals : Array GoalRef) (c : MVarCluster) : MVarCluster",
      "sorry": false
@@ -9113,7 +9113,7 @@
     {
      "name": "Aesop.MVarCluster.isIrrelevant",
      "kind": "def",
-     "line": 469,
+     "line": 477,
      "doc": "",
      "statement": "def isIrrelevant (c : MVarCluster) : Bool",
      "sorry": false
@@ -9121,7 +9121,7 @@
     {
      "name": "Aesop.MVarCluster.setIsIrrelevant",
      "kind": "def",
-     "line": 473,
+     "line": 481,
      "doc": "",
      "statement": "def setIsIrrelevant (isIrrelevant : Bool) (c : MVarCluster) : MVarCluster",
      "sorry": false
@@ -9129,7 +9129,7 @@
     {
      "name": "Aesop.MVarCluster.state",
      "kind": "def",
-     "line": 477,
+     "line": 485,
      "doc": "",
      "statement": "def state (c : MVarCluster) : NodeState",
      "sorry": false
@@ -9137,7 +9137,7 @@
     {
      "name": "Aesop.MVarCluster.setState",
      "kind": "def",
-     "line": 481,
+     "line": 489,
      "doc": "",
      "statement": "def setState (state : NodeState) (c : MVarCluster) : MVarCluster",
      "sorry": false
@@ -9145,7 +9145,7 @@
     {
      "name": "Aesop.Goal.mk",
      "kind": "def",
-     "line": 490,
+     "line": 498,
      "doc": "",
      "statement": "protected def mk : GoalData Rapp MVarCluster → Goal",
      "sorry": false
@@ -9153,7 +9153,7 @@
     {
      "name": "Aesop.Goal.elim",
      "kind": "def",
-     "line": 494,
+     "line": 502,
      "doc": "",
      "statement": "protected def elim : Goal → GoalData Rapp MVarCluster",
      "sorry": false
@@ -9161,7 +9161,7 @@
     {
      "name": "Aesop.Goal.modify",
      "kind": "def",
-     "line": 498,
+     "line": 506,
      "doc": "",
      "statement": "protected def modify (f : GoalData Rapp MVarCluster → GoalData Rapp MVarCluster)\n    (g : Goal) : Goal",
      "sorry": false
@@ -9169,7 +9169,7 @@
     {
      "name": "Aesop.Goal.id",
      "kind": "def",
-     "line": 503,
+     "line": 511,
      "doc": "",
      "statement": "def id (g : Goal) : GoalId",
      "sorry": false
@@ -9177,7 +9177,7 @@
     {
      "name": "Aesop.Goal.parent",
      "kind": "def",
-     "line": 507,
+     "line": 515,
      "doc": "",
      "statement": "def parent (g : Goal) : MVarClusterRef",
      "sorry": false
@@ -9185,7 +9185,7 @@
     {
      "name": "Aesop.Goal.children",
      "kind": "def",
-     "line": 511,
+     "line": 519,
      "doc": "",
      "statement": "def children (g : Goal) : Array RappRef",
      "sorry": false
@@ -9193,7 +9193,7 @@
     {
      "name": "Aesop.Goal.origin",
      "kind": "def",
-     "line": 515,
+     "line": 523,
      "doc": "",
      "statement": "def origin (g : Goal) : GoalOrigin",
      "sorry": false
@@ -9201,7 +9201,7 @@
     {
      "name": "Aesop.Goal.depth",
      "kind": "def",
-     "line": 519,
+     "line": 527,
      "doc": "",
      "statement": "def depth (g : Goal) : Nat",
      "sorry": false
@@ -9209,7 +9209,7 @@
     {
      "name": "Aesop.Goal.state",
      "kind": "def",
-     "line": 523,
+     "line": 531,
      "doc": "",
      "statement": "def state (g : Goal) : GoalState",
      "sorry": false
@@ -9217,7 +9217,7 @@
     {
      "name": "Aesop.Goal.isIrrelevant",
      "kind": "def",
-     "line": 527,
+     "line": 535,
      "doc": "",
      "statement": "def isIrrelevant (g : Goal) : Bool",
      "sorry": false
@@ -9225,7 +9225,7 @@
     {
      "name": "Aesop.Goal.isForcedUnprovable",
      "kind": "def",
-     "line": 531,
+     "line": 539,
      "doc": "",
      "statement": "def isForcedUnprovable (g : Goal) : Bool",
      "sorry": false
@@ -9233,7 +9233,7 @@
     {
      "name": "Aesop.Goal.preNormGoal",
      "kind": "def",
-     "line": 535,
+     "line": 543,
      "doc": "",
      "statement": "def preNormGoal (g : Goal) : MVarId",
      "sorry": false
@@ -9241,7 +9241,7 @@
     {
      "name": "Aesop.Goal.normalizationState",
      "kind": "def",
-     "line": 539,
+     "line": 547,
      "doc": "",
      "statement": "def normalizationState (g : Goal) : NormalizationState",
      "sorry": false
@@ -9249,7 +9249,7 @@
     {
      "name": "Aesop.Goal.mvars",
      "kind": "def",
-     "line": 543,
+     "line": 551,
      "doc": "",
      "statement": "def mvars (g : Goal) : UnorderedArraySet MVarId",
      "sorry": false
@@ -9257,7 +9257,7 @@
     {
      "name": "Aesop.Goal.forwardState",
      "kind": "def",
-     "line": 547,
+     "line": 555,
      "doc": "",
      "statement": "def forwardState (g : Goal) : ForwardState",
      "sorry": false
@@ -9265,7 +9265,7 @@
     {
      "name": "Aesop.Goal.forwardRuleMatches",
      "kind": "def",
-     "line": 551,
+     "line": 559,
      "doc": "",
      "statement": "def forwardRuleMatches (g : Goal) : ForwardRuleMatches",
      "sorry": false
@@ -9273,7 +9273,7 @@
     {
      "name": "Aesop.Goal.successProbability",
      "kind": "def",
-     "line": 555,
+     "line": 563,
      "doc": "",
      "statement": "def successProbability (g : Goal) : Percent",
      "sorry": false
@@ -9281,7 +9281,7 @@
     {
      "name": "Aesop.Goal.addedInIteration",
      "kind": "def",
-     "line": 559,
+     "line": 567,
      "doc": "",
      "statement": "def addedInIteration (g : Goal) : Iteration",
      "sorry": false
@@ -9289,7 +9289,7 @@
     {
      "name": "Aesop.Goal.lastExpandedInIteration",
      "kind": "def",
-     "line": 563,
+     "line": 571,
      "doc": "",
      "statement": "def lastExpandedInIteration (g : Goal) : Iteration",
      "sorry": false
@@ -9297,7 +9297,7 @@
     {
      "name": "Aesop.Goal.failedRapps",
      "kind": "def",
-     "line": 567,
+     "line": 575,
      "doc": "",
      "statement": "def failedRapps (g : Goal) : Array RegularRule",
      "sorry": false
@@ -9305,7 +9305,7 @@
     {
      "name": "Aesop.Goal.unsafeRulesSelected",
      "kind": "def",
-     "line": 571,
+     "line": 579,
      "doc": "",
      "statement": "def unsafeRulesSelected (g : Goal) : Bool",
      "sorry": false
@@ -9313,7 +9313,7 @@
     {
      "name": "Aesop.Goal.unsafeQueue",
      "kind": "def",
-     "line": 575,
+     "line": 583,
      "doc": "",
      "statement": "def unsafeQueue (g : Goal) : UnsafeQueue",
      "sorry": false
@@ -9321,7 +9321,7 @@
     {
      "name": "Aesop.Goal.unsafeQueue?",
      "kind": "def",
-     "line": 579,
+     "line": 587,
      "doc": "",
      "statement": "def unsafeQueue? (g : Goal) : Option UnsafeQueue",
      "sorry": false
@@ -9329,7 +9329,7 @@
     {
      "name": "Aesop.Goal.setId",
      "kind": "def",
-     "line": 583,
+     "line": 591,
      "doc": "",
      "statement": "def setId (id : GoalId) (g : Goal) : Goal",
      "sorry": false
@@ -9337,7 +9337,7 @@
     {
      "name": "Aesop.Goal.setParent",
      "kind": "def",
-     "line": 587,
+     "line": 595,
      "doc": "",
      "statement": "def setParent (parent : MVarClusterRef) (g : Goal) : Goal",
      "sorry": false
@@ -9345,7 +9345,7 @@
     {
      "name": "Aesop.Goal.setChildren",
      "kind": "def",
-     "line": 591,
+     "line": 599,
      "doc": "",
      "statement": "def setChildren (children : Array RappRef) (g : Goal) : Goal",
      "sorry": false
@@ -9353,7 +9353,7 @@
     {
      "name": "Aesop.Goal.setOrigin",
      "kind": "def",
-     "line": 595,
+     "line": 603,
      "doc": "",
      "statement": "def setOrigin (origin : GoalOrigin) (g : Goal) : Goal",
      "sorry": false
@@ -9361,7 +9361,7 @@
     {
      "name": "Aesop.Goal.setDepth",
      "kind": "def",
-     "line": 599,
+     "line": 607,
      "doc": "",
      "statement": "def setDepth (depth : Nat) (g : Goal) : Goal",
      "sorry": false
@@ -9369,7 +9369,7 @@
     {
      "name": "Aesop.Goal.setIsIrrelevant",
      "kind": "def",
-     "line": 603,
+     "line": 611,
      "doc": "",
      "statement": "def setIsIrrelevant (isIrrelevant : Bool) (g : Goal) : Goal",
      "sorry": false
@@ -9377,7 +9377,7 @@
     {
      "name": "Aesop.Goal.setIsForcedUnprovable",
      "kind": "def",
-     "line": 607,
+     "line": 615,
      "doc": "",
      "statement": "def setIsForcedUnprovable (isForcedUnprovable : Bool) (g : Goal) : Goal",
      "sorry": false
@@ -9385,7 +9385,7 @@
     {
      "name": "Aesop.Goal.setPreNormGoal",
      "kind": "def",
-     "line": 611,
+     "line": 619,
      "doc": "",
      "statement": "def setPreNormGoal (preNormGoal : MVarId) (g : Goal) : Goal",
      "sorry": false
@@ -9393,7 +9393,7 @@
     {
      "name": "Aesop.Goal.setNormalizationState",
      "kind": "def",
-     "line": 615,
+     "line": 623,
      "doc": "",
      "statement": "def setNormalizationState (normalizationState : NormalizationState) (g : Goal) :\n    Goal",
      "sorry": false
@@ -9401,7 +9401,7 @@
     {
      "name": "Aesop.Goal.setMVars",
      "kind": "def",
-     "line": 620,
+     "line": 628,
      "doc": "",
      "statement": "def setMVars (mvars : UnorderedArraySet MVarId) (g : Goal) : Goal",
      "sorry": false
@@ -9409,7 +9409,7 @@
     {
      "name": "Aesop.Goal.setForwardState",
      "kind": "def",
-     "line": 624,
+     "line": 632,
      "doc": "",
      "statement": "def setForwardState (forwardState : ForwardState) (g : Goal) : Goal",
      "sorry": false
@@ -9417,7 +9417,7 @@
     {
      "name": "Aesop.Goal.setForwardRuleMatches",
      "kind": "def",
-     "line": 628,
+     "line": 636,
      "doc": "",
      "statement": "def setForwardRuleMatches (forwardRuleMatches : ForwardRuleMatches) (g : Goal) :\n    Goal",
      "sorry": false
@@ -9425,7 +9425,7 @@
     {
      "name": "Aesop.Goal.setSuccessProbability",
      "kind": "def",
-     "line": 633,
+     "line": 641,
      "doc": "",
      "statement": "def setSuccessProbability (successProbability : Percent) (g : Goal) : Goal",
      "sorry": false
@@ -9433,7 +9433,7 @@
     {
      "name": "Aesop.Goal.setAddedInIteration",
      "kind": "def",
-     "line": 637,
+     "line": 645,
      "doc": "",
      "statement": "def setAddedInIteration (addedInIteration : Iteration) (g : Goal) : Goal",
      "sorry": false
@@ -9441,7 +9441,7 @@
     {
      "name": "Aesop.Goal.setLastExpandedInIteration",
      "kind": "def",
-     "line": 641,
+     "line": 649,
      "doc": "",
      "statement": "def setLastExpandedInIteration (lastExpandedInIteration : Iteration) (g : Goal) :\n    Goal",
      "sorry": false
@@ -9449,7 +9449,7 @@
     {
      "name": "Aesop.Goal.setUnsafeRulesSelected",
      "kind": "def",
-     "line": 646,
+     "line": 654,
      "doc": "",
      "statement": "def setUnsafeRulesSelected (unsafeRulesSelected : Bool) (g : Goal) : Goal",
      "sorry": false
@@ -9457,7 +9457,7 @@
     {
      "name": "Aesop.Goal.setUnsafeQueue",
      "kind": "def",
-     "line": 650,
+     "line": 658,
      "doc": "",
      "statement": "def setUnsafeQueue (unsafeQueue : UnsafeQueue) (g : Goal) : Goal",
      "sorry": false
@@ -9465,7 +9465,7 @@
     {
      "name": "Aesop.Goal.setState",
      "kind": "def",
-     "line": 654,
+     "line": 662,
      "doc": "",
      "statement": "def setState (state : GoalState) (g : Goal) : Goal",
      "sorry": false
@@ -9473,7 +9473,7 @@
     {
      "name": "Aesop.Goal.setFailedRapps",
      "kind": "def",
-     "line": 658,
+     "line": 666,
      "doc": "",
      "statement": "def setFailedRapps (failedRapps : Array RegularRule) (g : Goal) : Goal",
      "sorry": false
@@ -9481,7 +9481,7 @@
     {
      "name": "Aesop.Rapp.mk",
      "kind": "def",
-     "line": 676,
+     "line": 684,
      "doc": "",
      "statement": "protected def mk : RappData Goal MVarCluster → Rapp",
      "sorry": false
@@ -9489,7 +9489,7 @@
     {
      "name": "Aesop.Rapp.elim",
      "kind": "def",
-     "line": 680,
+     "line": 688,
      "doc": "",
      "statement": "protected def elim : Rapp → RappData Goal MVarCluster",
      "sorry": false
@@ -9497,7 +9497,7 @@
     {
      "name": "Aesop.Rapp.modify",
      "kind": "def",
-     "line": 684,
+     "line": 692,
      "doc": "",
      "statement": "protected def modify (f : RappData Goal MVarCluster → RappData Goal MVarCluster)\n    (r : Rapp) : Rapp",
      "sorry": false
@@ -9505,7 +9505,7 @@
     {
      "name": "Aesop.Rapp.id",
      "kind": "def",
-     "line": 689,
+     "line": 697,
      "doc": "",
      "statement": "def id (r : Rapp) : RappId",
      "sorry": false
@@ -9513,7 +9513,7 @@
     {
      "name": "Aesop.Rapp.parent",
      "kind": "def",
-     "line": 693,
+     "line": 701,
      "doc": "",
      "statement": "def parent (r : Rapp) : GoalRef",
      "sorry": false
@@ -9521,7 +9521,7 @@
     {
      "name": "Aesop.Rapp.children",
      "kind": "def",
-     "line": 697,
+     "line": 705,
      "doc": "",
      "statement": "def children (r : Rapp) : Array MVarClusterRef",
      "sorry": false
@@ -9529,7 +9529,7 @@
     {
      "name": "Aesop.Rapp.state",
      "kind": "def",
-     "line": 701,
+     "line": 709,
      "doc": "",
      "statement": "def state (r : Rapp) : NodeState",
      "sorry": false
@@ -9537,7 +9537,7 @@
     {
      "name": "Aesop.Rapp.isIrrelevant",
      "kind": "def",
-     "line": 705,
+     "line": 713,
      "doc": "",
      "statement": "def isIrrelevant (r : Rapp) : Bool",
      "sorry": false
@@ -9545,7 +9545,7 @@
     {
      "name": "Aesop.Rapp.appliedRule",
      "kind": "def",
-     "line": 709,
+     "line": 717,
      "doc": "",
      "statement": "def appliedRule (r : Rapp) : RegularRule",
      "sorry": false
@@ -9553,7 +9553,7 @@
     {
      "name": "Aesop.Rapp.scriptSteps?",
      "kind": "def",
-     "line": 713,
+     "line": 721,
      "doc": "",
      "statement": "def scriptSteps? (r : Rapp) : Option (Array Script.LazyStep)",
      "sorry": false
@@ -9561,7 +9561,7 @@
     {
      "name": "Aesop.Rapp.originalSubgoals",
      "kind": "def",
-     "line": 717,
+     "line": 725,
      "doc": "",
      "statement": "def originalSubgoals (r : Rapp) : Array MVarId",
      "sorry": false
@@ -9569,7 +9569,7 @@
     {
      "name": "Aesop.Rapp.successProbability",
      "kind": "def",
-     "line": 721,
+     "line": 729,
      "doc": "",
      "statement": "def successProbability (r : Rapp) : Percent",
      "sorry": false
@@ -9577,7 +9577,7 @@
     {
      "name": "Aesop.Rapp.metaState",
      "kind": "def",
-     "line": 725,
+     "line": 733,
      "doc": "",
      "statement": "def metaState (r : Rapp) : Meta.SavedState",
      "sorry": false
@@ -9585,7 +9585,7 @@
     {
      "name": "Aesop.Rapp.introducedMVars",
      "kind": "def",
-     "line": 729,
+     "line": 737,
      "doc": "",
      "statement": "def introducedMVars (r : Rapp) : UnorderedArraySet MVarId",
      "sorry": false
@@ -9593,7 +9593,7 @@
     {
      "name": "Aesop.Rapp.assignedMVars",
      "kind": "def",
-     "line": 733,
+     "line": 741,
      "doc": "",
      "statement": "def assignedMVars (r : Rapp) : UnorderedArraySet MVarId",
      "sorry": false
@@ -9601,7 +9601,7 @@
     {
      "name": "Aesop.Rapp.setId",
      "kind": "def",
-     "line": 737,
+     "line": 745,
      "doc": "",
      "statement": "def setId (id : RappId) (r : Rapp) : Rapp",
      "sorry": false
@@ -9609,7 +9609,7 @@
     {
      "name": "Aesop.Rapp.setParent",
      "kind": "def",
-     "line": 741,
+     "line": 749,
      "doc": "",
      "statement": "def setParent (parent : GoalRef) (r : Rapp) : Rapp",
      "sorry": false
@@ -9617,7 +9617,7 @@
     {
      "name": "Aesop.Rapp.setChildren",
      "kind": "def",
-     "line": 745,
+     "line": 753,
      "doc": "",
      "statement": "def setChildren (children : Array MVarClusterRef) (r : Rapp) : Rapp",
      "sorry": false
@@ -9625,7 +9625,7 @@
     {
      "name": "Aesop.Rapp.setState",
      "kind": "def",
-     "line": 749,
+     "line": 757,
      "doc": "",
      "statement": "def setState (state : NodeState) (r : Rapp) : Rapp",
      "sorry": false
@@ -9633,7 +9633,7 @@
     {
      "name": "Aesop.Rapp.setIsIrrelevant",
      "kind": "def",
-     "line": 753,
+     "line": 761,
      "doc": "",
      "statement": "def setIsIrrelevant (isIrrelevant : Bool) (r : Rapp) : Rapp",
      "sorry": false
@@ -9641,7 +9641,7 @@
     {
      "name": "Aesop.Rapp.setAppliedRule",
      "kind": "def",
-     "line": 757,
+     "line": 765,
      "doc": "",
      "statement": "def setAppliedRule (appliedRule : RegularRule) (r : Rapp) : Rapp",
      "sorry": false
@@ -9649,7 +9649,7 @@
     {
      "name": "Aesop.Rapp.setScriptSteps?",
      "kind": "def",
-     "line": 761,
+     "line": 769,
      "doc": "",
      "statement": "def setScriptSteps? (scriptSteps? : Option (Array Script.LazyStep)) (r : Rapp) :\n    Rapp",
      "sorry": false
@@ -9657,7 +9657,7 @@
     {
      "name": "Aesop.Rapp.setOriginalSubgoals",
      "kind": "def",
-     "line": 766,
+     "line": 774,
      "doc": "",
      "statement": "def setOriginalSubgoals (originalSubgoals : Array MVarId)\n    (r : Rapp) : Rapp",
      "sorry": false
@@ -9665,7 +9665,7 @@
     {
      "name": "Aesop.Rapp.setSuccessProbability",
      "kind": "def",
-     "line": 771,
+     "line": 779,
      "doc": "",
      "statement": "def setSuccessProbability (successProbability : Percent) (r : Rapp) : Rapp",
      "sorry": false
@@ -9673,7 +9673,7 @@
     {
      "name": "Aesop.Rapp.setMetaState",
      "kind": "def",
-     "line": 775,
+     "line": 783,
      "doc": "",
      "statement": "def setMetaState (metaState : Meta.SavedState) (r : Rapp) : Rapp",
      "sorry": false
@@ -9681,7 +9681,7 @@
     {
      "name": "Aesop.Rapp.setIntroducedMVars",
      "kind": "def",
-     "line": 779,
+     "line": 787,
      "doc": "",
      "statement": "def setIntroducedMVars (introducedMVars : UnorderedArraySet MVarId)\n    (r : Rapp) : Rapp",
      "sorry": false
@@ -9689,19 +9689,19 @@
     {
      "name": "Aesop.Rapp.setAssignedMVars",
      "kind": "def",
-     "line": 784,
+     "line": 792,
      "doc": "",
      "statement": "def setAssignedMVars (assignedMVars : UnorderedArraySet MVarId) (r : Rapp) :\n    Rapp",
      "sorry": false
     },
     {
-     "line": 800,
+     "line": 808,
      "note": "## Miscellaneous Queries"
     },
     {
      "name": "Aesop.Rapp.isSafe",
      "kind": "def",
-     "line": 802,
+     "line": 810,
      "doc": "",
      "statement": "def Rapp.isSafe (r : Rapp) : Bool",
      "sorry": false
@@ -9709,7 +9709,7 @@
     {
      "name": "Aesop.Goal.postNormGoalAndMetaState?",
      "kind": "def",
-     "line": 811,
+     "line": 819,
      "doc": "",
      "statement": "def postNormGoalAndMetaState? (g : Goal) : Option (MVarId × Meta.SavedState)",
      "sorry": false
@@ -9717,7 +9717,7 @@
     {
      "name": "Aesop.Goal.postNormGoal?",
      "kind": "def",
-     "line": 816,
+     "line": 824,
      "doc": "",
      "statement": "def postNormGoal? (g : Goal) : Option MVarId",
      "sorry": false
@@ -9725,7 +9725,7 @@
     {
      "name": "Aesop.Goal.currentGoal",
      "kind": "def",
-     "line": 819,
+     "line": 827,
      "doc": "",
      "statement": "def currentGoal (g : Goal) : MVarId",
      "sorry": false
@@ -9733,7 +9733,7 @@
     {
      "name": "Aesop.Goal.parentRapp?",
      "kind": "def",
-     "line": 822,
+     "line": 830,
      "doc": "",
      "statement": "def parentRapp? (g : Goal) : BaseIO (Option RappRef)",
      "sorry": false
@@ -9741,7 +9741,7 @@
     {
      "name": "Aesop.Goal.parentMetaState",
      "kind": "def",
-     "line": 825,
+     "line": 833,
      "doc": "",
      "statement": "def parentMetaState (g : Goal) (rootMetaState : Meta.SavedState) :\n    BaseIO Meta.SavedState",
      "sorry": false
@@ -9749,7 +9749,7 @@
     {
      "name": "Aesop.Goal.currentGoalAndMetaState",
      "kind": "def",
-     "line": 831,
+     "line": 839,
      "doc": "",
      "statement": "def currentGoalAndMetaState (g : Goal) (rootMetaState : Meta.SavedState) :\n    MetaM (MVarId × Meta.SavedState)",
      "sorry": false
@@ -9757,7 +9757,7 @@
     {
      "name": "Aesop.Goal.safeRapps",
      "kind": "def",
-     "line": 837,
+     "line": 845,
      "doc": "",
      "statement": "def safeRapps (g : Goal) : BaseIO (Array RappRef)",
      "sorry": false
@@ -9765,7 +9765,7 @@
     {
      "name": "Aesop.Goal.hasSafeRapp",
      "kind": "def",
-     "line": 840,
+     "line": 848,
      "doc": "",
      "statement": "def hasSafeRapp (g : Goal) : BaseIO Bool",
      "sorry": false
@@ -9773,7 +9773,7 @@
     {
      "name": "Aesop.Goal.isUnsafeExhausted",
      "kind": "def",
-     "line": 843,
+     "line": 851,
      "doc": "",
      "statement": "def isUnsafeExhausted (g : Goal) : Bool",
      "sorry": false
@@ -9781,7 +9781,7 @@
     {
      "name": "Aesop.Goal.isExhausted",
      "kind": "def",
-     "line": 846,
+     "line": 854,
      "doc": "",
      "statement": "def isExhausted (g : Goal) : BaseIO Bool",
      "sorry": false
@@ -9789,7 +9789,7 @@
     {
      "name": "Aesop.Goal.isActive",
      "kind": "def",
-     "line": 849,
+     "line": 857,
      "doc": "",
      "statement": "def isActive (g : Goal) : BaseIO Bool",
      "sorry": false
@@ -9797,7 +9797,7 @@
     {
      "name": "Aesop.Goal.hasProvableRapp",
      "kind": "def",
-     "line": 852,
+     "line": 860,
      "doc": "",
      "statement": "def hasProvableRapp (g : Goal) : BaseIO Bool",
      "sorry": false
@@ -9805,7 +9805,7 @@
     {
      "name": "Aesop.Goal.firstProvenRapp?",
      "kind": "def",
-     "line": 855,
+     "line": 863,
      "doc": "",
      "statement": "def firstProvenRapp? (g : Goal) : BaseIO (Option RappRef)",
      "sorry": false
@@ -9813,7 +9813,7 @@
     {
      "name": "Aesop.Goal.hasMVar",
      "kind": "def",
-     "line": 859,
+     "line": 867,
      "doc": "",
      "statement": "def hasMVar (g : Goal) : Bool",
      "sorry": false
@@ -9821,7 +9821,7 @@
     {
      "name": "Aesop.Goal.priority",
      "kind": "def",
-     "line": 862,
+     "line": 870,
      "doc": "",
      "statement": "def priority (g : Goal) : Percent",
      "sorry": false
@@ -9829,7 +9829,7 @@
     {
      "name": "Aesop.Goal.isNormal",
      "kind": "def",
-     "line": 865,
+     "line": 873,
      "doc": "",
      "statement": "def isNormal (g : Goal) : Bool",
      "sorry": false
@@ -9837,7 +9837,7 @@
     {
      "name": "Aesop.Goal.originalGoalId",
      "kind": "def",
-     "line": 868,
+     "line": 876,
      "doc": "",
      "statement": "def originalGoalId (g : Goal) : GoalId",
      "sorry": false
@@ -9845,7 +9845,7 @@
     {
      "name": "Aesop.Goal.isRoot",
      "kind": "def",
-     "line": 871,
+     "line": 879,
      "doc": "",
      "statement": "def isRoot (g : Goal) : BaseIO Bool",
      "sorry": false
@@ -9853,7 +9853,7 @@
     {
      "name": "Aesop.Rapp.introducesMVar",
      "kind": "def",
-     "line": 879,
+     "line": 887,
      "doc": "",
      "statement": "def introducesMVar (r : Rapp) : Bool",
      "sorry": false
@@ -9861,7 +9861,7 @@
     {
      "name": "Aesop.Rapp.parentPostNormMetaState",
      "kind": "def",
-     "line": 882,
+     "line": 890,
      "doc": "",
      "statement": "def parentPostNormMetaState (r : Rapp) (rootMetaState : Meta.SavedState) :\n    BaseIO Meta.SavedState",
      "sorry": false
@@ -9869,7 +9869,7 @@
     {
      "name": "Aesop.Rapp.foldSubgoalsM",
      "kind": "def",
-     "line": 886,
+     "line": 894,
      "doc": "",
      "statement": "def foldSubgoalsM [Monad m] [MonadLiftT (ST IO.RealWorld) m] (init : σ)\n    (f : σ → GoalRef → m σ) (r : Rapp) : m σ",
      "sorry": false
@@ -9877,7 +9877,7 @@
     {
      "name": "Aesop.Rapp.forSubgoalsM",
      "kind": "def",
-     "line": 891,
+     "line": 899,
      "doc": "",
      "statement": "def forSubgoalsM [Monad m] [MonadLiftT (ST IO.RealWorld) m]\n    (f : GoalRef → m Unit) (r : Rapp) : m Unit",
      "sorry": false
@@ -9885,7 +9885,7 @@
     {
      "name": "Aesop.Rapp.subgoals",
      "kind": "def",
-     "line": 895,
+     "line": 903,
      "doc": "",
      "statement": "def subgoals [Monad m] [MonadLiftT (ST IO.RealWorld) m] (r : Rapp) :\n    m (Array GoalRef)",
      "sorry": false
@@ -9893,7 +9893,7 @@
     {
      "name": "Aesop.Rapp.depth",
      "kind": "def",
-     "line": 899,
+     "line": 907,
      "doc": "",
      "statement": "def depth (r : Rapp) : BaseIO Nat",
      "sorry": false
@@ -9901,7 +9901,7 @@
     {
      "name": "Aesop.MVarCluster.provenGoal?",
      "kind": "def",
-     "line": 907,
+     "line": 915,
      "doc": "",
      "statement": "def provenGoal? (c : MVarCluster) : BaseIO (Option GoalRef)",
      "sorry": false
@@ -9909,7 +9909,7 @@
     {
      "name": "Aesop.RappRef.getChildAuxDeclNameGenerator",
      "kind": "def",
-     "line": 918,
+     "line": 926,
      "doc": "Get a `DeclNameGenerator` for auxiliary declarations that can be used by\nchildren of this rapp. Successive calls to this function return\n`DeclNameGenerators` that are guaranteed to generate distinct names.",
      "statement": "def getChildAuxDeclNameGenerator (r : RappRef) : BaseIO DeclNameGenerator",
      "sorry": false
