@@ -1,0 +1,29 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "Batteries",
+ "repo": "leanprover-community/batteries",
+ "rev": "208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4",
+ "module": "Batteries.Data.Float.Scale",
+ "file": "Batteries/Data/Float/Scale.lean",
+ "public": [
+  {"name": "Float.twoPow", "kind": "def", "line": 33},
+  {"name": "Float.exponent", "kind": "def", "line": 43},
+  {"name": "Float.exponent?", "kind": "def", "line": 49},
+  {"name": "Float.exponent!", "kind": "def", "line": 53},
+  {"name": "Float.ldexp", "kind": "def", "line": 62},
+  {"name": "Float.exponent?_eq_some", "kind": "theorem", "line": 76},
+  {"name": "Float.exponent?_eq_none", "kind": "theorem", "line": 79},
+  {"name": "Float.exponent!_eq", "kind": "theorem", "line": 82},
+  {"name": "Float32.twoPow", "kind": "def", "line": 89},
+  {"name": "Float32.exponent", "kind": "def", "line": 99},
+  {"name": "Float32.exponent?", "kind": "def", "line": 104},
+  {"name": "Float32.exponent!", "kind": "def", "line": 107},
+  {"name": "Float32.ldexp", "kind": "def", "line": 111},
+  {"name": "Float32.exponent?_eq_some", "kind": "theorem", "line": 125},
+  {"name": "Float32.exponent?_eq_none", "kind": "theorem", "line": 128},
+  {"name": "Float32.exponent!_eq", "kind": "theorem", "line": 131}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

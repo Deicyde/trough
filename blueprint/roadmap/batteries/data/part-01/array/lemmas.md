@@ -7,11 +7,11 @@ proof: formalized
 
 # Array/Lemmas
 
-`Batteries.Data.Array.Lemmas`, in [Batteries/Data/Array/Lemmas.lean](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean), by Mario Carneiro, Gabriel Ebner.
+`Batteries.Data.Array.Lemmas`, in [Batteries/Data/Array/Lemmas.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean), by Mario Carneiro, Gabriel Ebner.
 
 > ### equalSet
 
-`Array.equalSet_eq_true` (theorem, [line 19](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L19))
+`Array.equalSet_eq_true` (theorem, [line 19](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L19))
 
 ```lean
 theorem equalSet_eq_true [BEq α] [LawfulBEq α] (xs ys : Array α) :
@@ -20,7 +20,7 @@ theorem equalSet_eq_true [BEq α] [LawfulBEq α] (xs ys : Array α) :
 
 > ### idxOf?
 
-`Array.idxOf?_toList` (theorem, [line 27](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L27))
+`Array.idxOf?_toList` (theorem, [line 27](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L27))
 
 ```lean
 theorem idxOf?_toList [BEq α] {a : α} {l : Array α} :
@@ -29,21 +29,21 @@ theorem idxOf?_toList [BEq α] {a : α} {l : Array α} :
 
 > ### erase
 
-`Array.toList_erase` (theorem, [line 34](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L34))
+`Array.toList_erase` (theorem, [line 34](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L34))
 
 ```lean
 theorem toList_erase [BEq α] (l : Array α) (a : α) :
     (l.erase a).toList = l.toList.erase a
 ```
 
-`Array.size_eraseIdxIfInBounds` (theorem, [line 39](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L39))
+`Array.size_eraseIdxIfInBounds` (theorem, [line 39](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L39))
 
 ```lean
 theorem size_eraseIdxIfInBounds (a : Array α) (i : Nat) :
     (a.eraseIdxIfInBounds i).size = if i < a.size then a.size-1 else a.size
 ```
 
-`Array.toList_drop` (theorem, [line 43](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L43))
+`Array.toList_drop` (theorem, [line 43](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L43))
 
 ```lean
 theorem toList_drop (as: Array α) (n : Nat) :
@@ -52,7 +52,7 @@ theorem toList_drop (as: Array α) (n : Nat) :
 
 > ### back
 
-`Array.back_push` (theorem, [line 49](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L49))
+`Array.back_push` (theorem, [line 49](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L49))
 
 ```lean
 theorem back_push {xs : Array α} {x : α} : (xs.push x).back = x
@@ -68,28 +68,28 @@ theorem back_push {xs : Array α} {x : α} : (xs.push x).back = x
 
 > ### extract
 
-`Array.extract_empty_of_start_eq_stop` (theorem, [line 62](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L62))
+`Array.extract_empty_of_start_eq_stop` (theorem, [line 62](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L62))
 
 ```lean
 theorem extract_empty_of_start_eq_stop {a : Array α} :
     a.extract i i = #[]
 ```
 
-`Array.extract_append_of_stop_le_size_left` (theorem, [line 65](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L65))
+`Array.extract_append_of_stop_le_size_left` (theorem, [line 65](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L65))
 
 ```lean
 theorem extract_append_of_stop_le_size_left {a b : Array α} (h : j ≤ a.size) :
     (a ++ b).extract i j = a.extract i j
 ```
 
-`Array.extract_append_of_size_left_le_start` (theorem, [line 68](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L68))
+`Array.extract_append_of_size_left_le_start` (theorem, [line 68](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L68))
 
 ```lean
 theorem extract_append_of_size_left_le_start {a b : Array α} (h : a.size ≤ i) :
     (a ++ b).extract i j = b.extract (i - a.size) (j - a.size)
 ```
 
-`Array.extract_eq_of_size_le_stop` (theorem, [line 72](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L72))
+`Array.extract_eq_of_size_le_stop` (theorem, [line 72](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L72))
 
 ```lean
 theorem extract_eq_of_size_le_stop {a : Array α} (h : a.size ≤ j) :
@@ -98,7 +98,7 @@ theorem extract_eq_of_size_le_stop {a : Array α} (h : a.size ≤ j) :
 
 > ### swapIfInBounds
 
-`Array.toList_swapIfInBounds` (theorem, [line 76](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean#L76))
+`Array.toList_swapIfInBounds` (theorem, [line 76](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean#L76))
 
 ```lean
 theorem toList_swapIfInBounds {a : Array α} :
@@ -116,5 +116,5 @@ theorem toList_swapIfInBounds {a : Array α} :
 
 ## Sources
 
-- [Batteries/Data/Array/Lemmas.lean at 7ff8340f](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/Array/Lemmas.lean)
+- [Batteries/Data/Array/Lemmas.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/Array/Lemmas.lean)
 - [Declaration ledger](../../../../../sources/batteries/Batteries.Data.Array.Lemmas.json)

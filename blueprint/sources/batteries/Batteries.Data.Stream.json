@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "Batteries",
  "repo": "leanprover-community/batteries",
- "rev": "7ff8340f517efe4a0ffb8c43926d8e464bfe982b",
+ "rev": "208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4",
  "module": "Batteries.Data.Stream",
  "file": "Batteries/Data/Stream.lean",
  "public": [
@@ -17,8 +17,16 @@
   {"name": "Std.Stream.snd_takeTR_loop", "kind": "theorem", "line": 67},
   {"name": "Std.Stream.snd_takeTR", "kind": "theorem", "line": 73},
   {"name": "Std.Stream.take_eq_takeTR", "kind": "theorem", "line": 76},
-  {"name": "Std.List.stream_drop_eq_drop", "kind": "theorem", "line": 81},
-  {"name": "Std.List.stream_take_eq_take_drop", "kind": "theorem", "line": 89}
+  {"name": "Std.Stream.drop_zero", "kind": "theorem", "line": 79},
+  {"name": "Std.Stream.drop_of_next?_eq_none", "kind": "theorem", "line": 81},
+  {"name": "Std.Stream.drop_succ_of_next?_eq_some", "kind": "theorem", "line": 85},
+  {"name": "Std.Stream.drop_drop", "kind": "theorem", "line": 89},
+  {"name": "List.stream_drop_eq_drop", "kind": "theorem", "line": 101},
+  {"name": "List.stream_take_eq_take_drop", "kind": "theorem", "line": 109},
+  {"name": "Subarray.next?_toList", "kind": "theorem", "line": 118},
+  {"name": "Subarray.stop_of_next?_eq_some", "kind": "theorem", "line": 131},
+  {"name": "Std.List.stream_drop_eq_drop", "kind": "theorem", "line": 140},
+  {"name": "Std.List.stream_take_eq_take_drop", "kind": "theorem", "line": 144}
  ],
  "private": [],
  "missing": [],

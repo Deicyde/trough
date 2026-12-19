@@ -7,9 +7,9 @@ proof: formalized
 
 # `exact` tactic (`MetaM` version)
 
-`Batteries.Tactic.Exact`, in [Batteries/Tactic/Exact.lean](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Tactic/Exact.lean), by Mario Carneiro.
+`Batteries.Tactic.Exact`, in [Batteries/Tactic/Exact.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Tactic/Exact.lean), by Mario Carneiro.
 
-`Lean.MVarId.assignIfDefEq` (definition, [line 20](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Tactic/Exact.lean#L20))
+`Lean.MVarId.assignIfDefEq` (definition, [line 20](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Tactic/Exact.lean#L20))
 
 > `MetaM` version of `Lean.Elab.Tactic.evalExact`: add `mvarId := x` to the metavariable assignment.
 > This method wraps `Lean.MVarId.assign`, checking whether `mvarId` is already assigned, and whether
@@ -25,5 +25,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Tactic/Exact.lean at 7ff8340f](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Tactic/Exact.lean)
+- [Batteries/Tactic/Exact.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Tactic/Exact.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Tactic.Exact.json)

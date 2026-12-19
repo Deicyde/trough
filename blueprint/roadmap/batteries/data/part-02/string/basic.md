@@ -7,9 +7,9 @@ proof: formalized
 
 # String/Basic
 
-`Batteries.Data.String.Basic`, in [Batteries/Data/String/Basic.lean](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/String/Basic.lean), by Jannis Limperg, James Gallicchio, F. G. Dorais.
+`Batteries.Data.String.Basic`, in [Batteries/Data/String/Basic.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/String/Basic.lean), by Jannis Limperg, James Gallicchio, F. G. Dorais.
 
-`String.count` (definition, [line 15](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/String/Basic.lean#L15))
+`String.count` (definition, [line 15](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/String/Basic.lean#L15))
 
 > Count the occurrences of a character in a string.
 
@@ -17,7 +17,7 @@ proof: formalized
 def count (s : String) (c : Char) : Nat
 ```
 
-`String.toAsciiByteArray` (definition, [line 25](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/String/Basic.lean#L25))
+`String.toAsciiByteArray` (definition, [line 25](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/String/Basic.lean#L25))
 
 > Convert a string of assumed-ASCII characters into a byte array.
 > (If any characters are non-ASCII they will be reduced modulo 256.)
@@ -35,5 +35,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Data/String/Basic.lean at 7ff8340f](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Data/String/Basic.lean)
+- [Batteries/Data/String/Basic.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/String/Basic.lean)
 - [Declaration ledger](../../../../../sources/batteries/Batteries.Data.String.Basic.json)

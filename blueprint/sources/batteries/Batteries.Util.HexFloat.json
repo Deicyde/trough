@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "Batteries",
+ "repo": "leanprover-community/batteries",
+ "rev": "208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4",
+ "module": "Batteries.Util.HexFloat",
+ "file": "Batteries/Util/HexFloat.lean",
+ "public": [
+  {"name": "Batteries.HexFloat.parse", "kind": "def", "line": 28},
+  {"name": "Batteries.HexFloat.toBits", "kind": "def", "line": 60},
+  {"name": "Batteries.HexFloat.bits64", "kind": "def", "line": 86},
+  {"name": "Batteries.HexFloat.bits32", "kind": "def", "line": 91}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

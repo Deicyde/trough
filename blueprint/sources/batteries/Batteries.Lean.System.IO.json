@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "Batteries",
  "repo": "leanprover-community/batteries",
- "rev": "7ff8340f517efe4a0ffb8c43926d8e464bfe982b",
+ "rev": "208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4",
  "module": "Batteries.Lean.System.IO",
  "file": "Batteries/Lean/System/IO.lean",
  "public": [

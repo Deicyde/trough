@@ -1,6 +1,6 @@
 {
  "schema": "trough-batteries/v1",
- "rev": "7ff8340f517efe4a0ffb8c43926d8e464bfe982b",
+ "rev": "208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4",
  "readme": [
   "The \"batteries included\" extended library for Lean 4. This is a collection of data structures and tactics intended for use by both computer-science applications and mathematics applications of Lean 4."
  ],
@@ -5964,7 +5964,7 @@
      "kind": "theorem",
      "line": 21,
      "doc": "",
-     "statement": "theorem toNat_ofNatAux {n : Nat} (h : n.isValidChar) : toNat (ofNatAux n h) = n",
+     "statement": "theorem toNat_ofNatAux {n : Nat} (h : n.IsValidChar) : toNat (ofNatAux n h) = n",
      "sorry": false
     },
     {
@@ -5972,7 +5972,7 @@
      "kind": "theorem",
      "line": 24,
      "doc": "",
-     "statement": "theorem toNat_ofNat (n : Nat) : toNat (ofNat n) = if n.isValidChar then n else 0",
+     "statement": "theorem toNat_ofNat (n : Nat) : toNat (ofNat n) = if n.IsValidChar then n else 0",
      "sorry": false
     },
     {
@@ -5980,7 +5980,7 @@
      "kind": "theorem",
      "line": 30,
      "doc": "",
-     "statement": "theorem val_ofNat (hn : Nat.isValidChar n) : (ofNat n).val = UInt32.ofNat n",
+     "statement": "theorem val_ofNat (hn : Nat.IsValidChar n) : (ofNat n).val = UInt32.ofNat n",
      "sorry": false
     },
     {
@@ -6172,7 +6172,7 @@
      "kind": "theorem",
      "line": 194,
      "doc": "",
-     "statement": "theorem forall_toNat_lt_iff {n : Nat} {P : Char → Prop} :\n    (∀ c : Char, c.toNat < n → P c) ↔ ∀ k, k < n → ∀ h : k.isValidChar, P (.ofNatAux k h)",
+     "statement": "theorem forall_toNat_lt_iff {n : Nat} {P : Char → Prop} :\n    (∀ c : Char, c.toNat < n → P c) ↔ ∀ k, k < n → ∀ h : k.IsValidChar, P (.ofNatAux k h)",
      "sorry": false
     },
     {
@@ -6180,7 +6180,7 @@
      "kind": "theorem",
      "line": 204,
      "doc": "",
-     "statement": "theorem exists_toNat_lt_iff {n : Nat} {P : Char → Prop} :\n    (∃ c : Char, c.toNat < n ∧ P c) ↔ ∃ k, k < n ∧ ∃ h : k.isValidChar, P (.ofNatAux k h)",
+     "statement": "theorem exists_toNat_lt_iff {n : Nat} {P : Char → Prop} :\n    (∃ c : Char, c.toNat < n ∧ P c) ↔ ∃ k, k < n ∧ ∃ h : k.IsValidChar, P (.ofNatAux k h)",
      "sorry": false
     },
     {
@@ -8857,6 +8857,132 @@
    ]
   },
   {
+   "module": "Batteries.Data.Float.Convert",
+   "file": "Batteries/Data/Float/Convert.lean",
+   "copyright": "",
+   "authors": "",
+   "title": "Conversions between `Float32` and `Float`",
+   "doc": "Core's `Float32.toFloat` and `Float.toFloat32` are opaque external functions, so they have no\nlogical model and don't reduce in the kernel. The conversions here work on the bit patterns with\n`toBits`, `ofBits` and unsigned integer arithmetic only, so they have a logical model:\n\n* `Float32.toFloatExact` is the exact conversion from binary32 to binary64;\n* `Float.toFloat32RN` converts from binary64 to binary32, rounding to nearest with ties to even,\n  including results in the subnormal range and overflow to infinity.\n\nBoth agree with the IEEE 754-2019 §5.4.2 `convertFormat` operations, and so with the C casts.\nSince the logical model of Lean's floats has a single canonical `NaN`, every `NaN` input is\nmapped to the canonical quiet `NaN` of the target format, and its sign and payload are not kept.",
+   "items": [
+    {
+     "name": "Float32.toFloatExact",
+     "kind": "def",
+     "line": 32,
+     "doc": "Converts a `Float32` to a `Float`. The conversion is exact: every binary32 value is a binary64\nvalue. `NaN` is mapped to the canonical `NaN`.\n\nUnlike core's `Float32.toFloat`, this function has a logical model.",
+     "statement": "public def toFloatExact (x : Float32) : Float",
+     "sorry": false
+    },
+    {
+     "name": "Float.toFloat32RN",
+     "kind": "def",
+     "line": 57,
+     "doc": "Converts a `Float` to a `Float32`, rounding to nearest with ties to even. Values of magnitude at\nleast `2 ^ 128 - 2 ^ 103` overflow to infinity, and results below the normal range are rounded\nonce to a subnormal or zero. `NaN` is mapped to the canonical `NaN`.\n\nUnlike core's `Float.toFloat32`, this function has a logical model.",
+     "statement": "public def toFloat32RN (x : Float) : Float32",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "Batteries.Data.Float.Elementary",
+   "file": "Batteries/Data/Float/Elementary.lean",
+   "copyright": "",
+   "authors": "",
+   "title": "Elementary functions for `Float` and `Float32` missing from core",
+   "doc": "* `hypot x y`, `sqrt (x * x + y * y)` without undue overflow or underflow, as in IEEE 754-2019\n  §9.2 and C. It uses only arithmetic with a logical model.\n* `expm1 x = exp x - 1`, accurate also for small `x`. It is computed from core's `exp` and `log`,\n  which are opaque external functions.\n\n## References\n\n* [IEEE754] *IEEE Standard for Floating-Point Arithmetic*, IEEE Std 754-2019.\n* [Borges2020] C. F. Borges, *Algorithm 1014: An Improved Algorithm for `hypot(x, y)`*, ACM\n  Transactions on Mathematical Software 47 (2020), no. 1, Article 9, doi:10.1145/3428446.\n* [Higham2002] N. J. Higham, *Accuracy and Stability of Numerical Algorithms*, 2nd ed., SIAM,\n  2002.",
+   "items": [
+    {
+     "name": "Float.hypotCore",
+     "kind": "def",
+     "line": 35,
+     "doc": "`sqrt (a * a + b * b)` for `a ≥ b ≥ 0` in a range where the squares neither overflow nor\nunderflow, with the fused multiply-add correction step of [Borges2020], which makes the result\ncorrectly rounded in almost all cases.",
+     "statement": "public def hypotCore (a b : Float) : Float",
+     "sorry": false
+    },
+    {
+     "name": "Float.hypot",
+     "kind": "def",
+     "line": 46,
+     "doc": "`sqrt (x * x + y * y)` without undue overflow or underflow, nearly always correctly rounded\n[Borges2020]. As in [IEEE754, 9.2] and C, the result is `inf` when either argument is infinite,\neven if the other one is `NaN`. Arguments outside `[2 ^ (-500), 2 ^ 500]` are scaled by powers\nof two first.",
+     "statement": "public def hypot (x y : Float) : Float",
+     "sorry": false
+    },
+    {
+     "name": "Float.expm1",
+     "kind": "def",
+     "line": 64,
+     "doc": "`exp x - 1`, accurate also when `x` is small, by Kahan's method [Higham2002, §1.14.1]:\n`exp x - 1 = (u - 1) * (x / log u)` with `u = fl(exp x)`, since the rounding error of `u`\ncancels out in the quotient.",
+     "statement": "public def expm1 (x : Float) : Float",
+     "sorry": false
+    },
+    {
+     "name": "Float32.hypotCore",
+     "kind": "def",
+     "line": 74,
+     "doc": "",
+     "statement": "public def hypotCore (a b : Float32) : Float32",
+     "sorry": false
+    },
+    {
+     "name": "Float32.hypot",
+     "kind": "def",
+     "line": 85,
+     "doc": "`sqrt (x * x + y * y)` without undue overflow or underflow, nearly always correctly rounded\n[Borges2020]. As in [IEEE754, 9.2] and C, the result is `inf` when either argument is infinite,\neven if the other one is `NaN`. Arguments outside `[2 ^ (-50), 2 ^ 50]` are scaled by powers of\ntwo first.",
+     "statement": "public def hypot (x y : Float32) : Float32",
+     "sorry": false
+    },
+    {
+     "name": "Float32.expm1",
+     "kind": "def",
+     "line": 98,
+     "doc": "",
+     "statement": "public def expm1 (x : Float32) : Float32",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "Batteries.Data.Float.ErrorFree",
+   "file": "Batteries/Data/Float/ErrorFree.lean",
+   "copyright": "",
+   "authors": "",
+   "title": "Error-free transformations for `Float` and `Float32`",
+   "doc": "The rounding error of a sum or a product of two floating-point numbers is itself a\nfloating-point number, when nothing overflows (and, for products, nothing underflows). `twoSum`\ncomputes the rounded sum with its error, and `mulErr` the error of a product, with a fused\nmultiply-add. They are the building blocks of compensated algorithms, such as Kahan's\nalgorithm for `a * b - c * d` [JeannerodLouvetMuller2013] and compensated summation.\n\n## References\n\n* [Knuth1997] D. E. Knuth, *The Art of Computer Programming, Volume 2: Seminumerical\n  Algorithms*, 3rd ed., Addison-Wesley, 1997.\n* [JeannerodLouvetMuller2013] C.-P. Jeannerod, N. Louvet and J.-M. Muller, *Further analysis of\n  Kahan's algorithm for the accurate computation of 2 × 2 determinants*, Mathematics of\n  Computation 82 (2013), no. 284, 2245–2264.",
+   "items": [
+    {
+     "name": "Float.mulErr",
+     "kind": "def",
+     "line": 33,
+     "doc": "The rounding error `p * q - fl(p * q)` of a product, computed with a fused multiply-add. It is\nexact when `p * q` neither overflows nor underflows, and infinite or `NaN` when `p * q`\noverflows.",
+     "statement": "public def mulErr (p q : Float) : Float",
+     "sorry": false
+    },
+    {
+     "name": "Float.twoSum",
+     "kind": "def",
+     "line": 39,
+     "doc": "`(s, e)` with `s = fl(a + b)` and `s + e = a + b` exactly, when nothing overflows. This is the\nTwoSum algorithm of [Knuth1997, §4.2.2, Theorem B], which needs no comparison of `a` and `b`.",
+     "statement": "public def twoSum (a b : Float) : Float × Float",
+     "sorry": false
+    },
+    {
+     "name": "Float32.mulErr",
+     "kind": "def",
+     "line": 49,
+     "doc": "",
+     "statement": "public def mulErr (p q : Float32) : Float32",
+     "sorry": false
+    },
+    {
+     "name": "Float32.twoSum",
+     "kind": "def",
+     "line": 52,
+     "doc": "",
+     "statement": "public def twoSum (a b : Float32) : Float32 × Float32",
+     "sorry": false
+    }
+   ]
+  },
+  {
    "module": "Batteries.Data.Float.Lemmas",
    "file": "Batteries/Data/Float/Lemmas.lean",
    "copyright": "",
@@ -9430,7 +9556,7 @@
     {
      "name": "Float.Model.UnpackedFloat.pack_unpack_of_valid",
      "kind": "theorem",
-     "line": 113,
+     "line": 115,
      "doc": "",
      "statement": "theorem pack_unpack_of_valid {spec : Format} {b : BitVec spec.numBits}\n    (hvalid : spec.Valid b) : (unpack spec b).pack spec = b",
      "sorry": false
@@ -9438,7 +9564,7 @@
     {
      "name": "Float.Model.UnpackedFloat.unpack_inj_of_valid",
      "kind": "theorem",
-     "line": 118,
+     "line": 120,
      "doc": "",
      "statement": "theorem unpack_inj_of_valid {spec : Format} {b b' : BitVec spec.numBits}\n    (hb : spec.Valid b) (hb' : spec.Valid b') :\n    unpack spec b = unpack spec b' ↔ b = b'",
      "sorry": false
@@ -9446,7 +9572,7 @@
     {
      "name": "Float.Model.UnpackedFloat.isNaNBits_packedNaN",
      "kind": "theorem",
-     "line": 127,
+     "line": 129,
      "doc": "",
      "statement": "theorem isNaNBits_packedNaN {spec : Format} : isNaNBits (packedNaN spec)",
      "sorry": false
@@ -9454,7 +9580,7 @@
     {
      "name": "Float.Model.UnpackedFloat.unpack_packedNaN",
      "kind": "theorem",
-     "line": 135,
+     "line": 137,
      "doc": "",
      "statement": "theorem unpack_packedNaN {spec : Format} : unpack spec (packedNaN spec) = notANumber",
      "sorry": false
@@ -9462,7 +9588,7 @@
     {
      "name": "Float.Model.UnpackedFloat.unpack_packedZero",
      "kind": "theorem",
-     "line": 141,
+     "line": 143,
      "doc": "",
      "statement": "theorem unpack_packedZero {spec : Format} {sign : Sign} :\n    unpack spec (packedZero spec sign) = .zero sign",
      "sorry": false
@@ -9470,7 +9596,7 @@
     {
      "name": "Float.Model.UnpackedFloat.isNaN_iff",
      "kind": "theorem",
-     "line": 146,
+     "line": 148,
      "doc": "",
      "statement": "theorem isNaN_iff : isNaN x ↔ x = notANumber",
      "sorry": false
@@ -9478,7 +9604,7 @@
     {
      "name": "Float.Model.UnpackedFloat.unpack_eq_notANumber_iff_of_valid",
      "kind": "theorem",
-     "line": 149,
+     "line": 151,
      "doc": "",
      "statement": "theorem unpack_eq_notANumber_iff_of_valid {spec : Format} {b : BitVec spec.numBits}\n    (hvalid : spec.Valid b) : unpack spec b = notANumber ↔ b = packedNaN spec",
      "sorry": false
@@ -9486,7 +9612,7 @@
     {
      "name": "Float.Model.UnpackedFloat.unpack_eq_zero_iff_of_valid",
      "kind": "theorem",
-     "line": 153,
+     "line": 155,
      "doc": "",
      "statement": "theorem unpack_eq_zero_iff_of_valid {spec : Format} {sign : Sign} {b : BitVec spec.numBits}\n    (hvalid : spec.Valid b) : unpack spec b = zero sign ↔ b = packedZero spec sign",
      "sorry": false
@@ -9494,7 +9620,7 @@
     {
      "name": "Float.Model.UnpackedFloat.isNaN_unpack_iff_of_valid",
      "kind": "theorem",
-     "line": 157,
+     "line": 159,
      "doc": "",
      "statement": "theorem isNaN_unpack_iff_of_valid {spec : Format} {b : BitVec spec.numBits}\n    (hvalid : spec.Valid b) : (unpack spec b).isNaN ↔ b = packedNaN spec",
      "sorry": false
@@ -9502,7 +9628,7 @@
     {
      "name": "Float.Model.UnpackedFloat.beq_iff_ne_notANumber_and_eq",
      "kind": "theorem",
-     "line": 161,
+     "line": 163,
      "doc": "",
      "statement": "theorem beq_iff_ne_notANumber_and_eq (a b : UnpackedFloat) :\n    a.beq b ↔ a ≠ notANumber ∧ b ≠ notANumber ∧\n      (a = b ∨ (a = .zero .positive ∧ b = .zero .negative) ∨\n        (a = .zero .negative ∧ b = .zero .positive))",
      "sorry": false
@@ -9510,7 +9636,7 @@
     {
      "name": "Float.Model.UnpackedFloat.unpack_beq_unpack_iff",
      "kind": "theorem",
-     "line": 169,
+     "line": 171,
      "doc": "",
      "statement": "theorem unpack_beq_unpack_iff {spec : Format} {b b' : BitVec spec.numBits}\n    (hb : spec.Valid b) (hb' : spec.Valid b') :\n    (unpack spec b).beq (unpack spec b') ↔ b ≠ packedNaN spec ∧ b' ≠ packedNaN spec ∧\n        (b = b' ∨ (b = packedZero spec .positive ∧ b' = packedZero spec .negative) ∨\n          (b = packedZero spec .negative ∧ b' = packedZero spec .positive))",
      "sorry": false
@@ -9518,7 +9644,7 @@
     {
      "name": "Float.Model.UnpackedFloat.unpack_eq_notANumber_of_isNaNBits",
      "kind": "theorem",
-     "line": 177,
+     "line": 179,
      "doc": "",
      "statement": "theorem unpack_eq_notANumber_of_isNaNBits {spec : Format} {b : BitVec spec.numBits}\n    (h : isNaNBits b) : unpack spec b = notANumber",
      "sorry": false
@@ -9526,7 +9652,7 @@
     {
      "name": "Float.Model.UnpackedFloat.unpack_pack_unpack",
      "kind": "theorem",
-     "line": 183,
+     "line": 185,
      "doc": "Unpacking forgets everything that packing an unpacked float could change.",
      "statement": "theorem unpack_pack_unpack {spec : Format} (b : BitVec spec.numBits) :\n    unpack spec (pack spec (unpack spec b)) = unpack spec b",
      "sorry": false
@@ -9534,7 +9660,7 @@
     {
      "name": "Float.toBits_inj",
      "kind": "theorem",
-     "line": 193,
+     "line": 195,
      "doc": "",
      "statement": "theorem Float.toBits_inj {f f' : Float} : f.toBits = f'.toBits ↔ f = f'",
      "sorry": false
@@ -9542,7 +9668,7 @@
     {
      "name": "Float32.toBits_inj",
      "kind": "theorem",
-     "line": 196,
+     "line": 198,
      "doc": "",
      "statement": "theorem Float32.toBits_inj {f f' : Float32} : f.toBits = f'.toBits ↔ f = f'",
      "sorry": false
@@ -9550,7 +9676,7 @@
     {
      "name": "Float.ofBits_toBits",
      "kind": "theorem",
-     "line": 200,
+     "line": 202,
      "doc": "",
      "statement": "theorem Float.ofBits_toBits (f : Float) : ofBits f.toBits = f",
      "sorry": false
@@ -9558,7 +9684,7 @@
     {
      "name": "Float32.ofBits_toBits",
      "kind": "theorem",
-     "line": 205,
+     "line": 207,
      "doc": "",
      "statement": "theorem Float32.ofBits_toBits (f : Float32) : ofBits f.toBits = f",
      "sorry": false
@@ -9566,7 +9692,7 @@
     {
      "name": "Float.isNaN_eq_decide_eq_nan",
      "kind": "theorem",
-     "line": 210,
+     "line": 212,
      "doc": "",
      "statement": "theorem Float.isNaN_eq_decide_eq_nan {f : Float} : isNaN f = decide (f = nan)",
      "sorry": false
@@ -9574,7 +9700,7 @@
     {
      "name": "Float32.isNaN_eq_decide_eq_nan",
      "kind": "theorem",
-     "line": 215,
+     "line": 217,
      "doc": "",
      "statement": "theorem Float32.isNaN_eq_decide_eq_nan {f : Float32} : isNaN f = decide (f = nan)",
      "sorry": false
@@ -9582,7 +9708,7 @@
     {
      "name": "Float.beq_iff_ne_nan_and_eq",
      "kind": "theorem",
-     "line": 219,
+     "line": 221,
      "doc": "",
      "statement": "theorem Float.beq_iff_ne_nan_and_eq {f f' : Float} :\n    f == f' ↔ f ≠ nan ∧ f' ≠ nan ∧ (f = f' ∨ (f = 0 ∧ f' = -0) ∨ (f = -0 ∧ f' = 0))",
      "sorry": false
@@ -9590,7 +9716,7 @@
     {
      "name": "Float32.beq_iff_ne_nan_and_eq",
      "kind": "theorem",
-     "line": 224,
+     "line": 226,
      "doc": "",
      "statement": "theorem Float32.beq_iff_ne_nan_and_eq {f f' : Float32} :\n    f == f' ↔ f ≠ nan ∧ f' ≠ nan ∧ (f = f' ∨ (f = 0 ∧ f' = -0) ∨ (f = -0 ∧ f' = 0))",
      "sorry": false
@@ -9598,7 +9724,7 @@
     {
      "name": "Float.nan_beq_eq_false",
      "kind": "theorem",
-     "line": 230,
+     "line": 232,
      "doc": "",
      "statement": "theorem Float.nan_beq_eq_false (f : Float) : (nan == f) = false",
      "sorry": false
@@ -9606,7 +9732,7 @@
     {
      "name": "Float32.nan_beq_eq_false",
      "kind": "theorem",
-     "line": 234,
+     "line": 236,
      "doc": "",
      "statement": "theorem Float32.nan_beq_eq_false (f : Float32) : (nan == f) = false",
      "sorry": false
@@ -9614,7 +9740,7 @@
     {
      "name": "Float.beq_nan_eq_false",
      "kind": "theorem",
-     "line": 238,
+     "line": 240,
      "doc": "",
      "statement": "theorem Float.beq_nan_eq_false (f : Float) : (f == nan) = false",
      "sorry": false
@@ -9622,7 +9748,7 @@
     {
      "name": "Float32.beq_nan_eq_false",
      "kind": "theorem",
-     "line": 242,
+     "line": 244,
      "doc": "",
      "statement": "theorem Float32.beq_nan_eq_false (f : Float32) : (f == nan) = false",
      "sorry": false
@@ -9630,7 +9756,7 @@
     {
      "name": "Float.beq_self_iff",
      "kind": "theorem",
-     "line": 246,
+     "line": 248,
      "doc": "",
      "statement": "theorem Float.beq_self_iff {f : Float} : f == f ↔ f ≠ nan",
      "sorry": false
@@ -9638,7 +9764,7 @@
     {
      "name": "Float32.beq_self_iff",
      "kind": "theorem",
-     "line": 250,
+     "line": 252,
      "doc": "",
      "statement": "theorem Float32.beq_self_iff {f : Float32} : f == f ↔ f ≠ nan",
      "sorry": false
@@ -9646,7 +9772,7 @@
     {
      "name": "Float.beq_self_eq_false_iff",
      "kind": "theorem",
-     "line": 254,
+     "line": 256,
      "doc": "",
      "statement": "theorem Float.beq_self_eq_false_iff {f : Float} : (f == f) = false ↔ f = nan",
      "sorry": false
@@ -9654,7 +9780,7 @@
     {
      "name": "Float32.beq_self_eq_false_iff",
      "kind": "theorem",
-     "line": 258,
+     "line": 260,
      "doc": "",
      "statement": "theorem Float32.beq_self_eq_false_iff {f : Float32} : (f == f) = false ↔ f = nan",
      "sorry": false
@@ -9662,7 +9788,7 @@
     {
      "name": "Float.bne_eq",
      "kind": "theorem",
-     "line": 265,
+     "line": 267,
      "doc": "This theorem is true for all types but most other types have `LawfulBEq` where\n`bne_self_eq_false` or `bne_iff_ne` apply.",
      "statement": "protected theorem Float.bne_eq {f : Float} : (f != f) = (!f == f)",
      "sorry": false
@@ -9670,7 +9796,7 @@
     {
      "name": "Float32.bne_eq",
      "kind": "theorem",
-     "line": 271,
+     "line": 273,
      "doc": "This theorem is true for all types but most other types have `LawfulBEq` where\n`bne_self_eq_false` or `bne_iff_ne` apply.",
      "statement": "protected theorem Float32.bne_eq {f : Float32} : (f != f) = (!f == f)",
      "sorry": false
@@ -10597,6 +10723,144 @@
      "line": 28,
      "doc": "Convert this floating point number to a rational value,\nmapping non-finite values (`inf`, `-inf`, `nan`) to 0.",
      "statement": "protected def _root_.Float.toRat0 (a : Float) : Rat",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "Batteries.Data.Float.Scale",
+   "file": "Batteries/Data/Float/Scale.lean",
+   "copyright": "",
+   "authors": "",
+   "title": "Powers of two and scaling for `Float` and `Float32`",
+   "doc": "`twoPow n` is `2 ^ n` built from its bit pattern, `exponent? x` is the exponent of `x`\n(`logB` of IEEE 754-2019 §5.3.3 on finite nonzero numbers), and `ldexp x n` is `x * 2 ^ n`\nrounded once (`scaleB` of §5.3.3, and C's `ldexp` and `scalbn`).\n\nCore's `Float.scaleB` and `Float.frExp` are opaque external functions. The functions here are\ndefined with bit casts and multiplication only, so they have a logical model and can be reasoned\nabout.\n\n## References\n\n* [IEEE754] *IEEE Standard for Floating-Point Arithmetic*, IEEE Std 754-2019.\n* [musl] musl libc, `src/math/scalbn.c`.",
+   "items": [
+    {
+     "name": "Float.twoPow",
+     "kind": "def",
+     "line": 33,
+     "doc": "`2 ^ n`, built from its bit pattern: exact for `-1074 ≤ n ≤ 1023`, `inf` above that range and\n`0` below it.",
+     "statement": "public def twoPow (n : Int) : Float",
+     "sorry": false
+    },
+    {
+     "name": "Float.exponent",
+     "kind": "def",
+     "line": 43,
+     "doc": "The exponent of a finite nonzero `x`: the integer `e` with `2 ^ e ≤ |x| < 2 ^ (e + 1)`. This is\n`logB` of [IEEE754, 5.3.3]. Subnormal numbers get their true exponent, from `-1074` to `-1023`.",
+     "statement": "public def exponent (x : Float) (_ : (x.isFinite && x != 0) = true) : Int",
+     "sorry": false
+    },
+    {
+     "name": "Float.exponent?",
+     "kind": "def",
+     "line": 49,
+     "doc": "The exponent of `x` (see `Float.exponent`), or `none` when `x` is zero, infinite or `NaN`.",
+     "statement": "public def exponent? (x : Float) : Option Int",
+     "sorry": false
+    },
+    {
+     "name": "Float.exponent!",
+     "kind": "def",
+     "line": 53,
+     "doc": "The exponent of `x` (see `Float.exponent`). Panics when `x` is zero, infinite or `NaN`.",
+     "statement": "public def exponent! (x : Float) : Int",
+     "sorry": false
+    },
+    {
+     "name": "Float.ldexp",
+     "kind": "def",
+     "line": 62,
+     "doc": "`x * 2 ^ n`, rounded once: `scaleB` of [IEEE754, 5.3.3] and the C functions `ldexp` and\n`scalbn`. The steps are those of [musl]: when `n` is outside the range of `twoPow`, `x` is first\nscaled by a power of two that cannot round, so that only the last multiplication rounds.",
+     "statement": "public def ldexp (x : Float) (n : Int) : Float",
+     "sorry": false
+    },
+    {
+     "name": "Float.exponent?_eq_some",
+     "kind": "theorem",
+     "line": 76,
+     "doc": "",
+     "statement": "public theorem exponent?_eq_some {x : Float} (h : (x.isFinite && x != 0) = true) :\n    x.exponent? = some (x.exponent h)",
+     "sorry": false
+    },
+    {
+     "name": "Float.exponent?_eq_none",
+     "kind": "theorem",
+     "line": 79,
+     "doc": "",
+     "statement": "public theorem exponent?_eq_none {x : Float} (h : (x.isFinite && x != 0) = false) :\n    x.exponent? = none",
+     "sorry": false
+    },
+    {
+     "name": "Float.exponent!_eq",
+     "kind": "theorem",
+     "line": 82,
+     "doc": "",
+     "statement": "public theorem exponent!_eq {x : Float} (h : (x.isFinite && x != 0) = true) :\n    x.exponent! = x.exponent h",
+     "sorry": false
+    },
+    {
+     "name": "Float32.twoPow",
+     "kind": "def",
+     "line": 89,
+     "doc": "",
+     "statement": "public def twoPow (n : Int) : Float32",
+     "sorry": false
+    },
+    {
+     "name": "Float32.exponent",
+     "kind": "def",
+     "line": 99,
+     "doc": "The exponent of a finite nonzero `x`: the integer `e` with `2 ^ e ≤ |x| < 2 ^ (e + 1)`. This is\n`logB` of [IEEE754, 5.3.3]. Subnormal numbers get their true exponent, from `-149` to `-127`.",
+     "statement": "public def exponent (x : Float32) (_ : (x.isFinite && x != 0) = true) : Int",
+     "sorry": false
+    },
+    {
+     "name": "Float32.exponent?",
+     "kind": "def",
+     "line": 104,
+     "doc": "",
+     "statement": "public def exponent? (x : Float32) : Option Int",
+     "sorry": false
+    },
+    {
+     "name": "Float32.exponent!",
+     "kind": "def",
+     "line": 107,
+     "doc": "",
+     "statement": "public def exponent! (x : Float32) : Int",
+     "sorry": false
+    },
+    {
+     "name": "Float32.ldexp",
+     "kind": "def",
+     "line": 111,
+     "doc": "",
+     "statement": "public def ldexp (x : Float32) (n : Int) : Float32",
+     "sorry": false
+    },
+    {
+     "name": "Float32.exponent?_eq_some",
+     "kind": "theorem",
+     "line": 125,
+     "doc": "",
+     "statement": "public theorem exponent?_eq_some {x : Float32} (h : (x.isFinite && x != 0) = true) :\n    x.exponent? = some (x.exponent h)",
+     "sorry": false
+    },
+    {
+     "name": "Float32.exponent?_eq_none",
+     "kind": "theorem",
+     "line": 128,
+     "doc": "",
+     "statement": "public theorem exponent?_eq_none {x : Float32} (h : (x.isFinite && x != 0) = false) :\n    x.exponent? = none",
+     "sorry": false
+    },
+    {
+     "name": "Float32.exponent!_eq",
+     "kind": "theorem",
+     "line": 131,
+     "doc": "",
+     "statement": "public theorem exponent!_eq {x : Float32} (h : (x.isFinite && x != 0) = true) :\n    x.exponent! = x.exponent h",
      "sorry": false
     }
    ]
@@ -12167,24 +12431,36 @@
     },
     {
      "line": 67,
+     "note": "### infix"
+    },
+    {
+     "name": "List.infix_iff_exists_suffix_take",
+     "kind": "theorem",
+     "line": 69,
+     "doc": "",
+     "statement": "theorem infix_iff_exists_suffix_take {p l : List α} :\n    p <:+: l ↔ ∃ j ≤ l.length, p <:+ l.take j",
+     "sorry": false
+    },
+    {
+     "line": 77,
      "note": "### dropLast"
     },
     {
      "name": "List.dropLast_eq_eraseIdx",
      "kind": "theorem",
-     "line": 69,
+     "line": 79,
      "doc": "",
      "statement": "theorem dropLast_eq_eraseIdx {xs : List α} {i : Nat} (last_idx : i + 1 = xs.length) :\n    xs.dropLast = List.eraseIdx xs i",
      "sorry": false
     },
     {
-     "line": 74,
+     "line": 84,
      "note": "### set"
     },
     {
      "name": "List.set_eq_modify",
      "kind": "theorem",
-     "line": 76,
+     "line": 86,
      "doc": "",
      "statement": "theorem set_eq_modify (a : α) : ∀ n (l : List α), l.set n a = l.modify n (fun _ => a)",
      "sorry": false
@@ -12192,7 +12468,7 @@
     {
      "name": "List.set_eq_take_cons_drop",
      "kind": "theorem",
-     "line": 81,
+     "line": 91,
      "doc": "",
      "statement": "theorem set_eq_take_cons_drop (a : α) {n l} (h : n < length l) :\n    set l n a = take n l ++ a :: drop (n + 1) l",
      "sorry": false
@@ -12200,7 +12476,7 @@
     {
      "name": "List.modify_eq_set_getElem?",
      "kind": "theorem",
-     "line": 85,
+     "line": 95,
      "doc": "",
      "statement": "theorem modify_eq_set_getElem? (f : α → α) :\n    ∀ n (l : List α), l.modify n f = ((fun a => l.set n (f a)) <$> l[n]?).getD l",
      "sorry": false
@@ -12208,7 +12484,7 @@
     {
      "name": "List.modify_eq_set_get",
      "kind": "theorem",
-     "line": 92,
+     "line": 102,
      "doc": "",
      "statement": "theorem modify_eq_set_get (f : α → α) {n} {l : List α} (h) :\n    l.modify n f = l.set n (f (l.get ⟨n, h⟩))",
      "sorry": false
@@ -12216,7 +12492,7 @@
     {
      "name": "List.getElem?_set_eq_of_lt",
      "kind": "theorem",
-     "line": 96,
+     "line": 106,
      "doc": "",
      "statement": "theorem getElem?_set_eq_of_lt (a : α) {n} {l : List α} (h : n < length l) :\n    (set l n a)[n]? = some a",
      "sorry": false
@@ -12224,7 +12500,7 @@
     {
      "name": "List.getElem?_set_of_lt",
      "kind": "theorem",
-     "line": 99,
+     "line": 109,
      "doc": "",
      "statement": "theorem getElem?_set_of_lt (a : α) {m n} (l : List α) (h : n < length l) :\n    (set l m a)[n]? = if m = n then some a else l[n]?",
      "sorry": false
@@ -12232,55 +12508,55 @@
     {
      "name": "List.getElem?_set_of_lt'",
      "kind": "theorem",
-     "line": 103,
+     "line": 113,
      "doc": "",
      "statement": "theorem getElem?_set_of_lt' (a : α) {m n} (l : List α) (h : m < length l) :\n    (set l m a)[n]? = if m = n then some a else l[n]?",
      "sorry": false
     },
     {
-     "line": 107,
+     "line": 117,
      "note": "### tail"
     },
     {
      "name": "List.length_tail_add_one",
      "kind": "theorem",
-     "line": 109,
+     "line": 119,
      "doc": "",
      "statement": "theorem length_tail_add_one (l : List α) (h : 0 < length l) :\n    (length (tail l)) + 1 = length l",
      "sorry": false
     },
     {
-     "line": 112,
+     "line": 122,
      "note": "### eraseP"
     },
     {
      "name": "List.extractP_eq_find?_eraseP",
      "kind": "theorem",
-     "line": 114,
+     "line": 124,
      "doc": "",
      "statement": "theorem extractP_eq_find?_eraseP\n    (l : List α) : extractP p l = (find? p l, eraseP p l)",
      "sorry": false
     },
     {
-     "line": 121,
+     "line": 131,
      "note": "### erase"
     },
     {
      "name": "List.erase_eq_self_iff_forall_bne",
      "kind": "theorem",
-     "line": 123,
+     "line": 133,
      "doc": "",
      "statement": "theorem erase_eq_self_iff_forall_bne [BEq α] (a : α) (xs : List α) :\n    xs.erase a = xs ↔ ∀ (x : α), x ∈ xs → ¬x == a",
      "sorry": false
     },
     {
-     "line": 127,
+     "line": 137,
      "note": "### removeAll"
     },
     {
      "name": "List.removeAll_notin",
      "kind": "theorem",
-     "line": 129,
+     "line": 139,
      "doc": "",
      "statement": "theorem removeAll_notin {α} [DecidableEq α] (xs ys : List α) {y : α} (hy : y ∈ ys) :\n   y ∉ List.removeAll xs ys",
      "sorry": false
@@ -12288,7 +12564,7 @@
     {
      "name": "List.removeAll_cons_notin",
      "kind": "theorem",
-     "line": 135,
+     "line": 145,
      "doc": "",
      "statement": "theorem removeAll_cons_notin {α} [DecidableEq α] (xs ys : List α) (y : α) :\n   y ∉ List.removeAll xs (y :: ys)",
      "sorry": false
@@ -12296,19 +12572,19 @@
     {
      "name": "List.removeAll_cons_notin_rest",
      "kind": "theorem",
-     "line": 143,
+     "line": 153,
      "doc": "",
      "statement": "theorem removeAll_cons_notin_rest {α} [DecidableEq α] (xs ys : List α) (y : α) :\n  ∀ y' ∈ ys, y' ∉ List.removeAll xs (y :: ys)",
      "sorry": false
     },
     {
-     "line": 149,
+     "line": 159,
      "note": "### eraseDupsBy, eraseDups"
     },
     {
      "name": "List.eraseDupsBy_sublist",
      "kind": "theorem",
-     "line": 151,
+     "line": 161,
      "doc": "",
      "statement": "theorem eraseDupsBy_sublist {r : α → α → Bool} : ∀ {l : List α}, l.eraseDupsBy r <+ l",
      "sorry": false
@@ -12316,7 +12592,7 @@
     {
      "name": "List.eraseDups_sublist",
      "kind": "theorem",
-     "line": 159,
+     "line": 169,
      "doc": "",
      "statement": "theorem eraseDups_sublist [BEq α] {l : List α} : l.eraseDups <+ l",
      "sorry": false
@@ -12324,19 +12600,19 @@
     {
      "name": "List.nodup_eraseDups",
      "kind": "theorem",
-     "line": 162,
+     "line": 172,
      "doc": "",
      "statement": "theorem nodup_eraseDups [BEq α] [LawfulBEq α] : ∀ {l : List α}, l.eraseDups.Nodup",
      "sorry": false
     },
     {
-     "line": 171,
+     "line": 181,
      "note": "### replaceF"
     },
     {
      "name": "List.replaceF_nil",
      "kind": "theorem",
-     "line": 173,
+     "line": 183,
      "doc": "",
      "statement": "theorem replaceF_nil : [].replaceF p = []",
      "sorry": false
@@ -12344,7 +12620,7 @@
     {
      "name": "List.replaceF_cons",
      "kind": "theorem",
-     "line": 175,
+     "line": 185,
      "doc": "",
      "statement": "theorem replaceF_cons (a : α) (l : List α) :\n    (a :: l).replaceF p = match p a with\n      | none => a :: replaceF p l\n      | some a' => a' :: l",
      "sorry": false
@@ -12352,7 +12628,7 @@
     {
      "name": "List.replaceF_cons_of_some",
      "kind": "theorem",
-     "line": 180,
+     "line": 190,
      "doc": "",
      "statement": "theorem replaceF_cons_of_some {l : List α} (p) (h : p a = some a') :\n    (a :: l).replaceF p = a' :: l",
      "sorry": false
@@ -12360,7 +12636,7 @@
     {
      "name": "List.replaceF_cons_of_none",
      "kind": "theorem",
-     "line": 184,
+     "line": 194,
      "doc": "",
      "statement": "theorem replaceF_cons_of_none {l : List α} (p) (h : p a = none) :\n    (a :: l).replaceF p = a :: l.replaceF p",
      "sorry": false
@@ -12368,7 +12644,7 @@
     {
      "name": "List.replaceF_of_forall_none",
      "kind": "theorem",
-     "line": 187,
+     "line": 197,
      "doc": "",
      "statement": "theorem replaceF_of_forall_none {l : List α} (h : ∀ a, a ∈ l → p a = none) : l.replaceF p = l",
      "sorry": false
@@ -12376,7 +12652,7 @@
     {
      "name": "List.exists_of_replaceF",
      "kind": "theorem",
-     "line": 192,
+     "line": 202,
      "doc": "",
      "statement": "theorem exists_of_replaceF : ∀ {l : List α} {a a'} (_ : a ∈ l) (_ : p a = some a'),\n    ∃ a a' l₁ l₂,\n      (∀ b ∈ l₁, p b = none) ∧ p a = some a' ∧ l = l₁ ++ a :: l₂ ∧ l.replaceF p = l₁ ++ a' :: l₂",
      "sorry": false
@@ -12384,7 +12660,7 @@
     {
      "name": "List.exists_or_eq_self_of_replaceF",
      "kind": "theorem",
-     "line": 206,
+     "line": 216,
      "doc": "",
      "statement": "theorem exists_or_eq_self_of_replaceF (p) (l : List α) :\n    l.replaceF p = l ∨ ∃ a a' l₁ l₂,\n      (∀ b ∈ l₁, p b = none) ∧ p a = some a' ∧ l = l₁ ++ a :: l₂ ∧ l.replaceF p = l₁ ++ a' :: l₂",
      "sorry": false
@@ -12392,19 +12668,19 @@
     {
      "name": "List.length_replaceF",
      "kind": "theorem",
-     "line": 216,
+     "line": 226,
      "doc": "",
      "statement": "theorem length_replaceF : length (replaceF f l) = length l",
      "sorry": false
     },
     {
-     "line": 219,
+     "line": 229,
      "note": "### disjoint"
     },
     {
      "name": "List.disjoint_symm",
      "kind": "theorem",
-     "line": 221,
+     "line": 231,
      "doc": "",
      "statement": "theorem disjoint_symm (d : Disjoint l₁ l₂) : Disjoint l₂ l₁",
      "sorry": false
@@ -12412,7 +12688,7 @@
     {
      "name": "List.disjoint_comm",
      "kind": "theorem",
-     "line": 223,
+     "line": 233,
      "doc": "",
      "statement": "theorem disjoint_comm : Disjoint l₁ l₂ ↔ Disjoint l₂ l₁",
      "sorry": false
@@ -12420,7 +12696,7 @@
     {
      "name": "List.disjoint_left",
      "kind": "theorem",
-     "line": 225,
+     "line": 235,
      "doc": "",
      "statement": "theorem disjoint_left : Disjoint l₁ l₂ ↔ ∀ ⦃a⦄, a ∈ l₁ → a ∉ l₂",
      "sorry": false
@@ -12428,7 +12704,7 @@
     {
      "name": "List.disjoint_right",
      "kind": "theorem",
-     "line": 227,
+     "line": 237,
      "doc": "",
      "statement": "theorem disjoint_right : Disjoint l₁ l₂ ↔ ∀ ⦃a⦄, a ∈ l₂ → a ∉ l₁",
      "sorry": false
@@ -12436,7 +12712,7 @@
     {
      "name": "List.disjoint_iff_ne",
      "kind": "theorem",
-     "line": 229,
+     "line": 239,
      "doc": "",
      "statement": "theorem disjoint_iff_ne : Disjoint l₁ l₂ ↔ ∀ a ∈ l₁, ∀ b ∈ l₂, a ≠ b",
      "sorry": false
@@ -12444,7 +12720,7 @@
     {
      "name": "List.disjoint_of_subset_left",
      "kind": "theorem",
-     "line": 232,
+     "line": 242,
      "doc": "",
      "statement": "theorem disjoint_of_subset_left (ss : l₁ ⊆ l) (d : Disjoint l l₂) : Disjoint l₁ l₂",
      "sorry": false
@@ -12452,7 +12728,7 @@
     {
      "name": "List.disjoint_of_subset_right",
      "kind": "theorem",
-     "line": 235,
+     "line": 245,
      "doc": "",
      "statement": "theorem disjoint_of_subset_right (ss : l₂ ⊆ l) (d : Disjoint l₁ l) : Disjoint l₁ l₂",
      "sorry": false
@@ -12460,7 +12736,7 @@
     {
      "name": "List.disjoint_of_disjoint_cons_left",
      "kind": "theorem",
-     "line": 238,
+     "line": 248,
      "doc": "",
      "statement": "theorem disjoint_of_disjoint_cons_left {l₁ l₂} : Disjoint (a :: l₁) l₂ → Disjoint l₁ l₂",
      "sorry": false
@@ -12468,7 +12744,7 @@
     {
      "name": "List.disjoint_of_disjoint_cons_right",
      "kind": "theorem",
-     "line": 241,
+     "line": 251,
      "doc": "",
      "statement": "theorem disjoint_of_disjoint_cons_right {l₁ l₂} : Disjoint l₁ (a :: l₂) → Disjoint l₁ l₂",
      "sorry": false
@@ -12476,7 +12752,7 @@
     {
      "name": "List.disjoint_nil_left",
      "kind": "theorem",
-     "line": 244,
+     "line": 254,
      "doc": "",
      "statement": "theorem disjoint_nil_left (l : List α) : Disjoint [] l",
      "sorry": false
@@ -12484,7 +12760,7 @@
     {
      "name": "List.disjoint_nil_right",
      "kind": "theorem",
-     "line": 246,
+     "line": 256,
      "doc": "",
      "statement": "theorem disjoint_nil_right (l : List α) : Disjoint l []",
      "sorry": false
@@ -12492,7 +12768,7 @@
     {
      "name": "List.singleton_disjoint",
      "kind": "theorem",
-     "line": 249,
+     "line": 259,
      "doc": "",
      "statement": "theorem singleton_disjoint : Disjoint [a] l ↔ a ∉ l",
      "sorry": false
@@ -12500,7 +12776,7 @@
     {
      "name": "List.disjoint_singleton",
      "kind": "theorem",
-     "line": 251,
+     "line": 261,
      "doc": "",
      "statement": "theorem disjoint_singleton : Disjoint l [a] ↔ a ∉ l",
      "sorry": false
@@ -12508,7 +12784,7 @@
     {
      "name": "List.disjoint_append_left",
      "kind": "theorem",
-     "line": 254,
+     "line": 264,
      "doc": "",
      "statement": "theorem disjoint_append_left : Disjoint (l₁ ++ l₂) l ↔ Disjoint l₁ l ∧ Disjoint l₂ l",
      "sorry": false
@@ -12516,7 +12792,7 @@
     {
      "name": "List.disjoint_append_right",
      "kind": "theorem",
-     "line": 257,
+     "line": 267,
      "doc": "",
      "statement": "theorem disjoint_append_right : Disjoint l (l₁ ++ l₂) ↔ Disjoint l l₁ ∧ Disjoint l l₂",
      "sorry": false
@@ -12524,7 +12800,7 @@
     {
      "name": "List.disjoint_cons_left",
      "kind": "theorem",
-     "line": 260,
+     "line": 270,
      "doc": "",
      "statement": "theorem disjoint_cons_left : Disjoint (a::l₁) l₂ ↔ (a ∉ l₂) ∧ Disjoint l₁ l₂",
      "sorry": false
@@ -12532,7 +12808,7 @@
     {
      "name": "List.disjoint_cons_right",
      "kind": "theorem",
-     "line": 263,
+     "line": 273,
      "doc": "",
      "statement": "theorem disjoint_cons_right : Disjoint l₁ (a :: l₂) ↔ (a ∉ l₁) ∧ Disjoint l₁ l₂",
      "sorry": false
@@ -12540,7 +12816,7 @@
     {
      "name": "List.disjoint_of_disjoint_append_left_left",
      "kind": "theorem",
-     "line": 266,
+     "line": 276,
      "doc": "",
      "statement": "theorem disjoint_of_disjoint_append_left_left (d : Disjoint (l₁ ++ l₂) l) : Disjoint l₁ l",
      "sorry": false
@@ -12548,7 +12824,7 @@
     {
      "name": "List.disjoint_of_disjoint_append_left_right",
      "kind": "theorem",
-     "line": 269,
+     "line": 279,
      "doc": "",
      "statement": "theorem disjoint_of_disjoint_append_left_right (d : Disjoint (l₁ ++ l₂) l) : Disjoint l₂ l",
      "sorry": false
@@ -12556,7 +12832,7 @@
     {
      "name": "List.disjoint_of_disjoint_append_right_left",
      "kind": "theorem",
-     "line": 272,
+     "line": 282,
      "doc": "",
      "statement": "theorem disjoint_of_disjoint_append_right_left (d : Disjoint l (l₁ ++ l₂)) : Disjoint l l₁",
      "sorry": false
@@ -12564,19 +12840,19 @@
     {
      "name": "List.disjoint_of_disjoint_append_right_right",
      "kind": "theorem",
-     "line": 275,
+     "line": 285,
      "doc": "",
      "statement": "theorem disjoint_of_disjoint_append_right_right (d : Disjoint l (l₁ ++ l₂)) : Disjoint l l₂",
      "sorry": false
     },
     {
-     "line": 278,
+     "line": 288,
      "note": "### union"
     },
     {
      "name": "List.union_def",
      "kind": "theorem",
-     "line": 284,
+     "line": 294,
      "doc": "",
      "statement": "theorem union_def (l₁ l₂ : List α)  : l₁ ∪ l₂ = foldr .insert l₂ l₁",
      "sorry": false
@@ -12584,7 +12860,7 @@
     {
      "name": "List.nil_union",
      "kind": "theorem",
-     "line": 286,
+     "line": 296,
      "doc": "",
      "statement": "theorem nil_union (l : List α) : nil ∪ l = l",
      "sorry": false
@@ -12592,7 +12868,7 @@
     {
      "name": "List.cons_union",
      "kind": "theorem",
-     "line": 288,
+     "line": 298,
      "doc": "",
      "statement": "theorem cons_union (a : α) (l₁ l₂ : List α) :\n    (a :: l₁) ∪ l₂ = (l₁ ∪ l₂).insert a",
      "sorry": false
@@ -12600,19 +12876,19 @@
     {
      "name": "List.mem_union_iff",
      "kind": "theorem",
-     "line": 291,
+     "line": 301,
      "doc": "",
      "statement": "theorem mem_union_iff [LawfulBEq α] {x : α} {l₁ l₂ : List α} :\n    x ∈ l₁ ∪ l₂ ↔ x ∈ l₁ ∨ x ∈ l₂",
      "sorry": false
     },
     {
-     "line": 296,
+     "line": 306,
      "note": "### inter"
     },
     {
      "name": "List.inter_def",
      "kind": "theorem",
-     "line": 298,
+     "line": 308,
      "doc": "",
      "statement": "theorem inter_def [BEq α] (l₁ l₂ : List α)  : l₁ ∩ l₂ = filter (elem · l₂) l₁",
      "sorry": false
@@ -12620,31 +12896,31 @@
     {
      "name": "List.mem_inter_iff",
      "kind": "theorem",
-     "line": 300,
+     "line": 310,
      "doc": "",
      "statement": "theorem mem_inter_iff [BEq α] [LawfulBEq α] {x : α} {l₁ l₂ : List α} :\n    x ∈ l₁ ∩ l₂ ↔ x ∈ l₁ ∧ x ∈ l₂",
      "sorry": false
     },
     {
-     "line": 304,
+     "line": 314,
      "note": "### product"
     },
     {
      "name": "List.pair_mem_product",
      "kind": "theorem",
-     "line": 308,
+     "line": 318,
      "doc": "List.prod satisfies a specification of cartesian product on lists.",
      "statement": "theorem pair_mem_product {xs : List α} {ys : List β} {x : α} {y : β} :\n    (x, y) ∈ product xs ys ↔ x ∈ xs ∧ y ∈ ys",
      "sorry": false
     },
     {
-     "line": 313,
+     "line": 323,
      "note": "### monadic operations"
     },
     {
      "name": "List.forIn_eq_bindList",
      "kind": "theorem",
-     "line": 315,
+     "line": 325,
      "doc": "",
      "statement": "theorem forIn_eq_bindList [Monad m] [LawfulMonad m]\n    (f : α → β → m (ForInStep β)) (l : List α) (init : β) :\n    forIn l init f = ForInStep.run <$> (ForInStep.yield init).bindList f l",
      "sorry": false
@@ -12652,7 +12928,7 @@
     {
      "name": "List.mapM_eq_ok_iff_forall₂",
      "kind": "theorem",
-     "line": 321,
+     "line": 331,
      "doc": "",
      "statement": "theorem mapM_eq_ok_iff_forall₂ {f : α → Except ε β} {l : List α} {bs : List β} :\n    l.mapM f = .ok bs ↔ Forall₂ (fun a b => f a = .ok b) l bs",
      "sorry": false
@@ -12660,7 +12936,7 @@
     {
      "name": "List.exists_mapM_eq_ok_iff",
      "kind": "theorem",
-     "line": 325,
+     "line": 335,
      "doc": "",
      "statement": "theorem exists_mapM_eq_ok_iff {f : α → Except ε β} {l : List α} :\n    (∃ bs, l.mapM f = .ok bs) ↔ ∀ a ∈ l, ∃ b, f a = .ok b",
      "sorry": false
@@ -12668,7 +12944,7 @@
     {
      "name": "List.mapM_eq_error_iff",
      "kind": "theorem",
-     "line": 331,
+     "line": 341,
      "doc": "`mapM f` fails with `e` iff some element `a` fails with `e` and every element before it\nsucceeds; `a` is the first failing element, since `mapM` stops at the first error.",
      "statement": "theorem mapM_eq_error_iff {f : α → Except ε β} {l : List α} {e : ε} :\n    l.mapM f = .error e ↔\n      ∃ l₁ a l₂, l = l₁ ++ a :: l₂ ∧ (∀ x ∈ l₁, ∃ b, f x = .ok b) ∧ f a = .error e",
      "sorry": false
@@ -12676,7 +12952,7 @@
     {
      "name": "List.mapM_eq_some_iff_forall₂",
      "kind": "theorem",
-     "line": 342,
+     "line": 352,
      "doc": "",
      "statement": "theorem mapM_eq_some_iff_forall₂ {f : α → Option β} {l : List α} {bs : List β} :\n    l.mapM f = some bs ↔ Forall₂ (fun a b => f a = some b) l bs",
      "sorry": false
@@ -12684,7 +12960,7 @@
     {
      "name": "List.exists_mapM_eq_some_iff",
      "kind": "theorem",
-     "line": 346,
+     "line": 356,
      "doc": "",
      "statement": "theorem exists_mapM_eq_some_iff {f : α → Option β} {l : List α} :\n    (∃ bs, l.mapM f = some bs) ↔ ∀ a ∈ l, ∃ b, f a = some b",
      "sorry": false
@@ -12692,7 +12968,7 @@
     {
      "name": "List.isSome_mapM",
      "kind": "theorem",
-     "line": 350,
+     "line": 360,
      "doc": "",
      "statement": "theorem isSome_mapM {f : α → Option β} {l : List α} :\n    (l.mapM f).isSome ↔ ∀ a ∈ l, (f a).isSome",
      "sorry": false
@@ -12700,7 +12976,7 @@
     {
      "name": "List.mapM_eq_none_iff",
      "kind": "theorem",
-     "line": 354,
+     "line": 364,
      "doc": "",
      "statement": "theorem mapM_eq_none_iff {f : α → Option β} {l : List α} :\n    l.mapM f = none ↔ ∃ a ∈ l, f a = none",
      "sorry": false
@@ -12708,7 +12984,7 @@
     {
      "name": "List.allSome_eq_some_iff_forall₂",
      "kind": "theorem",
-     "line": 358,
+     "line": 368,
      "doc": "",
      "statement": "theorem allSome_eq_some_iff_forall₂ {l : List (Option α)} {as : List α} :\n    l.allSome = some as ↔ Forall₂ (fun o a => o = some a) l as",
      "sorry": false
@@ -12716,7 +12992,7 @@
     {
      "name": "List.exists_allSome_eq_some_iff",
      "kind": "theorem",
-     "line": 362,
+     "line": 372,
      "doc": "",
      "statement": "theorem exists_allSome_eq_some_iff {l : List (Option α)} :\n    (∃ as, l.allSome = some as) ↔ ∀ o ∈ l, ∃ a, o = some a",
      "sorry": false
@@ -12724,7 +13000,7 @@
     {
      "name": "List.isSome_allSome",
      "kind": "theorem",
-     "line": 366,
+     "line": 376,
      "doc": "",
      "statement": "theorem isSome_allSome {l : List (Option α)} : l.allSome.isSome ↔ ∀ o ∈ l, o.isSome",
      "sorry": false
@@ -12732,19 +13008,19 @@
     {
      "name": "List.allSome_eq_none_iff",
      "kind": "theorem",
-     "line": 369,
+     "line": 379,
      "doc": "",
      "statement": "theorem allSome_eq_none_iff {l : List (Option α)} : l.allSome = none ↔ none ∈ l",
      "sorry": false
     },
     {
-     "line": 372,
+     "line": 382,
      "note": "### diff"
     },
     {
      "name": "List.diff_nil",
      "kind": "theorem",
-     "line": 377,
+     "line": 387,
      "doc": "",
      "statement": "theorem diff_nil (l : List α) : l.diff [] = l",
      "sorry": false
@@ -12752,7 +13028,7 @@
     {
      "name": "List.diff_cons",
      "kind": "theorem",
-     "line": 381,
+     "line": 391,
      "doc": "",
      "statement": "theorem diff_cons (l₁ l₂ : List α) (a : α) : l₁.diff (a :: l₂) = (l₁.erase a).diff l₂",
      "sorry": false
@@ -12760,7 +13036,7 @@
     {
      "name": "List.diff_cons_right",
      "kind": "theorem",
-     "line": 384,
+     "line": 394,
      "doc": "",
      "statement": "theorem diff_cons_right (l₁ l₂ : List α) (a : α) : l₁.diff (a :: l₂) = (l₁.diff l₂).erase a",
      "sorry": false
@@ -12768,7 +13044,7 @@
     {
      "name": "List.diff_erase",
      "kind": "theorem",
-     "line": 387,
+     "line": 397,
      "doc": "",
      "statement": "theorem diff_erase (l₁ l₂ : List α) (a : α) : (l₁.diff l₂).erase a = (l₁.erase a).diff l₂",
      "sorry": false
@@ -12776,7 +13052,7 @@
     {
      "name": "List.nil_diff",
      "kind": "theorem",
-     "line": 390,
+     "line": 400,
      "doc": "",
      "statement": "theorem nil_diff (l : List α) : [].diff l = []",
      "sorry": false
@@ -12784,7 +13060,7 @@
     {
      "name": "List.cons_diff",
      "kind": "theorem",
-     "line": 393,
+     "line": 403,
      "doc": "",
      "statement": "theorem cons_diff (a : α) (l₁ l₂ : List α) :\n    (a :: l₁).diff l₂ = if a ∈ l₂ then l₁.diff (l₂.erase a) else a :: l₁.diff l₂",
      "sorry": false
@@ -12792,7 +13068,7 @@
     {
      "name": "List.cons_diff_of_mem",
      "kind": "theorem",
-     "line": 404,
+     "line": 414,
      "doc": "",
      "statement": "theorem cons_diff_of_mem {a : α} {l₂ : List α} (h : a ∈ l₂) (l₁ : List α) :\n    (a :: l₁).diff l₂ = l₁.diff (l₂.erase a)",
      "sorry": false
@@ -12800,7 +13076,7 @@
     {
      "name": "List.cons_diff_of_not_mem",
      "kind": "theorem",
-     "line": 407,
+     "line": 417,
      "doc": "",
      "statement": "theorem cons_diff_of_not_mem {a : α} {l₂ : List α} (h : a ∉ l₂) (l₁ : List α) :\n    (a :: l₁).diff l₂ = a :: l₁.diff l₂",
      "sorry": false
@@ -12808,7 +13084,7 @@
     {
      "name": "List.diff_eq_foldl",
      "kind": "theorem",
-     "line": 410,
+     "line": 420,
      "doc": "",
      "statement": "theorem diff_eq_foldl : ∀ l₁ l₂ : List α, l₁.diff l₂ = foldl List.erase l₁ l₂",
      "sorry": false
@@ -12816,7 +13092,7 @@
     {
      "name": "List.diff_append",
      "kind": "theorem",
-     "line": 414,
+     "line": 424,
      "doc": "",
      "statement": "theorem diff_append (l₁ l₂ l₃ : List α) : l₁.diff (l₂ ++ l₃) = (l₁.diff l₂).diff l₃",
      "sorry": false
@@ -12824,7 +13100,7 @@
     {
      "name": "List.diff_sublist",
      "kind": "theorem",
-     "line": 417,
+     "line": 427,
      "doc": "",
      "statement": "theorem diff_sublist : ∀ l₁ l₂ : List α, l₁.diff l₂ <+ l₁\n  | _, [] => .refl _\n  | l₁, a :: l₂ =>\n    calc\n      l₁.diff (a :: l₂) = (l₁.erase a).diff l₂",
      "sorry": false
@@ -12832,7 +13108,7 @@
     {
      "name": "List.diff_subset",
      "kind": "theorem",
-     "line": 425,
+     "line": 435,
      "doc": "",
      "statement": "theorem diff_subset (l₁ l₂ : List α) : l₁.diff l₂ ⊆ l₁",
      "sorry": false
@@ -12840,7 +13116,7 @@
     {
      "name": "List.mem_diff_of_mem",
      "kind": "theorem",
-     "line": 427,
+     "line": 437,
      "doc": "",
      "statement": "theorem mem_diff_of_mem {a : α} : ∀ {l₁ l₂ : List α}, a ∈ l₁ → a ∉ l₂ → a ∈ l₁.diff l₂",
      "sorry": false
@@ -12848,7 +13124,7 @@
     {
      "name": "List.Sublist.diff_right",
      "kind": "theorem",
-     "line": 433,
+     "line": 443,
      "doc": "",
      "statement": "theorem Sublist.diff_right : ∀ {l₁ l₂ l₃ : List α}, l₁ <+ l₂ → l₁.diff l₃ <+ l₂.diff l₃",
      "sorry": false
@@ -12856,31 +13132,31 @@
     {
      "name": "List.Sublist.erase_diff_erase_sublist",
      "kind": "theorem",
-     "line": 437,
+     "line": 447,
      "doc": "",
      "statement": "theorem Sublist.erase_diff_erase_sublist {a : α} :\n    ∀ {l₁ l₂ : List α}, l₁ <+ l₂ → (l₂.erase a).diff (l₁.erase a) <+ l₂.diff l₁",
      "sorry": false
     },
     {
-     "line": 449,
+     "line": 459,
      "note": "### drop"
     },
     {
      "name": "List.disjoint_take_drop",
      "kind": "theorem",
-     "line": 451,
+     "line": 461,
      "doc": "",
      "statement": "theorem disjoint_take_drop : ∀ {l : List α}, l.Nodup → m ≤ n → Disjoint (l.take m) (l.drop n)",
      "sorry": false
     },
     {
-     "line": 461,
+     "line": 471,
      "note": "### Pairwise"
     },
     {
      "name": "List.pairwise_cons_cons",
      "kind": "theorem",
-     "line": 465,
+     "line": 475,
      "doc": "",
      "statement": "theorem pairwise_cons_cons :\n    Pairwise R (a :: b :: l) ↔ R a b ∧ Pairwise R (a :: l) ∧ Pairwise R (b :: l)",
      "sorry": false
@@ -12888,19 +13164,19 @@
     {
      "name": "List.Pairwise.isChain",
      "kind": "theorem",
-     "line": 469,
+     "line": 479,
      "doc": "",
      "statement": "protected theorem Pairwise.isChain (p : Pairwise R l) : IsChain R l",
      "sorry": false
     },
     {
-     "line": 472,
+     "line": 482,
      "note": "### IsChain"
     },
     {
      "name": "List.rel_of_isChain_cons_cons",
      "kind": "theorem",
-     "line": 474,
+     "line": 484,
      "doc": "",
      "statement": "theorem rel_of_isChain_cons_cons (p : IsChain R (a :: b :: l)) : R a b",
      "sorry": false
@@ -12908,7 +13184,7 @@
     {
      "name": "List.IsChain.rel",
      "kind": "alias",
-     "line": 477,
+     "line": 487,
      "doc": "",
      "statement": "alias IsChain.rel",
      "sorry": false
@@ -12916,7 +13192,7 @@
     {
      "name": "List.isChain_of_isChain_cons",
      "kind": "theorem",
-     "line": 479,
+     "line": 489,
      "doc": "",
      "statement": "theorem isChain_of_isChain_cons (p : IsChain R (b :: l)) : IsChain R l",
      "sorry": false
@@ -12924,7 +13200,7 @@
     {
      "name": "List.IsChain.of_cons",
      "kind": "alias",
-     "line": 481,
+     "line": 491,
      "doc": "",
      "statement": "alias IsChain.of_cons",
      "sorry": false
@@ -12932,7 +13208,7 @@
     {
      "name": "List.isChain_cons_of_isChain_cons_cons",
      "kind": "theorem",
-     "line": 484,
+     "line": 494,
      "doc": "",
      "statement": "theorem isChain_cons_of_isChain_cons_cons : IsChain R (a :: b :: l) →\n    IsChain R (b :: l)",
      "sorry": false
@@ -12940,7 +13216,7 @@
     {
      "name": "List.isChain_of_isChain_cons_cons",
      "kind": "theorem",
-     "line": 488,
+     "line": 498,
      "doc": "",
      "statement": "theorem isChain_of_isChain_cons_cons : IsChain R (a :: b :: l) →\n    IsChain R l",
      "sorry": false
@@ -12948,7 +13224,7 @@
     {
      "name": "List.IsChain.imp",
      "kind": "theorem",
-     "line": 492,
+     "line": 502,
      "doc": "",
      "statement": "theorem IsChain.imp (H : ∀ ⦃a b : α⦄, R a b → S a b)\n    (p : IsChain R l) : IsChain S l",
      "sorry": false
@@ -12956,7 +13232,7 @@
     {
      "name": "List.IsChain.cons_of_imp",
      "kind": "theorem",
-     "line": 495,
+     "line": 505,
      "doc": "",
      "statement": "theorem IsChain.cons_of_imp (h : ∀ c, R a c → R b c) :\n    IsChain R (a :: l) → IsChain R (b :: l)",
      "sorry": false
@@ -12964,7 +13240,7 @@
     {
      "name": "List.IsChain.cons_of_imp_of_cons",
      "kind": "alias",
-     "line": 499,
+     "line": 509,
      "doc": "",
      "statement": "alias IsChain.cons_of_imp_of_cons",
      "sorry": false
@@ -12972,7 +13248,7 @@
     {
      "name": "List.IsChain.cons_of_imp_of_imp",
      "kind": "theorem",
-     "line": 501,
+     "line": 511,
      "doc": "",
      "statement": "theorem IsChain.cons_of_imp_of_imp (HRS : ∀ ⦃a b : α⦄, R a b → S a b)\n    (Hab : ∀ ⦃c⦄, R a c → S b c) (h : IsChain R (a :: l)) : IsChain S (b :: l)",
      "sorry": false
@@ -12980,7 +13256,7 @@
     {
      "name": "List.isChain_iff_pairwise",
      "kind": "theorem",
-     "line": 505,
+     "line": 515,
      "doc": "",
      "statement": "theorem isChain_iff_pairwise [Trans R R R] : IsChain R l ↔ Pairwise R l",
      "sorry": false
@@ -12988,7 +13264,7 @@
     {
      "name": "List.IsChain.pairwise",
      "kind": "theorem",
-     "line": 511,
+     "line": 521,
      "doc": "",
      "statement": "protected theorem IsChain.pairwise [Trans R R R] (c : IsChain R l) :\n    Pairwise R l",
      "sorry": false
@@ -12996,7 +13272,7 @@
     {
      "name": "List.isChain_iff_getElem",
      "kind": "theorem",
-     "line": 514,
+     "line": 524,
      "doc": "",
      "statement": "theorem isChain_iff_getElem {l : List α} :\n    IsChain R l ↔ ∀ (i : Nat) (_hi : i + 1 < l.length), R l[i] l[i + 1]",
      "sorry": false
@@ -13004,19 +13280,19 @@
     {
      "name": "List.IsChain.getElem",
      "kind": "theorem",
-     "line": 519,
+     "line": 529,
      "doc": "",
      "statement": "theorem IsChain.getElem {l : List α} (c : IsChain R l) (i : Nat) (hi : i + 1 < l.length) :\n    R l[i] l[i + 1]",
      "sorry": false
     },
     {
-     "line": 522,
+     "line": 532,
      "note": "### range', range"
     },
     {
      "name": "List.isChain_range'",
      "kind": "theorem",
-     "line": 524,
+     "line": 534,
      "doc": "",
      "statement": "theorem isChain_range' (s : Nat) : ∀ n step : Nat,\n    IsChain (fun a b => b = a + step) (range' s n step)",
      "sorry": false
@@ -13024,7 +13300,7 @@
     {
      "name": "List.isChain_lt_range'",
      "kind": "theorem",
-     "line": 530,
+     "line": 540,
      "doc": "",
      "statement": "theorem isChain_lt_range' (s n : Nat) (h : 0 < step) :\n    IsChain (· < ·) (range' s n step)",
      "sorry": false
@@ -13032,19 +13308,19 @@
     {
      "name": "List.filterMap_range_getElem?",
      "kind": "theorem",
-     "line": 534,
+     "line": 544,
      "doc": "",
      "statement": "theorem filterMap_range_getElem? {xs : List α} :\n    (range xs.length).filterMap (xs[·]?) = xs",
      "sorry": false
     },
     {
-     "line": 542,
+     "line": 552,
      "note": "### foldrIdx"
     },
     {
      "name": "List.foldrIdx_nil",
      "kind": "theorem",
-     "line": 544,
+     "line": 554,
      "doc": "",
      "statement": "theorem foldrIdx_nil : ([] : List α).foldrIdx f i s = i",
      "sorry": false
@@ -13052,7 +13328,7 @@
     {
      "name": "List.foldrIdx_cons",
      "kind": "theorem",
-     "line": 546,
+     "line": 556,
      "doc": "",
      "statement": "theorem foldrIdx_cons :\n    (x :: xs : List α).foldrIdx f i s = f s x (foldrIdx f i xs (s + 1))",
      "sorry": false
@@ -13060,7 +13336,7 @@
     {
      "name": "List.foldrIdx_start",
      "kind": "theorem",
-     "line": 549,
+     "line": 559,
      "doc": "",
      "statement": "theorem foldrIdx_start :\n    (xs : List α).foldrIdx f i s = (xs : List α).foldrIdx (f <| · + s) i",
      "sorry": false
@@ -13068,7 +13344,7 @@
     {
      "name": "List.foldrIdx_const",
      "kind": "theorem",
-     "line": 553,
+     "line": 563,
      "doc": "",
      "statement": "theorem foldrIdx_const : (xs : List α).foldrIdx (Function.const Nat f) i s = xs.foldr f i",
      "sorry": false
@@ -13076,19 +13352,19 @@
     {
      "name": "List.foldrIdx_eq_foldr_zipIdx",
      "kind": "theorem",
-     "line": 556,
+     "line": 566,
      "doc": "",
      "statement": "theorem foldrIdx_eq_foldr_zipIdx : (xs : List α).foldrIdx f i s =\n    (xs.zipIdx s).foldr (fun ab => f ab.2 ab.1) i",
      "sorry": false
     },
     {
-     "line": 560,
+     "line": 570,
      "note": "### foldlIdx"
     },
     {
      "name": "List.foldlIdx_nil",
      "kind": "theorem",
-     "line": 562,
+     "line": 572,
      "doc": "",
      "statement": "theorem foldlIdx_nil : ([] : List α).foldlIdx f i s = i",
      "sorry": false
@@ -13096,7 +13372,7 @@
     {
      "name": "List.foldlIdx_cons",
      "kind": "theorem",
-     "line": 564,
+     "line": 574,
      "doc": "",
      "statement": "theorem foldlIdx_cons :\n    (x :: xs : List α).foldlIdx f i s = foldlIdx f (f s i x) xs (s + 1)",
      "sorry": false
@@ -13104,7 +13380,7 @@
     {
      "name": "List.foldlIdx_start",
      "kind": "theorem",
-     "line": 567,
+     "line": 577,
      "doc": "",
      "statement": "theorem foldlIdx_start :\n    (xs : List α).foldlIdx f i s = (xs : List α).foldlIdx (f <| · + s) i",
      "sorry": false
@@ -13112,7 +13388,7 @@
     {
      "name": "List.foldlIdx_const",
      "kind": "theorem",
-     "line": 571,
+     "line": 581,
      "doc": "",
      "statement": "theorem foldlIdx_const : (xs : List α).foldlIdx (Function.const Nat f) i s = xs.foldl f i",
      "sorry": false
@@ -13120,19 +13396,19 @@
     {
      "name": "List.foldlIdx_eq_foldl_zipIdx",
      "kind": "theorem",
-     "line": 574,
+     "line": 584,
      "doc": "",
      "statement": "theorem foldlIdx_eq_foldl_zipIdx : (xs : List α).foldlIdx f i s =\n    (xs.zipIdx s).foldl (fun b ab => f ab.2 b ab.1) i",
      "sorry": false
     },
     {
-     "line": 578,
+     "line": 588,
      "note": "### findIdxs"
     },
     {
      "name": "List.findIdxs_nil",
      "kind": "theorem",
-     "line": 580,
+     "line": 590,
      "doc": "",
      "statement": "theorem findIdxs_nil : ([] : List α).findIdxs p s = []",
      "sorry": false
@@ -13140,7 +13416,7 @@
     {
      "name": "List.findIdxs_cons",
      "kind": "theorem",
-     "line": 582,
+     "line": 592,
      "doc": "",
      "statement": "theorem findIdxs_cons :\n    (x :: xs : List α).findIdxs p s =\n    if p x then s :: xs.findIdxs p (s + 1) else xs.findIdxs p (s + 1)",
      "sorry": false
@@ -13148,7 +13424,7 @@
     {
      "name": "List.findIdxs_singleton",
      "kind": "theorem",
-     "line": 587,
+     "line": 597,
      "doc": "",
      "statement": "theorem findIdxs_singleton :\n    [x].findIdxs p s = if p x then [s] else []",
      "sorry": false
@@ -13156,7 +13432,7 @@
     {
      "name": "List.findIdxs_start",
      "kind": "theorem",
-     "line": 590,
+     "line": 600,
      "doc": "",
      "statement": "theorem findIdxs_start :\n    (xs : List α).findIdxs p s = (xs.findIdxs p).map (· + s)",
      "sorry": false
@@ -13164,7 +13440,7 @@
     {
      "name": "List.findIdxs_eq_filterMap_zipIdx",
      "kind": "theorem",
-     "line": 594,
+     "line": 604,
      "doc": "",
      "statement": "theorem findIdxs_eq_filterMap_zipIdx : (xs : List α).findIdxs p s =\n    ((xs.zipIdx s).filterMap fun ab => bif p ab.1 then ab.2 else none)",
      "sorry": false
@@ -13172,7 +13448,7 @@
     {
      "name": "List.mem_findIdxs_iff_getElem_sub_pos",
      "kind": "theorem",
-     "line": 599,
+     "line": 609,
      "doc": "",
      "statement": "theorem mem_findIdxs_iff_getElem_sub_pos :\n    i ∈ (xs : List α).findIdxs p s ↔ s ≤ i ∧\n    ∃ (hix : i - s < xs.length), p xs[i - s]",
      "sorry": false
@@ -13180,7 +13456,7 @@
     {
      "name": "List.mem_findIdxs_iff_exists_getElem_pos",
      "kind": "theorem",
-     "line": 604,
+     "line": 614,
      "doc": "",
      "statement": "theorem mem_findIdxs_iff_exists_getElem_pos :\n    i ∈ (xs : List α).findIdxs p ↔ ∃ (hix : i < xs.length), p xs[i]",
      "sorry": false
@@ -13188,7 +13464,7 @@
     {
      "name": "List.mem_findIdxs_iff_pos_getElem",
      "kind": "theorem",
-     "line": 607,
+     "line": 617,
      "doc": "",
      "statement": "theorem mem_findIdxs_iff_pos_getElem (hi : i < (xs : List α).length) :\n    i ∈ xs.findIdxs p ↔ p xs[i]",
      "sorry": false
@@ -13196,7 +13472,7 @@
     {
      "name": "List.ge_of_mem_findIdxs",
      "kind": "theorem",
-     "line": 610,
+     "line": 620,
      "doc": "",
      "statement": "theorem ge_of_mem_findIdxs : ∀ y ∈ (xs : List α).findIdxs p s, s ≤ y",
      "sorry": false
@@ -13204,7 +13480,7 @@
     {
      "name": "List.lt_add_of_mem_findIdxs",
      "kind": "theorem",
-     "line": 612,
+     "line": 622,
      "doc": "",
      "statement": "theorem lt_add_of_mem_findIdxs :\n    ∀ y ∈ (xs : List α).findIdxs p s, y < xs.length + s",
      "sorry": false
@@ -13212,7 +13488,7 @@
     {
      "name": "List.findIdxs_eq_nil_iff",
      "kind": "theorem",
-     "line": 615,
+     "line": 625,
      "doc": "",
      "statement": "theorem findIdxs_eq_nil_iff :\n    (xs : List α).findIdxs p s = [] ↔ ∀ x ∈ xs, p x = false",
      "sorry": false
@@ -13220,7 +13496,7 @@
     {
      "name": "List.length_findIdxs",
      "kind": "theorem",
-     "line": 619,
+     "line": 629,
      "doc": "",
      "statement": "theorem length_findIdxs : ((xs : List α).findIdxs p s).length = xs.countP p",
      "sorry": false
@@ -13228,7 +13504,7 @@
     {
      "name": "List.pairwise_findIdxs",
      "kind": "theorem",
-     "line": 623,
+     "line": 633,
      "doc": "",
      "statement": "theorem pairwise_findIdxs : ((xs : List α).findIdxs p s).Pairwise (· < ·)",
      "sorry": false
@@ -13236,7 +13512,7 @@
     {
      "name": "List.isChain_findIdxs",
      "kind": "theorem",
-     "line": 627,
+     "line": 637,
      "doc": "",
      "statement": "theorem isChain_findIdxs : ((xs : List α).findIdxs p s).IsChain (· < ·)",
      "sorry": false
@@ -13244,7 +13520,7 @@
     {
      "name": "List.nodup_findIdxs",
      "kind": "theorem",
-     "line": 631,
+     "line": 641,
      "doc": "",
      "statement": "theorem nodup_findIdxs : ((xs : List α).findIdxs p s).Nodup",
      "sorry": false
@@ -13252,7 +13528,7 @@
     {
      "name": "List.findIdxs_map",
      "kind": "theorem",
-     "line": 634,
+     "line": 644,
      "doc": "",
      "statement": "theorem findIdxs_map :\n    ((xs : List α).map f).findIdxs p s = xs.findIdxs (p ∘ f) s",
      "sorry": false
@@ -13260,7 +13536,7 @@
     {
      "name": "List.findIdxs_append",
      "kind": "theorem",
-     "line": 639,
+     "line": 649,
      "doc": "",
      "statement": "theorem findIdxs_append :\n    ((xs : List α) ++ ys).findIdxs p s = xs.findIdxs p s ++ ys.findIdxs p (s + xs.length)",
      "sorry": false
@@ -13268,7 +13544,7 @@
     {
      "name": "List.findIdxs_take",
      "kind": "theorem",
-     "line": 644,
+     "line": 654,
      "doc": "",
      "statement": "theorem findIdxs_take :\n    ((xs : List α).take n).findIdxs p s = (xs.findIdxs p s).take ((xs.take n).countP p)",
      "sorry": false
@@ -13276,7 +13552,7 @@
     {
      "name": "List.le_getElem_findIdxs",
      "kind": "theorem",
-     "line": 649,
+     "line": 659,
      "doc": "",
      "statement": "theorem le_getElem_findIdxs (h : i < ((xs : List α).findIdxs p s).length) :\n    s ≤ (xs.findIdxs p s)[i]",
      "sorry": false
@@ -13284,7 +13560,7 @@
     {
      "name": "List.getElem_findIdxs_lt",
      "kind": "theorem",
-     "line": 655,
+     "line": 665,
      "doc": "",
      "statement": "theorem getElem_findIdxs_lt (h : i < ((xs : List α).findIdxs p s).length) :\n    (xs.findIdxs p s)[i] < xs.length + s",
      "sorry": false
@@ -13292,7 +13568,7 @@
     {
      "name": "List.getElem_filter_eq_getElem_getElem_findIdxs_sub",
      "kind": "theorem",
-     "line": 660,
+     "line": 670,
      "doc": "",
      "statement": "theorem getElem_filter_eq_getElem_getElem_findIdxs_sub (s : Nat)\n    (h : i < ((xs : List α).filter p).length) :\n    (xs.filter p)[i] = xs[(xs.findIdxs p s)[i]'(by grind) - s]'(by grind)",
      "sorry": false
@@ -13300,7 +13576,7 @@
     {
      "name": "List.getElem_filter_eq_getElem_getElem_findIdxs",
      "kind": "theorem",
-     "line": 665,
+     "line": 675,
      "doc": "",
      "statement": "theorem getElem_filter_eq_getElem_getElem_findIdxs\n    (h : i < ((xs : List α).filter p).length) :\n    (xs.filter p)[i] = xs[(xs.findIdxs p)[i]'(by grind)]'(by grind)",
      "sorry": false
@@ -13308,7 +13584,7 @@
     {
      "name": "List.getElem_getElem_findIdxs_sub",
      "kind": "theorem",
-     "line": 672,
+     "line": 682,
      "doc": "",
      "statement": "theorem getElem_getElem_findIdxs_sub (s : Nat)\n    (h : i < ((xs : List α).findIdxs p s).length) :\n    haveI : (findIdxs p xs s)[i] - s < xs.length := by grind\n    p xs[(xs.findIdxs p s)[i] - s]",
      "sorry": false
@@ -13316,7 +13592,7 @@
     {
      "name": "List.getElem_getElem_findIdxs",
      "kind": "theorem",
-     "line": 678,
+     "line": 688,
      "doc": "",
      "statement": "theorem getElem_getElem_findIdxs\n    (h : i < ((xs : List α).findIdxs p).length) :\n    haveI : (findIdxs p xs)[i] < xs.length := by grind\n    p xs[(xs.findIdxs p)[i]]",
      "sorry": false
@@ -13324,7 +13600,7 @@
     {
      "name": "List.getElem_zero_findIdxs_eq_findIdx_add",
      "kind": "theorem",
-     "line": 684,
+     "line": 694,
      "doc": "",
      "statement": "theorem getElem_zero_findIdxs_eq_findIdx_add (h : 0 < ((xs : List α).findIdxs p s).length) :\n    (xs.findIdxs p s)[0] = xs.findIdx p + s",
      "sorry": false
@@ -13332,7 +13608,7 @@
     {
      "name": "List.getElem_zero_findIdxs_eq_findIdx",
      "kind": "theorem",
-     "line": 688,
+     "line": 698,
      "doc": "",
      "statement": "theorem getElem_zero_findIdxs_eq_findIdx (h : 0 < ((xs : List α).findIdxs p).length) :\n    (xs.findIdxs p)[0] = xs.findIdx p",
      "sorry": false
@@ -13340,7 +13616,7 @@
     {
      "name": "List.findIdx_add_mem_findIdxs",
      "kind": "theorem",
-     "line": 691,
+     "line": 701,
      "doc": "",
      "statement": "theorem findIdx_add_mem_findIdxs (s : Nat)\n    (h : (xs : List α).findIdx p < xs.length) : xs.findIdx p + s ∈ xs.findIdxs p s",
      "sorry": false
@@ -13348,19 +13624,19 @@
     {
      "name": "List.findIdx_mem_findIdxs",
      "kind": "theorem",
-     "line": 695,
+     "line": 705,
      "doc": "",
      "statement": "theorem findIdx_mem_findIdxs (h : (xs : List α).findIdx p < xs.length) :\n    xs.findIdx p ∈ xs.findIdxs p",
      "sorry": false
     },
     {
-     "line": 698,
+     "line": 708,
      "note": "### findIdxsValues"
     },
     {
      "name": "List.findIdxsValues_eq_zip_filter_findIdxs",
      "kind": "theorem",
-     "line": 701,
+     "line": 711,
      "doc": "",
      "statement": "theorem findIdxsValues_eq_zip_filter_findIdxs :\n    (xs : List α).findIdxsValues p s = (xs.findIdxs p s).zip (xs.filter p)",
      "sorry": false
@@ -13368,19 +13644,19 @@
     {
      "name": "List.unzip_findIdxsValues",
      "kind": "theorem",
-     "line": 706,
+     "line": 716,
      "doc": "",
      "statement": "theorem unzip_findIdxsValues :\n    ((xs : List α).findIdxsValues p s).unzip = (xs.findIdxs p s, xs.filter p)",
      "sorry": false
     },
     {
-     "line": 710,
+     "line": 720,
      "note": "### findIdxNth"
     },
     {
      "name": "List.findIdxNth_nil",
      "kind": "theorem",
-     "line": 712,
+     "line": 722,
      "doc": "",
      "statement": "theorem findIdxNth_nil : ([] : List α).findIdxNth p n = 0",
      "sorry": false
@@ -13388,7 +13664,7 @@
     {
      "name": "List.findIdxNth_cons",
      "kind": "theorem",
-     "line": 715,
+     "line": 725,
      "doc": "",
      "statement": "theorem findIdxNth_cons {a : α} :\n    (a :: xs).findIdxNth p n =\n    if n = 0 then if p a then 0 else xs.findIdxNth p 0 + 1\n    else if p a then xs.findIdxNth p (n - 1) + 1\n    else xs.findIdxNth p n + 1",
      "sorry": false
@@ -13396,7 +13672,7 @@
     {
      "name": "List.findIdxNth_cons_zero",
      "kind": "theorem",
-     "line": 724,
+     "line": 734,
      "doc": "",
      "statement": "theorem findIdxNth_cons_zero {a : α} :\n    (a :: xs).findIdxNth p 0 = if p a then 0 else xs.findIdxNth p 0 + 1",
      "sorry": false
@@ -13404,7 +13680,7 @@
     {
      "name": "List.findIdxNth_cons_succ",
      "kind": "theorem",
-     "line": 727,
+     "line": 737,
      "doc": "",
      "statement": "theorem findIdxNth_cons_succ {a : α} :\n    (a :: xs).findIdxNth p (n + 1) =\n    if p a then xs.findIdxNth p n + 1 else xs.findIdxNth p (n + 1) + 1",
      "sorry": false
@@ -13412,7 +13688,7 @@
     {
      "name": "List.findIdxNth_cons_of_neg",
      "kind": "theorem",
-     "line": 731,
+     "line": 741,
      "doc": "",
      "statement": "theorem findIdxNth_cons_of_neg {a : α} (h : p a = false) :\n    (a :: xs).findIdxNth p n = xs.findIdxNth p n + 1",
      "sorry": false
@@ -13420,7 +13696,7 @@
     {
      "name": "List.findIdxNth_cons_of_pos",
      "kind": "theorem",
-     "line": 734,
+     "line": 744,
      "doc": "",
      "statement": "theorem findIdxNth_cons_of_pos {a : α} (h : p a) :\n    (a :: xs).findIdxNth p n = if n = 0 then 0 else\n    xs.findIdxNth p (n - 1) + 1",
      "sorry": false
@@ -13428,7 +13704,7 @@
     {
      "name": "List.findIdxNth_cons_zero_of_pos",
      "kind": "theorem",
-     "line": 738,
+     "line": 748,
      "doc": "",
      "statement": "theorem findIdxNth_cons_zero_of_pos {a : α} (h : p a) :\n    (a :: xs).findIdxNth p 0 = 0",
      "sorry": false
@@ -13436,7 +13712,7 @@
     {
      "name": "List.findIdxNth_cons_succ_of_pos",
      "kind": "theorem",
-     "line": 741,
+     "line": 751,
      "doc": "",
      "statement": "theorem findIdxNth_cons_succ_of_pos {a : α} (h : p a) :\n    (a :: xs).findIdxNth p (n + 1) = xs.findIdxNth p n + 1",
      "sorry": false
@@ -13444,7 +13720,7 @@
     {
      "name": "List.getElem_findIdxs_eq_findIdxNth_add",
      "kind": "theorem",
-     "line": 744,
+     "line": 754,
      "doc": "",
      "statement": "theorem getElem_findIdxs_eq_findIdxNth_add {xs : List α} {h : n < (xs.findIdxs p s).length} :\n    (xs.findIdxs p s)[n] = xs.findIdxNth p n + s",
      "sorry": false
@@ -13452,7 +13728,7 @@
     {
      "name": "List.getElem_findIdxs_eq_findIdxNth",
      "kind": "theorem",
-     "line": 749,
+     "line": 759,
      "doc": "",
      "statement": "theorem getElem_findIdxs_eq_findIdxNth {xs : List α} {h : n < (xs.findIdxs p).length} :\n    (xs.findIdxs p)[n] = xs.findIdxNth p n",
      "sorry": false
@@ -13460,7 +13736,7 @@
     {
      "name": "List.pos_findIdxNth_getElem",
      "kind": "theorem",
-     "line": 752,
+     "line": 762,
      "doc": "",
      "statement": "theorem pos_findIdxNth_getElem {xs : List α} {h : xs.findIdxNth p n < xs.length} :\n    p xs[xs.findIdxNth p n]",
      "sorry": false
@@ -13468,7 +13744,7 @@
     {
      "name": "List.findIdxNth_zero",
      "kind": "theorem",
-     "line": 757,
+     "line": 767,
      "doc": "",
      "statement": "theorem findIdxNth_zero : (xs : List α).findIdxNth p 0 = xs.findIdx p",
      "sorry": false
@@ -13476,7 +13752,7 @@
     {
      "name": "List.findIdxNth_lt_length_iff",
      "kind": "theorem",
-     "line": 761,
+     "line": 771,
      "doc": "",
      "statement": "theorem findIdxNth_lt_length_iff {xs : List α} :\n    xs.findIdxNth p n < xs.length ↔ n < xs.countP p",
      "sorry": false
@@ -13484,7 +13760,7 @@
     {
      "name": "List.findIdxNth_eq_length_iff",
      "kind": "theorem",
-     "line": 766,
+     "line": 776,
      "doc": "",
      "statement": "theorem findIdxNth_eq_length_iff {xs : List α} :\n    xs.findIdxNth p n = xs.length ↔ xs.countP p ≤ n",
      "sorry": false
@@ -13492,7 +13768,7 @@
     {
      "name": "List.findIdxNth_le_length",
      "kind": "theorem",
-     "line": 771,
+     "line": 781,
      "doc": "",
      "statement": "theorem findIdxNth_le_length {xs : List α} :\n    xs.findIdxNth p n ≤ xs.length",
      "sorry": false
@@ -13500,7 +13776,7 @@
     {
      "name": "List.findIdxNth_lt_length_of_lt_countP",
      "kind": "theorem",
-     "line": 774,
+     "line": 784,
      "doc": "",
      "statement": "theorem findIdxNth_lt_length_of_lt_countP {xs : List α} (h : n < xs.countP p) :\n    xs.findIdxNth p n < xs.length",
      "sorry": false
@@ -13508,7 +13784,7 @@
     {
      "name": "List.findIdxNth_eq_length_of_ge_countP",
      "kind": "theorem",
-     "line": 777,
+     "line": 787,
      "doc": "",
      "statement": "theorem findIdxNth_eq_length_of_ge_countP {xs : List α} :\n    xs.countP p ≤ n → xs.findIdxNth p n = xs.length",
      "sorry": false
@@ -13516,7 +13792,7 @@
     {
      "name": "List.findIdxNth_le_findIdxNth_iff",
      "kind": "theorem",
-     "line": 780,
+     "line": 790,
      "doc": "",
      "statement": "theorem findIdxNth_le_findIdxNth_iff {xs : List α} :\n    xs.findIdxNth p n ≤ xs.findIdxNth p m ↔ countP p xs ≤ m ∨ n ≤ m",
      "sorry": false
@@ -13524,7 +13800,7 @@
     {
      "name": "List.findIdxNth_lt_findIdxNth_iff",
      "kind": "theorem",
-     "line": 786,
+     "line": 796,
      "doc": "",
      "statement": "theorem findIdxNth_lt_findIdxNth_iff {xs : List α} :\n    xs.findIdxNth p n < xs.findIdxNth p m ↔ n < xs.countP p ∧ n < m",
      "sorry": false
@@ -13532,7 +13808,7 @@
     {
      "name": "List.findIdxNth_eq_findIdxNth_iff",
      "kind": "theorem",
-     "line": 790,
+     "line": 800,
      "doc": "",
      "statement": "theorem findIdxNth_eq_findIdxNth_iff {xs : List α} :\n    xs.findIdxNth p n = xs.findIdxNth p m ↔\n    (xs.countP p ≤ m ∨ n ≤ m) ∧ (xs.countP p ≤ n ∨ m ≤ n)",
      "sorry": false
@@ -13540,7 +13816,7 @@
     {
      "name": "List.findIdxNth_lt_findIdxNth_iff_of_lt_countP",
      "kind": "theorem",
-     "line": 795,
+     "line": 805,
      "doc": "",
      "statement": "theorem findIdxNth_lt_findIdxNth_iff_of_lt_countP {xs : List α} (hn : n < xs.countP p) :\n    xs.findIdxNth p n < xs.findIdxNth p m ↔ n < m",
      "sorry": false
@@ -13548,7 +13824,7 @@
     {
      "name": "List.findIdxNth_mono",
      "kind": "theorem",
-     "line": 799,
+     "line": 809,
      "doc": "",
      "statement": "theorem findIdxNth_mono {xs : List α} (hnm : n ≤ m):\n    xs.findIdxNth p n ≤ xs.findIdxNth p m",
      "sorry": false
@@ -13556,7 +13832,7 @@
     {
      "name": "List.findIdxNth_eq_findIdxNth_iff_of_left_lt_countP",
      "kind": "theorem",
-     "line": 803,
+     "line": 813,
      "doc": "",
      "statement": "theorem findIdxNth_eq_findIdxNth_iff_of_left_lt_countP {xs : List α} (hn : n < xs.countP p) :\n    xs.findIdxNth p n = xs.findIdxNth p m ↔ n = m",
      "sorry": false
@@ -13564,7 +13840,7 @@
     {
      "name": "List.findIdxNth_eq_findIdxNth_iff_of_right_lt_countP",
      "kind": "theorem",
-     "line": 807,
+     "line": 817,
      "doc": "",
      "statement": "theorem findIdxNth_eq_findIdxNth_iff_of_right_lt_countP {xs : List α} (hm : m < xs.countP p) :\n    xs.findIdxNth p n = xs.findIdxNth p m ↔ n = m",
      "sorry": false
@@ -13572,19 +13848,19 @@
     {
      "name": "List.findIdxNth_eq_findIdxNth_of_ge_countP_ge_countP",
      "kind": "theorem",
-     "line": 811,
+     "line": 821,
      "doc": "",
      "statement": "theorem findIdxNth_eq_findIdxNth_of_ge_countP_ge_countP {xs : List α} (hn : xs.countP p ≤ n)\n    (hm : xs.countP p ≤ m) : xs.findIdxNth p n = xs.findIdxNth p m",
      "sorry": false
     },
     {
-     "line": 815,
+     "line": 825,
      "note": "### idxOf"
     },
     {
      "name": "List.eraseIdx_idxOf_eq_erase",
      "kind": "theorem",
-     "line": 817,
+     "line": 827,
      "doc": "",
      "statement": "theorem eraseIdx_idxOf_eq_erase [BEq α] (a : α) (l : List α) :\n    l.eraseIdx (l.idxOf a) = l.erase a",
      "sorry": false
@@ -13592,19 +13868,19 @@
     {
      "name": "List.idxOf_eq_getD_idxOf?",
      "kind": "theorem",
-     "line": 821,
+     "line": 831,
      "doc": "",
      "statement": "theorem idxOf_eq_getD_idxOf? [BEq α] (a : α) (l : List α) :\n    l.idxOf a = (l.idxOf? a).getD l.length",
      "sorry": false
     },
     {
-     "line": 825,
+     "line": 835,
      "note": "### idxsOf"
     },
     {
      "name": "List.idxsOf_nil",
      "kind": "theorem",
-     "line": 827,
+     "line": 837,
      "doc": "",
      "statement": "theorem idxsOf_nil [BEq α] : ([] : List α).idxsOf x s = []",
      "sorry": false
@@ -13612,7 +13888,7 @@
     {
      "name": "List.idxsOf_cons",
      "kind": "theorem",
-     "line": 829,
+     "line": 839,
      "doc": "",
      "statement": "theorem idxsOf_cons [BEq α] : (x :: xs : List α).idxsOf y s =\n    if x == y then s :: xs.idxsOf y (s + 1) else xs.idxsOf y (s + 1)",
      "sorry": false
@@ -13620,7 +13896,7 @@
     {
      "name": "List.idxsOf_start",
      "kind": "theorem",
-     "line": 832,
+     "line": 842,
      "doc": "",
      "statement": "theorem idxsOf_start [BEq α] :\n    (xs : List α).idxsOf x s = (xs.idxsOf x).map (· + s)",
      "sorry": false
@@ -13628,7 +13904,7 @@
     {
      "name": "List.idxsOf_eq_filterMap_zipIdx",
      "kind": "theorem",
-     "line": 835,
+     "line": 845,
      "doc": "",
      "statement": "theorem idxsOf_eq_filterMap_zipIdx [BEq α] : (xs : List α).idxsOf x s =\n    ((xs.zipIdx s).filterMap fun ab => bif ab.1 == x then ab.2 else none)",
      "sorry": false
@@ -13636,7 +13912,7 @@
     {
      "name": "List.mem_idxsOf_iff_getElem_sub_pos",
      "kind": "theorem",
-     "line": 840,
+     "line": 850,
      "doc": "",
      "statement": "theorem mem_idxsOf_iff_getElem_sub_pos [BEq α] :\n    i ∈ (xs : List α).idxsOf x s ↔ s ≤ i ∧\n    ∃ (hix : i - s < xs.length), xs[i - s] == x",
      "sorry": false
@@ -13644,7 +13920,7 @@
     {
      "name": "List.mem_idxsOf_iff_exists_getElem_pos",
      "kind": "theorem",
-     "line": 844,
+     "line": 854,
      "doc": "",
      "statement": "theorem mem_idxsOf_iff_exists_getElem_pos [BEq α] :\n    i ∈ (xs : List α).idxsOf x ↔ ∃ (hix : i < xs.length), xs[i] == x",
      "sorry": false
@@ -13652,7 +13928,7 @@
     {
      "name": "List.mem_idxsOf_iff_getElem_pos",
      "kind": "theorem",
-     "line": 847,
+     "line": 857,
      "doc": "",
      "statement": "theorem mem_idxsOf_iff_getElem_pos [BEq α] (hi : i < (xs : List α).length) :\n    i ∈ xs.idxsOf x ↔ xs[i] == x",
      "sorry": false
@@ -13660,7 +13936,7 @@
     {
      "name": "List.ge_of_mem_idxsOf",
      "kind": "theorem",
-     "line": 850,
+     "line": 860,
      "doc": "",
      "statement": "theorem ge_of_mem_idxsOf [BEq α] : ∀ y ∈ (xs : List α).idxsOf x s, s ≤ y",
      "sorry": false
@@ -13668,7 +13944,7 @@
     {
      "name": "List.lt_add_of_mem_idxsOf",
      "kind": "theorem",
-     "line": 852,
+     "line": 862,
      "doc": "",
      "statement": "theorem lt_add_of_mem_idxsOf [BEq α] :\n    ∀ y ∈ (xs : List α).idxsOf x s, y < xs.length + s",
      "sorry": false
@@ -13676,7 +13952,7 @@
     {
      "name": "List.idxsOf_eq_nil_iff",
      "kind": "theorem",
-     "line": 855,
+     "line": 865,
      "doc": "",
      "statement": "theorem idxsOf_eq_nil_iff [BEq α] :\n    (xs : List α).idxsOf x s = [] ↔ ∀ y ∈ xs, (y == x) = false",
      "sorry": false
@@ -13684,7 +13960,7 @@
     {
      "name": "List.length_idxsOf",
      "kind": "theorem",
-     "line": 858,
+     "line": 868,
      "doc": "",
      "statement": "theorem length_idxsOf [BEq α] :\n    ((xs : List α).idxsOf x s).length = xs.count x",
      "sorry": false
@@ -13692,7 +13968,7 @@
     {
      "name": "List.pairwise_idxsOf",
      "kind": "theorem",
-     "line": 862,
+     "line": 872,
      "doc": "",
      "statement": "theorem pairwise_idxsOf [BEq α] : ((xs : List α).idxsOf x s).Pairwise (· < ·)",
      "sorry": false
@@ -13700,7 +13976,7 @@
     {
      "name": "List.isChain_idxsOf",
      "kind": "theorem",
-     "line": 866,
+     "line": 876,
      "doc": "",
      "statement": "theorem isChain_idxsOf [BEq α] : ((xs : List α).idxsOf x s).IsChain (· < ·)",
      "sorry": false
@@ -13708,7 +13984,7 @@
     {
      "name": "List.nodup_idxsOf",
      "kind": "theorem",
-     "line": 870,
+     "line": 880,
      "doc": "",
      "statement": "theorem nodup_idxsOf [BEq α] : ((xs : List α).idxsOf x s).Nodup",
      "sorry": false
@@ -13716,7 +13992,7 @@
     {
      "name": "List.idxsOf_map",
      "kind": "theorem",
-     "line": 874,
+     "line": 884,
      "doc": "",
      "statement": "theorem idxsOf_map [BEq α] {f : β → α} :\n    ((xs : List β).map f).idxsOf x s = xs.findIdxs (f · == x) s",
      "sorry": false
@@ -13724,7 +14000,7 @@
     {
      "name": "List.idxsOf_append",
      "kind": "theorem",
-     "line": 878,
+     "line": 888,
      "doc": "",
      "statement": "theorem idxsOf_append [BEq α] :\n    ((xs : List α) ++ ys).idxsOf x s = xs.idxsOf x s ++ ys.idxsOf x (s + xs.length)",
      "sorry": false
@@ -13732,7 +14008,7 @@
     {
      "name": "List.idxsOf_take",
      "kind": "theorem",
-     "line": 883,
+     "line": 893,
      "doc": "",
      "statement": "theorem idxsOf_take [BEq α] :\n    ((xs : List α).take n).idxsOf x s = (xs.idxsOf x s).take ((xs.take n).count x)",
      "sorry": false
@@ -13740,7 +14016,7 @@
     {
      "name": "List.le_getElem_idxsOf",
      "kind": "theorem",
-     "line": 888,
+     "line": 898,
      "doc": "",
      "statement": "theorem le_getElem_idxsOf [BEq α] (h : i < ((xs : List α).idxsOf x s).length) :\n    s ≤ (xs.idxsOf x s)[i]",
      "sorry": false
@@ -13748,7 +14024,7 @@
     {
      "name": "List.getElem_idxsOf_lt",
      "kind": "theorem",
-     "line": 892,
+     "line": 902,
      "doc": "",
      "statement": "theorem getElem_idxsOf_lt [BEq α] (h : i < ((xs : List α).idxsOf x s).length) :\n    (xs.idxsOf x s)[i] < xs.length + s",
      "sorry": false
@@ -13756,7 +14032,7 @@
     {
      "name": "List.getElem_getElem_idxsOf_sub",
      "kind": "theorem",
-     "line": 897,
+     "line": 907,
      "doc": "",
      "statement": "theorem getElem_getElem_idxsOf_sub [BEq α] (s : Nat)\n    (h : i < ((xs : List α).idxsOf x s).length) :\n    haveI : (idxsOf x xs s)[i] - s < xs.length := by grind\n    xs[(xs.idxsOf x s)[i] - s] == x",
      "sorry": false
@@ -13764,7 +14040,7 @@
     {
      "name": "List.getElem_getElem_idxsOf_sub_of_lawful",
      "kind": "theorem",
-     "line": 905,
+     "line": 915,
      "doc": "",
      "statement": "theorem getElem_getElem_idxsOf_sub_of_lawful [BEq α] [LawfulBEq α] (s : Nat)\n    (h : i < ((xs : List α).idxsOf x s).length) :\n    haveI : (idxsOf x xs s)[i] - s < xs.length := by grind\n    xs[(xs.idxsOf x s)[i] - s] = x",
      "sorry": false
@@ -13772,7 +14048,7 @@
     {
      "name": "List.getElem_getElem_idxsOf",
      "kind": "theorem",
-     "line": 910,
+     "line": 920,
      "doc": "",
      "statement": "theorem getElem_getElem_idxsOf [BEq α] (h : i < ((xs : List α).idxsOf x).length) :\n    haveI : (idxsOf x xs)[i] < xs.length := by grind\n    xs[(xs.idxsOf x)[i]] == x",
      "sorry": false
@@ -13780,7 +14056,7 @@
     {
      "name": "List.getElem_getElem_idxsOf_of_lawful",
      "kind": "theorem",
-     "line": 915,
+     "line": 925,
      "doc": "",
      "statement": "theorem getElem_getElem_idxsOf_of_lawful [BEq α] [LawfulBEq α]\n    (h : i < ((xs : List α).idxsOf x).length) :\n    haveI : (idxsOf x xs)[i] < xs.length := by grind\n  xs[(xs.idxsOf x)[i]] = x",
      "sorry": false
@@ -13788,7 +14064,7 @@
     {
      "name": "List.mem_idxsOf_getElem",
      "kind": "theorem",
-     "line": 920,
+     "line": 930,
      "doc": "",
      "statement": "theorem mem_idxsOf_getElem [BEq α] [EquivBEq α] (h : i < (xs : List α).length) :\n    i ∈ xs.idxsOf xs[i]",
      "sorry": false
@@ -13796,7 +14072,7 @@
     {
      "name": "List.getElem_zero_idxsOf_eq_idxOf_add",
      "kind": "theorem",
-     "line": 926,
+     "line": 936,
      "doc": "",
      "statement": "theorem getElem_zero_idxsOf_eq_idxOf_add [BEq α] (h : 0 < ((xs : List α).idxsOf x s).length) :\n    (xs.idxsOf x s)[0] = xs.idxOf x + s",
      "sorry": false
@@ -13804,7 +14080,7 @@
     {
      "name": "List.getElem_zero_idxsOf_eq_idxOf",
      "kind": "theorem",
-     "line": 930,
+     "line": 940,
      "doc": "",
      "statement": "theorem getElem_zero_idxsOf_eq_idxOf [BEq α] (h : 0 < ((xs : List α).idxsOf x).length) :\n    (xs.idxsOf x)[0] = xs.idxOf x",
      "sorry": false
@@ -13812,7 +14088,7 @@
     {
      "name": "List.idxOf_add_mem_idxsOf",
      "kind": "theorem",
-     "line": 933,
+     "line": 943,
      "doc": "",
      "statement": "theorem idxOf_add_mem_idxsOf [BEq α] (s : Nat) (h : (xs : List α).idxOf x < xs.length) :\n    xs.idxOf x + s ∈ xs.idxsOf x s",
      "sorry": false
@@ -13820,19 +14096,19 @@
     {
      "name": "List.idxOf_mem_idxsOf",
      "kind": "theorem",
-     "line": 938,
+     "line": 948,
      "doc": "",
      "statement": "theorem idxOf_mem_idxsOf [BEq α] (h : (xs : List α).idxOf x < xs.length) :\n    xs.idxOf x ∈ xs.idxsOf x",
      "sorry": false
     },
     {
-     "line": 941,
+     "line": 951,
      "note": "### idxOfNth"
     },
     {
      "name": "List.idxOfNth_nil",
      "kind": "theorem",
-     "line": 943,
+     "line": 953,
      "doc": "",
      "statement": "theorem idxOfNth_nil [BEq α] : ([] : List α).idxOfNth x n = 0",
      "sorry": false
@@ -13840,7 +14116,7 @@
     {
      "name": "List.idxOfNth_cons",
      "kind": "theorem",
-     "line": 946,
+     "line": 956,
      "doc": "",
      "statement": "theorem idxOfNth_cons [BEq α] {a : α} :\n    (a :: xs).idxOfNth x n =\n    if n = 0 then if a == x then 0 else xs.idxOfNth x 0 + 1\n    else if a == x then xs.idxOfNth x (n - 1) + 1\n    else xs.idxOfNth x n + 1",
      "sorry": false
@@ -13848,7 +14124,7 @@
     {
      "name": "List.idxOfNth_cons_zero",
      "kind": "theorem",
-     "line": 952,
+     "line": 962,
      "doc": "",
      "statement": "theorem idxOfNth_cons_zero [BEq α] {a : α} :\n    (a :: xs).idxOfNth x 0 = if a == x then 0 else xs.idxOfNth x 0 + 1",
      "sorry": false
@@ -13856,7 +14132,7 @@
     {
      "name": "List.idxOfNth_cons_succ",
      "kind": "theorem",
-     "line": 955,
+     "line": 965,
      "doc": "",
      "statement": "theorem idxOfNth_cons_succ [BEq α] {a : α} :\n    (a :: xs).idxOfNth x (n + 1) =\n    if a == x then xs.idxOfNth x n + 1\n    else xs.idxOfNth x (n + 1) + 1",
      "sorry": false
@@ -13864,7 +14140,7 @@
     {
      "name": "List.idxOfNth_cons_of_not_beq",
      "kind": "theorem",
-     "line": 960,
+     "line": 970,
      "doc": "",
      "statement": "theorem idxOfNth_cons_of_not_beq {a : α} [BEq α] (h : (a == x) = false) :\n    (a :: xs).idxOfNth x n = xs.idxOfNth x n + 1",
      "sorry": false
@@ -13872,7 +14148,7 @@
     {
      "name": "List.idxOfNth_cons_of_beq",
      "kind": "theorem",
-     "line": 963,
+     "line": 973,
      "doc": "",
      "statement": "theorem idxOfNth_cons_of_beq {a : α} [BEq α] (h : a == x) :\n    (a :: xs).idxOfNth x n = if n = 0 then 0 else xs.idxOfNth x (n - 1) + 1",
      "sorry": false
@@ -13880,7 +14156,7 @@
     {
      "name": "List.idxOfNth_cons_zero_of_beq",
      "kind": "theorem",
-     "line": 966,
+     "line": 976,
      "doc": "",
      "statement": "theorem idxOfNth_cons_zero_of_beq {a : α} [BEq α] (h : a == x) :\n    (a :: xs).idxOfNth x 0 = 0",
      "sorry": false
@@ -13888,7 +14164,7 @@
     {
      "name": "List.idxOfNth_cons_succ_of_beq",
      "kind": "theorem",
-     "line": 969,
+     "line": 979,
      "doc": "",
      "statement": "theorem idxOfNth_cons_succ_of_beq {a : α} [BEq α] (h : a == x) :\n    (a :: xs).idxOfNth x (n + 1) = xs.idxOfNth x n + 1",
      "sorry": false
@@ -13896,7 +14172,7 @@
     {
      "name": "List.getElem_idxOf_eq_idxOfNth_add",
      "kind": "theorem",
-     "line": 972,
+     "line": 982,
      "doc": "",
      "statement": "theorem getElem_idxOf_eq_idxOfNth_add {xs : List α} [BEq α] {h : n < (xs.idxsOf x s).length} :\n    (xs.idxsOf x s)[n] = xs.idxOfNth x n + s",
      "sorry": false
@@ -13904,7 +14180,7 @@
     {
      "name": "List.getElem_idxOf_eq_idxOfNth",
      "kind": "theorem",
-     "line": 977,
+     "line": 987,
      "doc": "",
      "statement": "theorem getElem_idxOf_eq_idxOfNth {xs : List α} [BEq α] {h : n < (xs.idxsOf x).length} :\n    (xs.idxsOf x)[n] = xs.idxOfNth x n",
      "sorry": false
@@ -13912,7 +14188,7 @@
     {
      "name": "List.getElem_idxOfNth_beq",
      "kind": "theorem",
-     "line": 980,
+     "line": 990,
      "doc": "",
      "statement": "theorem getElem_idxOfNth_beq {xs : List α} [BEq α] {h : xs.idxOfNth x n < xs.length} :\n    xs[xs.idxOfNth x n] == x",
      "sorry": false
@@ -13920,7 +14196,7 @@
     {
      "name": "List.getElem_idxOfNth_eq",
      "kind": "theorem",
-     "line": 986,
+     "line": 996,
      "doc": "",
      "statement": "theorem getElem_idxOfNth_eq {xs : List α} [BEq α] [LawfulBEq α] {h : xs.idxOfNth x n < xs.length} :\n    xs[xs.idxOfNth x n] = x",
      "sorry": false
@@ -13928,7 +14204,7 @@
     {
      "name": "List.idxOfNth_zero",
      "kind": "theorem",
-     "line": 989,
+     "line": 999,
      "doc": "",
      "statement": "theorem idxOfNth_zero [BEq α] : (xs : List α).idxOfNth x 0 = xs.idxOf x",
      "sorry": false
@@ -13936,7 +14212,7 @@
     {
      "name": "List.idxOfNth_lt_length_iff",
      "kind": "theorem",
-     "line": 993,
+     "line": 1003,
      "doc": "",
      "statement": "theorem idxOfNth_lt_length_iff [BEq α] {xs : List α} :\n    xs.idxOfNth x n < xs.length ↔ n < xs.count x",
      "sorry": false
@@ -13944,7 +14220,7 @@
     {
      "name": "List.idxOfNth_eq_length_iff",
      "kind": "theorem",
-     "line": 997,
+     "line": 1007,
      "doc": "",
      "statement": "theorem idxOfNth_eq_length_iff [BEq α] {xs : List α} :\n    xs.idxOfNth x n = xs.length ↔ xs.count x ≤ n",
      "sorry": false
@@ -13952,7 +14228,7 @@
     {
      "name": "List.idxOfNth_le_length",
      "kind": "theorem",
-     "line": 1000,
+     "line": 1010,
      "doc": "",
      "statement": "theorem idxOfNth_le_length [BEq α] {xs : List α} :\n    xs.idxOfNth x n ≤ xs.length",
      "sorry": false
@@ -13960,7 +14236,7 @@
     {
      "name": "List.idxOfNth_lt_length_of_lt_count",
      "kind": "theorem",
-     "line": 1005,
+     "line": 1015,
      "doc": "",
      "statement": "theorem idxOfNth_lt_length_of_lt_count {xs : List α} [BEq α] :\n    n < xs.count x → xs.idxOfNth x n < xs.length",
      "sorry": false
@@ -13968,7 +14244,7 @@
     {
      "name": "List.idxOfNth_eq_length_of_ge_count",
      "kind": "theorem",
-     "line": 1008,
+     "line": 1018,
      "doc": "",
      "statement": "theorem idxOfNth_eq_length_of_ge_count {xs : List α} [BEq α] :\n    xs.count x ≤ n → xs.idxOfNth x n = xs.length",
      "sorry": false
@@ -13976,7 +14252,7 @@
     {
      "name": "List.idxOfNth_lt_idxOfNth_iff",
      "kind": "theorem",
-     "line": 1011,
+     "line": 1021,
      "doc": "",
      "statement": "theorem idxOfNth_lt_idxOfNth_iff [BEq α] {xs : List α} :\n    xs.idxOfNth x n < xs.idxOfNth x m ↔ n < xs.count x ∧ n < m",
      "sorry": false
@@ -13984,7 +14260,7 @@
     {
      "name": "List.idxOfNth_eq_idxOfNth_iff",
      "kind": "theorem",
-     "line": 1014,
+     "line": 1024,
      "doc": "",
      "statement": "theorem idxOfNth_eq_idxOfNth_iff [BEq α] {xs : List α} :\n    xs.idxOfNth x n = xs.idxOfNth x m ↔\n    (xs.count x ≤ m ∨ n ≤ m) ∧ (xs.count x ≤ n ∨ m ≤ n)",
      "sorry": false
@@ -13992,7 +14268,7 @@
     {
      "name": "List.idxOfNth_lt_idxOfNth_iff_of_lt_count",
      "kind": "theorem",
-     "line": 1018,
+     "line": 1028,
      "doc": "",
      "statement": "theorem idxOfNth_lt_idxOfNth_iff_of_lt_count [BEq α] {xs : List α} (hn : n < xs.count x) :\n    xs.idxOfNth x n < xs.idxOfNth x m ↔ n < m",
      "sorry": false
@@ -14000,7 +14276,7 @@
     {
      "name": "List.idxOfNth_mono",
      "kind": "theorem",
-     "line": 1021,
+     "line": 1031,
      "doc": "",
      "statement": "theorem idxOfNth_mono [BEq α] {xs : List α} (hnm : n ≤ m):\n    xs.idxOfNth x n ≤ xs.idxOfNth x m",
      "sorry": false
@@ -14008,7 +14284,7 @@
     {
      "name": "List.idxOfNth_eq_idxOfNth_iff_of_left_lt_count",
      "kind": "theorem",
-     "line": 1024,
+     "line": 1034,
      "doc": "",
      "statement": "theorem idxOfNth_eq_idxOfNth_iff_of_left_lt_count [BEq α] {xs : List α}\n    (hn : n < xs.count x) : xs.idxOfNth x n = xs.idxOfNth x m ↔ n = m",
      "sorry": false
@@ -14016,7 +14292,7 @@
     {
      "name": "List.idxOfNth_eq_idxOfNth_iff_of_right_lt_count",
      "kind": "theorem",
-     "line": 1028,
+     "line": 1038,
      "doc": "",
      "statement": "theorem idxOfNth_eq_idxOfNth_iff_of_right_lt_count [BEq α] {xs : List α}\n    (hm : m < xs.count x) : xs.idxOfNth x n = xs.idxOfNth x m ↔ n = m",
      "sorry": false
@@ -14024,19 +14300,19 @@
     {
      "name": "List.idxOfNth_eq_idxOfNth_of_ge_countP_ge_countP",
      "kind": "theorem",
-     "line": 1032,
+     "line": 1042,
      "doc": "",
      "statement": "theorem idxOfNth_eq_idxOfNth_of_ge_countP_ge_countP [BEq α] {xs : List α}\n    (hn : xs.count x ≤ n) (hm : xs.count x ≤ m) : xs.idxOfNth x n = xs.idxOfNth x m",
      "sorry": false
     },
     {
-     "line": 1036,
+     "line": 1046,
      "note": "### countPBefore"
     },
     {
      "name": "List.countPBefore_nil",
      "kind": "theorem",
-     "line": 1038,
+     "line": 1048,
      "doc": "",
      "statement": "theorem countPBefore_nil : ([] : List α).countPBefore p n = 0",
      "sorry": false
@@ -14044,7 +14320,7 @@
     {
      "name": "List.countPBefore_cons",
      "kind": "theorem",
-     "line": 1041,
+     "line": 1051,
      "doc": "",
      "statement": "theorem countPBefore_cons {a : α} :\n    (a :: xs).countPBefore p i =\n    if i = 0 then 0 else if p a then xs.countPBefore p (i - 1) + 1\n    else xs.countPBefore p (i - 1)",
      "sorry": false
@@ -14052,7 +14328,7 @@
     {
      "name": "List.countPBefore_cons_zero",
      "kind": "theorem",
-     "line": 1049,
+     "line": 1059,
      "doc": "",
      "statement": "theorem countPBefore_cons_zero {a : α} :\n    (a :: xs).countPBefore p 0 = 0",
      "sorry": false
@@ -14060,7 +14336,7 @@
     {
      "name": "List.countPBefore_cons_succ",
      "kind": "theorem",
-     "line": 1052,
+     "line": 1062,
      "doc": "",
      "statement": "theorem countPBefore_cons_succ {a : α} :\n    (a :: xs).countPBefore p (i + 1) =\n    if p a then xs.countPBefore p i + 1 else xs.countPBefore p i",
      "sorry": false
@@ -14068,7 +14344,7 @@
     {
      "name": "List.countPBefore_zero",
      "kind": "theorem",
-     "line": 1056,
+     "line": 1066,
      "doc": "",
      "statement": "theorem countPBefore_zero :\n    (xs : List α).countPBefore p 0 = 0",
      "sorry": false
@@ -14076,7 +14352,7 @@
     {
      "name": "List.countPBefore_succ",
      "kind": "theorem",
-     "line": 1060,
+     "line": 1070,
      "doc": "",
      "statement": "theorem countPBefore_succ :\n    (xs : List α).countPBefore p (i + 1) =\n    if h : xs = [] then 0\n    else if p (xs.head h) then xs.tail.countPBefore p i + 1\n    else xs.tail.countPBefore p i",
      "sorry": false
@@ -14084,7 +14360,7 @@
     {
      "name": "List.countPBefore_cons_succ_of_neg",
      "kind": "theorem",
-     "line": 1066,
+     "line": 1076,
      "doc": "",
      "statement": "theorem countPBefore_cons_succ_of_neg {a : α} (h : p a = false) :\n    (a :: xs).countPBefore p (i + 1) = xs.countPBefore p i",
      "sorry": false
@@ -14092,7 +14368,7 @@
     {
      "name": "List.countPBefore_cons_succ_of_pos",
      "kind": "theorem",
-     "line": 1069,
+     "line": 1079,
      "doc": "",
      "statement": "theorem countPBefore_cons_succ_of_pos {a : α} (h : p a) :\n    (a :: xs).countPBefore p (i + 1) = xs.countPBefore p i + 1",
      "sorry": false
@@ -14100,7 +14376,7 @@
     {
      "name": "List.countPBefore_eq_countP_take",
      "kind": "theorem",
-     "line": 1072,
+     "line": 1082,
      "doc": "",
      "statement": "theorem countPBefore_eq_countP_take : (xs : List α).countPBefore p i = (xs.take i).countP p",
      "sorry": false
@@ -14108,7 +14384,7 @@
     {
      "name": "List.countPBefore_of_ge_length",
      "kind": "theorem",
-     "line": 1075,
+     "line": 1085,
      "doc": "",
      "statement": "theorem countPBefore_of_ge_length {xs : List α} (hi : xs.length ≤ i) :\n    xs.countPBefore p i = xs.countP p",
      "sorry": false
@@ -14116,7 +14392,7 @@
     {
      "name": "List.countPBefore_length",
      "kind": "theorem",
-     "line": 1079,
+     "line": 1089,
      "doc": "",
      "statement": "theorem countPBefore_length {xs : List α} :\n    xs.countPBefore p xs.length = xs.countP p",
      "sorry": false
@@ -14124,7 +14400,7 @@
     {
      "name": "List.findIdxNth_countPBefore_of_lt_length_of_pos",
      "kind": "theorem",
-     "line": 1083,
+     "line": 1093,
      "doc": "",
      "statement": "theorem findIdxNth_countPBefore_of_lt_length_of_pos {xs : List α} {h : i < xs.length}\n    (hip : p xs[i]) : xs.findIdxNth p (xs.countPBefore p i) = i",
      "sorry": false
@@ -14132,7 +14408,7 @@
     {
      "name": "List.countPBefore_findIdxNth_of_lt_countP",
      "kind": "theorem",
-     "line": 1088,
+     "line": 1098,
      "doc": "",
      "statement": "theorem countPBefore_findIdxNth_of_lt_countP {xs : List α} :\n    n < xs.countP p → xs.countPBefore p (xs.findIdxNth p n) = n",
      "sorry": false
@@ -14140,7 +14416,7 @@
     {
      "name": "List.pos_iff_exists_findIdxNth",
      "kind": "theorem",
-     "line": 1092,
+     "line": 1102,
      "doc": "",
      "statement": "theorem pos_iff_exists_findIdxNth {xs : List α} {h : i < xs.length} :\n    p xs[i] ↔ ∃ n, xs.findIdxNth p n = i",
      "sorry": false
@@ -14148,7 +14424,7 @@
     {
      "name": "List.countPBefore_le_countP",
      "kind": "theorem",
-     "line": 1095,
+     "line": 1105,
      "doc": "",
      "statement": "theorem countPBefore_le_countP {xs : List α} (p : α → Bool) :\n    xs.countPBefore p i ≤ xs.countP p",
      "sorry": false
@@ -14156,7 +14432,7 @@
     {
      "name": "List.countPBefore_mono",
      "kind": "theorem",
-     "line": 1100,
+     "line": 1110,
      "doc": "",
      "statement": "theorem countPBefore_mono {xs : List α} (hij : i ≤ j) :\n    xs.countPBefore p i ≤ xs.countPBefore p j",
      "sorry": false
@@ -14164,19 +14440,19 @@
     {
      "name": "List.countPBefore_lt_countP_of_lt_length_of_pos",
      "kind": "theorem",
-     "line": 1105,
+     "line": 1115,
      "doc": "",
      "statement": "theorem countPBefore_lt_countP_of_lt_length_of_pos {xs : List α} {h : i < xs.length}\n    (hip : p xs[i]) : xs.countPBefore p i < xs.countP p",
      "sorry": false
     },
     {
-     "line": 1111,
+     "line": 1121,
      "note": "### countBefore"
     },
     {
      "name": "List.countBefore_nil",
      "kind": "theorem",
-     "line": 1113,
+     "line": 1123,
      "doc": "",
      "statement": "theorem countBefore_nil [BEq α] : ([] : List α).countBefore x i = 0",
      "sorry": false
@@ -14184,7 +14460,7 @@
     {
      "name": "List.countBefore_cons",
      "kind": "theorem",
-     "line": 1116,
+     "line": 1126,
      "doc": "",
      "statement": "theorem countBefore_cons [BEq α] {a : α} :\n    (a :: xs).countBefore x i =\n    if i = 0 then 0 else if a == x then xs.countBefore x (i - 1) + 1\n    else xs.countBefore x (i - 1)",
      "sorry": false
@@ -14192,7 +14468,7 @@
     {
      "name": "List.countBefore_zero",
      "kind": "theorem",
-     "line": 1121,
+     "line": 1131,
      "doc": "",
      "statement": "theorem countBefore_zero [BEq α] : (xs : List α).countBefore p 0 = 0",
      "sorry": false
@@ -14200,7 +14476,7 @@
     {
      "name": "List.countBefore_cons_succ",
      "kind": "theorem",
-     "line": 1123,
+     "line": 1133,
      "doc": "",
      "statement": "theorem countBefore_cons_succ {a : α} [BEq α] :\n    (a :: xs).countBefore x (i + 1) = xs.countBefore x i + if a == x then 1 else 0",
      "sorry": false
@@ -14208,7 +14484,7 @@
     {
      "name": "List.countBefore_cons_succ_of_not_beq",
      "kind": "theorem",
-     "line": 1126,
+     "line": 1136,
      "doc": "",
      "statement": "theorem countBefore_cons_succ_of_not_beq [BEq α] {a : α} (h : (a == x) = false):\n    (a :: xs).countBefore x (i + 1) = xs.countBefore x i",
      "sorry": false
@@ -14216,7 +14492,7 @@
     {
      "name": "List.countBefore_cons_succ_of_beq",
      "kind": "theorem",
-     "line": 1129,
+     "line": 1139,
      "doc": "",
      "statement": "theorem countBefore_cons_succ_of_beq {a : α} [BEq α] (h : a == x) :\n    (a :: xs).countBefore x (i + 1) = xs.countBefore x i + 1",
      "sorry": false
@@ -14224,7 +14500,7 @@
     {
      "name": "List.countBefore_eq_count_take",
      "kind": "theorem",
-     "line": 1132,
+     "line": 1142,
      "doc": "",
      "statement": "theorem countBefore_eq_count_take [BEq α] :\n    (xs : List α).countBefore x i = (xs.take i).count x",
      "sorry": false
@@ -14232,7 +14508,7 @@
     {
      "name": "List.countBefore_idxOfNth_of_lt_count",
      "kind": "theorem",
-     "line": 1137,
+     "line": 1147,
      "doc": "",
      "statement": "theorem countBefore_idxOfNth_of_lt_count [BEq α] {xs : List α} (hn : n < xs.count x) :\n     xs.countBefore x (xs.idxOfNth x n) = n",
      "sorry": false
@@ -14240,7 +14516,7 @@
     {
      "name": "List.idxOfNth_countBefore_of_lt_length_of_beq",
      "kind": "theorem",
-     "line": 1141,
+     "line": 1151,
      "doc": "",
      "statement": "theorem idxOfNth_countBefore_of_lt_length_of_beq [BEq α] {xs : List α} {h : i < xs.length}\n    (hip : xs[i] == x) : xs.idxOfNth x (xs.countBefore x i) = i",
      "sorry": false
@@ -14248,7 +14524,7 @@
     {
      "name": "List.idxOfNth_countBefore_getElem",
      "kind": "theorem",
-     "line": 1146,
+     "line": 1156,
      "doc": "",
      "statement": "theorem idxOfNth_countBefore_getElem [BEq α] [ReflBEq α] {xs : List α}\n    {h : i < xs.length} : xs.idxOfNth xs[i] (xs.countBefore xs[i] i) = i",
      "sorry": false
@@ -14256,7 +14532,7 @@
     {
      "name": "List.beq_iff_exists_findIdxNth",
      "kind": "theorem",
-     "line": 1150,
+     "line": 1160,
      "doc": "",
      "statement": "theorem beq_iff_exists_findIdxNth [BEq α] {xs : List α} {h : i < xs.length} :\n    xs[i] == x ↔ ∃ n, xs.idxOfNth x n = i",
      "sorry": false
@@ -14264,7 +14540,7 @@
     {
      "name": "List.countBefore_le_count",
      "kind": "theorem",
-     "line": 1153,
+     "line": 1163,
      "doc": "",
      "statement": "theorem countBefore_le_count [BEq α] {xs : List α} :\n    xs.countBefore x i ≤ xs.count x",
      "sorry": false
@@ -14272,7 +14548,7 @@
     {
      "name": "List.countBefore_lt_count_of_lt_length_of_beq",
      "kind": "theorem",
-     "line": 1157,
+     "line": 1167,
      "doc": "",
      "statement": "theorem countBefore_lt_count_of_lt_length_of_beq [BEq α] {xs : List α} {h : i < xs.length}\n    (hip : xs[i] == x) : xs.countBefore x i < xs.count x",
      "sorry": false
@@ -14280,7 +14556,7 @@
     {
      "name": "List.countBefore_lt_count_getElem",
      "kind": "theorem",
-     "line": 1162,
+     "line": 1172,
      "doc": "",
      "statement": "theorem countBefore_lt_count_getElem [BEq α] [ReflBEq α] {xs : List α} {h : i < xs.length} :\n    xs.countBefore xs[i] i < xs.count xs[i]",
      "sorry": false
@@ -14288,19 +14564,19 @@
     {
      "name": "List.countBefore_of_ge_length",
      "kind": "theorem",
-     "line": 1168,
+     "line": 1178,
      "doc": "",
      "statement": "theorem countBefore_of_ge_length [BEq α] {xs : List α} (hi : xs.length ≤ i) :\n    xs.countBefore x i = xs.count x",
      "sorry": false
     },
     {
-     "line": 1171,
+     "line": 1181,
      "note": "### insertP"
     },
     {
      "name": "List.insertP_loop",
      "kind": "theorem",
-     "line": 1173,
+     "line": 1183,
      "doc": "",
      "statement": "theorem insertP_loop (a : α) (l r : List α) :\n    insertP.loop p a l r = reverseAux r (insertP p a l)",
      "sorry": false
@@ -14308,7 +14584,7 @@
     {
      "name": "List.insertP_nil",
      "kind": "theorem",
-     "line": 1178,
+     "line": 1188,
      "doc": "",
      "statement": "theorem insertP_nil (p : α → Bool) (a) : insertP p a [] = [a]",
      "sorry": false
@@ -14316,7 +14592,7 @@
     {
      "name": "List.insertP_cons_pos",
      "kind": "theorem",
-     "line": 1180,
+     "line": 1190,
      "doc": "",
      "statement": "theorem insertP_cons_pos (p : α → Bool) (a b l) (h : p b) :\n    insertP p a (b :: l) = a :: b :: l",
      "sorry": false
@@ -14324,7 +14600,7 @@
     {
      "name": "List.insertP_cons_neg",
      "kind": "theorem",
-     "line": 1184,
+     "line": 1194,
      "doc": "",
      "statement": "theorem insertP_cons_neg (p : α → Bool) (a b l) (h : ¬ p b) :\n    insertP p a (b :: l) = b :: insertP p a l",
      "sorry": false
@@ -14332,7 +14608,7 @@
     {
      "name": "List.length_insertP",
      "kind": "theorem",
-     "line": 1188,
+     "line": 1198,
      "doc": "",
      "statement": "theorem length_insertP (p : α → Bool) (a l) : (insertP p a l).length = l.length + 1",
      "sorry": false
@@ -14340,19 +14616,19 @@
     {
      "name": "List.mem_insertP",
      "kind": "theorem",
-     "line": 1192,
+     "line": 1202,
      "doc": "",
      "statement": "theorem mem_insertP (p : α → Bool) (a l) : a ∈ insertP p a l",
      "sorry": false
     },
     {
-     "line": 1196,
+     "line": 1206,
      "note": "### dropPrefix?, dropSuffix?, dropInfix?"
     },
     {
      "name": "List.dropPrefix?_nil",
      "kind": "theorem",
-     "line": 1200,
+     "line": 1210,
      "doc": "",
      "statement": "theorem dropPrefix?_nil [BEq α] {p : List α} : dropPrefix? p [] = some p",
      "sorry": false
@@ -14360,7 +14636,7 @@
     {
      "name": "List.dropPrefix?_eq_some_iff",
      "kind": "theorem",
-     "line": 1203,
+     "line": 1213,
      "doc": "",
      "statement": "theorem dropPrefix?_eq_some_iff [BEq α] {l p s : List α} :\n    dropPrefix? l p = some s ↔ ∃ p', l = p' ++ s ∧ p' == p",
      "sorry": false
@@ -14368,7 +14644,7 @@
     {
      "name": "List.dropPrefix?_append_of_beq",
      "kind": "theorem",
-     "line": 1223,
+     "line": 1233,
      "doc": "",
      "statement": "theorem dropPrefix?_append_of_beq [BEq α] {l₁ l₂ : List α} (p : List α) (h : l₁ == l₂) :\n    dropPrefix? (l₁ ++ p) l₂ = some p",
      "sorry": false
@@ -14376,7 +14652,7 @@
     {
      "name": "List.dropSuffix?_eq_some_iff",
      "kind": "theorem",
-     "line": 1227,
+     "line": 1237,
      "doc": "",
      "statement": "theorem dropSuffix?_eq_some_iff [BEq α] {l p s : List α} :\n    dropSuffix? l s = some p ↔ ∃ s', l = p ++ s' ∧ s' == s",
      "sorry": false
@@ -14384,7 +14660,7 @@
     {
      "name": "List.dropSuffix?_nil",
      "kind": "theorem",
-     "line": 1238,
+     "line": 1248,
      "doc": "",
      "statement": "theorem dropSuffix?_nil [BEq α] {s : List α} : dropSuffix? s [] = some s",
      "sorry": false
@@ -14392,7 +14668,7 @@
     {
      "name": "List.dropInfix?_go_eq_some_iff",
      "kind": "theorem",
-     "line": 1241,
+     "line": 1251,
      "doc": "",
      "statement": "theorem dropInfix?_go_eq_some_iff [BEq α] {i l acc p s : List α} :\n    dropInfix?.go i l acc = some (p, s) ↔ ∃ p',\n      p = acc.reverse ++ p' ∧\n      -- `i` is an infix up to `==`\n      (∃ i', l = p' ++ i' ++ s ∧ i' == i) ∧\n        -- and there is no shorter prefix for which that is the case\n        (∀ p'' i'' s'', l = p'' ++ i'' ++ s'' → i'' == i → p''.length ≥ p'.length)",
      "sorry": false
@@ -14400,7 +14676,7 @@
     {
      "name": "List.dropInfix?_eq_some_iff",
      "kind": "theorem",
-     "line": 1308,
+     "line": 1318,
      "doc": "",
      "statement": "theorem dropInfix?_eq_some_iff [BEq α] {l i p s : List α} :\n    dropInfix? l i = some (p, s) ↔\n      -- `i` is an infix up to `==`\n      (∃ i', l = p ++ i' ++ s ∧ i' == i) ∧\n        -- and there is no shorter prefix for which that is the case\n        (∀ p' i' s', l = p' ++ i' ++ s' → i' == i → p'.length ≥ p.length)",
      "sorry": false
@@ -14408,19 +14684,19 @@
     {
      "name": "List.dropInfix?_nil",
      "kind": "theorem",
-     "line": 1318,
+     "line": 1328,
      "doc": "",
      "statement": "theorem dropInfix?_nil [BEq α] {s : List α} : dropInfix? s [] = some ([], s)",
      "sorry": false
     },
     {
-     "line": 1321,
+     "line": 1331,
      "note": "### IsPrefixOf?, IsSuffixOf?"
     },
     {
      "name": "List.isSome_isPrefixOf?_eq_isPrefixOf",
      "kind": "theorem",
-     "line": 1323,
+     "line": 1333,
      "doc": "",
      "statement": "theorem isSome_isPrefixOf?_eq_isPrefixOf [BEq α] (xs ys : List α) :\n    (xs.isPrefixOf? ys).isSome = xs.isPrefixOf ys",
      "sorry": false
@@ -14428,7 +14704,7 @@
     {
      "name": "List.isPrefixOf?_eq_some_iff_append_eq",
      "kind": "theorem",
-     "line": 1332,
+     "line": 1342,
      "doc": "",
      "statement": "theorem isPrefixOf?_eq_some_iff_append_eq [BEq α] [LawfulBEq α] {xs ys zs : List α} :\n    xs.isPrefixOf? ys = some zs ↔ xs ++ zs = ys",
      "sorry": false
@@ -14436,7 +14712,7 @@
     {
      "name": "List.append_eq_of_isPrefixOf?_eq_some",
      "kind": "theorem",
-     "line": 1338,
+     "line": 1348,
      "doc": "",
      "statement": "theorem append_eq_of_isPrefixOf?_eq_some [BEq α] [LawfulBEq α] {xs ys zs : List α}\n    (h : xs.isPrefixOf? ys = some zs) : xs ++ zs = ys",
      "sorry": false
@@ -14444,7 +14720,7 @@
     {
      "name": "List.isSome_isSuffixOf?_eq_isSuffixOf",
      "kind": "theorem",
-     "line": 1341,
+     "line": 1351,
      "doc": "",
      "statement": "theorem isSome_isSuffixOf?_eq_isSuffixOf [BEq α] (xs ys : List α) :\n    (xs.isSuffixOf? ys).isSome = xs.isSuffixOf ys",
      "sorry": false
@@ -14452,7 +14728,7 @@
     {
      "name": "List.isSuffixOf?_eq_some_iff_append_eq",
      "kind": "theorem",
-     "line": 1345,
+     "line": 1355,
      "doc": "",
      "statement": "theorem isSuffixOf?_eq_some_iff_append_eq [BEq α] [LawfulBEq α] {xs ys zs : List α} :\n    xs.isSuffixOf? ys = some zs ↔ zs ++ xs = ys",
      "sorry": false
@@ -14460,19 +14736,19 @@
     {
      "name": "List.append_eq_of_isSuffixOf?_eq_some",
      "kind": "theorem",
-     "line": 1358,
+     "line": 1368,
      "doc": "",
      "statement": "theorem append_eq_of_isSuffixOf?_eq_some [BEq α] [LawfulBEq α] {xs ys zs : List α}\n    (h : xs.isSuffixOf? ys = some zs) : zs ++ xs = ys",
      "sorry": false
     },
     {
-     "line": 1361,
+     "line": 1371,
      "note": "### finRange"
     },
     {
      "name": "List.get_finRange",
      "kind": "theorem",
-     "line": 1363,
+     "line": 1373,
      "doc": "",
      "statement": "theorem get_finRange (i : Fin (finRange n).length) :\n    (finRange n).get i = Fin.cast length_finRange i",
      "sorry": false
@@ -14480,7 +14756,7 @@
     {
      "name": "List.finRange_eq_nil_iff",
      "kind": "theorem",
-     "line": 1367,
+     "line": 1377,
      "doc": "",
      "statement": "theorem finRange_eq_nil_iff : finRange n = [] ↔ n = 0",
      "sorry": false
@@ -14488,7 +14764,7 @@
     {
      "name": "List.finRange_eq_pmap_range",
      "kind": "theorem",
-     "line": 1370,
+     "line": 1380,
      "doc": "",
      "statement": "theorem finRange_eq_pmap_range : finRange n = (range n).pmap Fin.mk (by simp)",
      "sorry": false
@@ -14496,7 +14772,7 @@
     {
      "name": "List.map_get_finRange",
      "kind": "theorem",
-     "line": 1374,
+     "line": 1384,
      "doc": "",
      "statement": "theorem map_get_finRange (l : List α) : (finRange l.length).map l.get = l",
      "sorry": false
@@ -14504,7 +14780,7 @@
     {
      "name": "List.map_getElem_finRange",
      "kind": "theorem",
-     "line": 1378,
+     "line": 1388,
      "doc": "",
      "statement": "theorem map_getElem_finRange (l : List α) : (finRange l.length).map (l[·.1]) = l",
      "sorry": false
@@ -14512,19 +14788,19 @@
     {
      "name": "List.map_coe_finRange_eq_range",
      "kind": "theorem",
-     "line": 1382,
+     "line": 1392,
      "doc": "",
      "statement": "theorem map_coe_finRange_eq_range : (finRange n).map (↑·) = List.range n",
      "sorry": false
     },
     {
-     "line": 1385,
+     "line": 1395,
      "note": "### sum/prod"
     },
     {
      "name": "List.prod_one_cons",
      "kind": "theorem",
-     "line": 1387,
+     "line": 1397,
      "doc": "",
      "statement": "theorem prod_one_cons [Mul α] [One α] [Std.LawfulLeftIdentity (α := α) (· * ·) 1] {l : List α} :\n    (1 :: l).prod = l.prod",
      "sorry": false
@@ -14532,7 +14808,7 @@
     {
      "name": "List.prod_pair",
      "kind": "theorem",
-     "line": 1390,
+     "line": 1400,
      "doc": "",
      "statement": "theorem prod_pair [Mul α] [One α] [Std.LawfulRightIdentity (α := α) (· * ·) 1] {a b : α} :\n  [a, b].prod = a * b",
      "sorry": false
@@ -14540,7 +14816,7 @@
     {
      "name": "List.prod_concat",
      "kind": "theorem",
-     "line": 1393,
+     "line": 1403,
      "doc": "",
      "statement": "theorem prod_concat [Mul α] [One α] [Std.LawfulIdentity (α := α) (· * ·) 1]\n    [Std.Associative (α := α) (· * ·)] {l : List α} {a : α} :\n    (l.concat a).prod = l.prod * a",
      "sorry": false
@@ -14548,7 +14824,7 @@
     {
      "name": "List.prod_flatten",
      "kind": "theorem",
-     "line": 1398,
+     "line": 1408,
      "doc": "",
      "statement": "theorem prod_flatten [Mul α] [One α] [Std.LawfulIdentity (α := α) (· * ·) 1]\n    [Std.Associative (α := α) (· * ·)] {l : List (List α)} :\n    l.flatten.prod = (l.map prod).prod",
      "sorry": false
@@ -14556,7 +14832,7 @@
     {
      "name": "List.sum_zero_cons",
      "kind": "theorem",
-     "line": 1403,
+     "line": 1413,
      "doc": "",
      "statement": "theorem sum_zero_cons [Add α] [Zero α] [Std.LawfulLeftIdentity (α := α) (· + ·) 0] {l : List α} :\n    (0 :: l).sum = l.sum",
      "sorry": false
@@ -14564,7 +14840,7 @@
     {
      "name": "List.sum_pair",
      "kind": "theorem",
-     "line": 1406,
+     "line": 1416,
      "doc": "",
      "statement": "theorem sum_pair [Add α] [Zero α] [Std.LawfulRightIdentity (α := α) (· + ·) 0] {a b : α} :\n  [a, b].sum = a + b",
      "sorry": false
@@ -14572,7 +14848,7 @@
     {
      "name": "List.sum_concat",
      "kind": "theorem",
-     "line": 1409,
+     "line": 1419,
      "doc": "",
      "statement": "theorem sum_concat [Add α] [Zero α] [Std.LawfulIdentity (α := α) (· + ·) 0]\n    [Std.Associative (α := α) (· + ·)] {l : List α} {a : α} :\n    (l.concat a).sum = l.sum + a",
      "sorry": false
@@ -14580,7 +14856,7 @@
     {
      "name": "List.sum_flatten",
      "kind": "theorem",
-     "line": 1414,
+     "line": 1424,
      "doc": "",
      "statement": "theorem sum_flatten [Add α] [Zero α] [Std.LawfulIdentity (α := α) (· + ·) 0]\n    [Std.Associative (α := α) (· + ·)] {l : List (List α)} :\n    l.flatten.sum = (l.map sum).sum",
      "sorry": false
@@ -14588,19 +14864,19 @@
     {
      "name": "List.take_succ_drop",
      "kind": "theorem",
-     "line": 1419,
+     "line": 1429,
      "doc": "",
      "statement": "theorem take_succ_drop {l : List α} {n stop : Nat}\n    (h : n < l.length - stop) :\n    (l.drop stop |>.take (n + 1)) = (l.drop stop |>.take n) ++ [l[stop + n]'(by omega)]",
      "sorry": false
     },
     {
-     "line": 1425,
+     "line": 1435,
      "note": "### max!/min!"
     },
     {
      "name": "List.max!_eq_max?_getD",
      "kind": "theorem",
-     "line": 1428,
+     "line": 1438,
      "doc": "",
      "statement": "theorem max!_eq_max?_getD [Inhabited α] {l : List α} [Max α] :\n    l.max! = (l.max?).getD (default : α)",
      "sorry": false
@@ -14608,7 +14884,7 @@
     {
      "name": "List.max!_eq_max_of_ne_nil",
      "kind": "theorem",
-     "line": 1431,
+     "line": 1441,
      "doc": "",
      "statement": "theorem max!_eq_max_of_ne_nil [Inhabited α] [Max α] (l : List α) (hl : l ≠ []) :\n    l.max! = l.max hl",
      "sorry": false
@@ -14616,7 +14892,7 @@
     {
      "name": "List.max!_nil",
      "kind": "theorem",
-     "line": 1438,
+     "line": 1448,
      "doc": "",
      "statement": "theorem max!_nil [Inhabited α] [Max α] : ([] : List α).max! = default",
      "sorry": false
@@ -14624,7 +14900,7 @@
     {
      "name": "List.min!_eq_min?_getD",
      "kind": "theorem",
-     "line": 1441,
+     "line": 1451,
      "doc": "",
      "statement": "theorem min!_eq_min?_getD [Inhabited α] {l : List α} [Min α] :\n    l.min! = (l.min?).getD (default : α)",
      "sorry": false
@@ -14632,7 +14908,7 @@
     {
      "name": "List.min!_eq_min_of_ne_nil",
      "kind": "theorem",
-     "line": 1444,
+     "line": 1454,
      "doc": "",
      "statement": "theorem min!_eq_min_of_ne_nil [Inhabited α] [Min α] (l : List α) (hl : l ≠ []) :\n    l.min! = l.min hl",
      "sorry": false
@@ -14640,31 +14916,31 @@
     {
      "name": "List.min!_nil",
      "kind": "theorem",
-     "line": 1451,
+     "line": 1461,
      "doc": "",
      "statement": "theorem min!_nil [Inhabited α] [Min α] : ([] : List α).min! = default",
      "sorry": false
     },
     {
-     "line": 1453,
+     "line": 1463,
      "note": "### swapAt"
     },
     {
      "name": "List.swapAt_def",
      "kind": "theorem",
-     "line": 1455,
+     "line": 1465,
      "doc": "",
      "statement": "theorem swapAt_def : swapAt xs i v = (xs[i]?.getD v, xs.set i v)",
      "sorry": false
     },
     {
-     "line": 1457,
+     "line": 1467,
      "note": "### swap"
     },
     {
      "name": "List.swap_nil",
      "kind": "theorem",
-     "line": 1459,
+     "line": 1469,
      "doc": "",
      "statement": "theorem swap_nil : ([] : List α).swap i j = []",
      "sorry": false
@@ -14672,7 +14948,7 @@
     {
      "name": "List.swap_cons",
      "kind": "theorem",
-     "line": 1461,
+     "line": 1471,
      "doc": "",
      "statement": "theorem swap_cons :\n    (a :: xs).swap (i + 1) (j + 1) = a :: xs.swap i j",
      "sorry": false
@@ -14680,7 +14956,7 @@
     {
      "name": "List.swap_cons_zero_left",
      "kind": "theorem",
-     "line": 1464,
+     "line": 1474,
      "doc": "",
      "statement": "theorem swap_cons_zero_left :\n    (a :: xs).swap 0 (j + 1) = xs[j]?.getD a :: xs.set j a",
      "sorry": false
@@ -14688,7 +14964,7 @@
     {
      "name": "List.swap_cons_zero_right",
      "kind": "theorem",
-     "line": 1467,
+     "line": 1477,
      "doc": "",
      "statement": "theorem swap_cons_zero_right :\n    (a :: xs).swap (i + 1) 0 = xs[i]?.getD a :: xs.set i a",
      "sorry": false
@@ -14696,7 +14972,7 @@
     {
      "name": "List.swap_eq",
      "kind": "theorem",
-     "line": 1470,
+     "line": 1480,
      "doc": "",
      "statement": "theorem swap_eq {xs : List α}  :\n    xs.swap i j = if h : i < xs.length ∧ j < xs.length then\n    (xs.set i xs[j]).set j xs[i] else xs",
      "sorry": false
@@ -14704,7 +14980,7 @@
     {
      "name": "List.swap_eq_of_ge_left",
      "kind": "theorem",
-     "line": 1477,
+     "line": 1487,
      "doc": "",
      "statement": "theorem swap_eq_of_ge_left {xs : List α} (h : xs.length ≤ i) : xs.swap i j = xs",
      "sorry": false
@@ -14712,7 +14988,7 @@
     {
      "name": "List.swap_eq_of_ge_right",
      "kind": "theorem",
-     "line": 1480,
+     "line": 1490,
      "doc": "",
      "statement": "theorem swap_eq_of_ge_right {xs : List α} (h : xs.length ≤ j) : xs.swap i j = xs",
      "sorry": false
@@ -14720,7 +14996,7 @@
     {
      "name": "List.swap_eq_of_lt",
      "kind": "theorem",
-     "line": 1483,
+     "line": 1493,
      "doc": "",
      "statement": "theorem swap_eq_of_lt {xs : List α} (hi :  i < xs.length) (hj : j < xs.length) :\n    xs.swap i j = (xs.set i xs[j]).set j xs[i]",
      "sorry": false
@@ -14728,7 +15004,7 @@
     {
      "name": "List.swap_self",
      "kind": "theorem",
-     "line": 1487,
+     "line": 1497,
      "doc": "",
      "statement": "theorem swap_self {xs : List α} {i : Nat} : xs.swap i i = xs",
      "sorry": false
@@ -14736,7 +15012,7 @@
     {
      "name": "List.swap_comm",
      "kind": "theorem",
-     "line": 1492,
+     "line": 1502,
      "doc": "",
      "statement": "theorem swap_comm {xs : List α} {i j : Nat} : xs.swap i j = xs.swap j i",
      "sorry": false
@@ -14744,7 +15020,7 @@
     {
      "name": "List.length_swap",
      "kind": "theorem",
-     "line": 1502,
+     "line": 1512,
      "doc": "",
      "statement": "theorem length_swap {xs : List α} : (xs.swap i j).length = xs.length",
      "sorry": false
@@ -14752,7 +15028,7 @@
     {
      "name": "List.getElem_swap_left",
      "kind": "theorem",
-     "line": 1509,
+     "line": 1519,
      "doc": "",
      "statement": "theorem getElem_swap_left {xs : List α} {i j : Nat} (hi : i < (xs.swap i j).length) :\n    (xs.swap i j)[i] = if hj : j < xs.length then xs[j] else xs[i]'(length_swap ▸ hi)",
      "sorry": false
@@ -14760,7 +15036,7 @@
     {
      "name": "List.getElem_swap_right",
      "kind": "theorem",
-     "line": 1516,
+     "line": 1526,
      "doc": "",
      "statement": "theorem getElem_swap_right {xs : List α} {i j : Nat} (hj : j < (xs.swap i j).length) :\n    (xs.swap i j)[j] = if hi : i < xs.length then xs[i] else xs[j]'(length_swap ▸ hj)",
      "sorry": false
@@ -14768,7 +15044,7 @@
     {
      "name": "List.getElem_swap_of_ne",
      "kind": "theorem",
-     "line": 1520,
+     "line": 1530,
      "doc": "",
      "statement": "theorem getElem_swap_of_ne {xs : List α} {i j k : Nat} (hik : k ≠ i) (hjk : k ≠ j)\n    (hk : k < (xs.swap i j).length) : (xs.swap i j)[k] = xs[k]'(length_swap ▸ hk)",
      "sorry": false
@@ -14776,7 +15052,7 @@
     {
      "name": "List.getElem_swap_left_of_lt",
      "kind": "theorem",
-     "line": 1528,
+     "line": 1538,
      "doc": "",
      "statement": "theorem getElem_swap_left_of_lt {xs : List α} {i j : Nat} (hj : j < xs.length)\n    (hi : i < (xs.swap i j).length) : (xs.swap i j)[i] = xs[j]",
      "sorry": false
@@ -14784,7 +15060,7 @@
     {
      "name": "List.getElem_swap_right_of_lt",
      "kind": "theorem",
-     "line": 1532,
+     "line": 1542,
      "doc": "",
      "statement": "theorem getElem_swap_right_of_lt {xs : List α} {i j : Nat} (hi : i < xs.length)\n    (hj : j < (xs.swap i j).length) : (xs.swap i j)[j] = xs[i]",
      "sorry": false
@@ -14792,7 +15068,7 @@
     {
      "name": "List.getElem_swap",
      "kind": "theorem",
-     "line": 1537,
+     "line": 1547,
      "doc": "",
      "statement": "theorem getElem_swap {xs : List α} {i j k : Nat}\n    (hk : k < (xs.swap i j).length) : (xs.swap i j)[k] =\n    if h₁ : k = i ∧ j < xs.length then xs[j] else if h₂ : k = j ∧ i < xs.length then xs[i]\n    else xs[k]'(length_swap ▸ hk)",
      "sorry": false
@@ -14800,7 +15076,7 @@
     {
      "name": "List.swap_swap",
      "kind": "theorem",
-     "line": 1548,
+     "line": 1558,
      "doc": "",
      "statement": "theorem swap_swap {xs : List α} {i j : Nat} : (xs.swap i j).swap i j = xs",
      "sorry": false
@@ -14808,7 +15084,7 @@
     {
      "name": "List.swap_swap_flip",
      "kind": "theorem",
-     "line": 1551,
+     "line": 1561,
      "doc": "",
      "statement": "theorem swap_swap_flip {xs : List α} {i j : Nat} :\n    (xs.swap i j).swap j i = xs",
      "sorry": false
@@ -19259,19 +19535,83 @@
      "sorry": false
     },
     {
-     "name": "Std.List.stream_drop_eq_drop",
+     "name": "Std.Stream.drop_zero",
+     "kind": "theorem",
+     "line": 79,
+     "doc": "",
+     "statement": "theorem drop_zero [Stream σ α] (s : σ) : drop s 0 = s",
+     "sorry": false
+    },
+    {
+     "name": "Std.Stream.drop_of_next?_eq_none",
      "kind": "theorem",
      "line": 81,
      "doc": "",
-     "statement": "theorem List.stream_drop_eq_drop (l : List α) : Stream.drop l n = l.drop n",
+     "statement": "theorem drop_of_next?_eq_none [Stream σ α] {s : σ} (h : next? s = none) (n : Nat) :\n    drop s n = s",
+     "sorry": false
+    },
+    {
+     "name": "Std.Stream.drop_succ_of_next?_eq_some",
+     "kind": "theorem",
+     "line": 85,
+     "doc": "",
+     "statement": "theorem drop_succ_of_next?_eq_some [Stream σ α] {s t : σ} (h : next? s = some (x, t)) (n : Nat) :\n    drop s (n + 1) = drop t n",
+     "sorry": false
+    },
+    {
+     "name": "Std.Stream.drop_drop",
+     "kind": "theorem",
+     "line": 89,
+     "doc": "",
+     "statement": "theorem drop_drop [Stream σ α] (s : σ) (m n : Nat) :\n    drop (drop s m) n = drop s (m + n)",
+     "sorry": false
+    },
+    {
+     "name": "List.stream_drop_eq_drop",
+     "kind": "theorem",
+     "line": 101,
+     "doc": "",
+     "statement": "theorem List.stream_drop_eq_drop (l : List α) : Std.Stream.drop l n = l.drop n",
+     "sorry": false
+    },
+    {
+     "name": "List.stream_take_eq_take_drop",
+     "kind": "theorem",
+     "line": 109,
+     "doc": "",
+     "statement": "theorem List.stream_take_eq_take_drop (l : List α) :\n    Std.Stream.take l n = (l.take n, l.drop n)",
+     "sorry": false
+    },
+    {
+     "name": "Subarray.next?_toList",
+     "kind": "theorem",
+     "line": 118,
+     "doc": "",
+     "statement": "theorem Subarray.next?_toList (s : Subarray α) :\n    Std.Stream.next? s.toList = (Std.Stream.next? s).map fun (x, t) => (x, t.toList)",
+     "sorry": false
+    },
+    {
+     "name": "Subarray.stop_of_next?_eq_some",
+     "kind": "theorem",
+     "line": 131,
+     "doc": "",
+     "statement": "theorem Subarray.stop_of_next?_eq_some {s t : Subarray α}\n    (h : Std.Stream.next? s = some (x, t)) : t.stop = s.stop",
+     "sorry": false
+    },
+    {
+     "name": "Std.List.stream_drop_eq_drop",
+     "kind": "theorem",
+     "line": 140,
+     "doc": "",
+     "statement": "theorem Std.List.stream_drop_eq_drop (l : List α) : Std.Stream.drop l n = l.drop n",
      "sorry": false
     },
     {
      "name": "Std.List.stream_take_eq_take_drop",
      "kind": "theorem",
-     "line": 89,
+     "line": 144,
      "doc": "",
-     "statement": "theorem List.stream_take_eq_take_drop (l : List α) :\n    Stream.take l n = (l.take n, l.drop n)",
+     "statement": "theorem Std.List.stream_take_eq_take_drop (l : List α) :\n    Std.Stream.take l n = (l.take n, l.drop n)",
      "sorry": false
     }
    ]
@@ -21136,6 +21476,14 @@
      "line": 1207,
      "doc": "",
      "statement": "theorem toList_dropWhile (p : Char → Bool) (s : String) :\n    (Legacy.dropWhile s p).toList = s.toList.dropWhile p",
+     "sorry": false
+    },
+    {
+     "name": "String.Slice.pos?_offset",
+     "kind": "theorem",
+     "line": 1210,
+     "doc": "",
+     "statement": "theorem Slice.pos?_offset {s : Slice} (p : s.Pos) : s.pos? p.offset = some p",
      "sorry": false
     }
    ]
@@ -25732,6 +26080,344 @@
    ]
   },
   {
+   "module": "Batteries.Logic.Equiv",
+   "file": "Batteries/Logic/Equiv.lean",
+   "copyright": "Microsoft Corporation",
+   "authors": "Leonardo de Moura, Mario Carneiro, François G. Dorais",
+   "title": "Equivalences",
+   "doc": "`Equiv α β`, written `α ≃ β`, is a function `α → β` bundled with a two-sided inverse.\n\nThe definition matches Mathlib's `Equiv`, field for field, so that the two libraries share one\ntype. Batteries provides no coercion to functions: the maps are `e.toFun` and `e.invFun`, and the\nlemmas below are stated in terms of these projections. Mathlib adds the coercion through\n`EquivLike` and its own simp normal form on top of this file.\n\nThe API covers the groupoid operations `Equiv.refl`, `Equiv.symm` and `Equiv.trans`, and their\nlaws.",
+   "items": [
+    {
+     "name": "Equiv",
+     "kind": "structure",
+     "line": 27,
+     "doc": "`α ≃ β` is the type of functions from `α → β` with a two-sided inverse.",
+     "statement": "public structure Equiv (α β : Sort _) where\n  /-- The forward map of an equivalence. -/\n  protected toFun : α → β\n  /-- The backward map of an equivalence. -/\n  protected invFun : β → α\n  /-- The backward map is a left inverse of the forward map. -/\n  protected left_inv : LeftInverse invFun toFun := by intro; first | rfl | ext <;> rfl\n  /-- The backward map is a right inverse of the forward map. -/\n  protected right_inv : RightInverse invFun toFun := by intro; first | rfl | ext <;> rfl",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.Perm",
+     "kind": "abbrev",
+     "line": 43,
+     "doc": "`Perm α` is the type of bijections from `α` to itself.",
+     "statement": "public abbrev Perm (α : Sort _)",
+     "sorry": false
+    },
+    {
+     "line": 45,
+     "note": "## Projections"
+    },
+    {
+     "name": "Equiv.invFun_toFun",
+     "kind": "theorem",
+     "line": 47,
+     "doc": "",
+     "statement": "public theorem invFun_toFun (e : α ≃ β) (x : α) : e.invFun (e.toFun x) = x",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.toFun_invFun",
+     "kind": "theorem",
+     "line": 50,
+     "doc": "",
+     "statement": "public theorem toFun_invFun (e : α ≃ β) (y : β) : e.toFun (e.invFun y) = y",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.invFun_comp_toFun",
+     "kind": "theorem",
+     "line": 53,
+     "doc": "",
+     "statement": "public theorem invFun_comp_toFun (e : α ≃ β) : e.invFun ∘ e.toFun = id",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.toFun_comp_invFun",
+     "kind": "theorem",
+     "line": 56,
+     "doc": "",
+     "statement": "public theorem toFun_comp_invFun (e : α ≃ β) : e.toFun ∘ e.invFun = id",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.invFun_eq_of_toFun_eq",
+     "kind": "theorem",
+     "line": 59,
+     "doc": "",
+     "statement": "public theorem invFun_eq_of_toFun_eq {e₁ e₂ : α ≃ β} (h : e₁.toFun = e₂.toFun) :\n    e₁.invFun = e₂.invFun",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.toFun_injective",
+     "kind": "theorem",
+     "line": 65,
+     "doc": "An equivalence is determined by its forward map.",
+     "statement": "public theorem toFun_injective : Injective (Equiv.toFun : (α ≃ β) → α → β)",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.ext_toFun",
+     "kind": "theorem",
+     "line": 70,
+     "doc": "",
+     "statement": "public theorem ext_toFun {e₁ e₂ : α ≃ β} (h : ∀ x, e₁.toFun x = e₂.toFun x) :\n    e₁ = e₂",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.toFun_inj",
+     "kind": "theorem",
+     "line": 74,
+     "doc": "",
+     "statement": "public theorem toFun_inj {e₁ e₂ : α ≃ β} : e₁.toFun = e₂.toFun ↔ e₁ = e₂",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.injective_toFun",
+     "kind": "theorem",
+     "line": 77,
+     "doc": "",
+     "statement": "public theorem injective_toFun (e : α ≃ β) : Injective e.toFun",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.surjective_toFun",
+     "kind": "theorem",
+     "line": 80,
+     "doc": "",
+     "statement": "public theorem surjective_toFun (e : α ≃ β) : Surjective e.toFun",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.toFun_eq_iff_eq_invFun",
+     "kind": "theorem",
+     "line": 83,
+     "doc": "",
+     "statement": "public theorem toFun_eq_iff_eq_invFun (e : α ≃ β) {x : α} {y : β} :\n    e.toFun x = y ↔ x = e.invFun y",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.invFun_eq_iff_eq_toFun",
+     "kind": "theorem",
+     "line": 87,
+     "doc": "",
+     "statement": "public theorem invFun_eq_iff_eq_toFun (e : α ≃ β) {x : α} {y : β} :\n    e.invFun y = x ↔ y = e.toFun x",
+     "sorry": false
+    },
+    {
+     "line": 91,
+     "note": "## Groupoid operations"
+    },
+    {
+     "name": "Equiv.refl",
+     "kind": "def",
+     "line": 94,
+     "doc": "Any type is equivalent to itself.",
+     "statement": "public protected def refl (α : Sort _) : α ≃ α",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.inhabited'",
+     "kind": "instance",
+     "line": 97,
+     "doc": "",
+     "statement": "public instance inhabited' : Inhabited (α ≃ α)",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.symm",
+     "kind": "def",
+     "line": 101,
+     "doc": "Inverse of an equivalence `e : α ≃ β`.",
+     "statement": "public protected def symm (e : α ≃ β) : β ≃ α",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.trans",
+     "kind": "def",
+     "line": 106,
+     "doc": "Composition of equivalences `e₁ : α ≃ β` and `e₂ : β ≃ γ`.",
+     "statement": "public protected def trans (e₁ : α ≃ β) (e₂ : β ≃ γ) : α ≃ γ",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.trans_def",
+     "kind": "theorem",
+     "line": 114,
+     "doc": "",
+     "statement": "public theorem trans_def (e₁ : α ≃ β) (e₂ : β ≃ γ) :\n    Trans.trans e₁ e₂ = e₁.trans e₂",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.refl_toFun",
+     "kind": "theorem",
+     "line": 117,
+     "doc": "",
+     "statement": "public theorem refl_toFun (x : α) : (Equiv.refl α).toFun x = x",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.refl_invFun",
+     "kind": "theorem",
+     "line": 119,
+     "doc": "",
+     "statement": "public theorem refl_invFun (x : α) : (Equiv.refl α).invFun x = x",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.symm_toFun",
+     "kind": "theorem",
+     "line": 121,
+     "doc": "",
+     "statement": "public theorem symm_toFun (e : α ≃ β) : e.symm.toFun = e.invFun",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.symm_invFun",
+     "kind": "theorem",
+     "line": 123,
+     "doc": "",
+     "statement": "public theorem symm_invFun (e : α ≃ β) : e.symm.invFun = e.toFun",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.trans_toFun",
+     "kind": "theorem",
+     "line": 125,
+     "doc": "",
+     "statement": "public theorem trans_toFun (e₁ : α ≃ β) (e₂ : β ≃ γ) (x : α) :\n    (e₁.trans e₂).toFun x = e₂.toFun (e₁.toFun x)",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.trans_invFun",
+     "kind": "theorem",
+     "line": 128,
+     "doc": "",
+     "statement": "public theorem trans_invFun (e₁ : α ≃ β) (e₂ : β ≃ γ) (z : γ) :\n    (e₁.trans e₂).invFun z = e₁.invFun (e₂.invFun z)",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.symm_mk",
+     "kind": "theorem",
+     "line": 131,
+     "doc": "",
+     "statement": "public theorem symm_mk (f : α → β) (g hl hr) : (mk f g hl hr).symm = mk g f hr hl",
+     "sorry": false
+    },
+    {
+     "line": 133,
+     "note": "## Groupoid laws"
+    },
+    {
+     "name": "Equiv.symm_symm",
+     "kind": "theorem",
+     "line": 135,
+     "doc": "",
+     "statement": "public theorem symm_symm (e : α ≃ β) : e.symm.symm = e",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.refl_symm",
+     "kind": "theorem",
+     "line": 137,
+     "doc": "",
+     "statement": "public theorem refl_symm : (Equiv.refl α).symm = Equiv.refl α",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.symm_trans",
+     "kind": "theorem",
+     "line": 139,
+     "doc": "",
+     "statement": "public theorem symm_trans (e₁ : α ≃ β) (e₂ : β ≃ γ) :\n    (e₁.trans e₂).symm = e₂.symm.trans e₁.symm",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.trans_refl",
+     "kind": "theorem",
+     "line": 142,
+     "doc": "",
+     "statement": "public theorem trans_refl (e : α ≃ β) : e.trans (Equiv.refl β) = e",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.refl_trans",
+     "kind": "theorem",
+     "line": 144,
+     "doc": "",
+     "statement": "public theorem refl_trans (e : α ≃ β) : (Equiv.refl α).trans e = e",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.symm_trans_self",
+     "kind": "theorem",
+     "line": 146,
+     "doc": "",
+     "statement": "public theorem symm_trans_self (e : α ≃ β) : e.symm.trans e = Equiv.refl β",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.self_trans_symm",
+     "kind": "theorem",
+     "line": 149,
+     "doc": "",
+     "statement": "public theorem self_trans_symm (e : α ≃ β) : e.trans e.symm = Equiv.refl α",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.trans_assoc",
+     "kind": "theorem",
+     "line": 152,
+     "doc": "",
+     "statement": "public theorem trans_assoc (e₁ : α ≃ β) (e₂ : β ≃ γ) (e₃ : γ ≃ δ) :\n    (e₁.trans e₂).trans e₃ = e₁.trans (e₂.trans e₃)",
+     "sorry": false
+    },
+    {
+     "line": 155,
+     "note": "## Casts"
+    },
+    {
+     "name": "Equiv.cast",
+     "kind": "def",
+     "line": 158,
+     "doc": "Equivalence between equal types.",
+     "statement": "public protected def cast {α β : Sort _} (h : α = β) : α ≃ β",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.cast_toFun",
+     "kind": "theorem",
+     "line": 164,
+     "doc": "",
+     "statement": "public theorem cast_toFun {α β : Sort _} (h : α = β) (x : α) :\n    (Equiv.cast h).toFun x = cast h x",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.cast_symm",
+     "kind": "theorem",
+     "line": 167,
+     "doc": "",
+     "statement": "public theorem cast_symm {α β : Sort _} (h : α = β) :\n    Equiv.cast h.symm = (Equiv.cast h).symm",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.cast_refl",
+     "kind": "theorem",
+     "line": 170,
+     "doc": "",
+     "statement": "public theorem cast_refl {α : Sort _} (h : α = α := rfl) :\n    Equiv.cast h = Equiv.refl α",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.cast_trans",
+     "kind": "theorem",
+     "line": 173,
+     "doc": "",
+     "statement": "public theorem cast_trans {α β γ : Sort _} (h₁ : α = β) (h₂ : β = γ) :\n    Equiv.cast (h₁.trans h₂) = (Equiv.cast h₁).trans (Equiv.cast h₂)",
+     "sorry": false
+    }
+   ]
+  },
+  {
    "module": "Batteries.Recycling.MonadSatisfying",
    "file": "Batteries/Recycling/MonadSatisfying.lean",
    "copyright": "",
@@ -26039,7 +26725,7 @@
     {
      "name": "Batteries.Tactic.DoCommand.elabDoCommand",
      "kind": "def",
-     "line": 283,
+     "line": 284,
      "doc": "",
      "statement": "def elabDoCommand : CommandElab",
      "sorry": false
@@ -26047,7 +26733,7 @@
     {
      "name": "Batteries.Tactic.DoCommand.elabDoBangCommand",
      "kind": "def",
-     "line": 289,
+     "line": 290,
      "doc": "",
      "statement": "def elabDoBangCommand : CommandElab",
      "sorry": false
@@ -26055,7 +26741,7 @@
     {
      "name": "Batteries.Tactic.DoCommand.elabDoMetaCommand",
      "kind": "def",
-     "line": 321,
+     "line": 322,
      "doc": "",
      "statement": "def elabDoMetaCommand : CommandElab",
      "sorry": false
@@ -26063,7 +26749,7 @@
     {
      "name": "Batteries.Tactic.DoCommand.elabDoMetaBangCommand",
      "kind": "def",
-     "line": 327,
+     "line": 328,
      "doc": "",
      "statement": "def elabDoMetaBangCommand : CommandElab",
      "sorry": false
@@ -26739,7 +27425,7 @@
     {
      "name": "Lean.Meta.evalExprWithSorryCheck",
      "kind": "def",
-     "line": 20,
+     "line": 21,
      "doc": "An alternative of `evalExpr` that also errors in the presence of `sorry` unless `allowSorry` is\ntrue. If there is an alternative command that does allow `sorry`s, you can specify it in\n`alternative?`.",
      "statement": "unsafe def Lean.Meta.evalExprWithSorryCheck (α) (type value : Expr)\n    (safety := DefinitionSafety.safe) (checkMeta : Bool := true)\n    (allowSorry : Bool := false) (alternative? : Option String := none) : MetaM α",
      "sorry": true
@@ -26754,6 +27440,48 @@
    "title": "",
    "doc": "Defines an extended binder syntax supporting `∀ ε > 0, ...` etc.",
    "items": []
+  },
+  {
+   "module": "Batteries.Util.HexFloat",
+   "file": "Batteries/Util/HexFloat.lean",
+   "copyright": "",
+   "authors": "",
+   "title": "Hexadecimal float literals",
+   "doc": "`hexf!\"0x1.62e42ffp-13\"` elaborates to `Float.ofBits n` for the exact binary64 value written in\nC99 hexadecimal notation, and `hexf32!\"...\"` to `Float32.ofBits n`. A literal that is not exactly\nrepresentable is an error. This keeps the constants of ported C code readable and checkable\nagainst the original.\n\nUnderscores are not allowed, and the exponent is decimal, as in C. A literal without a `p`\nexponent has exponent `0`.",
+   "items": [
+    {
+     "name": "Batteries.HexFloat.parse",
+     "kind": "def",
+     "line": 28,
+     "doc": "Parses C99 hexadecimal float notation into `(negative, mantissa, exponent)` such that the\nvalue is `± mantissa * 2 ^ exponent`.",
+     "statement": "def parse (s : String) : Except String (Bool × Nat × Int)",
+     "sorry": false
+    },
+    {
+     "name": "Batteries.HexFloat.toBits",
+     "kind": "def",
+     "line": 60,
+     "doc": "The bits of the IEEE value `± m * 2 ^ e` in a format with `p` significand bits (including the\nhidden bit) and minimum normal exponent `emin`, provided it is exactly representable.",
+     "statement": "def toBits (p : Nat) (emin emax : Int) (neg : Bool) (m : Nat) (e : Int) : Except String Nat",
+     "sorry": false
+    },
+    {
+     "name": "Batteries.HexFloat.bits64",
+     "kind": "def",
+     "line": 86,
+     "doc": "The bits of the binary64 value written in C99 hexadecimal notation, if it is exact.",
+     "statement": "def bits64 (s : String) : Except String UInt64",
+     "sorry": false
+    },
+    {
+     "name": "Batteries.HexFloat.bits32",
+     "kind": "def",
+     "line": 91,
+     "doc": "The bits of the binary32 value written in C99 hexadecimal notation, if it is exact.",
+     "statement": "def bits32 (s : String) : Except String UInt32",
+     "sorry": false
+    }
+   ]
   },
   {
    "module": "Batteries.Util.Incremental",

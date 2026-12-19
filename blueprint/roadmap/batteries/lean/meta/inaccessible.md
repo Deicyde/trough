@@ -7,9 +7,9 @@ proof: formalized
 
 # Inaccessible
 
-`Batteries.Lean.Meta.Inaccessible`, in [Batteries/Lean/Meta/Inaccessible.lean](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Lean/Meta/Inaccessible.lean), by Jannis Limperg.
+`Batteries.Lean.Meta.Inaccessible`, in [Batteries/Lean/Meta/Inaccessible.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/Meta/Inaccessible.lean), by Jannis Limperg.
 
-`Lean.LocalContext.inaccessibleFVars` (definition, [line 19](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Lean/Meta/Inaccessible.lean#L19))
+`Lean.LocalContext.inaccessibleFVars` (definition, [line 19](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/Meta/Inaccessible.lean#L19))
 
 > Obtain the inaccessible fvars from the given local context. An fvar is
 > inaccessible if (a) its user name is inaccessible or (b) it is shadowed by a
@@ -20,7 +20,7 @@ def Lean.LocalContext.inaccessibleFVars (lctx : LocalContext) :
     Array LocalDecl
 ```
 
-`Lean.Meta.getInaccessibleFVars` (definition, [line 41](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Lean/Meta/Inaccessible.lean#L41))
+`Lean.Meta.getInaccessibleFVars` (definition, [line 41](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/Meta/Inaccessible.lean#L41))
 
 > Obtain the inaccessible fvars from the current local context. An fvar is
 > inaccessible if (a) its user name is inaccessible or (b) it is shadowed by a
@@ -31,7 +31,7 @@ def Lean.Meta.getInaccessibleFVars [Monad m] [MonadLCtx m] :
     m (Array LocalDecl)
 ```
 
-`Lean.MVarId.renameInaccessibleFVars` (definition, [line 51](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Lean/Meta/Inaccessible.lean#L51))
+`Lean.MVarId.renameInaccessibleFVars` (definition, [line 51](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/Meta/Inaccessible.lean#L51))
 
 > Rename all inaccessible fvars. An fvar is inaccessible if (a) its user name is
 > inaccessible or (b) it is shadowed by a later fvar with the same user name. This
@@ -49,5 +49,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Lean/Meta/Inaccessible.lean at 7ff8340f](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Lean/Meta/Inaccessible.lean)
+- [Batteries/Lean/Meta/Inaccessible.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/Meta/Inaccessible.lean)
 - [Declaration ledger](../../../../sources/batteries/Batteries.Lean.Meta.Inaccessible.json)

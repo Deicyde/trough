@@ -7,7 +7,7 @@ proof: formalized
 
 # Initial setup for code actions
 
-`Batteries.CodeAction.Basic`, in [Batteries/CodeAction/Basic.lean](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/CodeAction/Basic.lean), by Mario Carneiro.
+`Batteries.CodeAction.Basic`, in [Batteries/CodeAction/Basic.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/CodeAction/Basic.lean), by Mario Carneiro.
 
 > This declares a code action provider that calls all `@[hole_code_action]` definitions
 > on each occurrence of a hole (`_`, `?_` or `sorry`).
@@ -16,7 +16,7 @@ proof: formalized
 > attempt to use this code action provider when browsing the `Batteries.CodeAction.Hole.Attr` file
 > itself.)
 
-`Batteries.CodeAction.tacticCodeActionProvider` (definition, [line 30](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/CodeAction/Basic.lean#L30))
+`Batteries.CodeAction.tacticCodeActionProvider` (definition, [line 30](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/CodeAction/Basic.lean#L30))
 
 > A code action which calls `@[tactic_code_action]` code actions.
 
@@ -30,5 +30,5 @@ def tacticCodeActionProvider : CodeActionProvider
 
 ## Sources
 
-- [Batteries/CodeAction/Basic.lean at 7ff8340f](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/CodeAction/Basic.lean)
+- [Batteries/CodeAction/Basic.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/CodeAction/Basic.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.CodeAction.Basic.json)

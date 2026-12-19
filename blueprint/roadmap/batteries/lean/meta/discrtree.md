@@ -7,9 +7,9 @@ proof: formalized
 
 # DiscrTree
 
-`Batteries.Lean.Meta.DiscrTree`, in [Batteries/Lean/Meta/DiscrTree.lean](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Lean/Meta/DiscrTree.lean), by Jannis Limperg, Kim Morrison.
+`Batteries.Lean.Meta.DiscrTree`, in [Batteries/Lean/Meta/DiscrTree.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/Meta/DiscrTree.lean), by Jannis Limperg, Kim Morrison.
 
-`Lean.Meta.DiscrTree.Key.cmp` (definition, [line 23](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Lean/Meta/DiscrTree.lean#L23))
+`Lean.Meta.DiscrTree.Key.cmp` (definition, [line 23](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/Meta/DiscrTree.lean#L23))
 
 > Compare two `Key`s. The ordering is total but otherwise arbitrary. (It uses
 > `Name.quickCmp` internally.)
@@ -18,7 +18,7 @@ proof: formalized
 protected def cmp : Key → Key → Ordering
 ```
 
-`Lean.Meta.DiscrTree.Trie.mergePreservingDuplicates` (definition, [line 41](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Lean/Meta/DiscrTree.lean#L41))
+`Lean.Meta.DiscrTree.Trie.mergePreservingDuplicates` (definition, [line 41](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/Meta/DiscrTree.lean#L41))
 
 > Merge two `Trie`s. Duplicate values are preserved.
 
@@ -26,7 +26,7 @@ protected def cmp : Key → Key → Ordering
 partial def mergePreservingDuplicates (t₁ t₂ : Trie α) : Trie α
 ```
 
-`Lean.Meta.DiscrTree.mergePreservingDuplicates` (definition, [line 59](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Lean/Meta/DiscrTree.lean#L59))
+`Lean.Meta.DiscrTree.mergePreservingDuplicates` (definition, [line 59](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/Meta/DiscrTree.lean#L59))
 
 > Merge two `DiscrTree`s. Duplicate values are preserved.
 
@@ -44,5 +44,5 @@ def mergePreservingDuplicates (t u : DiscrTree α) : DiscrTree α
 
 ## Sources
 
-- [Batteries/Lean/Meta/DiscrTree.lean at 7ff8340f](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Lean/Meta/DiscrTree.lean)
+- [Batteries/Lean/Meta/DiscrTree.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/Meta/DiscrTree.lean)
 - [Declaration ledger](../../../../sources/batteries/Batteries.Lean.Meta.DiscrTree.json)

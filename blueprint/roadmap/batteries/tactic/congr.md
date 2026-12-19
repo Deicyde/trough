@@ -7,9 +7,9 @@ proof: formalized
 
 # `congr with` tactic, `rcongr` tactic
 
-`Batteries.Tactic.Congr`, in [Batteries/Tactic/Congr.lean](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Tactic/Congr.lean), by Mario Carneiro, Miyahara Kō.
+`Batteries.Tactic.Congr`, in [Batteries/Tactic/Congr.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Tactic/Congr.lean), by Mario Carneiro, Miyahara Kō.
 
-`Batteries.Tactic.Congr.Config` (structure, [line 23](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Tactic/Congr.lean#L23))
+`Batteries.Tactic.Congr.Config` (structure, [line 23](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Tactic/Congr.lean#L23))
 
 > Configuration options for `congr` & `rcongr`
 
@@ -23,7 +23,7 @@ structure Congr.Config where
   closePost : Bool := true
 ```
 
-`Batteries.Tactic.rcongrCore` (definition, [line 80](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Tactic/Congr.lean#L80))
+`Batteries.Tactic.rcongrCore` (definition, [line 80](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Tactic/Congr.lean#L80))
 
 > Recursive core of `rcongr`. Calls `ext pats <;> congr` and then itself recursively,
 > unless `ext pats <;> congr` made no progress.
@@ -39,5 +39,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Tactic/Congr.lean at 7ff8340f](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Tactic/Congr.lean)
+- [Batteries/Tactic/Congr.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Tactic/Congr.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Tactic.Congr.json)

@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "Batteries",
+ "repo": "leanprover-community/batteries",
+ "rev": "208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4",
+ "module": "Batteries.Data.Float.ErrorFree",
+ "file": "Batteries/Data/Float/ErrorFree.lean",
+ "public": [
+  {"name": "Float.mulErr", "kind": "def", "line": 33},
+  {"name": "Float.twoSum", "kind": "def", "line": 39},
+  {"name": "Float32.mulErr", "kind": "def", "line": 49},
+  {"name": "Float32.twoSum", "kind": "def", "line": 52}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

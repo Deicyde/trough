@@ -7,18 +7,18 @@ proof: formalized
 
 # Lemmas About Option Monad Transformer
 
-`Batteries.Control.OptionT`, in [Batteries/Control/OptionT.lean](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Control/OptionT.lean), by Sebastian Ullrich.
+`Batteries.Control.OptionT`, in [Batteries/Control/OptionT.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Control/OptionT.lean), by Sebastian Ullrich.
 
 > This file contains lemmas about the behavior of `OptionT` and `OptionT.run`.
 
-`OptionT.run_monadLift` (theorem, [line 21](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Control/OptionT.lean#L21))
+`OptionT.run_monadLift` (theorem, [line 21](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Control/OptionT.lean#L21))
 
 ```lean
 theorem run_monadLift [Monad m] [LawfulMonad m] [MonadLiftT n m] (x : n α) :
     (monadLift x : OptionT m α).run = some <$> (monadLift x : m α)
 ```
 
-`OptionT.run_mapConst` (theorem, [line 24](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Control/OptionT.lean#L24))
+`OptionT.run_mapConst` (theorem, [line 24](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Control/OptionT.lean#L24))
 
 ```lean
 theorem run_mapConst [Monad m] [LawfulMonad m] (x : OptionT m α) (y : β) :
@@ -31,5 +31,5 @@ theorem run_mapConst [Monad m] [LawfulMonad m] (x : OptionT m α) (y : β) :
 
 ## Sources
 
-- [Batteries/Control/OptionT.lean at 7ff8340f](https://github.com/leanprover-community/batteries/blob/7ff8340f517efe4a0ffb8c43926d8e464bfe982b/Batteries/Control/OptionT.lean)
+- [Batteries/Control/OptionT.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Control/OptionT.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Control.OptionT.json)
