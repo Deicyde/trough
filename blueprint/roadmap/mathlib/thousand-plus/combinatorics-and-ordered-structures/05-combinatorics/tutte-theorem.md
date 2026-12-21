@@ -25,8 +25,8 @@ SimpleGraph.tutte.{u_1} {V : Type u_1} {G : SimpleGraph V} [Finite V] :
 ## Sources
 
 - [Mathlib documentation: `SimpleGraph.tutte`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Tutte.html#SimpleGraph.tutte)
-- [Source of `SimpleGraph.tutte` in Mathlib/Combinatorics/SimpleGraph/Tutte.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/SimpleGraph/Tutte.lean#L318)
-- [1000+ theorems list: Q510197](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L514)
+- [Source of `SimpleGraph.tutte` in Mathlib/Combinatorics/SimpleGraph/Tutte.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/SimpleGraph/Tutte.lean#L315)
+- [1000+ theorems list: Q510197](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L514)
 - [1000+ theorems project: Q510197](https://1000-plus.github.io/all.html?length=-1#Q510197)
 - [Wikipedia: Tutte theorem](https://en.wikipedia.org/wiki/Tutte_theorem)
 - [Wikidata: Q510197](https://www.wikidata.org/wiki/Q510197)

@@ -4,8 +4,8 @@ The **Heine–Borel theorem**:
 In a proper metric space, a set is compact if and only if it is closed and bounded.
 
 ```lean
-Metric.isCompact_iff_isClosed_bounded.{u_2} {α : Type u_2} {s : Set α} [MetricSpace α]
-  [ProperSpace α] : IsCompact s ↔ IsClosed s ∧ Bornology.IsBounded s
+Metric.isCompact_iff_isClosed_bounded.{u_2} {X : Type u_2} {s : Set X} [MetricSpace X]
+  [ProperSpace X] : IsCompact s ↔ IsClosed s ∧ Bornology.IsBounded s
 ```
 
 The 1000+ list (Q253214) also cites `FiniteDimensional.proper`.
@@ -23,10 +23,10 @@ The 1000+ list (Q253214) also cites `FiniteDimensional.proper`.
 ## Sources
 
 - [Mathlib documentation: `Metric.isCompact_iff_isClosed_bounded`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Bounded.html#Metric.isCompact_iff_isClosed_bounded)
-- [Source of `Metric.isCompact_iff_isClosed_bounded` in Mathlib/Topology/MetricSpace/Bounded.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/MetricSpace/Bounded.lean#L340)
-- [Mathlib overview: Topology › Metric spaces](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L263)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Topology of R](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L293)
-- [1000+ theorems list: Q253214](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L278)
+- [Source of `Metric.isCompact_iff_isClosed_bounded` in Mathlib/Topology/MetricSpace/Bounded.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/MetricSpace/Bounded.lean#L337)
+- [Mathlib overview: Topology › Metric spaces](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L263)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Topology of R](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L293)
+- [1000+ theorems list: Q253214](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L278)
 - [1000+ theorems project: Q253214](https://1000-plus.github.io/all.html?length=-1#Q253214)
 - [Wikipedia: Heine–Borel theorem](https://en.wikipedia.org/wiki/Heine%E2%80%93Borel_theorem)
 - [Wikidata: Q253214](https://www.wikidata.org/wiki/Q253214)

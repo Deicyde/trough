@@ -17,5 +17,5 @@ FirstOrder.Language.Structure.{u, v, w} (L : FirstOrder.Language) (M : Type w) :
 ## Sources
 
 - [Mathlib documentation: `FirstOrder.Language.Structure`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/Basic.html#FirstOrder.Language.Structure)
-- [Source of `FirstOrder.Language.Structure` in Mathlib/ModelTheory/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/ModelTheory/Basic.lean#L153)
-- [Mathlib overview: Logic and computation › Model theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L636)
+- [Source of `FirstOrder.Language.Structure` in Mathlib/ModelTheory/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/ModelTheory/Basic.lean#L150)
+- [Mathlib overview: Logic and computation › Model theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L637)

@@ -25,5 +25,5 @@ szemeredi_regularity.{u_1} {α : Type u_1} [DecidableEq α] [Fintype α] (G : Si
 ## Sources
 
 - [Mathlib documentation: `szemeredi_regularity`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.html#szemeredi_regularity)
-- [Source of `szemeredi_regularity` in Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean#L76)
-- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L530)
+- [Source of `szemeredi_regularity` in Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean#L73)
+- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L531)

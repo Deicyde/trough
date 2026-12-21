@@ -1,7 +1,7 @@
 # The Solution of the General Quartic Equation
 
 **The Solution of Quartic**.
-The roots of a quartic polynomial when `q` is nonzero. See [Zwillinger](https://leanprover-community.github.io/mathlib4_docs/references.html#ref_zwillinger2003).
+The roots of a quartic polynomial when `q` is nonzero. See [Zwillinger][zwillinger2003].
 Here, `u` needs to satisfy the cubic resolvent. An explicit expression of `u` is possible using
 the cubic formula, but would be too long.
 
@@ -33,9 +33,9 @@ Theorems100.quartic_eq_zero_iff.{u_1} {K : Type u_1} [Field K] (a b c d e : K) {
 ## Sources
 
 - [Mathlib documentation: `Theorems100.quartic_eq_zero_iff`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/SolutionOfCubicQuartic.html#Theorems100.quartic_eq_zero_iff)
-- [Source of `Theorems100.quartic_eq_zero_iff` in Archive/Wiedijk100Theorems/SolutionOfCubicQuartic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Archive/Wiedijk100Theorems/SolutionOfCubicQuartic.lean#L194)
-- [Freek Wiedijk's 100 theorems, no. 46](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L243)
-- [1000+ theorems list: Q476776](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L492)
+- [Source of `Theorems100.quartic_eq_zero_iff` in Archive/Wiedijk100Theorems/SolutionOfCubicQuartic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Archive/Wiedijk100Theorems/SolutionOfCubicQuartic.lean#L194)
+- [Freek Wiedijk's 100 theorems, no. 46](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L243)
+- [1000+ theorems list: Q476776](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L492)
 - [1000+ theorems project: Q476776](https://1000-plus.github.io/all.html?length=-1#Q476776)
 - [Wikipedia: Quartic equation](https://en.wikipedia.org/wiki/Quartic_equation)
 - [Wikidata: Q476776](https://www.wikidata.org/wiki/Q476776)

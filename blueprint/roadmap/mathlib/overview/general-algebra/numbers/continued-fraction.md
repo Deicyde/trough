@@ -133,5 +133,5 @@ numbers, which [agrees with the general one](https://leanprover-community.github
 ## Sources
 
 - [Mathlib documentation: `ContFract`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/ContinuedFractions/Basic.html#ContFract)
-- [Source of `ContFract` in Mathlib/Algebra/ContinuedFractions/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/ContinuedFractions/Basic.lean#L227)
-- [Mathlib overview: General algebra › Numbers](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L24)
+- [Source of `ContFract` in Mathlib/Algebra/ContinuedFractions/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/ContinuedFractions/Basic.lean#L228)
+- [Mathlib overview: General algebra › Numbers](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L24)

@@ -5,8 +5,8 @@ defined on ℝ is Cauchy at +∞ to deduce convergence. Therefore, we define it 
 is general enough to cover both ℕ and ℝ, which are the main motivating examples.
 
 ```lean
-CauchySeq.{u, v} {α : Type u} {β : Type v} [uniformSpace : UniformSpace α] [Preorder β]
-  (u : β → α) : Prop
+CauchySeq.{u, v} {α : Type u} {X : Type v} [uniformSpace : UniformSpace α] [Preorder X]
+  (u : X → α) : Prop
 ```
 
 ## Depends on
@@ -16,6 +16,6 @@ CauchySeq.{u, v} {α : Type u} {β : Type v} [uniformSpace : UniformSpace α] [P
 ## Sources
 
 - [Mathlib documentation: `CauchySeq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Cauchy.html#CauchySeq)
-- [Source of `CauchySeq` in Mathlib/Topology/UniformSpace/Cauchy.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/UniformSpace/Cauchy.lean#L185)
-- [Mathlib overview: Topology › Uniform notions](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L242)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Sequences of real numbers](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L288)
+- [Source of `CauchySeq` in Mathlib/Topology/UniformSpace/Cauchy.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/UniformSpace/Cauchy.lean#L182)
+- [Mathlib overview: Topology › Uniform notions](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L242)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Sequences of real numbers](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L288)

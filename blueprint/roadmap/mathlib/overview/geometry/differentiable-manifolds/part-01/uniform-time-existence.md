@@ -33,5 +33,5 @@ exists_isMIntegralCurve_of_isMIntegralCurveOn.{u_1, u_2, u_3} {E : Type u_1} [No
 ## Sources
 
 - [Mathlib documentation: `exists_isMIntegralCurve_of_isMIntegralCurveOn`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.html#exists_isMIntegralCurve_of_isMIntegralCurveOn)
-- [Source of `exists_isMIntegralCurve_of_isMIntegralCurveOn` in Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.lean#L168)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L455)
+- [Source of `exists_isMIntegralCurve_of_isMIntegralCurveOn` in Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.lean#L165)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L455)

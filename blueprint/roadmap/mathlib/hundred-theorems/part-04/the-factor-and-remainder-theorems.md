@@ -30,7 +30,7 @@ Polynomial.mod_X_sub_C_eq_C_eval.{u} {R : Type u} [Field R] (p : Polynomial R) (
 ## Sources
 
 - [Mathlib documentation: `Polynomial.dvd_iff_isRoot`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Polynomial/Div.html#Polynomial.dvd_iff_isRoot)
-- [Source of `Polynomial.dvd_iff_isRoot` in Mathlib/Algebra/Polynomial/Div.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Polynomial/Div.lean#L627)
+- [Source of `Polynomial.dvd_iff_isRoot` in Mathlib/Algebra/Polynomial/Div.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Polynomial/Div.lean#L624)
 - [Mathlib documentation: `Polynomial.mod_X_sub_C_eq_C_eval`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Polynomial/FieldDivision.html#Polynomial.mod_X_sub_C_eq_C_eval)
-- [Source of `Polynomial.mod_X_sub_C_eq_C_eval` in Mathlib/Algebra/Polynomial/FieldDivision.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Polynomial/FieldDivision.lean#L350)
-- [Freek Wiedijk's 100 theorems, no. 89](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L457)
+- [Source of `Polynomial.mod_X_sub_C_eq_C_eval` in Mathlib/Algebra/Polynomial/FieldDivision.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Polynomial/FieldDivision.lean#L347)
+- [Freek Wiedijk's 100 theorems, no. 89](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L457)

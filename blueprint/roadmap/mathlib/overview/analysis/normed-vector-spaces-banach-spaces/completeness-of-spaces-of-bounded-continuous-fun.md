@@ -3,8 +3,8 @@
 Bounded continuous functions taking values in a complete space form a complete space.
 
 ```lean
-BoundedContinuousFunction.instCompleteSpace.{u, v} {α : Type u} {β : Type v} [TopologicalSpace α]
-  [PseudoMetricSpace β] [CompleteSpace β] : CompleteSpace (BoundedContinuousFunction α β)
+BoundedContinuousFunction.instCompleteSpace.{u, v} {X : Type u} {β : Type v} [TopologicalSpace X]
+  [PseudoMetricSpace β] [CompleteSpace β] : CompleteSpace (BoundedContinuousFunction X β)
 ```
 
 ## Depends on
@@ -25,6 +25,6 @@ BoundedContinuousFunction.instCompleteSpace.{u, v} {α : Type u} {β : Type v} [
 ## Sources
 
 - [Mathlib documentation: `BoundedContinuousFunction.instCompleteSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/ContinuousMap/Bounded/Basic.html#BoundedContinuousFunction.instCompleteSpace)
-- [Source of `BoundedContinuousFunction.instCompleteSpace` in Mathlib/Topology/ContinuousMap/Bounded/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/ContinuousMap/Bounded/Basic.lean#L316)
-- [Mathlib overview: Analysis › Normed vector spaces/Banach spaces](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L291)
-- [Mathlib undergraduate list: Topology › Normed vector spaces on $\R$ and $\C$](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L433)
+- [Source of `BoundedContinuousFunction.instCompleteSpace` in Mathlib/Topology/ContinuousMap/Bounded/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/ContinuousMap/Bounded/Basic.lean#L316)
+- [Mathlib overview: Analysis › Normed vector spaces/Banach spaces](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L291)
+- [Mathlib undergraduate list: Topology › Normed vector spaces on $\R$ and $\C$](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L433)

@@ -17,8 +17,8 @@ This is the prime ideal separation theorem for (bounded) distributive lattices, 
 ## Sources
 
 - [Mathlib documentation: `DistribLattice.prime_ideal_of_disjoint_filter_ideal`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/PrimeSeparator.html#DistribLattice.prime_ideal_of_disjoint_filter_ideal)
-- [Source of `DistribLattice.prime_ideal_of_disjoint_filter_ideal` in Mathlib/Order/PrimeSeparator.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Order/PrimeSeparator.lean#L46)
-- [1000+ theorems list: Q872088](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1028)
+- [Source of `DistribLattice.prime_ideal_of_disjoint_filter_ideal` in Mathlib/Order/PrimeSeparator.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Order/PrimeSeparator.lean#L46)
+- [1000+ theorems list: Q872088](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1028)
 - [1000+ theorems project: Q872088](https://1000-plus.github.io/all.html?length=-1#Q872088)
 - [Wikipedia: Boolean prime ideal theorem](https://en.wikipedia.org/wiki/Boolean_prime_ideal_theorem)
 - [Wikidata: Q872088](https://www.wikidata.org/wiki/Q872088)

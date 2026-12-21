@@ -154,5 +154,5 @@ torsion-freeness conditions on the algebras that are automatic over a field.
 ## Sources
 
 - [Mathlib documentation: `AlgebraicClosure`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.html#AlgebraicClosure)
-- [Source of `AlgebraicClosure` in Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean#L127)
-- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L127)
+- [Source of `AlgebraicClosure` in Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean#L124)
+- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L127)

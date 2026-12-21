@@ -28,5 +28,5 @@ Complex.hasSum_taylorSeries_log {z : ℂ} (hz : ‖z‖ < 1) :
 ## Sources
 
 - [Mathlib documentation: `Complex.hasSum_taylorSeries_log`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.html#Complex.hasSum_taylorSeries_log)
-- [Source of `Complex.hasSum_taylorSeries_log` in Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean#L248)
-- [Mathlib undergraduate list: Single Variable Complex Analysis › Complex-valued series › power series expansion of elementary functions](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L381)
+- [Source of `Complex.hasSum_taylorSeries_log` in Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean#L245)
+- [Mathlib undergraduate list: Single Variable Complex Analysis › Complex-valued series › power series expansion of elementary functions](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L381)

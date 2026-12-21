@@ -3,8 +3,8 @@
 Mathlib states this as `OrderIso.continuous`.
 
 ```lean
-OrderIso.continuous.{u_1, u_2} {α : Type u_1} {β : Type u_2} [Preorder α] [Preorder β]
-  [TopologicalSpace α] [TopologicalSpace β] [OrderTopology α] [OrderTopology β] (e : α ≃o β) :
+OrderIso.continuous.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [Preorder X] [Preorder Y]
+  [TopologicalSpace X] [TopologicalSpace Y] [OrderTopology X] [OrderTopology Y] (e : X ≃o Y) :
   Continuous ⇑e
 ```
 
@@ -16,5 +16,5 @@ OrderIso.continuous.{u_1, u_2} {α : Type u_1} {β : Type u_2} [Preorder α] [Pr
 ## Sources
 
 - [Mathlib documentation: `OrderIso.continuous`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/MonotoneContinuity.html#OrderIso.continuous)
-- [Source of `OrderIso.continuous` in Mathlib/Topology/Order/MonotoneContinuity.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Order/MonotoneContinuity.lean#L290)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Real-valued functions defined on a subset of $\R$](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L311)
+- [Source of `OrderIso.continuous` in Mathlib/Topology/Order/MonotoneContinuity.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/Order/MonotoneContinuity.lean#L287)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Real-valued functions defined on a subset of $\R$](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L311)

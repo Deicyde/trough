@@ -111,6 +111,6 @@ inclusion of the commutator subgroup in $A_n$ is proved for every $n$.
 ## Sources
 
 - [Mathlib documentation: `alternatingGroup`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/SpecificGroups/Alternating.html#alternatingGroup)
-- [Source of `alternatingGroup` in Mathlib/GroupTheory/SpecificGroups/Alternating.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/SpecificGroups/Alternating.lean#L68)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L55)
-- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L103)
+- [Source of `alternatingGroup` in Mathlib/GroupTheory/SpecificGroups/Alternating.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/GroupTheory/SpecificGroups/Alternating.lean#L68)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L55)
+- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L103)

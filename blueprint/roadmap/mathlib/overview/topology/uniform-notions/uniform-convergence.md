@@ -5,8 +5,8 @@ filter `p` if, for any entourage of the diagonal `u`, one has `p`-eventually
 `(f x, Fₙ x) ∈ u` for all `x`.
 
 ```lean
-TendstoUniformly.{u_1, u_2, u_4} {α : Type u_1} {β : Type u_2} {ι : Type u_4} [UniformSpace β]
-  (F : ι → α → β) (f : α → β) (p : Filter ι) : Prop
+TendstoUniformly.{u_1, u_2, u_4} {α : Type u_1} {Y : Type u_2} {ι : Type u_4} [UniformSpace Y]
+  (F : ι → α → Y) (f : α → Y) (p : Filter ι) : Prop
 ```
 
 ## Depends on
@@ -16,6 +16,6 @@ TendstoUniformly.{u_1, u_2, u_4} {α : Type u_1} {β : Type u_2} {ι : Type u_4}
 ## Sources
 
 - [Mathlib documentation: `TendstoUniformly`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/UniformConvergence.html#TendstoUniformly)
-- [Source of `TendstoUniformly` in Mathlib/Topology/UniformSpace/UniformConvergence.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/UniformSpace/UniformConvergence.lean#L115)
-- [Mathlib overview: Topology › Uniform notions](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L240)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Sequences and series of functions](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L350)
+- [Source of `TendstoUniformly` in Mathlib/Topology/UniformSpace/UniformConvergence.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/UniformSpace/UniformConvergence.lean#L112)
+- [Mathlib overview: Topology › Uniform notions](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L240)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Sequences and series of functions](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L350)

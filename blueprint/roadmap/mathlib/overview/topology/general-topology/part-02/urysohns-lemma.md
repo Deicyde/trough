@@ -41,5 +41,5 @@ exists_continuous_zero_one_of_isClosed.{u_1} {X : Type u_1} [TopologicalSpace X]
 ## Sources
 
 - [Mathlib documentation: `exists_continuous_zero_one_of_isClosed`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UrysohnsLemma.html#exists_continuous_zero_one_of_isClosed)
-- [Source of `exists_continuous_zero_one_of_isClosed` in Mathlib/Topology/UrysohnsLemma.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/UrysohnsLemma.lean#L317)
-- [Mathlib overview: Topology › General topology](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L235)
+- [Source of `exists_continuous_zero_one_of_isClosed` in Mathlib/Topology/UrysohnsLemma.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/UrysohnsLemma.lean#L314)
+- [Mathlib overview: Topology › General topology](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L235)

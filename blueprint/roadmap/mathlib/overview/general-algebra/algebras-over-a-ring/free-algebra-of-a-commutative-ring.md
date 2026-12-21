@@ -108,5 +108,5 @@ requires nonzero scalars, matching the hypotheses above.
 ## Sources
 
 - [Mathlib documentation: `FreeAlgebra`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/FreeAlgebra.html#FreeAlgebra)
-- [Source of `FreeAlgebra` in Mathlib/Algebra/FreeAlgebra.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/FreeAlgebra.lean#L152)
-- [Mathlib overview: General algebra › Algebras over a ring](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L112)
+- [Source of `FreeAlgebra` in Mathlib/Algebra/FreeAlgebra.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/FreeAlgebra.lean#L149)
+- [Mathlib overview: General algebra › Algebras over a ring](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L112)

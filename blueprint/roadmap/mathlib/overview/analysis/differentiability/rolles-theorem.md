@@ -20,10 +20,10 @@ exists_deriv_eq_zero {f : ℝ → ℝ} {a b : ℝ} (hab : a < b) (hfc : Continuo
 ## Sources
 
 - [Mathlib documentation: `exists_deriv_eq_zero`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LocalExtr/Rolle.html#exists_deriv_eq_zero)
-- [Source of `exists_deriv_eq_zero` in Mathlib/Analysis/Calculus/LocalExtr/Rolle.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/LocalExtr/Rolle.lean#L63)
-- [Mathlib overview: Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L310)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L318)
-- [1000+ theorems list: Q193286](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L165)
+- [Source of `exists_deriv_eq_zero` in Mathlib/Analysis/Calculus/LocalExtr/Rolle.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Calculus/LocalExtr/Rolle.lean#L60)
+- [Mathlib overview: Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L310)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L318)
+- [1000+ theorems list: Q193286](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L165)
 - [1000+ theorems project: Q193286](https://1000-plus.github.io/all.html?length=-1#Q193286)
 - [Wikipedia: Rolle's theorem](https://en.wikipedia.org/wiki/Rolle's_theorem)
 - [Wikidata: Q193286](https://www.wikidata.org/wiki/Q193286)

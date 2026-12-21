@@ -52,5 +52,5 @@ Mathlib defines the signature for permutations of any type that comes with an ex
 ## Sources
 
 - [Mathlib documentation: `Equiv.Perm.sign`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Sign.html#Equiv.Perm.sign)
-- [Source of `Equiv.Perm.sign` in Mathlib/GroupTheory/Perm/Sign.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/Perm/Sign.lean#L361)
-- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L102)
+- [Source of `Equiv.Perm.sign` in Mathlib/GroupTheory/Perm/Sign.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/GroupTheory/Perm/Sign.lean#L358)
+- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L102)

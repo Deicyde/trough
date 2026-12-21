@@ -21,5 +21,5 @@ Konigsberg.not_isEulerian {u v : Konigsberg.Verts} (p : Konigsberg.graph.Walk u 
 ## Sources
 
 - [Mathlib documentation: `Konigsberg.not_isEulerian`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/Konigsberg.html#Konigsberg.not_isEulerian)
-- [Source of `Konigsberg.not_isEulerian` in Archive/Wiedijk100Theorems/Konigsberg.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Archive/Wiedijk100Theorems/Konigsberg.lean#L82)
-- [Freek Wiedijk's 100 theorems, no. 54](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L279)
+- [Source of `Konigsberg.not_isEulerian` in Archive/Wiedijk100Theorems/Konigsberg.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Archive/Wiedijk100Theorems/Konigsberg.lean#L79)
+- [Freek Wiedijk's 100 theorems, no. 54](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L279)

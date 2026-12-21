@@ -139,9 +139,9 @@ set is Diophantine nor the negative solution of Hilbert's tenth problem.
 ## Sources
 
 - [Mathlib documentation: `Pell.matiyasevic`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/PellMatiyasevic.html#Pell.matiyasevic)
-- [Source of `Pell.matiyasevic` in Mathlib/NumberTheory/PellMatiyasevic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/PellMatiyasevic.lean#L726)
-- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L146)
-- [1000+ theorems list: Q16251580](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L4092)
+- [Source of `Pell.matiyasevic` in Mathlib/NumberTheory/PellMatiyasevic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/PellMatiyasevic.lean#L723)
+- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L146)
+- [1000+ theorems list: Q16251580](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L4092)
 - [1000+ theorems project: Q16251580](https://1000-plus.github.io/all.html?length=-1#Q16251580)
 - [Wikipedia: Matiyasevich's theorem](https://en.wikipedia.org/wiki/Matiyasevich's_theorem)
 - [Wikidata: Q16251580](https://www.wikidata.org/wiki/Q16251580)

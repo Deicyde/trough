@@ -14,5 +14,5 @@ Finset.card_powerset.{u_1} {α : Type u_1} (s : Finset α) : s.powerset.card = 2
 ## Sources
 
 - [Mathlib documentation: `Finset.card_powerset`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Finset/Powerset.html#Finset.card_powerset)
-- [Source of `Finset.card_powerset` in Mathlib/Data/Finset/Powerset.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Data/Finset/Powerset.lean#L101)
-- [Freek Wiedijk's 100 theorems, no. 52](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L269)
+- [Source of `Finset.card_powerset` in Mathlib/Data/Finset/Powerset.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Data/Finset/Powerset.lean#L98)
+- [Freek Wiedijk's 100 theorems, no. 52](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L269)

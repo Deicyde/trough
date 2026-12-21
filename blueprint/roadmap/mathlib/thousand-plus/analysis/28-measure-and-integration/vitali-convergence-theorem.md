@@ -6,9 +6,9 @@ A sequence of functions `f` converges to `g` in Lp
 if and only if it is uniformly integrable, uniformly tight and converges to `g` in measure.
 
 ```lean
-MeasureTheory.tendstoInMeasure_iff_tendsto_Lp.{u_1, u_2} {α : Type u_1} {β : Type u_2}
-  {m : MeasurableSpace α} [NormedAddCommGroup β] {μ : MeasureTheory.Measure α} {p : ENNReal}
-  {f : ℕ → α → β} {g : α → β} (hp : 1 ≤ p) (hp' : p ≠ ⊤)
+MeasureTheory.tendstoInMeasure_iff_tendsto_Lp.{u_1, u_2} {α : Type u_1} {G : Type u_2}
+  {m : MeasurableSpace α} [NormedAddCommGroup G] {μ : MeasureTheory.Measure α} {p : ENNReal}
+  {f : ℕ → α → G} {g : α → G} (hp : 1 ≤ p) (hp' : p ≠ ⊤)
   (hf : ∀ (n : ℕ), MeasureTheory.MemLp (f n) p μ) (hg : MeasureTheory.MemLp g p μ) :
   MeasureTheory.TendstoInMeasure μ f Filter.atTop g ∧
       MeasureTheory.UnifIntegrable f p μ ∧ MeasureTheory.UnifTight f p μ ↔
@@ -37,8 +37,8 @@ MeasureTheory.tendstoInMeasure_iff_tendsto_Lp.{u_1, u_2} {α : Type u_1} {β : T
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.tendstoInMeasure_iff_tendsto_Lp`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/UnifTight.html#MeasureTheory.tendstoInMeasure_iff_tendsto_Lp)
-- [Source of `MeasureTheory.tendstoInMeasure_iff_tendsto_Lp` in Mathlib/MeasureTheory/Function/UnifTight.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Function/UnifTight.lean#L365)
-- [1000+ theorems list: Q11352023](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L4053)
+- [Source of `MeasureTheory.tendstoInMeasure_iff_tendsto_Lp` in Mathlib/MeasureTheory/Function/UnifTight.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Function/UnifTight.lean#L362)
+- [1000+ theorems list: Q11352023](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L4053)
 - [1000+ theorems project: Q11352023](https://1000-plus.github.io/all.html?length=-1#Q11352023)
 - [Wikipedia: Vitali convergence theorem](https://en.wikipedia.org/wiki/Vitali_convergence_theorem)
 - [Wikidata: Q11352023](https://www.wikidata.org/wiki/Q11352023)

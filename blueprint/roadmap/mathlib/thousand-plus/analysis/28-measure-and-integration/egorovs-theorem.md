@@ -1,7 +1,7 @@
 # Egorov's theorem
 
-**Egorov's theorem**: If `f : ι → α → β` is a sequence of strongly measurable functions that
-converges to `g : α → β` almost everywhere on a measurable set `s` of finite measure,
+**Egorov's theorem**: If `f : ι → α → X` is a sequence of strongly measurable functions that
+converges to `g : α → X` almost everywhere on a measurable set `s` of finite measure,
 then for all `ε > 0`, there exists a subset `t ⊆ s` such that `μ t ≤ ε` and `f` converges to `g`
 uniformly on `s \ t`. We require the index type `ι` to be countable, and usually `ι = ℕ`.
 
@@ -9,9 +9,9 @@ In other words, a sequence of almost everywhere convergent functions converges u
 an arbitrarily small set.
 
 ```lean
-MeasureTheory.tendstoUniformlyOn_of_ae_tendsto.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2}
-  {ι : Type u_3} {m : MeasurableSpace α} [PseudoEMetricSpace β] {μ : MeasureTheory.Measure α}
-  [SemilatticeSup ι] [Nonempty ι] [Countable ι] {f : ι → α → β} {g : α → β} {s : Set α}
+MeasureTheory.tendstoUniformlyOn_of_ae_tendsto.{u_1, u_2, u_3} {α : Type u_1} {X : Type u_2}
+  {ι : Type u_3} {m : MeasurableSpace α} [PseudoEMetricSpace X] {μ : MeasureTheory.Measure α}
+  [SemilatticeSup ι] [Nonempty ι] [Countable ι] {f : ι → α → X} {g : α → X} {s : Set α}
   {ε : ENNReal} (hf : ∀ (n : ι), MeasureTheory.StronglyMeasurable (f n))
   (hg : MeasureTheory.StronglyMeasurable g) (hsm : MeasurableSet s) (hs : μ s ≠ ⊤)
   (hfg : ∀ᵐ (x : α) ∂μ, x ∈ s → Filter.Tendsto (fun n => f n x) Filter.atTop (nhds (g x)))
@@ -34,8 +34,8 @@ MeasureTheory.tendstoUniformlyOn_of_ae_tendsto.{u_1, u_2, u_3} {α : Type u_1} {
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.tendstoUniformlyOn_of_ae_tendsto`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/Egorov.html#MeasureTheory.tendstoUniformlyOn_of_ae_tendsto)
-- [Source of `MeasureTheory.tendstoUniformlyOn_of_ae_tendsto` in Mathlib/MeasureTheory/Function/Egorov.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Function/Egorov.lean#L241)
-- [1000+ theorems list: Q1191709](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1513)
+- [Source of `MeasureTheory.tendstoUniformlyOn_of_ae_tendsto` in Mathlib/MeasureTheory/Function/Egorov.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Function/Egorov.lean#L238)
+- [1000+ theorems list: Q1191709](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1513)
 - [1000+ theorems project: Q1191709](https://1000-plus.github.io/all.html?length=-1#Q1191709)
 - [Wikipedia: Egorov's theorem](https://en.wikipedia.org/wiki/Egorov's_theorem)
 - [Wikidata: Q1191709](https://www.wikidata.org/wiki/Q1191709)

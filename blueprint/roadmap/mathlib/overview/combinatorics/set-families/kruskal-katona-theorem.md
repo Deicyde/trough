@@ -19,9 +19,9 @@ Finset.kruskal_katona {n r : ℕ} {𝒜 𝒞 : Finset (Finset (Fin n))} (h𝒜r 
 ## Sources
 
 - [Mathlib documentation: `Finset.kruskal_katona`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/KruskalKatona.html#Finset.kruskal_katona)
-- [Source of `Finset.kruskal_katona` in Mathlib/Combinatorics/SetFamily/KruskalKatona.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/SetFamily/KruskalKatona.lean#L270)
-- [Mathlib overview: Combinatorics › Set families](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L521)
-- [1000+ theorems list: Q3527102](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2490)
+- [Source of `Finset.kruskal_katona` in Mathlib/Combinatorics/SetFamily/KruskalKatona.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/SetFamily/KruskalKatona.lean#L267)
+- [Mathlib overview: Combinatorics › Set families](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L522)
+- [1000+ theorems list: Q3527102](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2490)
 - [1000+ theorems project: Q3527102](https://1000-plus.github.io/all.html?length=-1#Q3527102)
 - [Wikipedia: Kruskal–Katona theorem](https://en.wikipedia.org/wiki/Kruskal%E2%80%93Katona_theorem)
 - [Wikidata: Q3527102](https://www.wikidata.org/wiki/Q3527102)

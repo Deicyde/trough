@@ -3,7 +3,7 @@
 Mathlib states this as `Metric.isOpen_iff`.
 
 ```lean
-Metric.isOpen_iff.{u} {α : Type u} [PseudoMetricSpace α] {s : Set α} :
+Metric.isOpen_iff.{u} {X : Type u} [PseudoMetricSpace X] {s : Set X} :
   IsOpen s ↔ ∀ x ∈ s, ∃ ε > 0, Metric.ball x ε ⊆ s
 ```
 
@@ -19,5 +19,5 @@ Metric.isOpen_iff.{u} {α : Type u} [PseudoMetricSpace α] {s : Set α} :
 ## Sources
 
 - [Mathlib documentation: `Metric.isOpen_iff`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Pseudo/Defs.html#Metric.isOpen_iff)
-- [Source of `Metric.isOpen_iff` in Mathlib/Topology/MetricSpace/Pseudo/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/MetricSpace/Pseudo/Defs.lean#L876)
-- [Mathlib undergraduate list: Topology › Topology and Metric Spaces](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L405)
+- [Source of `Metric.isOpen_iff` in Mathlib/Topology/MetricSpace/Pseudo/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/MetricSpace/Pseudo/Defs.lean#L873)
+- [Mathlib undergraduate list: Topology › Topology and Metric Spaces](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L405)

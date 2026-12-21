@@ -1,6 +1,6 @@
 # Von Staudt–Clausen theorem
 
-**von Staudt-Clausen theorem:** For any natural number $k$, the sum
+**von Staudt-Clausen theorem:** For any natural number `k`, the sum
 $$B_{2k} + \sum_{p - 1 \mid 2k} \frac{1}{p}$$ is an integer.
 
 ```lean
@@ -23,8 +23,8 @@ Bernoulli.vonStaudt_clausen (k : ℕ) :
 ## Sources
 
 - [Mathlib documentation: `Bernoulli.vonStaudt_clausen`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bernoulli.html#Bernoulli.vonStaudt_clausen)
-- [Source of `Bernoulli.vonStaudt_clausen` in Mathlib/NumberTheory/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/Bernoulli.lean#L695)
-- [1000+ theorems list: Q3527230](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2572)
+- [Source of `Bernoulli.vonStaudt_clausen` in Mathlib/NumberTheory/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/Bernoulli.lean#L696)
+- [1000+ theorems list: Q3527230](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2572)
 - [1000+ theorems project: Q3527230](https://1000-plus.github.io/all.html?length=-1#Q3527230)
 - [Wikipedia: Von Staudt–Clausen theorem](https://en.wikipedia.org/wiki/Von_Staudt%E2%80%93Clausen_theorem)
 - [Wikidata: Q3527230](https://www.wikidata.org/wiki/Q3527230)

@@ -13,5 +13,5 @@ Real.linearOrder : LinearOrder ℝ
 ## Sources
 
 - [Mathlib documentation: `Real.linearOrder`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/Real/Basic.html#Real.linearOrder)
-- [Source of `Real.linearOrder` in Mathlib/Basic/Real/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Basic/Real/Basic.lean#L450)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Real numbers](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L282)
+- [Source of `Real.linearOrder` in Mathlib/Basic/Real/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Basic/Real/Basic.lean#L447)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Real numbers](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L282)

@@ -126,5 +126,5 @@ extensions are algebraic.
 ## Sources
 
 - [Mathlib documentation: `Polynomial.Separable`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Separable.html#Polynomial.Separable)
-- [Source of `Polynomial.Separable` in Mathlib/FieldTheory/Separable.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/FieldTheory/Separable.lean#L44)
-- [Mathlib overview: General algebra › Polynomials and power series](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L99)
+- [Source of `Polynomial.Separable` in Mathlib/FieldTheory/Separable.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/FieldTheory/Separable.lean#L41)
+- [Mathlib overview: General algebra › Polynomials and power series](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L99)

@@ -21,5 +21,5 @@ Theorems100.inverse_triangle_sum (n : ℕ) :
 ## Sources
 
 - [Mathlib documentation: `Theorems100.inverse_triangle_sum`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/InverseTriangleSum.html#Theorems100.inverse_triangle_sum)
-- [Source of `Theorems100.inverse_triangle_sum` in Archive/Wiedijk100Theorems/InverseTriangleSum.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Archive/Wiedijk100Theorems/InverseTriangleSum.lean#L29)
-- [Freek Wiedijk's 100 theorems, no. 42](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L219)
+- [Source of `Theorems100.inverse_triangle_sum` in Archive/Wiedijk100Theorems/InverseTriangleSum.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Archive/Wiedijk100Theorems/InverseTriangleSum.lean#L29)
+- [Freek Wiedijk's 100 theorems, no. 42](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L219)

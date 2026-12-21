@@ -10,7 +10,7 @@ group is written $S_n$ and is a basic object of combinatorics and algebra.
 
 ## Definition
 
-A permutation of a set $X$ is a [bijection from $X$ to itself](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Logic/Equiv/Defs.html#Equiv.Perm), that is, a map
+A permutation of a set $X$ is a [bijection from $X$ to itself](https://leanprover-community.github.io/mathlib4_docs/Batteries/Logic/Equiv.html#Equiv.Perm), that is, a map
 $\sigma \colon X \to X$ that has an inverse map $\sigma^{-1}$ with
 $\sigma \circ \sigma^{-1} = \sigma^{-1} \circ \sigma = \mathrm{id}_X$. The permutations of $X$
 [form a group](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/End.html#Equiv.Perm.permGroup), written $\mathrm{Sym}(X)$, in which the product
@@ -95,7 +95,6 @@ type is finite and that equality of its elements is decidable.
 
 ## Sources
 
-- [Mathlib documentation: `Equiv.Perm`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Logic/Equiv/Defs.html#Equiv.Perm)
-- [Source of `Equiv.Perm` in Mathlib/Logic/Equiv/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Logic/Equiv/Defs.lean#L98)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L53)
-- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L99)
+- [Mathlib documentation: `Equiv.Perm`](https://leanprover-community.github.io/mathlib4_docs/Batteries/Logic/Equiv.html#Equiv.Perm)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L53)
+- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L99)

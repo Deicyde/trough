@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T22:35:43Z",
- "rev": "a02548510380d41738abc10f81cc87450990e284",
- "toolchain": "leanprover/lean4:v4.37.0-rc2"
+ "date": "2026-12-21T12:41:46Z",
+ "rev": "b77e4ef1570993e0b0c8bc181b609e31269377a4",
+ "toolchain": "leanprover/lean4:v4.38.0-rc2"
 }

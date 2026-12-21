@@ -117,6 +117,6 @@ identity of the ambient ring; the version without that requirement is the separa
 ## Sources
 
 - [Mathlib documentation: `Subring`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Subring/Defs.html#Subring)
-- [Source of `Subring` in Mathlib/Algebra/Ring/Subring/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Ring/Subring/Defs.lean#L158)
-- [Mathlib overview: General algebra › Rings](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L68)
-- [Mathlib undergraduate list: Ring Theory › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L127)
+- [Source of `Subring` in Mathlib/Algebra/Ring/Subring/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Ring/Subring/Defs.lean#L155)
+- [Mathlib overview: General algebra › Rings](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L68)
+- [Mathlib undergraduate list: Ring Theory › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L127)

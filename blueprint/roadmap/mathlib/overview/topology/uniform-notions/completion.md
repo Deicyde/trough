@@ -1,9 +1,9 @@
 # Completion
 
-Hausdorff completion of `α`
+Hausdorff completion of `X`
 
 ```lean
-UniformSpace.Completion.{u_1} (α : Type u_1) [UniformSpace α] : Type u_1
+UniformSpace.Completion.{u_1} (X : Type u_1) [UniformSpace X] : Type u_1
 ```
 
 ## Depends on
@@ -13,5 +13,5 @@ UniformSpace.Completion.{u_1} (α : Type u_1) [UniformSpace α] : Type u_1
 ## Sources
 
 - [Mathlib documentation: `UniformSpace.Completion`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Completion.html#UniformSpace.Completion)
-- [Source of `UniformSpace.Completion` in Mathlib/Topology/UniformSpace/Completion.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/UniformSpace/Completion.lean#L294)
-- [Mathlib overview: Topology › Uniform notions](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L244)
+- [Source of `UniformSpace.Completion` in Mathlib/Topology/UniformSpace/Completion.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/UniformSpace/Completion.lean#L291)
+- [Mathlib overview: Topology › Uniform notions](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L244)

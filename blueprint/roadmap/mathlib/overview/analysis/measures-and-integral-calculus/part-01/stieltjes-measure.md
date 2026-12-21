@@ -21,5 +21,5 @@ StieltjesFunction.measure.{u_1} {R : Type u_1} [LinearOrder R] [TopologicalSpace
 ## Sources
 
 - [Mathlib documentation: `StieltjesFunction.measure`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Stieltjes.html#StieltjesFunction.measure)
-- [Source of `StieltjesFunction.measure` in Mathlib/MeasureTheory/Measure/Stieltjes.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Measure/Stieltjes.lean#L539)
-- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L342)
+- [Source of `StieltjesFunction.measure` in Mathlib/MeasureTheory/Measure/Stieltjes.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Measure/Stieltjes.lean#L534)
+- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L342)

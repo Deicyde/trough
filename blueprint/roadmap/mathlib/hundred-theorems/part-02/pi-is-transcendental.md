@@ -19,6 +19,6 @@ Real.transcendental_pi : Transcendental ℤ Real.pi
 ## Sources
 
 - [Mathlib documentation: `Real.transcendental_pi`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Transcendental/Lindemann/Basic.html#Real.transcendental_pi)
-- [Source of `Real.transcendental_pi` in Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean#L250)
-- [Freek Wiedijk's 100 theorems, no. 53](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L273)
+- [Source of `Real.transcendental_pi` in Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean#L250)
+- [Freek Wiedijk's 100 theorems, no. 53](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L273)
 - [Outside Mathlib: Trevor Morris's proof](https://github.com/gotrevor/lean-formalizations/blob/bad0e21a37874f09f45072dad6225de55742e6c5/src/LeanFormalizations/NumberTheory/Transcendence/PiTranscendental.lean#L26-L32)

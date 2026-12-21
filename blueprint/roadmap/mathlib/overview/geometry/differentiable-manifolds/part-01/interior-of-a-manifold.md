@@ -19,5 +19,5 @@ ModelWithCorners.interior.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} [NontriviallyNo
 ## Sources
 
 - [Mathlib documentation: `ModelWithCorners.interior`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/IsManifold/InteriorBoundary.html#ModelWithCorners.interior)
-- [Source of `ModelWithCorners.interior` in Mathlib/Geometry/Manifold/IsManifold/InteriorBoundary.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Manifold/IsManifold/InteriorBoundary.lean#L108)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L446)
+- [Source of `ModelWithCorners.interior` in Mathlib/Geometry/Manifold/IsManifold/InteriorBoundary.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Manifold/IsManifold/InteriorBoundary.lean#L105)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L446)

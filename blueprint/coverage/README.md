@@ -4,7 +4,7 @@ Each library is a row. A mapped library has one row per source it is mapped from
 
 | Area | Coverage | Evidence |
 | --- | --- | --- |
-| Mathlib / Mathlib overview | `DECOMPOSED` | [512 of 512 list items](../roadmap/mathlib/overview/README.md) in Mathlib, one article per concept. |
+| Mathlib / Mathlib overview | `DECOMPOSED` | [513 of 513 list items](../roadmap/mathlib/overview/README.md) in Mathlib, one article per concept. |
 | Mathlib / Undergraduate mathematics | `DECOMPOSED` | [399 of 566 list items](../roadmap/mathlib/undergraduate/README.md) in Mathlib, one article per concept. |
 | Mathlib / Freek Wiedijk's 100 theorems | `DECOMPOSED` | [82 of 100 list items](../roadmap/mathlib/hundred-theorems/README.md) in Mathlib, one article per concept. |
 | Mathlib / 1000+ theorems | `DECOMPOSED` | [222 of 1,199 list items](../roadmap/mathlib/thousand-plus/README.md) in Mathlib, one article per concept. |

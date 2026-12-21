@@ -16,5 +16,5 @@ Bornology.{u_4} (α : Type u_4) : Type u_4
 ## Sources
 
 - [Mathlib documentation: `Bornology`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Bornology/Basic.html#Bornology)
-- [Source of `Bornology` in Mathlib/Topology/Bornology/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Bornology/Basic.lean#L47)
-- [Mathlib overview: Analysis › Topological vector spaces](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L275)
+- [Source of `Bornology` in Mathlib/Topology/Bornology/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/Bornology/Basic.lean#L47)
+- [Mathlib overview: Analysis › Topological vector spaces](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L275)

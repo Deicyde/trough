@@ -30,8 +30,8 @@ BoundedContinuousFunction.exists_extension_norm_eq_of_isClosedEmbedding.{u_1, u_
 ## Sources
 
 - [Mathlib documentation: `BoundedContinuousFunction.exists_extension_norm_eq_of_isClosedEmbedding`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/TietzeExtension.html#BoundedContinuousFunction.exists_extension_norm_eq_of_isClosedEmbedding)
-- [Source of `BoundedContinuousFunction.exists_extension_norm_eq_of_isClosedEmbedding` in Mathlib/Topology/TietzeExtension.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/TietzeExtension.lean#L273)
-- [1000+ theorems list: Q1346677](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1624)
+- [Source of `BoundedContinuousFunction.exists_extension_norm_eq_of_isClosedEmbedding` in Mathlib/Topology/TietzeExtension.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/TietzeExtension.lean#L270)
+- [1000+ theorems list: Q1346677](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1624)
 - [1000+ theorems project: Q1346677](https://1000-plus.github.io/all.html?length=-1#Q1346677)
 - [Wikipedia: Tietze extension theorem](https://en.wikipedia.org/wiki/Tietze_extension_theorem)
 - [Wikidata: Q1346677](https://www.wikidata.org/wiki/Q1346677)

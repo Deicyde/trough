@@ -56,5 +56,5 @@ Mathlib bundles a monad as a structure extending an endofunctor with its unit an
 ## Sources
 
 - [Mathlib documentation: `CategoryTheory.Monad`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Monad/Basic.html#CategoryTheory.Monad)
-- [Source of `CategoryTheory.Monad` in Mathlib/CategoryTheory/Monad/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/CategoryTheory/Monad/Basic.lean#L36)
-- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L10)
+- [Source of `CategoryTheory.Monad` in Mathlib/CategoryTheory/Monad/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/CategoryTheory/Monad/Basic.lean#L33)
+- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L10)

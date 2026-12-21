@@ -11,10 +11,10 @@ This version requires the underlying measure to be sigma-finite, and the space t
 Besicovitch covering property \(which is satisfied for instance by normed real vector spaces\).
 
 ```lean
-Besicovitch.exists_disjoint_closedBall_covering_ae.{u_1} {α : Type u_1} [MetricSpace α]
-  [SecondCountableTopology α] [MeasurableSpace α] [OpensMeasurableSpace α]
-  [HasBesicovitchCovering α] (μ : MeasureTheory.Measure α) [MeasureTheory.SFinite μ] (f : α → Set ℝ)
-  (s : Set α) (hf : ∀ x ∈ s, ∀ δ > 0, (f x ∩ Set.Ioo 0 δ).Nonempty) (R : α → ℝ)
+Besicovitch.exists_disjoint_closedBall_covering_ae.{u_1} {X : Type u_1} [MetricSpace X]
+  [SecondCountableTopology X] [MeasurableSpace X] [OpensMeasurableSpace X]
+  [HasBesicovitchCovering X] (μ : MeasureTheory.Measure X) [MeasureTheory.SFinite μ] (f : X → Set ℝ)
+  (s : Set X) (hf : ∀ x ∈ s, ∀ δ > 0, (f x ∩ Set.Ioo 0 δ).Nonempty) (R : X → ℝ)
   (hR : ∀ x ∈ s, 0 < R x) :
   ∃ t r,
     t.Countable ∧
@@ -41,8 +41,8 @@ Besicovitch.exists_disjoint_closedBall_covering_ae.{u_1} {α : Type u_1} [Metric
 ## Sources
 
 - [Mathlib documentation: `Besicovitch.exists_disjoint_closedBall_covering_ae`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Covering/Besicovitch.html#Besicovitch.exists_disjoint_closedBall_covering_ae)
-- [Source of `Besicovitch.exists_disjoint_closedBall_covering_ae` in Mathlib/MeasureTheory/Covering/Besicovitch.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Covering/Besicovitch.lean#L824)
-- [1000+ theorems list: Q137164](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L56)
+- [Source of `Besicovitch.exists_disjoint_closedBall_covering_ae` in Mathlib/MeasureTheory/Covering/Besicovitch.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Covering/Besicovitch.lean#L821)
+- [1000+ theorems list: Q137164](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L56)
 - [1000+ theorems project: Q137164](https://1000-plus.github.io/all.html?length=-1#Q137164)
 - [Wikipedia: Besicovitch covering theorem](https://en.wikipedia.org/wiki/Besicovitch_covering_theorem)
 - [Wikidata: Q137164](https://www.wikidata.org/wiki/Q137164)

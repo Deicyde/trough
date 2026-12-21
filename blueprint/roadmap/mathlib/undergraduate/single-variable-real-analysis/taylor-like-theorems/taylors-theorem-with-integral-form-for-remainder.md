@@ -5,7 +5,7 @@
 We assume that `f` is `n`-times continuously differentiable on the closed set `uIcc x₀ x` and
 its `n`-th derivative is absolutely continuous on `uIcc x₀ x`. Then
 $$f(x) - (P_n f)(x₀, x) = \int_{x_0}^x \frac{f^{(n+1)}(t) (x - t)^n}{n!} dt,$$
-where $P_n f$ denotes the Taylor polynomial of degree $n$ and $f^{(n+1)}$ is the $n+1$-th iterated
+where $P_n f$ denotes the Taylor polynomial of degree `n` and $f^{(n+1)}$ is the `n+1`-th iterated
 derivative.
 
 ```lean
@@ -34,5 +34,5 @@ taylor_integral_remainder_of_absolutelyContinuous {f : ℝ → ℝ} {x x₀ : �
 ## Sources
 
 - [Mathlib documentation: `taylor_integral_remainder_of_absolutelyContinuous`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Taylor.html#taylor_integral_remainder_of_absolutelyContinuous)
-- [Source of `taylor_integral_remainder_of_absolutelyContinuous` in Mathlib/Analysis/Calculus/Taylor.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/Taylor.lean#L509)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Taylor-like theorems](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L326)
+- [Source of `taylor_integral_remainder_of_absolutelyContinuous` in Mathlib/Analysis/Calculus/Taylor.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Calculus/Taylor.lean#L508)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Taylor-like theorems](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L326)

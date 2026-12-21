@@ -4,8 +4,8 @@ In probability theory, a family of measurable functions is uniformly integrable 
 uniformly integrable in the measure theory sense and is uniformly bounded.
 
 ```lean
-MeasureTheory.UniformIntegrable.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {ι : Type u_3}
-  {m : MeasurableSpace α} [NormedAddCommGroup β] (f : ι → α → β) (p : ENNReal)
+MeasureTheory.UniformIntegrable.{u_1, u_2, u_3} {α : Type u_1} {E : Type u_2} {ι : Type u_3}
+  {m : MeasurableSpace α} [NormedAddCommGroup E] (f : ι → α → E) (p : ENNReal)
   (μ : MeasureTheory.Measure α) : Prop
 ```
 
@@ -22,5 +22,5 @@ MeasureTheory.UniformIntegrable.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} 
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.UniformIntegrable`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/UniformIntegrable.html#MeasureTheory.UniformIntegrable)
-- [Source of `MeasureTheory.UniformIntegrable` in Mathlib/MeasureTheory/Function/UniformIntegrable.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Function/UniformIntegrable.lean#L75)
-- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L351)
+- [Source of `MeasureTheory.UniformIntegrable` in Mathlib/MeasureTheory/Function/UniformIntegrable.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Function/UniformIntegrable.lean#L72)
+- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L351)

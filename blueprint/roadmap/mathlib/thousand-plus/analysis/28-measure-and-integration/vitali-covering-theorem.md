@@ -3,8 +3,9 @@
 The measurable **Vitali covering theorem**.
 
 Assume one is given a family `t` of closed sets with nonempty interior, such that each `a ∈ t` is
-included in a ball `B (x, r)` and covers a definite proportion of the ball `B (x, 3 r)` for a given
-measure `μ` \(think of the situation where `μ` is a doubling measure and `t` is a family of balls\).
+included in a ball `B (x, r)` and covers a definite proportion `1 / C x` of the ball `B (x, 3 r)`
+for a given measure `μ` \(think of the situation where `μ` is a doubling measure and `t` is a family
+of balls\). The proportion may depend on the center `x`.
 Consider a \(possibly non-measurable\) set `s` at which the family is fine, i.e., every point of `s`
 belongs to arbitrarily small elements of `t`. Then one can extract from `t` a disjoint subfamily
 that covers almost all `s`.
@@ -12,12 +13,12 @@ that covers almost all `s`.
 For more flexibility, we give a statement with a parameterized family of sets.
 
 ```lean
-Vitali.exists_disjoint_covering_ae.{u_1, u_2} {α : Type u_1} {ι : Type u_2} [PseudoMetricSpace α]
-  [MeasurableSpace α] [OpensMeasurableSpace α] [SecondCountableTopology α]
-  (μ : MeasureTheory.Measure α) [MeasureTheory.IsLocallyFiniteMeasure μ] (s : Set α) (t : Set ι)
-  (C : NNReal) (r : ι → ℝ) (c : ι → α) (B : ι → Set α)
+Vitali.exists_disjoint_covering_ae.{u_1, u_2} {X : Type u_1} {ι : Type u_2} [PseudoMetricSpace X]
+  [MeasurableSpace X] [OpensMeasurableSpace X] [SecondCountableTopology X]
+  (μ : MeasureTheory.Measure X) [MeasureTheory.IsLocallyFiniteMeasure μ] (s : Set X) (t : Set ι)
+  (C : X → NNReal) (r : ι → ℝ) (c : ι → X) (B : ι → Set X)
   (hB : ∀ a ∈ t, B a ⊆ Metric.closedBall (c a) (r a))
-  (μB : ∀ a ∈ t, μ (Metric.closedBall (c a) (3 * r a)) ≤ ↑C * μ (B a))
+  (μB : ∀ a ∈ t, μ (Metric.closedBall (c a) (3 * r a)) ≤ ↑(C (c a)) * μ (B a))
   (ht : ∀ a ∈ t, (interior (B a)).Nonempty) (h't : ∀ a ∈ t, IsClosed (B a))
   (hf : ∀ x ∈ s, ∀ ε > 0, ∃ a ∈ t, r a ≤ ε ∧ c a = x) :
   ∃ u ⊆ t, u.Countable ∧ u.PairwiseDisjoint B ∧ μ (s \ ⋃ a ∈ u, B a) = 0
@@ -33,15 +34,16 @@ Vitali.exists_disjoint_covering_ae.{u_1, u_2} {α : Type u_1} {ι : Type u_2} [P
 
 - [Characteristic zero](../../../overview/general-algebra/field-theory/characteristic-zero.md)
 - [Closure](../../../overview/topology/general-topology/part-01/closure.md)
+- [Cluster point](../../../overview/topology/general-topology/part-01/cluster-point.md)
+- [Field $\R$ of real numbers](../../../undergraduate/ring-theory/field-theory/field-r-of-real-numbers.md)
 - [Order topology](../../../overview/topology/topological-algebra/order-topology.md)
-- [Topological ring](../../../overview/topology/topological-algebra/topological-ring.md)
-- [Topology of a metric space](../../../undergraduate/topology/topology-and-metric-spaces/topology-of-a-metric-space.md)
+- [Ordered ring](../../../overview/general-algebra/rings/ordered-ring.md)
 
 ## Sources
 
 - [Mathlib documentation: `Vitali.exists_disjoint_covering_ae`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Covering/Vitali.html#Vitali.exists_disjoint_covering_ae)
-- [Source of `Vitali.exists_disjoint_covering_ae` in Mathlib/MeasureTheory/Covering/Vitali.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Covering/Vitali.lean#L228)
-- [1000+ theorems list: Q3229352](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2374)
+- [Source of `Vitali.exists_disjoint_covering_ae` in Mathlib/MeasureTheory/Covering/Vitali.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Covering/Vitali.lean#L226)
+- [1000+ theorems list: Q3229352](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2374)
 - [1000+ theorems project: Q3229352](https://1000-plus.github.io/all.html?length=-1#Q3229352)
 - [Wikipedia: Vitali covering theorem](https://en.wikipedia.org/wiki/Vitali_covering_theorem)
 - [Wikidata: Q3229352](https://www.wikidata.org/wiki/Q3229352)

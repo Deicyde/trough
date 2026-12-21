@@ -25,5 +25,5 @@ AlgebraicGeometry.Scheme.{u_1} : Type (u_1 + 1)
 ## Sources
 
 - [Mathlib documentation: `AlgebraicGeometry.Scheme`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/AlgebraicGeometry/Scheme.html#AlgebraicGeometry.Scheme)
-- [Source of `AlgebraicGeometry.Scheme` in Mathlib/AlgebraicGeometry/Scheme.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/AlgebraicGeometry/Scheme.lean#L35)
-- [Mathlib overview: Geometry › Algebraic geometry](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L484)
+- [Source of `AlgebraicGeometry.Scheme` in Mathlib/AlgebraicGeometry/Scheme.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/AlgebraicGeometry/Scheme.lean#L32)
+- [Mathlib overview: Geometry › Algebraic geometry](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L484)

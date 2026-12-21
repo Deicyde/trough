@@ -56,5 +56,5 @@ Mathlib treats chain complexes as one case of a single notion, [a homological co
 ## Sources
 
 - [Mathlib documentation: `ChainComplex`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Homology/HomologicalComplex.html#ChainComplex)
-- [Source of `ChainComplex` in Mathlib/Algebra/Homology/HomologicalComplex.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Homology/HomologicalComplex.lean#L161)
-- [Mathlib overview: General algebra › Homological algebra](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L138)
+- [Source of `ChainComplex` in Mathlib/Algebra/Homology/HomologicalComplex.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Homology/HomologicalComplex.lean#L158)
+- [Mathlib overview: General algebra › Homological algebra](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L138)

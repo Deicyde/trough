@@ -33,5 +33,5 @@ ConvexOn.map_integral_le.{u_1, u_2} {α : Type u_1} {E : Type u_2} {m0 : Measura
 ## Sources
 
 - [Mathlib documentation: `ConvexOn.map_integral_le`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/Integral.html#ConvexOn.map_integral_le)
-- [Source of `ConvexOn.map_integral_le` in Mathlib/Analysis/Convex/Integral.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Convex/Integral.lean#L192)
-- [Mathlib overview: Analysis › Convexity](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L324)
+- [Source of `ConvexOn.map_integral_le` in Mathlib/Analysis/Convex/Integral.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Convex/Integral.lean#L189)
+- [Mathlib overview: Analysis › Convexity](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L324)

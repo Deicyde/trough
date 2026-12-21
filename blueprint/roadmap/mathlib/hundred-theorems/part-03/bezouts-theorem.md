@@ -14,8 +14,8 @@ Nat.gcd_eq_gcd_ab (x y : ℕ) : ↑(x.gcd y) = ↑x * x.gcdA y + ↑y * x.gcdB y
 ## Sources
 
 - [Mathlib documentation: `Nat.gcd_eq_gcd_ab`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Int/GCD.html#Nat.gcd_eq_gcd_ab)
-- [Source of `Nat.gcd_eq_gcd_ab` in Mathlib/Data/Int/GCD.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Data/Int/GCD.lean#L124)
-- [Freek Wiedijk's 100 theorems, no. 60](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L305)
-- [1000+ theorems list: Q513028](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L3047)
+- [Source of `Nat.gcd_eq_gcd_ab` in Mathlib/Data/Int/GCD.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Data/Int/GCD.lean#L121)
+- [Freek Wiedijk's 100 theorems, no. 60](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L305)
+- [1000+ theorems list: Q513028](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L3047)
 - [1000+ theorems project: Q513028](https://1000-plus.github.io/all.html?length=-1#Q513028)
 - [Wikidata: Q513028](https://www.wikidata.org/wiki/Q513028)

@@ -21,5 +21,5 @@ Ordinal.gamma.{u_1} : Ordinal.{u_1} → Ordinal.{u_1}
 ## Sources
 
 - [Mathlib documentation: `Ordinal.gamma`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Ordinal/Veblen.html#Ordinal.gamma)
-- [Source of `Ordinal.gamma` in Mathlib/SetTheory/Ordinal/Veblen.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/SetTheory/Ordinal/Veblen.lean#L614)
-- [Mathlib overview: Logic and computation › Set theory › Ordinals](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L628)
+- [Source of `Ordinal.gamma` in Mathlib/SetTheory/Ordinal/Veblen.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/SetTheory/Ordinal/Veblen.lean#L611)
+- [Mathlib overview: Logic and computation › Set theory › Ordinals](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L629)

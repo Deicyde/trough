@@ -1,10 +1,10 @@
 # Smooth or analytic manifold (with boundary and corners)
 
 Typeclass defining manifolds with respect to a model with corners, over a
-field `𝕜`. This definition includes the model with corners `I` (which might allow boundary, corners,
-or not, so this class covers both manifolds with boundary and manifolds without boundary), and
-a smoothness parameter `n : ℕ∞ω` (where `n = 0` means topological manifold, `n = ∞` means
-smooth manifold and `n = ω` means analytic manifold).
+field `𝕜`. This definition includes the model with corners `I` \(which might allow boundary, corners,
+or not, so this class covers both manifolds with boundary and manifolds without boundary\), and
+a smoothness parameter `n : ℕ∞ω` \(where `n = 0` means topological manifold, `n = ∞` means
+smooth manifold and `n = ω` means analytic manifold\).
 
 ```lean
 IsManifold.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
@@ -26,5 +26,5 @@ IsManifold.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]
 ## Sources
 
 - [Mathlib documentation: `IsManifold`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/IsManifold/Basic.html#IsManifold)
-- [Source of `IsManifold` in Mathlib/Geometry/Manifold/IsManifold/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Manifold/IsManifold/Basic.lean#L772)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L440)
+- [Source of `IsManifold` in Mathlib/Geometry/Manifold/IsManifold/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Manifold/IsManifold/Basic.lean#L772)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L440)

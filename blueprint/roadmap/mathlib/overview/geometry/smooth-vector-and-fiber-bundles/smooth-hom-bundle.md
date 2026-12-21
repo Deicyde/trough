@@ -27,5 +27,5 @@ ContMDiffVectorBundle.continuousLinearMap.{u_1, u_2, u_3, u_4, u_6, u_7, u_8, u_
 ## Sources
 
 - [Mathlib documentation: `ContMDiffVectorBundle.continuousLinearMap`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/VectorBundle/Hom.html#ContMDiffVectorBundle.continuousLinearMap)
-- [Source of `ContMDiffVectorBundle.continuousLinearMap` in Mathlib/Geometry/Manifold/VectorBundle/Hom.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Manifold/VectorBundle/Hom.lean#L134)
-- [Mathlib overview: Geometry › Smooth vector and fiber bundles](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L472)
+- [Source of `ContMDiffVectorBundle.continuousLinearMap` in Mathlib/Geometry/Manifold/VectorBundle/Hom.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Manifold/VectorBundle/Hom.lean#L131)
+- [Mathlib overview: Geometry › Smooth vector and fiber bundles](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L472)

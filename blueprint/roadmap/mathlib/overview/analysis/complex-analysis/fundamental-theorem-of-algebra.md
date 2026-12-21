@@ -18,9 +18,9 @@ Complex.isAlgClosed : IsAlgClosed ℂ
 ## Sources
 
 - [Mathlib documentation: `Complex.isAlgClosed`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Polynomial/Basic.html#Complex.isAlgClosed)
-- [Source of `Complex.isAlgClosed` in Mathlib/Analysis/Complex/Polynomial/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Complex/Polynomial/Basic.lean#L54)
-- [Mathlib overview: Analysis › Complex analysis](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L375)
-- [1000+ theorems list: Q192760](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L159)
+- [Source of `Complex.isAlgClosed` in Mathlib/Analysis/Complex/Polynomial/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Complex/Polynomial/Basic.lean#L51)
+- [Mathlib overview: Analysis › Complex analysis](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L375)
+- [1000+ theorems list: Q192760](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L159)
 - [1000+ theorems project: Q192760](https://1000-plus.github.io/all.html?length=-1#Q192760)
 - [Wikipedia: Fundamental theorem of algebra](https://en.wikipedia.org/wiki/Fundamental_theorem_of_algebra)
 - [Wikidata: Q192760](https://www.wikidata.org/wiki/Q192760)

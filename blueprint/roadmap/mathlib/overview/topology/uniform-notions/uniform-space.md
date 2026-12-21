@@ -1,7 +1,7 @@
 # Uniform space
 
 A uniform space is a generalization of the "uniform" topological aspects of a
-metric space. It consists of a filter on `α × α` called the "uniformity", which
+metric space. It consists of a filter on `X × X` called the "uniformity", which
 satisfies properties analogous to the reflexivity, symmetry, and triangle properties
 of a metric.
 
@@ -9,7 +9,7 @@ A metric space has a natural uniformity, and a uniform space has a natural topol
 A topological group also has a natural uniformity, even when it is not metrizable.
 
 ```lean
-UniformSpace.{u} (α : Type u) : Type u
+UniformSpace.{u} (X : Type u) : Type u
 ```
 
 ## Depends on
@@ -20,5 +20,5 @@ UniformSpace.{u} (α : Type u) : Type u
 ## Sources
 
 - [Mathlib documentation: `UniformSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Defs.html#UniformSpace)
-- [Source of `UniformSpace` in Mathlib/Topology/UniformSpace/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/UniformSpace/Defs.lean#L189)
-- [Mathlib overview: Topology › Uniform notions](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L238)
+- [Source of `UniformSpace` in Mathlib/Topology/UniformSpace/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/UniformSpace/Defs.lean#L188)
+- [Mathlib overview: Topology › Uniform notions](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L238)

@@ -25,8 +25,8 @@ EuclideanGeometry.dist_sq_add_dist_sq_add_dist_sq_add_dist_sq_eq_dist_sq_add_dis
 ## Sources
 
 - [Mathlib documentation: `EuclideanGeometry.dist_sq_add_dist_sq_add_dist_sq_add_dist_sq_eq_dist_sq_add_dist_sq_add_four_mul_dist_sq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/EulerQuadrilateral.html#EuclideanGeometry.dist_sq_add_dist_sq_add_dist_sq_add_dist_sq_eq_dist_sq_add_dist_sq_add_four_mul_dist_sq)
-- [Source of `EuclideanGeometry.dist_sq_add_dist_sq_add_dist_sq_add_dist_sq_eq_dist_sq_add_dist_sq_add_four_mul_dist_sq` in Mathlib/Geometry/Euclidean/EulerQuadrilateral.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Geometry/Euclidean/EulerQuadrilateral.lean#L43)
-- [1000+ theorems list: Q18630480](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L4189)
+- [Source of `EuclideanGeometry.dist_sq_add_dist_sq_add_dist_sq_add_dist_sq_eq_dist_sq_add_dist_sq_add_four_mul_dist_sq` in Mathlib/Geometry/Euclidean/EulerQuadrilateral.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Euclidean/EulerQuadrilateral.lean#L43)
+- [1000+ theorems list: Q18630480](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L4189)
 - [1000+ theorems project: Q18630480](https://1000-plus.github.io/all.html?length=-1#Q18630480)
 - [Wikipedia: Euler's quadrilateral theorem](https://en.wikipedia.org/wiki/Euler's_quadrilateral_theorem)
 - [Wikidata: Q18630480](https://www.wikidata.org/wiki/Q18630480)

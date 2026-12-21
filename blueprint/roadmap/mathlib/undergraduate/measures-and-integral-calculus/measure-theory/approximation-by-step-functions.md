@@ -27,5 +27,5 @@ MeasureTheory.SimpleFunc.tendsto_approxOn.{u_1, u_2} {α : Type u_1} {β : Type 
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.SimpleFunc.tendsto_approxOn`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/SimpleFuncDense.html#MeasureTheory.SimpleFunc.tendsto_approxOn)
-- [Source of `MeasureTheory.SimpleFunc.tendsto_approxOn` in Mathlib/MeasureTheory/Function/SimpleFuncDense.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Function/SimpleFuncDense.lean#L156)
-- [Mathlib undergraduate list: Measures and integral calculus › Measure theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L511)
+- [Source of `MeasureTheory.SimpleFunc.tendsto_approxOn` in Mathlib/MeasureTheory/Function/SimpleFuncDense.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Function/SimpleFuncDense.lean#L153)
+- [Mathlib undergraduate list: Measures and integral calculus › Measure theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L511)

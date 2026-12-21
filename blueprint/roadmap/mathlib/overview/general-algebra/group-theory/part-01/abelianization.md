@@ -125,5 +125,5 @@ the abelianization of the free group, written additively.
 ## Sources
 
 - [Mathlib documentation: `Group.Abelianization`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Abelianization/Defs.html#Group.Abelianization)
-- [Source of `Group.Abelianization` in Mathlib/GroupTheory/Abelianization/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/Abelianization/Defs.lean#L58)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L47)
+- [Source of `Group.Abelianization` in Mathlib/GroupTheory/Abelianization/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/GroupTheory/Abelianization/Defs.lean#L55)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L47)

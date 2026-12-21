@@ -6,7 +6,7 @@ We assume that `f` is `n`-times continuously differentiable in the closed set `u
 `n+1`-times differentiable on the open set `uIoo x₀ x`. Then there exists an `x' ∈ uIoo x₀ x` such
 that
 $$f(x) - (P_n f)(x₀, x) = \frac{f^{(n+1)}(x') (x - x₀)^{n+1}}{(n+1)!},$$
-where $P_n f$ denotes the Taylor polynomial of degree $n$ and $f^{(n+1)}$ is the $n+1$-th iterated
+where $P_n f$ denotes the Taylor polynomial of degree `n` and $f^{(n+1)}$ is the `n+1`-th iterated
 derivative.
 
 ```lean
@@ -48,10 +48,10 @@ The 1000+ list (Q1137206) also cites `taylor_mean_remainder_cauchy`.
 ## Sources
 
 - [Mathlib documentation: `taylor_mean_remainder_lagrange`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Taylor.html#taylor_mean_remainder_lagrange)
-- [Source of `taylor_mean_remainder_lagrange` in Mathlib/Analysis/Calculus/Taylor.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/Taylor.lean#L325)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Taylor-like theorems](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L327)
-- [Freek Wiedijk's 100 theorems, no. 35](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L183)
-- [1000+ theorems list: Q1137206](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1402)
+- [Source of `taylor_mean_remainder_lagrange` in Mathlib/Analysis/Calculus/Taylor.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Calculus/Taylor.lean#L324)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Taylor-like theorems](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L327)
+- [Freek Wiedijk's 100 theorems, no. 35](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L183)
+- [1000+ theorems list: Q1137206](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1402)
 - [1000+ theorems project: Q1137206](https://1000-plus.github.io/all.html?length=-1#Q1137206)
 - [Wikipedia: Taylor's theorem](https://en.wikipedia.org/wiki/Taylor's_theorem)
 - [Wikidata: Q1137206](https://www.wikidata.org/wiki/Q1137206)

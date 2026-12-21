@@ -27,8 +27,8 @@ riesz_extension.{u_1} {E : Type u_1} [AddCommGroup E] [_root_.Module ℝ E] (s :
 ## Sources
 
 - [Mathlib documentation: `riesz_extension`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/Cone/Extension.html#riesz_extension)
-- [Source of `riesz_extension` in Mathlib/Analysis/Convex/Cone/Extension.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Convex/Cone/Extension.lean#L144)
-- [1000+ theorems list: Q3527217](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2556)
+- [Source of `riesz_extension` in Mathlib/Analysis/Convex/Cone/Extension.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Convex/Cone/Extension.lean#L141)
+- [1000+ theorems list: Q3527217](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2556)
 - [1000+ theorems project: Q3527217](https://1000-plus.github.io/all.html?length=-1#Q3527217)
 - [Wikipedia: M. Riesz extension theorem](https://en.wikipedia.org/wiki/M._Riesz_extension_theorem)
 - [Wikidata: Q3527217](https://www.wikidata.org/wiki/Q3527217)

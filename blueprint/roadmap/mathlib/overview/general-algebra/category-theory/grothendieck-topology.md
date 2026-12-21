@@ -135,5 +135,5 @@ from a fixed object into the presheaf be a sheaf of sets.
 ## Sources
 
 - [Mathlib documentation: `CategoryTheory.GrothendieckTopology`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Sites/Grothendieck.html#CategoryTheory.GrothendieckTopology)
-- [Source of `CategoryTheory.GrothendieckTopology` in Mathlib/CategoryTheory/Sites/Grothendieck.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/CategoryTheory/Sites/Grothendieck.lean#L61)
-- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L18)
+- [Source of `CategoryTheory.GrothendieckTopology` in Mathlib/CategoryTheory/Sites/Grothendieck.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/CategoryTheory/Sites/Grothendieck.lean#L63)
+- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L18)

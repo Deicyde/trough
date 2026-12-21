@@ -24,8 +24,8 @@ LinearMap.IsSymmetric.continuous.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [RC
 ## Sources
 
 - [Mathlib documentation: `LinearMap.IsSymmetric.continuous`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Symmetric.html#LinearMap.IsSymmetric.continuous)
-- [Source of `LinearMap.IsSymmetric.continuous` in Mathlib/Analysis/InnerProductSpace/Symmetric.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/InnerProductSpace/Symmetric.lean#L254)
-- [1000+ theorems list: Q1472120](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1719)
+- [Source of `LinearMap.IsSymmetric.continuous` in Mathlib/Analysis/InnerProductSpace/Symmetric.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/InnerProductSpace/Symmetric.lean#L251)
+- [1000+ theorems list: Q1472120](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1719)
 - [1000+ theorems project: Q1472120](https://1000-plus.github.io/all.html?length=-1#Q1472120)
 - [Wikipedia: Hellinger–Toeplitz theorem](https://en.wikipedia.org/wiki/Hellinger%E2%80%93Toeplitz_theorem)
 - [Wikidata: Q1472120](https://www.wikidata.org/wiki/Q1472120)

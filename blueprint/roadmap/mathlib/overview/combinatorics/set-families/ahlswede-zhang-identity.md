@@ -21,5 +21,5 @@ AhlswedeZhang.infSum_eq_one.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] 
 ## Sources
 
 - [Mathlib documentation: `AhlswedeZhang.infSum_eq_one`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/AhlswedeZhang.html#AhlswedeZhang.infSum_eq_one)
-- [Source of `AhlswedeZhang.infSum_eq_one` in Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean#L429)
-- [Mathlib overview: Combinatorics › Set families](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L512)
+- [Source of `AhlswedeZhang.infSum_eq_one` in Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean#L428)
+- [Mathlib overview: Combinatorics › Set families](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L513)

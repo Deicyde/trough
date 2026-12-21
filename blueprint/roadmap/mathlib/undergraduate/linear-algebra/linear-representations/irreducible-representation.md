@@ -16,5 +16,5 @@ Representation.IsIrreducible.{u_1, u_2, u_3} {G : Type u_1} {k : Type u_2} {V : 
 ## Sources
 
 - [Mathlib documentation: `Representation.IsIrreducible`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RepresentationTheory/Irreducible.html#Representation.IsIrreducible)
-- [Source of `Representation.IsIrreducible` in Mathlib/RepresentationTheory/Irreducible.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RepresentationTheory/Irreducible.lean#L29)
-- [Mathlib undergraduate list: Linear algebra › Linear representations](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L69)
+- [Source of `Representation.IsIrreducible` in Mathlib/RepresentationTheory/Irreducible.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/RepresentationTheory/Irreducible.lean#L26)
+- [Mathlib undergraduate list: Linear algebra › Linear representations](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L69)

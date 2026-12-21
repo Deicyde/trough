@@ -58,12 +58,12 @@ The converse stated in the English Wikipedia article is not yet formalized.
 ## Sources
 
 - [Mathlib documentation: `HasFDerivAt.apply_self_eq_smul_of_eventuallyEq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LineDeriv/Basic.html#HasFDerivAt.apply_self_eq_smul_of_eventuallyEq)
-- [Source of `HasFDerivAt.apply_self_eq_smul_of_eventuallyEq` in Mathlib/Analysis/Calculus/LineDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/LineDeriv/Basic.lean#L286)
+- [Source of `HasFDerivAt.apply_self_eq_smul_of_eventuallyEq` in Mathlib/Analysis/Calculus/LineDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Calculus/LineDeriv/Basic.lean#L283)
 - [Mathlib documentation: `HasFDerivAt.apply_self_eq_smul_of_homogeneous`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LineDeriv/Basic.html#HasFDerivAt.apply_self_eq_smul_of_homogeneous)
-- [Source of `HasFDerivAt.apply_self_eq_smul_of_homogeneous` in Mathlib/Analysis/Calculus/LineDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/LineDeriv/Basic.lean#L301)
+- [Source of `HasFDerivAt.apply_self_eq_smul_of_homogeneous` in Mathlib/Analysis/Calculus/LineDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Calculus/LineDeriv/Basic.lean#L298)
 - [Mathlib documentation: `HasFDerivAt.apply_self_eq_nsmul_of_homogeneous`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LineDeriv/Basic.html#HasFDerivAt.apply_self_eq_nsmul_of_homogeneous)
-- [Source of `HasFDerivAt.apply_self_eq_nsmul_of_homogeneous` in Mathlib/Analysis/Calculus/LineDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/LineDeriv/Basic.lean#L312)
-- [1000+ theorems list: Q25378679](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L4228)
+- [Source of `HasFDerivAt.apply_self_eq_nsmul_of_homogeneous` in Mathlib/Analysis/Calculus/LineDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Calculus/LineDeriv/Basic.lean#L309)
+- [1000+ theorems list: Q25378679](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L4228)
 - [1000+ theorems project: Q1132952](https://1000-plus.github.io/all.html?length=-1#Q1132952)
 - [Wikipedia: Euler's theorem on homogeneous functions](https://en.wikipedia.org/wiki/Euler's_theorem_on_homogeneous_functions)
 - [Wikidata: Q1132952](https://www.wikidata.org/wiki/Q1132952)

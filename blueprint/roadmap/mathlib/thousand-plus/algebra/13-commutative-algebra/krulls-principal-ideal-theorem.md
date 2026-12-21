@@ -30,8 +30,8 @@ Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes.{u_1} {R : Type u_1} [Co
 ## Sources
 
 - [Mathlib documentation: `Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.html#Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes)
-- [Source of `Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes` in Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean#L109)
-- [1000+ theorems list: Q3527241](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2581)
+- [Source of `Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes` in Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean#L106)
+- [1000+ theorems list: Q3527241](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2581)
 - [1000+ theorems project: Q3527241](https://1000-plus.github.io/all.html?length=-1#Q3527241)
 - [Wikipedia: Krull's principal ideal theorem](https://en.wikipedia.org/wiki/Krull's_principal_ideal_theorem)
 - [Wikidata: Q3527241](https://www.wikidata.org/wiki/Q3527241)

@@ -1,8 +1,8 @@
 # Removable singularity
 
 **Removable singularity** theorem: if `s` is a punctured neighborhood of `c : ℂ`, a function
-`f : ℂ → E` is complex differentiable on `s`, and $f(z) - f(c)=o((z-c)^{-1})$, then `f` redefined to
-be equal to `limUnder (𝓝[≠] c) f` at `c` is complex differentiable on `{c} ∪ s`.
+`f : ℂ → E` is complex differentiable on `s`, and $f(z) - f(c)=o((z-c)^{-1})$, then `f` redefined
+to be equal to `limUnder (𝓝[≠] c) f` at `c` is complex differentiable on `{c} ∪ s`.
 
 ```lean
 Complex.differentiableOn_update_limUnder_insert_of_isLittleO.{u} {E : Type u} [NormedAddCommGroup E]
@@ -28,5 +28,5 @@ Complex.differentiableOn_update_limUnder_insert_of_isLittleO.{u} {E : Type u} [N
 ## Sources
 
 - [Mathlib documentation: `Complex.differentiableOn_update_limUnder_insert_of_isLittleO`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/RemovableSingularity.html#Complex.differentiableOn_update_limUnder_insert_of_isLittleO)
-- [Source of `Complex.differentiableOn_update_limUnder_insert_of_isLittleO` in Mathlib/Analysis/Complex/RemovableSingularity.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Complex/RemovableSingularity.lean#L88)
-- [Mathlib overview: Analysis › Complex analysis](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L373)
+- [Source of `Complex.differentiableOn_update_limUnder_insert_of_isLittleO` in Mathlib/Analysis/Complex/RemovableSingularity.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Complex/RemovableSingularity.lean#L88)
+- [Mathlib overview: Analysis › Complex analysis](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L373)

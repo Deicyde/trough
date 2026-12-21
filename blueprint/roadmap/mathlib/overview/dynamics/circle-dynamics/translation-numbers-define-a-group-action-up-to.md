@@ -5,8 +5,7 @@ orientation-preserving circle homeomorphisms. Suppose that for each `g : G` the 
 `f₁ g` and `f₂ g` have equal rotation numbers. Then there exists `F : CircleDeg1Lift` such that
 `F * f₁ g = f₂ g * F` for all `g : G`.
 
-This is a version of Proposition 5.4 from [Étienne Ghys, Groupes d'homéomorphismes du cercle et
-cohomologie bornée][ghys87:groupes].
+This is a version of Proposition 5.4 from [Ghys 1987][ghys1987].
 
 ```lean
 CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq.{u_1} {G : Type u_1}
@@ -36,5 +35,5 @@ CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq.{u_1} {G 
 ## Sources
 
 - [Mathlib documentation: `CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.html#CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq)
-- [Source of `CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq` in Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean#L820)
-- [Mathlib overview: Dynamics › Circle dynamics](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L558)
+- [Source of `CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq` in Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean#L819)
+- [Mathlib overview: Dynamics › Circle dynamics](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L559)

@@ -1,7 +1,7 @@
 # Differentiability of the limit of a sequence of functions
 
 `(d/dx) lim_{n → ∞} f n x = lim_{n → ∞} f' n x` when the `f' n` converge
-_uniformly_ to their limit.
+*uniformly* to their limit.
 
 ```lean
 hasFDerivAt_of_tendstoUniformly.{u_1, u_2, u_3, u_4} {ι : Type u_1} {l : Filter ι} {E : Type u_2}
@@ -36,5 +36,5 @@ hasFDerivAt_of_tendstoUniformly.{u_1, u_2, u_3, u_4} {ι : Type u_1} {l : Filter
 ## Sources
 
 - [Mathlib documentation: `hasFDerivAt_of_tendstoUniformly`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/UniformLimitsDeriv.html#hasFDerivAt_of_tendstoUniformly)
-- [Source of `hasFDerivAt_of_tendstoUniformly` in Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean#L427)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Sequences and series of functions](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L354)
+- [Source of `hasFDerivAt_of_tendstoUniformly` in Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean#L424)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Sequences and series of functions](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L354)

@@ -13,5 +13,5 @@ Its statement uses no other concept on these lists.
 ## Sources
 
 - [Mathlib documentation: `BinaryTree`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Tree/Basic.html#BinaryTree)
-- [Source of `BinaryTree` in Mathlib/Data/Tree/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Data/Tree/Basic.lean#L32)
-- [Mathlib overview: Data structures › Trees](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L593)
+- [Source of `BinaryTree` in Mathlib/Data/Tree/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Data/Tree/Basic.lean#L29)
+- [Mathlib overview: Data structures › Trees](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L594)

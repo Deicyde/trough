@@ -24,8 +24,8 @@ exists_prime_orderOf_dvd_card.{u_3} {G : Type u_3} [Group G] [Fintype G] (p : â„
 ## Sources
 
 - [Mathlib documentation: `exists_prime_orderOf_dvd_card`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Cycle/Type.html#exists_prime_orderOf_dvd_card)
-- [Source of `exists_prime_orderOf_dvd_card` in Mathlib/GroupTheory/Perm/Cycle/Type.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/Perm/Cycle/Type.lean#L503)
-- [1000+ theorems list: Q1139041](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1409)
+- [Source of `exists_prime_orderOf_dvd_card` in Mathlib/GroupTheory/Perm/Cycle/Type.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/GroupTheory/Perm/Cycle/Type.lean#L500)
+- [1000+ theorems list: Q1139041](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1409)
 - [1000+ theorems project: Q1139041](https://1000-plus.github.io/all.html?length=-1#Q1139041)
 - [Wikipedia: Cauchy's theorem (group theory)](https://en.wikipedia.org/wiki/Cauchy's_theorem_%28group_theory%29)
 - [Wikidata: Q1139041](https://www.wikidata.org/wiki/Q1139041)

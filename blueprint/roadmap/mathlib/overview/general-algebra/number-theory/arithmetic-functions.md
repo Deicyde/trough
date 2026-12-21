@@ -129,5 +129,5 @@ arithmetic functions.
 ## Sources
 
 - [Mathlib documentation: `ArithmeticFunction`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ArithmeticFunction/Defs.html#ArithmeticFunction)
-- [Source of `ArithmeticFunction` in Mathlib/NumberTheory/ArithmeticFunction/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/ArithmeticFunction/Defs.lean#L51)
-- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L147)
+- [Source of `ArithmeticFunction` in Mathlib/NumberTheory/ArithmeticFunction/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/ArithmeticFunction/Defs.lean#L48)
+- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L147)

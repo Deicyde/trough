@@ -31,9 +31,9 @@ Stirling.tendsto_stirlingSeq_sqrt_pi :
 ## Sources
 
 - [Mathlib documentation: `Stirling.tendsto_stirlingSeq_sqrt_pi`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecialFunctions/Stirling.html#Stirling.tendsto_stirlingSeq_sqrt_pi)
-- [Source of `Stirling.tendsto_stirlingSeq_sqrt_pi` in Mathlib/Analysis/SpecialFunctions/Stirling.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/SpecialFunctions/Stirling.lean#L216)
-- [Freek Wiedijk's 100 theorems, no. 90](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L463)
-- [1000+ theorems list: Q470877](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L474)
+- [Source of `Stirling.tendsto_stirlingSeq_sqrt_pi` in Mathlib/Analysis/SpecialFunctions/Stirling.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/SpecialFunctions/Stirling.lean#L216)
+- [Freek Wiedijk's 100 theorems, no. 90](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L463)
+- [1000+ theorems list: Q470877](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L474)
 - [1000+ theorems project: Q470877](https://1000-plus.github.io/all.html?length=-1#Q470877)
 - [Wikipedia: Stirling's theorem](https://en.wikipedia.org/wiki/Stirling's_theorem)
 - [Wikidata: Q470877](https://www.wikidata.org/wiki/Q470877)

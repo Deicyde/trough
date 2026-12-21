@@ -2,7 +2,7 @@
 
 Mathlib records this with 3 declarations.
 
-`EuclideanDomain.gcd`: `gcd a b` is a (non-unique) element such that `gcd a b ∣ a` `gcd a b ∣ b`, and for
+`EuclideanDomain.gcd`: `gcd a b` is a \(non-unique\) element such that `gcd a b ∣ a` `gcd a b ∣ b`, and for
 any element `c` such that `c ∣ a` and `c ∣ b`, then `c ∣ gcd a b`
 
 ```lean
@@ -31,9 +31,9 @@ EuclideanDomain.dvd_gcd.{u} {R : Type u} [EuclideanDomain R] [DecidableEq R] {a 
 ## Sources
 
 - [Mathlib documentation: `EuclideanDomain.gcd`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/EuclideanDomain/Defs.html#EuclideanDomain.gcd)
-- [Source of `EuclideanDomain.gcd` in Mathlib/Algebra/EuclideanDomain/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/EuclideanDomain/Defs.lean#L177)
+- [Source of `EuclideanDomain.gcd` in Mathlib/Algebra/EuclideanDomain/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/EuclideanDomain/Defs.lean#L177)
 - [Mathlib documentation: `EuclideanDomain.gcd_dvd`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/EuclideanDomain/Basic.html#EuclideanDomain.gcd_dvd)
-- [Source of `EuclideanDomain.gcd_dvd` in Mathlib/Algebra/EuclideanDomain/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/EuclideanDomain/Basic.lean#L138)
+- [Source of `EuclideanDomain.gcd_dvd` in Mathlib/Algebra/EuclideanDomain/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/EuclideanDomain/Basic.lean#L135)
 - [Mathlib documentation: `EuclideanDomain.dvd_gcd`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/EuclideanDomain/Basic.html#EuclideanDomain.dvd_gcd)
-- [Source of `EuclideanDomain.dvd_gcd` in Mathlib/Algebra/EuclideanDomain/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/EuclideanDomain/Basic.lean#L158)
-- [Freek Wiedijk's 100 theorems, no. 69](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L347)
+- [Source of `EuclideanDomain.dvd_gcd` in Mathlib/Algebra/EuclideanDomain/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/EuclideanDomain/Basic.lean#L155)
+- [Freek Wiedijk's 100 theorems, no. 69](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L347)

@@ -3,12 +3,12 @@
 Mathlib states this as `VitaliFamily.ae_tendsto_lintegral_div`.
 
 ```lean
-VitaliFamily.ae_tendsto_lintegral_div.{u_1} {α : Type u_1} [PseudoMetricSpace α]
-  {m0 : MeasurableSpace α} {μ : MeasureTheory.Measure α} (v : VitaliFamily μ)
-  [SecondCountableTopology α] [BorelSpace α] [MeasureTheory.IsLocallyFiniteMeasure μ]
-  {f : α → ENNReal} (hf : AEMeasurable f μ) (h'f : ∫⁻ (y : α), f y ∂μ ≠ ⊤) :
-  ∀ᵐ (x : α) ∂μ,
-    Filter.Tendsto (fun a => (∫⁻ (y : α) in a, f y ∂μ) / μ a) (v.filterAt x) (nhds (f x))
+VitaliFamily.ae_tendsto_lintegral_div.{u_1} {X : Type u_1} [PseudoMetricSpace X]
+  {m0 : MeasurableSpace X} {μ : MeasureTheory.Measure X} (v : VitaliFamily μ)
+  [SecondCountableTopology X] [BorelSpace X] [MeasureTheory.IsLocallyFiniteMeasure μ]
+  {f : X → ENNReal} (hf : AEMeasurable f μ) (h'f : ∫⁻ (y : X), f y ∂μ ≠ ⊤) :
+  ∀ᵐ (x : X) ∂μ,
+    Filter.Tendsto (fun a => (∫⁻ (y : X) in a, f y ∂μ) / μ a) (v.filterAt x) (nhds (f x))
 ```
 
 ## Depends on
@@ -30,8 +30,8 @@ VitaliFamily.ae_tendsto_lintegral_div.{u_1} {α : Type u_1} [PseudoMetricSpace �
 ## Sources
 
 - [Mathlib documentation: `VitaliFamily.ae_tendsto_lintegral_div`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Covering/Differentiation.html#VitaliFamily.ae_tendsto_lintegral_div)
-- [Source of `VitaliFamily.ae_tendsto_lintegral_div` in Mathlib/MeasureTheory/Covering/Differentiation.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Covering/Differentiation.lean#L729)
-- [1000+ theorems list: Q2275191](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2157)
+- [Source of `VitaliFamily.ae_tendsto_lintegral_div` in Mathlib/MeasureTheory/Covering/Differentiation.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Covering/Differentiation.lean#L726)
+- [1000+ theorems list: Q2275191](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2157)
 - [1000+ theorems project: Q2275191](https://1000-plus.github.io/all.html?length=-1#Q2275191)
 - [Wikipedia: Lebesgue differentiation theorem](https://en.wikipedia.org/wiki/Lebesgue_differentiation_theorem)
 - [Wikidata: Q2275191](https://www.wikidata.org/wiki/Q2275191)

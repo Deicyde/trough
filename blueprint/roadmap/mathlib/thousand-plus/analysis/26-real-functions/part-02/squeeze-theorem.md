@@ -4,8 +4,8 @@
 hold eventually for the filter.
 
 ```lean
-tendsto_of_tendsto_of_tendsto_of_le_of_le'.{u, v} {α : Type u} {β : Type v}
-  [ts : TopologicalSpace α] [Preorder α] [OrderTopology α] {f g h : β → α} {b : Filter β} {a : α}
+tendsto_of_tendsto_of_tendsto_of_le_of_le'.{u, v} {X : Type u} {β : Type v}
+  [ts : TopologicalSpace X] [Preorder X] [OrderTopology X] {f g h : β → X} {b : Filter β} {a : X}
   (hg : Filter.Tendsto g b (nhds a)) (hh : Filter.Tendsto h b (nhds a))
   (hgf : ∀ᶠ (b : β) in b, g b ≤ f b) (hfh : ∀ᶠ (b : β) in b, f b ≤ h b) :
   Filter.Tendsto f b (nhds a)
@@ -23,8 +23,8 @@ tendsto_of_tendsto_of_tendsto_of_le_of_le'.{u, v} {α : Type u} {β : Type v}
 ## Sources
 
 - [Mathlib documentation: `tendsto_of_tendsto_of_tendsto_of_le_of_le'`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Basic.html#tendsto_of_tendsto_of_tendsto_of_le_of_le')
-- [Source of `tendsto_of_tendsto_of_tendsto_of_le_of_le'` in Mathlib/Topology/Order/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Order/Basic.lean#L219)
-- [1000+ theorems list: Q1065257](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1290)
+- [Source of `tendsto_of_tendsto_of_tendsto_of_le_of_le'` in Mathlib/Topology/Order/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/Order/Basic.lean#L216)
+- [1000+ theorems list: Q1065257](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1290)
 - [1000+ theorems project: Q1065257](https://1000-plus.github.io/all.html?length=-1#Q1065257)
 - [Wikipedia: Squeeze theorem](https://en.wikipedia.org/wiki/Squeeze_theorem)
 - [Wikidata: Q1065257](https://www.wikidata.org/wiki/Q1065257)

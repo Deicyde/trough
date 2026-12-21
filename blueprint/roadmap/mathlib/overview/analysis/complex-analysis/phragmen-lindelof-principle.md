@@ -41,9 +41,9 @@ PhragmenLindelof.horizontal_strip.{u_1} {E : Type u_1} [NormedAddCommGroup E] [N
 ## Sources
 
 - [Mathlib documentation: `PhragmenLindelof.horizontal_strip`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/PhragmenLindelof.html#PhragmenLindelof.horizontal_strip)
-- [Source of `PhragmenLindelof.horizontal_strip` in Mathlib/Analysis/Complex/PhragmenLindelof.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Complex/PhragmenLindelof.lean#L100)
-- [Mathlib overview: Analysis › Complex analysis](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L374)
-- [1000+ theorems list: Q4378868](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2693)
+- [Source of `PhragmenLindelof.horizontal_strip` in Mathlib/Analysis/Complex/PhragmenLindelof.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Complex/PhragmenLindelof.lean#L97)
+- [Mathlib overview: Analysis › Complex analysis](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L374)
+- [1000+ theorems list: Q4378868](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2693)
 - [1000+ theorems project: Q4378868](https://1000-plus.github.io/all.html?length=-1#Q4378868)
 - [Wikipedia: Phragmén–Lindelöf theorem](https://en.wikipedia.org/wiki/Phragm%C3%A9n%E2%80%93Lindel%C3%B6f_theorem)
 - [Wikidata: Q4378868](https://www.wikidata.org/wiki/Q4378868)

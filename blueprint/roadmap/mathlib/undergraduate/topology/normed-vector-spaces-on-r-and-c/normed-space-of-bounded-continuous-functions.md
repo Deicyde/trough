@@ -3,9 +3,9 @@
 Mathlib states this as `BoundedContinuousFunction.instNormedSpace`.
 
 ```lean
-BoundedContinuousFunction.instNormedSpace.{u, v, u_1} {α : Type u} {β : Type v} {𝕜 : Type u_1}
-  [TopologicalSpace α] [SeminormedAddCommGroup β] [NormedField 𝕜] [NormedSpace 𝕜 β] :
-  NormedSpace 𝕜 (BoundedContinuousFunction α β)
+BoundedContinuousFunction.instNormedSpace.{u, v, u_1} {X : Type u} {β : Type v} {𝕜 : Type u_1}
+  [TopologicalSpace X] [SeminormedAddCommGroup β] [NormedField 𝕜] [NormedSpace 𝕜 β] :
+  NormedSpace 𝕜 (BoundedContinuousFunction X β)
 ```
 
 ## Depends on
@@ -16,5 +16,5 @@ BoundedContinuousFunction.instNormedSpace.{u, v, u_1} {α : Type u} {β : Type v
 ## Sources
 
 - [Mathlib documentation: `BoundedContinuousFunction.instNormedSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/ContinuousMap/Bounded/Normed.html#BoundedContinuousFunction.instNormedSpace)
-- [Source of `BoundedContinuousFunction.instNormedSpace` in Mathlib/Topology/ContinuousMap/Bounded/Normed.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/ContinuousMap/Bounded/Normed.lean#L276)
-- [Mathlib undergraduate list: Topology › Normed vector spaces on $\R$ and $\C$](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L432)
+- [Source of `BoundedContinuousFunction.instNormedSpace` in Mathlib/Topology/ContinuousMap/Bounded/Normed.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/ContinuousMap/Bounded/Normed.lean#L272)
+- [Mathlib undergraduate list: Topology › Normed vector spaces on $\R$ and $\C$](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L432)

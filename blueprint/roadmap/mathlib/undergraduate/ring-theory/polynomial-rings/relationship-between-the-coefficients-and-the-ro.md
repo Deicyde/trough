@@ -20,5 +20,5 @@ Polynomial.coeff_eq_esymm_roots_of_card.{u_1} {R : Type u_1} [CommRing R] [IsDom
 ## Sources
 
 - [Mathlib documentation: `Polynomial.coeff_eq_esymm_roots_of_card`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/Vieta.html#Polynomial.coeff_eq_esymm_roots_of_card)
-- [Source of `Polynomial.coeff_eq_esymm_roots_of_card` in Mathlib/RingTheory/Polynomial/Vieta.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/Polynomial/Vieta.lean#L114)
-- [Mathlib undergraduate list: Ring Theory › Polynomial rings](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L165)
+- [Source of `Polynomial.coeff_eq_esymm_roots_of_card` in Mathlib/RingTheory/Polynomial/Vieta.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/RingTheory/Polynomial/Vieta.lean#L111)
+- [Mathlib undergraduate list: Ring Theory › Polynomial rings](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L165)

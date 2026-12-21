@@ -21,9 +21,9 @@ Complex.cos_add_sin_mul_I_pow (n : ℕ) (z : ℂ) :
 ## Sources
 
 - [Mathlib documentation: `Complex.cos_add_sin_mul_I_pow`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Trigonometric.html#Complex.cos_add_sin_mul_I_pow)
-- [Source of `Complex.cos_add_sin_mul_I_pow` in Mathlib/Analysis/Complex/Trigonometric.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Analysis/Complex/Trigonometric.lean#L588)
-- [Freek Wiedijk's 100 theorems, no. 17](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L87)
-- [1000+ theorems list: Q190556](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L147)
+- [Source of `Complex.cos_add_sin_mul_I_pow` in Mathlib/Analysis/Complex/Trigonometric.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Complex/Trigonometric.lean#L585)
+- [Freek Wiedijk's 100 theorems, no. 17](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L87)
+- [1000+ theorems list: Q190556](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L147)
 - [1000+ theorems project: Q190556](https://1000-plus.github.io/all.html?length=-1#Q190556)
 - [Wikipedia: De Moivre's formula](https://en.wikipedia.org/wiki/De_Moivre's_formula)
 - [Wikidata: Q190556](https://www.wikidata.org/wiki/Q190556)

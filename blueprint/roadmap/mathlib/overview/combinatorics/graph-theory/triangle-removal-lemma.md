@@ -25,5 +25,5 @@ SimpleGraph.triangle_removal.{u_1} {α : Type u_1} [DecidableEq α] [Fintype α]
 ## Sources
 
 - [Mathlib documentation: `SimpleGraph.triangle_removal`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.html#SimpleGraph.triangle_removal)
-- [Source of `SimpleGraph.triangle_removal` in Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean#L165)
-- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L532)
+- [Source of `SimpleGraph.triangle_removal` in Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean#L162)
+- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L533)

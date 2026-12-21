@@ -129,6 +129,6 @@ products is likewise stated for arbitrary groups under the same convention.
 ## Sources
 
 - [Mathlib documentation: `IsCyclic`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/DivInvMonoid.html#IsCyclic)
-- [Source of `IsCyclic` in Mathlib/Algebra/Group/DivInvMonoid.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Group/DivInvMonoid.lean#L198)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L51)
-- [Mathlib undergraduate list: Group Theory › Abelian group](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L94)
+- [Source of `IsCyclic` in Mathlib/Algebra/Group/DivInvMonoid.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Group/DivInvMonoid.lean#L195)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L51)
+- [Mathlib undergraduate list: Group Theory › Abelian group](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L94)

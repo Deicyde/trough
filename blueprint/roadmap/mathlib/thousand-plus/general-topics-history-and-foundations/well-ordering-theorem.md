@@ -17,8 +17,8 @@ Its statement uses no other concept on these lists.
 ## Sources
 
 - [Mathlib documentation: `exists_wellFoundedLT`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Order.html#exists_wellFoundedLT)
-- [Source of `exists_wellFoundedLT` in Mathlib/SetTheory/Cardinal/Order.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/SetTheory/Cardinal/Order.lean#L538)
-- [1000+ theorems list: Q1457052](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1707)
+- [Source of `exists_wellFoundedLT` in Mathlib/SetTheory/Cardinal/Order.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/SetTheory/Cardinal/Order.lean#L527)
+- [1000+ theorems list: Q1457052](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1707)
 - [1000+ theorems project: Q1457052](https://1000-plus.github.io/all.html?length=-1#Q1457052)
 - [Wikipedia: Well-ordering theorem](https://en.wikipedia.org/wiki/Well-ordering_theorem)
 - [Wikidata: Q1457052](https://www.wikidata.org/wiki/Q1457052)

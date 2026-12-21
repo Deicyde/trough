@@ -26,5 +26,5 @@ Its statement uses no other concept on these lists.
 ## Sources
 
 - [Mathlib documentation: `RegularExpression`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/RegularExpressions.html#RegularExpression)
-- [Source of `RegularExpression` in Mathlib/Computability/RegularExpressions.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Computability/RegularExpressions.lean#L42)
-- [Mathlib overview: Logic and computation › Formal languages](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L619)
+- [Source of `RegularExpression` in Mathlib/Computability/RegularExpressions.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Computability/RegularExpressions.lean#L39)
+- [Mathlib overview: Logic and computation › Formal languages](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L620)

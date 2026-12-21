@@ -14,5 +14,5 @@ MeasureTheory.Measure.count.{u_1} {α : Type u_1} [MeasurableSpace α] : Measure
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.Measure.count`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Count.html#MeasureTheory.Measure.count)
-- [Source of `MeasureTheory.Measure.count` in Mathlib/MeasureTheory/Measure/Count.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/MeasureTheory/Measure/Count.lean#L34)
-- [Mathlib undergraduate list: Measures and integral calculus › Measure theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L507)
+- [Source of `MeasureTheory.Measure.count` in Mathlib/MeasureTheory/Measure/Count.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Measure/Count.lean#L31)
+- [Mathlib undergraduate list: Measures and integral calculus › Measure theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L507)

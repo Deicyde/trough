@@ -26,8 +26,8 @@ niven {θ : ℝ} (hθ : ∃ r, θ = ↑r * Real.pi) (hcos : ∃ q, Real.cos θ =
 ## Sources
 
 - [Mathlib documentation: `niven`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Niven.html#niven)
-- [Source of `niven` in Mathlib/NumberTheory/Niven.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/Niven.lean#L108)
-- [1000+ theorems list: Q4116459](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2675)
+- [Source of `niven` in Mathlib/NumberTheory/Niven.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/Niven.lean#L104)
+- [1000+ theorems list: Q4116459](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2675)
 - [1000+ theorems project: Q4116459](https://1000-plus.github.io/all.html?length=-1#Q4116459)
 - [Wikipedia: Niven's theorem](https://en.wikipedia.org/wiki/Niven's_theorem)
 - [Wikidata: Q4116459](https://www.wikidata.org/wiki/Q4116459)

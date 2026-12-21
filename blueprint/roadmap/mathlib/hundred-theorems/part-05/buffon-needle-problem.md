@@ -2,7 +2,7 @@
 
 Mathlib records this with 2 declarations.
 
-`BuffonsNeedle.buffon_short`: Buffon's Needle, the short case (`l ≤ d`). The probability of the needle crossing a line
+`BuffonsNeedle.buffon_short`: Buffon's Needle, the short case \(`l ≤ d`\). The probability of the needle crossing a line
 equals `(2 * l) / (d * π)`.
 
 ```lean
@@ -14,11 +14,11 @@ BuffonsNeedle.buffon_short.{u_1} {Ω : Type u_1} [MeasureTheory.MeasureSpace Ω]
   (h : l ≤ d) : ∫ (x : Ω), BuffonsNeedle.N l B x = 2 * l * (d * Real.pi)⁻¹
 ```
 
-`BuffonsNeedle.buffon_long`: Buffon's Needle, the long case (`d ≤ l`).
+`BuffonsNeedle.buffon_long`: Buffon's Needle, the long case \(`d ≤ l`\).
 
-Formally, this theorem applies in the case of a short needle (`l < d`) as well,
+Formally, this theorem applies in the case of a short needle \(`l < d`\) as well,
 but this works only because of Mathlib's conventions about junk values
-(e.g., `Real.arcsin 2 = π / 2`).
+\(e.g., `Real.arcsin 2 = π / 2`\).
 
 ```lean
 BuffonsNeedle.buffon_long.{u_1} {Ω : Type u_1} [MeasureTheory.MeasureSpace Ω] (d l : ℝ) (hd : 0 < d)
@@ -50,7 +50,7 @@ BuffonsNeedle.buffon_long.{u_1} {Ω : Type u_1} [MeasureTheory.MeasureSpace Ω] 
 ## Sources
 
 - [Mathlib documentation: `BuffonsNeedle.buffon_short`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/BuffonsNeedle.html#BuffonsNeedle.buffon_short)
-- [Source of `BuffonsNeedle.buffon_short` in Archive/Wiedijk100Theorems/BuffonsNeedle.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Archive/Wiedijk100Theorems/BuffonsNeedle.lean#L329)
+- [Source of `BuffonsNeedle.buffon_short` in Archive/Wiedijk100Theorems/BuffonsNeedle.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Archive/Wiedijk100Theorems/BuffonsNeedle.lean#L329)
 - [Mathlib documentation: `BuffonsNeedle.buffon_long`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/BuffonsNeedle.html#BuffonsNeedle.buffon_long)
-- [Source of `BuffonsNeedle.buffon_long` in Archive/Wiedijk100Theorems/BuffonsNeedle.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Archive/Wiedijk100Theorems/BuffonsNeedle.lean#L297)
-- [Freek Wiedijk's 100 theorems, no. 99](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L510)
+- [Source of `BuffonsNeedle.buffon_long` in Archive/Wiedijk100Theorems/BuffonsNeedle.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Archive/Wiedijk100Theorems/BuffonsNeedle.lean#L297)
+- [Freek Wiedijk's 100 theorems, no. 99](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L510)

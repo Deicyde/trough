@@ -6,7 +6,7 @@ We define it as a mixin. If you want to introduce the order topology on a preord
 `Preorder.topology`.
 
 ```lean
-OrderTopology.{u_1} (α : Type u_1) [t : TopologicalSpace α] [Preorder α] : Prop
+OrderTopology.{u_1} (X : Type u_1) [t : TopologicalSpace X] [Preorder X] : Prop
 ```
 
 ## Depends on
@@ -16,5 +16,5 @@ OrderTopology.{u_1} (α : Type u_1) [t : TopologicalSpace α] [Preorder α] : Pr
 ## Sources
 
 - [Mathlib documentation: `OrderTopology`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Basic.html#OrderTopology)
-- [Source of `OrderTopology` in Mathlib/Topology/Order/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Order/Basic.lean#L74)
-- [Mathlib overview: Topology › Topological algebra](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L247)
+- [Source of `OrderTopology` in Mathlib/Topology/Order/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/Order/Basic.lean#L71)
+- [Mathlib overview: Topology › Topological algebra](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L247)

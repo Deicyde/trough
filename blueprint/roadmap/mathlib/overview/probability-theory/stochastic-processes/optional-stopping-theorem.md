@@ -28,10 +28,10 @@ MeasureTheory.submartingale_iff_expected_stoppedValue_mono.{u_1} {Ω : Type u_1}
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.submartingale_iff_expected_stoppedValue_mono`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Martingale/OptionalStopping.html#MeasureTheory.submartingale_iff_expected_stoppedValue_mono)
-- [Source of `MeasureTheory.submartingale_iff_expected_stoppedValue_mono` in Mathlib/Probability/Martingale/OptionalStopping.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Probability/Martingale/OptionalStopping.lean#L85)
-- [Mathlib overview: Probability Theory › Stochastic Processes](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L424)
-- [Freek Wiedijk's 100 theorems, no. 62](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml#L313)
-- [1000+ theorems list: Q2027347](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L1993)
+- [Source of `MeasureTheory.submartingale_iff_expected_stoppedValue_mono` in Mathlib/Probability/Martingale/OptionalStopping.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Probability/Martingale/OptionalStopping.lean#L82)
+- [Mathlib overview: Probability Theory › Stochastic Processes](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L424)
+- [Freek Wiedijk's 100 theorems, no. 62](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L313)
+- [1000+ theorems list: Q2027347](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1993)
 - [1000+ theorems project: Q2027347](https://1000-plus.github.io/all.html?length=-1#Q2027347)
 - [Wikipedia: Optional stopping theorem](https://en.wikipedia.org/wiki/Optional_stopping_theorem)
 - [Wikidata: Q2027347](https://www.wikidata.org/wiki/Q2027347)

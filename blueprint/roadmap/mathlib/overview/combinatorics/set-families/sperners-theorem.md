@@ -21,9 +21,9 @@ IsAntichain.sperner.{u_2} {α : Type u_2} [Fintype α] {𝒜 : Finset (Finset α
 ## Sources
 
 - [Mathlib documentation: `IsAntichain.sperner`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/LYM.html#IsAntichain.sperner)
-- [Source of `IsAntichain.sperner` in Mathlib/Combinatorics/SetFamily/LYM.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Combinatorics/SetFamily/LYM.lean#L236)
-- [Mathlib overview: Combinatorics › Set families](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L514)
-- [1000+ theorems list: Q2226786](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L2101)
+- [Source of `IsAntichain.sperner` in Mathlib/Combinatorics/SetFamily/LYM.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/SetFamily/LYM.lean#L233)
+- [Mathlib overview: Combinatorics › Set families](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L515)
+- [1000+ theorems list: Q2226786](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2101)
 - [1000+ theorems project: Q2226786](https://1000-plus.github.io/all.html?length=-1#Q2226786)
 - [Wikipedia: Sperner's theorem](https://en.wikipedia.org/wiki/Sperner's_theorem)
 - [Wikidata: Q2226786](https://www.wikidata.org/wiki/Q2226786)

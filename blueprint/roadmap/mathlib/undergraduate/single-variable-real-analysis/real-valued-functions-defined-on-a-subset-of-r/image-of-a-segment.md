@@ -3,9 +3,9 @@
 Mathlib states this as `ContinuousOn.image_Icc`.
 
 ```lean
-ContinuousOn.image_Icc.{u_2, u_3} {α : Type u_2} {β : Type u_3} [ConditionallyCompleteLinearOrder α]
-  [TopologicalSpace α] [OrderTopology α] [TopologicalSpace β] [DenselyOrdered α]
-  [ConditionallyCompleteLinearOrder β] [OrderTopology β] {f : α → β} {a b : α} (hab : a ≤ b)
+ContinuousOn.image_Icc.{u_2, u_3} {X : Type u_2} {Y : Type u_3} [ConditionallyCompleteLinearOrder X]
+  [TopologicalSpace X] [OrderTopology X] [TopologicalSpace Y] [DenselyOrdered X]
+  [ConditionallyCompleteLinearOrder Y] [OrderTopology Y] {f : X → Y} {a b : X} (hab : a ≤ b)
   (h : ContinuousOn f (Set.Icc a b)) :
   f '' Set.Icc a b = Set.Icc (sInf (f '' Set.Icc a b)) (sSup (f '' Set.Icc a b))
 ```
@@ -23,5 +23,5 @@ ContinuousOn.image_Icc.{u_2, u_3} {α : Type u_2} {β : Type u_3} [Conditionally
 ## Sources
 
 - [Mathlib documentation: `ContinuousOn.image_Icc`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Compact.html#ContinuousOn.image_Icc)
-- [Source of `ContinuousOn.image_Icc` in Mathlib/Topology/Order/Compact.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Topology/Order/Compact.lean#L550)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Real-valued functions defined on a subset of $\R$](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L310)
+- [Source of `ContinuousOn.image_Icc` in Mathlib/Topology/Order/Compact.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/Order/Compact.lean#L547)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Real-valued functions defined on a subset of $\R$](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L310)

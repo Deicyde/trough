@@ -36,10 +36,10 @@ Ongoing formalisation of various versions in <https://github.com/AlexKontorovich
 ## Sources
 
 - [Mathlib documentation: `Nat.isEquivalent_primeCounting`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/WeakPNT.html#Nat.isEquivalent_primeCounting)
-- [Source of `Nat.isEquivalent_primeCounting` in Mathlib/NumberTheory/LSeries/WeakPNT.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/LSeries/WeakPNT.lean#L146)
+- [Source of `Nat.isEquivalent_primeCounting` in Mathlib/NumberTheory/LSeries/WeakPNT.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/LSeries/WeakPNT.lean#L143)
 - [Mathlib documentation: `Chebyshev.isEquivalent_theta_id`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/WeakPNT.html#Chebyshev.isEquivalent_theta_id)
-- [Source of `Chebyshev.isEquivalent_theta_id` in Mathlib/NumberTheory/LSeries/WeakPNT.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/NumberTheory/LSeries/WeakPNT.lean#L104)
-- [1000+ theorems list: Q386292](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/1000.yaml#L416)
+- [Source of `Chebyshev.isEquivalent_theta_id` in Mathlib/NumberTheory/LSeries/WeakPNT.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/LSeries/WeakPNT.lean#L101)
+- [1000+ theorems list: Q386292](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L416)
 - [1000+ theorems project: Q386292](https://1000-plus.github.io/all.html?length=-1#Q386292)
 - [Wikipedia: Prime number theorem](https://en.wikipedia.org/wiki/Prime_number_theorem)
 - [Wikidata: Q386292](https://www.wikidata.org/wiki/Q386292)

@@ -48,5 +48,5 @@ Mathlib builds the presented group from a type of generators, which may be infin
 ## Sources
 
 - [Mathlib documentation: `PresentedGroup`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/PresentedGroup.html#PresentedGroup)
-- [Source of `PresentedGroup` in Mathlib/GroupTheory/PresentedGroup.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/GroupTheory/PresentedGroup.lean#L39)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L49)
+- [Source of `PresentedGroup` in Mathlib/GroupTheory/PresentedGroup.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/GroupTheory/PresentedGroup.lean#L36)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L49)

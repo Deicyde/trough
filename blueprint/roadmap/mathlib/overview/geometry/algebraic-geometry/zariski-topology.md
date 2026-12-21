@@ -17,5 +17,5 @@ PrimeSpectrum.zariskiTopology.{u} {R : Type u} [CommSemiring R] : TopologicalSpa
 ## Sources
 
 - [Mathlib documentation: `PrimeSpectrum.zariskiTopology`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Spectrum/Prime/Topology.html#PrimeSpectrum.zariskiTopology)
-- [Source of `PrimeSpectrum.zariskiTopology` in Mathlib/RingTheory/Spectrum/Prime/Topology.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/Spectrum/Prime/Topology.lean#L107)
-- [Mathlib overview: Geometry › Algebraic geometry](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/overview.yaml#L482)
+- [Source of `PrimeSpectrum.zariskiTopology` in Mathlib/RingTheory/Spectrum/Prime/Topology.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/RingTheory/Spectrum/Prime/Topology.lean#L104)
+- [Mathlib overview: Geometry › Algebraic geometry](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L482)

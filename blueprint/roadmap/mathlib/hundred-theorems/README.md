@@ -1,6 +1,6 @@
 # Freek Wiedijk's 100 theorems
 
-Freek Wiedijk's list of 100 famous theorems, with Mathlib's formalizations ([docs/100.yaml](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/100.yaml)). Mathlib does not have 18 of its 100 items; they have no article here.
+Freek Wiedijk's list of 100 famous theorems, with Mathlib's formalizations ([docs/100.yaml](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml)). Mathlib does not have 18 of its 100 items; they have no article here.
 
 ## [Theorems 1 to 27](part-01/README.md)
 

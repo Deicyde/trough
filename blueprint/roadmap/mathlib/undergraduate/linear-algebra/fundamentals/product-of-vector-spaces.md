@@ -15,5 +15,5 @@ Prod.instModule.{u_1, u_2, u_3} {R : Type u_1} {M : Type u_2} {N : Type u_3} [Se
 ## Sources
 
 - [Mathlib documentation: `Prod.instModule`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/Prod.html#Prod.instModule)
-- [Source of `Prod.instModule` in Mathlib/Algebra/Module/Prod.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/Algebra/Module/Prod.lean#L26)
-- [Mathlib undergraduate list: Linear algebra › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L8)
+- [Source of `Prod.instModule` in Mathlib/Algebra/Module/Prod.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Module/Prod.lean#L23)
+- [Mathlib undergraduate list: Linear algebra › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L8)

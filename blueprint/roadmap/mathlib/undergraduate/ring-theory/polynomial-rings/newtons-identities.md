@@ -25,5 +25,5 @@ MvPolynomial.mul_esymm_eq_sum.{u_1, u_2} (σ : Type u_1) [Fintype σ] (R : Type 
 ## Sources
 
 - [Mathlib documentation: `MvPolynomial.mul_esymm_eq_sum`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/MvPolynomial/Symmetric/NewtonIdentities.html#MvPolynomial.mul_esymm_eq_sum)
-- [Source of `MvPolynomial.mul_esymm_eq_sum` in Mathlib/RingTheory/MvPolynomial/Symmetric/NewtonIdentities.lean](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/Mathlib/RingTheory/MvPolynomial/Symmetric/NewtonIdentities.lean#L221)
-- [Mathlib undergraduate list: Ring Theory › Polynomial rings](https://github.com/leanprover-community/mathlib4/blob/a02548510380d41738abc10f81cc87450990e284/docs/undergrad.yaml#L166)
+- [Source of `MvPolynomial.mul_esymm_eq_sum` in Mathlib/RingTheory/MvPolynomial/Symmetric/NewtonIdentities.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/RingTheory/MvPolynomial/Symmetric/NewtonIdentities.lean#L218)
+- [Mathlib undergraduate list: Ring Theory › Polynomial rings](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L166)
