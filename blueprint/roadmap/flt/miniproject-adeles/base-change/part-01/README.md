@@ -77,7 +77,7 @@ We still need to talk about topologies though, so let's finish by doing this. Le
 
 We now allow a slight change of index set. Unfortunately I don't think that we can deduce the results just stated above from this one, in Lean, because the product of $Y_w$ over a set of size 1 is not definitionally equal to $Y_w$.
 
-Recall definition [RestrictedProduct.relabelIso](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/AdeleMiniproject.tex#L556), giving us a bijection between two restricted products.
+Recall definition [RestrictedProduct.relabelIso](https://github.com/ImperialCollegeLondon/FLT/blob/86225c8a025d5407116db2fa120845c56600b885/blueprint/src/chapter/AdeleMiniproject.tex#L556), giving us a bijection between two restricted products.
 
 Recall that if
 
@@ -137,4 +137,4 @@ The map in [NumberField.InfinitePlace.Completion.piExtension](numberfield-infini
 
 We have established that the map of Definition [NumberField.InfinitePlace.Completion.baseChange](numberfield-infiniteplace-completion-basechange.md) gives an $L$-algebra isomorphism between $L\otimes_K K_v$ and $\prod_{w\mid v}L_w$. The left-hand side is given the $K_v$-module topology, while we show that the right-hand side also has the $K_v$-module topology.
 
-- [NumberField.InfinitePlace.Completion.instIsModuleTopologyValEqComapAlgebraMap_fLT](numberfield-infiniteplace-completion-instismodul.md)
+- [NumberField.InfinitePlace.Completion.instIsModuleTopologyCompletionExtension](numberfield-infiniteplace-completion-instismodul.md)

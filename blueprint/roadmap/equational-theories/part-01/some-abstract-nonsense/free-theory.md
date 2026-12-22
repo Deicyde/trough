@@ -22,4 +22,4 @@ Formalized as [`FreeMagmaWithLaws`](https://teorth.github.io/equational_theories
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/abstract_nonsense.tex, line 5](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/abstract_nonsense.tex#L5)
+- [Equational Theories blueprint: chapter/abstract_nonsense.tex, line 5](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/blueprint/src/chapter/abstract_nonsense.tex#L5)

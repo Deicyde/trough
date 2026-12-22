@@ -109,4 +109,4 @@ Stated as [`Eq1323.op_Ly_Ry_eq_LSy`](https://teorth.github.io/equational_theorie
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/1323.tex, line 37](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/1323.tex#L37)
+- [Equational Theories blueprint: chapter/1323.tex, line 37](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/blueprint/src/chapter/1323.tex#L37)

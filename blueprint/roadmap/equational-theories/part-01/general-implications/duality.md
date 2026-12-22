@@ -23,4 +23,4 @@ Stated as [`Law.MagmaLaw.implies_iff_dual`](https://teorth.github.io/equational_
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/general_implications.tex, line 57](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/general_implications.tex#L57)
+- [Equational Theories blueprint: chapter/general_implications.tex, line 57](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/blueprint/src/chapter/general_implications.tex#L57)

@@ -33,4 +33,4 @@ Stated as [`WeakCentralGroupoid.isGood_five`](https://teorth.github.io/equationa
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/weak_central_groupoids.tex, line 45](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/weak_central_groupoids.tex#L45)
+- [Equational Theories blueprint: chapter/weak_central_groupoids.tex, line 45](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/blueprint/src/chapter/weak_central_groupoids.tex#L45)

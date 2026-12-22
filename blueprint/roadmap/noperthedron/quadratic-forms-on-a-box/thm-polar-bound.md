@@ -31,4 +31,4 @@ Formalized as [`Cayley.Polar.diagonal`](https://jcreedcmu.github.io/Noperthedron
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/polybounds.tex, line 80](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/polybounds.tex#L80)
+- [Noperthedron blueprint: chapters/polybounds.tex, line 80](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/polybounds.tex#L80)

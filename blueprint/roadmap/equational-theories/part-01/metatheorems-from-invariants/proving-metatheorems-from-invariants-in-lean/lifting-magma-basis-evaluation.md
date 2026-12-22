@@ -27,4 +27,4 @@ Stated as [`MagmaLaw.models_iff_satisfies_ι`](https://teorth.github.io/equation
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/metatheorems_from_invariants.tex, line 132](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/metatheorems_from_invariants.tex#L132)
+- [Equational Theories blueprint: chapter/metatheorems_from_invariants.tex, line 132](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/blueprint/src/chapter/metatheorems_from_invariants.tex#L132)

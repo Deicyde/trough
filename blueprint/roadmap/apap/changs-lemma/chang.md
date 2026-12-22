@@ -64,4 +64,4 @@ Formalized as [`chang`](https://yaeldillies.github.io/apap/docs/find/#doc/chang)
 
 ## Sources
 
-- [Kelley-Meka bound blueprint: chapter/chang.tex, line 213](https://github.com/YaelDillies/apap/blob/7ef26d9ffddbd9a8ee7a297e23712a7792e6ce93/blueprint/src/chapter/chang.tex#L213)
+- [Kelley-Meka bound blueprint: chapter/chang.tex, line 213](https://github.com/YaelDillies/apap/blob/ca703d2781333f2896032807a09c42fd6d792430/blueprint/src/chapter/chang.tex#L213)

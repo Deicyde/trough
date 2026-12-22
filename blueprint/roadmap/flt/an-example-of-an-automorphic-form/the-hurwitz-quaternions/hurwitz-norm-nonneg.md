@@ -24,4 +24,4 @@ Formalized as [`Hurwitz.norm_nonneg`](https://ImperialCollegeLondon.github.io/FL
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch05automorphicformexample.tex, line 639](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/ch05automorphicformexample.tex#L639)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch05automorphicformexample.tex, line 639](https://github.com/ImperialCollegeLondon/FLT/blob/86225c8a025d5407116db2fa120845c56600b885/blueprint/src/chapter/ch05automorphicformexample.tex#L639)

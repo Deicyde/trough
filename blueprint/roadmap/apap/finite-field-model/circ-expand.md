@@ -28,4 +28,4 @@ Formalized as [`balance_dconv`](https://yaeldillies.github.io/apap/docs/find/#do
 
 ## Sources
 
-- [Kelley-Meka bound blueprint: chapter/ff.tex, line 90](https://github.com/YaelDillies/apap/blob/7ef26d9ffddbd9a8ee7a297e23712a7792e6ce93/blueprint/src/chapter/ff.tex#L90)
+- [Kelley-Meka bound blueprint: chapter/ff.tex, line 90](https://github.com/YaelDillies/apap/blob/ca703d2781333f2896032807a09c42fd6d792430/blueprint/src/chapter/ff.tex#L90)

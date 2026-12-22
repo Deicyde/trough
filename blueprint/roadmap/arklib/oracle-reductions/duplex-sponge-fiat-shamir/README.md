@@ -1,6 +1,6 @@
 # Duplex-Sponge Fiat–Shamir
 
-We formalize the duplex-sponge Fiat–Shamir construction of ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Construction 4.3) and prove perfect and quantitative completeness under the assumptions stated below. Our citations follow the numbered headings in the March 27, 2026 ePrint revision. Some cross-references in that revision refer to Definition 4.2 and Construction 4.3 as theorems.
+We formalize the duplex-sponge Fiat–Shamir construction of ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Construction 4.3) and prove perfect and quantitative completeness under the assumptions stated below. For the interaction-layer compiler we also prove soundness and knowledge soundness, adapting ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Theorems 6.1 and 6.2), and adaptive zero knowledge, adapting ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Theorem 7.1). Our citations follow the numbered headings in the March 27, 2026 ePrint revision. Some cross-references in that revision refer to Definition 4.2 and Construction 4.3 as theorems.
 
 w
 
@@ -16,7 +16,7 @@ With $[n]$ we denote the range $\left\{1, \dots, n\right\}$.
 
 An alphabet $\Sigma$ is a non-empty finite set, containing an element $0 \in \Sigma$ denoted *default value*. The Kleene closure $\Sigma^{*}$ denotes all finite-length strings over $\Sigma$.
 
-Throughout this section, fix the alphabet $\Sigma$, rate $r$, capacity $c$, salt length $\delta$, salt space and encoding, protocol with its statement and message spaces, and codec $\mathsf{cdc}$. The sponge oracle distribution $\mathcal{D}_{\mathfrak S}$ of [Ideal permutation oracle distribution (Chiesa and Orrù 2025, Definition 4.2)](def-dsfs-oracle-distribution.md) depends on the statement space $\mathcal X$, alphabet, rate and capacity: hash values lie in $\Sigma^{c}$, and the permutation acts on $\Sigma^{r+c}$. Security errors may depend on all these fixed data; we display their query or move budget as the varying argument.
+Throughout this section, fix the alphabet $\Sigma$, rate $r$, capacity $c$, salt length $\delta$, salt space and encoding, protocol with its statement and message spaces, and codec $\mathsf{cdc}$. The sponge oracle distribution $\mathcal{D}_{\mathfrak S}$ of [Ideal permutation oracle distribution (Chiesa and Orrù 2025, Definition 4.2)](part-01/def-dsfs-oracle-distribution.md) depends on the statement space $\mathcal X$, alphabet, rate and capacity: hash values lie in $\Sigma^{c}$, and the permutation acts on $\Sigma^{r+c}$. Security errors may depend on all these fixed data; we display their query or move budget as the varying argument.
 
 ### Basics
 
@@ -45,33 +45,43 @@ $$
 
 contains the permutation state $s=(s_{\mathrm R},s_{\mathrm C})\in\Sigma^{r}\times\Sigma^{c}$ and two indices $i_A,i_S\in[0,r]$. The indices track absorption and squeezing within the rate segment. On input $\mathbb{x}\in\mathcal X$, initialization sets the rate segment to zero and the capacity segment to $h(\mathbb{x})$. Absorption overwrites rate symbols; squeezing reads rate symbols. Both advance through rate blocks using $p$, as specified below.
 
-- [Duplex sponge in overwrite mode (Chiesa and Orrù 2025, Construction 3.3)](constr-dsfs-duplex-sponge.md)
+## [Duplex sponge in overwrite mode… to Translated prover](part-01/README.md)
 
-### Duplex Sponge Formalization Details
+- [Duplex sponge in overwrite mode (Chiesa and Orrù 2025, Construction 3.3)](part-01/constr-dsfs-duplex-sponge.md)
+- [Sponge state](part-01/def-dsfs-duplex-state.md)
+- [Codec (Chiesa and Orrù 2025, adapted from Definition 4.1)](part-01/def-dsfs-codec.md)
+- [Decoder bias (Chiesa and Orrù 2025, Definition 4.1)](part-01/def-dsfs-decoder-bias.md)
+- [Nondegenerate rounds](part-01/def-dsfs-nondegenerate-rounds.md)
+- [Ideal permutation oracle distribution (Chiesa and Orrù 2025, Definition 4.2)](part-01/def-dsfs-oracle-distribution.md)
+- [Duplex-Sponge Fiat–Shamir (Chiesa and Orrù 2025, adapted from Construction 4.3)](part-01/constr-dsfs-transformation.md)
+- [Perfect completeness of salted DSFS](part-01/thm-dsfs-perfect-completeness.md)
+- [Quantitative completeness of salted DSFS](part-01/thm-dsfs-quantitative-completeness.md)
+- [Interaction-layer DSFS compiler (Chiesa and Orrù 2025, adapted from Construction 4.3)](part-01/def-dsfs-interaction-compiler.md)
+- [Interaction-layer DSFS completeness at fixed salt and sponge oracles](part-01/thm-dsfs-interaction-completeness-fixed.md)
+- [Interaction-layer DSFS perfect completeness with a random sponge](part-01/thm-dsfs-interaction-perfect-completeness-random.md)
+- [Static codec and rate alignment](part-01/def-dsfs-interaction-static-codec.md)
+- [Salted verifier](part-01/def-dsfs-interaction-salted-verifier.md)
+- [Soundness budgets](part-01/def-dsfs-interaction-soundness-budget.md)
+- [Ideal sponge to sampled histories](part-01/lem-dsfs-interaction-word-game.md)
+- [Capacity collisions](part-01/lem-dsfs-interaction-collision.md)
+- [Direct verifier](part-01/lem-dsfs-interaction-direct-verifier.md)
+- [Decoder-bias hop](part-01/lem-dsfs-interaction-bias-hop.md)
+- [Translated prover](part-01/lem-dsfs-interaction-translated-prover.md)
 
-- [Sponge state](def-dsfs-duplex-state.md)
+## [Logged DSFS hybrids (Chiesa and… to Adaptive zero knowledge with a…](part-02/README.md)
 
-## Duplex-Sponge Fiat–Shamir Transformation
-
-### Codec and DSFS Formalization Details
-
-- [Codec (Chiesa and Orrù 2025, adapted from Definition 4.1)](def-dsfs-codec.md)
-
-[Surjective decoders] Lean additionally requires decoder surjectivity so every verifier message has an encoded preimage. The paper also imposes a quantitative decoder bias bound in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Definition 4.1); Lean states it separately in [Decoder bias (Chiesa and Orrù 2025, Definition 4.1)](def-dsfs-decoder-bias.md). The preimage-sampling argument in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Section 5.8) uses the surjectivity hypothesis in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Lemma 3.2).
-
-- [Decoder bias (Chiesa and Orrù 2025, Definition 4.1)](def-dsfs-decoder-bias.md)
-- [Nondegenerate rounds](def-dsfs-nondegenerate-rounds.md)
-- [Ideal permutation oracle distribution (Chiesa and Orrù 2025, Definition 4.2)](def-dsfs-oracle-distribution.md)
-- [Duplex-Sponge Fiat–Shamir (Chiesa and Orrù 2025, adapted from Construction 4.3)](constr-dsfs-transformation.md)
-
-[Optimized prover]
-
-The prover in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Construction 4.3) omits the final absorb and squeeze, since no later prover message depends on them. The optimized prover follows this rule for general schedules: it stops after its last prover message and absorbs a message only if a later verifier message precedes another prover message. CO25's prover has no ambient oracle. In ArkLib the prover also runs a handler for each verifier message, and the optimized prover skips the handlers of the verifier messages it omits. With a stateful ambient oracle, this can change the state seen by the verifier: a skipped handler could set a flag required for acceptance. The optimized completeness results therefore require every omitted verifier message handler to preserve the ambient state. The condition is automatic if the final round is a prover message or the ambient state type is `Unit`. Under that condition, the optimized prover's messages and final ambient state have the same distribution as the full walk's, so the optimized argument inherits the perfect and quantitative completeness guarantees of the default full-walk prover.
-
-Perfect completeness
-
-- [Perfect completeness of salted DSFS](thm-dsfs-perfect-completeness.md)
-
-[Byte-facing execution] For the protocol-facing DSFS compiler, the serialization law of [NARG byte serialization](../the-fiat-shamir-transformation/def-narg-serializer.md) preserves honest execution of the argument in [Duplex-Sponge Fiat–Shamir (Chiesa and Orrù 2025, adapted from Construction 4.3)](constr-dsfs-transformation.md).
-
-- [Quantitative completeness of salted DSFS](thm-dsfs-quantitative-completeness.md)
+- [Logged DSFS hybrids (Chiesa and Orrù 2025, Section 5, Figure 4)](part-02/lem-dsfs-interaction-logged-hybrids.md)
+- [DSFS soundness (Chiesa and Orrù 2025, adapted from Theorem 6.1)](part-02/thm-dsfs-interaction-soundness.md)
+- [DSFS extractor](part-02/def-dsfs-interaction-extractor.md)
+- [Extraction hybrids](part-02/lem-dsfs-interaction-direct-extraction.md)
+- [Decoder-bias hop and translated prover for extraction](part-02/lem-dsfs-interaction-extraction-fiat-shamir.md)
+- [DSFS knowledge soundness (Chiesa and Orrù 2025, adapted from Theorem 6.2)](part-02/thm-dsfs-interaction-knowledge-soundness.md)
+- [Nondegenerate rounds](part-02/def-dsfs-interaction-nondegenerate.md)
+- [Decoder bias along a path](part-02/def-dsfs-interaction-decoder-bias.md)
+- [Zero-knowledge simulator (Chiesa and Orrù 2025, adapted from Construction 7.5)](part-02/def-dsfs-interaction-zk-simulator.md)
+- [Adaptive zero knowledge of the compiled reduction](part-02/def-dsfs-interaction-zk.md)
+- [Honest permutation budget](part-02/def-dsfs-interaction-honest-budget.md)
+- [Real to programmed (Chiesa and Orrù 2025, adapted from Claims 7.6–7.8)](part-02/lem-dsfs-interaction-first-hybrid.md)
+- [Programmed to simulated (Chiesa and Orrù 2025, adapted from Claims 7.9–7.11)](part-02/lem-dsfs-interaction-second-hybrid.md)
+- [Adaptive zero knowledge (Chiesa and Orrù 2025, adapted from Theorem 7.1)](part-02/thm-dsfs-interaction-zero-knowledge.md)
+- [Adaptive zero knowledge with a full-salt or first-message bound](part-02/thm-dsfs-interaction-zk-entropy.md)

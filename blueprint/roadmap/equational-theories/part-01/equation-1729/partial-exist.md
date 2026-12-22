@@ -24,4 +24,4 @@ Formalized as [`Eq1729.TrivialPartialSolution`](https://teorth.github.io/equatio
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/1729.tex, line 182](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/1729.tex#L182)
+- [Equational Theories blueprint: chapter/1729.tex, line 182](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/blueprint/src/chapter/1729.tex#L182)

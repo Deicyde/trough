@@ -8,7 +8,7 @@ proof: formalized
 
 # ineqAnew
 
-[Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/modform-ineq.tex#L50) holds.
+[Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modform-ineq.tex#L50) holds.
 
 ## Depends on
 
@@ -24,4 +24,4 @@ Formalized as [`FG_inequality_1`](https://thefundamentaltheor3m.github.io/Sphere
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modform-ineq.tex, line 85](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/modform-ineq.tex#L85)
+- [Sphere packing in dimension 8 blueprint: subsections/modform-ineq.tex, line 85](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modform-ineq.tex#L85)

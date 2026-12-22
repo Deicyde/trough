@@ -36,4 +36,4 @@ Formalized as [`Combine.combine`](https://verified-zkevm.github.io/ArkLib/docs/f
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/stir.tex, line 210](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/stir.tex#L210)
+- [ArkLib blueprint: proof_systems/stir.tex, line 210](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/proof_systems/stir.tex#L210)

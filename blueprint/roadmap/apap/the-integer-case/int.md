@@ -23,4 +23,4 @@ Stated as [`int`](https://yaeldillies.github.io/apap/docs/find/#doc/int); the bl
 
 ## Sources
 
-- [Kelley-Meka bound blueprint: chapter/integers.tex, line 125](https://github.com/YaelDillies/apap/blob/7ef26d9ffddbd9a8ee7a297e23712a7792e6ce93/blueprint/src/chapter/integers.tex#L125)
+- [Kelley-Meka bound blueprint: chapter/integers.tex, line 125](https://github.com/YaelDillies/apap/blob/ca703d2781333f2896032807a09c42fd6d792430/blueprint/src/chapter/integers.tex#L125)

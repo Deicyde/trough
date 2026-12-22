@@ -14,7 +14,7 @@ Let $v$ be an infinite place of $K$. There is a natural $L$-algebra homeomorphis
 - [NumberField.InfinitePlace.Completion.baseChange](../part-01/numberfield-infiniteplace-completion-basechange.md)
 - [NumberField.InfinitePlace.Completion.baseChange_surjective](../part-01/numberfield-infiniteplace-completion-basechange-2.md)
 - [NumberField.InfinitePlace.Completion.baseChange_injective](../part-01/numberfield-infiniteplace-completion-basechange-3.md)
-- [NumberField.InfinitePlace.Completion.instIsModuleTopologyValEqComapAlgebraMap_fLT](../part-01/numberfield-infiniteplace-completion-instismodul.md)
+- [NumberField.InfinitePlace.Completion.instIsModuleTopologyCompletionExtension](../part-01/numberfield-infiniteplace-completion-instismodul.md)
 
 ## Proof
 
@@ -26,4 +26,4 @@ Stated as [`NumberField.InfinitePlace.Completion.baseChangeEquiv`](https://Imper
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/AdeleMiniproject.tex, line 811](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/AdeleMiniproject.tex#L811)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/AdeleMiniproject.tex, line 811](https://github.com/ImperialCollegeLondon/FLT/blob/86225c8a025d5407116db2fa120845c56600b885/blueprint/src/chapter/AdeleMiniproject.tex#L811)

@@ -1,13 +1,13 @@
 ---
 declaration: definition
 origin: cited
-lean: Cayley.Checker.domain, Cayley.Checker.frame, Cayley.Checker.corner, Cayley.Projective.Beats
+lean: Cayley.Checker.domain, Cayley.Checker.frame, Cayley.Checker.poseMin, Cayley.Projective.Beats
 statement: formalized
 ---
 
 # dom_leaf
 
-A domain leaf fixes a competing base $a$, a phase index $k$, a half-turn bit $e$ and a sign $\sigma\in\{-1,1\}$. At all 32 corners it tests
+A domain leaf fixes a competing base $a$, a phase index $k$, a half-turn bit $e$ and a sign $\sigma\in\{-1,1\}$. At each of the four corners of the viewing rectangle it tests whether every rotation in the box satisfies
 
 $$
 \sigma\langle N_e q_j(r)\widehat G_k,A_a\rangle
@@ -24,8 +24,8 @@ in the unscaled units of Definition [orbit_score](../../the-reduction/step-b-the
 
 ## Lean
 
-Formalized as [`Cayley.Checker.domain`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.domain), [`Cayley.Checker.frame`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.frame), [`Cayley.Checker.corner`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.corner), [`Cayley.Projective.Beats`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Projective.Beats).
+Formalized as [`Cayley.Checker.domain`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.domain), [`Cayley.Checker.frame`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.frame), [`Cayley.Checker.poseMin`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.poseMin), [`Cayley.Projective.Beats`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Projective.Beats).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 186](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/certificates.tex#L186)
+- [Noperthedron blueprint: chapters/certificates.tex, line 190](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/certificates.tex#L190)

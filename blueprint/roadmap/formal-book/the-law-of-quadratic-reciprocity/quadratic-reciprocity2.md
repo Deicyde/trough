@@ -91,4 +91,4 @@ Stated as [`book.quadratic_reciprocity.quadratic_reciprocity_2`](https://mo271.g
 
 ## Sources
 
-- [Formal Book blueprint: chapter/chapter05.tex, line 176](https://github.com/mo271/FormalBook/blob/7df264a4d5e57f9036acdf85f7a2702b3ad82a06/blueprint/src/chapter/chapter05.tex#L176)
+- [Formal Book blueprint: chapter/chapter05.tex, line 176](https://github.com/mo271/FormalBook/blob/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8/blueprint/src/chapter/chapter05.tex#L176)

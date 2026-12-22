@@ -69,4 +69,4 @@ Formalized as [`TileStructure.Forest.local_tree_control`](https://fpvandoorn.git
 
 ## Sources
 
-- [Carleson's theorem blueprint: chapter/main.tex, line 5743](https://github.com/fpvandoorn/carleson/blob/68ccba226f2feb7650426d19b363358700c0ed0d/blueprint/src/chapter/main.tex#L5743)
+- [Carleson's theorem blueprint: chapter/main.tex, line 5743](https://github.com/fpvandoorn/carleson/blob/e91a52f1c5450c5fae788716d161ccddac6f4391/blueprint/src/chapter/main.tex#L5743)

@@ -24,4 +24,4 @@ Formalized as [`KummerCriterion.mem_ringOfIntegers_of_conj_eq_self`](https://ric
 
 ## Sources
 
-- [Kummer's criterion blueprint: subsections/cm-splitting.tex, line 170](https://github.com/riccardobrasca/KummerCriterion/blob/1b8b231563de4adf7eba0321a22fc424f65843a8/blueprint/src/subsections/cm-splitting.tex#L170)
+- [Kummer's criterion blueprint: subsections/cm-splitting.tex, line 170](https://github.com/riccardobrasca/KummerCriterion/blob/624f47eb995c4a6c19b784c1dd73029c6fd10d31/blueprint/src/subsections/cm-splitting.tex#L170)

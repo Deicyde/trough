@@ -4,7 +4,7 @@
 
 > A collaborative, work-in-progress attempt to formalize [Proofs from THE BOOK](https://link.springer.com/book/10.1007/978-3-662-57265-8) using [Lean4](https://leanprover.github.io/lean4/doc/whatIsLean.html).
 
-Its blueprint, read at commit [7df264a4](https://github.com/mo271/FormalBook/tree/7df264a4d5e57f9036acdf85f7a2702b3ad82a06) (2026-10-27): one article for each of its 62 nodes whose Lean declarations it names and marks formalized, or in Mathlib. Its other 130 nodes have no article, and a section of only those is left out: the map records what the project contains, not what it plans. A statement for which the blueprint marks no proof `\leanok` says so. Dependencies are the blueprint's `\uses`: a statement's under *Depends on*, a proof's under *Proof depends on*.
+Its blueprint, read at commit [4e276c1f](https://github.com/mo271/FormalBook/tree/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8) (2026-12-18): one article for each of its 66 nodes whose Lean declarations it names and marks formalized, or in Mathlib. Its other 127 nodes have no article, and a section of only those is left out: the map records what the project contains, not what it plans. A statement for which the blueprint marks no proof `\leanok` says so. Dependencies are the blueprint's `\uses`: a statement's under *Depends on*, a proof's under *Proof depends on*.
 
 The text is the blueprint's, under its Apache-2.0 license: each page has a section's prose, remarks and examples in the blueprint's order, with each node's statement and proof where the node stands.
 
@@ -16,8 +16,10 @@ The text is the blueprint's, under its Apache-2.0 license: each page has a secti
 - [The spectral theorem and Hadamard's determinant problem](the-spectral-theorem-and-hadamards-determinant-p/README.md)
 - [Some irrational numbers](some-irrational-numbers/README.md)
 - [Four times $π^2/6$](four-times-2-6/README.md)
+- [Cauchy's rigidity theorem](cauchys-rigidity-theorem/README.md)
 - [Touching simplices](touching-simplices/README.md)
 - [In praise of inequalities](in-praise-of-inequalities/README.md)
 - [Pigeon-hole and double counting](pigeon-hole-and-double-counting/README.md)
 - [Three famous theorems on finite sets](three-famous-theorems-on-finite-sets/README.md)
 - [Of friends and politicians](of-friends-and-politicians/README.md)
+- [Probability makes counting (sometimes) easy](probability-makes-counting-sometimes-easy/README.md)

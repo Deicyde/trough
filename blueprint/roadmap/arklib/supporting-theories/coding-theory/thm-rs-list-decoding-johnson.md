@@ -25,4 +25,4 @@ Formalized as [`ReedSolomon.listDecodable_reedSolomon`](https://verified-zkevm.g
 
 ## Sources
 
-- [ArkLib blueprint: coding_theory/defs.tex, line 136](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/coding_theory/defs.tex#L136)
+- [ArkLib blueprint: coding_theory/defs.tex, line 136](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/coding_theory/defs.tex#L136)

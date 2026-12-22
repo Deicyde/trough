@@ -23,8 +23,8 @@ Here $L$ is $\lceil\delta/r\rceil$ plus $\lceil\ell/r\rceil$ for each encoded me
 - [Codec (Chiesa and Orrù 2025, adapted from Definition 4.1)](def-dsfs-codec.md)
 - [Decoder bias (Chiesa and Orrù 2025, Definition 4.1)](def-dsfs-decoder-bias.md)
 - [Nondegenerate rounds](def-dsfs-nondegenerate-rounds.md)
-- [Completeness](../definitions/part-02/def-completeness.md)
-- [NARG byte serialization](../the-fiat-shamir-transformation/def-narg-serializer.md)
+- [Completeness](../../definitions/part-02/def-completeness.md)
+- [NARG byte serialization](../../the-fiat-shamir-transformation/def-narg-serializer.md)
 
 ## Proof
 
@@ -36,4 +36,4 @@ Formalized as [`DuplexSpongeFS.duplex_sponge_fiat_shamir_payload_completeness`](
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/dsfs/transformation.tex, line 230](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/dsfs/transformation.tex#L230)
+- [ArkLib blueprint: oracle_reductions/dsfs/transformation.tex, line 230](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/oracle_reductions/dsfs/transformation.tex#L230)

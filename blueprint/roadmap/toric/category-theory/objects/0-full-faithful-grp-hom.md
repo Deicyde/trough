@@ -24,4 +24,4 @@ Formalized as [`CategoryTheory.Functor.FullyFaithful.homMulEquiv`](https://yaeld
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/1-2-obj.tex, line 62](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/1-2-obj.tex#L62)
+- [Toric varieties blueprint: chapters/1-2-obj.tex, line 62](https://github.com/YaelDillies/toric/blob/51130c693ef6772a89e7c4311e2edaa40ef68699/blueprint/src/chapters/1-2-obj.tex#L62)

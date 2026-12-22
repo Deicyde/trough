@@ -30,4 +30,4 @@ Formalized as [`Eq1729.L'`](https://teorth.github.io/equational_theories/docs/fi
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/1729.tex, line 115](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/1729.tex#L115)
+- [Equational Theories blueprint: chapter/1729.tex, line 115](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/blueprint/src/chapter/1729.tex#L115)

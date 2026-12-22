@@ -24,4 +24,4 @@ Stated as [`FLT.Bosses.B3_proof`](https://ImperialCollegeLondon.github.io/FLT/do
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch02reductions.tex, line 208](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/ch02reductions.tex#L208)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/ch02reductions.tex, line 208](https://github.com/ImperialCollegeLondon/FLT/blob/86225c8a025d5407116db2fa120845c56600b885/blueprint/src/chapter/ch02reductions.tex#L208)

@@ -24,4 +24,4 @@ Formalized as [`Γ2_generate`](https://thefundamentaltheor3m.github.io/Sphere-Pa
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 49](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/modular-forms.tex#L49)
+- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 49](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modular-forms.tex#L49)

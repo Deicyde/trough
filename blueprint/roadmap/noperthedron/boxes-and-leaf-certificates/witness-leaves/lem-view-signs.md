@@ -24,4 +24,4 @@ Formalized as [`Cayley.Checker.viewOK`](https://jcreedcmu.github.io/Noperthedron
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 86](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/certificates.tex#L86)
+- [Noperthedron blueprint: chapters/certificates.tex, line 86](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/certificates.tex#L86)

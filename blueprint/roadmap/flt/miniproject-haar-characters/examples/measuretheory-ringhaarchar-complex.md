@@ -28,4 +28,4 @@ Formalized as [`MeasureTheory.ringHaarChar_complex`](https://ImperialCollegeLond
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/HaarCharacterProject.tex, line 291](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/HaarCharacterProject.tex#L291)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/HaarCharacterProject.tex, line 291](https://github.com/ImperialCollegeLondon/FLT/blob/86225c8a025d5407116db2fa120845c56600b885/blueprint/src/chapter/HaarCharacterProject.tex#L291)

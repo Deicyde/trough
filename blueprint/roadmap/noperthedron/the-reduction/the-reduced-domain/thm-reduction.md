@@ -28,4 +28,4 @@ Formalized as [`Cayley.Projective.not_rupert_of_cover`](https://jcreedcmu.github
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/reduction.tex, line 273](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/reduction.tex#L273)
+- [Noperthedron blueprint: chapters/reduction.tex, line 273](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/reduction.tex#L273)

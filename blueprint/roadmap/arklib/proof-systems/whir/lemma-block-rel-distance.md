@@ -22,4 +22,4 @@ Stated as [`BlockRelDistance.relHammingDist_le_blockRelDistance`](https://verifi
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/whir.tex, line 295](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/whir.tex#L295)
+- [ArkLib blueprint: proof_systems/whir.tex, line 295](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/proof_systems/whir.tex#L295)

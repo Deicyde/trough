@@ -18,7 +18,7 @@ $$
 
 ## Depends on
 
-- [Public-coin IP structure (Chiesa and Yogev 2024, Definition 13.1.3)](../definitions/part-01/def-public-coin-ip-structure.md)
+- [Public-coin IP structure (Chiesa and Yogev 2024, Definition 13.1.3)](../../definitions/part-01/def-public-coin-ip-structure.md)
 
 ## Lean
 
@@ -26,4 +26,4 @@ Formalized as [`ProtocolSpec.Codec`](https://verified-zkevm.github.io/ArkLib/doc
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/dsfs/transformation.tex, line 7](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/dsfs/transformation.tex#L7)
+- [ArkLib blueprint: oracle_reductions/dsfs/transformation.tex, line 7](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/oracle_reductions/dsfs/transformation.tex#L7)

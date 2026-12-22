@@ -24,4 +24,4 @@ Formalized as [`CategoryTheory.Functor.essImage_overPost`](https://yaeldillies.g
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/1-1-over-cat.tex, line 38](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/1-1-over-cat.tex#L38)
+- [Toric varieties blueprint: chapters/1-1-over-cat.tex, line 38](https://github.com/YaelDillies/toric/blob/51130c693ef6772a89e7c4311e2edaa40ef68699/blueprint/src/chapters/1-1-over-cat.tex#L38)

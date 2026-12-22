@@ -19,4 +19,4 @@ Stated as [`MvPolynomial.eq_MLE_of_degreeOf_le_one_of_eval_zeroOne_eq`](https://
 
 ## Sources
 
-- [ArkLib blueprint: polynomials/defs.tex, line 14](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/polynomials/defs.tex#L14)
+- [ArkLib blueprint: polynomials/defs.tex, line 14](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/polynomials/defs.tex#L14)

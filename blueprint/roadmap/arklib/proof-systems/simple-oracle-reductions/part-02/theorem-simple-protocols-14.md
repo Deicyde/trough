@@ -19,4 +19,4 @@ Stated as [`ReduceClaim.reduction_completeness_of_imp`](https://verified-zkevm.g
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/simple_protocols.tex, line 326](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/simple_protocols.tex#L326)
+- [ArkLib blueprint: proof_systems/simple_protocols.tex, line 326](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/proof_systems/simple_protocols.tex#L326)

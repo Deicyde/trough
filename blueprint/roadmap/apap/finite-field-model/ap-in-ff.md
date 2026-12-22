@@ -153,4 +153,4 @@ Formalized as [`ap_in_ff`](https://yaeldillies.github.io/apap/docs/find/#doc/ap_
 
 ## Sources
 
-- [Kelley-Meka bound blueprint: chapter/ff.tex, line 3](https://github.com/YaelDillies/apap/blob/7ef26d9ffddbd9a8ee7a297e23712a7792e6ce93/blueprint/src/chapter/ff.tex#L3)
+- [Kelley-Meka bound blueprint: chapter/ff.tex, line 3](https://github.com/YaelDillies/apap/blob/ca703d2781333f2896032807a09c42fd6d792430/blueprint/src/chapter/ff.tex#L3)

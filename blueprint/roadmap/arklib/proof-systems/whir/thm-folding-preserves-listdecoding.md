@@ -32,4 +32,4 @@ Formalized as [`ProximityGap.iterated_folding_reflects_balls`](https://verified-
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/whir.tex, line 311](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/proof_systems/whir.tex#L311)
+- [ArkLib blueprint: proof_systems/whir.tex, line 311](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/proof_systems/whir.tex#L311)

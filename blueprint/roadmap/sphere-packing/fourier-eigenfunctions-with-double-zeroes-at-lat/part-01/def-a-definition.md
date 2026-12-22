@@ -38,4 +38,4 @@ Formalized as [`MagicFunction.a.RealIntegrals.a'`](https://thefundamentaltheor3m
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 65](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/construct-a-b.tex#L65)
+- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 65](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/construct-a-b.tex#L65)

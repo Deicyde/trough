@@ -28,4 +28,4 @@ Formalized as [`KummerCriterion.map_comap_eq_ringOfIntegers`](https://riccardobr
 
 ## Sources
 
-- [Kummer's criterion blueprint: subsections/cm-splitting.tex, line 44](https://github.com/riccardobrasca/KummerCriterion/blob/1b8b231563de4adf7eba0321a22fc424f65843a8/blueprint/src/subsections/cm-splitting.tex#L44)
+- [Kummer's criterion blueprint: subsections/cm-splitting.tex, line 44](https://github.com/riccardobrasca/KummerCriterion/blob/624f47eb995c4a6c19b784c1dd73029c6fd10d31/blueprint/src/subsections/cm-splitting.tex#L44)

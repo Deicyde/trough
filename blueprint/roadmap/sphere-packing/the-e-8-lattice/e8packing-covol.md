@@ -20,4 +20,4 @@ Formalized as [`E8Basis_volume`](https://thefundamentaltheor3m.github.io/Sphere-
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/E8-defs.tex, line 103](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/E8-defs.tex#L103)
+- [Sphere packing in dimension 8 blueprint: subsections/E8-defs.tex, line 103](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/E8-defs.tex#L103)

@@ -23,4 +23,4 @@ Stated as [`Law.MagmaLaw.Equation2_minimal`](https://teorth.github.io/equational
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/general_implications.tex, line 37](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/general_implications.tex#L37)
+- [Equational Theories blueprint: chapter/general_implications.tex, line 37](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/blueprint/src/chapter/general_implications.tex#L37)

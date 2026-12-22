@@ -24,4 +24,4 @@ Formalized as [`Cayley.θ₁_eq`](https://jcreedcmu.github.io/Noperthedron/docs/
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/data.tex, line 8](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/data.tex#L8)
+- [Noperthedron blueprint: chapters/data.tex, line 8](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/data.tex#L8)

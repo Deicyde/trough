@@ -17,7 +17,7 @@ Let $\varepsilon=2^{-60}$ and $E=\varepsilon\|w\|_1$. With the tabulated coordin
 
 ## Proof
 
-One packed comparison uses 90 slots of 320 bits to compare $q$ with all tabulated scores. The checker bounds the digits to prevent carries. At contact it requires a margin of $2E$ over every other vertex. Each score changes by at most $E$ under the coordinate errors. The vertex numerators are multiples of eight, so the blend is exact on the stored grid. Its error is a convex combination of endpoint errors.
+Pack each coordinate of the 90 tabulated vertices with weights $T^i$ for $T=2^{128}$. By linearity, one dot product gives the packed scores. Subtract these from the packed threshold, which is $q$ in each slot, or $q-2E$ at contact with the paired vertex exempted. In integer units the checker bounds each difference in absolute value by a number strictly below $T/2$. Adding $T/2$ per slot makes the high bit a sign test, as in Lemma [Packed corner pairs](../../quadratic-forms-on-a-box/lem-polar-packed.md). Each score changes by at most $E$ under the coordinate errors. The vertex numerators are multiples of eight, so the blend is exact on the stored grid. Its error is a convex combination of endpoint errors.
 
 ## Lean
 
@@ -25,4 +25,4 @@ Formalized as [`Cayley.Checker.supports`](https://jcreedcmu.github.io/Noperthedr
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 102](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/certificates.tex#L102)
+- [Noperthedron blueprint: chapters/certificates.tex, line 102](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/certificates.tex#L102)

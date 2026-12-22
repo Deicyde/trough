@@ -24,4 +24,4 @@ Formalized as [`Cayley.sin_θ₁_le_wedge`](https://jcreedcmu.github.io/Noperthe
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/data.tex, line 21](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/data.tex#L21)
+- [Noperthedron blueprint: chapters/data.tex, line 21](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/data.tex#L21)

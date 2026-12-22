@@ -30,4 +30,4 @@ Formalized as [`Extractor.Straightline`](https://verified-zkevm.github.io/ArkLib
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 585](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/defs.tex#L585)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 585](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/oracle_reductions/defs.tex#L585)

@@ -7,7 +7,7 @@ statement: formalized
 
 # Duplex-Sponge Fiat–Shamir (Chiesa and Orrù 2025, adapted from Construction 4.3)
 
-Given a public-coin IP $\mathrm{IP}=(\mathbf{P},\mathbf{V})$ with $\mathsf{k}$ rounds, each consisting of a prover message followed by a verifier message, a codec $\mathsf{cdc}=(\ell_{\mathbf{P}},\ell_{\mathbf{V}},\vec{\varphi},\vec{\psi})$ over $\Sigma$, and a nonnegative integer salt length $\delta$, define the duplex-sponge Fiat–Shamir argument $\mathsf{NARG}:=\mathsf{DSFS}[\mathrm{IP},\mathsf{cdc},\delta]$ as follows. The argument prover receives $(\mathbb{x},\mathbb{w})$ and returns a NARG string $\pi$; the argument verifier receives $(\mathbb{x},\pi)$ and returns a decision bit. Both have query access to $(h,p)$ sampled from [Ideal permutation oracle distribution (Chiesa and Orrù 2025, Definition 4.2)](def-dsfs-oracle-distribution.md); inverse queries are available to adversaries. In the paper construction, the underlying IP has no external oracle access, and messages and codec components are indexed by round. The Lean compiler also permits ambient oracles and general round schedules. Its default prover runs every round, including the final verifier message handler; the optimized prover of the paper is available separately. The verifier and proof representation are shared. The byte-facing argument serializes the NARG string below and rejects failed parses before making any oracle queries, as in [NARG byte serialization](../the-fiat-shamir-transformation/def-narg-serializer.md).
+Given a public-coin IP $\mathrm{IP}=(\mathbf{P},\mathbf{V})$ with $\mathsf{k}$ rounds, each consisting of a prover message followed by a verifier message, a codec $\mathsf{cdc}=(\ell_{\mathbf{P}},\ell_{\mathbf{V}},\vec{\varphi},\vec{\psi})$ over $\Sigma$, and a nonnegative integer salt length $\delta$, define the duplex-sponge Fiat–Shamir argument $\mathsf{NARG}:=\mathsf{DSFS}[\mathrm{IP},\mathsf{cdc},\delta]$ as follows. The argument prover receives $(\mathbb{x},\mathbb{w})$ and returns a NARG string $\pi$; the argument verifier receives $(\mathbb{x},\pi)$ and returns a decision bit. Both have query access to $(h,p)$ sampled from [Ideal permutation oracle distribution (Chiesa and Orrù 2025, Definition 4.2)](def-dsfs-oracle-distribution.md); inverse queries are available to adversaries. In the paper construction, the underlying IP has no external oracle access, and messages and codec components are indexed by round. The Lean compiler also permits ambient oracles and general round schedules. Its default prover runs every round, including the final verifier message handler; the optimized prover of the paper is available separately. The verifier and proof representation are shared. The byte-facing argument serializes the NARG string below and rejects failed parses before making any oracle queries, as in [NARG byte serialization](../../the-fiat-shamir-transformation/def-narg-serializer.md).
 
 *Non-interactive argument prover $\mathcal{P}^{h,p}(\mathbb{x},\mathbb{w})$:*
 
@@ -71,7 +71,7 @@ Here $\mathsf{send}_i$ and $\mathsf{receive}_i$ are the prover's `sendMessage` a
 - [Codec (Chiesa and Orrù 2025, adapted from Definition 4.1)](def-dsfs-codec.md)
 - [Ideal permutation oracle distribution (Chiesa and Orrù 2025, Definition 4.2)](def-dsfs-oracle-distribution.md)
 - [Duplex sponge in overwrite mode (Chiesa and Orrù 2025, Construction 3.3)](constr-dsfs-duplex-sponge.md)
-- [Public-coin IP structure (Chiesa and Yogev 2024, Definition 13.1.3)](../definitions/part-01/def-public-coin-ip-structure.md)
+- [Public-coin IP structure (Chiesa and Yogev 2024, Definition 13.1.3)](../../definitions/part-01/def-public-coin-ip-structure.md)
 
 ## Lean
 
@@ -79,4 +79,4 @@ Stated as [`InteractiveProver.duplexSpongeFiatShamir_sendMessage`](https://verif
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/dsfs/transformation.tex, line 83](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/dsfs/transformation.tex#L83)
+- [ArkLib blueprint: oracle_reductions/dsfs/transformation.tex, line 83](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/oracle_reductions/dsfs/transformation.tex#L83)

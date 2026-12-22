@@ -8,7 +8,7 @@ proof: formalized
 
 # ineqBnew
 
-[Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/modform-ineq.tex#L50) holds.
+[Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modform-ineq.tex#L50) holds.
 
 ## Depends on
 
@@ -22,7 +22,7 @@ $$
 \frac{F(it)}{G(it)} = Q(t) < \lim_{u \to 0^+} Q(u) = \frac{18}{\pi^2}
 $$
 
-and multiplying by $G(it) > 0$ (Lemma [F-G-pos](lemma-f-g-pos.md)), [Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/modform-ineq.tex#L50) follows.
+and multiplying by $G(it) > 0$ (Lemma [F-G-pos](lemma-f-g-pos.md)), [Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modform-ineq.tex#L50) follows.
 
 ## Lean
 
@@ -30,4 +30,4 @@ Formalized as [`FG_inequality_2`](https://thefundamentaltheor3m.github.io/Sphere
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modform-ineq.tex, line 223](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/9cc76ab7daf2fb673bdd8b27802f570042aaa890/blueprint/src/subsections/modform-ineq.tex#L223)
+- [Sphere packing in dimension 8 blueprint: subsections/modform-ineq.tex, line 223](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modform-ineq.tex#L223)

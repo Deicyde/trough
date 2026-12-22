@@ -23,4 +23,4 @@ Formalized as [`ProtocolSpec.FullTranscript.append`](https://verified-zkevm.gith
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/composition.tex, line 23](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/composition.tex#L23)
+- [ArkLib blueprint: oracle_reductions/composition.tex, line 23](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/oracle_reductions/composition.tex#L23)

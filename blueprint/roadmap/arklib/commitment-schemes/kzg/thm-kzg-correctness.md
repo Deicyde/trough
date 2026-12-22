@@ -19,4 +19,4 @@ Stated as [`KZG.verifyOpening_generateOpening`](https://verified-zkevm.github.io
 
 ## Sources
 
-- [ArkLib blueprint: commitments/kzg.tex, line 44](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/commitments/kzg.tex#L44)
+- [ArkLib blueprint: commitments/kzg.tex, line 44](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/commitments/kzg.tex#L44)

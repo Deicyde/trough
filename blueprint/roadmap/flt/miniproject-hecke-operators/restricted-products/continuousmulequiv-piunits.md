@@ -29,4 +29,4 @@ Formalized as [`ContinuousMulEquiv.piUnits`](https://ImperialCollegeLondon.githu
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/HeckeOperatorProject.tex, line 296](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/HeckeOperatorProject.tex#L296)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/HeckeOperatorProject.tex, line 296](https://github.com/ImperialCollegeLondon/FLT/blob/86225c8a025d5407116db2fa120845c56600b885/blueprint/src/chapter/HeckeOperatorProject.tex#L296)

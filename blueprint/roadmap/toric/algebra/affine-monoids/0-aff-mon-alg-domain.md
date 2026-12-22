@@ -29,4 +29,4 @@ Formalized as [`MonoidAlgebra.finiteType_of_fg`](https://yaeldillies.github.io/t
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/2-2-affine-monoids.tex, line 49](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/2-2-affine-monoids.tex#L49)
+- [Toric varieties blueprint: chapters/2-2-affine-monoids.tex, line 49](https://github.com/YaelDillies/toric/blob/51130c693ef6772a89e7c4311e2edaa40ef68699/blueprint/src/chapters/2-2-affine-monoids.tex#L49)

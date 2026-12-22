@@ -19,4 +19,4 @@ Formalized as [`Bialgebra.IsDiagonalizable`](https://yaeldillies.github.io/toric
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/2-3-hopf-algebras.tex, line 455](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/2-3-hopf-algebras.tex#L455)
+- [Toric varieties blueprint: chapters/2-3-hopf-algebras.tex, line 455](https://github.com/YaelDillies/toric/blob/51130c693ef6772a89e7c4311e2edaa40ef68699/blueprint/src/chapters/2-3-hopf-algebras.tex#L455)

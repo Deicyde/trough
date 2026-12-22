@@ -27,4 +27,4 @@ Formalized as [`Cayley.exists_rupPair`](https://jcreedcmu.github.io/Noperthedron
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/prelims.tex, line 55](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/prelims.tex#L55)
+- [Noperthedron blueprint: chapters/prelims.tex, line 55](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/prelims.tex#L55)

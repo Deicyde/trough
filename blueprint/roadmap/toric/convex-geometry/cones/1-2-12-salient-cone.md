@@ -19,4 +19,4 @@ Formalized as [`ConvexCone.Salient`](https://yaeldillies.github.io/toric/docs/fi
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/3-1-cones.tex, line 399](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/3-1-cones.tex#L399)
+- [Toric varieties blueprint: chapters/3-1-cones.tex, line 399](https://github.com/YaelDillies/toric/blob/51130c693ef6772a89e7c4311e2edaa40ef68699/blueprint/src/chapters/3-1-cones.tex#L399)

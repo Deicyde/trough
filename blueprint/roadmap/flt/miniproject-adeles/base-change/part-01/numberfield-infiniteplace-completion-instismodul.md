@@ -1,11 +1,11 @@
 ---
 declaration: theorem
 origin: cited
-lean: NumberField.InfinitePlace.Completion.instIsModuleTopologyValEqComapAlgebraMap_fLT
+lean: NumberField.InfinitePlace.Completion.instIsModuleTopologyCompletionExtension
 statement: formalized
 ---
 
-# NumberField.InfinitePlace.Completion.instIsModuleTopologyValEqComapAlgebraMap_fLT
+# NumberField.InfinitePlace.Completion.instIsModuleTopologyCompletionExtension
 
 If $w \mid v$ is an infinite place of $L$ lying above the infinite place $v$ of $K$, then $L_w$ has the $K_v$-module topology.
 
@@ -19,8 +19,8 @@ Because $L_w$ is a finite-dimensional normed $K_v$ vector space, there exists a 
 
 ## Lean
 
-Stated as [`NumberField.InfinitePlace.Completion.instIsModuleTopologyValEqComapAlgebraMap_fLT`](https://ImperialCollegeLondon.github.io/FLT/docs/find/#doc/NumberField.InfinitePlace.Completion.instIsModuleTopologyValEqComapAlgebraMap_fLT); the blueprint marks no proof of it as formalized.
+Stated as [`NumberField.InfinitePlace.Completion.instIsModuleTopologyCompletionExtension`](https://ImperialCollegeLondon.github.io/FLT/docs/find/#doc/NumberField.InfinitePlace.Completion.instIsModuleTopologyCompletionExtension); the blueprint marks no proof of it as formalized.
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/AdeleMiniproject.tex, line 799](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/AdeleMiniproject.tex#L799)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/AdeleMiniproject.tex, line 799](https://github.com/ImperialCollegeLondon/FLT/blob/86225c8a025d5407116db2fa120845c56600b885/blueprint/src/chapter/AdeleMiniproject.tex#L799)

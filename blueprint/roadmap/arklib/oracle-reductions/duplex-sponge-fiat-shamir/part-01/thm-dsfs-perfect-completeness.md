@@ -24,8 +24,8 @@ $$
 ## Depends on
 
 - [Duplex-Sponge Fiat–Shamir (Chiesa and Orrù 2025, adapted from Construction 4.3)](constr-dsfs-transformation.md)
-- [Completeness](../definitions/part-02/def-completeness.md)
-- [NARG byte serialization](../the-fiat-shamir-transformation/def-narg-serializer.md)
+- [Completeness](../../definitions/part-02/def-completeness.md)
+- [NARG byte serialization](../../the-fiat-shamir-transformation/def-narg-serializer.md)
 
 ## Proof
 
@@ -37,4 +37,4 @@ Formalized as [`DuplexSpongeFS.duplex_sponge_fiat_shamir_perfect_completeness`](
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/dsfs/transformation.tex, line 180](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/dsfs/transformation.tex#L180)
+- [ArkLib blueprint: oracle_reductions/dsfs/transformation.tex, line 180](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/oracle_reductions/dsfs/transformation.tex#L180)

@@ -25,4 +25,4 @@ Formalized as [`Cayley.Projective.norm_delta`](https://jcreedcmu.github.io/Noper
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/data.tex, line 74](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/data.tex#L74)
+- [Noperthedron blueprint: chapters/data.tex, line 74](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/data.tex#L74)

@@ -31,4 +31,4 @@ Formalized as [`AlgebraicGeometry.Scheme.full_diagFunctor`](https://yaeldillies.
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/4-2-diag.tex, line 59](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/4-2-diag.tex#L59)
+- [Toric varieties blueprint: chapters/4-2-diag.tex, line 59](https://github.com/YaelDillies/toric/blob/51130c693ef6772a89e7c4311e2edaa40ef68699/blueprint/src/chapters/4-2-diag.tex#L59)

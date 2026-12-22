@@ -26,4 +26,4 @@ Stated as [`Reduction.append_completeness_of_pure_verifiers`](https://verified-z
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/composition.tex, line 127](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/oracle_reductions/composition.tex#L127)
+- [ArkLib blueprint: oracle_reductions/composition.tex, line 127](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/oracle_reductions/composition.tex#L127)

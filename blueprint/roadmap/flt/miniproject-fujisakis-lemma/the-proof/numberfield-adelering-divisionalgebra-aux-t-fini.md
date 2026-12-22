@@ -28,4 +28,4 @@ Formalized as [`NumberField.AdeleRing.DivisionAlgebra.Aux.T_finite`](https://Imp
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/FujisakiProject.tex, line 228](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/blueprint/src/chapter/FujisakiProject.tex#L228)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/FujisakiProject.tex, line 228](https://github.com/ImperialCollegeLondon/FLT/blob/86225c8a025d5407116db2fa120845c56600b885/blueprint/src/chapter/FujisakiProject.tex#L228)

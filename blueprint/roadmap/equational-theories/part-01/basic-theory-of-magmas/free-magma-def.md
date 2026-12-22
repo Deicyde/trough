@@ -19,4 +19,4 @@ Formalized as [`FreeMagma`](https://teorth.github.io/equational_theories/docs/fi
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/intro.tex, line 19](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/blueprint/src/chapter/intro.tex#L19)
+- [Equational Theories blueprint: chapter/intro.tex, line 19](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/blueprint/src/chapter/intro.tex#L19)

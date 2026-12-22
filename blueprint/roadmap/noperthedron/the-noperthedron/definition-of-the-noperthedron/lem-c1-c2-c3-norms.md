@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: Noperthedron.c1_norm_one, Noperthedron.c2_norm_bound, Noperthedron.c3_norm_bound
+lean: Noperthedron.C₁_norm_one, Noperthedron.C₂_norm_bound, Noperthedron.C₃_norm_bound
 statement: formalized
 proof: formalized
 ---
@@ -20,8 +20,8 @@ Trivial arithmetic.
 
 ## Lean
 
-Formalized as [`Noperthedron.c1_norm_one`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Noperthedron.c1_norm_one), [`Noperthedron.c2_norm_bound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Noperthedron.c2_norm_bound), [`Noperthedron.c3_norm_bound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Noperthedron.c3_norm_bound).
+Formalized as [`Noperthedron.C₁_norm_one`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Noperthedron.C₁_norm_one), [`Noperthedron.C₂_norm_bound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Noperthedron.C₂_norm_bound), [`Noperthedron.C₃_norm_bound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Noperthedron.C₃_norm_bound).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/noperthedron.tex, line 27](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/noperthedron.tex#L27)
+- [Noperthedron blueprint: chapters/noperthedron.tex, line 27](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/noperthedron.tex#L27)

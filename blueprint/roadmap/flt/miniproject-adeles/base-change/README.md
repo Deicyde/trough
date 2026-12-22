@@ -35,7 +35,7 @@ So let $w$ be a nonzero prime ideal of $B$. Say $w$ lies over $v$, a prime ideal
 - [NumberField.InfinitePlace.Completion.baseChange](part-01/numberfield-infiniteplace-completion-basechange.md)
 - [NumberField.InfinitePlace.Completion.baseChange_surjective](part-01/numberfield-infiniteplace-completion-basechange-2.md)
 - [NumberField.InfinitePlace.Completion.baseChange_injective](part-01/numberfield-infiniteplace-completion-basechange-3.md)
-- [NumberField.InfinitePlace.Completion.instIsModuleTopologyValEqComapAlgebraMap_fLT](part-01/numberfield-infiniteplace-completion-instismodul.md)
+- [NumberField.InfinitePlace.Completion.instIsModuleTopologyCompletionExtension](part-01/numberfield-infiniteplace-completion-instismodul.md)
 
 ## [NumberField.InfinitePlace.Comple… to NumberField.AdeleRing.baseChange…](part-02/README.md)
 

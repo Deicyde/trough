@@ -24,4 +24,4 @@ Formalized as [`Cayley.cayleyMatrix_mem_SO3`](https://jcreedcmu.github.io/Nopert
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/cayley.tex, line 34](https://github.com/jcreedcmu/Noperthedron/blob/2a9baf700dd7f84176d40400c431b7ff6ba09545/blueprint/src/chapters/cayley.tex#L34)
+- [Noperthedron blueprint: chapters/cayley.tex, line 34](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/cayley.tex#L34)

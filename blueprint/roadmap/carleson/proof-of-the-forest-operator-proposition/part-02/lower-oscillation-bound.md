@@ -48,4 +48,4 @@ Formalized as [`TileStructure.Forest.lower_oscillation_bound`](https://fpvandoor
 
 ## Sources
 
-- [Carleson's theorem blueprint: chapter/main.tex, line 5929](https://github.com/fpvandoorn/carleson/blob/68ccba226f2feb7650426d19b363358700c0ed0d/blueprint/src/chapter/main.tex#L5929)
+- [Carleson's theorem blueprint: chapter/main.tex, line 5929](https://github.com/fpvandoorn/carleson/blob/e91a52f1c5450c5fae788716d161ccddac6f4391/blueprint/src/chapter/main.tex#L5929)

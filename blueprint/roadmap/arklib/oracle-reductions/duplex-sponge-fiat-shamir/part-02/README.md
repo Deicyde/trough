@@ -1,0 +1,46 @@
+---
+navigation: transparent
+---
+
+# Logged DSFS hybrids (Chiesa and… to Adaptive zero knowledge with a…
+
+- [Logged DSFS hybrids (Chiesa and Orrù 2025, Section 5, Figure 4)](lem-dsfs-interaction-logged-hybrids.md)
+- [DSFS soundness (Chiesa and Orrù 2025, adapted from Theorem 6.1)](thm-dsfs-interaction-soundness.md)
+
+[Comparison with ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Theorem 6.1)] [DSFS soundness (Chiesa and Orrù 2025, adapted from Theorem 6.1)](thm-dsfs-interaction-soundness.md) differs from ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Theorem 6.1) as follows.
+
+- The codec is static. The encoded length and the encoder or decoder at each position do not vary with earlier prover messages. Soundness uses a set of input statements and a set of output statements. The input statement type is finite and inhabited because the ideal world samples the entire hash function.
+- Rate alignment is an extra hypothesis of the formalization. On schedules with inhabited message types it follows from alternation, as in the round model of ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536)), together with positive encoded prover-message lengths, a condition that the source does not state.
+- The state-restoration games of the source are already salted, with a salt string at every round, and ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Theorem 6.1) evaluates the state-restoration error at salt size $\delta\log|\Sigma|$. Here the premise is state-restoration soundness of the salted verifier at salt length $\delta$: one salt is a prover message before the first move and enters the key of every verifier message. A premise without a salt would not suffice. If the statement type is a singleton and a one-verifier message verifier accepts iff a uniform bit is zero, the unsalted state-restoration error is $1/2$ at every budget, while a prover that tries $t$ salts succeeds with probability about $1-2^{-t}$.
+- As in the source, one budget counts hash, forward and inverse queries together, and the optional `ambientCounts` parameter lets the caller include selected ambient oracle queries in both the DSFS adversary budget and the salted Fiat–Shamir / state-restoration premise; private coins and uncounted ambient queries remain unbudgeted. The decoder-bias term is the source's.
+- The soundness proof compares failure-event probabilities directly. The logged statistical-distance comparison appears in [Logged DSFS hybrids (Chiesa and Orrù 2025, Section 5, Figure 4)](lem-dsfs-interaction-logged-hybrids.md). The soundness bound has collision term $(t+L)^2/|\Sigma|^{c}$ with $L=1+\lceil\delta/r\rceil+L'$, where $L'$ counts the message and verifier message blocks. The main lemma of the source has the collision term $(7t^2+28(L'+1)t+14(L'+1)^2-3t-13(L'+1))/(2|\Sigma|^{c})$, and its Theorem 6.1 states $25t^2/|\Sigma|^{c}$, where $t=t$ is the budget. Without salt blocks and with $t\ge1$, the term here is at most the main-lemma term, and whenever $L\le4t$ (for instance at $t=L=2$, where $(2+2)^2=16\le25\cdot2^2=100$) it is at most $25t^2/|\Sigma|^{c}$, whereas for $L>4t$ it exceeds $25t^2/|\Sigma|^{c}$. The count $L$ includes the verifier's $\lceil\delta/r\rceil$ salt-absorption calls, which the source's count of verifier queries does not list. This comparison uses the March 27, 2026 revision of ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536)) (IACR ePrint 2025/536).
+- No running time is claimed. The translated prover recovers prover messages by a finite BackTrack scan, cursor replay and the parser `Codec.parse`. Classical key equality and finite decoder-fiber enumeration remain noncomputable in Lean.
+
+- [DSFS extractor](def-dsfs-interaction-extractor.md)
+- [Extraction hybrids](lem-dsfs-interaction-direct-extraction.md)
+- [Decoder-bias hop and translated prover for extraction](lem-dsfs-interaction-extraction-fiat-shamir.md)
+- [DSFS knowledge soundness (Chiesa and Orrù 2025, adapted from Theorem 6.2)](thm-dsfs-interaction-knowledge-soundness.md)
+
+[Comparison with ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Theorem 6.2)] The differences listed in rem:dsfs_interaction_soundness_comparison apply. In addition:
+
+- Every verifier message has positive encoded length, so that the DSFS verifier queries the word of every verifier message and leaves the same word cache as the direct verifier. This is an extra hypothesis of the formalization, which ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536)) does not state. The soundness theorem allows zero encoded lengths.
+- The theorem covers straight-line (non-rewinding) extractors only (the non-rewinding corollary of ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Theorem 6.2), rather than its rewinding case). The headline extractor `d2sExtractor` makes no public sponge query and forwards only $E$'s ambient queries, while `NARG.Verifier.knowledgeSoundnessWith` is unmeasured (no running-time or resource-cost bound, and no standalone ambient-query or private-coin bound lemma is stated for `d2sExtractor`). Moreover, ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Definition 3.6) defines a deterministic extractor without the verifier's query trace $\mathrm{tr}_V$, whereas ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Construction 6.3) passes $\mathrm{tr}_V$ as well; our extractor interface follows Construction 6.3 and additionally reads private coins to complete words from the rate units in the trace.
+- The codec supplies a partial message parser `Codec.parse` with a round-trip law. The headline extractor `d2sExtractor` (together with `TraceTransform.d2sTrace` and `parseSqueezeKey`) is computable in Lean, while the internal reduction helpers (`dsfsExtractor`, `d2sProver`, `translatedProver`, `translatedProverWithOutput`, and `uniformElement`) remain noncomputable due to classical key equality and finite decoder-fiber sampling.
+
+## Zero Knowledge of the Interaction-Layer Compiler
+
+This section concerns the interaction-layer compiler of [Interaction-layer DSFS compiler (Chiesa and Orrù 2025, adapted from Construction 4.3)](../part-01/def-dsfs-interaction-compiler.md). Fix a reduction over a protocol tree with ambient oracles, a codec over a finite alphabet $\Sigma$ with $q=|\Sigma|$, sponge rate $r$ and capacity $c$, and salt length $\delta$.
+
+- [Nondegenerate rounds](def-dsfs-interaction-nondegenerate.md)
+- [Decoder bias along a path](def-dsfs-interaction-decoder-bias.md)
+- [Zero-knowledge simulator (Chiesa and Orrù 2025, adapted from Construction 7.5)](def-dsfs-interaction-zk-simulator.md)
+- [Adaptive zero knowledge of the compiled reduction](def-dsfs-interaction-zk.md)
+- [Honest permutation budget](def-dsfs-interaction-honest-budget.md)
+- [Real to programmed (Chiesa and Orrù 2025, adapted from Claims 7.6–7.8)](lem-dsfs-interaction-first-hybrid.md)
+- [Programmed to simulated (Chiesa and Orrù 2025, adapted from Claims 7.9–7.11)](lem-dsfs-interaction-second-hybrid.md)
+- [Adaptive zero knowledge (Chiesa and Orrù 2025, adapted from Theorem 7.1)](thm-dsfs-interaction-zero-knowledge.md)
+- [Adaptive zero knowledge with a full-salt or first-message bound](thm-dsfs-interaction-zk-entropy.md)
+
+[Comparison with ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Theorem 7.1) and paper errata resolved] The formalization resolves four errata in the March 27, 2026 ePrint text: (i) ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Theorem 7.1) prints $\max_i \varepsilon_{\mathrm{cdc},i}$, whereas ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Claim 7.10) proves the sum $\sum_i \varepsilon_{\mathrm{cdc},i}$ (the maximum is false for repeated biased rounds); (ii) ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Claim 7.6) prints a collision term that vanishes at $Q = 0$, whereas honest capacity collisions still occur at $Q = 0$ and contribute $H(2Q+H)/q^{c}$; (iii) ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Claim 7.7, Case 2) claims salt-guessing error $Q/q^{\min\{\delta, c\}}$ without a capacity-collision term, whereas multi-block salt chains require charging capacity collisions—formalized here via two provable variants, the first-block bound ([Adaptive zero knowledge (Chiesa and Orrù 2025, adapted from Theorem 7.1)](thm-dsfs-interaction-zero-knowledge.md)) and the full-salt forest bound ([Adaptive zero knowledge with a full-salt or first-message bound](thm-dsfs-interaction-zk-entropy.md)); and (iv) in ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), §7.2), `ProgramBlocks` steps 4 and 7 sample an extra padding block and reset the cursor to $0$ when $r \mid \ell_V(i)$, contradicting ([Chiesa and Orrù 2025](https://eprint.iacr.org/2025/536), Construction 3.3).
+
+Regarding scope, the honest budget includes the salt and all moves of the branch, and only the chooser's forward and inverse permutation queries enter the error expression. The theorems use a uniform salt, uniform decoder preimages, a single-proof adaptive game, and a stateless ambient world (the source honest-verifier experiment starts with fresh ambient state, while the compiled prover shares its ambient world with the distinguisher). All bounds are concrete for one fixed configuration.

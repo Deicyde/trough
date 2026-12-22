@@ -25,4 +25,4 @@ Formalized as [`OracleSpec.loggingOracle`](https://verified-zkevm.github.io/ArkL
 
 ## Sources
 
-- [ArkLib blueprint: vcv/defs.tex, line 94](https://github.com/Verified-zkEVM/ArkLib/blob/deda46959a269473aa40b40a587028b86041a274/blueprint/src/vcv/defs.tex#L94)
+- [ArkLib blueprint: vcv/defs.tex, line 94](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/vcv/defs.tex#L94)
