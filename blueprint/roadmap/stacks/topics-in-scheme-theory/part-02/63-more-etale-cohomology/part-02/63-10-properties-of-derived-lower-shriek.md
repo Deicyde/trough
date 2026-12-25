@@ -1,14 +1,14 @@
 ---
 declaration: section
 origin: cited
-lean: Stacks.EtaleCohomology.preservesColimitsOfShape_derivedLowerShriekUnbounded, Stacks.EtaleCohomology.preservesColimit_derivedLowerShriek_of_isGE, Stacks.EtaleCohomology.DerivedUpperShriek.preservesColimit_derivedLowerShriek_of_isGE, Stacks.EtaleCohomology.DerivedUpperShriek.preservesColimitsOfShape_derivedLowerShriek, Stacks.EtaleCohomology.DerivedUpperShriek.CompactificationData.preservesColimitsOfShape_derivedLowerShriek, Stacks.Cohomology.Localization.preservesColimitsOfSize_derivedExtensionByZero, Stacks.EtaleCohomology.exists_bounded_derivedLowerShriek, AlgebraicGeometry.SmallEtale.nonempty_derivedLowerShriek_iso_fShriek
+lean: Stacks.EtaleCohomology.preservesColimitsOfShape_derivedLowerShriekUnbounded, Stacks.EtaleCohomology.preservesColimit_derivedLowerShriek_of_isGE, Stacks.EtaleCohomology.DerivedUpperShriek.preservesColimit_derivedLowerShriek_of_isGE, Stacks.EtaleCohomology.DerivedUpperShriek.preservesColimitsOfShape_derivedLowerShriek, Stacks.EtaleCohomology.DerivedUpperShriek.CompactificationData.preservesColimitsOfShape_derivedLowerShriek, Stacks.Cohomology.Localization.preservesColimitsOfSize_derivedExtensionByZero, Stacks.EtaleCohomology.exists_bounded_derivedLowerShriek, Stacks.EtaleCohomology.exists_distTriang_derivedLowerShriek_mayerVietoris
 statement: formalized
 proof: formalized
 ---
 
 # 63.10 Properties of derived lower shriek
 
-Section 63.10 of the Stacks Project, [Tag 0G28](https://stacks.math.columbia.edu/tag/0G28). 9 tags here are carried by 26 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
+Section 63.10 of the Stacks Project, [Tag 0G28](https://stacks.math.columbia.edu/tag/0G28). 8 tags here are carried by 24 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 
 ## Tag 0G29, a lemma
 
@@ -193,55 +193,6 @@ theorem exists_bounded_derivedLowerShriek [CompactSpace Y] :
           (∀ a : ℤ, E.IsGE a → ((derivedLowerShriekUnbounded.{u, 0} f j Λ).obj E).IsGE a) ∧
           ∀ b : ℤ, E.IsLE b →
             ((derivedLowerShriekUnbounded.{u, 0} f j Λ).obj E).IsLE (b + N))
-```
-
-## Tag 0GKM, a lemma
-
-[Tag 0GKM](https://stacks.math.columbia.edu/tag/0GKM) in the Stacks Project.
-
-**`AlgebraicGeometry.SmallEtale.nonempty_derivedLowerShriek_iso_fShriek`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Etale/DerivedLowerShriekCompactificationComparison.lean, line 421](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Etale/DerivedLowerShriekCompactificationComparison.lean#L421). The attribute's comment: “Rf\_! on D⁺\_tors(X\_étale, Λ), any ring Λ, any compactification”.
-
-> **Stacks 0GKM** for the functors `Rf_! : D⁺_tors(X_étale, Λ) ⥤ D⁺_tors(Y_étale, Λ)` of
-> Stacks 0F7H. Let `f : X ⟶ Y` be a quasi-finite separated morphism of schemes with `Y`
-> quasi-compact and quasi-separated (so `X` is too), and `Λ` a ring. For every compactification
-> `j : X ⟶ X̄` of `X` over `Y`, the functor `Rf_! = R f̄_* ∘ j_!` agrees with the restriction to
-> `D⁺_tors(X_étale, Λ)` of the functor `f_! : D(X_étale, Λ) ⥤ D(Y_étale, Λ)` of Stacks 0F5M.
->
-> The direct image with compact support `f_!` of Stacks 0F6R is constructed on the small étale sites
-> of a big étale site `B` (Stacks 021A); it is read on Mathlib's small étale sites, where `Rf_!`
-> lives, through `AlgebraicGeometry.SmallEtale.etaleModulesFShriek`, and any big étale site
-> containing `X` and `Y` may be used (one exists: `AlgebraicGeometry.BigEtaleSite.ofSet`).
-> Quasi-finiteness is Stacks 02NG: locally quasi-finite, locally of finite type and quasi-compact
-> together.
-
-```lean
-theorem nonempty_derivedLowerShriek_iso_fShriek (j : CompactificationOf (Over.mk f)) :
-    Nonempty ((isTorsionPlus.{u, u} Λ X).ι ⋙ derivedLowerShriek.{u, u} f j Λ ⋙
-        DerivedCategory.Plus.ι ≅
-      (isTorsionPlus.{u, u} Λ X).ι ⋙ DerivedCategory.Plus.ι ⋙
-        (etaleModulesFShriek B Λ
-          (ObjectProperty.homMk f : B.obj X hX ⟶ B.obj Y hY)).mapDerivedCategory)
-```
-
-**`AlgebraicGeometry.SmallEtale.nonempty_derivedLowerShriekUnbounded_iso_fShriek`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Etale/DerivedLowerShriekCompactificationComparison.lean, line 447](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Etale/DerivedLowerShriekCompactificationComparison.lean#L447). The attribute's comment: “Rf\_! on D(X\_étale, Λ), Λ a torsion ring, any compactification”.
-
-> **Stacks 0GKM** for the functors `Rf_! : D(X_étale, Λ) ⥤ D(Y_étale, Λ)` of Stacks 0F7H,
-> `Λ` a torsion ring. Let `f : X ⟶ Y` be a quasi-finite separated morphism of schemes with `Y`
-> quasi-compact and quasi-separated (so `X` is too). For every compactification `j : X ⟶ X̄` of
-> `X` over `Y`, the functor `Rf_! = R f̄_* ∘ j_!` agrees with the functor
-> `f_! : D(X_étale, Λ) ⥤ D(Y_étale, Λ)` of Stacks 0F5M.
->
-> As in `AlgebraicGeometry.SmallEtale.nonempty_derivedLowerShriek_iso_fShriek`, `f_!` is read on
-> Mathlib's small étale sites through `AlgebraicGeometry.SmallEtale.etaleModulesFShriek`, for any
-> big étale site containing `X` and `Y`. A torsion ring is one in which `m • 1 = 0` for some
-> `m > 0`.
-
-```lean
-theorem nonempty_derivedLowerShriekUnbounded_iso_fShriek (hΛ : ∃ m : ℕ, 0 < m ∧ (m : Λ) = 0)
-    (j : CompactificationOf (Over.mk f)) :
-    Nonempty (derivedLowerShriekUnbounded.{u, u} f j Λ ≅
-      (etaleModulesFShriek B Λ
-        (ObjectProperty.homMk f : B.obj X hX ⟶ B.obj Y hY)).mapDerivedCategory)
 ```
 
 ## Tag 0GKN, a lemma

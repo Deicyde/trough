@@ -1,7 +1,7 @@
 ---
 declaration: section
 origin: cited
-lean: Stacks.EtaleCohomology.bijective_etaleCohomologyRestrictionMap_scalarExtensionFst_of_isProper, Stacks.EtaleCohomology.isZero_rightDerived_etaleModuleDirectImage_of_isIntegralHom, Stacks.EtaleCohomology.ProperFibreDimension.isZero_rightDerived_etaleAbelianDirectImage_of_isProper, Stacks.EtaleCohomology.isZero_rightDerived_etaleAbelianDirectImage_of_isProper, Stacks.EtaleCohomology.isIso_etaleModuleDerivedBaseChangeUnbounded_app_of_isProper, Stacks.EtaleCohomology.DerivedTensorConstant.nonempty_derivedSections_tensor_derivedConstantSheaf_iso, Stacks.EtaleCohomology.isIso_etalePushforwardProjectionMap_of_isProper_of_isGE
+lean: Stacks.EtaleCohomology.isZero_rightDerived_etaleModuleDirectImage_of_isIntegralHom, Stacks.EtaleCohomology.ProperFibreDimension.isZero_rightDerived_etaleAbelianDirectImage_of_isProper, Stacks.EtaleCohomology.isZero_rightDerived_etaleAbelianDirectImage_of_isProper, Stacks.EtaleCohomology.isIso_etaleModuleDerivedBaseChangeUnbounded_app_of_isProper, Stacks.EtaleCohomology.bijective_etaleCohomologyRestrictionMap_scalarExtensionFst_of_isProper, Stacks.EtaleCohomology.DerivedTensorConstant.nonempty_derivedSections_tensor_derivedConstantSheaf_iso, Stacks.EtaleCohomology.isIso_etalePushforwardProjectionMap_of_isProper_of_isGE
 statement: formalized
 proof: formalized
 ---
@@ -9,28 +9,6 @@ proof: formalized
 # 59.92 Applications of proper base change
 
 Section 59.92 of the Stacks Project, [Tag 0A5I](https://stacks.math.columbia.edu/tag/0A5I). 5 tags here are carried by 6 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [d759079e](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
-
-## Tag 0DDG, a lemma
-
-[Tag 0DDG](https://stacks.math.columbia.edu/tag/0DDG) in the Stacks Project.
-
-**`Stacks.EtaleCohomology.bijective_etaleCohomologyRestrictionMap_scalarExtensionFst_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ProperBaseChange/SeparablyClosedFieldExtension.lean, line 194](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ProperBaseChange/SeparablyClosedFieldExtension.lean#L194).
-
-> **Stacks Project, Tag 0DDG.** Let `K/k` be an extension of separably closed fields, `X` a
-> proper scheme over `k` (`f : X ⟶ Spec k` proper) and `F` a torsion abelian sheaf on `X_étale`.
-> Then the restriction map `H^q_étale(X, F) ⟶ H^q_étale(X_K, F|_{X_K})` along the projection
-> `X_K = X ×_{Spec k} Spec K ⟶ X` is bijective for every `q ≥ 0`, with `Ext` computed in any
-> universe `w`.
-
-```lean
-theorem bijective_etaleCohomologyRestrictionMap_scalarExtensionFst_of_isProper
-    [HasExt.{w} (Sheaf X.smallEtaleTopology AddCommGrpCat.{u + 1})]
-    [HasExt.{w} (Sheaf (scalarExtension k K f).smallEtaleTopology AddCommGrpCat.{u + 1})]
-    (F : Sheaf X.smallEtaleTopology AddCommGrpCat.{u + 1})
-    (hF : Stacks.Torsion.torsionSheafProperty X.smallEtaleTopology F) (q : ℕ) :
-    Function.Bijective
-      (etaleCohomologyRestrictionMap.{u, 0, w} (scalarExtensionFst k K f) F q)
-```
 
 ## Tag 095U, a lemma
 
@@ -113,6 +91,28 @@ theorem isIso_etaleModuleDerivedBaseChangeUnbounded_app_of_isProper (Λ : Type) 
     {g : Y' ⟶ Y} {g' : X' ⟶ X} {f' : X' ⟶ Y'} (sq : IsPullback g' f' f g)
     (E : DerivedCategory (EtaleModules Λ X)) :
     IsIso ((etaleModuleDerivedBaseChangeUnbounded Λ f g g' f' sq.w).app E)
+```
+
+## Tag 0DDG, a lemma
+
+[Tag 0DDG](https://stacks.math.columbia.edu/tag/0DDG) in the Stacks Project.
+
+**`Stacks.EtaleCohomology.bijective_etaleCohomologyRestrictionMap_scalarExtensionFst_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ProperBaseChange/SeparablyClosedFieldExtension.lean, line 194](https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ProperBaseChange/SeparablyClosedFieldExtension.lean#L194).
+
+> **Stacks Project, Tag 0DDG.** Let `K/k` be an extension of separably closed fields, `X` a
+> proper scheme over `k` (`f : X ⟶ Spec k` proper) and `F` a torsion abelian sheaf on `X_étale`.
+> Then the restriction map `H^q_étale(X, F) ⟶ H^q_étale(X_K, F|_{X_K})` along the projection
+> `X_K = X ×_{Spec k} Spec K ⟶ X` is bijective for every `q ≥ 0`, with `Ext` computed in any
+> universe `w`.
+
+```lean
+theorem bijective_etaleCohomologyRestrictionMap_scalarExtensionFst_of_isProper
+    [HasExt.{w} (Sheaf X.smallEtaleTopology AddCommGrpCat.{u + 1})]
+    [HasExt.{w} (Sheaf (scalarExtension k K f).smallEtaleTopology AddCommGrpCat.{u + 1})]
+    (F : Sheaf X.smallEtaleTopology AddCommGrpCat.{u + 1})
+    (hF : Stacks.Torsion.torsionSheafProperty X.smallEtaleTopology F) (q : ℕ) :
+    Function.Bijective
+      (etaleCohomologyRestrictionMap.{u, 0, w} (scalarExtensionFst k K f) F q)
 ```
 
 ## Tag 0F0E, a lemma

@@ -9,7 +9,7 @@ The items of SGA 2 that a declaration of an article carries, numbered as printed
 ### Exposé II
 
 - (Corollary4): [51.2 Generalities](../../topics-in-scheme-theory/part-01/51-local-cohomology/part-01/51-2-generalities.md) (“(4.2)”), [51.8 Finiteness of pushforwards, I](../../topics-in-scheme-theory/part-01/51-local-cohomology/part-01/51-8-finiteness-of-pushforwards-i.md) (“(4.2)”; “(4.2), (4.3)”; “special case”)
-- (Lemma9): [15.93 Derived Completion](../../preliminaries/part-01/15-more-on-algebra/part-06/15-93-derived-completion.md) (“partial”)
+- (Lemma9): [15.94 Derived Completion](../../preliminaries/part-01/15-more-on-algebra/part-06/15-94-derived-completion.md) (“partial”)
 - (Theorem6): [30.10 Coherent sheaves on Noetherian schemes](../../schemes/30-cohomology-of-schemes/part-01/30-10-coherent-sheaves-on-noetherian-schemes.md) (“b)”)
 
 ### Exposé III
@@ -31,19 +31,19 @@ The items of SGA 2 that a declaration of an article carries, numbered as printed
 ### Exposé IV
 
 - (2.2): [47.3 Injective modules](../../topics-in-scheme-theory/part-01/47-dualizing-complexes/part-01/47-3-injective-modules.md) (“principal ideal case”)
-- (4.5): [15.90 Torsion modules](../../preliminaries/part-01/15-more-on-algebra/part-05/15-90-torsion-modules.md) (“more general”)
-- (4.6): [10.14 Base change](../../preliminaries/part-01/10-commutative-algebra/part-01/10-14-base-change.md), [15.90 Torsion modules](../../preliminaries/part-01/15-more-on-algebra/part-05/15-90-torsion-modules.md) (“more general”)
-- (4.8): [15.40 Some results on power series rings](../../preliminaries/part-01/15-more-on-algebra/part-02/15-40-some-results-on-power-series-rings.md) (“more general”)
+- (4.5): [15.91 Torsion modules](../../preliminaries/part-01/15-more-on-algebra/part-05/15-91-torsion-modules.md) (“more general”)
+- (4.6): [10.14 Base change](../../preliminaries/part-01/10-commutative-algebra/part-01/10-14-base-change.md), [15.91 Torsion modules](../../preliminaries/part-01/15-more-on-algebra/part-05/15-91-torsion-modules.md) (“more general”)
+- (4.8): [15.41 Some results on power series rings](../../preliminaries/part-01/15-more-on-algebra/part-02/15-41-some-results-on-power-series-rings.md) (“more general”)
 - (5.1): [47.7 Injective hull of the residue field](../../topics-in-scheme-theory/part-01/47-dualizing-complexes/part-01/47-7-injective-hull-of-the-residue-field.md) (“special case”)
 - (5.3): [10.72 Depth](../../preliminaries/part-01/10-commutative-algebra/part-04/10-72-depth.md), [10.110 Regular rings and global dimension](../../preliminaries/part-01/10-commutative-algebra/part-06/10-110-regular-rings-and-global-dimension.md) (“partial”), [47.11 Depth](../../topics-in-scheme-theory/part-01/47-dualizing-complexes/part-01/47-11-depth.md) (“Ext^i(M,A)=0 for i`<`n”; “Ext^i\_A(k, special case”)
-- (5.5): [15.40 Some results on power series rings](../../preliminaries/part-01/15-more-on-algebra/part-02/15-40-some-results-on-power-series-rings.md) (“special case”)
+- (5.5): [15.41 Some results on power series rings](../../preliminaries/part-01/15-more-on-algebra/part-02/15-41-some-results-on-power-series-rings.md) (“special case”)
 
 ### Exposé IX
 
 - (1.1): [30.20 The theorem on formal functions](../../schemes/30-cohomology-of-schemes/part-02/30-20-the-theorem-on-formal-functions.md) (“Clause (3), special case”)
 - (1.3): [30.20 The theorem on formal functions](../../schemes/30-cohomology-of-schemes/part-02/30-20-the-theorem-on-formal-functions.md) (“The edge φ'\_i”)
 - (2.1): [30.20 The theorem on formal functions](../../schemes/30-cohomology-of-schemes/part-02/30-20-the-theorem-on-formal-functions.md) (“(iii)”), [21.22 Inverse systems and cohomology](../../preliminaries/part-01/21-cohomology-on-sites/part-02/21-22-inverse-systems-and-cohomology.md) (“(iii)”)
-- (2.3): [15.40 Some results on power series rings](../../preliminaries/part-01/15-more-on-algebra/part-02/15-40-some-results-on-power-series-rings.md) (“more general”)
+- (2.3): [15.41 Some results on power series rings](../../preliminaries/part-01/15-more-on-algebra/part-02/15-41-some-results-on-power-series-rings.md) (“more general”)
 
 ### Exposé V
 
@@ -78,7 +78,7 @@ The items of SGA 2 that a declaration of an article carries, numbered as printed
 - (3.8): [31.28 The Weil divisor class associated to an invertible module](../../schemes/31-divisors/part-03/31-28-the-weil-divisor-class-associated-to-an-in.md) (“partial”; “special case”)
 - (3.10): [10.60 Dimension](../../preliminaries/part-01/10-commutative-algebra/part-03/10-60-dimension.md), [10.72 Depth](../../preliminaries/part-01/10-commutative-algebra/part-04/10-72-depth.md), [10.120 Factorization](../../preliminaries/part-01/10-commutative-algebra/part-06/10-120-factorization.md)
 - (3.11): [10.157 Serre's criterion for normality](../../preliminaries/part-01/10-commutative-algebra/part-09/10-157-serres-criterion-for-normality.md) (“more general”)
-- (3.13): [52.27 Invertible modules on punctured spectra, II](../../topics-in-scheme-theory/part-01/52-algebraic-and-formal-geometry/part-04/52-27-invertible-modules-on-punctured-spectra-ii.md) (“XI.3.13(i)”; “XI.3.13(ii)”), [15.123 A regular local ring is a UFD](../../preliminaries/part-01/15-more-on-algebra/part-08/15-123-a-regular-local-ring-is-a-ufd.md)
+- (3.13): [52.27 Invertible modules on punctured spectra, II](../../topics-in-scheme-theory/part-01/52-algebraic-and-formal-geometry/part-04/52-27-invertible-modules-on-punctured-spectra-ii.md) (“XI.3.13(i)”; “XI.3.13(ii)”), [15.125 A regular local ring is a UFD](../../preliminaries/part-01/15-more-on-algebra/part-08/15-125-a-regular-local-ring-is-a-ufd.md)
 - (3.16): [52.26 Invertible modules on punctured spectra, I](../../topics-in-scheme-theory/part-01/52-algebraic-and-formal-geometry/part-04/52-26-invertible-modules-on-punctured-spectra-i.md) (“more general”)
 - (3.18): [37.5 Infinitesimal neighbourhoods](../../schemes/37-more-on-morphisms/part-01/37-5-infinitesimal-neighbourhoods.md) (“more general”)
 

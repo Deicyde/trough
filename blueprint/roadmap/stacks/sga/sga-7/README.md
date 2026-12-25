@@ -10,7 +10,7 @@ The items of SGA 7 that a declaration of an article carries, numbered as printed
 - (0.1): [64.18 On l-adic sheaves](../../topics-in-scheme-theory/part-02/64-the-trace-formula/part-01/64-18-on-l-adic-sheaves.md) (“b)”; “more general”)
 - (0.1.1): [64.20 Cohomological interpretation](../../topics-in-scheme-theory/part-02/64-the-trace-formula/part-01/64-20-cohomological-interpretation.md) (“Q\_ℓ clause of case 0.1.1”)
 - (0.1.5): [63.15 Applications](../../topics-in-scheme-theory/part-02/63-more-etale-cohomology/part-02/63-15-applications.md) (“special case”)
-- (0.3): [59.56 Galois action on stalks](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-04/59-56-galois-action-on-stalks.md), [15.114 Galois extensions and ramification](../../preliminaries/part-01/15-more-on-algebra/part-07/15-114-galois-extensions-and-ramification.md) (“finite Galois case”; “partial”), [58.13 Ramification theory](../../topics-in-scheme-theory/part-01/58-fundamental-groups-of-schemes/part-01/58-13-ramification-theory.md) (“I/P ≅ Ẑ(1), P pro-p”)
+- (0.3): [59.56 Galois action on stalks](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-04/59-56-galois-action-on-stalks.md), [15.115 Galois extensions and ramification](../../preliminaries/part-01/15-more-on-algebra/part-07/15-115-galois-extensions-and-ramification.md) (“finite Galois case”; “partial”), [58.13 Ramification theory](../../topics-in-scheme-theory/part-01/58-fundamental-groups-of-schemes/part-01/58-13-ramification-theory.md) (“I/P ≅ Ẑ(1), P pro-p”)
 - (0.5): [16.4 Intermezzo: Néron desingularization](../../preliminaries/part-01/16-smoothing-ring-maps/16-4-intermezzo-neron-desingularization.md) (“Lemma 0.5.1”)
 - (0.5.1): [16.4 Intermezzo: Néron desingularization](../../preliminaries/part-01/16-smoothing-ring-maps/16-4-intermezzo-neron-desingularization.md) (“ind-smooth colimit”)
 - (0.5.3): [10.160 The Cohen structure theorem](../../preliminaries/part-01/10-commutative-algebra/part-09/10-160-the-cohen-structure-theorem.md)
@@ -40,8 +40,8 @@ The items of SGA 7 that a declaration of an article carries, numbered as printed
 - (7.1.3): [99.14 The stack of polarized proper schemes](../../algebraic-stacks/99-quot-and-hilbert-spaces/part-02/99-14-the-stack-of-polarized-proper-schemes.md) (“partial”)
 - (9.4): [6.10 Sheaves of modules](../../preliminaries/part-01/6-sheaves-on-spaces/part-01/6-10-sheaves-of-modules.md), [18.10 Sheaves of modules](../../preliminaries/part-01/18-modules-on-sites/part-01/18-10-sheaves-of-modules.md)
 - (9.4.3): [59.28 Kummer theory](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-02/59-28-kummer-theory.md) (“special case”)
-- (9.7): [15.113 Extensions of discrete valuation rings](../../preliminaries/part-01/15-more-on-algebra/part-07/15-113-extensions-of-discrete-valuation-rings.md)
-- (10.3): [15.113 Extensions of discrete valuation rings](../../preliminaries/part-01/15-more-on-algebra/part-07/15-113-extensions-of-discrete-valuation-rings.md) (“special case”)
+- (9.7): [15.114 Extensions of discrete valuation rings](../../preliminaries/part-01/15-more-on-algebra/part-07/15-114-extensions-of-discrete-valuation-rings.md)
+- (10.3): [15.114 Extensions of discrete valuation rings](../../preliminaries/part-01/15-more-on-algebra/part-07/15-114-extensions-of-discrete-valuation-rings.md) (“special case”)
 - (10.5.4): [53.16 Multicross and nodal singularities](../../topics-in-scheme-theory/part-01/53-algebraic-curves/part-02/53-16-multicross-and-nodal-singularities.md)
 - (12.1.11): [53.16 Multicross and nodal singularities](../../topics-in-scheme-theory/part-01/53-algebraic-curves/part-02/53-16-multicross-and-nodal-singularities.md)
 - (14.3): [59.28 Kummer theory](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-02/59-28-kummer-theory.md) (“special case”)
@@ -105,7 +105,7 @@ The items of SGA 7 that a declaration of an article carries, numbered as printed
 - (3.2): [13.27 Ext groups](../../preliminaries/part-01/13-derived-categories/part-02/13-27-ext-groups.md) (“c(X, special case”), [12.6 Extensions](../../preliminaries/part-01/12-homological-algebra/part-01/12-6-extensions.md) (“special case”)
 - (3.2.5): [13.27 Ext groups](../../preliminaries/part-01/13-derived-categories/part-02/13-27-ext-groups.md) (“partial”)
 - (3.3.6): [10.71 Ext groups](../../preliminaries/part-01/10-commutative-algebra/part-04/10-71-ext-groups.md) (“Exactness at Extⁿ(L•,A)”; “Exactness at Extⁿ(L•,A″)”; “Exactness at Extⁿ⁺¹(L•”; “partial”), [12.6 Extensions](../../preliminaries/part-01/12-homological-algebra/part-01/12-6-extensions.md) (“partial”)
-- (3.4): [12.6 Extensions](../../preliminaries/part-01/12-homological-algebra/part-01/12-6-extensions.md) (“special case”), [15.56 Injective modules](../../preliminaries/part-01/15-more-on-algebra/part-03/15-56-injective-modules.md) (“special case”)
+- (3.4): [12.6 Extensions](../../preliminaries/part-01/12-homological-algebra/part-01/12-6-extensions.md) (“special case”), [15.57 Injective modules](../../preliminaries/part-01/15-more-on-algebra/part-03/15-57-injective-modules.md) (“special case”)
 - (3.4.9): [10.71 Ext groups](../../preliminaries/part-01/10-commutative-algebra/part-04/10-71-ext-groups.md) (“partial”), [12.6 Extensions](../../preliminaries/part-01/12-homological-algebra/part-01/12-6-extensions.md) (“partial”), [15 More on Algebra: the chapter's own tag](../../preliminaries/part-01/15-more-on-algebra/part-01/15-0-chapter.md) (“partial”)
 - (3.5): [6.4 Abelian presheaves](../../preliminaries/part-01/6-sheaves-on-spaces/part-01/6-4-abelian-presheaves.md) (“special case”)
 - (3.7.5): [10.71 Ext groups](../../preliminaries/part-01/10-commutative-algebra/part-04/10-71-ext-groups.md) (“Exactness at Ext^n(P”; “Exactness at Ext^\{n+1}(P”; “special case”), [12.6 Extensions](../../preliminaries/part-01/12-homological-algebra/part-01/12-6-extensions.md) (“special case”), [12.12 Cohomological delta-functors](../../preliminaries/part-01/12-homological-algebra/part-01/12-12-cohomological-delta-functors.md), [15 More on Algebra: the chapter's own tag](../../preliminaries/part-01/15-more-on-algebra/part-01/15-0-chapter.md) (“special case”)
@@ -114,13 +114,13 @@ The items of SGA 7 that a declaration of an article carries, numbered as printed
 ### Exposé VIII
 
 - (0.2): [34.7 The fppf topology](../../schemes/34-topologies-on-schemes/part-01/34-7-the-fppf-topology.md) (“partial”)
-- (1.1): [20.43 Ext sheaves](../../preliminaries/part-01/20-cohomology-of-sheaves/part-03/20-43-ext-sheaves.md) (“partial”), [15.75 Derived hom](../../preliminaries/part-01/15-more-on-algebra/part-04/15-75-derived-hom.md) (“(1.1.2) in D(R)”)
+- (1.1): [20.43 Ext sheaves](../../preliminaries/part-01/20-cohomology-of-sheaves/part-03/20-43-ext-sheaves.md) (“partial”), [15.76 Derived hom](../../preliminaries/part-01/15-more-on-algebra/part-04/15-76-derived-hom.md) (“(1.1.2) in D(R)”)
 - (1.6): [4.43 Monoidal categories](../../preliminaries/part-01/4-categories/part-02/4-43-monoidal-categories.md) (“more general”)
-- (2.1): [15.63 Spectral sequences for Tor](../../preliminaries/part-01/15-more-on-algebra/part-03/15-63-spectral-sequences-for-tor.md) (“special case”)
+- (2.1): [15.64 Spectral sequences for Tor](../../preliminaries/part-01/15-more-on-algebra/part-04/15-64-spectral-sequences-for-tor.md) (“special case”)
 - (4.1): [39.9 Abelian varieties](../../schemes/39-groupoid-schemes/part-01/39-9-abelian-varieties.md) (“Proper group schemes”)
 - (5.1): [59.73 More on constructible sheaves](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-05/59-73-more-on-constructible-sheaves.md) (“special case”)
 - (5.2): [42.13 Preparation for flat pullback](../../topics-in-scheme-theory/part-01/42-chow-homology/part-01/42-13-preparation-for-flat-pullback.md) (“partial”), [62.6 Relative cycles](../../topics-in-scheme-theory/part-02/62-relative-cycles/62-6-relative-cycles.md) (“special case”)
-- (6.5.1): [15.123 A regular local ring is a UFD](../../preliminaries/part-01/15-more-on-algebra/part-08/15-123-a-regular-local-ring-is-a-ufd.md) (“special case”)
+- (6.5.1): [15.125 A regular local ring is a UFD](../../preliminaries/part-01/15-more-on-algebra/part-08/15-125-a-regular-local-ring-is-a-ufd.md) (“special case”)
 - (7.0): [26.18 Base change in algebraic geometry](../../schemes/26-schemes/part-01/26-18-base-change-in-algebraic-geometry.md)
 
 ### Exposé X
@@ -147,7 +147,7 @@ The items of SGA 7 that a declaration of an article carries, numbered as printed
 
 ### Exposé XIII
 
-- (0.2): [10.36 Finite and integral ring extensions](../../preliminaries/part-01/10-commutative-algebra/part-02/10-36-finite-and-integral-ring-extensions.md) (“partial”), [59.11 Sheaves](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-01/59-11-sheaves.md) (“more general”), [59.32 Henselian rings](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-02/59-32-henselian-rings.md) (“(0.2.3) ring case”), [59.56 Galois action on stalks](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-04/59-56-galois-action-on-stalks.md) (“(0.2.5)”), [15.114 Galois extensions and ramification](../../preliminaries/part-01/15-more-on-algebra/part-07/15-114-galois-extensions-and-ramification.md)
+- (0.2): [10.36 Finite and integral ring extensions](../../preliminaries/part-01/10-commutative-algebra/part-02/10-36-finite-and-integral-ring-extensions.md) (“partial”), [59.11 Sheaves](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-01/59-11-sheaves.md) (“more general”), [59.32 Henselian rings](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-02/59-32-henselian-rings.md) (“(0.2.3) ring case”), [59.56 Galois action on stalks](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-04/59-56-galois-action-on-stalks.md) (“(0.2.5)”), [15.115 Galois extensions and ramification](../../preliminaries/part-01/15-more-on-algebra/part-07/15-115-galois-extensions-and-ramification.md)
 - (1.1.3): [59.56 Galois action on stalks](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-04/59-56-galois-action-on-stalks.md) (“Y = Spec k”)
 - (1.2.1): [10.153 Henselian local rings](../../preliminaries/part-01/10-commutative-algebra/part-08/10-153-henselian-local-rings.md) (“the equivalence”), [58.8 Topological invariance of the fundamental group](../../topics-in-scheme-theory/part-01/58-fundamental-groups-of-schemes/part-01/58-8-topological-invariance-of-the-fundamental-g.md) (“FÉt equivalence”), [58.9 Finite étale covers of proper schemes](../../topics-in-scheme-theory/part-01/58-fundamental-groups-of-schemes/part-01/58-9-finite-etale-covers-of-proper-schemes.md) (“more general”)
 - (1.2.2): [59.56 Galois action on stalks](../../topics-in-scheme-theory/part-01/59-etale-cohomology/part-04/59-56-galois-action-on-stalks.md) (“(a)”)
