@@ -21,7 +21,7 @@ statement: formalized
 >     "Schmidt's game, fractals, and numbers normal to no base."
 >     Mathematical Research Letters 17.2 (2010): 307-321.
 
-*Quoted from [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 4 solved.
 
@@ -38,7 +38,7 @@ theorem problem_10_53 :
       ∃ b : ℕ, 2 ≤ b ∧ baseEntropy b ξ < (Real.log b : EReal)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean, line 51](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L51).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean, line 51](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L51).
 
 ## `Bugeaud53.problem_10_53.variants.all_bases`
 
@@ -54,7 +54,7 @@ theorem problem_10_53.variants.all_bases :
       ∀ b : ℕ, 2 ≤ b → baseEntropy b ξ < (Real.log b : EReal)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L63).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L63).
 
 ## `Bugeaud53.problem_10_53.variants.uncountable`
 
@@ -70,7 +70,7 @@ theorem problem_10_53.variants.uncountable :
       ∀ b : ℕ, 2 ≤ b → baseEntropy b ξ < (Real.log b : EReal)}.Countable
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L75).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L75).
 
 ## `Bugeaud53.problem_10_53.variants.temur`
 
@@ -96,7 +96,7 @@ theorem problem_10_53.variants.temur :
       ∀ b : ℕ, 2 ≤ b → baseEntropy b ξ < (Real.log b : EReal)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L91).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L91).
 
 ## Depends on
 
@@ -104,5 +104,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean)
+- [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean)
 - [Tem26](https://arxiv.org/abs/2609.16362)

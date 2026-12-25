@@ -3,6 +3,7 @@ declaration: theorem
 origin: cited
 lean: Erdos1126.erdos_1126
 statement: formalized
+proof: formalized
 ---
 
 # Erdős Problem 1126
@@ -13,7 +14,7 @@ statement: formalized
 > - [dB66] de Bruijn, N. G., *On almost additive functions*. Colloq. Math. (1966), 59-63.
 > - [Ju65] Jurkat, Wolfgang B., *On Cauchy's functional equation*. Proc. Amer. Math. Soc. (1965), 683-686.
 
-*Quoted from [FormalConjectures/ErdosProblems/1126.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1126.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1126.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1126.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1126](https://www.erdosproblems.com/1126).
 
@@ -21,7 +22,7 @@ The file states 1 research or textbook statement: 1 solved.
 
 ## `Erdos1126.erdos_1126`
 
-Solved: stated here; a Lean proof is at [https://github.com/plby/lean-proofs/blob/main/src/v4.29.1/ErdosProblems/Erdos1126.lean](https://github.com/plby/lean-proofs/blob/main/src/v4.29.1/ErdosProblems/Erdos1126.lean).
+Proved here.
 
 > If
 >
@@ -38,14 +39,14 @@ Solved: stated here; a Lean proof is at [https://github.com/plby/lean-proofs/blo
 ```lean
 theorem erdos_1126 : ∀
     (f : ℝ → ℝ)
-    (h :
+    (_h :
       ∀ᵐ (p : ℝ × ℝ) ∂(volume.prod volume),
         f (p.1 + p.2) = f p.1 + f p.2),
     ∃ h : ℝ → ℝ,
       (∀ x y, h (x + y) = h x + h y) ∧ (∀ᵐ x ∂volume, f x = h x)
 ```
 
-Category `research solved`; AMS [26 Real functions](../../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1126.lean, line 47](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1126.lean#L47).
+Category `research solved`; AMS [26 Real functions](../../../by-subject/part-01/26-real-functions/README.md), [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1126.lean, line 46](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1126.lean#L46).
 
 ## Depends on
 
@@ -53,5 +54,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1126.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1126.lean)
+- [FormalConjectures/ErdosProblems/1126.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1126.lean)
 - [erdosproblems.com/1126](https://www.erdosproblems.com/1126)

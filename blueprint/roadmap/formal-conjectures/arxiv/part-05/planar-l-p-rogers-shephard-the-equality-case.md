@@ -18,7 +18,7 @@ statement: formalized
 > symmetry containing the origin, and notes that parallelograms with a vertex at the origin
 > attain it. Conjecture 5 asks whether they are the only bodies that do.
 
-*Quoted from [FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 3 solved. It also has 1 API statement, counted here but not shown.
 
@@ -40,11 +40,11 @@ theorem volume_lpSum_le (K : Set ℝ²) (hK : Convex ℝ K) (hKc : IsCompact K)
     volume (lpSum p K (-K)) ≤ ENNReal.ofReal (rsConstant q) * volume K
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean#L77).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean#L77).
 
 ## `Arxiv.«2607.03582».volume_lpSum_eq_of_isParallelogramAtOrigin`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000013](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000013).
 
 > Parallelograms with a vertex at the origin attain the bound, which is the sharpness half of
 > Corollary 29.
@@ -55,7 +55,7 @@ theorem volume_lpSum_eq_of_isParallelogramAtOrigin (K : Set ℝ²)
     volume (lpSum p K (-K)) = ENNReal.ofReal (rsConstant q) * volume K
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean#L88).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean#L89).
 
 ## `Arxiv.«2607.03582».isParallelogramAtOrigin_of_volume_lpSum_eq`
 
@@ -73,7 +73,7 @@ theorem isParallelogramAtOrigin_of_volume_lpSum_eq :
           IsParallelogramAtOrigin K
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean#L102).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean#L103).
 
 ## Depends on
 
@@ -81,5 +81,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean)
+- [FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean)
 - [arxiv/2607.03582](https://arxiv.org/abs/2607.03582)

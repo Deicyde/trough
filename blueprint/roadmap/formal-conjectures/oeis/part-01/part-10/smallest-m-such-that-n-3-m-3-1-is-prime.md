@@ -12,20 +12,19 @@ statement: formalized
 > *References:*
 > - [A159829](https://oeis.org/A159829)
 
-*Quoted from [FormalConjectures/OEIS/159829.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/159829.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OEIS/159829.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/159829.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 1 open and 1 solved. It also has 4 test statements, counted here but not shown.
 
 ## `OeisA159829.conjecture1`
 
-Solved: stated here; a Lean proof is at [https://github.com/KitaKen1/oeis-a159829-conjecture1-counterexample/blob/6632e626baa7f28ad14045aa7408a84178ec128d/lean/A159829Conjecture1FC.lean#L52-L61](https://github.com/KitaKen1/oeis-a159829-conjecture1-counterexample/blob/6632e626baa7f28ad14045aa7408a84178ec128d/lean/A159829Conjecture1FC.lean#L52-L61).
+Proved here.
 
-> Conjecture 1: For any $k \ge 3$, there are infinitely many primes of the form $n^k + m^k$
-> for $n, m \ge 1$.
+> "Exponent $k>2$: Are there infinitely many primes of the forms $n^k+m^k$ and $n^k+m^k+1^k$?"
 > - _Ulrich Krug_, 2009
 >
-> Answer: No.
-> - _Kenta Kitamura_, 2026
+> For the first form, the answer is no. For $k = 3$, the only possible prime is $2$.
+> See [Kenta Kitamura's proof for all odd $k \ge 3$](https://github.com/KitaKen1/oeis-a159829-conjecture1-counterexample/blob/6632e626baa7f28ad14045aa7408a84178ec128d/lean/A159829Conjecture1FC.lean#L15-L61).
 
 ```lean
 theorem conjecture1 :
@@ -34,22 +33,24 @@ theorem conjecture1 :
         p = n ^ k + m ^ k}
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/159829.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/159829.lean#L99).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/159829.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/159829.lean#L96).
 
 ## `OeisA159829.conjecture2`
 
 Open: stated without proof.
 
-> Conjecture 2: For any $k \ge 3$, there are infinitely many primes of the form $n^k + m^k + 1$
-> for $n, m \ge 1$.
+> For the second form, are there infinitely many primes $n^k+m^k+1$ with $n,m \ge 1$
+> for every $k \ge 3$?
 > - _Ulrich Krug_, 2009
 
 ```lean
-theorem conjecture2 (k : ℕ) (hk : 3 ≤ k) :
-    Set.Infinite {p : ℕ | ∃ n m : ℕ, 1 ≤ n ∧ 1 ≤ m ∧ p.Prime ∧ p = n ^ k + m ^ k + 1}
+theorem conjecture2 :
+    ∀ k : ℕ, 3 ≤ k →
+      Set.Infinite {p : ℕ | ∃ n m : ℕ, 1 ≤ n ∧ 1 ≤ m ∧ p.Prime ∧
+        p = n ^ k + m ^ k + 1}
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/159829.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/159829.lean#L111).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/159829.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/159829.lean#L121).
 
 ## Depends on
 
@@ -57,5 +58,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OEIS/159829.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/159829.lean)
+- [FormalConjectures/OEIS/159829.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/159829.lean)
 - [A159829](https://oeis.org/A159829)

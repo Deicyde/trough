@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 321 to Erdős Problem 342
+# Erdős Problem 320 to Erdős Problem 341
 
+- [Erdős Problem 320](erdos-problem-320.md)
 - [Erdős Problem 321](erdos-problem-321.md)
 - [Erdős Problem 322](erdos-problem-322.md)
 - [Erdős Problem 323](erdos-problem-323.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 338](erdos-problem-338.md)
 - [Erdős Problem 340](erdos-problem-340.md)
 - [Erdős Problem 341](erdos-problem-341.md)
-- [Erdős Problem 342](erdos-problem-342.md)

@@ -28,7 +28,7 @@ statement: formalized
 > - T. Neary, *Undecidability in binary tag systems and the Post correspondence problem for five
 >   pairs of words*, in *STACS 2015*, LIPIcs **30** (2015), 649–661.
 
-*Quoted from [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 6 research or textbook statements: 2 open, 3 solved and 1 textbook result. It also has 3 test statements and 1 API statement, counted here but not shown.
 
@@ -42,7 +42,7 @@ Textbook result, proved here.
 theorem pcp_one_decidable : ComputablePred (HasFixedSizePCPSolution 1)
 ```
 
-Category `textbook`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L125).
+Category `textbook`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-03/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L125).
 
 ## `PostCorrespondenceProblem.pcp_undecidable`
 
@@ -54,7 +54,7 @@ Solved: stated here without proof.
 theorem pcp_undecidable : ¬ ComputablePred HasPCPSolution
 ```
 
-Category `research solved`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 143](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L143).
+Category `research solved`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-03/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 143](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L143).
 
 ## `PostCorrespondenceProblem.pcp_two_decidable`
 
@@ -67,7 +67,7 @@ Solved: stated here without proof.
 theorem pcp_two_decidable : ComputablePred (HasFixedSizePCPSolution 2)
 ```
 
-Category `research solved`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L149).
+Category `research solved`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-03/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L149).
 
 ## `PostCorrespondenceProblem.pcp_ge_five_undecidable`
 
@@ -81,7 +81,7 @@ theorem pcp_ge_five_undecidable (n : ℕ) (hn : 5 ≤ n) :
     ¬ ComputablePred (HasFixedSizePCPSolution n)
 ```
 
-Category `research solved`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 155](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L155).
+Category `research solved`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-03/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 155](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L155).
 
 ## `PostCorrespondenceProblem.pcp_three_decidable`
 
@@ -93,7 +93,7 @@ Open: stated without proof.
 theorem pcp_three_decidable : ComputablePred (HasFixedSizePCPSolution 3)
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L161).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-03/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L161).
 
 ## `PostCorrespondenceProblem.pcp_four_decidable`
 
@@ -105,7 +105,7 @@ Open: stated without proof.
 theorem pcp_four_decidable : ComputablePred (HasFixedSizePCPSolution 4)
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L166).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [68 Computer science](../../by-subject/part-03/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L166).
 
 ## Depends on
 
@@ -113,5 +113,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean)
+- [FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Post_correspondence_problem)

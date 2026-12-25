@@ -2,8 +2,14 @@
 navigation: transparent
 ---
 
-# Smallest number $m$ such that… to Sum of Fermat number and…
+# Integer part of… to Partial sums of…
 
+- [Integer part of $\mathrm{prime}(n)/\pi(n)$](integer-part-of-prime-n-pi-n.md)
+- [Number of refactorable numbers (A033950) $\le 10^n$](number-of-refactorable-numbers-a033950-le-10-n.md)
+- [Sequence related to NOR bracketings](sequence-related-to-nor-bracketings.md)
+- [A generalized Stern sequence](a-generalized-stern-sequence.md)
+- [Number of digits of n raised to the power of the sum of the digits of n](number-of-digits-of-n-raised-to-the-power-of-the.md)
+- [Number of digits of n raised to the power of the digital root of n](number-of-digits-of-n-raised-to-the-power-of-the-2.md)
 - [Smallest number $m$ such that $2^n - m$ and $2^n + m$ are primes](smallest-number-m-such-that-2-n-m-and-2-n-m-are.md)
 - [Expansion of g.f. $-(1 - 48x^2 - 256x^3) / ((1 - 4x)(1 + 4x)(1 + 4x + 16x^2))$](expansion-of-g-f-1-48x-2-256x-3-1-4x-1-4x-1-4x-1.md)
 - [Conjectures associated with A113252](conjectures-associated-with-a113252.md)
@@ -18,9 +24,3 @@ navigation: transparent
 - [Numerator of $\zeta(4n)/\zeta(2n)^2$ (with $a(0)=2$ instead of $-2$)](numerator-of-zeta-4n-zeta-2n-2-with-a-0-2-instea.md)
 - [Each term is previous term plus floor of harmonic mean of two previous terms.](each-term-is-previous-term-plus-floor-of-harmoni.md)
 - [Partial sums of $\binom{2n}{n}^2$](partial-sums-of-binom-2n-n-2.md)
-- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
-- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](a-n-sum-j-1-n-3-j-2-j.md)
-- [Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes](determinants-of-2-x-2-matrices-of-non-overlappin.md)
-- [Number of primes in $n$-th row of triangle $k^2 - k + p_n$](number-of-primes-in-n-th-row-of-triangle-k-2-k-p.md)
-- [Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime](least-k-such-that-cyclotomic-polynomial-phi-k-n.md)
-- [Sum of Fermat number and Mersenne number minus 1: $2^{2^n} + 2^n - 1$](sum-of-fermat-number-and-mersenne-number-minus-1.md)

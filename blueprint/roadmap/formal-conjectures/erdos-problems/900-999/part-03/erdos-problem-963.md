@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos963.erdos_963.parts.i, Erdos963.erdos_963.parts.ii, Erdos963.erdos_963.variants.greedy, Erdos963.erdos_963.variants.positive
+lean: Erdos963.erdos_963.parts.i, Erdos963.erdos_963.parts.ii, Erdos963.erdos_963.variants.greedy, Erdos963.erdos_963.variants.positive, Erdos963.erdos_963.variants.plus, Erdos963.erdos_963.variants.second, Erdos963.erdos_963.variants.within_three
 statement: formalized
 ---
 
@@ -15,32 +15,31 @@ statement: formalized
 > A set `B` of real numbers is dissociated if all sums over its finite subsets are distinct. This is
 > `AddDissociated` in Mathlib.
 
-*Quoted from [FormalConjectures/ErdosProblems/963.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/963.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/963.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/963.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/963](https://www.erdosproblems.com/963).
 
-The file states 4 research or textbook statements: 3 open and 1 solved. It also has 2 API statements, counted here but not shown.
+The file states 7 research or textbook statements: 2 open and 5 solved. It also has 2 API statements, counted here but not shown.
 
 ## `Erdos963.erdos_963.parts.i`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000061](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000061).
 
 > Let $f(n)$ be the maximal $k$ such that in any set $A\subset \mathbb{R}$ of size $n$ there is a
 > subset $B\subseteq A$ of size $\lvert B\rvert\geq k$ which is dissociated that is, the sums
 > $\sum_{b\in S}b$ are distinct for all $S\subseteq B$. Estimate $f(n)$ - in particular, is it true
 > that $f(n)\geq \lfloor \log_2 n\rfloor$?
 >
-> This is the first part, a problem of Erdős [Er65, p. 188]. We read "estimate" as an asymptotic
-> equivalence $f(n)\sim$ `answer n`. The order of magnitude $\log n$ is easy (see
-> `erdos_963.variants.greedy` and the example $a_i=i$ in [Er65, p. 188]), so the question is the
-> constant.
+> This is the first part, a problem of Erdős [Er65, p. 188]. Reading "estimate" as an asymptotic
+> equivalence, the solution is $f(n)\sim\log_2 n$. The exact lower bound for all $n\geq 1$ is the
+> separate question in `erdos_963.parts.ii`.
 
 ```lean
 theorem erdos_963.parts.i :
     (fun n : ℕ ↦ (f n : ℝ)) ~[atTop] erdos_963.parts.i.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/963.lean#L81).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/963.lean#L81).
 
 ## `Erdos963.erdos_963.parts.ii`
 
@@ -69,7 +68,7 @@ Open: stated without proof.
 theorem erdos_963.parts.ii : ∀ n : ℕ, 1 ≤ n → Nat.log 2 n ≤ f n
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/963.lean#L106).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/963.lean#L106).
 
 ## `Erdos963.erdos_963.variants.greedy`
 
@@ -82,7 +81,7 @@ Proved here.
 theorem erdos_963.variants.greedy (n : ℕ) : Nat.log 3 n ≤ f n
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/963.lean#L154).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/963.lean#L154).
 
 ## `Erdos963.erdos_963.variants.positive`
 
@@ -98,7 +97,51 @@ theorem erdos_963.variants.positive :
       ∃ B ⊆ A, Nat.log 2 A.card ≤ B.card ∧ AddDissociated (B : Set ℝ)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 190](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/963.lean#L190).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 190](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/963.lean#L190).
+
+## `Erdos963.erdos_963.variants.plus`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000061](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000061).
+
+> For every fixed $m$, the bound $f(n)\geq \lfloor\log_2 n\rfloor + m$ holds for all
+> sufficiently large $n$.
+
+```lean
+theorem erdos_963.variants.plus (m : ℕ) :
+    ∀ᶠ n : ℕ in atTop, Nat.log 2 n + m ≤ f n
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 199](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/963.lean#L199).
+
+## `Erdos963.erdos_963.variants.second`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000061](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000061).
+
+> With $L=\log_2 n$ and $J=\log_2 L$, for every $\varepsilon>0$ and all sufficiently large $n$,
+> $L+(1/3-\varepsilon)J\leq f(n)\leq L+(1/2+\varepsilon)J$.
+
+```lean
+theorem erdos_963.variants.second (ε : ℝ) (hε : 0 < ε) :
+    ∀ᶠ n : ℕ in atTop,
+      let L := Real.logb 2 n
+      let J := Real.logb 2 L
+      L + (1 / 3 - ε) * J ≤ (f n : ℝ) ∧
+        (f n : ℝ) ≤ L + (1 / 2 + ε) * J
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 207](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/963.lean#L207).
+
+## `Erdos963.erdos_963.variants.within_three`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000061](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000061).
+
+> For every $n$, $f(n)\geq \lfloor\log_2 n\rfloor - 3$.
+
+```lean
+theorem erdos_963.variants.within_three (n : ℕ) : Nat.log 2 n ≤ f n + 3
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/963.lean, line 218](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/963.lean#L218).
 
 ## Depends on
 
@@ -106,5 +149,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/963.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/963.lean)
+- [FormalConjectures/ErdosProblems/963.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/963.lean)
 - [erdosproblems.com/963](https://www.erdosproblems.com/963)

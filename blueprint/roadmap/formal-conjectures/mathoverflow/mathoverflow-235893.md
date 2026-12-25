@@ -10,7 +10,7 @@ statement: formalized
 > *Reference:* [mathoverflow/235893](https://mathoverflow.net/questions/235893)
 > asked by user [*Willie Wong*](https://mathoverflow.net/users/3948/willie-wong)
 
-*Quoted from [FormalConjectures/Mathoverflow/235893.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/235893.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Mathoverflow/235893.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/235893.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 1 open and 1 solved. It also has 6 test statements, counted here but not shown.
 
@@ -27,11 +27,11 @@ theorem mathoverflow_235893 :
     ∀ n > 1, ∀ (f : ℝ^n ≃ ℝ^n), IsConnectedMap f → IsConnectedMap f.symm
 ```
 
-Category `research open`; AMS [26 Real functions](../by-subject/part-01/26-real-functions/README.md), [54 General topology](../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Mathoverflow/235893.lean, line 207](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/235893.lean#L207).
+Category `research open`; AMS [26 Real functions](../by-subject/part-01/26-real-functions/README.md), [54 General topology](../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Mathoverflow/235893.lean, line 207](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/235893.lean#L207).
 
 ## `Mathoverflow235893.mathoverflow_260589`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000155](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000155).
 
 > There exists a connected bijection ℝ → ℝ^2 where the inverse is not connected,
 > proven in [mathoverflow/260589](https://mathoverflow.net/questions/260589) by user
@@ -42,7 +42,7 @@ theorem mathoverflow_260589 :
     ∃ f : ℝ ≃ ℝ^2, IsConnectedMap f ∧ ¬ IsConnectedMap f.symm
 ```
 
-Category `research solved`; AMS [26 Real functions](../by-subject/part-01/26-real-functions/README.md), [54 General topology](../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Mathoverflow/235893.lean, line 217](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/235893.lean#L217).
+Category `research solved`; AMS [26 Real functions](../by-subject/part-01/26-real-functions/README.md), [54 General topology](../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Mathoverflow/235893.lean, line 218](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/235893.lean#L218).
 
 ## Depends on
 
@@ -50,5 +50,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Mathoverflow/235893.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/235893.lean)
+- [FormalConjectures/Mathoverflow/235893.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/235893.lean)
 - [mathoverflow/235893](https://mathoverflow.net/questions/235893)

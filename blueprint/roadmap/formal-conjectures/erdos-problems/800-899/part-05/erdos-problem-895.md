@@ -12,11 +12,11 @@ statement: formalized
 > - [Er95d] Erdős, Paul, *On some problems in combinatorial set theory*. Publ. Inst. Math.
 >   (Beograd) (N.S.) (1995), 61-65.
 
-*Quoted from [FormalConjectures/ErdosProblems/895.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/895.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/895.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/895.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/895](https://www.erdosproblems.com/895).
 
-The file states 3 research or textbook statements: 1 open and 2 solved.
+The file states 3 research or textbook statements: 3 solved.
 
 ## `Erdos895.erdos_895`
 
@@ -34,7 +34,7 @@ theorem erdos_895 :
       ∃ a b c : Set.Icc 1 n, a ≠ b ∧ (a : ℕ) + (b : ℕ) = c ∧ G.IsIndepSet {a, b, c}
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/895.lean, line 45](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/895.lean#L45).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/895.lean, line 45](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/895.lean#L45).
 
 ## `Erdos895.erdos_895.variants.eighteen`
 
@@ -49,11 +49,11 @@ theorem erdos_895.variants.eighteen (n : ℕ) (hn : 18 ≤ n) (G : SimpleGraph (
     ∃ a b c : Set.Icc 1 n, a ≠ b ∧ (a : ℕ) + (b : ℕ) = c ∧ G.IsIndepSet {a, b, c}
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/895.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/895.lean#L57).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/895.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/895.lean#L57).
 
 ## `Erdos895.erdos_895.variants.hindman`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000070](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000070).
 
 > Hajnal thought that there is in fact an independent set which is a Hindman set - that is, an
 > independent set of the shape
@@ -62,8 +62,11 @@ Open: stated without proof.
 >
 > for some $a_1,\ldots,a_k$ (provided $n$ is sufficiently large depending on $k$).
 >
-> The general question of an independent Hindman set remains open. Here the $a_i$ are taken to be
+> Here the $a_i$ are taken to be
 > distinct positive integers and $S$ ranges over the nonempty subsets of $\{1,\ldots,k\}$.
+>
+> The answer is yes: Brown gave a Lean proof, registered as
+> [PALOMAR-2026-12-21-000070](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000070).
 
 ```lean
 theorem erdos_895.variants.hindman :
@@ -72,7 +75,7 @@ theorem erdos_895.variants.hindman :
         Subtype.val '' I = {m | ∃ S : Finset (Fin k), S.Nonempty ∧ m = ∑ i ∈ S, a i}
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/895.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/895.lean#L72).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/895.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/895.lean#L76).
 
 ## Depends on
 
@@ -80,5 +83,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/895.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/895.lean)
+- [FormalConjectures/ErdosProblems/895.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/895.lean)
 - [erdosproblems.com/895](https://www.erdosproblems.com/895)

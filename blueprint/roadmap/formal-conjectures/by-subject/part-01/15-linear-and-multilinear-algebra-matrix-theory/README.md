@@ -1,8 +1,8 @@
 # Linear and multilinear algebra; matrix theory
 
-The 37 problems with a statement whose `AMS` attribute names 15, Linear and multilinear algebra; matrix theory, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 41 problems with a statement whose `AMS` attribute names 15, Linear and multilinear algebra; matrix theory, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
-## [Erdős Problem 499 to Naslund's crossing problem](part-01/README.md)
+## [Erdős Problem 499 to Unitary-orbit distance under…](part-01/README.md)
 
 - [Erdős Problem 499](../../../erdos-problems/400-499/part-05/erdos-problem-499.md)
 - [Squares of double factorials](../../../oeis/part-01/part-01/squares-of-double-factorials.md)
@@ -14,26 +14,30 @@ The 37 problems with a statement whose `AMS` attribute names 15, Linear and mult
 - [$\det[(i-j)^2 + \delta_{ij}]_{1 \le i,j \le n}$](../../../oeis/part-01/part-19/det-i-j-2-delta-ij-1-le-i-j-le-n.md)
 - [$\det[(i-j)^3 + \delta_{ij}]_{1 \le i,j \le n}$](../../../oeis/part-01/part-19/det-i-j-3-delta-ij-1-le-i-j-le-n.md)
 - [Butson-type Hadamard matrices](../../../wikipedia/part-02/butson-type-hadamard-matrices.md)
+- [Crouzeix's conjecture](../../../wikipedia/part-03/crouzeixs-conjecture.md)
 - [Determinantal conjecture](../../../wikipedia/part-03/determinantal-conjecture.md)
 - [Hadamard's conjecture](../../../wikipedia/part-05/hadamards-conjecture.md)
 - [The log-rank conjecture](../../../wikipedia/part-07/the-log-rank-conjecture.md)
-- [Rota's basis conjecture](../../../wikipedia/part-09/rotas-basis-conjecture.md)
-- [Weighing matrices and the Geramita–Seberry conjecture](../../../wikipedia/part-12/weighing-matrices-and-the-geramita-seberry-conje.md)
+- [Rota's basis conjecture](../../../wikipedia/part-10/rotas-basis-conjecture.md)
+- [Weighing matrices and the Geramita–Seberry conjecture](../../../wikipedia/part-13/weighing-matrices-and-the-geramita-seberry-conje.md)
 - [Green's Open Problem 26](../../../greens-open-problems/part-02/greens-open-problem-26.md)
-- [Uniform energy–independence separation for imperfect graphs](../../../papers/part-01/uniform-energy-independence-separation-for-imper.md)
-- [Unitary-orbit distance under finite matrix amplification](../../../papers/part-03/unitary-orbit-distance-under-finite-matrix-ampli.md)
+- [The Alon–Jaeger–Tarsi conjecture (1981 / 1989)](../../../papers/part-01/the-alon-jaeger-tarsi-conjecture-1981-1989.md)
+- [Uniform energy–independence separation for imperfect graphs](../../../papers/part-02/uniform-energy-independence-separation-for-imper.md)
+- [Unitary-orbit distance under finite matrix amplification](../../../papers/part-05/unitary-orbit-distance-under-finite-matrix-ampli.md)
+
+## [Generic and maximal rank of… to Open Quantum Problem 38: The…](part-02/README.md)
+
 - [Generic and maximal rank of 3-tensors](../../../arxiv/part-01/generic-and-maximal-rank-of-3-tensors.md)
 - [Naslund's crossing problem](../../../arxiv/part-01/naslunds-crossing-problem.md)
-
-## [Circulant Butson Hadamard… to Open Quantum Problem 40…](part-02/README.md)
-
-- [Circulant Butson Hadamard matrices](../../../arxiv/part-01/circulant-butson-hadamard-matrices.md)
+- [Circulant Butson Hadamard matrices](../../../arxiv/part-02/circulant-butson-hadamard-matrices.md)
+- [The zero permanent of a random sign matrix](../../../arxiv/part-02/the-zero-permanent-of-a-random-sign-matrix.md)
 - [Stabilizer rank of magic-state tensor powers](../../../arxiv/part-02/stabilizer-rank-of-magic-state-tensor-powers.md)
 - [Dittert conjecture](../../../arxiv/part-03/dittert-conjecture.md)
 - [The circulant Hadamard conjecture](../../../arxiv/part-03/the-circulant-hadamard-conjecture.md)
-- [A conjecture by Margulis on matrix groups](../../../arxiv/part-03/a-conjecture-by-margulis-on-matrix-groups.md)
+- [A conjecture by Margulis on matrix groups](../../../arxiv/part-04/a-conjecture-by-margulis-on-matrix-groups.md)
 - [The microscopic weighting on a metric space](../../../arxiv/part-05/the-microscopic-weighting-on-a-metric-space.md)
-- [The Gerstenhaber problem for three commuting matrices](../../../other/the-gerstenhaber-problem-for-three-commuting-mat.md)
+- [The Gerstenhaber problem for three commuting matrices](../../../other/part-01/the-gerstenhaber-problem-for-three-commuting-mat.md)
+- [Kahn's permanent conjecture](../../../other/part-01/kahns-permanent-conjecture.md)
 - [Open Quantum Problem 4: Catalytic majorization](../../../open-quantum-problems/open-quantum-problem-4-catalytic-majorization.md)
 - [Open Quantum Problem 13: Mutually unbiased bases](../../../open-quantum-problems/open-quantum-problem-13-mutually-unbiased-bases.md)
 - [Open Quantum Problem 14: Tough error models](../../../open-quantum-problems/open-quantum-problem-14-tough-error-models.md)
@@ -43,4 +47,7 @@ The 37 problems with a statement whose `AMS` attribute names 15, Linear and mult
 - [Open Quantum Problem 35: existence of absolutely maximally entangled pure states](../../../open-quantum-problems/open-quantum-problem-35-existence-of-absolutely.md)
 - [Open Quantum Problem 36: Composition of decoherence functionals](../../../open-quantum-problems/open-quantum-problem-36-composition-of-decoheren.md)
 - [Open Quantum Problem 38: The PPT-squared conjecture](../../../open-quantum-problems/open-quantum-problem-38-the-ppt-squared-conjectu.md)
+
+## [Open Quantum Problem 40…](part-03/README.md)
+
 - [Open Quantum Problem 40: Refinement of the Bessis–Moussa–Villani conjecture](../../../open-quantum-problems/open-quantum-problem-40-refinement-of-the-bessis.md)

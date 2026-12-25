@@ -2,10 +2,14 @@
 navigation: transparent
 ---
 
-# Erdős Problem 773 to Representations as $p + 2^x + 7…
+# Erdős Problem 768 to Number of primes in $n$-th row…
 
-## [Erdős Problem 773 to Erdős Problem 822](part-01/README.md)
+## [Erdős Problem 768 to Erdős Problem 818](part-01/README.md)
 
+- [Erdős Problem 768](../../../../erdos-problems/700-799/part-03/erdos-problem-768.md)
+- [Erdős Problem 770](../../../../erdos-problems/700-799/part-04/erdos-problem-770.md)
+- [Erdős Problem 771](../../../../erdos-problems/700-799/part-04/erdos-problem-771.md)
+- [Erdős Problem 772](../../../../erdos-problems/700-799/part-04/erdos-problem-772.md)
 - [Erdős Problem 773](../../../../erdos-problems/700-799/part-04/erdos-problem-773.md)
 - [Erdős Problem 779](../../../../erdos-problems/700-799/part-04/erdos-problem-779.md)
 - [Erdős Problem 781](../../../../erdos-problems/700-799/part-04/erdos-problem-781.md)
@@ -22,13 +26,13 @@ navigation: transparent
 - [Erdős Problem 808](../../../../erdos-problems/800-899/part-01/erdos-problem-808.md)
 - [Erdős Problem 817](../../../../erdos-problems/800-899/part-01/erdos-problem-817.md)
 - [Erdős Problem 818](../../../../erdos-problems/800-899/part-01/erdos-problem-818.md)
+
+## [Erdős Problem 819 to Erdős Problem 849](part-02/README.md)
+
 - [Erdős Problem 819](../../../../erdos-problems/800-899/part-01/erdos-problem-819.md)
 - [Erdős Problem 820](../../../../erdos-problems/800-899/part-01/erdos-problem-820.md)
 - [Erdős Problem 821](../../../../erdos-problems/800-899/part-01/erdos-problem-821.md)
 - [Erdős Problem 822](../../../../erdos-problems/800-899/part-02/erdos-problem-822.md)
-
-## [Erdős Problem 823 to Erdős Problem 853](part-02/README.md)
-
 - [Erdős Problem 823](../../../../erdos-problems/800-899/part-02/erdos-problem-823.md)
 - [Erdős Problem 824](../../../../erdos-problems/800-899/part-02/erdos-problem-824.md)
 - [Erdős Problem 825](../../../../erdos-problems/800-899/part-02/erdos-problem-825.md)
@@ -45,13 +49,13 @@ navigation: transparent
 - [Erdős Problem 847](../../../../erdos-problems/800-899/part-03/erdos-problem-847.md)
 - [Erdős Problem 848](../../../../erdos-problems/800-899/part-03/erdos-problem-848.md)
 - [Erdős Problem 849](../../../../erdos-problems/800-899/part-03/erdos-problem-849.md)
+
+## [Erdős Problem 850 to Erdős Problem 875](part-03/README.md)
+
 - [Erdős Problem 850](../../../../erdos-problems/800-899/part-03/erdos-problem-850.md)
 - [Erdős Problem 851](../../../../erdos-problems/800-899/part-03/erdos-problem-851.md)
 - [Erdős Problem 852](../../../../erdos-problems/800-899/part-03/erdos-problem-852.md)
 - [Erdős Problem 853](../../../../erdos-problems/800-899/part-03/erdos-problem-853.md)
-
-## [Erdős Problem 854 to Erdős Problem 881](part-03/README.md)
-
 - [Erdős Problem 854](../../../../erdos-problems/800-899/part-03/erdos-problem-854.md)
 - [Erdős Problem 855](../../../../erdos-problems/800-899/part-03/erdos-problem-855.md)
 - [Erdős Problem 856](../../../../erdos-problems/800-899/part-03/erdos-problem-856.md)
@@ -68,13 +72,13 @@ navigation: transparent
 - [Erdős Problem 872](../../../../erdos-problems/800-899/part-04/erdos-problem-872.md)
 - [Erdős Problem 873](../../../../erdos-problems/800-899/part-04/erdos-problem-873.md)
 - [Erdős Problem 875](../../../../erdos-problems/800-899/part-04/erdos-problem-875.md)
+
+## [Erdős Problem 876 to Erdős Problem 930](part-04/README.md)
+
 - [Erdős Problem 876](../../../../erdos-problems/800-899/part-04/erdos-problem-876.md)
 - [Erdős Problem 877](../../../../erdos-problems/800-899/part-04/erdos-problem-877.md)
 - [Erdős Problem 878](../../../../erdos-problems/800-899/part-04/erdos-problem-878.md)
 - [Erdős Problem 881](../../../../erdos-problems/800-899/part-04/erdos-problem-881.md)
-
-## [Erdős Problem 882 to Erdős Problem 935](part-04/README.md)
-
 - [Erdős Problem 882](../../../../erdos-problems/800-899/part-04/erdos-problem-882.md)
 - [Erdős Problem 883](../../../../erdos-problems/800-899/part-04/erdos-problem-883.md)
 - [Erdős Problem 884](../../../../erdos-problems/800-899/part-04/erdos-problem-884.md)
@@ -91,20 +95,21 @@ navigation: transparent
 - [Erdős Problem 913](../../../../erdos-problems/900-999/part-01/erdos-problem-913.md)
 - [Erdős Problem 929](../../../../erdos-problems/900-999/part-02/erdos-problem-929.md)
 - [Erdős Problem 930](../../../../erdos-problems/900-999/part-02/erdos-problem-930.md)
+
+## [Erdős Problem 931 to Erdős Problem 952](part-05/README.md)
+
 - [Erdős Problem 931](../../../../erdos-problems/900-999/part-02/erdos-problem-931.md)
 - [Erdős Problem 932](../../../../erdos-problems/900-999/part-02/erdos-problem-932.md)
 - [Erdős Problem 933](../../../../erdos-problems/900-999/part-02/erdos-problem-933.md)
 - [Erdős Problem 935](../../../../erdos-problems/900-999/part-02/erdos-problem-935.md)
-
-## [Erdős Problem 936 to Erdős Problem 963](part-05/README.md)
-
 - [Erdős Problem 936](../../../../erdos-problems/900-999/part-02/erdos-problem-936.md)
 - [Erdős Problem 937](../../../../erdos-problems/900-999/part-02/erdos-problem-937.md)
 - [Erdős Problem 938](../../../../erdos-problems/900-999/part-02/erdos-problem-938.md)
 - [Erdős Problem 939](../../../../erdos-problems/900-999/part-02/erdos-problem-939.md)
 - [Erdős Problem 940](../../../../erdos-problems/900-999/part-02/erdos-problem-940.md)
+- [Erdős Problem 941](../../../../erdos-problems/900-999/part-02/erdos-problem-941.md)
 - [Erdős Problem 942](../../../../erdos-problems/900-999/part-02/erdos-problem-942.md)
-- [Erdős Problem 943](../../../../erdos-problems/900-999/part-02/erdos-problem-943.md)
+- [Erdős Problem 943](../../../../erdos-problems/900-999/part-03/erdos-problem-943.md)
 - [Erdős Problem 944](../../../../erdos-problems/900-999/part-03/erdos-problem-944.md)
 - [Erdős Problem 945](../../../../erdos-problems/900-999/part-03/erdos-problem-945.md)
 - [Erdős Problem 946](../../../../erdos-problems/900-999/part-03/erdos-problem-946.md)
@@ -113,16 +118,16 @@ navigation: transparent
 - [Erdős Problem 950](../../../../erdos-problems/900-999/part-03/erdos-problem-950.md)
 - [Erdős Problem 951](../../../../erdos-problems/900-999/part-03/erdos-problem-951.md)
 - [Erdős Problem 952](../../../../erdos-problems/900-999/part-03/erdos-problem-952.md)
+
+## [Erdős Problem 954 to Erdős Problem 979](part-06/README.md)
+
 - [Erdős Problem 954](../../../../erdos-problems/900-999/part-03/erdos-problem-954.md)
 - [Erdős Problem 955](../../../../erdos-problems/900-999/part-03/erdos-problem-955.md)
 - [Erdős Problem 961](../../../../erdos-problems/900-999/part-03/erdos-problem-961.md)
 - [Erdős Problem 962](../../../../erdos-problems/900-999/part-03/erdos-problem-962.md)
 - [Erdős Problem 963](../../../../erdos-problems/900-999/part-03/erdos-problem-963.md)
-
-## [Erdős Problem 964 to Erdős Problem 987](part-06/README.md)
-
 - [Erdős Problem 964](../../../../erdos-problems/900-999/part-03/erdos-problem-964.md)
-- [Erdős Problem 966](../../../../erdos-problems/900-999/part-03/erdos-problem-966.md)
+- [Erdős Problem 966](../../../../erdos-problems/900-999/part-04/erdos-problem-966.md)
 - [Erdős Problem 967](../../../../erdos-problems/900-999/part-04/erdos-problem-967.md)
 - [Erdős Problem 968](../../../../erdos-problems/900-999/part-04/erdos-problem-968.md)
 - [Erdős Problem 969](../../../../erdos-problems/900-999/part-04/erdos-problem-969.md)
@@ -136,14 +141,14 @@ navigation: transparent
 - [Erdős Problem 977](../../../../erdos-problems/900-999/part-04/erdos-problem-977.md)
 - [Erdős Problem 978](../../../../erdos-problems/900-999/part-04/erdos-problem-978.md)
 - [Erdős Problem 979](../../../../erdos-problems/900-999/part-04/erdos-problem-979.md)
+
+## [Erdős Problem 980 to Erdős Problem 1052](part-07/README.md)
+
 - [Erdős Problem 980](../../../../erdos-problems/900-999/part-04/erdos-problem-980.md)
 - [Erdős Problem 981](../../../../erdos-problems/900-999/part-04/erdos-problem-981.md)
 - [Erdős Problem 983](../../../../erdos-problems/900-999/part-04/erdos-problem-983.md)
 - [Erdős Problem 985](../../../../erdos-problems/900-999/part-04/erdos-problem-985.md)
-- [Erdős Problem 987](../../../../erdos-problems/900-999/part-04/erdos-problem-987.md)
-
-## [Erdős Problem 989 to Erdős Problem 1057](part-07/README.md)
-
+- [Erdős Problem 987](../../../../erdos-problems/900-999/part-05/erdos-problem-987.md)
 - [Erdős Problem 989](../../../../erdos-problems/900-999/part-05/erdos-problem-989.md)
 - [Erdős Problem 994](../../../../erdos-problems/900-999/part-05/erdos-problem-994.md)
 - [Erdős Problem 995](../../../../erdos-problems/900-999/part-05/erdos-problem-995.md)
@@ -159,14 +164,14 @@ navigation: transparent
 - [Erdős Problem 1050](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1050.md)
 - [Erdős Problem 1051](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1051.md)
 - [Erdős Problem 1052](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1052.md)
+
+## [Erdős Problem 1053 to Erdős Problem 1096](part-08/README.md)
+
 - [Erdős Problem 1053](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1053.md)
 - [Erdős Problem 1054](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1054.md)
 - [Erdős Problem 1055](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1055.md)
 - [Erdős Problem 1056](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1056.md)
 - [Erdős Problem 1057](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1057.md)
-
-## [Erdős Problem 1058 to Erdős Problem 1102](part-08/README.md)
-
 - [Erdős Problem 1058](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1058.md)
 - [Erdős Problem 1059](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1059.md)
 - [Erdős Problem 1060](../../../../erdos-problems/1000-1099/part-03/erdos-problem-1060.md)
@@ -182,14 +187,14 @@ navigation: transparent
 - [Erdős Problem 1094](../../../../erdos-problems/1000-1099/part-05/erdos-problem-1094.md)
 - [Erdős Problem 1095](../../../../erdos-problems/1000-1099/part-05/erdos-problem-1095.md)
 - [Erdős Problem 1096](../../../../erdos-problems/1000-1099/part-05/erdos-problem-1096.md)
+
+## [Erdős Problem 1097 to Erdős Problem 1141](part-09/README.md)
+
 - [Erdős Problem 1097](../../../../erdos-problems/1000-1099/part-05/erdos-problem-1097.md)
 - [Erdős Problem 1099](../../../../erdos-problems/1000-1099/part-05/erdos-problem-1099.md)
 - [Erdős Problem 1100](../../../../erdos-problems/1100-1199/part-01/erdos-problem-1100.md)
 - [Erdős Problem 1101](../../../../erdos-problems/1100-1199/part-01/erdos-problem-1101.md)
 - [Erdős Problem 1102](../../../../erdos-problems/1100-1199/part-01/erdos-problem-1102.md)
-
-## [Erdős Problem 1106 to Erdős Problem 1148](part-09/README.md)
-
 - [Erdős Problem 1106](../../../../erdos-problems/1100-1199/part-01/erdos-problem-1106.md)
 - [Erdős Problem 1107](../../../../erdos-problems/1100-1199/part-01/erdos-problem-1107.md)
 - [Erdős Problem 1108](../../../../erdos-problems/1100-1199/part-01/erdos-problem-1108.md)
@@ -205,14 +210,15 @@ navigation: transparent
 - [Erdős Problem 1139](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1139.md)
 - [Erdős Problem 1140](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1140.md)
 - [Erdős Problem 1141](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1141.md)
+
+## [Erdős Problem 1142 to Erdős Problem 1194](part-10/README.md)
+
 - [Erdős Problem 1142](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1142.md)
-- [Erdős Problem 1144](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1144.md)
+- [Erdős Problem 1143](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1143.md)
+- [Erdős Problem 1144](../../../../erdos-problems/1100-1199/part-03/erdos-problem-1144.md)
 - [Erdős Problem 1146](../../../../erdos-problems/1100-1199/part-03/erdos-problem-1146.md)
 - [Erdős Problem 1147](../../../../erdos-problems/1100-1199/part-03/erdos-problem-1147.md)
 - [Erdős Problem 1148](../../../../erdos-problems/1100-1199/part-03/erdos-problem-1148.md)
-
-## [Erdős Problem 1149 to Erdős Problem 1201](part-10/README.md)
-
 - [Erdős Problem 1149](../../../../erdos-problems/1100-1199/part-03/erdos-problem-1149.md)
 - [Erdős Problem 1179](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1179.md)
 - [Erdős Problem 1180](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1180.md)
@@ -220,22 +226,22 @@ navigation: transparent
 - [Erdős Problem 1184](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1184.md)
 - [Erdős Problem 1185](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1185.md)
 - [Erdős Problem 1186](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1186.md)
-- [Erdős Problem 1187](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1187.md)
-- [Erdős Problem 1188](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1188.md)
-- [Erdős Problem 1189](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1189.md)
+- [Erdős Problem 1187](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1187.md)
+- [Erdős Problem 1188](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1188.md)
+- [Erdős Problem 1189](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1189.md)
 - [Erdős Problem 1190](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1190.md)
 - [Erdős Problem 1191](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1191.md)
 - [Erdős Problem 1193](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1193.md)
 - [Erdős Problem 1194](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1194.md)
+
+## [Erdős Problem 1195 to Density of ones in the…](part-11/README.md)
+
 - [Erdős Problem 1195](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1195.md)
 - [Erdős Problem 1196](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1196.md)
 - [Erdős Problem 1197](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1197.md)
 - [Erdős Problem 1198](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1198.md)
 - [Erdős Problem 1200](../../../../erdos-problems/1200-1299/erdos-problem-1200.md)
 - [Erdős Problem 1201](../../../../erdos-problems/1200-1299/erdos-problem-1201.md)
-
-## [Erdős Problem 1202 to Derangement numbers](part-11/README.md)
-
 - [Erdős Problem 1202](../../../../erdos-problems/1200-1299/erdos-problem-1202.md)
 - [Erdős Problem 1203](../../../../erdos-problems/1200-1299/erdos-problem-1203.md)
 - [Erdős Problem 1204](../../../../erdos-problems/1200-1299/erdos-problem-1204.md)
@@ -250,15 +256,16 @@ navigation: transparent
 - [Erdős Problem 1217](../../../../erdos-problems/1200-1299/erdos-problem-1217.md)
 - [Erdős Problem 1221](../../../../erdos-problems/1200-1299/erdos-problem-1221.md)
 - [Density of ones in the Kolakoski sequence](../../../../oeis/part-01/part-01/density-of-ones-in-the-kolakoski-sequence.md)
+
+## [Partitions into distinct parts to Central trinomial coefficients](part-12/README.md)
+
 - [Partitions into distinct parts](../../../../oeis/part-01/part-01/partitions-into-distinct-parts.md)
 - [The prime numbers](../../../../oeis/part-01/part-01/the-prime-numbers.md)
 - [No powers as partition numbers](../../../../oeis/part-01/part-01/no-powers-as-partition-numbers.md)
 - [Fractional parts of sums of reciprocals of Catalan numbers $C(n)$](../../../../oeis/part-01/part-01/fractional-parts-of-sums-of-reciprocals-of-catal.md)
 - [Bell numbers](../../../../oeis/part-01/part-01/bell-numbers.md)
+- [Factorial numbers](../../../../oeis/part-01/part-01/factorial-numbers.md)
 - [Derangement numbers](../../../../oeis/part-01/part-01/derangement-numbers.md)
-
-## [Number of squares $\bmod n$ to Least positive multiple of $n$…](part-12/README.md)
-
 - [Number of squares $\bmod n$](../../../../oeis/part-01/part-01/number-of-squares-bmod-n.md)
 - [Sets of lists](../../../../oeis/part-01/part-01/sets-of-lists.md)
 - [Euclid-Mullin sequence](../../../../oeis/part-01/part-01/euclid-mullin-sequence.md)
@@ -271,7 +278,10 @@ navigation: transparent
 - [Multiplicative order of 2 mod $2n+1$](../../../../oeis/part-01/part-01/multiplicative-order-of-2-mod-2n-1.md)
 - [Palindromic primes](../../../../oeis/part-01/part-01/palindromic-primes.md)
 - [Cuban Primes](../../../../oeis/part-01/part-01/cuban-primes.md)
-- [Central trinomial coefficients](../../../../oeis/part-01/part-01/central-trinomial-coefficients.md)
+- [Central trinomial coefficients](../../../../oeis/part-01/part-02/central-trinomial-coefficients.md)
+
+## [Central factorial numbers… to Decimal concatenations of…](part-13/README.md)
+
 - [Central factorial numbers: $((2n)!!)^2$](../../../../oeis/part-01/part-02/central-factorial-numbers-2n-2.md)
 - [Coefficient of $(xyz)^n$ in $((x+y)(y+z)(z+x))^n$ equaling $\binom{2n}{n}^3$](../../../../oeis/part-01/part-02/coefficient-of-xyz-n-in-x-y-y-z-z-x-n-equaling-b.md)
 - [Optimal Golomb rulers (OEIS A003022)](../../../../oeis/part-01/part-02/optimal-golomb-rulers-oeis-a003022.md)
@@ -279,44 +289,49 @@ navigation: transparent
 - [A binomial coefficient summation](../../../../oeis/part-01/part-02/a-binomial-coefficient-summation.md)
 - [Primes congruent to $\{3, 5, 6\} \pmod 7$](../../../../oeis/part-01/part-02/primes-congruent-to-3-5-6-pmod-7.md)
 - [Least positive multiple of $n$ in base 10 with digits 0 and 1](../../../../oeis/part-01/part-02/least-positive-multiple-of-n-in-base-10-with-dig.md)
-
-## [Recamán's sequence to Home primes (OEIS A037274)](part-13/README.md)
-
 - [Recamán's sequence](../../../../oeis/part-01/part-02/recamans-sequence.md)
 - [Practical numbers](../../../../oeis/part-01/part-02/practical-numbers.md)
 - [Apéry numbers](../../../../oeis/part-01/part-02/apery-numbers.md)
+- [Mian–Chowla sequence](../../../../oeis/part-01/part-02/mian-chowla-sequence.md)
 - [Safe primes](../../../../oeis/part-01/part-02/safe-primes.md)
 - [Prime Lucas numbers](../../../../oeis/part-01/part-02/prime-lucas-numbers.md)
+- [Prime-indexed primes](../../../../oeis/part-01/part-02/prime-indexed-primes.md)
+- [Squares using only the digits $1$, $4$ and $9$](../../../../oeis/part-01/part-02/squares-using-only-the-digits-1-4-and-9.md)
 - [Catalan-Mersenne numbers](../../../../oeis/part-01/part-02/catalan-mersenne-numbers.md)
 - [Powers of two with no decimal zero](../../../../oeis/part-01/part-02/powers-of-two-with-no-decimal-zero.md)
 - [Wolstenholme numbers](../../../../oeis/part-01/part-02/wolstenholme-numbers.md)
-- [Sum of next $n$ primes](../../../../oeis/part-01/part-02/sum-of-next-n-primes.md)
-- [Decimal concatenations of consecutive positive integers](../../../../oeis/part-01/part-02/decimal-concatenations-of-consecutive-positive-i.md)
-- [Least prime $\ge n$](../../../../oeis/part-01/part-02/least-prime-ge-n.md)
-- [Prime numbers at the beginning of the 20th century](../../../../oeis/part-01/part-02/prime-numbers-at-the-beginning-of-the-20th-centu.md)
+- [Sum of next $n$ primes](../../../../oeis/part-01/part-03/sum-of-next-n-primes.md)
+- [Decimal concatenations of consecutive positive integers](../../../../oeis/part-01/part-03/decimal-concatenations-of-consecutive-positive-i.md)
+
+## [Least prime $\ge n$ to Asymptotics of subsets of $\{1…](part-14/README.md)
+
+- [Least prime $\ge n$](../../../../oeis/part-01/part-03/least-prime-ge-n.md)
+- [Prime numbers at the beginning of the 20th century](../../../../oeis/part-01/part-03/prime-numbers-at-the-beginning-of-the-20th-centu.md)
 - [$a(n)$ is the integer whose decimal digits are the first $n+1$ decimal digits of $\pi$](../../../../oeis/part-01/part-03/a-n-is-the-integer-whose-decimal-digits-are-the.md)
 - [Denominator of sum of reciprocals of divisors](../../../../oeis/part-01/part-03/denominator-of-sum-of-reciprocals-of-divisors.md)
 - [A nonlinear recurrence sequence](../../../../oeis/part-01/part-03/a-nonlinear-recurrence-sequence.md)
 - [Determinant of Hankel matrix of the first $2n-1$ prime numbers](../../../../oeis/part-01/part-03/determinant-of-hankel-matrix-of-the-first-2n-1-p.md)
 - [Combinatorial representation of the recurrence $a(n+2) = 2a(n+1) + 2a(n)$](../../../../oeis/part-01/part-03/combinatorial-representation-of-the-recurrence-a.md)
+- [Lucky primes](../../../../oeis/part-01/part-03/lucky-primes.md)
 - [Smallest number $k$ such that $kn + 1$ is prime](../../../../oeis/part-01/part-03/smallest-number-k-such-that-kn-1-is-prime.md)
 - [Smallest prime $\equiv 1 \pmod n$](../../../../oeis/part-01/part-03/smallest-prime-equiv-1-pmod-n.md)
 - [Home primes (OEIS A037274)](../../../../oeis/part-01/part-03/home-primes-oeis-a037274.md)
-
-## [Number of primes $< n^3$ to Conjectures associated with…](part-14/README.md)
-
 - [Number of primes $< n^3$](../../../../oeis/part-01/part-03/number-of-primes-n-3.md)
 - [Number of primes $< n^2$](../../../../oeis/part-01/part-03/number-of-primes-n-2.md)
 - [Conjectures associated with A038552](../../../../oeis/part-01/part-03/conjectures-associated-with-a038552.md)
 - [Smallest composite $c$ such that $\textrm{primorial}(n) + c$ is prime](../../../../oeis/part-01/part-03/smallest-composite-c-such-that-textrm-primorial.md)
+- [Unordered Goldbach partitions](../../../../oeis/part-01/part-03/unordered-goldbach-partitions.md)
 - [Denominators of coefficients in Stirling's expansion for $\log(\Gamma(z))$](../../../../oeis/part-01/part-03/denominators-of-coefficients-in-stirlings-expans.md)
 - [$a(n) = \sum_{k=1}^n (k^2 \bmod n)$](../../../../oeis/part-01/part-03/a-n-sum-k-1-n-k-2-bmod-n.md)
-- [Nearest integer to $n/\sqrt{2}$](../../../../oeis/part-01/part-03/nearest-integer-to-n-sqrt-2.md)
-- [Asymptotics of subsets of $\{1, 2, \dots, n\}$ with integer average](../../../../oeis/part-01/part-03/asymptotics-of-subsets-of-1-2-dots-n-with-intege.md)
-- [Maximum exponent in the prime factorization of $n$](../../../../oeis/part-01/part-03/maximum-exponent-in-the-prime-factorization-of-n.md)
-- [Expansion of g.f. $(1-\sqrt{1-4x-4x^2})/(2(1+x))$](../../../../oeis/part-01/part-03/expansion-of-g-f-1-sqrt-1-4x-4x-2-2-1-x.md)
-- [$a(n) = (\text{smallest prime} > n^2) - n^2$](../../../../oeis/part-01/part-03/a-n-smallest-prime-n-2-n-2.md)
-- [Concatenation of the next $n$ numbers](../../../../oeis/part-01/part-03/concatenation-of-the-next-n-numbers.md)
+- [Nearest integer to $n/\sqrt{2}$](../../../../oeis/part-01/part-04/nearest-integer-to-n-sqrt-2.md)
+- [Asymptotics of subsets of $\{1, 2, \dots, n\}$ with integer average](../../../../oeis/part-01/part-04/asymptotics-of-subsets-of-1-2-dots-n-with-intege.md)
+
+## [Maximum exponent in the prime… to Determinant of prime sum…](part-15/README.md)
+
+- [Maximum exponent in the prime factorization of $n$](../../../../oeis/part-01/part-04/maximum-exponent-in-the-prime-factorization-of-n.md)
+- [Expansion of g.f. $(1-\sqrt{1-4x-4x^2})/(2(1+x))$](../../../../oeis/part-01/part-04/expansion-of-g-f-1-sqrt-1-4x-4x-2-2-1-x.md)
+- [$a(n) = (\text{smallest prime} > n^2) - n^2$](../../../../oeis/part-01/part-04/a-n-smallest-prime-n-2-n-2.md)
+- [Concatenation of the next $n$ numbers](../../../../oeis/part-01/part-04/concatenation-of-the-next-n-numbers.md)
 - [Catalan-Larcombe-French sequence](../../../../oeis/part-01/part-04/catalan-larcombe-french-sequence.md)
 - [Periods of the Bell numbers modulo $n$](../../../../oeis/part-01/part-04/periods-of-the-bell-numbers-modulo-n.md)
 - [Least $m$ such that $\phi(m) = n!$](../../../../oeis/part-01/part-04/least-m-such-that-phi-m-n.md)
@@ -325,20 +340,20 @@ navigation: transparent
 - [Number of different products of subsets of $\{1, 2, \dots, n\}$](../../../../oeis/part-01/part-04/number-of-different-products-of-subsets-of-1-2-d.md)
 - [Reversible multiples $a(3^n) = 10^{3^{n-2}} - 1$ for powers of $3$](../../../../oeis/part-01/part-04/reversible-multiples-a-3-n-10-3-n-2-1-for-powers.md)
 - [Conjectures associated with A063880](../../../../oeis/part-01/part-04/conjectures-associated-with-a063880.md)
-
-## [Numerator - denominator in… to Smallest $m > 0$ such that $n…](part-15/README.md)
-
 - [Numerator - denominator in $n$-th harmonic number](../../../../oeis/part-01/part-04/numerator-denominator-in-n-th-harmonic-number.md)
 - [The EKG sequence](../../../../oeis/part-01/part-04/the-ekg-sequence.md)
 - [Decimal encoding of the prime factorization of $n$](../../../../oeis/part-01/part-04/decimal-encoding-of-the-prime-factorization-of-n.md)
 - [Conjectures associated with A067720](../../../../oeis/part-01/part-04/conjectures-associated-with-a067720.md)
 - [Euclid–Fortunate prime coverage](../../../../oeis/part-01/part-04/euclid-fortunate-prime-coverage.md)
-- [Sum of $a(k)/k!$ over divisors equals harmonic number](../../../../oeis/part-01/part-04/sum-of-a-k-k-over-divisors-equals-harmonic-numbe.md)
-- [Number of times $n^2 + s^2$ is prime for positive integers $s < n$](../../../../oeis/part-01/part-04/number-of-times-n-2-s-2-is-prime-for-positive-in.md)
-- [Determinant of prime sum indicator matrix](../../../../oeis/part-01/part-04/determinant-of-prime-sum-indicator-matrix.md)
-- [Number of primes $p$ such that $n^n \le p \le n^n + n^2$](../../../../oeis/part-01/part-04/number-of-primes-p-such-that-n-n-le-p-le-n-n-n-2.md)
-- [Number of primes $p$ such that $2^n \le p \le 2^n + \mathrm{prime}(n)$](../../../../oeis/part-01/part-04/number-of-primes-p-such-that-2-n-le-p-le-2-n-pri.md)
-- [Value of $n$-th cyclotomic polynomial at $n$](../../../../oeis/part-01/part-04/value-of-n-th-cyclotomic-polynomial-at-n.md)
+- [Sum of $a(k)/k!$ over divisors equals harmonic number](../../../../oeis/part-01/part-05/sum-of-a-k-k-over-divisors-equals-harmonic-numbe.md)
+- [Number of times $n^2 + s^2$ is prime for positive integers $s < n$](../../../../oeis/part-01/part-05/number-of-times-n-2-s-2-is-prime-for-positive-in.md)
+- [Determinant of prime sum indicator matrix](../../../../oeis/part-01/part-05/determinant-of-prime-sum-indicator-matrix.md)
+
+## [Number of primes $p$ such that… to Smallest palindrome with…](part-16/README.md)
+
+- [Number of primes $p$ such that $n^n \le p \le n^n + n^2$](../../../../oeis/part-01/part-05/number-of-primes-p-such-that-n-n-le-p-le-n-n-n-2.md)
+- [Number of primes $p$ such that $2^n \le p \le 2^n + \mathrm{prime}(n)$](../../../../oeis/part-01/part-05/number-of-primes-p-such-that-2-n-le-p-le-2-n-pri.md)
+- [Value of $n$-th cyclotomic polynomial at $n$](../../../../oeis/part-01/part-05/value-of-n-th-cyclotomic-polynomial-at-n.md)
 - [Recurrence $a(n+2) = |a(n+1)a(n) - a(n)a(n+1)|$ via concatenation](../../../../oeis/part-01/part-05/recurrence-a-n-2-a-n-1-a-n-a-n-a-n-1-via-concate.md)
 - [Determinant of matrix with entries indicating primality of $i^2 + j^2$](../../../../oeis/part-01/part-05/determinant-of-matrix-with-entries-indicating-pr.md)
 - [Alternating sum of signs of powers of $3/2$](../../../../oeis/part-01/part-05/alternating-sum-of-signs-of-powers-of-3-2.md)
@@ -348,20 +363,20 @@ navigation: transparent
 - [Trajectory of 103 under the Reverse and Add! operation in base 3](../../../../oeis/part-01/part-05/trajectory-of-103-under-the-reverse-and-add-oper.md)
 - [$a(1)=1, a(2)=1, a(n)=(2^{a(n-1)} + 1)/a(n-2)$](../../../../oeis/part-01/part-05/a-1-1-a-2-1-a-n-2-a-n-1-1-a-n-2.md)
 - [Smallest $m > 0$ such that $n \cdot 2^m + 1$ is prime](../../../../oeis/part-01/part-05/smallest-m-0-such-that-n-cdot-2-m-1-is-prime.md)
-
-## [Least $k > 0$ such that… to $\gcd(\mathrm{numerator}(H_n)…](part-16/README.md)
-
 - [Least $k > 0$ such that $(k+1)(k+2)\cdots(k+n) + 1$ is prime](../../../../oeis/part-01/part-05/least-k-0-such-that-k-1-k-2-cdots-k-n-1-is-prime.md)
 - [$a(n) = \sum_{k=0}^n \binom{2k}{k}^3$](../../../../oeis/part-01/part-05/a-n-sum-k-0-n-binom-2k-k-3.md)
 - [Number of prime powers strictly between $n$-th prime and $(n+1)$-th prime](../../../../oeis/part-01/part-05/number-of-prime-powers-strictly-between-n-th-pri.md)
 - [Conjecture relating two characterizations of a set of integers.](../../../../oeis/part-01/part-05/conjecture-relating-two-characterizations-of-a-s.md)
 - [Denominator of $\sum_{k=1}^n k^{\mu(k)}$](../../../../oeis/part-01/part-05/denominator-of-sum-k-1-n-k-mu-k.md)
-- [Primes of the form 2^n + 2^i + 1](../../../../oeis/part-01/part-05/primes-of-the-form-2-n-2-i-1.md)
-- [Expansion of $\exp(x/(1-x)^2)$](../../../../oeis/part-01/part-05/expansion-of-exp-x-1-x-2.md)
-- [Smallest palindrome with exactly $n$ divisors](../../../../oeis/part-01/part-05/smallest-palindrome-with-exactly-n-divisors.md)
-- [Smallest prime $p$ such that $p + n$ is an $n$-th power](../../../../oeis/part-01/part-05/smallest-prime-p-such-that-p-n-is-an-n-th-power.md)
-- [Smallest $r$ such that (concatenation of $n$, $r$ times) $\cdot 10 + 1$ is prime](../../../../oeis/part-01/part-05/smallest-r-such-that-concatenation-of-n-r-times.md)
-- [Binary representation of primes that divide a number, in decimal](../../../../oeis/part-01/part-05/binary-representation-of-primes-that-divide-a-nu.md)
+- [Primes of the form 2^n + 2^i + 1](../../../../oeis/part-01/part-06/primes-of-the-form-2-n-2-i-1.md)
+- [Expansion of $\exp(x/(1-x)^2)$](../../../../oeis/part-01/part-06/expansion-of-exp-x-1-x-2.md)
+- [Smallest palindrome with exactly $n$ divisors](../../../../oeis/part-01/part-06/smallest-palindrome-with-exactly-n-divisors.md)
+
+## [Smallest prime $p$ such that $p… to Pentanacci $\pi$ sequence](part-17/README.md)
+
+- [Smallest prime $p$ such that $p + n$ is an $n$-th power](../../../../oeis/part-01/part-06/smallest-prime-p-such-that-p-n-is-an-n-th-power.md)
+- [Smallest $r$ such that (concatenation of $n$, $r$ times) $\cdot 10 + 1$ is prime](../../../../oeis/part-01/part-06/smallest-r-such-that-concatenation-of-n-r-times.md)
+- [Binary representation of primes that divide a number, in decimal](../../../../oeis/part-01/part-06/binary-representation-of-primes-that-divide-a-nu.md)
 - [Expansion of $(1 - x)/(1 - 2 x + 3 x^2)$](../../../../oeis/part-01/part-06/expansion-of-1-x-1-2-x-3-x-2.md)
 - [Smallest prime formed by concatenation $n, n-1, \dots, n-k$](../../../../oeis/part-01/part-06/smallest-prime-formed-by-concatenation-n-n-1-dot.md)
 - [Conjectures associated with A087719](../../../../oeis/part-01/part-06/conjectures-associated-with-a087719.md)
@@ -371,20 +386,20 @@ navigation: transparent
 - [Tug of war score between prime gap increases and decreases](../../../../oeis/part-01/part-06/tug-of-war-score-between-prime-gap-increases-and.md)
 - [Product of composite numbers in triangular intervals](../../../../oeis/part-01/part-06/product-of-composite-numbers-in-triangular-inter.md)
 - [$\gcd(\mathrm{numerator}(H_n), n!)$](../../../../oeis/part-01/part-06/gcd-numerator-h-n-n.md)
-
-## [Lesser twin primes between… to Array read by upward…](part-17/README.md)
-
 - [Lesser twin primes between consecutive powers of two](../../../../oeis/part-01/part-06/lesser-twin-primes-between-consecutive-powers-of.md)
 - [Recurrence $a(n) = (a(n-1) + a(n-2)) \pmod n$](../../../../oeis/part-01/part-06/recurrence-a-n-a-n-1-a-n-2-pmod-n.md)
 - [Coefficients in a simultaneous approximation to two polylogarithms](../../../../oeis/part-01/part-06/coefficients-in-a-simultaneous-approximation-to.md)
 - [The Yellowstone permutation](../../../../oeis/part-01/part-06/the-yellowstone-permutation.md)
 - [Expansion of g.f. $(1+x)(3+x)/(1+6x^2+x^4)$](../../../../oeis/part-01/part-06/expansion-of-g-f-1-x-3-x-1-6x-2-x-4.md)
-- [Conjectures associated with A100474](../../../../oeis/part-01/part-06/conjectures-associated-with-a100474.md)
-- [Prime-th recurrence with reversal at each step](../../../../oeis/part-01/part-06/prime-th-recurrence-with-reversal-at-each-step.md)
-- [Pentanacci $\pi$ sequence](../../../../oeis/part-01/part-06/pentanacci-pi-sequence.md)
-- [Conjectures associated with A100800](../../../../oeis/part-01/part-06/conjectures-associated-with-a100800.md)
-- [Conjectures associated with A101779](../../../../oeis/part-01/part-06/conjectures-associated-with-a101779.md)
-- [Conjectures associated with A102371](../../../../oeis/part-01/part-06/conjectures-associated-with-a102371.md)
+- [Conjectures associated with A100474](../../../../oeis/part-01/part-07/conjectures-associated-with-a100474.md)
+- [Prime-th recurrence with reversal at each step](../../../../oeis/part-01/part-07/prime-th-recurrence-with-reversal-at-each-step.md)
+- [Pentanacci $\pi$ sequence](../../../../oeis/part-01/part-07/pentanacci-pi-sequence.md)
+
+## [Conjectures associated with… to $a(n) = 16n^2 + 1$](part-18/README.md)
+
+- [Conjectures associated with A100800](../../../../oeis/part-01/part-07/conjectures-associated-with-a100800.md)
+- [Conjectures associated with A101779](../../../../oeis/part-01/part-07/conjectures-associated-with-a101779.md)
+- [Conjectures associated with A102371](../../../../oeis/part-01/part-07/conjectures-associated-with-a102371.md)
 - [Floor of sum of $\{n/k\}$](../../../../oeis/part-01/part-07/floor-of-sum-of-n-k.md)
 - [$a(0) = 1$, $a(n) = a(n-1)a(n-1) + 2$](../../../../oeis/part-01/part-07/a-0-1-a-n-a-n-1-a-n-1-2.md)
 - [Number of decompositions of $2n+1$ into $2p+q$, where $p$ and $q$ are both odd primes](../../../../oeis/part-01/part-07/number-of-decompositions-of-2n-1-into-2p-q-where.md)
@@ -394,19 +409,19 @@ navigation: transparent
 - [$a(n) = [x^{2n}] \left(\frac{1 + x}{1 - x}\right)^n$](../../../../oeis/part-01/part-07/a-n-x-2n-left-frac-1-x-1-x-right-n.md)
 - [Number of zeros in ternary representation of $2^n$](../../../../oeis/part-01/part-07/number-of-zeros-in-ternary-representation-of-2-n.md)
 - [Array read by upward antidiagonals](../../../../oeis/part-01/part-07/array-read-by-upward-antidiagonals.md)
-
-## [Conjectures associated with… to Conjectures associated with…](part-18/README.md)
-
 - [Conjectures associated with A105210](../../../../oeis/part-01/part-07/conjectures-associated-with-a105210.md)
 - [Indicator sequence for 5 Fibonacci numbers with n digits](../../../../oeis/part-01/part-07/indicator-sequence-for-5-fibonacci-numbers-with.md)
 - [Triangular matchstick numbers in the class of prime numbers](../../../../oeis/part-01/part-07/triangular-matchstick-numbers-in-the-class-of-pr.md)
 - [Imaginary part of $\prod_{k=0}^n (1 + k \cdot i)$, $i = \sqrt{-1}$](../../../../oeis/part-01/part-07/imaginary-part-of-prod-k-0-n-1-k-cdot-i-i-sqrt-1.md)
 - [Fibonacci-Collatz sequence](../../../../oeis/part-01/part-07/fibonacci-collatz-sequence.md)
-- [Sum of squares of nonacci numbers](../../../../oeis/part-01/part-07/sum-of-squares-of-nonacci-numbers.md)
-- [Riesel Problem](../../../../oeis/part-01/part-07/riesel-problem.md)
-- [$a(n) = 16n^2 + 1$](../../../../oeis/part-01/part-07/a-n-16n-2-1.md)
-- [Digital sum of the Fermat number $2^{2^n} + 1$](../../../../oeis/part-01/part-07/digital-sum-of-the-fermat-number-2-2-n-1.md)
-- [A108306: Expansion of $(3x+1)/(1-3x-3x^2)$](../../../../oeis/part-01/part-07/a108306-expansion-of-3x-1-1-3x-3x-2.md)
+- [Sum of squares of nonacci numbers](../../../../oeis/part-01/part-08/sum-of-squares-of-nonacci-numbers.md)
+- [Riesel Problem](../../../../oeis/part-01/part-08/riesel-problem.md)
+- [$a(n) = 16n^2 + 1$](../../../../oeis/part-01/part-08/a-n-16n-2-1.md)
+
+## [Digital sum of the Fermat… to A generalized Stern sequence](part-19/README.md)
+
+- [Digital sum of the Fermat number $2^{2^n} + 1$](../../../../oeis/part-01/part-08/digital-sum-of-the-fermat-number-2-2-n-1.md)
+- [A108306: Expansion of $(3x+1)/(1-3x-3x^2)$](../../../../oeis/part-01/part-08/a108306-expansion-of-3x-1-1-3x-3x-2.md)
 - [Numbers $n$ such that $\phi(n) = \phi(n + \phi(n))$](../../../../oeis/part-01/part-08/numbers-n-such-that-phi-n-phi-n-phi-n.md)
 - [Numbers $n$ such that the perfect deficiency of $n$ is $\le 10$.](../../../../oeis/part-01/part-08/numbers-n-such-that-the-perfect-deficiency-of-n.md)
 - [Numerator of $\sum_{k=1}^n 2^k/k$.](../../../../oeis/part-01/part-08/numerator-of-sum-k-1-n-2-k-k.md)
@@ -417,19 +432,19 @@ navigation: transparent
 - [Conjectures associated with A109905](../../../../oeis/part-01/part-08/conjectures-associated-with-a109905.md)
 - [Conjectures associated with A109908](../../../../oeis/part-01/part-08/conjectures-associated-with-a109908.md)
 - [Conjectures associated with A109909](../../../../oeis/part-01/part-08/conjectures-associated-with-a109909.md)
-
-## [Number of symbols '\*' and '^'… to Difference between first odd…](part-19/README.md)
-
 - [Number of symbols '\*' and '^' to write the canonical prime factorization of n](../../../../oeis/part-01/part-08/number-of-symbols-and-to-write-the-canonical-pri.md)
 - [$a(n) = \operatorname{lcm}\{1,2,\dots,n\}/\operatorname{denom}(H(n))$](../../../../oeis/part-01/part-08/a-n-lcm-1-2-dots-n-denom-h-n.md)
 - [Smallest $m > 0$ such that there are no primes between $nm$ and $n(m+1)$ inclusive.](../../../../oeis/part-01/part-08/smallest-m-0-such-that-there-are-no-primes-betwe.md)
 - [Conjectures associated with A110854](../../../../oeis/part-01/part-08/conjectures-associated-with-a110854.md)
-- [Integer part of $\mathrm{prime}(n)/\pi(n)$](../../../../oeis/part-01/part-08/integer-part-of-prime-n-pi-n.md)
-- [Number of refactorable numbers (A033950) $\le 10^n$](../../../../oeis/part-01/part-08/number-of-refactorable-numbers-a033950-le-10-n.md)
-- [Sequence related to NOR bracketings](../../../../oeis/part-01/part-08/sequence-related-to-nor-bracketings.md)
-- [A generalized Stern sequence](../../../../oeis/part-01/part-08/a-generalized-stern-sequence.md)
-- [Number of digits of n raised to the power of the sum of the digits of n](../../../../oeis/part-01/part-08/number-of-digits-of-n-raised-to-the-power-of-the.md)
-- [Number of digits of n raised to the power of the digital root of n](../../../../oeis/part-01/part-08/number-of-digits-of-n-raised-to-the-power-of-the-2.md)
+- [Integer part of $\mathrm{prime}(n)/\pi(n)$](../../../../oeis/part-01/part-09/integer-part-of-prime-n-pi-n.md)
+- [Number of refactorable numbers (A033950) $\le 10^n$](../../../../oeis/part-01/part-09/number-of-refactorable-numbers-a033950-le-10-n.md)
+- [Sequence related to NOR bracketings](../../../../oeis/part-01/part-09/sequence-related-to-nor-bracketings.md)
+- [A generalized Stern sequence](../../../../oeis/part-01/part-09/a-generalized-stern-sequence.md)
+
+## [Number of digits of n raised to… to Number of primes in $n$-th row…](part-20/README.md)
+
+- [Number of digits of n raised to the power of the sum of the digits of n](../../../../oeis/part-01/part-09/number-of-digits-of-n-raised-to-the-power-of-the.md)
+- [Number of digits of n raised to the power of the digital root of n](../../../../oeis/part-01/part-09/number-of-digits-of-n-raised-to-the-power-of-the-2.md)
 - [Smallest number $m$ such that $2^n - m$ and $2^n + m$ are primes](../../../../oeis/part-01/part-09/smallest-number-m-such-that-2-n-m-and-2-n-m-are.md)
 - [Expansion of g.f. $-(1 - 48x^2 - 256x^3) / ((1 - 4x)(1 + 4x)(1 + 4x + 16x^2))$](../../../../oeis/part-01/part-09/expansion-of-g-f-1-48x-2-256x-3-1-4x-1-4x-1-4x-1.md)
 - [Conjectures associated with A113252](../../../../oeis/part-01/part-09/conjectures-associated-with-a113252.md)
@@ -440,26 +455,11 @@ navigation: transparent
 - [Ascending descending base exponent transform of $2^n$](../../../../oeis/part-01/part-09/ascending-descending-base-exponent-transform-of-3.md)
 - [Number of prime powers $q<=n$ such that also $q+2$ is a prime power](../../../../oeis/part-01/part-09/number-of-prime-powers-q-n-such-that-also-q-2-is.md)
 - [Difference between first odd semiprime $> 2^n$ and $2^n$](../../../../oeis/part-01/part-09/difference-between-first-odd-semiprime-2-n-and-2.md)
-
-## [Largest odd divisor of $a(n-1)… to Representations as $p + 2^x + 7…](part-20/README.md)
-
 - [Largest odd divisor of $a(n-1) + \textrm{prime}(n)$](../../../../oeis/part-01/part-09/largest-odd-divisor-of-a-n-1-textrm-prime-n.md)
 - [Numerator of $\zeta(4n)/\zeta(2n)^2$ (with $a(0)=2$ instead of $-2$)](../../../../oeis/part-01/part-09/numerator-of-zeta-4n-zeta-2n-2-with-a-0-2-instea.md)
 - [Each term is previous term plus floor of harmonic mean of two previous terms.](../../../../oeis/part-01/part-09/each-term-is-previous-term-plus-floor-of-harmoni.md)
 - [Partial sums of $\binom{2n}{n}^2$](../../../../oeis/part-01/part-09/partial-sums-of-binom-2n-n-2.md)
-- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](../../../../oeis/part-01/part-09/a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
-- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](../../../../oeis/part-01/part-09/a-n-sum-j-1-n-3-j-2-j.md)
-- [Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes](../../../../oeis/part-01/part-09/determinants-of-2-x-2-matrices-of-non-overlappin.md)
-- [Number of primes in $n$-th row of triangle $k^2 - k + p_n$](../../../../oeis/part-01/part-09/number-of-primes-in-n-th-row-of-triangle-k-2-k-p.md)
-- [Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime](../../../../oeis/part-01/part-09/least-k-such-that-cyclotomic-polynomial-phi-k-n.md)
-- [Sum of Fermat number and Mersenne number minus 1: $2^{2^n} + 2^n - 1$](../../../../oeis/part-01/part-09/sum-of-fermat-number-and-mersenne-number-minus-1.md)
-- [Least $k \ge 1$ such that $2 \cdot n^k - 1$ is prime](../../../../oeis/part-01/part-10/least-k-ge-1-such-that-2-cdot-n-k-1-is-prime.md)
-- [Half-Fibonacci sequence](../../../../oeis/part-01/part-10/half-fibonacci-sequence.md)
-- [Ratio of product of GCDs to product of factorials of floor divisions](../../../../oeis/part-01/part-10/ratio-of-product-of-gcds-to-product-of-factorial.md)
-- [Odious primes minus evil primes among first $n$ primes](../../../../oeis/part-01/part-10/odious-primes-minus-evil-primes-among-first-n-pr.md)
-- [Number of Proth primes with a fixed exponent](../../../../oeis/part-01/part-10/number-of-proth-primes-with-a-fixed-exponent.md)
-- [Recurrence involving LCM: $a(n) = x(n+1)/x(n) - 2$](../../../../oeis/part-01/part-10/recurrence-involving-lcm-a-n-x-n-1-x-n-2.md)
-- [Number of Abelian cubes of length $3n$ over an alphabet of size 3](../../../../oeis/part-01/part-10/number-of-abelian-cubes-of-length-3n-over-an-alp.md)
-- [Factorial distance to nearest square](../../../../oeis/part-01/part-10/factorial-distance-to-nearest-square.md)
-- [Collatz step differences](../../../../oeis/part-01/part-10/collatz-step-differences.md)
-- [Representations as $p + 2^x + 7 \cdot 2^y$ with $p \equiv 5 \pmod 6$](../../../../oeis/part-01/part-10/representations-as-p-2-x-7-cdot-2-y-with-p-equiv.md)
+- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](../../../../oeis/part-01/part-10/a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
+- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](../../../../oeis/part-01/part-10/a-n-sum-j-1-n-3-j-2-j.md)
+- [Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes](../../../../oeis/part-01/part-10/determinants-of-2-x-2-matrices-of-non-overlappin.md)
+- [Number of primes in $n$-th row of triangle $k^2 - k + p_n$](../../../../oeis/part-01/part-10/number-of-primes-in-n-th-row-of-triangle-k-2-k-p.md)

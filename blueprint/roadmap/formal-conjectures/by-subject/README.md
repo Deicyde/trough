@@ -25,9 +25,10 @@ The problems by subject: a page per top-level class of the Mathematics Subject C
 - [Potential theory](part-01/31-potential-theory/README.md)
 - [Several complex variables and analytic spaces](part-01/32-several-complex-variables-and-analytic-spaces/README.md)
 
-## [Special functions to Mechanics of particles and…](part-02/README.md)
+## [Special functions to Numerical analysis](part-02/README.md)
 
 - [Special functions](part-02/33-special-functions/README.md)
+- [Ordinary differential equations](part-02/34-ordinary-differential-equations/README.md)
 - [Partial differential equations](part-02/35-partial-differential-equations/README.md)
 - [Dynamical systems and ergodic theory](part-02/37-dynamical-systems-and-ergodic-theory/README.md)
 - [Difference and functional equations](part-02/39-difference-and-functional-equations/README.md)
@@ -45,14 +46,16 @@ The problems by subject: a page per top-level class of the Mathematics Subject C
 - [Manifolds and cell complexes](part-02/57-manifolds-and-cell-complexes/README.md)
 - [Global analysis, analysis on manifolds](part-02/58-global-analysis-analysis-on-manifolds/README.md)
 - [Probability theory and stochastic processes](part-02/60-probability-theory-and-stochastic-processes/README.md)
-- [Computer science](part-02/68-computer-science/README.md)
-- [Mechanics of particles and systems](part-02/70-mechanics-of-particles-and-systems/README.md)
+- [Numerical analysis](part-02/65-numerical-analysis/README.md)
 
-## [Optics, electromagnetic theory to Information and communication…](part-03/README.md)
+## [Computer science to Information and communication…](part-03/README.md)
 
+- [Computer science](part-03/68-computer-science/README.md)
+- [Mechanics of particles and systems](part-03/70-mechanics-of-particles-and-systems/README.md)
 - [Optics, electromagnetic theory](part-03/78-optics-electromagnetic-theory/README.md)
 - [Quantum theory](part-03/81-quantum-theory/README.md)
 - [Statistical mechanics, structure of matter](part-03/82-statistical-mechanics-structure-of-matter/README.md)
 - [Operations research, mathematical programming](part-03/90-operations-research-mathematical-programming/README.md)
 - [Game theory, economics, social and behavioral sciences](part-03/91-game-theory-economics-social-and-behavioral-scie/README.md)
+- [Biology and other natural sciences](part-03/92-biology-and-other-natural-sciences/README.md)
 - [Information and communication, circuits](part-03/94-information-and-communication-circuits/README.md)

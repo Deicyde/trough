@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos367.erdos_367.parts.i, Erdos367.erdos_367.parts.ii, Erdos367.erdos_367.variants.k_le_two, Erdos367.erdos_367.variants.k_ge_three_lower, Erdos367.erdos_367.variants.higher_full_parts, Erdos367.erdos_367.variants.five_full_lower, Erdos367.erdos_367.variants.three_full_lower, Erdos367.erdos_367.variants.odd_full_lower, Erdos367.erdos_367.variants.higher_full_parts_even, Erdos367.erdos_367.variants.higher_full_parts_abc_two
+lean: Erdos367.erdos_367.parts.i, Erdos367.erdos_367.variants.parts_i_of_abc, Erdos367.erdos_367.parts.ii, Erdos367.erdos_367.variants.k_le_two, Erdos367.erdos_367.variants.k_ge_three_lower, Erdos367.erdos_367.variants.higher_full_parts, Erdos367.erdos_367.variants.five_full_lower, Erdos367.erdos_367.variants.three_full_lower, Erdos367.erdos_367.variants.odd_full_lower, Erdos367.erdos_367.variants.higher_full_parts_even, Erdos367.erdos_367.variants.higher_full_parts_abc_two
 statement: formalized
 ---
 
@@ -11,11 +11,11 @@ statement: formalized
 > - [erdosproblems.com/367](https://www.erdosproblems.com/367)
 > - [ErGr80] P. Erdős and R. L. Graham, *Old and New Problems and Results in Combinatorial Number Theory*, L'Enseignement Mathématique (1980).
 
-*Quoted from [FormalConjectures/ErdosProblems/367.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/367.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/367](https://www.erdosproblems.com/367).
 
-The file states 10 research or textbook statements: 1 open and 9 solved.
+The file states 11 research or textbook statements: 1 open and 10 solved.
 
 ## `Erdos367.erdos_367.parts.i`
 
@@ -33,7 +33,27 @@ theorem erdos_367.parts.i : ∀ k : ℕ, 1 ≤ k →
         ((∏ m ∈ .Ico n (n + k), B 2 m : ℕ) : ℝ) ≤ (n : ℝ) ^ (2 + e n)
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 47](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean#L47).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 47](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L47).
+
+## `Erdos367.erdos_367.variants.parts_i_of_abc`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000078&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000078&version=1).
+
+> The abc conjecture implies part (i): for every fixed $k \geq 1$,
+> $\prod_{n \leq m < n+k} B_2(m) \ll n^{2+o(1)}$. Conditional on `ABC.abc`, by bounding the product by
+> $n^{2+\varepsilon}$ for every $\varepsilon > 0$ with the argument of de Weger and van de Woestijne
+> (1999, Prop. 3.3) and turning that bound into the $o(1)$ exponent.
+
+```lean
+theorem erdos_367.variants.parts_i_of_abc (habc : type_of% ABC.abc) :
+    ∀ k : ℕ, 1 ≤ k →
+    ∃ e : ℕ → ℝ,
+      e =o[atTop] (1 : ℕ → ℝ) ∧
+      ∀ᶠ n in atTop,
+        ((∏ m ∈ .Ico n (n + k), B 2 m : ℕ) : ℝ) ≤ (n : ℝ) ^ (2 + e n)
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L62).
 
 ## `Erdos367.erdos_367.parts.ii`
 
@@ -49,11 +69,11 @@ theorem erdos_367.parts.ii : ¬ ∀ k : ℕ, 1 ≤ k →
       fun n ↦ (n : ℝ) ^ (2 : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean#L60).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L76).
 
 ## `Erdos367.erdos_367.variants.k_le_two`
 
-Solved: stated here without proof.
+Proved here.
 
 > van Doorn notes in the comments that for $k \leq 2$ we trivially have
 > $\prod_{n \leq m < n+k} B_2(m) \ll n^2$.
@@ -64,7 +84,7 @@ theorem erdos_367.variants.k_le_two : ∀ k : ℕ, k ≤ 2 →
       fun n ↦ (n : ℝ) ^ (2 : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean#L70).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L112).
 
 ## `Erdos367.erdos_367.variants.k_ge_three_lower`
 
@@ -80,7 +100,7 @@ theorem erdos_367.variants.k_ge_three_lower :
         ((∏ m ∈ .Ico n (n + 3), B 2 m : ℕ) : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean#L80).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 129](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L129).
 
 ## `Erdos367.erdos_367.variants.higher_full_parts`
 
@@ -110,7 +130,7 @@ theorem erdos_367.variants.higher_full_parts :
         ((∏ m ∈ .Ico n (n + k), B r m : ℕ) / (n : ℝ) ^ (1 + ε) |>.toEReal)) = ⊤
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean#L107).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 156](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L156).
 
 ## `Erdos367.erdos_367.variants.five_full_lower`
 
@@ -139,7 +159,7 @@ theorem erdos_367.variants.five_full_lower :
         (n : ℝ) ^ ((5 : ℝ) / 4 - ε) ≤ ((∏ m ∈ .Ico n (n + k), B 5 m : ℕ) : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 130](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean#L130).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 179](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L179).
 
 ## `Erdos367.erdos_367.variants.three_full_lower`
 
@@ -163,7 +183,7 @@ theorem erdos_367.variants.three_full_lower :
         (n : ℝ) ^ ((3 : ℝ) / 2 - ε) ≤ ((∏ m ∈ .Ico n (n + k), B 3 m : ℕ) : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 150](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean#L150).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 199](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L199).
 
 ## `Erdos367.erdos_367.variants.odd_full_lower`
 
@@ -192,7 +212,7 @@ theorem erdos_367.variants.odd_full_lower :
           ((∏ m ∈ .Ico n (n + k), B r m : ℕ) : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 172](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean#L172).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 221](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L221).
 
 ## `Erdos367.erdos_367.variants.higher_full_parts_even`
 
@@ -216,7 +236,7 @@ theorem erdos_367.variants.higher_full_parts_even :
         ((∏ m ∈ .Ico n (n + k), B r m : ℕ) / (n : ℝ) ^ (1 + ε) |>.toEReal)) = ⊤
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 193](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean#L193).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 242](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L242).
 
 ## `Erdos367.erdos_367.variants.higher_full_parts_abc_two`
 
@@ -240,7 +260,7 @@ theorem erdos_367.variants.higher_full_parts_abc_two (habc : type_of% ABC.abc) :
         atTop (nhds 0)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 213](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean#L213).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/367.lean, line 262](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean#L262).
 
 ## Depends on
 
@@ -248,5 +268,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/367.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/367.lean)
+- [FormalConjectures/ErdosProblems/367.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/367.lean)
 - [erdosproblems.com/367](https://www.erdosproblems.com/367)

@@ -35,7 +35,7 @@ statement: formalized
 >   J. Algebra **279** (2004), 694–719.
 > - I. M. Isaacs, *Character Theory of Finite Groups*, Academic Press, 1976, Ch. 15.
 
-*Quoted from [FormalConjectures/Wikipedia/BrauerKBConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BrauerKBConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/BrauerKBConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BrauerKBConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 1 open and 2 solved. It also has 6 test statements and 1 API statement, counted here but not shown.
 
@@ -54,11 +54,11 @@ theorem brauer_kB_conjecture {G : Type} [Group G] [Fintype G]
     B.card ≤ Nat.card D
 ```
 
-Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/BrauerKBConjecture.lean, line 186](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BrauerKBConjecture.lean#L186).
+Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/BrauerKBConjecture.lean, line 186](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BrauerKBConjecture.lean#L186).
 
 ## `BrauerKBConjecture.brauer_feit_quadratic_bound`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000081&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000081&version=1).
 
 > **Brauer–Feit Bound** (1959): For any finite group $G$, prime $p$, $p$-block $B$ of $G$, and
 > defect subgroup $D$ of $B$, $|B| \le \frac{1}{4}|D|^2 + 1$. Stated from Brauer and Feit (1959).
@@ -70,7 +70,7 @@ theorem brauer_feit_quadratic_bound {G : Type} [Group G] [Fintype G]
     (B.card : ℚ) ≤ (1 / 4 : ℚ) * (Nat.card D : ℚ) ^ 2 + 1
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/BrauerKBConjecture.lean, line 195](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BrauerKBConjecture.lean#L195).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/BrauerKBConjecture.lean, line 196](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BrauerKBConjecture.lean#L196).
 
 ## `BrauerKBConjecture.k_gv_theorem`
 
@@ -89,7 +89,7 @@ theorem k_gv_theorem (p : ℕ) (hp : p.Prime)
     Nat.card (ConjClasses (V ⋊[φ] G)) ≤ Nat.card V
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/BrauerKBConjecture.lean, line 206](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BrauerKBConjecture.lean#L206).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Wikipedia/BrauerKBConjecture.lean, line 207](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BrauerKBConjecture.lean#L207).
 
 ## Depends on
 
@@ -97,5 +97,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/BrauerKBConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/BrauerKBConjecture.lean)
+- [FormalConjectures/Wikipedia/BrauerKBConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BrauerKBConjecture.lean)
 - [Wikipedia: Brauer's k(B)](https://en.wikipedia.org/wiki/Brauer%27s_k%28B%29_conjecture)

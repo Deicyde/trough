@@ -19,7 +19,7 @@ statement: formalized
 > - [Le26] Lewko, M., *The Sidon Decomposition Problem in Abelian Groups of Bounded Torsion*.
 >   [arXiv:2606.06669](https://arxiv.org/abs/2606.06669) (2026).
 
-*Quoted from [FormalConjectures/GreensOpenProblems/96.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/96.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/GreensOpenProblems/96.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/96.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 open.
 
@@ -41,7 +41,7 @@ Open: stated without proof.
 theorem green_96 : ∀ Λ : Set ℤ, IsSidon Λ ∨ IsSetOfAnalyticity Λ
 ```
 
-Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [43 Abstract harmonic analysis](../../by-subject/part-02/43-abstract-harmonic-analysis/README.md). Declared in [FormalConjectures/GreensOpenProblems/96.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/96.lean#L90).
+Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [43 Abstract harmonic analysis](../../by-subject/part-02/43-abstract-harmonic-analysis/README.md). Declared in [FormalConjectures/GreensOpenProblems/96.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/96.lean#L90).
 
 ## `Green96.green_96.variants.finite_union_independent`
 
@@ -66,7 +66,7 @@ theorem green_96.variants.finite_union_independent :
       ∃ (n : ℕ) (A : Fin n → Set ℤ), (∀ i, IsIndependent (A i)) ∧ Λ = ⋃ i, A i
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [43 Abstract harmonic analysis](../../by-subject/part-02/43-abstract-harmonic-analysis/README.md). Declared in [FormalConjectures/GreensOpenProblems/96.lean, line 116](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/96.lean#L116).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [43 Abstract harmonic analysis](../../by-subject/part-02/43-abstract-harmonic-analysis/README.md). Declared in [FormalConjectures/GreensOpenProblems/96.lean, line 116](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/96.lean#L116).
 
 ## Depends on
 
@@ -74,5 +74,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/GreensOpenProblems/96.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/96.lean)
+- [FormalConjectures/GreensOpenProblems/96.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/96.lean)
 - [Green, Ben. "100 open problems." (2024).](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.96)

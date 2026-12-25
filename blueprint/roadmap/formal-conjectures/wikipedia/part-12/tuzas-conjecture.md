@@ -18,7 +18,7 @@ statement: formalized
 > * [Ka26] Kandasamy, A. (2026). "Tuza's Conjecture for Graphs of Maximum Degree at Most 10."
 >   [arXiv:2610.15269](https://arxiv.org/abs/2610.15269).
 
-*Quoted from [FormalConjectures/Wikipedia/TuzaConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/TuzaConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/TuzaConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/TuzaConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open and 3 solved. It also has 1 test statement and 2 API statements, counted here but not shown.
 
@@ -35,11 +35,11 @@ theorem tuza_conjecture {V : Type} [Fintype V] (G : SimpleGraph V) :
     triangleCoverNumber G ≤ 2 * trianglePackingNumber G
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/TuzaConjecture.lean, line 82](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/TuzaConjecture.lean#L82).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/TuzaConjecture.lean, line 82](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/TuzaConjecture.lean#L82).
 
 ## `TuzaConjecture.tuza_conjecture.variants.haxell`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175).
 
 > Haxell (1999): every finite graph satisfies $\tau(G) \le (66/23)\nu(G)$.
 >
@@ -50,7 +50,7 @@ theorem tuza_conjecture.variants.haxell {V : Type} [Fintype V] (G : SimpleGraph 
     (triangleCoverNumber G : ℝ) ≤ 66 / 23 * trianglePackingNumber G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/TuzaConjecture.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/TuzaConjecture.lean#L92).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/TuzaConjecture.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/TuzaConjecture.lean#L93).
 
 ## `TuzaConjecture.tuza_conjecture.variants.wang`
 
@@ -65,7 +65,7 @@ theorem tuza_conjecture.variants.wang {V : Type} [Fintype V] (G : SimpleGraph V)
     (triangleCoverNumber G : ℝ) ≤ 165 / 59 * trianglePackingNumber G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/TuzaConjecture.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/TuzaConjecture.lean#L102).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/TuzaConjecture.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/TuzaConjecture.lean#L103).
 
 ## `TuzaConjecture.tuza_conjecture.variants.maxDegree_le_ten`
 
@@ -82,7 +82,7 @@ theorem tuza_conjecture.variants.maxDegree_le_ten {V : Type} [Fintype V]
     triangleCoverNumber G ≤ 2 * trianglePackingNumber G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/TuzaConjecture.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/TuzaConjecture.lean#L113).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/TuzaConjecture.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/TuzaConjecture.lean#L114).
 
 ## Depends on
 
@@ -90,5 +90,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/TuzaConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/TuzaConjecture.lean)
+- [FormalConjectures/Wikipedia/TuzaConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/TuzaConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Tuza%27s_conjecture)

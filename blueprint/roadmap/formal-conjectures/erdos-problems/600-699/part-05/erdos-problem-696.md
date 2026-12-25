@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos696.erdos_696
+lean: Erdos696.erdos_696, Erdos696.erdos_696.variants.normal_orders, Erdos696.erdos_696.variants.ratio_limit
 statement: formalized
 ---
 
@@ -14,11 +14,11 @@ statement: formalized
 > * [Banthia's completed proof and report](https://github.com/anotb/erdos-696-palomar/releases/tag/v0.1.0),
 >   completing the analytic inputs and transporting the result to the definitions below.
 
-*Quoted from [FormalConjectures/ErdosProblems/696.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/696.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/696.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/696.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/696](https://www.erdosproblems.com/696).
 
-The file states 1 research or textbook statement: 1 solved. It also has 1 test statement, counted here but not shown.
+The file states 3 research or textbook statements: 3 solved. It also has 1 test statement, counted here but not shown.
 
 ## `Erdos696.erdos_696`
 
@@ -35,7 +35,40 @@ theorem erdos_696 :
       {n : ℕ | (h n : ℝ) > 0 ∧ (H n : ℝ) / (h n : ℝ) > M}.HasDensity 1
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/696.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/696.lean#L81).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/696.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/696.lean#L81).
+
+## `Erdos696.erdos_696.variants.normal_orders`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000053&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000053&version=1).
+
+> Estimate $h(n)$ and $H(n)$.
+>
+> For almost all $n$, the prime and divisor chains have lengths asymptotic to
+> $\frac{1}{2}\log_* n$ and $\log_* n$, respectively. Rahil Banthia completed David Turturean's
+> formalization and transferred the estimates to the chain definitions above.
+
+```lean
+theorem erdos_696.variants.normal_orders :
+    ∀ ε : ℝ, 0 < ε →
+      {n : ℕ | |(h n : ℝ) - (logStar n : ℝ) / 2| ≤ ε * (logStar n : ℝ) ∧
+        |(H n : ℝ) - (logStar n : ℝ)| ≤ ε * (logStar n : ℝ)}.HasDensity 1
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/696.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/696.lean#L105).
+
+## `Erdos696.erdos_696.variants.ratio_limit`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000053&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000053&version=1).
+
+> The ratio $H(n)/h(n)$ tends to $2$ in natural density, by the same formalization.
+
+```lean
+theorem erdos_696.variants.ratio_limit :
+    ∀ ε : ℝ, 0 < ε →
+      {n : ℕ | (h n : ℝ) > 0 ∧ |(H n : ℝ) / (h n : ℝ) - 2| < ε}.HasDensity 1
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/696.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/696.lean#L114).
 
 ## Depends on
 
@@ -43,5 +76,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/696.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/696.lean)
+- [FormalConjectures/ErdosProblems/696.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/696.lean)
 - [erdosproblems.com/696](https://www.erdosproblems.com/696)

@@ -1,11 +1,12 @@
 # Books
 
-The 27 problem files in [FormalConjectures/Books](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books) that state a research or textbook statement, at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), one article each.
+The 28 problem files in [FormalConjectures/Books](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books) that state a research or textbook statement, at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
-## [Convergence of the Borwein… to Homogeneous compacta](part-01/README.md)
+## [Degree-1 Fourier weight of… to Good, splendid and Jakovlev…](part-01/README.md)
 
+- [Degree-1 Fourier weight of linear threshold functions](part-01/degree-1-fourier-weight-of-linear-threshold-func.md)
 - [Convergence of the Borwein Series with Sinusoidal Coefficient](part-01/convergence-of-the-borwein-series-with-sinusoida.md)
 - [Bugeaud Collection of Conjectures and Open Questions: Fractional Parts of Powers](part-01/bugeaud-collection-of-conjectures-and-open-quest.md)
 - [Normal and rich numbers and the sequence $(b^n \xi)$ modulo one](part-01/normal-and-rich-numbers-and-the-sequence-b-n-xi.md)
@@ -25,10 +26,10 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Efimov's problem](part-01/efimovs-problem.md)
 - [Completely separable MAD families](part-01/completely-separable-mad-families.md)
 - [Good, splendid and Jakovlev spaces](part-01/good-splendid-and-jakovlev-spaces.md)
-- [Homogeneous compacta](part-01/homogeneous-compacta.md)
 
-## [Compact spaces with… to Equidistributed Sequences](part-02/README.md)
+## [Homogeneous compacta to Equidistributed Sequences](part-02/README.md)
 
+- [Homogeneous compacta](part-02/homogeneous-compacta.md)
 - [Compact spaces with hereditarily normal squares](part-02/compact-spaces-with-hereditarily-normal-squares.md)
 - [The metrization problem for Fréchet groups](part-02/the-metrization-problem-for-frechet-groups.md)
 - [First countable, countably compact, noncompact spaces](part-02/first-countable-countably-compact-noncompact-spa.md)

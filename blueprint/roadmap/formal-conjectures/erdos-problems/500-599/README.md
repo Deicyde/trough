@@ -25,12 +25,13 @@ The Erdős problems numbered 500 to 599 that Formal Conjectures states, one arti
 - [Erdős Problem 521](part-01/erdos-problem-521.md)
 - [Erdős Problem 522](part-01/erdos-problem-522.md)
 
-## [Erdős Problem 524 to Erdős Problem 548](part-02/README.md)
+## [Erdős Problem 524 to Erdős Problem 547](part-02/README.md)
 
 - [Erdős Problem 524](part-02/erdos-problem-524.md)
 - [Erdős Problem 525](part-02/erdos-problem-525.md)
 - [Erdős Problem 529](part-02/erdos-problem-529.md)
 - [Erdős Problem 530](part-02/erdos-problem-530.md)
+- [Erdős Problem 531](part-02/erdos-problem-531.md)
 - [Erdős Problem 532](part-02/erdos-problem-532.md)
 - [Erdős Problem 533](part-02/erdos-problem-533.md)
 - [Erdős Problem 534](part-02/erdos-problem-534.md)
@@ -46,10 +47,10 @@ The Erdős problems numbered 500 to 599 that Formal Conjectures states, one arti
 - [Erdős Problem 545](part-02/erdos-problem-545.md)
 - [Erdős Problem 546](part-02/erdos-problem-546.md)
 - [Erdős Problem 547](part-02/erdos-problem-547.md)
-- [Erdős Problem 548](part-02/erdos-problem-548.md)
 
-## [Erdős Problem 549 to Erdős Problem 570](part-03/README.md)
+## [Erdős Problem 548 to Erdős Problem 569](part-03/README.md)
 
+- [Erdős Problem 548](part-03/erdos-problem-548.md)
 - [Erdős Problem 549](part-03/erdos-problem-549.md)
 - [Erdős Problem 550](part-03/erdos-problem-550.md)
 - [Erdős Problem 551](part-03/erdos-problem-551.md)
@@ -69,10 +70,10 @@ The Erdős problems numbered 500 to 599 that Formal Conjectures states, one arti
 - [Erdős Problem 567](part-03/erdos-problem-567.md)
 - [Erdős Problem 568](part-03/erdos-problem-568.md)
 - [Erdős Problem 569](part-03/erdos-problem-569.md)
-- [Erdős Problem 570](part-03/erdos-problem-570.md)
 
-## [Erdős Problem 571 to Erdős Problem 592](part-04/README.md)
+## [Erdős Problem 570 to Erdős Problem 591](part-04/README.md)
 
+- [Erdős Problem 570](part-04/erdos-problem-570.md)
 - [Erdős Problem 571](part-04/erdos-problem-571.md)
 - [Erdős Problem 572](part-04/erdos-problem-572.md)
 - [Erdős Problem 573](part-04/erdos-problem-573.md)
@@ -92,10 +93,10 @@ The Erdős problems numbered 500 to 599 that Formal Conjectures states, one arti
 - [Erdős Problem 589](part-04/erdos-problem-589.md)
 - [Erdős Problem 590](part-04/erdos-problem-590.md)
 - [Erdős Problem 591](part-04/erdos-problem-591.md)
-- [Erdős Problem 592](part-04/erdos-problem-592.md)
 
-## [Erdős Problem 593 to Erdős Problem 599](part-05/README.md)
+## [Erdős Problem 592 to Erdős Problem 599](part-05/README.md)
 
+- [Erdős Problem 592](part-05/erdos-problem-592.md)
 - [Erdős Problem 593](part-05/erdos-problem-593.md)
 - [Erdős Problem 594](part-05/erdos-problem-594.md)
 - [Erdős Problem 595](part-05/erdos-problem-595.md)

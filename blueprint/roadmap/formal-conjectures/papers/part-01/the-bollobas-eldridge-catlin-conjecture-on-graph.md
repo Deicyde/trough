@@ -24,7 +24,7 @@ statement: formalized
 > $(\Delta_1+1)(\Delta_2+1) \le (1-\varepsilon)n$ for fixed $0 < \varepsilon < 1$ and sufficiently
 > large $n$ (Theorems 1.2 and 1.3).
 
-*Quoted from [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 1 open and 4 solved. It also has 2 API statements, counted here but not shown.
 
@@ -44,7 +44,7 @@ theorem bollobas_eldridge_catlin_conjecture :
       (G₁.maxDegree + 1) * (G₂.maxDegree + 1) ≤ Fintype.card V + 1 → Packs G₁ G₂
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L62).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L62).
 
 ## `BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.sauer_spencer`
 
@@ -63,7 +63,7 @@ theorem bollobas_eldridge_catlin_conjecture.variants.sauer_spencer
     (h : 2 * G₁.maxDegree * G₂.maxDegree < Fintype.card V) : Packs G₁ G₂
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L77).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L77).
 
 ## `BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_le_two`
 
@@ -82,7 +82,7 @@ theorem bollobas_eldridge_catlin_conjecture.variants.maxDegree_le_two
     (h : (G₁.maxDegree + 1) * (G₂.maxDegree + 1) ≤ Fintype.card V + 1) : Packs G₁ G₂
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L91).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L91).
 
 ## `BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n`
 
@@ -102,7 +102,7 @@ theorem bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n :
       (G₁.maxDegree + 1) * (G₂.maxDegree + 1) ≤ Fintype.card V + 1 → Packs G₁ G₂
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L107).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L107).
 
 ## `BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.edgeless`
 
@@ -118,7 +118,7 @@ theorem bollobas_eldridge_catlin_conjecture.variants.edgeless
     [DecidableRel G₁.Adj] [DecidableRel G₂.Adj] (h : G₂.maxDegree = 0) : Packs G₁ G₂
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean, line 131](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L131).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean, line 131](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L131).
 
 ## Depends on
 
@@ -126,5 +126,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean)
+- [FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean)
 - [Lin and Yang](https://arxiv.org/abs/2612.05794)

@@ -22,7 +22,7 @@ statement: formalized
 > - [Ha25] Hasanvand, Morteza, *On the existence of minimally tough graphs having large minimum
 >   degrees*. [arXiv:2505.08131](https://arxiv.org/abs/2505.08131)
 
-*Quoted from [FormalConjectures/Mathoverflow/210811.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/210811.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Mathoverflow/210811.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/210811.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 6 research or textbook statements: 2 open and 4 solved. It also has 4 test statements, counted here but not shown.
 
@@ -49,7 +49,7 @@ theorem mathoverflow_210811 :
       IsMinimallyTough G ε → ∃ v, G.degree v = 1
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/210811.lean#L124).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/210811.lean#L124).
 
 ## `Mathoverflow210811.kriesell_conjecture`
 
@@ -62,7 +62,7 @@ theorem kriesell_conjecture (V : Type) [Fintype V] (G : SimpleGraph V) [Decidabl
     (hG : IsMinimallyTough G 1) : ∃ v, G.degree v = 2
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/210811.lean#L133).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/210811.lean#L133).
 
 ## `Mathoverflow210811.kriesell_conjecture.variants.katona_soltesz_varga`
 
@@ -77,7 +77,7 @@ theorem kriesell_conjecture.variants.katona_soltesz_varga (V : Type) [Fintype V]
     ∃ v, (G.degree v : ℝ) ≤ (Fintype.card V : ℝ) / 3 + 1
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 143](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/210811.lean#L143).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 143](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/210811.lean#L143).
 
 ## `Mathoverflow210811.kriesell_conjecture.variants.minDegree_lt_33_over_100`
 
@@ -94,7 +94,7 @@ theorem kriesell_conjecture.variants.minDegree_lt_33_over_100 (V : Type) [Fintyp
     ∃ v, (G.degree v : ℝ) < (33 / 100 : ℝ) * (Fintype.card V : ℝ) + 6
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 156](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/210811.lean#L156).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 156](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/210811.lean#L156).
 
 ## `Mathoverflow210811.kriesell_conjecture.variants.regular_degree_le_four`
 
@@ -110,7 +110,7 @@ theorem kriesell_conjecture.variants.regular_degree_le_four (V : Type) [Fintype 
     (hG : IsMinimallyTough G 1) : ∃ v, G.degree v = 2
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/210811.lean#L168).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/210811.lean#L168).
 
 ## `Mathoverflow210811.generalized_kriesell_conjecture_false`
 
@@ -128,7 +128,7 @@ theorem generalized_kriesell_conjecture_false :
       IsMinimallyTough G t → ∃ v, G.degree v = ⌈2 * t⌉₊
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 182](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/210811.lean#L182).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/210811.lean, line 182](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/210811.lean#L182).
 
 ## Depends on
 
@@ -136,5 +136,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Mathoverflow/210811.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/210811.lean)
+- [FormalConjectures/Mathoverflow/210811.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/210811.lean)
 - [mathoverflow/210811](https://mathoverflow.net/questions/210811)

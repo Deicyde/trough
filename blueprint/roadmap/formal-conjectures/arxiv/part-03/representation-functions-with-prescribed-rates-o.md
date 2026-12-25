@@ -21,7 +21,7 @@ statement: formalized
 > **Representation functions with prescribed rates of growth**
 > by *Christian Táfula*
 
-*Quoted from [FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open.
 
@@ -40,7 +40,7 @@ theorem limsup_repCount_ge_one (h : ℕ) (hh : 2 ≤ h) (b : Fin h → ℕ) (hb 
     ∃ᶠ n : ℕ in atTop, c * Real.log n < (repCount b A n : ℝ)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean, line 53](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean#L53).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean, line 53](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean#L53).
 
 ## Depends on
 
@@ -48,5 +48,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean)
+- [FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean)
 - [Representation functions with prescribed rates of growth](https://arxiv.org/abs/2405.01530)

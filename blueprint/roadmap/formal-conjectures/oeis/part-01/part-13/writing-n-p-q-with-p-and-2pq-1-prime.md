@@ -15,7 +15,7 @@ statement: formalized
 > - Zhi-Wei Sun, *Conjectures involving primes and quadratic forms*,
 >   [arXiv:1211.1588](https://arxiv.org/abs/1211.1588)
 
-*Quoted from [FormalConjectures/OEIS/219864.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/219864.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OEIS/219864.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/219864.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 5 open. It also has 5 test statements, counted here but not shown.
 
@@ -32,7 +32,7 @@ Open: stated without proof.
 theorem conjecture (n : ℕ) (hn : 7 < n) : 0 < a n
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/219864.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/219864.lean#L65).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/219864.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/219864.lean#L65).
 
 ## `OeisA219864.conjecture.variants.exists`
 
@@ -46,7 +46,7 @@ theorem conjecture.variants.exists (n : ℕ) (hn : 7 < n) :
     ∃ p q : ℕ, p.Prime ∧ p + q = n ∧ (2 * p * q + 1).Prime
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/219864.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/219864.lean#L73).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/219864.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/219864.lean#L73).
 
 ## `OeisA219864.conjecture.variants.general`
 
@@ -61,7 +61,7 @@ theorem conjecture.variants.general (m : ℤ) (hm : Odd m) (hm6 : m % 6 ≠ 5) :
     ∀ᶠ n in atTop, ∃ p q : ℕ, p.Prime ∧ 0 < q ∧ p + q = n ∧ Prime (2 * p * q + m : ℤ)
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/219864.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/219864.lean#L83).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/219864.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/219864.lean#L83).
 
 ## `OeisA219864.conjecture.variants.one_and_seven`
 
@@ -75,7 +75,7 @@ theorem conjecture.variants.one_and_seven (n : ℕ) (hn : 4190 < n) :
     ∃ p q : ℕ, p.Prime ∧ p + q = n ∧ (2 * p * q + 1).Prime ∧ (2 * p * q + 7).Prime
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/219864.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/219864.lean#L92).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/219864.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/219864.lean#L92).
 
 ## `OeisA219864.conjecture.variants.even`
 
@@ -89,7 +89,7 @@ theorem conjecture.variants.even (n : ℕ) (hn : 1558 < n) (he : Even n) :
     ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p + q = n ∧ (2 * p * q + 3).Prime
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/219864.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/219864.lean#L101).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/219864.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/219864.lean#L101).
 
 ## Depends on
 
@@ -97,5 +97,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OEIS/219864.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/OEIS/219864.lean)
+- [FormalConjectures/OEIS/219864.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OEIS/219864.lean)
 - [A219864](https://oeis.org/A219864)

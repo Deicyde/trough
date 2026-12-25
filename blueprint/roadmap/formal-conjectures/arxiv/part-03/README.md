@@ -2,10 +2,16 @@
 navigation: transparent
 ---
 
-# Dittert conjecture to TxGraffiti Conjecture 2: zero…
+# Perfect permutation codes of… to Strict increase of the…
 
+- [Perfect permutation codes of twice prime length](perfect-permutation-codes-of-twice-prime-length.md)
+- [Iterated harmonic numbers](iterated-harmonic-numbers.md)
+- [Minimum size of a real Kochen–Specker system in dimension three](minimum-size-of-a-real-kochen-specker-system-in.md)
+- [The van Dam–Haemers conjecture](the-van-dam-haemers-conjecture.md)
+- [Linek's question and Conjecture 1 on independent sets of trees](lineks-question-and-conjecture-1-on-independent.md)
 - [Dittert conjecture](dittert-conjecture.md)
 - [A family of iterated maps on natural numbers](a-family-of-iterated-maps-on-natural-numbers.md)
+- [Rainbow Turán densities are algebraic](rainbow-turan-densities-are-algebraic.md)
 - [Thomassen's chord conjecture and Zhan's bound vertex conjecture](thomassens-chord-conjecture-and-zhans-bound-vert.md)
 - [The circulant Hadamard conjecture](the-circulant-hadamard-conjecture.md)
 - [Intersecting subsets in quasiprimitive permutation groups](intersecting-subsets-in-quasiprimitive-permutati.md)
@@ -15,12 +21,6 @@ navigation: transparent
 - [Pittel's stable-matching hyperbola threshold conjecture](pittels-stable-matching-hyperbola-threshold-conj.md)
 - [Cycles of weight divisible by $k$](cycles-of-weight-divisible-by-k.md)
 - [Automorphism groups of finite extensions and the minimal ramification problem](automorphism-groups-of-finite-extensions-and-the.md)
+- [Partitions and elementary symmetric polynomials](partitions-and-elementary-symmetric-polynomials.md)
 - [Periodic Golay pairs of length 106](periodic-golay-pairs-of-length-106.md)
-- [Forest cuts in sparse graphs](forest-cuts-in-sparse-graphs.md)
-- [Second largest maximal cliques in small Paley graphs of square order](second-largest-maximal-cliques-in-small-paley-gr.md)
-- [The supernatural primes conjecture](the-supernatural-primes-conjecture.md)
-- [An Arithmetic Sum Associated with the Classical Theta Function](an-arithmetic-sum-associated-with-the-classical.md)
-- [A conjecture by Margulis on matrix groups](a-conjecture-by-margulis-on-matrix-groups.md)
-- [The Frame–Stewart conjecture for the Tower of Hanoi](the-frame-stewart-conjecture-for-the-tower-of-ha.md)
-- [TxGraffiti Conjecture 1: independence, annihilation, and residue](txgraffiti-conjecture-1-independence-annihilatio.md)
-- [TxGraffiti Conjecture 2: zero forcing versus independence (cubic graphs)](txgraffiti-conjecture-2-zero-forcing-versus-inde.md)
+- [Strict increase of the domination gain on hypercubes](strict-increase-of-the-domination-gain-on-hyperc.md)

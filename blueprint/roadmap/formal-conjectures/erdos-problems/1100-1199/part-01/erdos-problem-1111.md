@@ -11,20 +11,22 @@ statement: formalized
 > - [erdosproblems.com/1111](https://www.erdosproblems.com/1111)
 > - [ElEr85] El-Zahar, M. and Erdős, P., *On the existence of two non-neighboring subgraphs in a
 >   graph*. Combinatorica 5 (1985), 295-300.
+> - [LiMe26] Chenghua Liu and Boning Meng, *A disproof of the El-Zahar-Erdős conjecture*,
+>   [arXiv:2611.24735](https://arxiv.org/abs/2611.24735) (2026).
 > - [NSS24] Nguyen, T., Scott, A. and Seymour, P., *On a problem of El-Zahar and Erdős*.
 >   J. Combin. Theory Ser. B 165 (2024), 211-222. [arXiv:2303.13449](https://arxiv.org/abs/2303.13449)
 > - [Wa80b] Wagon, S., *A bound on the chromatic number of graphs without certain induced
 >   subgraphs*. J. Combin. Theory Ser. B 29 (1980), 345-346.
 
-*Quoted from [FormalConjectures/ErdosProblems/1111.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1111.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1111.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1111.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1111](https://www.erdosproblems.com/1111).
 
-The file states 5 research or textbook statements: 1 open and 4 solved. It also has 1 API statement, counted here but not shown.
+The file states 5 research or textbook statements: 5 solved. It also has 1 API statement, counted here but not shown.
 
 ## `Erdos1111.erdos_1111`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000086](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000086).
 
 > If $G$ is a finite graph and $A,B$ are disjoint sets of vertices then we call $A,B$ anticomplete
 > if there are no edges between $A$ and $B$.
@@ -35,18 +37,23 @@ Open: stated without proof.
 > El-Zahar and Erdős [ElEr85] pose this as a question. Here $\chi(A)$ is the chromatic number of
 > the induced subgraph $G[A]$. Swapping $A$ and $B$, the conclusion says that both $\chi(A)$ and
 > $\chi(B)$ are at least $c$.
+>
+> Chenghua Liu and Boning Meng [LiMe26] disproved the assertion even for triangle-free graphs
+> of arbitrarily large girth. The [Lean formalization](https://github.com/tokengr1nder/Erdos1111/blob/326ab9ea0594146bf470437eff01ef0959742175/Submission/Official.lean#L35-L48)
+> of their [paper](https://arxiv.org/abs/2611.24735) covers the weaker case $t=4$ and $c=7$,
+> which suffices for the negative answer.
 
 ```lean
 theorem erdos_1111 :
-    ∀ t c : ℕ, 1 ≤ t → 1 ≤ c → ∃ d : ℕ, 1 ≤ d ∧
+    ¬(∀ t c : ℕ, 1 ≤ t → 1 ≤ c → ∃ d : ℕ, 1 ≤ d ∧
       ∀ (V : Type*) [Finite V] (G : SimpleGraph V),
         (d : ℕ∞) ≤ G.chromaticNumber → G.CliqueFree t →
           ∃ A B : Set V, Anticomplete G A B ∧
             (c : ℕ∞) ≤ (G.induce A).chromaticNumber ∧
-            (c : ℕ∞) ≤ (G.induce B).chromaticNumber
+            (c : ℕ∞) ≤ (G.induce B).chromaticNumber)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1111.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1111.lean#L61).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1111.lean, line 69](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1111.lean#L69).
 
 ## `Erdos1111.erdos_1111.variants.wagon`
 
@@ -63,7 +70,7 @@ theorem erdos_1111.variants.wagon (t : ℕ) :
           2 ≤ (G.induce A).chromaticNumber ∧ 2 ≤ (G.induce B).chromaticNumber
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1111.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1111.lean#L76).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1111.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1111.lean#L84).
 
 ## `Erdos1111.erdos_1111.variants.el_zahar_erdos`
 
@@ -80,7 +87,7 @@ theorem erdos_1111.variants.el_zahar_erdos :
             3 ≤ (G.induce A).chromaticNumber ∧ 3 ≤ (G.induce B).chromaticNumber
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1111.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1111.lean#L88).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1111.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1111.lean#L96).
 
 ## `Erdos1111.erdos_1111.variants.three_three`
 
@@ -96,7 +103,7 @@ theorem erdos_1111.variants.three_three :
           3 ≤ (G.induce A).chromaticNumber ∧ 3 ≤ (G.induce B).chromaticNumber
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1111.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1111.lean#L101).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1111.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1111.lean#L109).
 
 ## `Erdos1111.erdos_1111.variants.nguyen_scott_seymour`
 
@@ -116,7 +123,7 @@ theorem erdos_1111.variants.nguyen_scott_seymour :
             (c : ℕ∞) ≤ (G.induce B).chromaticNumber
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1111.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1111.lean#L114).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1111.lean, line 122](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1111.lean#L122).
 
 ## Depends on
 
@@ -124,5 +131,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1111.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1111.lean)
+- [FormalConjectures/ErdosProblems/1111.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1111.lean)
 - [erdosproblems.com/1111](https://www.erdosproblems.com/1111)

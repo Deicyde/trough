@@ -1,6 +1,6 @@
 # Written on the Wall II
 
-The 132 problem files in [FormalConjectures/WrittenOnTheWallII](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/WrittenOnTheWallII) that state a research or textbook statement, at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), one article each.
+The 142 problem files in [FormalConjectures/WrittenOnTheWallII](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/WrittenOnTheWallII) that state a research or textbook statement, at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
@@ -44,14 +44,15 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Written on the Wall II - Conjecture 63](part-02/written-on-the-wall-ii-conjecture-63.md)
 - [Written on the Wall II - Conjecture 64](part-02/written-on-the-wall-ii-conjecture-64.md)
 - [Written on the Wall II - Conjecture 65](part-02/written-on-the-wall-ii-conjecture-65.md)
+- [Written on the Wall II - Conjecture 66](part-02/written-on-the-wall-ii-conjecture-66.md)
 - [Written on the Wall II - Conjecture 72](part-02/written-on-the-wall-ii-conjecture-72.md)
 - [Written on the Wall II - Conjecture 84](part-02/written-on-the-wall-ii-conjecture-84.md)
 - [Written on the Wall II - Conjecture 85](part-02/written-on-the-wall-ii-conjecture-85.md)
 - [Written on the Wall II - Conjecture 87](part-02/written-on-the-wall-ii-conjecture-87.md)
-- [Written on the Wall II - Conjecture 88](part-02/written-on-the-wall-ii-conjecture-88.md)
 
 ## [Written on the Wall II -… to Written on the Wall II -…](part-03/README.md)
 
+- [Written on the Wall II - Conjecture 88](part-03/written-on-the-wall-ii-conjecture-88.md)
 - [Written on the Wall II - Conjecture 90](part-03/written-on-the-wall-ii-conjecture-90.md)
 - [Written on the Wall II - Conjecture 91](part-03/written-on-the-wall-ii-conjecture-91.md)
 - [Written on the Wall II - Conjecture 95](part-03/written-on-the-wall-ii-conjecture-95.md)
@@ -71,10 +72,10 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Written on the Wall II - Conjecture 137](part-03/written-on-the-wall-ii-conjecture-137.md)
 - [Written on the Wall II - Conjecture 141](part-03/written-on-the-wall-ii-conjecture-141.md)
 - [Written on the Wall II - Conjecture 142](part-03/written-on-the-wall-ii-conjecture-142.md)
-- [Written on the Wall II - Conjecture 143](part-03/written-on-the-wall-ii-conjecture-143.md)
 
 ## [Written on the Wall II -… to Written on the Wall II -…](part-04/README.md)
 
+- [Written on the Wall II - Conjecture 143](part-04/written-on-the-wall-ii-conjecture-143.md)
 - [Written on the Wall II - Conjecture 144](part-04/written-on-the-wall-ii-conjecture-144.md)
 - [Written on the Wall II - Conjecture 145](part-04/written-on-the-wall-ii-conjecture-145.md)
 - [Written on the Wall II - Conjecture 146](part-04/written-on-the-wall-ii-conjecture-146.md)
@@ -94,10 +95,10 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Written on the Wall II - Conjecture 182](part-04/written-on-the-wall-ii-conjecture-182.md)
 - [Written on the Wall II - Conjecture 183](part-04/written-on-the-wall-ii-conjecture-183.md)
 - [Written on the Wall II - Conjecture 184](part-04/written-on-the-wall-ii-conjecture-184.md)
-- [Written on the Wall II - Conjecture 189](part-04/written-on-the-wall-ii-conjecture-189.md)
 
 ## [Written on the Wall II -… to Written on the Wall II -…](part-05/README.md)
 
+- [Written on the Wall II - Conjecture 189](part-05/written-on-the-wall-ii-conjecture-189.md)
 - [Written on the Wall II - Conjecture 190](part-05/written-on-the-wall-ii-conjecture-190.md)
 - [Written on the Wall II - Conjecture 193](part-05/written-on-the-wall-ii-conjecture-193.md)
 - [Written on the Wall II - Conjecture 194](part-05/written-on-the-wall-ii-conjecture-194.md)
@@ -107,20 +108,29 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Written on the Wall II - Conjecture 202](part-05/written-on-the-wall-ii-conjecture-202.md)
 - [Written on the Wall II - Conjecture 204](part-05/written-on-the-wall-ii-conjecture-204.md)
 - [Written on the Wall II - Conjecture 208](part-05/written-on-the-wall-ii-conjecture-208.md)
+- [Written on the Wall II - Conjecture 209](part-05/written-on-the-wall-ii-conjecture-209.md)
 - [Written on the Wall II - Conjecture 210](part-05/written-on-the-wall-ii-conjecture-210.md)
 - [Written on the Wall II - Conjecture 212](part-05/written-on-the-wall-ii-conjecture-212.md)
 - [Written on the Wall II - Conjecture 213](part-05/written-on-the-wall-ii-conjecture-213.md)
 - [Written on the Wall II - Conjecture 214](part-05/written-on-the-wall-ii-conjecture-214.md)
 - [Written on the Wall II - Conjecture 217](part-05/written-on-the-wall-ii-conjecture-217.md)
+- [Written on the Wall II - Conjecture 234](part-05/written-on-the-wall-ii-conjecture-234.md)
+- [Written on the Wall II - Conjecture 246](part-05/written-on-the-wall-ii-conjecture-246.md)
+- [Written on the Wall II - Conjecture 248](part-05/written-on-the-wall-ii-conjecture-248.md)
 - [Written on the Wall II - Conjecture 255](part-05/written-on-the-wall-ii-conjecture-255.md)
-- [Written on the Wall II - Conjecture 269](part-05/written-on-the-wall-ii-conjecture-269.md)
-- [Written on the Wall II - Conjecture 291](part-05/written-on-the-wall-ii-conjecture-291.md)
-- [Written on the Wall II - Conjecture 298](part-05/written-on-the-wall-ii-conjecture-298.md)
-- [Written on the Wall II - Conjecture 309](part-05/written-on-the-wall-ii-conjecture-309.md)
-- [Written on the Wall II - Conjecture 310](part-05/written-on-the-wall-ii-conjecture-310.md)
 
 ## [Written on the Wall II -… to Written on the Wall II -…](part-06/README.md)
 
+- [Written on the Wall II - Conjecture 262](part-06/written-on-the-wall-ii-conjecture-262.md)
+- [Written on the Wall II - Conjecture 264](part-06/written-on-the-wall-ii-conjecture-264.md)
+- [Written on the Wall II - Conjecture 265](part-06/written-on-the-wall-ii-conjecture-265.md)
+- [Written on the Wall II - Conjecture 269](part-06/written-on-the-wall-ii-conjecture-269.md)
+- [Written on the Wall II - Conjecture 270](part-06/written-on-the-wall-ii-conjecture-270.md)
+- [Written on the Wall II - Conjecture 275](part-06/written-on-the-wall-ii-conjecture-275.md)
+- [Written on the Wall II - Conjecture 291](part-06/written-on-the-wall-ii-conjecture-291.md)
+- [Written on the Wall II - Conjecture 298](part-06/written-on-the-wall-ii-conjecture-298.md)
+- [Written on the Wall II - Conjecture 309](part-06/written-on-the-wall-ii-conjecture-309.md)
+- [Written on the Wall II - Conjecture 310](part-06/written-on-the-wall-ii-conjecture-310.md)
 - [Written on the Wall II - Conjecture 314](part-06/written-on-the-wall-ii-conjecture-314.md)
 - [Written on the Wall II - Conjecture 315](part-06/written-on-the-wall-ii-conjecture-315.md)
 - [Written on the Wall II - Conjecture 316](part-06/written-on-the-wall-ii-conjecture-316.md)
@@ -131,19 +141,19 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Written on the Wall II - Conjecture 372](part-06/written-on-the-wall-ii-conjecture-372.md)
 - [Written on the Wall II - Conjecture 377](part-06/written-on-the-wall-ii-conjecture-377.md)
 - [Written on the Wall II - Conjecture 380](part-06/written-on-the-wall-ii-conjecture-380.md)
-- [Written on the Wall II - Conjecture 384b](part-06/written-on-the-wall-ii-conjecture-384b.md)
-- [Written on the Wall II - Conjecture 389a](part-06/written-on-the-wall-ii-conjecture-389a.md)
-- [Written on the Wall II - Conjecture 392b](part-06/written-on-the-wall-ii-conjecture-392b.md)
-- [Written on the Wall II - Conjecture 392e](part-06/written-on-the-wall-ii-conjecture-392e.md)
-- [Written on the Wall II - Conjecture 392f](part-06/written-on-the-wall-ii-conjecture-392f.md)
-- [Written on the Wall II - Conjecture 394](part-06/written-on-the-wall-ii-conjecture-394.md)
-- [Written on the Wall II - Conjecture 395a](part-06/written-on-the-wall-ii-conjecture-395a.md)
-- [Written on the Wall II - Conjecture 399b](part-06/written-on-the-wall-ii-conjecture-399b.md)
-- [Written on the Wall II - Conjecture 399c](part-06/written-on-the-wall-ii-conjecture-399c.md)
-- [Written on the Wall II - Conjecture 401a](part-06/written-on-the-wall-ii-conjecture-401a.md)
 
 ## [Written on the Wall II -… to Written on the Wall II -…](part-07/README.md)
 
+- [Written on the Wall II - Conjecture 384b](part-07/written-on-the-wall-ii-conjecture-384b.md)
+- [Written on the Wall II - Conjecture 389a](part-07/written-on-the-wall-ii-conjecture-389a.md)
+- [Written on the Wall II - Conjecture 392b](part-07/written-on-the-wall-ii-conjecture-392b.md)
+- [Written on the Wall II - Conjecture 392e](part-07/written-on-the-wall-ii-conjecture-392e.md)
+- [Written on the Wall II - Conjecture 392f](part-07/written-on-the-wall-ii-conjecture-392f.md)
+- [Written on the Wall II - Conjecture 394](part-07/written-on-the-wall-ii-conjecture-394.md)
+- [Written on the Wall II - Conjecture 395a](part-07/written-on-the-wall-ii-conjecture-395a.md)
+- [Written on the Wall II - Conjecture 399b](part-07/written-on-the-wall-ii-conjecture-399b.md)
+- [Written on the Wall II - Conjecture 399c](part-07/written-on-the-wall-ii-conjecture-399c.md)
+- [Written on the Wall II - Conjecture 401a](part-07/written-on-the-wall-ii-conjecture-401a.md)
 - [Written on the Wall II - Conjecture 402](part-07/written-on-the-wall-ii-conjecture-402.md)
 - [Written on the Wall II - Conjecture 418b](part-07/written-on-the-wall-ii-conjecture-418b.md)
 - [Written on the Wall II - Conjecture 422a](part-07/written-on-the-wall-ii-conjecture-422a.md)
@@ -154,7 +164,10 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Written on the Wall II - Conjecture 430a](part-07/written-on-the-wall-ii-conjecture-430a.md)
 - [Written on the Wall II - Conjecture 434d](part-07/written-on-the-wall-ii-conjecture-434d.md)
 - [Written on the Wall II - Conjecture 434e](part-07/written-on-the-wall-ii-conjecture-434e.md)
-- [Written on the Wall II - Conjecture 438b](part-07/written-on-the-wall-ii-conjecture-438b.md)
-- [Written on the Wall II - Conjecture 447b](part-07/written-on-the-wall-ii-conjecture-447b.md)
 
-No article: 1 file here states no research or textbook statement: [Testing Graph Invariants](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/WrittenOnTheWallII/Test.lean).
+## [Written on the Wall II -… to Written on the Wall II -…](part-08/README.md)
+
+- [Written on the Wall II - Conjecture 438b](part-08/written-on-the-wall-ii-conjecture-438b.md)
+- [Written on the Wall II - Conjecture 447b](part-08/written-on-the-wall-ii-conjecture-447b.md)
+
+No article: 1 file here states no research or textbook statement: [Testing Graph Invariants](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/WrittenOnTheWallII/Test.lean).

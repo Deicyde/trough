@@ -4,7 +4,7 @@ The 7 problems with a statement whose `AMS` attribute names 33, Special function
 
 - [Exponentials conjectures and theorems](../../../wikipedia/part-04/exponentials-conjectures-and-theorems.md)
 - [Open questions on irrationality of numbers](../../../wikipedia/part-06/open-questions-on-irrationality-of-numbers.md)
-- [Particular values of the Riemann zeta function](../../../wikipedia/part-09/particular-values-of-the-riemann-zeta-function.md)
+- [Particular values of the Riemann zeta function](../../../wikipedia/part-10/particular-values-of-the-riemann-zeta-function.md)
 - [Schanuel's Conjecture](../../../wikipedia/part-10/schanuels-conjecture.md)
 - [Open questions on transcendence of numbers](../../../wikipedia/part-12/open-questions-on-transcendence-of-numbers.md)
 - [Gourevitch's series identity](../../../papers/part-02/gourevitchs-series-identity.md)

@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Erdős Problem 899 to Erdős Problem 927
+# Erdős Problem 894 to Erdős Problem 923
 
+- [Erdős Problem 894](../../../../../erdos-problems/800-899/part-05/erdos-problem-894.md)
+- [Erdős Problem 895](../../../../../erdos-problems/800-899/part-05/erdos-problem-895.md)
 - [Erdős Problem 899](../../../../../erdos-problems/800-899/part-05/erdos-problem-899.md)
 - [Erdős Problem 900](../../../../../erdos-problems/900-999/part-01/erdos-problem-900.md)
 - [Erdős Problem 901](../../../../../erdos-problems/900-999/part-01/erdos-problem-901.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Erdős Problem 921](../../../../../erdos-problems/900-999/part-02/erdos-problem-921.md)
 - [Erdős Problem 922](../../../../../erdos-problems/900-999/part-02/erdos-problem-922.md)
 - [Erdős Problem 923](../../../../../erdos-problems/900-999/part-02/erdos-problem-923.md)
-- [Erdős Problem 926](../../../../../erdos-problems/900-999/part-02/erdos-problem-926.md)
-- [Erdős Problem 927](../../../../../erdos-problems/900-999/part-02/erdos-problem-927.md)

@@ -14,7 +14,7 @@ statement: formalized
 > - [JTZ23] Jing, Y., Tran, C.-M. and Zhang, R., *Measure doubling of small sets in
 >   $SO(3,\mathbb{R})$*. [arXiv:2304.09619](https://arxiv.org/abs/2304.09619)
 
-*Quoted from [FormalConjectures/GreensOpenProblems/78.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/78.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/GreensOpenProblems/78.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/78.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 1 open and 2 solved.
 
@@ -30,17 +30,16 @@ Solved: stated here without proof.
 > is $\mu(A) < \delta$ with $\delta$ depending only on $\varepsilon$. The answer is yes
 > [JTZ23, Theorem 1.1].
 >
-> The Borel $\sigma$-algebra of `SO3` is taken as an instance argument (`MeasurableSpace` with
-> `BorelSpace`), since Mathlib has no measurable space instance for this subtype.
+> The measurable space on `SO3` is its Borel $\sigma$-algebra.
 
 ```lean
-theorem green_78 [MeasurableSpace SO3] [BorelSpace SO3] (μ : Measure SO3)
+theorem green_78 (μ : Measure SO3)
     [IsProbabilityMeasure μ] [μ.IsMulLeftInvariant] :
     ∀ ε : ℝ, 0 < ε → ∃ δ : ℝ, 0 < δ ∧ ∀ A : Set SO3, IsOpen A → μ.real A < δ →
       (4 - ε) * μ.real A ≤ μ.real (A * A)
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md), [22 Topological groups, Lie groups](../../by-subject/part-01/22-topological-groups-lie-groups/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/GreensOpenProblems/78.lean, line 54](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/78.lean#L54).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md), [22 Topological groups, Lie groups](../../by-subject/part-01/22-topological-groups-lie-groups/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/GreensOpenProblems/78.lean, line 53](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/78.lean#L53).
 
 ## `Green78.green_78.variants.jing_tran`
 
@@ -53,13 +52,13 @@ Solved: stated here without proof.
 > simple, of dimension $3$). For open sets it is superseded by `green_78`.
 
 ```lean
-theorem green_78.variants.jing_tran [MeasurableSpace SO3] [BorelSpace SO3] (μ : Measure SO3)
+theorem green_78.variants.jing_tran (μ : Measure SO3)
     [IsProbabilityMeasure μ] [μ.IsMulLeftInvariant] :
     ∃ η : ℝ, 10 ^ (-12 : ℤ) ≤ η ∧ ∃ C : ℝ, 0 < C ∧ ∀ A : Set SO3, IsCompact A →
       0 < μ.real A → μ.real A < C → (2 + η) * μ.real A < μ.real (A * A)
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md), [22 Topological groups, Lie groups](../../by-subject/part-01/22-topological-groups-lie-groups/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/GreensOpenProblems/78.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/78.lean#L68).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md), [22 Topological groups, Lie groups](../../by-subject/part-01/22-topological-groups-lie-groups/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/GreensOpenProblems/78.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/78.lean#L67).
 
 ## `Green78.green_78.variants.strong_breuillard_green`
 
@@ -70,13 +69,13 @@ Open: stated without proof.
 > sets for which equality holds; only the inequality is stated here.
 
 ```lean
-theorem green_78.variants.strong_breuillard_green [MeasurableSpace SO3] [BorelSpace SO3]
-    (μ : Measure SO3) [IsProbabilityMeasure μ] [μ.IsMulLeftInvariant] :
+theorem green_78.variants.strong_breuillard_green (μ : Measure SO3)
+    [IsProbabilityMeasure μ] [μ.IsMulLeftInvariant] :
     ∀ A : Set SO3, IsOpen A →
       min 1 (4 * μ.real A * (1 - μ.real A)) ≤ μ.real (A * A)
 ```
 
-Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md), [22 Topological groups, Lie groups](../../by-subject/part-01/22-topological-groups-lie-groups/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/GreensOpenProblems/78.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/78.lean#L80).
+Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md), [22 Topological groups, Lie groups](../../by-subject/part-01/22-topological-groups-lie-groups/README.md), [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/GreensOpenProblems/78.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/78.lean#L79).
 
 ## Depends on
 
@@ -84,5 +83,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/GreensOpenProblems/78.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/78.lean)
+- [FormalConjectures/GreensOpenProblems/78.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/78.lean)
 - [Green, Ben. "100 open problems." (2024).](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.78)

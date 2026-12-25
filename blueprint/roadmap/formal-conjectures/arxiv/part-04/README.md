@@ -2,8 +2,17 @@
 navigation: transparent
 ---
 
-# TxGraffiti Conjecture 3… to Dean's conjecture on cycles of…
+# Forest cuts in sparse graphs to Random $k$-majority tournaments
 
+- [Forest cuts in sparse graphs](forest-cuts-in-sparse-graphs.md)
+- [Second largest maximal cliques in small Paley graphs of square order](second-largest-maximal-cliques-in-small-paley-gr.md)
+- [The supernatural primes conjecture](the-supernatural-primes-conjecture.md)
+- [An Arithmetic Sum Associated with the Classical Theta Function](an-arithmetic-sum-associated-with-the-classical.md)
+- [The tanglegram reconstruction problem](the-tanglegram-reconstruction-problem.md)
+- [A conjecture by Margulis on matrix groups](a-conjecture-by-margulis-on-matrix-groups.md)
+- [The Frame–Stewart conjecture for the Tower of Hanoi](the-frame-stewart-conjecture-for-the-tower-of-ha.md)
+- [TxGraffiti Conjecture 1: independence, annihilation, and residue](txgraffiti-conjecture-1-independence-annihilatio.md)
+- [TxGraffiti Conjecture 2: zero forcing versus independence (cubic graphs)](txgraffiti-conjecture-2-zero-forcing-versus-inde.md)
 - [TxGraffiti Conjecture 3: independent domination versus saturation (regular)](txgraffiti-conjecture-3-independent-domination-v.md)
 - [TxGraffiti Conjecture 4: the saturation number versus the harmonic index](txgraffiti-conjecture-4-the-saturation-number-ve.md)
 - [Homogeneous colourings of cubic graphs](homogeneous-colourings-of-cubic-graphs.md)
@@ -13,14 +22,5 @@ navigation: transparent
 - [Uniqueness of minimum-surface integral boxes](uniqueness-of-minimum-surface-integral-boxes.md)
 - [First Proof, Theorem 4](first-proof-theorem-4.md)
 - [First Proof, Theorem 6](first-proof-theorem-6.md)
+- [Grünbaum's conjecture on longest cycles and paths](grunbaums-conjecture-on-longest-cycles-and-paths.md)
 - [Random $k$-majority tournaments](random-k-majority-tournaments.md)
-- [The proper hat guessing number](the-proper-hat-guessing-number.md)
-- [Locally irregular total colorings](locally-irregular-total-colorings.md)
-- [The boundary between blunt bunching and customization](the-boundary-between-blunt-bunching-and-customiz.md)
-- [A permutation avoidance game](a-permutation-avoidance-game.md)
-- [Integers $a < n$ with $n \mid a^2 - 1$ and $a \mid n^2 - 1$](integers-a-n-with-n-mid-a-2-1-and-a-mid-n-2-1.md)
-- [The Bollobás–Meir TSP conjecture](the-bollobas-meir-tsp-conjecture.md)
-- [Group structure via subgroup counts](group-structure-via-subgroup-counts.md)
-- [Sophie Germain primes and the totient of Fibonacci numbers](sophie-germain-primes-and-the-totient-of-fibonac.md)
-- [Visibly pushdown sets in groups](visibly-pushdown-sets-in-groups.md)
-- [Dean's conjecture on cycles of length divisible by \`k\`](deans-conjecture-on-cycles-of-length-divisible-b.md)

@@ -2,9 +2,10 @@
 navigation: transparent
 ---
 
-# Special functions to Mechanics of particles and…
+# Special functions to Numerical analysis
 
 - [Special functions](33-special-functions/README.md)
+- [Ordinary differential equations](34-ordinary-differential-equations/README.md)
 - [Partial differential equations](35-partial-differential-equations/README.md)
 - [Dynamical systems and ergodic theory](37-dynamical-systems-and-ergodic-theory/README.md)
 - [Difference and functional equations](39-difference-and-functional-equations/README.md)
@@ -22,5 +23,4 @@ navigation: transparent
 - [Manifolds and cell complexes](57-manifolds-and-cell-complexes/README.md)
 - [Global analysis, analysis on manifolds](58-global-analysis-analysis-on-manifolds/README.md)
 - [Probability theory and stochastic processes](60-probability-theory-and-stochastic-processes/README.md)
-- [Computer science](68-computer-science/README.md)
-- [Mechanics of particles and systems](70-mechanics-of-particles-and-systems/README.md)
+- [Numerical analysis](65-numerical-analysis/README.md)

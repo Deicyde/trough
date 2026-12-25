@@ -11,8 +11,11 @@ statement: formalized
 > - [Gr24] [Green, Ben. "100 open problems." (2024).](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.9)
 > - [BlSi20] Bloom, Thomas F., and Olof Sisask. "Breaking the logarithmic barrier in Roth's theorem on
 >   arithmetic progressions." arXiv preprint arXiv:2007.03528 (2020).
+> - [OAI26] OpenAI, *Quasipolynomial Bounds for Arithmetic Progressions*. OpenAI Math Release
+>   preprint (2026).
+>   https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf
 
-*Quoted from [FormalConjectures/GreensOpenProblems/9.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/9.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/GreensOpenProblems/9.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/9.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 2 open and 1 solved.
 
@@ -29,13 +32,22 @@ theorem green_9_i :
     (fun (N : ℕ) ↦ (r 3 N : ℝ)) ≪ fun (N : ℕ) ↦ (N : ℝ) * (Real.log N) ^ (-10 : ℝ)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/GreensOpenProblems/9.lean, line 47](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/9.lean#L47).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/GreensOpenProblems/9.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/9.lean#L50).
 
 ## `Green9.green_9_ii`
 
 Open: stated without proof.
 
 > Problem 9 (ii): is $r_5(N) \ll N(\log N)^{-c}$?
+>
+> OpenAI [OAI26, Theorem 1.1] gives a positive answer in an unrefereed preprint: for each $k \ge 3$
+> there are constants $C_k, c_k, \varepsilon_k > 0$ with
+> $r_k(N) \le C_k N \exp(-c_k (\log N)^{\varepsilon_k})$ for all $N \ge 2$. For $k = 5$ this is
+> $\ll N(\log N)^{-c}$ for every $c > 0$. OpenAI's Lean library proves a weaker bound
+> (`OAI.Erdos3.manuscriptQuantitativeDensityTheorem`): for each $k \ge 3$ there are constants
+> $C, c, \eta > 0$ with $r_k(N) \le C N \exp(-c (\log \log N)^{1+\eta})$ for all $N \ge 3$. Since
+> $(\log \log N)^{\eta} \to \infty$, this still gives $r_5(N) \ll N(\log N)^{-c}$ for every $c > 0$.
+> The Lean proof has no Palomar entry yet.
 
 ```lean
 theorem green_9_ii :
@@ -43,7 +55,7 @@ theorem green_9_ii :
       ≪ fun (N : ℕ) ↦ (N : ℝ) * (Real.log N) ^ (-c)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/GreensOpenProblems/9.lean, line 55](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/9.lean#L55).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/GreensOpenProblems/9.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/9.lean#L67).
 
 ## `Green9.green_9_iii`
 
@@ -57,7 +69,7 @@ theorem green_9_iii :
       ≪ fun (n : ℕ) ↦ ((5 : ℝ) ^ n) ^ (1 - c)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/GreensOpenProblems/9.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/9.lean#L64).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/GreensOpenProblems/9.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/9.lean#L76).
 
 ## Depends on
 
@@ -65,5 +77,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/GreensOpenProblems/9.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/GreensOpenProblems/9.lean)
+- [FormalConjectures/GreensOpenProblems/9.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/GreensOpenProblems/9.lean)
 - [Green, Ben. "100 open problems." (2024).](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.9)

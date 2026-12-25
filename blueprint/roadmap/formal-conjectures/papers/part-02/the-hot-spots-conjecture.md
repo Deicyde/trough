@@ -62,7 +62,7 @@ statement: formalized
 > * [Li26] Y. Li, *Strict hot spots and absence of interior critical points on simply connected
 >   planar Hölder domains*, [arXiv:2611.29324](https://arxiv.org/abs/2611.29324) (2026).
 
-*Quoted from [FormalConjectures/Paper/HotSpots.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/HotSpots.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/HotSpots.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/HotSpots.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 2 open and 2 solved. It also has 2 test statements, counted here but not shown.
 
@@ -84,7 +84,7 @@ theorem hot_spots_conjecture (Ω : Set (ℝ^2)) (hΩo : IsOpen Ω) (hΩb : Borno
     HasBoundaryExtrema Ω u
 ```
 
-Category `research open`; AMS [35 Partial differential equations](../../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Paper/HotSpots.lean, line 158](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/HotSpots.lean#L158).
+Category `research open`; AMS [35 Partial differential equations](../../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Paper/HotSpots.lean, line 158](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/HotSpots.lean#L158).
 
 ## `HotSpots.hot_spots_conjecture.variants.strong`
 
@@ -103,7 +103,7 @@ theorem hot_spots_conjecture.variants.strong (Ω : Set (ℝ^2)) (hΩo : IsOpen �
     HasOnlyBoundaryExtrema Ω u
 ```
 
-Category `research open`; AMS [35 Partial differential equations](../../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Paper/HotSpots.lean, line 170](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/HotSpots.lean#L170).
+Category `research open`; AMS [35 Partial differential equations](../../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Paper/HotSpots.lean, line 170](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/HotSpots.lean#L170).
 
 ## `HotSpots.hot_spots_conjecture.variants.triangle`
 
@@ -121,7 +121,7 @@ theorem hot_spots_conjecture.variants.triangle (a b c : ℝ^2)
     HasOnlyBoundaryExtrema (interior (convexHull ℝ {a, b, c})) u
 ```
 
-Category `research solved`; AMS [35 Partial differential equations](../../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Paper/HotSpots.lean, line 181](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/HotSpots.lean#L181).
+Category `research solved`; AMS [35 Partial differential equations](../../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Paper/HotSpots.lean, line 181](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/HotSpots.lean#L181).
 
 ## `HotSpots.hot_spots_conjecture.variants.convex_high_dim`
 
@@ -137,7 +137,7 @@ theorem hot_spots_conjecture.variants.convex_high_dim :
     ∃ N, ∀ d ≥ N, ¬ HotSpotsConjectureFor d
 ```
 
-Category `research solved`; AMS [35 Partial differential equations](../../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Paper/HotSpots.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/HotSpots.lean#L192).
+Category `research solved`; AMS [35 Partial differential equations](../../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Paper/HotSpots.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/HotSpots.lean#L192).
 
 ## Depends on
 
@@ -145,5 +145,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/HotSpots.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/HotSpots.lean)
+- [FormalConjectures/Paper/HotSpots.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/HotSpots.lean)
 - [arXiv:2412.06344](https://arxiv.org/abs/2412.06344)

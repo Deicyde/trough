@@ -27,7 +27,7 @@ statement: formalized
 > - H. L. Montgomery, *The pair correlation of zeros of the zeta function*, Proc. Sympos. Pure Math.
 >   **24**, Amer. Math. Soc., 1973, 181–193.
 
-*Quoted from [FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 open. It also has 2 test statements and 3 API statements, counted here but not shown.
 
@@ -49,7 +49,7 @@ theorem montgomery_pair_correlation_conjecture (hRH : RiemannHypothesis)
       (nhds (∫ u in α..β, guePairKernel u))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L114).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L114).
 
 ## `MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval`
 
@@ -69,7 +69,7 @@ theorem montgomery_pair_correlation_conjecture.variants.general_interval
       (nhds ((∫ u in α..β, guePairKernel u) + if (0 : ℝ) ∈ Set.Icc α β then 1 else 0))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean, line 128](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L128).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean, line 128](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L128).
 
 ## Depends on
 
@@ -77,5 +77,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean)
+- [FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture)

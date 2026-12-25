@@ -2,8 +2,16 @@
 navigation: transparent
 ---
 
-# Partitions of $n$ into $x + y$… to Number of ways to write $n = p…
+# Trajectory of $64$ under the… to Smallest $n$-th power equal to…
 
+- [Trajectory of $64$ under the map $n \to \text{A006368}(n)$](trajectory-of-64-under-the-map-n-to-a006368-n.md)
+- [Existence of integers $k$ with $k^2 \operatorname{XOR} (k+1)^2 = (2n+1)^2$](existence-of-integers-k-with-k-2-xor-k-1-2-2n-1.md)
+- [Prime values of $p_n + q - 1$ for smaller primes $q$](prime-values-of-p-n-q-1-for-smaller-primes-q.md)
+- [Determinant of Legendre symbol matrix with factorial shifts](determinant-of-legendre-symbol-matrix-with-facto.md)
+- [Representation of sequence terms by harmonic numbers $\lfloor \frac{1}{2H(n) - H(n^2+n-1) - \gamma} \rfloor$](representation-of-sequence-terms-by-harmonic-num.md)
+- [Representations using Sophie Germain primes and twin prime pairs](representations-using-sophie-germain-primes-and.md)
+- [Eighth root of the generating function of an Apéry-like sequence](eighth-root-of-the-generating-function-of-an-ape.md)
+- [Alternating sum of fourth powers of binomial coefficients](alternating-sum-of-fourth-powers-of-binomial-coe.md)
 - [Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime](partitions-of-n-into-x-y-with-x-x-1-2-y-2-prime.md)
 - [Square root of the absolute value of the determinant of the prime sum indicator matrix](square-root-of-the-absolute-value-of-the-determi.md)
 - [Determinant of odd composite sum indicator matrix](determinant-of-odd-composite-sum-indicator-matri.md)
@@ -16,11 +24,3 @@ navigation: transparent
 - [Partitions $n = p + q$ with $p$, $3p - 10$, and $(p - 1)q - 1$ prime](partitions-n-p-q-with-p-3p-10-and-p-1-q-1-prime.md)
 - [Triples summing to $n$ with $2m+1$ and $2m^3+1$ prime](triples-summing-to-n-with-2m-1-and-2m-3-1-prime.md)
 - [Smallest $n$-th power equal to a sum of consecutive immediately preceding positive $n$-th powers](smallest-n-th-power-equal-to-a-sum-of-consecutiv.md)
-- [Sum of two numbers with prime conditions](sum-of-two-numbers-with-prime-conditions.md)
-- [Ways to write $n = x + y$ with $2^x + y(y+1)/2$ prime](ways-to-write-n-x-y-with-2-x-y-y-1-2-prime.md)
-- [Sequence designed to show there are infinitely many primes congruent to $1$ modulo $4$](sequence-designed-to-show-there-are-infinitely-m.md)
-- [Representations with prime conditions](representations-with-prime-conditions.md)
-- [Ways to write $n = x + y$ with $nx + y$ and $ny - x$ both prime](ways-to-write-n-x-y-with-nx-y-and-ny-x-both-prim.md)
-- [Least $m > 0$ such that $\{2^k - k : k = 1, \dots, m\}$ covers all residues modulo $n$](least-m-0-such-that-2-k-k-k-1-dots-m-covers-all.md)
-- [Representations $n = k^2 + m$ ($0 < k^2 \le m$) with $\sigma(k^2) + \phi(m)$ prime](representations-n-k-2-m-0-k-2-le-m-with-sigma-k.md)
-- [Number of ways to write $n = p + q$ ($q > 0$) with $p$ and $(\phi(p)\phi(q))^4 + 1$ prime](number-of-ways-to-write-n-p-q-q-0-with-p-and-phi.md)

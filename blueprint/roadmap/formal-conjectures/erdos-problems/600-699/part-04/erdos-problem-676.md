@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos676.erdos_676
+lean: Erdos676.erdos_676, Erdos676.erdos_676.variants.selfridge_wagstaff
 statement: formalized
 ---
 
@@ -16,11 +16,11 @@ statement: formalized
 > - [Er80] Erdős, Paul, *A survey of problems in combinatorial number theory*.
 >   Ann. Discrete Math. (1980), 89–115.
 
-*Quoted from [FormalConjectures/ErdosProblems/676.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/676.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/676.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/676.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/676](https://www.erdosproblems.com/676).
 
-The file states 1 research or textbook statement: 1 open. It also has 3 test statements, counted here but not shown.
+The file states 2 research or textbook statements: 2 open. It also has 4 test statements, counted here but not shown.
 
 ## `Erdos676.erdos_676`
 
@@ -34,7 +34,24 @@ theorem erdos_676 : ∀ᶠ n in atTop,
     ∃ a p b : ℕ, p.Prime ∧ 1 ≤ a ∧ b < p ∧ n = a * p ^ 2 + b
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/676.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/676.lean#L84).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/676.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/676.lean#L84).
+
+## `Erdos676.erdos_676.variants.selfridge_wagstaff`
+
+Open: stated without proof.
+
+> What if the condition that $p$ is prime is omitted? Selfridge and Wagstaff made a
+> 'preliminary computer search' and suggested that there are infinitely many $n$ not of this
+> form even without the condition that $p$ is prime.
+>
+> We require $p\geq 2$, since $p=1$ would give $n=n\cdot 1^2+0$ for every positive $n$.
+
+```lean
+theorem erdos_676.variants.selfridge_wagstaff :
+    ∃ᶠ n : ℕ in atTop, ¬ ∃ a p b : ℕ, 2 ≤ p ∧ 1 ≤ a ∧ b < p ∧ n = a * p ^ 2 + b
+```
+
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/676.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/676.lean#L96).
 
 ## Depends on
 
@@ -42,5 +59,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/676.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/676.lean)
+- [FormalConjectures/ErdosProblems/676.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/676.lean)
 - [erdosproblems.com/676](https://www.erdosproblems.com/676)

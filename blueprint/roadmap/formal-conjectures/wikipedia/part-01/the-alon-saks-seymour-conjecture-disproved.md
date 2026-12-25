@@ -18,13 +18,13 @@ statement: formalized
 >   conjecture and related problems." *Combinatorica* 32, pp. 205--219.
 >   [arXiv:1002.4687](https://arxiv.org/abs/1002.4687)
 
-*Quoted from [FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 3 solved. It also has 1 test statement and 2 API statements, counted here but not shown.
 
 ## `AlonSaksSeymourConjecture.alon_saks_seymour_conjecture`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175).
 
 > **The Alon–Saks–Seymour conjecture — disproved.**
 >
@@ -42,7 +42,7 @@ theorem alon_saks_seymour_conjecture : ¬
       G.chromaticNumber ≤ bicliquePartitionNumber G + 1
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean#L73).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean#L74).
 
 ## `AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak`
 
@@ -60,11 +60,11 @@ theorem alon_saks_seymour_conjecture.variants.graham_pollak (n : ℕ) :
     bicliquePartitionNumber (completeGraph (Fin n)) = n - 1
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean#L89).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean#L90).
 
 ## `AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175).
 
 > **Huang–Sudakov (2012): a polynomial separation.**
 >
@@ -80,7 +80,7 @@ theorem alon_saks_seymour_conjecture.variants.huang_sudakov :
         (c * (k : ℝ) ^ ((6 : ℝ) / 5) : ℝ) ≤ (G.chromaticNumber.toNat : ℝ)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean#L102).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean, line 104](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean#L104).
 
 ## Depends on
 
@@ -88,5 +88,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean)
+- [FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Graham%E2%80%93Pollak_theorem)

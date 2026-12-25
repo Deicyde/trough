@@ -22,7 +22,7 @@ statement: formalized
 > *Reference:* [arxiv/2606.11069](https://arxiv.org/abs/2606.11069)
 > **Adjacent comparison bounds and extremal sets for Ruzsa numbers**
 
-*Quoted from [FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 3 open.
 
@@ -38,7 +38,7 @@ theorem extremalSets_different_card :
     ∃ M, ∀ m ≥ M, ∃ A₁ ∈ extremalSets m, ∃ A₂ ∈ extremalSets m, A₁.card ≠ A₂.card
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean#L73).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean#L73).
 
 ## `Arxiv.«2606.11069».extremalSets_largestGap_small`
 
@@ -53,7 +53,7 @@ theorem extremalSets_largestGap_small :
     ∀ ε > 0, ∃ M, ∀ m ≥ M, ∀ A ∈ extremalSets m, (largestGap m A : ℝ) / m ≤ ε
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean#L83).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean#L83).
 
 ## `Arxiv.«2606.11069».extremalSets_even_proportion`
 
@@ -66,7 +66,7 @@ theorem extremalSets_even_proportion :
     ∀ ε > 0, ∃ M, ∀ m ≥ M, Even m → ∀ A ∈ extremalSets m, |evenProportion A - 1 / 2| ≤ ε
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean#L91).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean#L91).
 
 ## Depends on
 
@@ -74,5 +74,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean)
+- [FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean)
 - [arxiv/2606.11069](https://arxiv.org/abs/2606.11069)

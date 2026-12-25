@@ -1,6 +1,6 @@
 # Functions of a complex variable
 
-The 44 problems with a statement whose `AMS` attribute names 30, Functions of a complex variable, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 46 problems with a statement whose `AMS` attribute names 30, Functions of a complex variable, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 114 to Erdős Problem 974](part-01/README.md)
 
@@ -51,6 +51,8 @@ The 44 problems with a statement whose `AMS` attribute names 30, Functions of a 
 ## [Montgomery's GUE pair… to Krzyż's conjecture](part-03/README.md)
 
 - [Montgomery's GUE pair correlation conjecture for zeta zeros](../../../wikipedia/part-08/montgomerys-gue-pair-correlation-conjecture-for.md)
-- [Sendov's conjecture](../../../wikipedia/part-10/sendovs-conjecture.md)
+- [Sendov's conjecture](../../../wikipedia/part-11/sendovs-conjecture.md)
 - [Ben Green's Open Problem 84](../../../greens-open-problems/part-04/ben-greens-open-problem-84.md)
+- [The zero-product problem for Bergman Toeplitz operators](../../../papers/part-01/the-zero-product-problem-for-bergman-toeplitz-op.md)
+- [Gonek's conjecture on the negative second moment of $\zeta'(\rho)$](../../../papers/part-02/goneks-conjecture-on-the-negative-second-moment.md)
 - [Krzyż's conjecture](../../../arxiv/part-06/krzyzs-conjecture.md)

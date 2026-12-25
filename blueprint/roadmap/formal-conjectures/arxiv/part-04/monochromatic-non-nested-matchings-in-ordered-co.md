@@ -22,7 +22,7 @@ statement: formalized
 > - J. Barát, A. Freschi and G. Tóth, *Matchings avoiding ordered patterns*,
 >   [arXiv:2512.15461](https://arxiv.org/abs/2512.15461) (2025).
 
-*Quoted from [FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 open. It also has 5 test statements, counted here but not shown.
 
@@ -41,7 +41,7 @@ theorem ramsey_non_nested (n : ℕ) (hn : 1 ≤ n) :
     IsLeast {m | HasMonoNonNestedMatching m n} (ramsey_non_nested.answer n)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean#L88).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean#L88).
 
 ## `Arxiv.«2511.02892».ramsey_non_nested.variants.three_mul_sub_one`
 
@@ -58,7 +58,7 @@ theorem ramsey_non_nested.variants.three_mul_sub_one (n : ℕ) (hn : 1 ≤ n) :
     IsLeast {m | HasMonoNonNestedMatching m n} (3 * n - 1)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean, line 98](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean#L98).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean, line 98](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean#L98).
 
 ## Depends on
 
@@ -66,5 +66,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean)
+- [FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean)
 - [arXiv:2511.02892](https://arxiv.org/abs/2511.02892)

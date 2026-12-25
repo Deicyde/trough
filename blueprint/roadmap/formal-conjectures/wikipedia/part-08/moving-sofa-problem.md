@@ -13,7 +13,7 @@ statement: formalized
 > - [Ro18] Romik, D. _Differential equations and exact solutions in the moving sofa problem_. Experimental mathematics 27.3 (2018): 316-330.
 > - [Ba24] Baek, J. _Optimality of Gerver's Sofa_. arXiv preprint arXiv:2411.19826 (2024).
 
-*Quoted from [FormalConjectures/Wikipedia/MovingSofa.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/MovingSofa.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 9 research or textbook statements: 6 solved and 3 textbook results. It also has 7 test statements and 1 API statement, counted here but not shown.
 
@@ -28,7 +28,7 @@ theorem ABφθSpec.existsUnique : ∃! ABφθ : ℝ × ℝ × ℝ × ℝ,
     ABφθSpec ABφθ.1 ABφθ.2.1 ABφθ.2.2.1 ABφθ.2.2.2
 ```
 
-Category `textbook`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 164](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean#L164).
+Category `textbook`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 164](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean#L164).
 
 ## `MovingSofa.isMovingSofa_gerversSofa`
 
@@ -40,7 +40,7 @@ Solved: stated here; a Lean proof is at [https://github.com/dawidmtrela-dotcom/G
 theorem isMovingSofa_gerversSofa : ∃ m, IsMovingSofa gerversSofa m
 ```
 
-Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 218](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean#L218).
+Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 218](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean#L218).
 
 ## `MovingSofa.sofaConstant_eq`
 
@@ -52,7 +52,7 @@ Solved: stated here; a Lean proof is at [https://github.com/deancureton/MovingSo
 theorem sofaConstant_eq : sofaConstant = sofaConstant_eq.answer
 ```
 
-Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 244](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean#L244).
+Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 244](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean#L244).
 
 ## `MovingSofa.sofaConstant_eq_volume_gerversSofa`
 
@@ -64,7 +64,7 @@ Solved: stated here; a Lean proof is at [https://github.com/deancureton/MovingSo
 theorem sofaConstant_eq_volume_gerversSofa : sofaConstant = volume gerversSofa
 ```
 
-Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 254](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean#L254).
+Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 254](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean#L254).
 
 ## `MovingSofa.volume_eq_sofaConstant_iff_congruent_gerversSofa`
 
@@ -82,7 +82,7 @@ theorem volume_eq_sofaConstant_iff_congruent_gerversSofa (s : Set ℝ²)
     volume s = sofaConstant ↔ ∃ g : E(2), s = g '' gerversSofa
 ```
 
-Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 268](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean#L268).
+Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 268](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean#L268).
 
 ## `MovingSofa.RomiksSofa.existsUnique_X`
 
@@ -94,7 +94,7 @@ Textbook result, proved here.
 theorem existsUnique_X : ∃! x : ℝ, x ^ 2 * (x + 3) = 8
 ```
 
-Category `textbook`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 363](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean#L363).
+Category `textbook`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 363](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean#L363).
 
 ## `MovingSofa.RomiksSofa.existsUnique_Y`
 
@@ -106,7 +106,7 @@ Textbook result, proved here.
 theorem existsUnique_Y : ∃! x : ℝ, x * (4 * x ^ 2 + 3) = 1
 ```
 
-Category `textbook`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 374](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean#L374).
+Category `textbook`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 374](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean#L374).
 
 ## `MovingSofa.romiksSofa_area_le_ambidextrousSofaConstant`
 
@@ -120,7 +120,7 @@ theorem romiksSofa_area_le_ambidextrousSofaConstant :
     ENNReal.ofReal RomiksSofa.area ≤ ambidextrousSofaConstant
 ```
 
-Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 403](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean#L403).
+Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 403](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean#L403).
 
 ## `MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area`
 
@@ -134,7 +134,7 @@ theorem ambidextrousSofaConstant_eq_romiksSofa_area :
     ambidextrousSofaConstant = ENNReal.ofReal RomiksSofa.area
 ```
 
-Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 413](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean#L413).
+Category `research solved`; AMS [49 Calculus of variations and optimal control; optimization](../../by-subject/part-02/49-calculus-of-variations-and-optimal-control-optim/README.md). Declared in [FormalConjectures/Wikipedia/MovingSofa.lean, line 413](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean#L413).
 
 ## Depends on
 
@@ -142,5 +142,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/MovingSofa.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/MovingSofa.lean)
+- [FormalConjectures/Wikipedia/MovingSofa.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/MovingSofa.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Moving_sofa_problem)

@@ -1,6 +1,6 @@
 # MathOverflow
 
-The 17 problem files in [FormalConjectures/Mathoverflow](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow) that state a research or textbook statement, at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), one article each.
+The 19 problem files in [FormalConjectures/Mathoverflow](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow) that state a research or textbook statement, at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
@@ -16,7 +16,9 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Mathoverflow 235893](mathoverflow-235893.md)
 - [Mathoverflow 339137](mathoverflow-339137.md)
 - [Mathoverflow 347178](mathoverflow-347178.md)
+- [Is a $G$-bundle over $\mathbb{R}$ with all slabs isomorphic a trivial $G$-bundle?](is-a-g-bundle-over-r-with-all-slabs-isomorphic-a.md)
 - [Are prime numbers among sums of prime numbers distributed as $\frac n{2\ln(n)}$?](are-prime-numbers-among-sums-of-prime-numbers-di.md)
+- [Rational points on the Fermat quintic surface](rational-points-on-the-fermat-quintic-surface.md)
 - [Mathoverflow 486451](mathoverflow-486451.md)
 - [Mathoverflow 507128](mathoverflow-507128.md)
 - [MathOverflow 508539](mathoverflow-508539.md)

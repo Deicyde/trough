@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Erdős Problem 62 to Erdős Problem 1169
+# Erdős Problem 62 to Erdős Problem 1128
 
 - [Erdős Problem 62](../../../../erdos-problems/1-99/part-03/erdos-problem-62.md)
 - [Erdős Problem 70](../../../../erdos-problems/1-99/part-04/erdos-problem-70.md)
@@ -10,17 +10,17 @@ navigation: transparent
 - [Erdős Problem 118](../../../../erdos-problems/100-199/part-01/erdos-problem-118.md)
 - [Erdős Problem 590](../../../../erdos-problems/500-599/part-04/erdos-problem-590.md)
 - [Erdős Problem 591](../../../../erdos-problems/500-599/part-04/erdos-problem-591.md)
-- [Erdős Problem 592](../../../../erdos-problems/500-599/part-04/erdos-problem-592.md)
+- [Erdős Problem 592](../../../../erdos-problems/500-599/part-05/erdos-problem-592.md)
 - [Erdős Problem 594](../../../../erdos-problems/500-599/part-05/erdos-problem-594.md)
 - [Erdős Problem 597](../../../../erdos-problems/500-599/part-05/erdos-problem-597.md)
 - [Erdős Problem 598](../../../../erdos-problems/500-599/part-05/erdos-problem-598.md)
 - [Erdős Problem 602](../../../../erdos-problems/600-699/part-01/erdos-problem-602.md)
 - [Erdős Problem 603](../../../../erdos-problems/600-699/part-01/erdos-problem-603.md)
 - [Erdős Problem 623](../../../../erdos-problems/600-699/part-01/erdos-problem-623.md)
+- [Erdős Problem 638](../../../../erdos-problems/600-699/part-02/erdos-problem-638.md)
 - [Erdős Problem 739](../../../../erdos-problems/700-799/part-02/erdos-problem-739.md)
 - [Erdős Problem 919](../../../../erdos-problems/900-999/part-01/erdos-problem-919.md)
 - [Erdős Problem 965](../../../../erdos-problems/900-999/part-03/erdos-problem-965.md)
 - [Erdős Problem 1119](../../../../erdos-problems/1100-1199/part-01/erdos-problem-1119.md)
 - [Erdős Problem 1127](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1127.md)
 - [Erdős Problem 1128](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1128.md)
-- [Erdős Problem 1169](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1169.md)

@@ -19,7 +19,7 @@ statement: formalized
 > **Powers in prime bases and a problem on central binomial coefficients**
 > by *Sebastian Tim Holdum, Frederik Ravn Klausen, Peter Michael Reichstein Rasmussen*
 
-*Quoted from [FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open.
 
@@ -35,7 +35,7 @@ theorem central_binom_four_or_nine :
     ∀ n : ℕ, 256 < n → 4 ∣ (2 * n).choose n ∨ 9 ∣ (2 * n).choose n
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean, line 44](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean#L44).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean, line 44](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean#L44).
 
 ## Depends on
 
@@ -43,5 +43,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean)
+- [FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2601.09510/CentralBinomial.lean)
 - [arxiv/2601.09510](https://arxiv.org/abs/2601.09510)

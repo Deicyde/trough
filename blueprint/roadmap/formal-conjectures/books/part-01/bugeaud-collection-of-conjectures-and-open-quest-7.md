@@ -18,7 +18,7 @@ statement: formalized
 >     "On the range of fractional parts $\{\xi(p/q)^n\}$."
 >     Acta Arithmetica 70.2 (1995): 125-147.
 
-*Quoted from [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 1 open and 2 solved. It also has 1 test statement, counted here but not shown.
 
@@ -33,11 +33,11 @@ Open: stated without proof.
 theorem problem_10_9 : type_of% Mahler32.mahler_conjecture
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean, line 44](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean#L44).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean, line 44](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean#L44).
 
 ## `Bugeaud09.problem_10_9.variants.measure_zero`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000157](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000157).
 
 > Mahler [Mah68] proved that the set of Z-numbers has Lebesgue measure zero.
 
@@ -46,11 +46,11 @@ theorem problem_10_9.variants.measure_zero :
     MeasureTheory.volume {ξ : ℝ | IsZNumber ξ} = 0
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean#L64).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean#L65).
 
 ## `Bugeaud09.problem_10_9.variants.dimH_lt_one`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000157](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000157).
 
 > Flatto, Lagarias, and Pollington [FLP95] proved that the set of Z-numbers has
 > Hausdorff dimension strictly less than $1$.
@@ -60,7 +60,7 @@ theorem problem_10_9.variants.dimH_lt_one :
     dimH {ξ : ℝ | IsZNumber ξ} < 1
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean#L73).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean#L75).
 
 ## Depends on
 
@@ -68,4 +68,4 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean)
+- [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean)

@@ -2,9 +2,18 @@
 navigation: transparent
 ---
 
-# Lemoine's conjectures to Minimal primes in radix bases
+# Kummer–Vandiver conjecture to Magic Squares
 
-- [Lemoine's conjectures](lemoines-conjectures.md)
+- [Kummer–Vandiver conjecture](kummer-vandiver-conjecture.md)
+- [Lander, Parkin, and Selfridge Conjecture](lander-parkin-and-selfridge-conjecture.md)
+- [Langton's Ant](langtons-ant.md)
+- [Lebesgue's universal covering problem](lebesgues-universal-covering-problem.md)
+- [Legendre's conjecture](legendres-conjecture.md)
+- [Lehmer's Mahler measure problem](lehmers-mahler-measure-problem.md)
+- [Lehmer's totient problem](lehmers-totient-problem.md)
+- [Leinster Groups](leinster-groups.md)
+- [Lemoine's conjectures and variants](lemoines-conjectures-and-variants.md)
+- [Leyland primes](leyland-primes.md)
 - [The linear arboricity conjecture](the-linear-arboricity-conjecture.md)
 - [Linearization conjecture](linearization-conjecture.md)
 - [Littlewood conjectures](littlewood-conjectures.md)
@@ -15,12 +24,3 @@ navigation: transparent
 - [The Lovász–Plummer conjecture (proved 2011) and Sheehan's conjecture](the-lovasz-plummer-conjecture-proved-2011-and-sh.md)
 - [Lychrel numbers in base 10](lychrel-numbers-in-base-10.md)
 - [Magic Squares](magic-squares.md)
-- [Mahler's 3/2 Problem](mahlers-3-2-problem.md)
-- [Conjectures about the Mandelbrot and Multibrot sets](conjectures-about-the-mandelbrot-and-multibrot-s.md)
-- [Markov numbers](markov-numbers.md)
-- [Shanks's asymptotic conjecture for maximal prime gaps](shankss-asymptotic-conjecture-for-maximal-prime.md)
-- [Mean value problem](mean-value-problem.md)
-- [Conjectures about Mersenne primes](conjectures-about-mersenne-primes.md)
-- [Meyniel's conjecture on the cop number](meyniels-conjecture-on-the-cop-number.md)
-- [Mills' Theorem](mills-theorem.md)
-- [Minimal primes in radix bases](minimal-primes-in-radix-bases.md)

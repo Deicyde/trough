@@ -71,11 +71,12 @@ The Erdős problems numbered 200 to 299 that Formal Conjectures states, one arti
 - [Erdős Problem 259](part-03/erdos-problem-259.md)
 - [Erdős Problem 260](part-03/erdos-problem-260.md)
 
-## [Erdős Problem 261 to Erdős Problem 283](part-04/README.md)
+## [Erdős Problem 261 to Erdős Problem 282](part-04/README.md)
 
 - [Erdős Problem 261](part-04/erdos-problem-261.md)
 - [Erdős Problem 263](part-04/erdos-problem-263.md)
 - [Erdős Problem 264](part-04/erdos-problem-264.md)
+- [Erdős Problem 265](part-04/erdos-problem-265.md)
 - [Erdős Problem 266](part-04/erdos-problem-266.md)
 - [Erdős Problem 267](part-04/erdos-problem-267.md)
 - [Erdős Problem 268](part-04/erdos-problem-268.md)
@@ -87,15 +88,15 @@ The Erdős problems numbered 200 to 299 that Formal Conjectures states, one arti
 - [Erdős Problem 275](part-04/erdos-problem-275.md)
 - [Erdős Problem 276](part-04/erdos-problem-276.md)
 - [Erdős Problem 277](part-04/erdos-problem-277.md)
-- [Erdős Problem 278: minimum covered density](part-04/erdos-problem-278-minimum-covered-density.md)
+- [Erdős Problem 278: extremal covered densities](part-04/erdos-problem-278-extremal-covered-densities.md)
 - [Erdős Problem 279](part-04/erdos-problem-279.md)
 - [Erdős Problem 280](part-04/erdos-problem-280.md)
 - [Erdős Problem 281](part-04/erdos-problem-281.md)
 - [Erdős Problem 282](part-04/erdos-problem-282.md)
-- [Erdős Problem 283](part-04/erdos-problem-283.md)
 
-## [Erdős Problem 284 to Erdős Problem 299](part-05/README.md)
+## [Erdős Problem 283 to Erdős Problem 299](part-05/README.md)
 
+- [Erdős Problem 283](part-05/erdos-problem-283.md)
 - [Erdős Problem 284](part-05/erdos-problem-284.md)
 - [Erdős Problem 285](part-05/erdos-problem-285.md)
 - [Erdős Problem 286](part-05/erdos-problem-286.md)

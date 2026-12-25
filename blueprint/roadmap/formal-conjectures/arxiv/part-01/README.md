@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Generic and maximal rank of… to Circulant Butson Hadamard…
+# Generic and maximal rank of… to The smallest nonrational…
 
 - [Generic and maximal rank of 3-tensors](generic-and-maximal-rank-of-3-tensors.md)
 - [Central Binomial Tail Bounds, Conjecture 6.3](central-binomial-tail-bounds-conjecture-6-3.md)
@@ -22,5 +22,5 @@ navigation: transparent
 - [The length of an $s$-increasing sequence of $r$-tuples](the-length-of-an-s-increasing-sequence-of-r-tupl.md)
 - [Naslund's crossing problem](naslunds-crossing-problem.md)
 - [Pittel's second-moment conjecture for nearly balanced markets](pittels-second-moment-conjecture-for-nearly-bala.md)
+- [The largest tanglegram crossing number](the-largest-tanglegram-crossing-number.md)
 - [The smallest nonrational four-polytope](the-smallest-nonrational-four-polytope.md)
-- [Circulant Butson Hadamard matrices](circulant-butson-hadamard-matrices.md)

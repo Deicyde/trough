@@ -23,4 +23,4 @@ navigation: transparent
 - [Erdős Problem 336](../../../../../erdos-problems/300-399/part-02/erdos-problem-336.md)
 - [Erdős Problem 337](../../../../../erdos-problems/300-399/part-02/erdos-problem-337.md)
 - [Erdős Problem 340](../../../../../erdos-problems/300-399/part-02/erdos-problem-340.md)
-- [Erdős Problem 342](../../../../../erdos-problems/300-399/part-02/erdos-problem-342.md)
+- [Erdős Problem 342](../../../../../erdos-problems/300-399/part-03/erdos-problem-342.md)

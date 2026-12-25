@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 42: Maximal Sidon… to Erdős Problem 63
+# Erdős Problem 41 to Erdős Problem 62
 
+- [Erdős Problem 41](erdos-problem-41.md)
 - [Erdős Problem 42: Maximal Sidon Sets and Disjoint Difference Sets](erdos-problem-42-maximal-sidon-sets-and-disjoint.md)
 - [Erdős Problem 43](erdos-problem-43.md)
 - [Erdős Problem 44: Extending Sidon Sets](erdos-problem-44-extending-sidon-sets.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 60](erdos-problem-60.md)
 - [Erdős Problem 61 -- Erdős–Hajnal Conjecture](erdos-problem-61-erdos-hajnal-conjecture.md)
 - [Erdős Problem 62](erdos-problem-62.md)
-- [Erdős Problem 63](erdos-problem-63.md)

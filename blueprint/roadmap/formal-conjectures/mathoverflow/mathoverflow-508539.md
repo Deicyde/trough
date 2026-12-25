@@ -16,13 +16,13 @@ statement: formalized
 >   *Sharp isoperimetric inequalities on the Hamming cube II: The critical exponent* (2026),
 >   [arXiv:2602.20462](https://arxiv.org/abs/2602.20462), inequality (1.2).
 
-*Quoted from [FormalConjectures/Mathoverflow/508539.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/508539.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Mathoverflow/508539.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/508539.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 solved. It also has 2 test statements, counted here but not shown.
 
 ## `Mathoverflow508539.mathoverflow_508539`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096).
 
 > For any set $A \subset \{0,1\}^n$ of half size $2^{n-1}$, we have $EV \geq 4^{n-1}$,
 > where $E$ denotes the edge boundary (the number of edges between $A$ and its complement), and
@@ -38,7 +38,7 @@ theorem mathoverflow_508539 {n : ℕ} (A : Finset (Fin n → Bool))
       #((hypercube n).innerVertexBoundary A)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/508539.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/508539.lean#L66).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Mathoverflow/508539.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/508539.lean#L67).
 
 ## Depends on
 
@@ -46,5 +46,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Mathoverflow/508539.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/508539.lean)
+- [FormalConjectures/Mathoverflow/508539.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/508539.lean)
 - [MathOverflow 508539](https://mathoverflow.net/questions/508539)

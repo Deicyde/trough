@@ -18,7 +18,7 @@ statement: formalized
 >   results of [Ono26], MIT licensed. Its `P`, `A`, `B` and `x` are the definitions used
 >   here.
 
-*Quoted from [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 6 research or textbook statements: 1 open, 3 solved and 2 textbook results. It also has 3 test statements and 5 API statements, counted here but not shown.
 
@@ -37,7 +37,7 @@ theorem tan_arctan_sum_not_integer :
     ∀ n : ℕ, 5 ≤ n → ¬ IsIntegerValue n
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L105).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L105).
 
 ## `Arxiv.«2607.05739».x_succ`
 
@@ -55,7 +55,7 @@ theorem x_succ (n : ℕ) (hn : 1 ≤ n) :
     x (n + 1) = (x n + (n + 1)) / (1 - (n + 1) * x n)
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 140](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L140).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 140](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L140).
 
 ## `Arxiv.«2607.05739».x_eq_tan_sum_arctan`
 
@@ -68,7 +68,7 @@ theorem x_eq_tan_sum_arctan (n : ℕ) (hn : 1 ≤ n) :
     (x n : ℝ) = Real.tan (∑ k ∈ Finset.Icc 1 n, Real.arctan k)
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L146).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L146).
 
 ## `Arxiv.«2607.05739».kernel_dvd_of_eq_intCast`
 
@@ -84,7 +84,7 @@ theorem kernel_dvd_of_eq_intCast {n : ℕ} (hn : 1 ≤ n) (hA : A n ≠ 0) {m : 
       (1 < kernel n → Real.sqrt ((kernel n : ℝ) - 1) ≤ |(m : ℝ)|)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 172](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L172).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 172](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L172).
 
 ## `Arxiv.«2607.05739».exists_near_half_pi`
 
@@ -97,7 +97,7 @@ theorem exists_near_half_pi {n : ℕ} (hn : n ∈ exceptional) :
     ∃ j : ℤ, |angleSum n - (j : ℝ) * (Real.pi / 2)| < 2 / (n : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 182](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L182).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 182](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L182).
 
 ## `Arxiv.«2607.05739».exceptional_ncard_le`
 
@@ -111,7 +111,7 @@ theorem exceptional_ncard_le : ∃ (C : ℝ) (N₀ : ℕ), 0 < C ∧ ∀ N : ℕ
     ((exceptional ∩ Set.Icc 1 N).ncard : ℝ) ≤ C * Real.log N
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 191](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L191).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 191](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L191).
 
 ## Depends on
 
@@ -119,5 +119,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean)
+- [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean)
 - [arxiv/2607.05739](https://arxiv.org/abs/2607.05739)

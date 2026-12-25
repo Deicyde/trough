@@ -17,10 +17,10 @@ statement: formalized
 > synchronizing word of length at most $(n - 1)^2$. This bound is sharp: the family of Černý
 > automata $C_n$ witnesses it, requiring exactly $(n - 1)^2$ steps.
 >
-> **Status:** Open. The best known upper bound is
-> $\left(\frac{7}{48} + \frac{2 \cdot 15625}{1597536}\right) n^3 + o(n^3) \approx 0.1654\,n^3$
-> (Shitov, 2019). The bound $(n - 1)^2$ has been verified for small $n$ and for special classes of
-> automata (e.g., Eulerian, aperiodic, cyclic automata).
+> **Status:** Open. Shitov (2019) proved the upper bound
+> $\left(\frac{7}{48} + \frac{2 \cdot 15625}{1597536}\right) n^3 + o(n^3) \approx 0.1654\,n^3$.
+> The bound $(n - 1)^2$ has been verified for small $n$ and for special classes of automata
+> (e.g., Eulerian, aperiodic, cyclic automata).
 >
 > We use Mathlib's `DFA α σ` (from `Mathlib.Computability.DFA`), together with the auxiliary
 > `DFA.IsSynchronizingWord` and `DFA.IsSynchronizing` predicates defined in
@@ -33,7 +33,7 @@ statement: formalized
 > - Y. Shitov, *An improvement to a recent upper bound for synchronizing words of finite automata*,
 >   J. Autom. Lang. Comb. Vol. 24 (2019), 367--373.
 
-*Quoted from [FormalConjectures/Wikipedia/CernyConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/CernyConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/CernyConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/CernyConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 1 open and 1 solved.
 
@@ -50,7 +50,7 @@ theorem cerny_conjecture :
     ∃ w : List α, M.IsSynchronizingWord w ∧ w.length ≤ (Fintype.card σ - 1)^2
 ```
 
-Category `research open`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/CernyConjecture.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/CernyConjecture.lean#L60).
+Category `research open`; AMS [68 Computer science](../../by-subject/part-03/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/CernyConjecture.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/CernyConjecture.lean#L60).
 
 ## `CernyConjecture.shitov_upper_bound`
 
@@ -58,8 +58,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 
 > **Shitov's bound (2019)**: Every synchronizing DFA with $n$ states admits a synchronizing
 > word of length at most $\left(\frac{7}{48} + \frac{2 \cdot 15625}{1597536}\right) n^3 + o(n^3)$,
-> where the $o(n^3)$ term is uniform over all alphabets. This is the best known upper bound
-> towards the Černý conjecture.
+> where the $o(n^3)$ term is uniform over all alphabets.
 
 ```lean
 theorem shitov_upper_bound :
@@ -70,7 +69,7 @@ theorem shitov_upper_bound :
       + f (Fintype.card σ : ℝ)
 ```
 
-Category `research solved`; AMS [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/CernyConjecture.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/CernyConjecture.lean#L72).
+Category `research solved`; AMS [68 Computer science](../../by-subject/part-03/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/CernyConjecture.lean, line 71](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/CernyConjecture.lean#L71).
 
 ## Depends on
 
@@ -78,5 +77,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/CernyConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Wikipedia/CernyConjecture.lean)
+- [FormalConjectures/Wikipedia/CernyConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/CernyConjecture.lean)
 - [Wikipedia: Synchronizing word](https://en.wikipedia.org/wiki/Synchronizing_word)

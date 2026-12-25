@@ -1,6 +1,6 @@
 # Convex and discrete geometry
 
-The 120 problems with a statement whose `AMS` attribute names 52, Convex and discrete geometry, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 127 problems with a statement whose `AMS` attribute names 52, Convex and discrete geometry, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 89 to Erdős Problem 174](part-01/README.md)
 
@@ -94,7 +94,7 @@ The 120 problems with a statement whose `AMS` attribute names 52, Convex and dis
 - [Erdős Problem 1084](../../../erdos-problems/1000-1099/part-04/erdos-problem-1084.md)
 - [Erdős Problem 1085](../../../erdos-problems/1000-1099/part-04/erdos-problem-1085.md)
 
-## [Erdős Problem 1086 to Ben Green's Open Problem 74](part-05/README.md)
+## [Erdős Problem 1086 to Ben Green's Open Problem 70](part-05/README.md)
 
 - [Erdős Problem 1086](../../../erdos-problems/1000-1099/part-04/erdos-problem-1086.md)
 - [Erdős Problem 1087](../../../erdos-problems/1000-1099/part-04/erdos-problem-1087.md)
@@ -106,36 +106,46 @@ The 120 problems with a statement whose `AMS` attribute names 52, Convex and dis
 - [Borsuk's conjecture](../../../wikipedia/part-02/borsuks-conjecture.md)
 - [The Erdős–Ulam problem](../../../wikipedia/part-04/the-erdos-ulam-problem.md)
 - [Kakeya problem](../../../wikipedia/part-06/kakeya-problem.md)
+- [Lebesgue's universal covering problem](../../../wikipedia/part-07/lebesgues-universal-covering-problem.md)
 - [Moser's Worm](../../../wikipedia/part-08/mosers-worm.md)
-- [The Reinhardt conjecture](../../../wikipedia/part-09/the-reinhardt-conjecture.md)
-- [Sendov's conjecture](../../../wikipedia/part-10/sendovs-conjecture.md)
+- [The covering problem of Rado](../../../wikipedia/part-10/the-covering-problem-of-rado.md)
+- [The Reinhardt conjecture](../../../wikipedia/part-10/the-reinhardt-conjecture.md)
+- [Sendov's conjecture](../../../wikipedia/part-11/sendovs-conjecture.md)
 - [Ben Green's Open Problem 41](../../../greens-open-problems/part-02/ben-greens-open-problem-41.md)
 - [Green's Open Problem 42](../../../greens-open-problems/part-02/greens-open-problem-42.md)
 - [Ben Green's Open Problem 54](../../../greens-open-problems/part-03/ben-greens-open-problem-54.md)
 - [Ben Green's Open Problem 69](../../../greens-open-problems/part-03/ben-greens-open-problem-69.md)
 - [Ben Green's Open Problem 70](../../../greens-open-problems/part-04/ben-greens-open-problem-70.md)
+
+## [Ben Green's Open Problem 72 to Kuperberg's quadrilateral…](part-06/README.md)
+
 - [Ben Green's Open Problem 72](../../../greens-open-problems/part-04/ben-greens-open-problem-72.md)
 - [Ben Green's Open Problem 74](../../../greens-open-problems/part-04/ben-greens-open-problem-74.md)
-
-## [Ben Green's Open Problem 75 to The Kannan--Lovász--Simonovits…](part-06/README.md)
-
 - [Ben Green's Open Problem 75](../../../greens-open-problems/part-04/ben-greens-open-problem-75.md)
 - [Ben Green's Open Problem 76](../../../greens-open-problems/part-04/ben-greens-open-problem-76.md)
 - [Ben Green's Open Problem 77](../../../greens-open-problems/part-04/ben-greens-open-problem-77.md)
 - [Green's Open Problem 85](../../../greens-open-problems/part-04/greens-open-problem-85.md)
 - [Ben Green's Open Problem 88](../../../greens-open-problems/part-04/ben-greens-open-problem-88.md)
-- [Euclidean Ramsey configurations on a circle](../../../papers/part-01/euclidean-ramsey-configurations-on-a-circle.md)
-- [Lagarias–Odlyzko: sharpness of the low-density subset-sum attack](../../../papers/part-02/lagarias-odlyzko-sharpness-of-the-low-density-su.md)
-- [Is Every Convex Polyhedron Rupert?](../../../papers/part-03/is-every-convex-polyhedron-rupert.md)
+- [The Bárány–Larman colored Tverberg conjecture (1992)](../../../papers/part-01/the-barany-larman-colored-tverberg-conjecture-19.md)
+- [Euclidean Ramsey configurations on a circle](../../../papers/part-02/euclidean-ramsey-configurations-on-a-circle.md)
+- [Halving lines in the plane](../../../papers/part-02/halving-lines-in-the-plane.md)
+- [Koldobsky's Linear Discrete Slicing Conjecture](../../../papers/part-03/koldobskys-linear-discrete-slicing-conjecture.md)
+- [Lagarias–Odlyzko: sharpness of the low-density subset-sum attack](../../../papers/part-03/lagarias-odlyzko-sharpness-of-the-low-density-su.md)
+- [Worst-Case Linear Extension Complexity of Convex $n$-Gons](../../../papers/part-04/worst-case-linear-extension-complexity-of-convex.md)
+- [Is Every Convex Polyhedron Rupert?](../../../papers/part-04/is-every-convex-polyhedron-rupert.md)
 - [The smallest nonrational four-polytope](../../../arxiv/part-01/the-smallest-nonrational-four-polytope.md)
 - [The continuous periodic tiling conjecture in the plane, and the periodic tiling conjecture](../../../arxiv/part-02/the-continuous-periodic-tiling-conjecture-in-the.md)
 - [Uniqueness of minimum-surface integral boxes](../../../arxiv/part-04/uniqueness-of-minimum-surface-integral-boxes.md)
-- [The Bollobás–Meir TSP conjecture](../../../arxiv/part-04/the-bollobas-meir-tsp-conjecture.md)
+- [The Bollobás–Meir TSP conjecture](../../../arxiv/part-05/the-bollobas-meir-tsp-conjecture.md)
 - [Planar $L_p$-Rogers-Shephard, the equality case](../../../arxiv/part-05/planar-l-p-rogers-shephard-the-equality-case.md)
-- [Kuperberg's quadrilateral conjecture and the chord conjecture](../../../arxiv/part-05/kuperbergs-quadrilateral-conjecture-and-the-chor.md)
-- [Coloring monomial Cayley graphs](../../../arxiv/part-05/coloring-monomial-cayley-graphs.md)
-- [Line-all-even sets](../../../arxiv/part-06/line-all-even-sets.md)
-- [Removing one ball from a triangular rack](../../../arxiv/part-06/removing-one-ball-from-a-triangular-rack.md)
-- [Conway's Dead Fly Problem](../../../other/conways-dead-fly-problem.md)
-- [VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺²](../../../other/vcn-dimension-of-convex-sets-in-rn-rn-1-rn-2.md)
+- [Kuperberg's quadrilateral conjecture and the chord conjecture](../../../arxiv/part-06/kuperbergs-quadrilateral-conjecture-and-the-chor.md)
+
+## [Coloring monomial Cayley graphs to The Kannan--Lovász--Simonovits…](part-07/README.md)
+
+- [Coloring monomial Cayley graphs](../../../arxiv/part-06/coloring-monomial-cayley-graphs.md)
+- [Superbalance in the six-party holographic entropy cone](../../../arxiv/part-07/superbalance-in-the-six-party-holographic-entrop.md)
+- [Line-all-even sets](../../../arxiv/part-07/line-all-even-sets.md)
+- [Removing one ball from a triangular rack](../../../arxiv/part-07/removing-one-ball-from-a-triangular-rack.md)
+- [Conway's Dead Fly Problem](../../../other/part-01/conways-dead-fly-problem.md)
+- [VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺²](../../../other/part-02/vcn-dimension-of-convex-sets-in-rn-rn-1-rn-2.md)
 - [The Kannan--Lovász--Simonovits inequality](../../../randomstrasse/the-kannan-lovasz-simonovits-inequality.md)

@@ -21,7 +21,7 @@ statement: formalized
 > The case `k = 1` is Dirac's theorem and the case `k = 2` is the theorem of Nash-Williams. The
 > cases `k = 3` and `k = 4` are proved. The cases `k ≥ 5` with `n < 5k^2 + 7k` remain open.
 
-*Quoted from [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 7 research or textbook statements: 1 open and 6 solved.
 
@@ -48,7 +48,7 @@ theorem bondy_conjecture :
         P.support.length + 1 ≤ k
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L62).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L62).
 
 ## `Arxiv.«2606.03696».bondy_conjecture.variants.one`
 
@@ -65,7 +65,7 @@ theorem bondy_conjecture.variants.one {G : SimpleGraph V} [DecidableRel G.Adj]
     P.support.length + 1 ≤ 1
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L77).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L77).
 
 ## `Arxiv.«2606.03696».bondy_conjecture.variants.two`
 
@@ -81,7 +81,7 @@ theorem bondy_conjecture.variants.two {G : SimpleGraph V} [DecidableRel G.Adj]
     P.support.length + 1 ≤ 2
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L89).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L89).
 
 ## `Arxiv.«2606.03696».bondy_conjecture.variants.three`
 
@@ -97,7 +97,7 @@ theorem bondy_conjecture.variants.three {G : SimpleGraph V} [DecidableRel G.Adj]
     P.support.length + 1 ≤ 3
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 100](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L100).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 100](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L100).
 
 ## `Arxiv.«2606.03696».bondy_conjecture.variants.four`
 
@@ -114,7 +114,7 @@ theorem bondy_conjecture.variants.four {G : SimpleGraph V} [DecidableRel G.Adj]
     P.support.length + 1 ≤ 4
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L113).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L113).
 
 ## `Arxiv.«2606.03696».bondy_conjecture.variants.large_explicit`
 
@@ -135,7 +135,7 @@ theorem bondy_conjecture.variants.large_explicit :
         P.support.length + 1 ≤ k
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 126](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L126).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 126](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L126).
 
 ## `Arxiv.«2606.03696».bondy_conjecture.variants.large`
 
@@ -154,7 +154,7 @@ theorem bondy_conjecture.variants.large :
         P.support.length + 1 ≤ k
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L141).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L141).
 
 ## Depends on
 
@@ -162,5 +162,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean)
+- [FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean)
 - [arxiv/2606.03696](https://arxiv.org/abs/2606.03696)

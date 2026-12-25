@@ -2,8 +2,14 @@
 navigation: transparent
 ---
 
-# Numbers $n$ such that $\phi(n)… to Number of digits of n raised to…
+# Sum of squares of nonacci… to Conjectures associated with…
 
+- [Sum of squares of nonacci numbers](sum-of-squares-of-nonacci-numbers.md)
+- [$a(n) = \sum_{i=0}^n \binom{2n-i}{n+i}$](a-n-sum-i-0-n-binom-2n-i-n-i.md)
+- [Riesel Problem](riesel-problem.md)
+- [$a(n) = 16n^2 + 1$](a-n-16n-2-1.md)
+- [Digital sum of the Fermat number $2^{2^n} + 1$](digital-sum-of-the-fermat-number-2-2-n-1.md)
+- [A108306: Expansion of $(3x+1)/(1-3x-3x^2)$](a108306-expansion-of-3x-1-1-3x-3x-2.md)
 - [Numbers $n$ such that $\phi(n) = \phi(n + \phi(n))$](numbers-n-such-that-phi-n-phi-n-phi-n.md)
 - [Numbers $n$ such that the perfect deficiency of $n$ is $\le 10$.](numbers-n-such-that-the-perfect-deficiency-of-n.md)
 - [Numerator of $\sum_{k=1}^n 2^k/k$.](numerator-of-sum-k-1-n-2-k-k.md)
@@ -18,9 +24,3 @@ navigation: transparent
 - [$a(n) = \operatorname{lcm}\{1,2,\dots,n\}/\operatorname{denom}(H(n))$](a-n-lcm-1-2-dots-n-denom-h-n.md)
 - [Smallest $m > 0$ such that there are no primes between $nm$ and $n(m+1)$ inclusive.](smallest-m-0-such-that-there-are-no-primes-betwe.md)
 - [Conjectures associated with A110854](conjectures-associated-with-a110854.md)
-- [Integer part of $\mathrm{prime}(n)/\pi(n)$](integer-part-of-prime-n-pi-n.md)
-- [Number of refactorable numbers (A033950) $\le 10^n$](number-of-refactorable-numbers-a033950-le-10-n.md)
-- [Sequence related to NOR bracketings](sequence-related-to-nor-bracketings.md)
-- [A generalized Stern sequence](a-generalized-stern-sequence.md)
-- [Number of digits of n raised to the power of the sum of the digits of n](number-of-digits-of-n-raised-to-the-power-of-the.md)
-- [Number of digits of n raised to the power of the digital root of n](number-of-digits-of-n-raised-to-the-power-of-the-2.md)

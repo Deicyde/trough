@@ -19,19 +19,22 @@ statement: formalized
 > - P. E. Haxell, *On the strong chromatic number*, Combinatorics, Probability and Computing 13 (6)
 >   (2004), 857–865.
 
-*Quoted from [FormalConjectures/Arxiv/2511.02892/StrongColouring.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/StrongColouring.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2511.02892/StrongColouring.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/StrongColouring.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 2 research or textbook statements: 2 open. It also has 2 test statements, counted here but not shown.
+The file states 2 research or textbook statements: 1 open and 1 solved. It also has 2 test statements, counted here but not shown.
 
 ## `Arxiv.«2511.02892».strong_colouring_cycles_four`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000231&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000231&version=1).
 
 > Let $G$ be a disjoint union of cycles and let $H$ be a disjoint union of copies of $K_4$.
 > Is $G \cup H$ $4$-colourable? ([Problem 3.1](https://arxiv.org/pdf/2511.02892#page=4))
 >
 > The graphs share the finite vertex set `V`, and every vertex lies in one copy of $K_4$. The
 > cycles of $G$ need not cover `V`, so every vertex has degree $0$ or $2$ in $G$.
+>
+> The answer is yes. Proved and formalized in Lean 4 by Chris Heddon (with AI assistance); see
+> [hexagon:2612.03958v1](https://hexagonmath.org/2612.03958v1).
 
 ```lean
 theorem strong_colouring_cycles_four :
@@ -41,7 +44,7 @@ theorem strong_colouring_cycles_four :
       (G ⊔ cliquesOf p).Colorable 4
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/StrongColouring.lean, line 52](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/StrongColouring.lean#L52).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/StrongColouring.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/StrongColouring.lean#L56).
 
 ## `Arxiv.«2511.02892».strong_colouring_cycles_four.variants.two_mul`
 
@@ -62,7 +65,7 @@ theorem strong_colouring_cycles_four.variants.two_mul :
       (G ⊔ cliquesOf p).Colorable (2 * d)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/StrongColouring.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/StrongColouring.lean#L66).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/StrongColouring.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/StrongColouring.lean#L70).
 
 ## Depends on
 
@@ -70,5 +73,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2511.02892/StrongColouring.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/StrongColouring.lean)
+- [FormalConjectures/Arxiv/2511.02892/StrongColouring.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/StrongColouring.lean)
 - [arXiv:2511.02892](https://arxiv.org/abs/2511.02892)

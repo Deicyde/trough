@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 601 to Erdős Problem 628
+# Erdős Problem 600 to Erdős Problem 627
 
+- [Erdős Problem 600](../../../../../erdos-problems/600-699/part-01/erdos-problem-600.md)
 - [Erdős Problem 601](../../../../../erdos-problems/600-699/part-01/erdos-problem-601.md)
 - [Erdős Problem 602](../../../../../erdos-problems/600-699/part-01/erdos-problem-602.md)
 - [Erdős Problem 603](../../../../../erdos-problems/600-699/part-01/erdos-problem-603.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 625](../../../../../erdos-problems/600-699/part-01/erdos-problem-625.md)
 - [Erdős Problem 626](../../../../../erdos-problems/600-699/part-02/erdos-problem-626.md)
 - [Erdős Problem 627](../../../../../erdos-problems/600-699/part-02/erdos-problem-627.md)
-- [Erdős Problem 628](../../../../../erdos-problems/600-699/part-02/erdos-problem-628.md)

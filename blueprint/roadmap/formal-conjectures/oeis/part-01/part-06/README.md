@@ -2,8 +2,14 @@
 navigation: transparent
 ---
 
-# Expansion of $(1 - x)/(1 - 2 x… to Conjectures associated with…
+# Primes of the form 2^n + 2^i + 1 to Expansion of g.f.…
 
+- [Primes of the form 2^n + 2^i + 1](primes-of-the-form-2-n-2-i-1.md)
+- [Expansion of $\exp(x/(1-x)^2)$](expansion-of-exp-x-1-x-2.md)
+- [Smallest palindrome with exactly $n$ divisors](smallest-palindrome-with-exactly-n-divisors.md)
+- [Smallest prime $p$ such that $p + n$ is an $n$-th power](smallest-prime-p-such-that-p-n-is-an-n-th-power.md)
+- [Smallest $r$ such that (concatenation of $n$, $r$ times) $\cdot 10 + 1$ is prime](smallest-r-such-that-concatenation-of-n-r-times.md)
+- [Binary representation of primes that divide a number, in decimal](binary-representation-of-primes-that-divide-a-nu.md)
 - [Expansion of $(1 - x)/(1 - 2 x + 3 x^2)$](expansion-of-1-x-1-2-x-3-x-2.md)
 - [Smallest prime formed by concatenation $n, n-1, \dots, n-k$](smallest-prime-formed-by-concatenation-n-n-1-dot.md)
 - [Conjectures associated with A087719](conjectures-associated-with-a087719.md)
@@ -18,9 +24,3 @@ navigation: transparent
 - [Coefficients in a simultaneous approximation to two polylogarithms](coefficients-in-a-simultaneous-approximation-to.md)
 - [The Yellowstone permutation](the-yellowstone-permutation.md)
 - [Expansion of g.f. $(1+x)(3+x)/(1+6x^2+x^4)$](expansion-of-g-f-1-x-3-x-1-6x-2-x-4.md)
-- [Conjectures associated with A100474](conjectures-associated-with-a100474.md)
-- [Prime-th recurrence with reversal at each step](prime-th-recurrence-with-reversal-at-each-step.md)
-- [Pentanacci $\pi$ sequence](pentanacci-pi-sequence.md)
-- [Conjectures associated with A100800](conjectures-associated-with-a100800.md)
-- [Conjectures associated with A101779](conjectures-associated-with-a101779.md)
-- [Conjectures associated with A102371](conjectures-associated-with-a102371.md)

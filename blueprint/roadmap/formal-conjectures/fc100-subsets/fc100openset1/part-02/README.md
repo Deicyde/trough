@@ -6,9 +6,9 @@ navigation: transparent
 
 - [21. `Erdos12.erdos_12.parts.iii` (research open), in Erdős Problem 12](../../../erdos-problems/1-99/part-01/erdos-problem-12.md)
 - [22. `Erdos288.erdos_288.variants.exists_k_gt_2` (research open), in Erdős Problem 288](../../../erdos-problems/200-299/part-05/erdos-problem-288.md)
-- [23. `EllipticCurveRank.RatEllipticCurve.twentyone_le_rank_height_count_asymptotic` (research open), in Some conjectures about ranks of elliptic curves over ℚ](../../../wikipedia/part-03/some-conjectures-about-ranks-of-elliptic-curves.md)
+- [23. `EllipticCurveRank.RatEllipticCurve.twentyone_le_rank_height_count_asymptotic` (research open), in Some conjectures about ranks of elliptic curves over ℚ](../../../wikipedia/part-04/some-conjectures-about-ranks-of-elliptic-curves.md)
 - [24. `Erdos647.erdos_647.variants.lim` (research open), in Erdős Problem 647](../../../erdos-problems/600-699/part-02/erdos-problem-647.md)
-- [25. `Selfridge.selfridge_conjecture` (research open), in Selfridge's conjectures](../../../wikipedia/part-10/selfridges-conjectures.md)
+- [25. `Selfridge.selfridge_conjecture` (research open), in Selfridge's conjectures](../../../wikipedia/part-11/selfridges-conjectures.md)
 - [26. `Erdos887.erdos_887.parts.i` (research open), in Erdős Problem 887](../../../erdos-problems/800-899/part-04/erdos-problem-887.md)
 - [27. `Erdos340.erdos_340.variants.co_density_zero_sub` (research open), in Erdős Problem 340](../../../erdos-problems/300-399/part-02/erdos-problem-340.md)
 - [28. `Erdos694.erdos_694.variants.carmichael` (research open), in Erdős Problem 694](../../../erdos-problems/600-699/part-05/erdos-problem-694.md)

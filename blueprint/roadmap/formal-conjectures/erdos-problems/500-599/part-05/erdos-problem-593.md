@@ -19,21 +19,25 @@ statement: formalized
 >   and set-systems. Cambridge Summer School in Mathematical Logic (Cambridge, 1971),
 >   Lecture Notes in Math. 337, Springer (1973), 531–538.
 
-*Quoted from [FormalConjectures/ErdosProblems/593.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/593.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/593](https://www.erdosproblems.com/593).
 
-The file states 10 research or textbook statements: 1 open, 5 solved and 4 textbook results. It also has 1 test statement, counted here but not shown.
+The file states 10 research or textbook statements: 6 solved and 4 textbook results. It also has 2 test statements, counted here but not shown.
 
 ## `Erdos593.erdos_593`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000018](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000018).
 
 > **Erdős Problem 593 (\$500)**: Characterize those finite 3-uniform hypergraphs which appear
 > in every 3-uniform hypergraph of chromatic number $> \aleph_0$.
 >
 > The answer is the set of obligatory finite 3-uniform hypergraphs, represented here on the
-> labelled vertex sets `Fin n`.
+> labelled vertex sets `Fin n`. A finite 3-uniform hypergraph $F$ is obligatory if and only if
+> 1. $F$ is linear: two distinct edges share at most one vertex;
+> 2. in the Levi (point–edge incidence) graph of $F$, every edge-node is incident with a bridge;
+> 3. every Berge cycle of $F$ has even length.
+> Isolated vertices of $F$ do not affect these conditions. See `erdos_593.answer`.
 >
 > Two-colorability (Property B) is a necessary condition, see
 > `erdos_593.variants.obligatory_implies_two_colorable`, but it is not sufficient: two triples
@@ -42,15 +46,15 @@ Open: stated without proof.
 > completely solved by Erdős–Galvin–Hajnal [EGH75]: the obligatory graphs are exactly the finite
 > bipartite graphs.
 >
-> A resolution has been claimed by E. Li (arXiv:2606.24882, 2026); at the time of writing
-> erdosproblems.com still lists the problem as open.
+> The first complete proof of this characterization is due to E. Li (arXiv:2606.24882, 2026).
+> The linked Lean formalization is by S. Petkov.
 
 ```lean
 theorem erdos_593 :
     {p : Σ n : ℕ, UniformHypergraph (Fin n) 3 | p.2.IsObligatory} = erdos_593.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean#L64).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean#L93).
 
 ## `Erdos593.erdos_593.variants.obligatory_implies_two_colorable`
 
@@ -71,7 +75,7 @@ theorem erdos_593.variants.obligatory_implies_two_colorable :
       F.IsObligatory → F.IsNColorable 2
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean#L79).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean#L108).
 
 ## `Erdos593.erdos_593.variants.two_colorable_implies_obligatory`
 
@@ -90,7 +94,7 @@ theorem erdos_593.variants.two_colorable_implies_obligatory :
       F.IsNColorable 2 → F.IsObligatory
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean#L93).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 122](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean#L122).
 
 ## `Erdos593.erdos_593.variants.common_pair_not_obligatory`
 
@@ -104,7 +108,7 @@ Solved: stated here without proof.
 theorem erdos_593.variants.common_pair_not_obligatory : ¬ commonPair.IsObligatory
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean#L118).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 147](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean#L147).
 
 ## `Erdos593.erdos_593.variants.graph_case_bipartite_obligatory`
 
@@ -127,7 +131,7 @@ theorem erdos_593.variants.graph_case_bipartite_obligatory :
         F ⊑ G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean#L134).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 163](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean#L163).
 
 ## `Erdos593.erdos_593.variants.graph_case_no_odd_cycle`
 
@@ -146,7 +150,7 @@ theorem erdos_593.variants.graph_case_no_odd_cycle :
         IsEmpty (cycleGraph k →g G)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean#L149).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 178](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean#L178).
 
 ## `Erdos593.erdos_593.variants.uncountable_vertices_if_large_chromatic`
 
@@ -165,7 +169,7 @@ theorem erdos_593.variants.uncountable_vertices_if_large_chromatic
     ¬ Countable V
 ```
 
-Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean#L166).
+Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 195](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean#L195).
 
 ## `Erdos593.erdos_593.variants.nonempty_edges_if_large_chromatic`
 
@@ -181,7 +185,7 @@ theorem erdos_593.variants.nonempty_edges_if_large_chromatic
     H.edgeSet.Nonempty
 ```
 
-Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 183](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean#L183).
+Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 212](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean#L212).
 
 ## `Erdos593.erdos_593.variants.obligatory_monotone`
 
@@ -202,7 +206,7 @@ theorem erdos_593.variants.obligatory_monotone
     F₁.IsObligatory
 ```
 
-Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 207](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean#L207).
+Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 236](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean#L236).
 
 ## `Erdos593.erdos_593.variants.empty_hypergraph_obligatory`
 
@@ -219,7 +223,7 @@ theorem erdos_593.variants.empty_hypergraph_obligatory :
       (UniformHypergraph.ofFinset ∅ (by simp [Finset.IsUniform]))
 ```
 
-Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 222](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean#L222).
+Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/593.lean, line 251](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean#L251).
 
 ## Depends on
 
@@ -227,5 +231,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/593.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/593.lean)
+- [FormalConjectures/ErdosProblems/593.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/593.lean)
 - [erdosproblems.com/593](https://www.erdosproblems.com/593)

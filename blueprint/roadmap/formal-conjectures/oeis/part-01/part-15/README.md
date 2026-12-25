@@ -2,8 +2,16 @@
 navigation: transparent
 ---
 
-# Number of primes $p < n$ such… to Equal prime counts in adjacent…
+# Sum of two numbers with prime… to Number of parts in the…
 
+- [Sum of two numbers with prime conditions](sum-of-two-numbers-with-prime-conditions.md)
+- [Ways to write $n = x + y$ with $2^x + y(y+1)/2$ prime](ways-to-write-n-x-y-with-2-x-y-y-1-2-prime.md)
+- [Sequence designed to show there are infinitely many primes congruent to $1$ modulo $4$](sequence-designed-to-show-there-are-infinitely-m.md)
+- [Representations with prime conditions](representations-with-prime-conditions.md)
+- [Ways to write $n = x + y$ with $nx + y$ and $ny - x$ both prime](ways-to-write-n-x-y-with-nx-y-and-ny-x-both-prim.md)
+- [Least $m > 0$ such that $\{2^k - k : k = 1, \dots, m\}$ covers all residues modulo $n$](least-m-0-such-that-2-k-k-k-1-dots-m-covers-all.md)
+- [Representations $n = k^2 + m$ ($0 < k^2 \le m$) with $\sigma(k^2) + \phi(m)$ prime](representations-n-k-2-m-0-k-2-le-m-with-sigma-k.md)
+- [Number of ways to write $n = p + q$ ($q > 0$) with $p$ and $(\phi(p)\phi(q))^4 + 1$ prime](number-of-ways-to-write-n-p-q-q-0-with-p-and-phi.md)
 - [Number of primes $p < n$ such that $p \phi(n - p) - 1$ is also prime](number-of-primes-p-n-such-that-p-phi-n-p-1-is-al.md)
 - [Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime](values-m-sigma-k-0-m-2n-with-2n-1-m-and-2n-1-m-p.md)
 - [Number of integers $0 < k < n$ such that $k \phi(n - k) + 1$ is a square](number-of-integers-0-k-n-such-that-k-phi-n-k-1-i.md)
@@ -16,11 +24,3 @@ navigation: transparent
 - [Ordered ways to write $2n = p + q$ with $p, q$ and $p_{p+2} + 2$ all prime](ordered-ways-to-write-2n-p-q-with-p-q-and-p-p-2.md)
 - [Number of $0 < k < n/2$ such that $\phi(k)\phi(n-k)$ is a square](number-of-0-k-n-2-such-that-phi-k-phi-n-k-is-a-s.md)
 - [Number of parts in the symmetric representation of $\sigma(n)$](number-of-parts-in-the-symmetric-representation.md)
-- [Ordered ways to write $n = k + m$ with $p_k + 4$ and $p_{p_m} + 4$ both prime](ordered-ways-to-write-n-k-m-with-p-k-4-and-p-p-m.md)
-- [Ways to write $n = k + m$ with $p_k^2 - 2$, $p_m^2 - 2$, and $p_{p_m}^2 - 2$ all prime](ways-to-write-n-k-m-with-p-k-2-2-p-m-2-2-and-p-p.md)
-- [Totients between twin primes](totients-between-twin-primes.md)
-- [Number of $0 < k < n$ such that $\pi(kn)$ is prime](number-of-0-k-n-such-that-pi-kn-is-prime.md)
-- [Simultaneous primality of $\pi(m)$ and $\pi(m^2)$](simultaneous-primality-of-pi-m-and-pi-m-2.md)
-- [Number of primes $p \le (n+1)/2$ with $\lfloor\sqrt{n-p}\rfloor$ prime](number-of-primes-p-le-n-1-2-with-lfloor-sqrt-n-p.md)
-- [Pairs $\{j, k\}$ with $0 < j < k \le n$, $k \equiv 1 \pmod j$, and $\pi(jn) \mid \pi(kn)$](pairs-j-k-with-0-j-k-le-n-k-equiv-1-pmod-j-and-p.md)
-- [Equal prime counts in adjacent intervals $(kn, (k+1)n)$ and $((k+1)n, (k+2)n)$](equal-prime-counts-in-adjacent-intervals-kn-k-1.md)

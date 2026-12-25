@@ -18,7 +18,7 @@ statement: formalized
 > **The Least Prime in Arithmetic an Progression**
 > by *Andrew Fiori*
 
-*Quoted from [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 4 open.
 
@@ -34,7 +34,7 @@ theorem least_prime_upper (n : ℕ) (hn : 3 < n) :
     (maxLeastPrime n : ℝ) < 3 * n.totient * Real.log n * Real.log n.totient
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean#L56).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean#L56).
 
 ## `Arxiv.«2404.02329».least_prime_lower`
 
@@ -48,7 +48,7 @@ theorem least_prime_lower (n : ℕ) (hn : 570 < n) :
     (1 / 2 : ℝ) * n.totient * Real.log n * Real.log n.totient < maxLeastPrime n
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean#L63).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean#L63).
 
 ## `Arxiv.«2404.02329».wagstaffRatio_limsup`
 
@@ -62,7 +62,7 @@ theorem wagstaffRatio_limsup :
     Filter.limsup wagstaffRatio Filter.atTop = 2
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean#L70).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean#L70).
 
 ## `Arxiv.«2404.02329».wagstaffRatio_liminf`
 
@@ -76,7 +76,7 @@ theorem wagstaffRatio_liminf :
     Filter.liminf wagstaffRatio Filter.atTop = 1
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean#L77).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean#L77).
 
 ## Depends on
 
@@ -84,5 +84,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean)
+- [FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean)
 - [The Least Prime in Arithmetic an Progression](https://arxiv.org/abs/2404.02329)

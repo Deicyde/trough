@@ -18,7 +18,7 @@ statement: formalized
 > **Automorphism Groups of Finite Extensions of Fields and the Minimal Ramification Problem**
 > by *Alexei Entin*
 
-*Quoted from [FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open.
 
@@ -39,7 +39,7 @@ theorem exists_extension_ramified_at_most_one_place (F : Type) [Field F] [Number
         ramifiedPlaces F K ≤ 1
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean, line 52](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean#L52).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean, line 52](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean#L52).
 
 ## Depends on
 
@@ -47,5 +47,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean)
+- [FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean)
 - [Automorphism Groups of Finite Extensions of Fields and the Minimal Ramification Problem](https://arxiv.org/abs/2408.12441)

@@ -11,7 +11,7 @@ statement: formalized
 > **Fekete polynomials, quadratic residues, and arithmetic**
 > by *Ján Mináč, Tung T. Nguyen, Nguyen Duy Tân*
 
-*Quoted from [FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open.
 
@@ -31,7 +31,7 @@ theorem reduced_fekete_galois_group (p : ℕ) [Fact p.Prime] (hp : Odd p) (f g :
     Nonempty ((g.map (Int.castRingHom ℚ)).Gal ≃* Equiv.Perm (Fin h))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean#L62).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean#L62).
 
 ## Depends on
 
@@ -39,5 +39,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean)
+- [FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2111.05256/ReducedFeketeGalois.lean)
 - [arXiv:2111.05256](https://arxiv.org/abs/2111.05256)

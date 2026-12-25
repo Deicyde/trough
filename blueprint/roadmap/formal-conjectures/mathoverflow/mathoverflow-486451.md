@@ -10,13 +10,13 @@ statement: formalized
 > *Reference:* [mathoverflow/486451](https://mathoverflow.net/questions/486451)
 > asked by user [*Junyan Xu*](https://mathoverflow.net/users/3332/junyan-xu)
 
-*Quoted from [FormalConjectures/Mathoverflow/486451.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/486451.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Mathoverflow/486451.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/486451.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 solved.
 
 ## `Mathoverflow486451.exists_semiring_unique_left_maximal_not_unique_right_maximal`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291).
 
 > There exists a semiring with a unique left maximal ideal but more than one right maximal ideals.
 
@@ -26,7 +26,7 @@ theorem exists_semiring_unique_left_maximal_not_unique_right_maximal :
       ∃ I J : Ideal Rᵐᵒᵖ, I.IsMaximal ∧ J.IsMaximal ∧ I ≠ J
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Mathoverflow/486451.lean, line 32](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/486451.lean#L32).
+Category `research solved`; AMS [16 Associative rings and algebras](../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Mathoverflow/486451.lean, line 33](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/486451.lean#L33).
 
 ## `Mathoverflow486451.exists_semiring_unique_left_right_maximal_ne`
 
@@ -46,7 +46,7 @@ theorem exists_semiring_unique_left_right_maximal_ne :
         (hI.choose : Set R) ≠ MulOpposite.op ⁻¹' hJ.choose
 ```
 
-Category `research solved`; AMS [16 Associative rings and algebras](../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Mathoverflow/486451.lean, line 46](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/486451.lean#L46).
+Category `research solved`; AMS [16 Associative rings and algebras](../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Mathoverflow/486451.lean, line 47](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/486451.lean#L47).
 
 ## Depends on
 
@@ -54,5 +54,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Mathoverflow/486451.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Mathoverflow/486451.lean)
+- [FormalConjectures/Mathoverflow/486451.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Mathoverflow/486451.lean)
 - [mathoverflow/486451](https://mathoverflow.net/questions/486451)

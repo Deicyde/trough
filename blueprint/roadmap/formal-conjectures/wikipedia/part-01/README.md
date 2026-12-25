@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# \*abc\* conjecture to The Bing-Borsuk Conjecture
+# \*abc\* conjecture to Betrothed numbers
 
 - [\*abc\* conjecture](abc-conjecture.md)
 - [Agoh-Giuga conjecture](agoh-giuga-conjecture.md)
@@ -21,6 +21,6 @@ navigation: transparent
 - [Bateman-Horn Conjecture](bateman-horn-conjecture.md)
 - [Beal conjecture](beal-conjecture.md)
 - [Beck–Fiala theorem and conjecture](beck-fiala-theorem-and-conjecture.md)
+- [Bell primes](bell-primes.md)
 - [The Berge–Fulkerson conjecture](the-berge-fulkerson-conjecture.md)
 - [Betrothed numbers](betrothed-numbers.md)
-- [The Bing-Borsuk Conjecture](the-bing-borsuk-conjecture.md)

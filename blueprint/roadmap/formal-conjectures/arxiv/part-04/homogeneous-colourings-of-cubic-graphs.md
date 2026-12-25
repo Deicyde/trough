@@ -22,7 +22,7 @@ statement: formalized
 > - R.-X. Hao, J. Liu and F. Romaniello, *On 2-homogeneous colourings of cubic bipartite graphs*,
 >   [arXiv:2611.16649](https://arxiv.org/abs/2611.16649) (2026).
 
-*Quoted from [FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 open. It also has 3 test statements, counted here but not shown.
 
@@ -44,7 +44,7 @@ theorem homogeneous_colouring_four :
       ∃ c : V → Fin 4, IsHomogeneousColoring G 2 c
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean#L62).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean#L62).
 
 ## `Arxiv.«2511.02892».homogeneous_colouring_bridgeless`
 
@@ -64,7 +64,7 @@ theorem homogeneous_colouring_bridgeless :
       ∃ c : V → ℕ, IsHomogeneousColoring G 2 c
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean#L75).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean#L75).
 
 ## Depends on
 
@@ -72,5 +72,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean)
+- [FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean)
 - [arXiv:2511.02892](https://arxiv.org/abs/2511.02892)

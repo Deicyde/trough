@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Compact spaces with… to Equidistributed Sequences
+# Homogeneous compacta to Equidistributed Sequences
 
+- [Homogeneous compacta](homogeneous-compacta.md)
 - [Compact spaces with hereditarily normal squares](compact-spaces-with-hereditarily-normal-squares.md)
 - [The metrization problem for Fréchet groups](the-metrization-problem-for-frechet-groups.md)
 - [First countable, countably compact, noncompact spaces](first-countable-countably-compact-noncompact-spa.md)

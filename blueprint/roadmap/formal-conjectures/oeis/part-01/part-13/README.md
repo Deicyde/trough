@@ -2,8 +2,15 @@
 navigation: transparent
 ---
 
-# Number of primes between $n^2$… to Alternating sum of fourth…
+# Balanced walks on a… to Writing $n = x^2 + y$ with $2xy…
 
+- [Balanced walks on a 4-dimensional cubic lattice with neighbor steps](balanced-walks-on-a-4-dimensional-cubic-lattice.md)
+- [Partial sums of $(-1)^{k - \Omega(k)}$](partial-sums-of-1-k-omega-k.md)
+- [Remainder of $2^{n+2}$ modulo $n$](remainder-of-2-n-2-modulo-n.md)
+- [Twin primes of the form $(3^n - k) 2^n \pm 1$](twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
+- [Number of $0$'s in the binary expansion of $n^2$](number-of-0-s-in-the-binary-expansion-of-n-2.md)
+- [Smallest deficient multiplier for non-deficiency](smallest-deficient-multiplier-for-non-deficiency.md)
+- [Number of primes between $n^3 - n$ and $n^3$](number-of-primes-between-n-3-n-and-n-3.md)
 - [Number of primes between $n^2$ and $n^2 + (\log_2 n)^2$](number-of-primes-between-n-2-and-n-2-log-2-n-2.md)
 - [Recurrence $a(n+1) = 2n(n+1)a(n) - n^4 a(n-1)$ and associated polynomials](recurrence-a-n-1-2n-n-1-a-n-n-4-a-n-1-and-associ.md)
 - [Smallest integer $s > n$ such that $1 + 2s + 3s^2 + \dots + n s^{n-1}$ is prime](smallest-integer-s-n-such-that-1-2s-3s-2-dots-n.md)
@@ -13,14 +20,7 @@ navigation: transparent
 - [Representations of $n$ using prime pairs with prime gaps of $6$](representations-of-n-using-prime-pairs-with-prim.md)
 - [Partitions of $n$ into $x + y$ with $(xy)^2 + 1$ prime](partitions-of-n-into-x-y-with-xy-2-1-prime.md)
 - [Partitions of $n$ into $x + y$ with $(xy)^2 + xy + 1$ prime](partitions-of-n-into-x-y-with-xy-2-xy-1-prime.md)
+- [Writing $n = x + y$ with $2xy + 1$ prime](writing-n-x-y-with-2xy-1-prime.md)
 - [Writing $n = p + q$ with $p$ and $2pq + 1$ prime](writing-n-p-q-with-p-and-2pq-1-prime.md)
 - [A double sum of five binomial factors](a-double-sum-of-five-binomial-factors.md)
 - [Writing $n = x^2 + y$ with $2xy - 1$ prime](writing-n-x-2-y-with-2xy-1-prime.md)
-- [Trajectory of $64$ under the map $n \to \text{A006368}(n)$](trajectory-of-64-under-the-map-n-to-a006368-n.md)
-- [Existence of integers $k$ with $k^2 \operatorname{XOR} (k+1)^2 = (2n+1)^2$](existence-of-integers-k-with-k-2-xor-k-1-2-2n-1.md)
-- [Prime values of $p_n + q - 1$ for smaller primes $q$](prime-values-of-p-n-q-1-for-smaller-primes-q.md)
-- [Determinant of Legendre symbol matrix with factorial shifts](determinant-of-legendre-symbol-matrix-with-facto.md)
-- [Representation of sequence terms by harmonic numbers $\lfloor \frac{1}{2H(n) - H(n^2+n-1) - \gamma} \rfloor$](representation-of-sequence-terms-by-harmonic-num.md)
-- [Representations using Sophie Germain primes and twin prime pairs](representations-using-sophie-germain-primes-and.md)
-- [Eighth root of the generating function of an Apéry-like sequence](eighth-root-of-the-generating-function-of-an-ape.md)
-- [Alternating sum of fourth powers of binomial coefficients](alternating-sum-of-fourth-powers-of-binomial-coe.md)

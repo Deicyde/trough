@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Density of ones in the… to Central trinomial coefficients
+# Density of ones in the… to Cuban Primes
 
 - [Density of ones in the Kolakoski sequence](density-of-ones-in-the-kolakoski-sequence.md)
 - [Partitions into distinct parts](partitions-into-distinct-parts.md)
@@ -10,6 +10,7 @@ navigation: transparent
 - [No powers as partition numbers](no-powers-as-partition-numbers.md)
 - [Fractional parts of sums of reciprocals of Catalan numbers $C(n)$](fractional-parts-of-sums-of-reciprocals-of-catal.md)
 - [Bell numbers](bell-numbers.md)
+- [Factorial numbers](factorial-numbers.md)
 - [Derangement numbers](derangement-numbers.md)
 - [Number of squares $\bmod n$](number-of-squares-bmod-n.md)
 - [Sets of lists](sets-of-lists.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Multiplicative order of 2 mod $2n+1$](multiplicative-order-of-2-mod-2n-1.md)
 - [Palindromic primes](palindromic-primes.md)
 - [Cuban Primes](cuban-primes.md)
-- [Central trinomial coefficients](central-trinomial-coefficients.md)

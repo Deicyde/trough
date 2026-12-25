@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos872.erdos_872.parts.i, Erdos872.erdos_872.parts.ii, Erdos872.erdos_872.trivial_upper_bound, Erdos872.erdos_872.variants.prime_question
+lean: Erdos872.erdos_872.parts.i, Erdos872.erdos_872.parts.ii, Erdos872.erdos_872.trivial_upper_bound, Erdos872.erdos_872.variants.prime_question, Erdos872.erdos_872.variants.log_power_upper, Erdos872.erdos_872.variants.upper_half_divisor_lower, Erdos872.erdos_872.variants.growing_rank_lower
 statement: formalized
 ---
 
@@ -12,33 +12,37 @@ statement: formalized
 > the final size of the claimed primitive set, while Shortener minimizes it.
 >
 > The problem statement does not fix the turn order. This file fixes Prolonger to move first,
-> following the convention used in the forum discussion of the problem. The choice is not cosmetic:
-> computational data suggests the Shortener-first value tracks $\pi(n)$ while the Prolonger-first
-> value grows linearly, and the questions below concern the Prolonger-first quantity.
+> following the convention used in the forum discussion of the problem.
 >
 > *References:*
 > - [erdosproblems.com/872](https://www.erdosproblems.com/872)
 > - [erdosproblems.com/forum/thread/872](https://www.erdosproblems.com/forum/thread/872)
 
-*Quoted from [FormalConjectures/ErdosProblems/872.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/872.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/872.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/872.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/872](https://www.erdosproblems.com/872).
 
-The file states 4 research or textbook statements: 1 open, 2 solved and 1 textbook result. It also has 2 API statements, counted here but not shown.
+The file states 7 research or textbook statements: 6 solved and 1 textbook result. It also has 2 API statements, counted here but not shown.
 
 ## `Erdos872.erdos_872.parts.i`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000072&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000072&version=1).
 
-> Erdős Problem 872, part (i) (weak form): there exists a constant $\epsilon > 0$ such that the
-> game length is at least $\epsilon \cdot n$ for all sufficiently large $n$.
+> Erdős Problem 872, part (i) (weak form): is the game length at least $\epsilon n$ for some
+> $\epsilon > 0$ and all sufficiently large $n$? No: $L(n)=o(n)$, as shown by
+> [Om Buddhdev (July 2026)](https://doi.org/10.5281/zenodo.21545919).
+>
+> Lean formalizations include [Mira Leung's earlier PR #8872](https://github.com/google-deepmind/formal-conjectures/pull/8872),
+> [Keito Takeyama (`sntntHb`)](https://github.com/sntntHb/erdos-872-lean4/tree/8045a076f4872ec458ce5cb07a86a55457c56afe),
+> [Raditya Muhyidin Wijaya](https://github.com/deetilya/erdos-872-primitive-game/blob/2a1219f35fe173b0ae8ecf12e9cff60162dc94f6/lean/Erdos872.erdos_872.parts.i.lean#L963),
+> and `Erdos872.not_eventually_linear` in the Palomar entry linked below.
 
 ```lean
 theorem erdos_872.parts.i :
-    ∃ ε > (0 : ℝ), ∀ᶠ n in atTop, (L n : ℝ) ≥ ε * n
+    ¬ ∃ ε > (0 : ℝ), ∀ᶠ n in atTop, (L n : ℝ) ≥ ε * n
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/872.lean#L161).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/872.lean#L166).
 
 ## `Erdos872.erdos_872.parts.ii`
 
@@ -61,7 +65,7 @@ theorem erdos_872.parts.ii :
     ¬ ∀ ε > (0 : ℝ), ∀ᶠ n in atTop, (L n : ℝ) ≥ (1 - ε) * n / 2
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 178](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/872.lean#L178).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 183](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/872.lean#L183).
 
 ## `Erdos872.erdos_872.trivial_upper_bound`
 
@@ -75,7 +79,7 @@ theorem erdos_872.trivial_upper_bound (n : ℕ) (hn : 2 ≤ n) :
     L n ≤ n - 1
 ```
 
-Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 185](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/872.lean#L185).
+Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 190](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/872.lean#L190).
 
 ## `Erdos872.erdos_872.variants.prime_question`
 
@@ -100,7 +104,50 @@ theorem erdos_872.variants.prime_question :
       ((Finset.Icc 2 n).filter Nat.Prime).card ≤ A.card
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 208](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/872.lean#L208).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 213](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/872.lean#L213).
+
+## `Erdos872.erdos_872.variants.log_power_upper`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000072&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000072&version=1).
+
+> For all sufficiently large $n$, $L(n) \le n/(\log n)^{1/10000}$.
+> This is `Erdos872.L_log_power` in the linked formalization.
+
+```lean
+theorem erdos_872.variants.log_power_upper :
+    ∀ᶠ n : ℕ in atTop, (L n : ℝ) ≤ (n : ℝ) / (Real.log n) ^ (1/10000 : ℝ)
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 224](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/872.lean#L224).
+
+## `Erdos872.erdos_872.variants.upper_half_divisor_lower`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000072&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000072&version=1).
+
+> A divisor-weighted sum over the upper half of the board gives a lower bound on $L(n)$.
+> This is `OrderAudit.upper_half_real` in the linked formalization.
+
+```lean
+theorem erdos_872.variants.upper_half_divisor_lower (n : ℕ) (hn : 2 ≤ n) :
+    (∑ t ∈ Ioc (n / 2) n, (2 : ℝ) ^ (-((t.divisors.card : ℤ) - 2))) ≤ (L n : ℝ)
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 232](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/872.lean#L232).
+
+## `Erdos872.erdos_872.variants.growing_rank_lower`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000072&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000072&version=1).
+
+> An eventual lower bound with a growing exponent of $H=\log\log n$.
+> This is `OrderAudit.growing_rank_lower` in the linked formalization.
+
+```lean
+theorem erdos_872.variants.growing_rank_lower :
+    ∀ᶠ n : ℕ in atTop, let H := log (log n)
+      (n : ℝ) * exp (log H * (log (log H) / log 2 - 10)) / log n ≤ (L n : ℝ)
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/ErdosProblems/872.lean, line 240](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/872.lean#L240).
 
 ## Depends on
 
@@ -108,5 +155,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/872.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/872.lean)
+- [FormalConjectures/ErdosProblems/872.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/872.lean)
 - [erdosproblems.com/872](https://www.erdosproblems.com/872)

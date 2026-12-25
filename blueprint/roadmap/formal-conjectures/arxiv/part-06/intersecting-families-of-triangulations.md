@@ -17,17 +17,20 @@ statement: formalized
 > *Reference:* [arxiv/2610.39116](https://arxiv.org/abs/2610.39116)
 > **Some results on intersecting families of triangulations**
 
-*Quoted from [FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 1 research or textbook statement: 1 open.
+The file states 1 research or textbook statement: 1 solved.
 
 ## `Arxiv.«2610.39116».kalai_triangulations`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000246&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000246&version=1).
 
 > Kalai's conjecture: an intersecting family of triangulations of an $n$-gon has at most $T_{n-1}$
 > members, where $T_{n-1} = C_{n-3}$ is the number of triangulations of an $(n - 1)$-gon, and
 > $C_k$ is the $k$-th Catalan number.
+>
+> Proved (together with ear-star uniqueness) in a Lean 4 formalization registered as
+> `PALOMAR-2026-12-19-000246`.
 
 ```lean
 theorem kalai_triangulations (n : ℕ) (hn : 4 ≤ n) (𝒯 : Finset (Finset (ℕ × ℕ)))
@@ -35,7 +38,7 @@ theorem kalai_triangulations (n : ℕ) (hn : 4 ≤ n) (𝒯 : Finset (Finset (�
     𝒯.card ≤ catalan (n - 3)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean#L59).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean#L63).
 
 ## Depends on
 
@@ -43,5 +46,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean)
+- [FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2610.39116/IntersectingTriangulations.lean)
 - [arxiv/2610.39116](https://arxiv.org/abs/2610.39116)

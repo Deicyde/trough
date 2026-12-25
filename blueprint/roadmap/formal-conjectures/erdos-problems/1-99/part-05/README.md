@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 86 to Erdős Problem 99
+# Erdős Problem 85 to Erdős Problem 99
 
+- [Erdős Problem 85](erdos-problem-85.md)
 - [Erdős Problem 86](erdos-problem-86.md)
 - [Erdős Problem 87](erdos-problem-87.md)
 - [Erdős Problem 88](erdos-problem-88.md)

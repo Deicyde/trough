@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Gap conjecture to Hyperperfect numbers
+# Firoozbakht's conjecture to Hajós' conjecture (1961) —…
 
+- [Firoozbakht's conjecture](firoozbakhts-conjecture.md)
+- [Convergence of the Flint Hills and Cookson Hills series](convergence-of-the-flint-hills-and-cookson-hills.md)
+- [Fortune's Conjecture](fortunes-conjecture.md)
+- [The Fröberg conjecture on Hilbert series of generic ideals](the-froberg-conjecture-on-hilbert-series-of-gene.md)
+- [Fuglede's conjecture in dimensions 1 and 2](fugledes-conjecture-in-dimensions-1-and-2.md)
 - [Gap conjecture](gap-conjecture.md)
 - [Gauss circle problem](gauss-circle-problem.md)
 - [Strongly regular geodetic graphs](strongly-regular-geodetic-graphs.md)
@@ -19,8 +24,3 @@ navigation: transparent
 - [The Gyárfás–Sumner conjecture](the-gyarfas-sumner-conjecture.md)
 - [Hadamard's conjecture](hadamards-conjecture.md)
 - [Hajós' conjecture (1961) — disproved](hajos-conjecture-1961-disproved.md)
-- [Hall's conjecture](halls-conjecture.md)
-- [First Hardy–Littlewood conjecture](first-hardy-littlewood-conjecture.md)
-- [The Hasse--Weil conjecture for elliptic curves](the-hasse-weil-conjecture-for-elliptic-curves.md)
-- [Hedetniemi's conjecture (1966)](hedetniemis-conjecture-1966.md)
-- [Hyperperfect numbers](hyperperfect-numbers.md)

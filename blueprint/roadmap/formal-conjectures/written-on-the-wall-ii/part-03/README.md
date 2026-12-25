@@ -4,6 +4,7 @@ navigation: transparent
 
 # Written on the Wall II -… to Written on the Wall II -…
 
+- [Written on the Wall II - Conjecture 88](written-on-the-wall-ii-conjecture-88.md)
 - [Written on the Wall II - Conjecture 90](written-on-the-wall-ii-conjecture-90.md)
 - [Written on the Wall II - Conjecture 91](written-on-the-wall-ii-conjecture-91.md)
 - [Written on the Wall II - Conjecture 95](written-on-the-wall-ii-conjecture-95.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Written on the Wall II - Conjecture 137](written-on-the-wall-ii-conjecture-137.md)
 - [Written on the Wall II - Conjecture 141](written-on-the-wall-ii-conjecture-141.md)
 - [Written on the Wall II - Conjecture 142](written-on-the-wall-ii-conjecture-142.md)
-- [Written on the Wall II - Conjecture 143](written-on-the-wall-ii-conjecture-143.md)

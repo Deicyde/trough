@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Erdős Problem 1058 to Erdős Problem 1102
+# Erdős Problem 1053 to Erdős Problem 1096
 
+- [Erdős Problem 1053](../../../../../erdos-problems/1000-1099/part-03/erdos-problem-1053.md)
+- [Erdős Problem 1054](../../../../../erdos-problems/1000-1099/part-03/erdos-problem-1054.md)
+- [Erdős Problem 1055](../../../../../erdos-problems/1000-1099/part-03/erdos-problem-1055.md)
+- [Erdős Problem 1056](../../../../../erdos-problems/1000-1099/part-03/erdos-problem-1056.md)
+- [Erdős Problem 1057](../../../../../erdos-problems/1000-1099/part-03/erdos-problem-1057.md)
 - [Erdős Problem 1058](../../../../../erdos-problems/1000-1099/part-03/erdos-problem-1058.md)
 - [Erdős Problem 1059](../../../../../erdos-problems/1000-1099/part-03/erdos-problem-1059.md)
 - [Erdős Problem 1060](../../../../../erdos-problems/1000-1099/part-03/erdos-problem-1060.md)
@@ -19,8 +24,3 @@ navigation: transparent
 - [Erdős Problem 1094](../../../../../erdos-problems/1000-1099/part-05/erdos-problem-1094.md)
 - [Erdős Problem 1095](../../../../../erdos-problems/1000-1099/part-05/erdos-problem-1095.md)
 - [Erdős Problem 1096](../../../../../erdos-problems/1000-1099/part-05/erdos-problem-1096.md)
-- [Erdős Problem 1097](../../../../../erdos-problems/1000-1099/part-05/erdos-problem-1097.md)
-- [Erdős Problem 1099](../../../../../erdos-problems/1000-1099/part-05/erdos-problem-1099.md)
-- [Erdős Problem 1100](../../../../../erdos-problems/1100-1199/part-01/erdos-problem-1100.md)
-- [Erdős Problem 1101](../../../../../erdos-problems/1100-1199/part-01/erdos-problem-1101.md)
-- [Erdős Problem 1102](../../../../../erdos-problems/1100-1199/part-01/erdos-problem-1102.md)

@@ -17,6 +17,7 @@ statement: formalized
 > * J. Zhang, *Finite groups with many conjugate elements*, J. Algebra **170** (1994), 608–624.
 > * Z. Arad, M. Muzychuk, A. Oliver, *On groups with conjugacy classes of distinct sizes*,
 >   J. Algebra **280** (2004), 537–576.
+> * [The Kourovka Notebook](https://arxiv.org/abs/1401.0300v52), Problem 16.3 (Z. Arad).
 > * [Conjugacy class](https://en.wikipedia.org/wiki/Conjugacy_class)
 >
 > A finite group in which distinct conjugacy classes have distinct cardinalities is called an
@@ -28,7 +29,7 @@ statement: formalized
 > Marco Damele's preprint [A proof of Markel's S3 conjecture](https://arxiv.org/abs/2612.05453)
 > claims a proof for all finite groups (Theorem 1).
 
-*Quoted from [FormalConjectures/Paper/ConjugacyClassSizes.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/ConjugacyClassSizes.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/ConjugacyClassSizes.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/ConjugacyClassSizes.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 1 open and 1 solved. It also has 3 test statements and 1 API statement, counted here but not shown.
 
@@ -37,6 +38,7 @@ The file states 2 research or textbook statements: 1 open and 1 solved. It also 
 Open: stated without proof.
 
 > **Markel's $S_3$-conjecture** (1973): any nontrivial finite ah-group is isomorphic to $S_3$.
+> This is also Problem 16.3 of the Kourovka Notebook.
 >
 > The solvable case is known. Damele's preprint claims the general case.
 
@@ -47,7 +49,7 @@ theorem conjClassSizes_iff_sym_three
     Nonempty (G ≃* Equiv.Perm (Fin 3))
 ```
 
-Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Paper/ConjugacyClassSizes.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/ConjugacyClassSizes.lean#L137).
+Category `research open`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Paper/ConjugacyClassSizes.lean, line 139](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/ConjugacyClassSizes.lean#L139).
 
 ## `ConjugacyClassSizes.conjClassSizes_iff_sym_three_solvable`
 
@@ -64,7 +66,7 @@ theorem conjClassSizes_iff_sym_three_solvable
     Nonempty (G ≃* Equiv.Perm (Fin 3))
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Paper/ConjugacyClassSizes.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/ConjugacyClassSizes.lean#L149).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Paper/ConjugacyClassSizes.lean, line 151](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/ConjugacyClassSizes.lean#L151).
 
 ## Depends on
 
@@ -72,5 +74,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/ConjugacyClassSizes.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Paper/ConjugacyClassSizes.lean)
+- [FormalConjectures/Paper/ConjugacyClassSizes.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/ConjugacyClassSizes.lean)
 - [arXiv:2606.22244](https://arxiv.org/abs/2606.22244)

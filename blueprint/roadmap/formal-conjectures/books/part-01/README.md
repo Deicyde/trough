@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Convergence of the Borwein… to Homogeneous compacta
+# Degree-1 Fourier weight of… to Good, splendid and Jakovlev…
 
+- [Degree-1 Fourier weight of linear threshold functions](degree-1-fourier-weight-of-linear-threshold-func.md)
 - [Convergence of the Borwein Series with Sinusoidal Coefficient](convergence-of-the-borwein-series-with-sinusoida.md)
 - [Bugeaud Collection of Conjectures and Open Questions: Fractional Parts of Powers](bugeaud-collection-of-conjectures-and-open-quest.md)
 - [Normal and rich numbers and the sequence $(b^n \xi)$ modulo one](normal-and-rich-numbers-and-the-sequence-b-n-xi.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Efimov's problem](efimovs-problem.md)
 - [Completely separable MAD families](completely-separable-mad-families.md)
 - [Good, splendid and Jakovlev spaces](good-splendid-and-jakovlev-spaces.md)
-- [Homogeneous compacta](homogeneous-compacta.md)

@@ -22,7 +22,7 @@ statement: formalized
 > **A conjecture implying Thomassen's chord conjecture in graph theory**
 > by *Xingzhi Zhan*
 
-*Quoted from [FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 3 open.
 
@@ -40,7 +40,7 @@ theorem thomassen_chord_conjecture {V : Type*} [Fintype V] [DecidableEq V]
     ∃ e, C.IsChord e
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean, line 48](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean#L48).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean, line 48](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean#L48).
 
 ## `Arxiv.«2402.04572».harvey_conjecture`
 
@@ -56,7 +56,7 @@ theorem harvey_conjecture {V : Type*} [Fintype V] [DecidableEq V]
     ∃ e, C.IsChord e
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean#L57).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean#L57).
 
 ## `Arxiv.«2402.04572».zhan_conjecture`
 
@@ -74,7 +74,7 @@ theorem zhan_conjecture {V : Type*} [Fintype V] [DecidableEq V]
     k - 1 ≤ {v | v ∈ P.support ∧ v ≠ x ∧ v ≠ y ∧ ∀ w, G.Adj v w → w ∈ P.support}.ncard
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean#L67).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean#L67).
 
 ## Depends on
 
@@ -82,5 +82,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean)
+- [FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean)
 - [A conjecture implying Thomassen's chord conjecture in graph theory](https://arxiv.org/abs/2402.04572)

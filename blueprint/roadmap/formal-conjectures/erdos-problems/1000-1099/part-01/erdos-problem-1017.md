@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos1017.erdos_1017.lower_bound, Erdos1017.erdos_1017.upper_bound
+lean: Erdos1017.erdos_1017
 statement: formalized
 ---
 
@@ -18,43 +18,33 @@ statement: formalized
 >   Combinatorica (2017), 1113–1124.
 > - [Lo68] Lovász, L., *On covering of graphs*.
 >   Theory of Graphs (Proc. Colloq., Tihany, 1966) (1968), 231–236.
+> - [Pl26] Plasma AI, *An asymptotic formula for clique partitions above the Turán threshold*.
+>   [Paper and Lean proof](https://github.com/plasma-ai/erdos-1017), 2026.
 
-*Quoted from [FormalConjectures/ErdosProblems/1017.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1017.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1017.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1017.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1017](https://www.erdosproblems.com/1017).
 
-The file states 2 research or textbook statements: 2 open. It also has 2 test statements and 3 API statements, counted here but not shown.
+The file states 1 research or textbook statement: 1 solved. It also has 2 test statements and 3 API statements, counted here but not shown.
 
-## `Erdos1017.erdos_1017.lower_bound`
+## `Erdos1017.erdos_1017`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000003).
 
 > Let $f(n,k)$ be such that every graph on $n$ vertices and $k$ edges can be partitioned
 > into at most $f(n,k)$ edge-disjoint complete graphs. Estimate $f(n,k)$ for $k>n^2/4$.
+>
+> Plasma AI [Pl26] gives an explicit function $B$ such that $f(n,k) = n^2 B(k/n^2) + o(n^2)$
+> uniformly over all feasible edge counts $k$.
 
 ```lean
-theorem erdos_1017.lower_bound :
-    ∀ n k : ℕ, k ≤ n.choose 2 → n * n < 4 * k →
-      erdos_1017.lower_bound.answer n k ≤ f n k
+theorem erdos_1017 :
+    ∀ ε : ℝ, 0 < ε → ∃ N : ℕ, ∀ n : ℕ, N ≤ n →
+      ∀ k : ℕ, k ≤ n.choose 2 →
+        |(f n k : ℝ) / (n : ℝ) ^ 2 - erdos_1017.answer ((k : ℝ) / (n : ℝ) ^ 2)| < ε
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1017.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1017.lean#L108).
-
-## `Erdos1017.erdos_1017.upper_bound`
-
-Open: stated without proof.
-
-> Estimate an upper bound for $f(n,k)$, the worst-case number of complete subgraphs
-> needed to partition the edges of an $n$-vertex, $k$-edge graph, for
-> $n^2/4 < k \le \binom{n}{2}$.
-
-```lean
-theorem erdos_1017.upper_bound :
-    ∀ n k : ℕ, k ≤ n.choose 2 → n * n < 4 * k →
-      f n k ≤ erdos_1017.upper_bound.answer n k
-```
-
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1017.lean, line 119](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1017.lean#L119).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1017.lean, line 209](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1017.lean#L209).
 
 ## Depends on
 
@@ -62,5 +52,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1017.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/1017.lean)
+- [FormalConjectures/ErdosProblems/1017.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1017.lean)
 - [erdosproblems.com/1017](https://www.erdosproblems.com/1017)

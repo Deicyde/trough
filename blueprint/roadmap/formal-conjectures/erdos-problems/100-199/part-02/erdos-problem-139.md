@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos139.erdos_139
+lean: Erdos139.erdos_139, Erdos139.erdos_139.variants.behrend_lower_bound
 statement: formalized
 ---
 
@@ -9,11 +9,11 @@ statement: formalized
 
 > *Reference:* [erdosproblems.com/139](https://www.erdosproblems.com/139)
 
-*Quoted from [FormalConjectures/ErdosProblems/139.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/139.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/139.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/139.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/139](https://www.erdosproblems.com/139).
 
-The file states 1 research or textbook statement: 1 solved.
+The file states 2 research or textbook statements: 2 solved.
 
 ## `Erdos139.erdos_139`
 
@@ -28,7 +28,26 @@ theorem erdos_139 (k : ℕ) (hk : 1 < k) :
     Filter.Tendsto (fun N => (r k N / N : ℝ)) Filter.atTop (𝓝 0)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/139.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/139.lean#L43).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/139.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/139.lean#L43).
+
+## `Erdos139.erdos_139.variants.behrend_lower_bound`
+
+Proved here.
+
+> Behrend's lower bound for the size of a largest subset of $\{1, \ldots, N\}$ containing no
+> nontrivial three-term arithmetic progression. The explicit form with constant $4$, valid
+> for all $N$, is Mathlib's `Behrend.roth_lower_bound`, transferred to the interval convention
+> used here.
+>
+> [Behrend, *On sets of integers which contain no three terms in arithmetical progression*
+> (1946)](https://doi.org/10.1073/pnas.32.12.331).
+
+```lean
+theorem erdos_139.variants.behrend_lower_bound (N : ℕ) :
+    (N : ℝ) * Real.exp (-4 * Real.sqrt (Real.log N)) ≤ (r 3 N : ℝ)
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/139.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/139.lean#L57).
 
 ## Depends on
 
@@ -36,5 +55,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/139.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/139.lean)
+- [FormalConjectures/ErdosProblems/139.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/139.lean)
 - [erdosproblems.com/139](https://www.erdosproblems.com/139)

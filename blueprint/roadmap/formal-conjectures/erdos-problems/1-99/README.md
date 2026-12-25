@@ -25,7 +25,7 @@ The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article
 - [Erdős Problem 19](part-01/erdos-problem-19.md)
 - [Erdős Problem 20](part-01/erdos-problem-20.md)
 
-## [Erdős Problem 21 to Erdős Problem 41](part-02/README.md)
+## [Erdős Problem 21 to Erdős Problem 40](part-02/README.md)
 
 - [Erdős Problem 21](part-02/erdos-problem-21.md)
 - [Erdős Problem 22](part-02/erdos-problem-22.md)
@@ -33,6 +33,7 @@ The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article
 - [Erdős Problem 24](part-02/erdos-problem-24.md)
 - [Erdős Problem 25: Logarithmic density of size-dependent congruences](part-02/erdos-problem-25-logarithmic-density-of-size-dep.md)
 - [Erdős Problem 26](part-02/erdos-problem-26.md)
+- [Erdős Problem 27](part-02/erdos-problem-27.md)
 - [Erdős Problem 28](part-02/erdos-problem-28.md)
 - [Erdős Problem 29](part-02/erdos-problem-29.md)
 - [Erdős Problem 30](part-02/erdos-problem-30.md)
@@ -46,10 +47,10 @@ The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article
 - [Erdős Problem 38](part-02/erdos-problem-38.md)
 - [Erdős Problem 39](part-02/erdos-problem-39.md)
 - [Erdős Problem 40](part-02/erdos-problem-40.md)
-- [Erdős Problem 41](part-02/erdos-problem-41.md)
 
-## [Erdős Problem 42: Maximal Sidon… to Erdős Problem 63](part-03/README.md)
+## [Erdős Problem 41 to Erdős Problem 62](part-03/README.md)
 
+- [Erdős Problem 41](part-03/erdos-problem-41.md)
 - [Erdős Problem 42: Maximal Sidon Sets and Disjoint Difference Sets](part-03/erdos-problem-42-maximal-sidon-sets-and-disjoint.md)
 - [Erdős Problem 43](part-03/erdos-problem-43.md)
 - [Erdős Problem 44: Extending Sidon Sets](part-03/erdos-problem-44-extending-sidon-sets.md)
@@ -69,10 +70,10 @@ The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article
 - [Erdős Problem 60](part-03/erdos-problem-60.md)
 - [Erdős Problem 61 -- Erdős–Hajnal Conjecture](part-03/erdos-problem-61-erdos-hajnal-conjecture.md)
 - [Erdős Problem 62](part-03/erdos-problem-62.md)
-- [Erdős Problem 63](part-03/erdos-problem-63.md)
 
-## [Erdős Problem 64 to Erdős Problem 85](part-04/README.md)
+## [Erdős Problem 63 to Erdős Problem 83](part-04/README.md)
 
+- [Erdős Problem 63](part-04/erdos-problem-63.md)
 - [Erdős Problem 64](part-04/erdos-problem-64.md)
 - [Erdős Problem 65](part-04/erdos-problem-65.md)
 - [Erdős Problem 66](part-04/erdos-problem-66.md)
@@ -92,10 +93,10 @@ The Erdős problems numbered 1 to 99 that Formal Conjectures states, one article
 - [Erdős Problem 81](part-04/erdos-problem-81.md)
 - [Erdős Problem 82](part-04/erdos-problem-82.md)
 - [Erdős Problem 83](part-04/erdos-problem-83.md)
-- [Erdős Problem 85](part-04/erdos-problem-85.md)
 
-## [Erdős Problem 86 to Erdős Problem 99](part-05/README.md)
+## [Erdős Problem 85 to Erdős Problem 99](part-05/README.md)
 
+- [Erdős Problem 85](part-05/erdos-problem-85.md)
 - [Erdős Problem 86](part-05/erdos-problem-86.md)
 - [Erdős Problem 87](part-05/erdos-problem-87.md)
 - [Erdős Problem 88](part-05/erdos-problem-88.md)

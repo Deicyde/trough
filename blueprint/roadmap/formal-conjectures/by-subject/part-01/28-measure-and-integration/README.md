@@ -1,8 +1,8 @@
 # Measure and integration
 
-The 22 problems with a statement whose `AMS` attribute names 28, Measure and integration, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 23 problems with a statement whose `AMS` attribute names 28, Measure and integration, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
-## [Erdős Problem 114 to Equivalents to the Riemann…](part-01/README.md)
+## [Erdős Problem 114 to Ben Green's Open Problem 94](part-01/README.md)
 
 - [Erdős Problem 114](../../../erdos-problems/100-199/part-01/erdos-problem-114.md)
 - [Erdős Problem 120](../../../erdos-problems/100-199/part-01/erdos-problem-120.md)
@@ -15,6 +15,7 @@ The 22 problems with a statement whose `AMS` attribute names 28, Measure and int
 - [Erdős Problem 1038](../../../erdos-problems/1000-1099/part-02/erdos-problem-1038.md)
 - [Erdős Problem 1043](../../../erdos-problems/1000-1099/part-02/erdos-problem-1043.md)
 - [Erdős Problem 1126](../../../erdos-problems/1100-1199/part-02/erdos-problem-1126.md)
+- [Erdős Problem 1131](../../../erdos-problems/1100-1199/part-02/erdos-problem-1131.md)
 - [Erdős Problem 1154](../../../erdos-problems/1100-1199/part-03/erdos-problem-1154.md)
 - [Erdős Problem 1195](../../../erdos-problems/1100-1199/part-05/erdos-problem-1195.md)
 - [Erdős Problem 1197](../../../erdos-problems/1100-1199/part-05/erdos-problem-1197.md)
@@ -23,9 +24,9 @@ The 22 problems with a statement whose `AMS` attribute names 28, Measure and int
 - [Ben Green's Open Problem 78](../../../greens-open-problems/part-04/ben-greens-open-problem-78.md)
 - [Green's Open Problem 85](../../../greens-open-problems/part-04/greens-open-problem-85.md)
 - [Ben Green's Open Problem 94](../../../greens-open-problems/part-04/ben-greens-open-problem-94.md)
-- [Equivalents to the Riemann Hypothesis](../../../papers/part-03/equivalents-to-the-riemann-hypothesis.md)
 
-## [Pointwise convergence of… to The boundary between blunt…](part-02/README.md)
+## [Equivalents to the Riemann… to The boundary between blunt…](part-02/README.md)
 
+- [Equivalents to the Riemann Hypothesis](../../../papers/part-04/equivalents-to-the-riemann-hypothesis.md)
 - [Pointwise convergence of multiple ergodic averages](../../../arxiv/part-01/pointwise-convergence-of-multiple-ergodic-averag.md)
-- [The boundary between blunt bunching and customization](../../../arxiv/part-04/the-boundary-between-blunt-bunching-and-customiz.md)
+- [The boundary between blunt bunching and customization](../../../arxiv/part-05/the-boundary-between-blunt-bunching-and-customiz.md)

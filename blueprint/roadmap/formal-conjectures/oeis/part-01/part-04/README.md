@@ -2,8 +2,14 @@
 navigation: transparent
 ---
 
-# Catalan-Larcombe-French sequence to Value of $n$-th cyclotomic…
+# Nearest integer to $n/\sqrt{2}$ to Euclid–Fortunate prime coverage
 
+- [Nearest integer to $n/\sqrt{2}$](nearest-integer-to-n-sqrt-2.md)
+- [Asymptotics of subsets of $\{1, 2, \dots, n\}$ with integer average](asymptotics-of-subsets-of-1-2-dots-n-with-intege.md)
+- [Maximum exponent in the prime factorization of $n$](maximum-exponent-in-the-prime-factorization-of-n.md)
+- [Expansion of g.f. $(1-\sqrt{1-4x-4x^2})/(2(1+x))$](expansion-of-g-f-1-sqrt-1-4x-4x-2-2-1-x.md)
+- [$a(n) = (\text{smallest prime} > n^2) - n^2$](a-n-smallest-prime-n-2-n-2.md)
+- [Concatenation of the next $n$ numbers](concatenation-of-the-next-n-numbers.md)
 - [Catalan-Larcombe-French sequence](catalan-larcombe-french-sequence.md)
 - [Periods of the Bell numbers modulo $n$](periods-of-the-bell-numbers-modulo-n.md)
 - [Least $m$ such that $\phi(m) = n!$](least-m-such-that-phi-m-n.md)
@@ -18,9 +24,3 @@ navigation: transparent
 - [Decimal encoding of the prime factorization of $n$](decimal-encoding-of-the-prime-factorization-of-n.md)
 - [Conjectures associated with A067720](conjectures-associated-with-a067720.md)
 - [Euclid–Fortunate prime coverage](euclid-fortunate-prime-coverage.md)
-- [Sum of $a(k)/k!$ over divisors equals harmonic number](sum-of-a-k-k-over-divisors-equals-harmonic-numbe.md)
-- [Number of times $n^2 + s^2$ is prime for positive integers $s < n$](number-of-times-n-2-s-2-is-prime-for-positive-in.md)
-- [Determinant of prime sum indicator matrix](determinant-of-prime-sum-indicator-matrix.md)
-- [Number of primes $p$ such that $n^n \le p \le n^n + n^2$](number-of-primes-p-such-that-n-n-le-p-le-n-n-n-2.md)
-- [Number of primes $p$ such that $2^n \le p \le 2^n + \mathrm{prime}(n)$](number-of-primes-p-such-that-2-n-le-p-le-2-n-pri.md)
-- [Value of $n$-th cyclotomic polynomial at $n$](value-of-n-th-cyclotomic-polynomial-at-n.md)

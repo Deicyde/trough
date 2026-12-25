@@ -11,7 +11,7 @@ statement: formalized
 > **First Proof**
 > by *Mohammed Abouzaid, Andrew J. Blumberg, Martin Hairer, Joe Kileel, Tamara G. Kolda, Paul D. Nelson, Daniel Spielman, Nikhil Srivastava, Rachel Ward, Shmuel Weinberger, Lauren Williams*
 
-*Quoted from [FormalConjectures/Arxiv/2602.05192/FirstProof4.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2602.05192/FirstProof4.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 3 solved. It also has 3 test statements, counted here but not shown.
 
@@ -30,7 +30,7 @@ Solved: stated here; a Lean proof is at [https://github.com/frenzymath/Archon-Fi
 theorem four : ∀ (p q : ℝ[X]) (n : ℕ), FourProp p q n
 ```
 
-Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/Arxiv/2602.05192/FirstProof4.lean, line 193](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean#L193).
+Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/Arxiv/2602.05192/FirstProof4.lean, line 193](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean#L193).
 
 ## `Arxiv.«2602.05192».four_2`
 
@@ -45,7 +45,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem four_2 : ∀ (p q : ℝ[X]), FourProp p q 2
 ```
 
-Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/Arxiv/2602.05192/FirstProof4.lean, line 204](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean#L204).
+Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/Arxiv/2602.05192/FirstProof4.lean, line 204](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean#L204).
 
 ## `Arxiv.«2602.05192».four_3`
 
@@ -60,7 +60,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem four_3 : ∀ (p q : ℝ[X]), FourProp p q 3
 ```
 
-Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/Arxiv/2602.05192/FirstProof4.lean, line 215](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean#L215).
+Category `research solved`; AMS [26 Real functions](../../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/Arxiv/2602.05192/FirstProof4.lean, line 215](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean#L215).
 
 ## Depends on
 
@@ -68,5 +68,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2602.05192/FirstProof4.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean)
+- [FormalConjectures/Arxiv/2602.05192/FirstProof4.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean)
 - [arxiv/2602.05192v2](https://arxiv.org/abs/2602.05192v2)

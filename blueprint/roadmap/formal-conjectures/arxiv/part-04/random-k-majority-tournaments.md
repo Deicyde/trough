@@ -18,22 +18,23 @@ statement: formalized
 > **On Ramsey Properties of k-Majority Tournaments**
 > by *Asaf Shapira and Raphael Yuster*
 
-*Quoted from [FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 1 research or textbook statement: 1 open.
+The file states 1 research or textbook statement: 1 solved.
 
 ## `Arxiv.«2603.04174».growthExponent_isBigO`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000044&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000044&version=1).
 
-> **Conjecture 1.4.** The growth exponent $r_k$ is $O(1 / k)$.
+> **Conjecture 1.4 (disproved).** The product $k r_k$ is unbounded over positive integers $k$.
+> See [Han Wu's proof](https://github.com/mimaowang/random-majority-tournaments/blob/a60f3119790e12a4952d01145cf551c996bdb3c3/Proof.lean).
 
 ```lean
 theorem growthExponent_isBigO :
-    ∃ C : ℝ, ∀ k : ℕ, 1 ≤ k → growthExponent k ≤ C / k
+    ¬ (∃ C : ℝ, ∀ k : ℕ, 1 ≤ k → growthExponent k ≤ C / k)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [60 Probability theory and stochastic processes](../../by-subject/part-02/60-probability-theory-and-stochastic-processes/README.md). Declared in [FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean#L68).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [60 Probability theory and stochastic processes](../../by-subject/part-02/60-probability-theory-and-stochastic-processes/README.md). Declared in [FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean#L70).
 
 ## Depends on
 
@@ -41,5 +42,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean)
+- [FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2603.04174/MajorityTournaments.lean)
 - [arxiv/2603.04174](https://arxiv.org/abs/2603.04174)

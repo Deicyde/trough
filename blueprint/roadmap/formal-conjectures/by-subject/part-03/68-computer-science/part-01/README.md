@@ -1,0 +1,26 @@
+---
+navigation: transparent
+---
+
+# Erdős Problem 78 to Ben Green's Open Problem 92
+
+- [Erdős Problem 78](../../../../erdos-problems/1-99/part-04/erdos-problem-78.md)
+- [Density of ones in the Kolakoski sequence](../../../../oeis/part-01/part-01/density-of-ones-in-the-kolakoski-sequence.md)
+- [Subword complexity of the morphism a → aab, b → b](../../../../oeis/part-01/part-02/subword-complexity-of-the-morphism-a-aab-b-b.md)
+- [Černý Conjecture](../../../../wikipedia/part-02/cerny-conjecture.md)
+- [Relations between complexity classes](../../../../wikipedia/part-03/relations-between-complexity-classes.md)
+- [Babai–Seress Conjectures on the Diameter of Finite Groups](../../../../wikipedia/part-03/babai-seress-conjectures-on-the-diameter-of-fini.md)
+- [Polynomial-time computability of the discrete logarithm](../../../../wikipedia/part-03/polynomial-time-computability-of-the-discrete-lo.md)
+- [The graph isomorphism problem](../../../../wikipedia/part-05/the-graph-isomorphism-problem.md)
+- [Polynomial-time computability of factoring](../../../../wikipedia/part-06/polynomial-time-computability-of-factoring.md)
+- [Langton's Ant](../../../../wikipedia/part-07/langtons-ant.md)
+- [The log-rank conjecture](../../../../wikipedia/part-07/the-log-rank-conjecture.md)
+- [Minimal primes in radix bases](../../../../wikipedia/part-08/minimal-primes-in-radix-bases.md)
+- [Post correspondence problem for a fixed number of word pairs](../../../../wikipedia/part-09/post-correspondence-problem-for-a-fixed-number-o.md)
+- [Scholz conjecture on addition chains](../../../../wikipedia/part-11/scholz-conjecture-on-addition-chains.md)
+- [Enumeration of Self-Avoiding Walks on Lattices](../../../../wikipedia/part-11/enumeration-of-self-avoiding-walks-on-lattices.md)
+- [The Shub–Smale $\tau$-conjecture](../../../../wikipedia/part-11/the-shub-smale-tau-conjecture.md)
+- [Polynomial-time computability of comparisons of sums of square roots](../../../../wikipedia/part-12/polynomial-time-computability-of-comparisons-of.md)
+- [Szymanski's conjecture](../../../../wikipedia/part-12/szymanskis-conjecture.md)
+- [Representation numbers of word-representable graphs](../../../../wikipedia/part-13/representation-numbers-of-word-representable-gra.md)
+- [Ben Green's Open Problem 92](../../../../greens-open-problems/part-04/ben-greens-open-problem-92.md)

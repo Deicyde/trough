@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 387 to Erdős Problem 399
+# Erdős Problem 386 to Erdős Problem 399
 
+- [Erdős Problem 386](erdos-problem-386.md)
 - [Erdős Problem 387](erdos-problem-387.md)
 - [Erdős Problem 388](erdos-problem-388.md)
 - [Erdős Problem 389](erdos-problem-389.md)

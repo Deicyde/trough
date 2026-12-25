@@ -2,8 +2,18 @@
 navigation: transparent
 ---
 
-# Modularity conjecture to Pollock's (tetrahedral numbers)…
+# Mahler's 3/2 Problem to Normality of mathematical…
 
+- [Mahler's 3/2 Problem](mahlers-3-2-problem.md)
+- [Conjectures about the Mandelbrot and Multibrot sets](conjectures-about-the-mandelbrot-and-multibrot-s.md)
+- [Markov numbers](markov-numbers.md)
+- [Shanks's asymptotic conjecture for maximal prime gaps](shankss-asymptotic-conjecture-for-maximal-prime.md)
+- [Mean value problem](mean-value-problem.md)
+- [Conjectures about Mersenne primes](conjectures-about-mersenne-primes.md)
+- [Meyniel's conjecture on the cop number](meyniels-conjecture-on-the-cop-number.md)
+- [The size of the least Miller--Rabin witness](the-size-of-the-least-miller-rabin-witness.md)
+- [Mills' Theorem](mills-theorem.md)
+- [Minimal primes in radix bases](minimal-primes-in-radix-bases.md)
 - [Modularity conjecture](modularity-conjecture.md)
 - [Montgomery's GUE pair correlation conjecture for zeta zeros](montgomerys-gue-pair-correlation-conjecture-for.md)
 - [Moser's Worm](mosers-worm.md)
@@ -14,13 +24,3 @@ navigation: transparent
 - [Rational_variety](rational-variety.md)
 - [Finite $p$-Group Non-Inner Automorphisms](finite-p-group-non-inner-automorphisms.md)
 - [Normality of mathematical constants](normality-of-mathematical-constants.md)
-- [Ohba's conjecture (2002; proved by Noel, Reed and Wu 2015)](ohbas-conjecture-2002-proved-by-noel-reed-and-wu.md)
-- [Oppermann's Conjecture](oppermanns-conjecture.md)
-- [Palindromic primes in base 10](palindromic-primes-in-base-10.md)
-- [Pebbling number conjecture](pebbling-number-conjecture.md)
-- [Infinitude of Pell number primes](infinitude-of-pell-number-primes.md)
-- [Perfect numbers](perfect-numbers.md)
-- [The Petersen colouring conjecture (Jaeger 1988)](the-petersen-colouring-conjecture-jaeger-1988.md)
-- [Pierce–Birkhoff conjecture](pierce-birkhoff-conjecture.md)
-- [Pierpont primes](pierpont-primes.md)
-- [Pollock's (tetrahedral numbers) conjecture](pollocks-tetrahedral-numbers-conjecture.md)

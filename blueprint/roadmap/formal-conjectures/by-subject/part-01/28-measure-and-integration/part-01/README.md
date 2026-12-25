@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Erdős Problem 114 to Equivalents to the Riemann…
+# Erdős Problem 114 to Ben Green's Open Problem 94
 
 - [Erdős Problem 114](../../../../erdos-problems/100-199/part-01/erdos-problem-114.md)
 - [Erdős Problem 120](../../../../erdos-problems/100-199/part-01/erdos-problem-120.md)
@@ -15,6 +15,7 @@ navigation: transparent
 - [Erdős Problem 1038](../../../../erdos-problems/1000-1099/part-02/erdos-problem-1038.md)
 - [Erdős Problem 1043](../../../../erdos-problems/1000-1099/part-02/erdos-problem-1043.md)
 - [Erdős Problem 1126](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1126.md)
+- [Erdős Problem 1131](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1131.md)
 - [Erdős Problem 1154](../../../../erdos-problems/1100-1199/part-03/erdos-problem-1154.md)
 - [Erdős Problem 1195](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1195.md)
 - [Erdős Problem 1197](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1197.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Ben Green's Open Problem 78](../../../../greens-open-problems/part-04/ben-greens-open-problem-78.md)
 - [Green's Open Problem 85](../../../../greens-open-problems/part-04/greens-open-problem-85.md)
 - [Ben Green's Open Problem 94](../../../../greens-open-problems/part-04/ben-greens-open-problem-94.md)
-- [Equivalents to the Riemann Hypothesis](../../../../papers/part-03/equivalents-to-the-riemann-hypothesis.md)

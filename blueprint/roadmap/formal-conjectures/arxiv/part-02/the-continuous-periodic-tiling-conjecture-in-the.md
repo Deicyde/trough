@@ -36,7 +36,7 @@ statement: formalized
 >   OpenAI Math Release preprint (2026).
 >   https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-translational-tile-with-no-fully-periodic-tiling-in-dimension-three-September-23-2026/paper.pdf
 
-*Quoted from [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 6 research or textbook statements: 1 open and 5 solved. It also has 4 test statements and 1 API statement, counted here but not shown.
 
@@ -59,7 +59,7 @@ theorem continuous_periodic_tiling_conjecture_dim_two :
       0 < volume Ω → (∃ A, AETiles Ω A) → ∃ A, AETiles Ω A ∧ EuclideanFullyPeriodic A
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L133).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L133).
 
 ## `Arxiv.«2211.15847».periodic_tiling_conjecture`
 
@@ -80,7 +80,7 @@ theorem periodic_tiling_conjecture :
       ∃ A, Tiles F A ∧ FullyPeriodic A
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L149).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L149).
 
 ## `Arxiv.«2211.15847».periodic_tiling_conjecture.variants.dim_three`
 
@@ -95,7 +95,7 @@ theorem periodic_tiling_conjecture.variants.dim_three :
     ∃ F : Finset (Fin 3 → ℤ), (∃ A, Tiles F A) ∧ ∀ A, Tiles F A → ¬ FullyPeriodic A
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 160](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L160).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 160](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L160).
 
 ## `Arxiv.«2211.15847».periodic_tiling_conjecture.variants.dim_le_two`
 
@@ -110,7 +110,7 @@ theorem periodic_tiling_conjecture.variants.dim_le_two (d : ℕ) (hd : d ≤ 2)
     (F : Finset (Fin d → ℤ)) (hF : ∃ A, Tiles F A) : ∃ A, Tiles F A ∧ FullyPeriodic A
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 170](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L170).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 170](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L170).
 
 ## `Arxiv.«2211.15847».periodic_tiling_conjecture.variants.euclidean_dim_three`
 
@@ -127,7 +127,7 @@ theorem periodic_tiling_conjecture.variants.euclidean_dim_three :
       ∀ A, AETiles (Thickening F) A → ¬ EuclideanFullyPeriodic A
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 181](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L181).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 181](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L181).
 
 ## `Arxiv.«2211.15847».periodic_tiling_conjecture.variants.openai`
 
@@ -148,7 +148,7 @@ theorem periodic_tiling_conjecture.variants.openai :
       ∀ A, Tiles T A → ¬ FullyPeriodic A} 3
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L192).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L192).
 
 ## Depends on
 
@@ -156,5 +156,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean)
+- [FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean)
 - [arxiv/2211.15847](https://arxiv.org/abs/2211.15847)

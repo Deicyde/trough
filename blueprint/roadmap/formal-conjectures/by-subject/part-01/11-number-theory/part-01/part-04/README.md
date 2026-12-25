@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 139 to Erdős Problem 192
+# Erdős Problem 138 to Erdős Problem 190
 
+- [Erdős Problem 138](../../../../../erdos-problems/100-199/part-02/erdos-problem-138.md)
 - [Erdős Problem 139](../../../../../erdos-problems/100-199/part-02/erdos-problem-139.md)
 - [Erdős Problem 141](../../../../../erdos-problems/100-199/part-02/erdos-problem-141.md)
 - [Erdős Problem 142](../../../../../erdos-problems/100-199/part-02/erdos-problem-142.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 186](../../../../../erdos-problems/100-199/part-04/erdos-problem-186.md)
 - [Erdős Problem 187](../../../../../erdos-problems/100-199/part-04/erdos-problem-187.md)
 - [Erdős Problem 190](../../../../../erdos-problems/100-199/part-05/erdos-problem-190.md)
-- [Erdős Problem 192](../../../../../erdos-problems/100-199/part-05/erdos-problem-192.md)

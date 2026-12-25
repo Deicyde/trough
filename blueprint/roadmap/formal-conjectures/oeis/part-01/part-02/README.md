@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Central factorial numbers… to Prime numbers at the beginning…
+# Central trinomial coefficients to Wolstenholme numbers
 
+- [Central trinomial coefficients](central-trinomial-coefficients.md)
 - [Central factorial numbers: $((2n)!!)^2$](central-factorial-numbers-2n-2.md)
 - [Coefficient of $(xyz)^n$ in $((x+y)(y+z)(z+x))^n$ equaling $\binom{2n}{n}^3$](coefficient-of-xyz-n-in-x-y-y-z-z-x-n-equaling-b.md)
 - [Optimal Golomb rulers (OEIS A003022)](optimal-golomb-rulers-oeis-a003022.md)
@@ -14,13 +15,12 @@ navigation: transparent
 - [Recamán's sequence](recamans-sequence.md)
 - [Practical numbers](practical-numbers.md)
 - [Apéry numbers](apery-numbers.md)
+- [Mian–Chowla sequence](mian-chowla-sequence.md)
 - [Safe primes](safe-primes.md)
 - [Prime Lucas numbers](prime-lucas-numbers.md)
+- [Prime-indexed primes](prime-indexed-primes.md)
 - [Subword complexity of the morphism a → aab, b → b](subword-complexity-of-the-morphism-a-aab-b-b.md)
+- [Squares using only the digits $1$, $4$ and $9$](squares-using-only-the-digits-1-4-and-9.md)
 - [Catalan-Mersenne numbers](catalan-mersenne-numbers.md)
 - [Powers of two with no decimal zero](powers-of-two-with-no-decimal-zero.md)
 - [Wolstenholme numbers](wolstenholme-numbers.md)
-- [Sum of next $n$ primes](sum-of-next-n-primes.md)
-- [Decimal concatenations of consecutive positive integers](decimal-concatenations-of-consecutive-positive-i.md)
-- [Least prime $\ge n$](least-prime-ge-n.md)
-- [Prime numbers at the beginning of the 20th century](prime-numbers-at-the-beginning-of-the-20th-centu.md)

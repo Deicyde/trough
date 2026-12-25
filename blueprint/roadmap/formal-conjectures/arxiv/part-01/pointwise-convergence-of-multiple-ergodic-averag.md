@@ -20,7 +20,7 @@ statement: formalized
 >   bilinear polynomial averages*, Ann. of Math. (2) 195 (2022), 997–1109.
 >   [arXiv:2008.00857](https://arxiv.org/abs/2008.00857)
 
-*Quoted from [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [cf95275a](https://github.com/google-deepmind/formal-conjectures/tree/cf95275ab9c511809aadb90ee53855a2c9054188), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 2 open and 2 solved.
 
@@ -44,7 +44,7 @@ theorem problem_11.parts.i {X : Type*} [MeasurableSpace X] (μ : Measure X)
       atTop (𝓝 L)
 ```
 
-Category `research open`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean, line 51](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean#L51).
+Category `research open`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean, line 51](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean#L51).
 
 ## `Arxiv.«1103.3808».problem_11.parts.ii`
 
@@ -68,7 +68,7 @@ theorem problem_11.parts.ii {X : Type*} [MeasurableSpace X] (μ : Measure X)
       ∑ n ∈ Finset.Icc 1 N, f ((⇑T)^[n] x) * g ((⇑T)^[n ^ 2] x)) atTop (𝓝 L)
 ```
 
-Category `research solved`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean, line 69](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean#L69).
+Category `research solved`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean, line 69](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean#L69).
 
 ## `Arxiv.«1103.3808».problem_11.variants.linear`
 
@@ -95,7 +95,7 @@ theorem problem_11.variants.linear {X : Type*} [MeasurableSpace X] (μ : Measure
       atTop (𝓝 L)
 ```
 
-Category `research open`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean#L88).
+Category `research open`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean#L88).
 
 ## `Arxiv.«1103.3808».problem_11.variants.double_recurrence`
 
@@ -120,7 +120,7 @@ theorem problem_11.variants.double_recurrence {X : Type*} [MeasurableSpace X] (�
         g (((T.toEquiv : Equiv.Perm X) ^ (b * (n : ℤ))) x)) atTop (𝓝 L)
 ```
 
-Category `research solved`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean#L105).
+Category `research solved`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean#L105).
 
 ## Depends on
 
@@ -128,5 +128,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean at cf95275a](https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean)
+- [FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean)
 - [arxiv/1103.3808](https://arxiv.org/abs/1103.3808)

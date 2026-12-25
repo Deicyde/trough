@@ -2,8 +2,14 @@
 navigation: transparent
 ---
 
-# Central binomial sum $a(n) =… to Sequence $a(n) = n + \lfloor n…
+# Rowland-style prime-generating… to Hanna's exponential series for…
 
+- [Rowland-style prime-generating recurrence](rowland-style-prime-generating-recurrence.md)
+- [Chua's Euclidean prime sequence](chuas-euclidean-prime-sequence.md)
+- [Smallest index $k > n$ such that $(p_k+p_{k+1})/(p_n+p_{n+1})$ is an integer $\ge 2$](smallest-index-k-n-such-that-p-k-p-k-1-p-n-p-n-1.md)
+- [The PrimeLatz map](the-primelatz-map.md)
+- [Denominators of $\sum_{k=1}^n \frac{1}{k 2^k}$](denominators-of-sum-k-1-n-frac-1-k-2-k.md)
+- [Recurrence with fourth powers of binomial coefficients](recurrence-with-fourth-powers-of-binomial-coeffi.md)
 - [Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$](central-binomial-sum-a-n-sum-k-0-n-4-k-binom-n-k.md)
 - [Central binomial sum $a(n) = \sum_{k=0}^n \binom{n}{k}^2 \binom{n-k}{k}^2 (-16)^k$](central-binomial-sum-a-n-sum-k-0-n-binom-n-k-2-b.md)
 - [Difference of digit sums in base 3 and base 2](difference-of-digit-sums-in-base-3-and-base-2.md)
@@ -15,12 +21,6 @@ navigation: transparent
 - [Sum of fourth powers of Fibonacci-like binomial coefficients](sum-of-fourth-powers-of-fibonacci-like-binomial.md)
 - [Product of two consecutive primes modulo the next prime](product-of-two-consecutive-primes-modulo-the-nex.md)
 - [Recurrence with bitwise XOR](recurrence-with-bitwise-xor.md)
+- [Prime factors of $2^n - 1$ of the form $kn + 1$](prime-factors-of-2-n-1-of-the-form-kn-1.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+1}$](hannas-exponential-series-for-binom-n-k-1-k-k-2.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+k}$](hannas-exponential-series-for-binom-n-k-1-k-k-2-2.md)
-- [Number of odd primes between $n^2$ and $(n+1)^2$ with $(n/p) = 1$](number-of-odd-primes-between-n-2-and-n-1-2-with.md)
-- [Number of $0 \le k < n$ such that $n + k$ and $n + k^2$ are both prime](number-of-0-le-k-n-such-that-n-k-and-n-k-2-are-b.md)
-- [Coefficients of $\prod_{k>0} (1 - x^k/k!)$](coefficients-of-prod-k-0-1-x-k-k.md)
-- [Number of ways to write $n = x + y$ ($0 < x < y < n$) with $6x \pm 1$ and $6y \pm 1$ prime](number-of-ways-to-write-n-x-y-0-x-y-n-with-6x-pm.md)
-- [Normalized convolution of $\binom{6k}{3k}\binom{3k}{k}$](normalized-convolution-of-binom-6k-3k-binom-3k-k.md)
-- [Primorial squared plus one](primorial-squared-plus-one.md)
-- [Sequence $a(n) = n + \lfloor n r / t \rfloor + \lfloor n s / t \rfloor$](sequence-a-n-n-lfloor-n-r-t-rfloor-lfloor-n-s-t.md)

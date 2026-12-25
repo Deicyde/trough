@@ -1,6 +1,6 @@
 # Real functions
 
-The 16 problems with a statement whose `AMS` attribute names 26, Real functions, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 17 problems with a statement whose `AMS` attribute names 26, Real functions, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 - [Erdős Problem 524](../../../erdos-problems/500-599/part-02/erdos-problem-524.md)
 - [Erdős Problem 907](../../../erdos-problems/900-999/part-01/erdos-problem-907.md)
@@ -11,7 +11,8 @@ The 16 problems with a statement whose `AMS` attribute names 26, Real functions,
 - [Erdős Problem 1133](../../../erdos-problems/1100-1199/part-02/erdos-problem-1133.md)
 - [Recurrence $a(n+1) = 2n(n+1)a(n) - n^4 a(n-1)$ and associated polynomials](../../../oeis/part-01/part-13/recurrence-a-n-1-2n-n-1-a-n-n-4-a-n-1-and-associ.md)
 - [Ben Green's Open Problem 35](../../../greens-open-problems/part-02/ben-greens-open-problem-35.md)
-- [Voronovskaja-type Formula for the Bezier Variant of the Bernstein Operators](../../../papers/part-03/voronovskaja-type-formula-for-the-bezier-variant.md)
+- [Vanishing derivatives of mixed-logit shares](../../../papers/part-03/vanishing-derivatives-of-mixed-logit-shares.md)
+- [Voronovskaja-type Formula for the Bezier Variant of the Bernstein Operators](../../../papers/part-05/voronovskaja-type-formula-for-the-bezier-variant.md)
 - [Unique Crystal Components](../../../arxiv/part-01/unique-crystal-components.md)
 - [First Proof, Theorem 4](../../../arxiv/part-04/first-proof-theorem-4.md)
 - [Mathoverflow 235893](../../../mathoverflow/mathoverflow-235893.md)

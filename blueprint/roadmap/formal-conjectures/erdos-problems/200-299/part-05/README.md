@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 284 to Erdős Problem 299
+# Erdős Problem 283 to Erdős Problem 299
 
+- [Erdős Problem 283](erdos-problem-283.md)
 - [Erdős Problem 284](erdos-problem-284.md)
 - [Erdős Problem 285](erdos-problem-285.md)
 - [Erdős Problem 286](erdos-problem-286.md)
