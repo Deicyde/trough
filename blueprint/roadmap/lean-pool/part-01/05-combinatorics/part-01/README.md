@@ -2,15 +2,17 @@
 navigation: transparent
 ---
 
-# A finite lower bound for… to Connected cographs with…
+# A finite lower bound for… to Classical matching and factor…
 
 - [A finite lower bound for Erdős’s minimum-overlap problem](erdos36-minimum-overlap-lower.md)
 - [A proof of the Regts–Sevenster conjecture, formalized](regts-sevenster.md)
 - [An exponential improvement for diagonal Ramsey](cgms.md)
 - [Asymptotically attaining the Moore bound](asymptotic-moore-bound.md)
+- [Average-degree lower bounds for hypercube subdivisions](hypercube-subdivisions.md)
 - [Babai's quasipolynomial-time graph isomorphism algorithm](babai-graph-isomorphism.md)
 - [Balanced and vertex-distinguishing edge colourings](balanced-edge-colourings.md)
 - [Bicyclic cores and the three obstructions to pseudoforests](bicyclic-cores.md)
+- [Binary subarrays in cyclic difference schemes](nested-oa.md)
 - [BKLO simultaneous perfect matchings and spread matchings](minimum-degree-matchings.md)
 - [The Bollobás–Nikiforov conjecture](bollobas-nikiforov.md)
 - [Boolean Isoperimetry and Conway--Guy Coherent Gaps](boolean-isoperimetry.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Circular-arc graphs are chromatic-choosable](circular-arc-choosability.md)
 - [Classical graph colouring through lists, orientations and spectra](classical-graph-colouring.md)
 - [Classical matching and factor theorems in finite graphs](classical-matching-factors.md)
-- [Clique trees, subtree representations and chordal treewidth](paper-iv-clique-trees.md)
-- [Connected cographs with distance eigenvalues approaching −2 from below](cograph-distance.md)

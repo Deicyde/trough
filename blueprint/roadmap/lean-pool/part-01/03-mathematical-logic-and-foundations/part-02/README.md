@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# The nonmeagre lower bound for… to ZFLean
+# New Foundations refutes the… to ZFLean
 
+- [New Foundations refutes the Weak Partition Principle](nf-weak-partition.md)
 - [The nonmeagre lower bound for the rearrangement number](rr-equals-nonmeager-paper.md)
 - [Oracle Computability and Turing Degrees](computability.md)
 - [Ordered resource algebras and the Iris recursive domain model](iris-algebra.md)

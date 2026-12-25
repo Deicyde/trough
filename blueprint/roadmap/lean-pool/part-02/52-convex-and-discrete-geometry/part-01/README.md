@@ -2,12 +2,13 @@
 navigation: transparent
 ---
 
-# A Conditional Fourteen-Point… to Monsky's Theorem
+# A Conditional Fourteen-Point… to Kalai's face-count conjecture…
 
 - [A Conditional Fourteen-Point Case of Erdős Problem 132](erdos132-n14.md)
 - [A sharp shape-dependent Jones bound for opaque barriers](opaque-barrier-jones-gap.md)
 - [A square-root area lower bound for Erdős Problem 953](erdos-953-square-root-area.md)
 - [A strict volume bound for bodies of constant width in three dimensions](constant-width-volume.md)
+- [Almost-linear bounds for halving lines and planar k-sets](planar-halving-lines.md)
 - [An explicit improvement to the planar distinct-distance bound in general position](distinct-distances-general-position.md)
 - [The Bannai-Bannai-Stanton Bound on Distance Sets](bannai-bannai-stanton.md)
 - [Chen–Engel–Glotzer periodic tetrahedron packing](tetrahedron-packing.md)
@@ -22,5 +23,4 @@ navigation: transparent
 - [Fractional illumination and the exponential rate of Hadwiger covering](fractional-illumination.md)
 - [Gibbs’ conjecture for Bellman’s lost-in-a-forest problem](bellman-gibbs.md)
 - [The Heilbronn triangle problem for nine points in the unit square](heilbronn-nine.md)
-- [The main theorem of polytopes](main-theorem-of-polytopes.md)
-- [Monsky's Theorem](monsky.md)
+- [Kalai's face-count conjecture in dimension five](kalai-dimension-five.md)

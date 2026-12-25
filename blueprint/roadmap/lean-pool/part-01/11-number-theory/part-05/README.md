@@ -6,6 +6,7 @@ navigation: transparent
 
 - [Selberg Sieve](selberg-sieve4.md)
 - [Serre's mass formula for totally ramified local-field extensions](serre-mass-formula.md)
+- [Seven cosines on a line](seven-cosines.md)
 - [Sharp asymptotic bounds for runs of multiples in finite sets](runs-of-multiples.md)
 - [Sharp Five-Distance and Sup-Norm Gap Theorems](five-distance-sharp.md)
 - [Siegel's lower bound for real Dirichlet L-functions](siegel.md)
@@ -14,6 +15,7 @@ navigation: transparent
 - [Square-difference-free polynomials beyond Naslund's conjectured bound](naslund-counterexample.md)
 - [Statements read in Sophie Germain's manuscripts](sophie-germain-archives.md)
 - [Sum of sets in several dimensions](sum-of-sets-in-several-dimensions.md)
+- [Sum-difference exponents and rational complexity](rational-slope-exponents.md)
 - [Sums of Distinct Factorials That Are Powers of Two (Erdos Problem 403)](erdos403.md)
 - [Sums of Three Squares](sumsthreesquares.md)
 - [Thakur's hypotheses on power sums of F_q\[t\]](zeta-h123.md)

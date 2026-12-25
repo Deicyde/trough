@@ -1,0 +1,42 @@
+---
+declaration: theorem
+origin: cited
+lean: C110.SingleStrength.PrivatePreflight.uniform_ordinary_raw_protocol, C110.SingleStrength.two_label_achieves_requested_accuracy, C110.MatchingFixture.actual_width_five_static_spectra, C110.MatchingFixture.adaptive_transcript_unchanged, C110.MatchingFixture.no_adaptive_width_five_uniform_accuracy
+statement: formalized
+proof: formalized
+---
+
+# Ordinary Kramers ground-space identification: finite measurements and a sharp width obstruction
+
+> At one positive coupling strength, ordinary measurements recover the geometry of at least three centered rank-two ground spaces under the stated gap and noise bounds. The ground spaces admit compatible isometric frames with SU(2) overlaps and a known positive lower bound on every off-diagonal overlap radius. A separate one-reading result treats two labels. Two six-label fixtures give static and finite adaptive width-five indistinguishability and a quantitative projector-error floor.
+
+*Quoted from the card [LeanPool/projects/ordinary-kramers-ground-space.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/ordinary-kramers-ground-space.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+
+## Depends on
+
+No dependencies are recorded: edges between declarations need Lean, and this chapter reads the source text without running it.
+
+## Main results
+
+The card lists 5 main results, each with its informal statement quoted from the card. The scan finds 5 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+
+- [`C110.SingleStrength.PrivatePreflight.uniform_ordinary_raw_protocol`](https://leanpool.github.io/lean-pool/LeanPool/OrdinaryKramers/NativeJoint.html#C110.SingleStrength.PrivatePreflight.uniform_ordinary_raw_protocol) (theorem; a main declaration), declared in [LeanPool/OrdinaryKramers/NativeJoint.lean, line 116](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OrdinaryKramers/NativeJoint.lean#L116): “For at least three centered rank-two ground spaces with compatible isometric frames, SU(2) overlaps and a known positive lower bound on every off-diagonal overlap radius, the selector and decoder recover the projectors to the requested tolerance up to a common joint-span isometry. The guarantee holds for every allowed transcript at the prescribed positive strength under the stated gap and error bounds.” Its source, as the card gives it: “[v0.3, Theorem 2 and Appendix E\](https://github.com/VanGogh7777/c110-lean/blob/c5c569317360a664480c4e208f0154b4923b8a01/paper/c110_manuscript_v0_3_finaldraft.pdf)”
+- [`C110.SingleStrength.two_label_achieves_requested_accuracy`](https://leanpool.github.io/lean-pool/LeanPool/OrdinaryKramers/NativeAcquisition.html#C110.SingleStrength.two_label_achieves_requested_accuracy) (theorem; a main declaration), declared in [LeanPool/OrdinaryKramers/NativeAcquisition.lean, line 1194](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OrdinaryKramers/NativeAcquisition.lean#L1194): “For two gapped ground doublets with a unitary overlap and a known positive overlap floor, one ground-minimum reading at the prescribed positive strength recovers the two rank-two projectors up to a common isometry to the requested positive tolerance. The reading error is bounded by the sum of the scalar budget and the strength times the control budget, both subject to the tolerance-dependent bounds.” Its source, as the card gives it: “[v0.3, Theorem 2 and Appendix E, two-label case\](https://github.com/VanGogh7777/c110-lean/blob/c5c569317360a664480c4e208f0154b4923b8a01/paper/c110_manuscript_v0_3_finaldraft.pdf)”
+- [`C110.MatchingFixture.actual_width_five_static_spectra`](https://leanpool.github.io/lean-pool/LeanPool/OrdinaryKramers/NativeLower.html#C110.MatchingFixture.actual_width_five_static_spectra) (theorem; a main declaration), declared in [LeanPool/OrdinaryKramers/NativeLower.lean, line 1338](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OrdinaryKramers/NativeLower.lean#L1338): “The paired fixtures have the same characteristic polynomial for every static query with at most five slots and the same strength, offsets and controller. This algebraic extension allows arbitrary complex controller matrices.” Its source, as the card gives it: “[v0.3, Sections 2.2 and 4.2, extended to complex matrices\](https://github.com/VanGogh7777/c110-lean/blob/c5c569317360a664480c4e208f0154b4923b8a01/paper/c110_manuscript_v0_3_finaldraft.pdf)”
+- [`C110.MatchingFixture.adaptive_transcript_unchanged`](https://leanpool.github.io/lean-pool/LeanPool/OrdinaryKramers/NativeLower.html#C110.MatchingFixture.adaptive_transcript_unchanged) (theorem; a main declaration), declared in [LeanPool/OrdinaryKramers/NativeLower.lean, line 566](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OrdinaryKramers/NativeLower.lean#L566): “Every finite deterministic adaptive policy of width at most five produces identical characteristic-polynomial transcripts on the paired fixtures. Its queries use the algebraic extension with arbitrary complex controller matrices.” Its source, as the card gives it: “[v0.3, Section 4.2, extended to complex matrices\](https://github.com/VanGogh7777/c110-lean/blob/c5c569317360a664480c4e208f0154b4923b8a01/paper/c110_manuscript_v0_3_finaldraft.pdf)”
+- [`C110.MatchingFixture.no_adaptive_width_five_uniform_accuracy`](https://leanpool.github.io/lean-pool/LeanPool/OrdinaryKramers/NativeLower.html#C110.MatchingFixture.no_adaptive_width_five_uniform_accuracy) (theorem; a main declaration), declared in [LeanPool/OrdinaryKramers/NativeLower.lean, line 1280](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OrdinaryKramers/NativeLower.lean#L1280): “A deterministic estimator that returns a rank-two orthogonal projector per label from a finite adaptive width-at-most-five transcript has worst-case operator-norm error at least 1/1572864 across the two fixtures, even with independent isometric comparisons. The queries use the same arbitrary complex controller model.” Its source, as the card gives it: “[v0.3, Theorem 1 and Section 4.2, extended to complex matrices\](https://github.com/VanGogh7777/c110-lean/blob/c5c569317360a664480c4e208f0154b4923b8a01/paper/c110_manuscript_v0_3_finaldraft.pdf)”
+
+## Project
+
+- Authors: Mark Gladden.
+- Source: *Six-state reconstruction of Kramers ground-space geometry from energy minima*, [https://github.com/VanGogh7777/c110-lean/tree/ba37107af84a8617e6104682f3ec02e42435c1e0/ordinary-v0-3-lean-pool](https://github.com/VanGogh7777/c110-lean/tree/ba37107af84a8617e6104682f3ec02e42435c1e0/ordinary-v0-3-lean-pool), [paper](https://github.com/VanGogh7777/c110-lean/blob/c5c569317360a664480c4e208f0154b4923b8a01/paper/c110_manuscript_v0_3_finaldraft.pdf).
+- Project repository: [VanGogh7777/c110-lean](https://github.com/VanGogh7777/c110-lean), at commit [ba37107a](https://github.com/VanGogh7777/c110-lean/tree/ba37107af84a8617e6104682f3ec02e42435c1e0).
+- Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
+- License: Apache-2.0.
+- MSC2020: 81P15, 15A18.
+- In Lean Pool: [LeanPool/OrdinaryKramers](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OrdinaryKramers), from the card [LeanPool/projects/ordinary-kramers-ground-space.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/ordinary-kramers-ground-space.yaml).
+
+## Sources
+
+- [Lean Pool at 51313807: LeanPool/projects/ordinary-kramers-ground-space.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/ordinary-kramers-ground-space.yaml)
+- [Lean Pool at 51313807: LeanPool/OrdinaryKramers](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OrdinaryKramers)

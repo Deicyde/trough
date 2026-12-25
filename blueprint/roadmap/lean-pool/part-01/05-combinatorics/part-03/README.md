@@ -2,8 +2,15 @@
 navigation: transparent
 ---
 
-# Giambelli's identity for Schur… to Nearly quadratic additive gaps…
+# Finite-colour Ramsey theory to The Last Exception for…
 
+- [Finite-colour Ramsey theory](finite-ramsey.md)
+- [Finite-graph and graphon cases of Sidorenko's conjecture](sidorenko-cases.md)
+- [Finite-swap connectivity of fully packed polymer configurations](samc-connectivity.md)
+- [FrontierMath Ramsey Hypergraphs](frontiermath-open-hypergraphs.md)
+- [Fundamental groups of finite connected graphs](finite-graph-fundamental-group.md)
+- [Genus-Zero Pairings and Catalan Numbers](semicircle-catalan.md)
+- [Geometric Four-Colorings of the Moser Lattice and Ring](moser-lattice-colorings.md)
 - [Giambelli's identity for Schur polynomials](giambelli.md)
 - [The Goldberg–Seymour edge-coloring theorem](goldberg-seymour.md)
 - [Goodman's formula and clique supersaturation for two-colourings](goodman-supersaturation.md)
@@ -17,10 +24,3 @@ navigation: transparent
 - [Known Bounds for the Hadwiger-Nelson Problem](hadwiger-nelson-bounds.md)
 - [Kolokolnikov's ACMAX conjecture](acmax-conjecture.md)
 - [The Last Exception for Two-Colour Rado Numbers](rado-numbers-last-exception.md)
-- [Line-graph colourings and matching decompositions](line-graph-colouring-matching.md)
-- [Linear finite bipartization costs force countable graph colourings](erdos111-bipartization.md)
-- [Maxima of Coxeter frieze patterns are Fibonacci numbers](frieze-patterns.md)
-- [Minimum support of low-degree Boolean functions on Grassmann graphs](grassmann-support.md)
-- [Nash-Williams–Tutte tree packing and arboricity](nash-williams-tutte.md)
-- [Near-perfect triangle packings from sum-zero triples](erdos81-paper-iii-sum-zero-triangles.md)
-- [Nearly quadratic additive gaps for edge-clique partitions of split graphs](split-clique-partition-gap.md)

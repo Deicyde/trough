@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# A formalization of Borel… to New Foundations refutes the…
+# A formalization of Borel… to Nash-Williams fronts and…
 
 - [A formalization of Borel determinacy in Lean](a-formalization-of-borel-determinacy-in-lean.md)
 - [Baire-measurable rigidity of the truth-table degrees](truth-table-rigidity.md)
@@ -12,6 +12,7 @@ navigation: transparent
 - [DomainTheory](domain-theory.md)
 - [Enumeration of finite integral relation algebras through seven atoms](finite-integral-relation-algebras.md)
 - [Erdős Problem 1127 and the continuum hypothesis](erdos-1127-forcing.md)
+- [Eventual categoricity for abstract elementary classes](abstract-elementary-categoricity.md)
 - [Finite-state Turing machines for Goldbach and Brocard](cryptids-goldbach.md)
 - [First Order Language of ZF Set Theory](fo-zfc.md)
 - [Global completeness of one-sorted definedness-free matching logic](matching-logic-completeness.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Lentil: Temporal Logic of Actions in Lean 4](lentil.md)
 - [Monomial space lower bounds for Tseitin refutations](tseitin-pcr-space.md)
 - [Nash-Williams fronts and 2-better-quasi-orders](nash-williams.md)
-- [New Foundations refutes the Weak Partition Principle](nf-weak-partition.md)

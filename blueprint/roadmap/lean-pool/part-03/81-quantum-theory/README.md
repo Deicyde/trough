@@ -1,17 +1,19 @@
 # Quantum theory
 
-The Lean Pool projects whose card's first MSC2020 code is in class 81, Quantum theory: 28 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 81, Quantum theory: 36 articles, one per card.
 
-## [Absolutely maximally entangled… to Quantum Zeno dynamics for…](part-01/README.md)
+## [Absolutely maximally entangled… to Ordinary Kramers ground-space…](part-01/README.md)
 
 - [Absolutely maximally entangled states of seven parties](part-01/ame-seven.md)
 - [The after-blocking fundamental theorem for matrix product states](part-01/matrix-product-state-fundamental-theorem.md)
+- [Bell bounds and singlet correlations from cubical spin readouts](part-01/c19-bell.md)
 - [The BKAR forest interpolation formula](part-01/bkarforestformula.md)
 - [Born weights for unitarily invariant random pure states](part-01/born-volume.md)
 - [Density-functional theory for lattice fermions](part-01/lattice-dft.md)
 - [The discrete Hudson theorem for odd-dimensional quantum systems](part-01/discrete-hudson.md)
 - [The Eastin–Knill theorem for transversal quantum gates](part-01/eastin-knill.md)
 - [Exact adaptive single-copy stabilizer learning](part-01/single-copy-stabilizer-learning.md)
+- [Exact spin fractions from discrete charge and face intensities](part-01/c19-born.md)
 - [Finite-dimensional quantum information](part-01/axqm.md)
 - [Free linearized Dirac sector from a reciprocal C19 lattice action](part-01/lattice-dirac-derivation.md)
 - [Gisin's theorem for bipartite pure states](part-01/gisin-theorem.md)
@@ -19,16 +21,22 @@ The Lean Pool projects whose card's first MSC2020 code is in class 81, Quantum t
 - [The Kochen–Specker theorem in every finite dimension](part-01/kochen-specker.md)
 - [Lean-QuantumAlg](part-01/lean-quantumalg.md)
 - [Low-weight Pauli dynamics and truncation error](part-01/low-weight-pauli-dynamics.md)
-- [Osterwalder-Schrader Axioms for the Gaussian Free Field](part-01/osforgff.md)
-- [Quantitative Lorentz bounds for free waves on the C19 cubic lattice](part-01/c19-free-wave-lorentz.md)
-- [Quantum code certificates and hypergraph-product theory](part-01/qec-certificates.md)
-- [Quantum parallel repetition](part-01/quantum-parallel-repetition.md)
-- [Quantum Zeno dynamics for bounded generators](part-01/quantum-zeno.md)
+- [Nonsemialgebraicity of quantum correlations with three settings and outcomes](part-01/oqp34-semialgebraic-quantum-correlations.md)
+- [One- and two-loop electron magnetic moment in perturbative QED](part-01/qed-magnetic-moment.md)
+- [Ordinary Kramers ground-space identification: finite measurements and a sharp width obstruction](part-01/ordinary-kramers-ground-space.md)
 
-## [Same-support feasibility for… to Wigner's theorem for…](part-02/README.md)
+## [Osterwalder-Schrader Axioms for… to Wigner's theorem for…](part-02/README.md)
 
+- [Osterwalder-Schrader Axioms for the Gaussian Free Field](part-02/osforgff.md)
+- [Pauli exclusion algebra from cubical Dirac modes](part-02/c19-exclusion.md)
+- [Quantitative Lorentz bounds for free waves on the C19 cubic lattice](part-02/c19-free-wave-lorentz.md)
+- [Quantum code certificates and hypergraph-product theory](part-02/qec-certificates.md)
+- [Quantum parallel repetition](part-02/quantum-parallel-repetition.md)
+- [Quantum Zeno dynamics for bounded generators](part-02/quantum-zeno.md)
 - [Same-support feasibility for finite-ring fermions](part-02/finite-ring-fermion-support.md)
 - [Sharp jump support for strict-KMS Ising thermalization](part-02/finite-strict-kms-locality.md)
+- [Sharp long-wave uncertainty on the C19 lattice](part-02/c19-heisenberg.md)
+- [Sharp spin uncertainty for cubical Dirac packets](part-02/c19-pauli.md)
 - [Solovay–Kitaev approximation by Clifford+T words](part-02/solovay-kitaev.md)
 - [Spectral moments of the projected Hubbard configuration graph](part-02/hubbard-spectral-moments.md)
 - [Stability of matter and the kinetic Lieb–Thirring inequality](part-02/stability-of-matter.md)

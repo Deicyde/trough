@@ -1,8 +1,8 @@
 # Probability theory and stochastic processes
 
-The Lean Pool projects whose card's first MSC2020 code is in class 60, Probability theory and stochastic processes: 37 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 60, Probability theory and stochastic processes: 41 articles, one per card.
 
-## [Aumann's Agreement Theorem to The Hanson-Wright inequality…](part-01/README.md)
+## [Aumann's Agreement Theorem to Geodesics with a common…](part-01/README.md)
 
 - [Aumann's Agreement Theorem](part-01/agree-to-disagree.md)
 - [Bennett--Bernstein, Freedman, and Hoeffding concentration inequalities](part-01/concentration-inequalities.md)
@@ -12,6 +12,7 @@ The Lean Pool projects whose card's first MSC2020 code is in class 60, Probabili
 - [Convex geometry of empty and underfilled windows in an ideal Fermi gas](part-01/c181-fermi-window-depletion.md)
 - [The Cramer-Wold theorem](part-01/cramer-wold.md)
 - [The dimension-free Kannan–Lovász–Simonovits bound](part-01/kls.md)
+- [The directed landscape and the KPZ fixed point](part-01/kpz-directed-landscape.md)
 - [Directional rank and selective hole probabilities in a spherical Fermi gas](part-01/c182-directional-rank.md)
 - [Discrete Malliavin–Stein calculus for independent random variables](part-01/stochastic-analysis-toolkit.md)
 - [Ehrhard's inequality and Gaussian log-MGF convexity](part-01/ehrhard-gaussian-convexity.md)
@@ -23,10 +24,10 @@ The Lean Pool projects whose card's first MSC2020 code is in class 60, Probabili
 - [Gaussian Moments Conjecture counterexamples](part-01/gaussian-moments-counterexamples.md)
 - [Gaussian splitting and convex interaction for rigid diffusions](part-01/cutoff-rigidity.md)
 - [Geodesics with a common direction in the planar corner growth model](part-01/lpp-common-direction.md)
-- [The Hanson-Wright inequality for sub-Gaussian quadratic forms](part-01/hanson-wright.md)
 
-## [Identification and fixed-window… to Wigner Semicircle Distribution](part-02/README.md)
+## [The Hanson-Wright inequality… to Whole-square Poisson experiments](part-02/README.md)
 
+- [The Hanson-Wright inequality for sub-Gaussian quadratic forms](part-02/hanson-wright.md)
 - [Identification and fixed-window weak-nonlinearity limits of a thermal network](part-02/c173.md)
 - [Infinite cycles in the interchange process in five dimensions](part-02/elboim-sly.md)
 - [Inflation termination for classical pair-source networks](part-02/inflation-termination.md)
@@ -39,8 +40,14 @@ The Lean Pool projects whose card's first MSC2020 code is in class 60, Probabili
 - [Quasi-Borel Spaces](part-02/quasi-borel-spaces.md)
 - [Rare subtree patterns in conditioned Bienaymé trees](part-02/rare-subtree-patterns.md)
 - [Sharp coupon collection and randomized local search](part-02/ec-runtime-coupon-collector.md)
+- [The sharp entropy price of two prescribed harmonics](part-02/c201-two-harmonic-price.md)
+- [Sharp resource costs for approximating a reversible binary movie](part-02/binary-movie-approximation.md)
 - [Sharp symmetric Poincaré inequality for the complex Ginibre log-gas](part-02/ginibre-poincare.md)
 - [Superdiffusion and anomalous regularization in self-similar random flows](part-02/superdiffusion.md)
 - [Talagrand's convexity problem in countable Gaussian space](part-02/talagrand-convexity.md)
+- [Three-state negative-parity floor and stationary four-state boundary](part-02/three-four-state-parity.md)
 - [Whole-square Poisson experiments](part-02/c185-whole-square.md)
-- [Wigner Semicircle Distribution](part-02/semicirclelaw.md)
+
+## [Wigner Semicircle Distribution](part-03/README.md)
+
+- [Wigner Semicircle Distribution](part-03/semicirclelaw.md)

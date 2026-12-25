@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# The number of rare distances… to Stein's equidissection…
+# The Kepler conjecture to Stein's equidissection…
 
+- [The Kepler conjecture](kepler-conjecture.md)
+- [The main theorem of polytopes](main-theorem-of-polytopes.md)
+- [Monsky's Theorem](monsky.md)
 - [The number of rare distances tends to infinity](rare-distances.md)
 - [Optimality of Gerver's sofa](moving-sofa.md)
 - [Period Lengths of Rational Cut-and-Project Gap Sequences](cut-and-project.md)

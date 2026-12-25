@@ -1,6 +1,6 @@
 # Number theory
 
-The Lean Pool projects whose card's first MSC2020 code is in class 11, Number theory: 97 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 11, Number theory: 99 articles, one per card.
 
 ## [A 27-variable anisotropic… to Collatz dynamics, stopping…](part-01/README.md)
 
@@ -98,6 +98,7 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 
 - [Selberg Sieve](part-05/selberg-sieve4.md)
 - [Serre's mass formula for totally ramified local-field extensions](part-05/serre-mass-formula.md)
+- [Seven cosines on a line](part-05/seven-cosines.md)
 - [Sharp asymptotic bounds for runs of multiples in finite sets](part-05/runs-of-multiples.md)
 - [Sharp Five-Distance and Sup-Norm Gap Theorems](part-05/five-distance-sharp.md)
 - [Siegel's lower bound for real Dirichlet L-functions](part-05/siegel.md)
@@ -106,6 +107,7 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 - [Square-difference-free polynomials beyond Naslund's conjectured bound](part-05/naslund-counterexample.md)
 - [Statements read in Sophie Germain's manuscripts](part-05/sophie-germain-archives.md)
 - [Sum of sets in several dimensions](part-05/sum-of-sets-in-several-dimensions.md)
+- [Sum-difference exponents and rational complexity](part-05/rational-slope-exponents.md)
 - [Sums of Distinct Factorials That Are Powers of Two (Erdos Problem 403)](part-05/erdos403.md)
 - [Sums of Three Squares](part-05/sumsthreesquares.md)
 - [Thakur's hypotheses on power sums of F_q\[t\]](part-05/zeta-h123.md)

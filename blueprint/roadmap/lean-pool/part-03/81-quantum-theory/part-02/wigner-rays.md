@@ -10,7 +10,7 @@ proof: formalized
 
 > Every transition-probability-preserving self-map of complex projective space in finite dimension is induced by a linear isometry equivalence or by such an equivalence composed with conjugation. The unitary-matrix formulation is also proved. Four same-kind phase-uniqueness corollaries use Tau Ceti’s existing scalar-action criterion.
 
-*Quoted from the card [LeanPool/projects/wigner-rays.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/wigner-rays.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [8288221d](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/wigner-rays.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/wigner-rays.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
 
 ## Depends on
 
@@ -18,10 +18,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [8288221d](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`Projectivization.wigner`](https://leanpool.github.io/lean-pool/LeanPool/WignerRays/Basic.html#Projectivization.wigner) (theorem; a main declaration), declared in [LeanPool/WignerRays/Basic.lean, line 45](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/WignerRays/Basic.lean#L45): “A transition-probability-preserving ray map in finite complex dimension is induced by a unitary or antiunitary operator.” Its source, as the card gives it: “Gehér (2014), the non-bijective Wigner theorem specialized to finite dimension. Blore proves the ray-space formulation using Mathlib's projectivization.”
-- [`Projectivization.wigner_unitaryGroup`](https://leanpool.github.io/lean-pool/LeanPool/WignerRays/Basic.html#Projectivization.wigner_unitaryGroup) (theorem; a main declaration), declared in [LeanPool/WignerRays/Basic.lean, line 70](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/WignerRays/Basic.lean#L70): “The implementing operator can be represented by a unitary matrix acting directly or after coordinate conjugation.” Its source, as the card gives it: “Gehér (2014), the non-bijective Wigner theorem in finite dimension. Blore adds the explicit unitary-group formulation.”
+- [`Projectivization.wigner`](https://leanpool.github.io/lean-pool/LeanPool/WignerRays/Basic.html#Projectivization.wigner) (theorem; a main declaration), declared in [LeanPool/WignerRays/Basic.lean, line 45](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/WignerRays/Basic.lean#L45): “A transition-probability-preserving ray map in finite complex dimension is induced by a unitary or antiunitary operator.” Its source, as the card gives it: “Gehér (2014), the non-bijective Wigner theorem specialized to finite dimension. Blore proves the ray-space formulation using Mathlib's projectivization.”
+- [`Projectivization.wigner_unitaryGroup`](https://leanpool.github.io/lean-pool/LeanPool/WignerRays/Basic.html#Projectivization.wigner_unitaryGroup) (theorem; a main declaration), declared in [LeanPool/WignerRays/Basic.lean, line 70](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/WignerRays/Basic.lean#L70): “The implementing operator can be represented by a unitary matrix acting directly or after coordinate conjugation.” Its source, as the card gives it: “Gehér (2014), the non-bijective Wigner theorem in finite dimension. Blore adds the explicit unitary-group formulation.”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 81R05, 46C05.
-- In Lean Pool: [LeanPool/WignerRays](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/WignerRays), from the card [LeanPool/projects/wigner-rays.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/wigner-rays.yaml).
+- In Lean Pool: [LeanPool/WignerRays](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/WignerRays), from the card [LeanPool/projects/wigner-rays.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/wigner-rays.yaml).
 
 ## Sources
 
-- [Lean Pool at 8288221d: LeanPool/projects/wigner-rays.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/wigner-rays.yaml)
-- [Lean Pool at 8288221d: LeanPool/WignerRays](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/WignerRays)
+- [Lean Pool at 51313807: LeanPool/projects/wigner-rays.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/wigner-rays.yaml)
+- [Lean Pool at 51313807: LeanPool/WignerRays](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/WignerRays)

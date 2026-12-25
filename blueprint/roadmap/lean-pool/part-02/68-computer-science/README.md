@@ -1,8 +1,8 @@
 # Computer science
 
-The Lean Pool projects whose card's first MSC2020 code is in class 68, Computer science: 34 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 68, Computer science: 35 articles, one per card.
 
-## [2-Coloring Cycles in One Round to LeanASP executable answer set…](part-01/README.md)
+## [2-Coloring Cycles in One Round to Lafont's interaction combinators](part-01/README.md)
 
 - [2-Coloring Cycles in One Round](part-01/2-coloring-1-round.md)
 - [The Aaronson–Ambainis influence conjecture](part-01/aaronson-ambainis.md)
@@ -21,12 +21,13 @@ The Lean Pool projects whose card's first MSC2020 code is in class 68, Computer 
 - [Finite witnesses and the width hierarchy for language generation](part-01/language-generation-characterization.md)
 - [Formal Learning Theory Kernel](part-01/formal-learning-theory.md)
 - [Formalizations of theorems related to model checking](part-01/lean-model-checking.md)
+- [Functional and multivalued dependencies in relational databases](part-01/relational-dependencies.md)
 - [The Johnson–Lindenstrauss Lemma and Quantized JL](part-01/johnson-lindenstrauss-lean.md)
 - [Lafont's interaction combinators](part-01/interaction-combinators.md)
-- [LeanASP executable answer set semantics](part-01/lean-asp.md)
 
-## [Matrix multiplication exponent… to Verified worst-case…](part-02/README.md)
+## [LeanASP executable answer set… to Verified worst-case…](part-02/README.md)
 
+- [LeanASP executable answer set semantics](part-02/lean-asp.md)
 - [Matrix multiplication exponent at most 9/4 over every field](part-02/matrix-multiplication-all-fields.md)
 - [MRiscX](part-02/mriscx.md)
 - [Optimal mean comparison count for ordinary Shellsort](part-02/shellsort-mean-comparisons.md)

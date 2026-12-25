@@ -10,7 +10,7 @@ proof: formalized
 
 > Implements maximum-cardinality matching in finite simple graphs on Fin n. Each nonempty blocking phase finds a maximal family of vertex-disjoint shortest augmenting paths. The executable phase driver uses blossom contraction, double depth-first search and path recovery, and returns a maximum matching.
 
-*Quoted from the card [LeanPool/projects/maximum-matching.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/maximum-matching.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [8288221d](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/maximum-matching.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/maximum-matching.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
 
 ## Depends on
 
@@ -18,10 +18,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [8288221d](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`MaximumMatching.Search.blockingPhase_shortestBlocking`](https://leanpool.github.io/lean-pool/LeanPool/MaximumMatching/BlockingPhase.html#MaximumMatching.Search.blockingPhase_shortestBlocking) (theorem; a main declaration), declared in [LeanPool/MaximumMatching/BlockingPhase.lean, line 766](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/MaximumMatching/BlockingPhase.lean#L766): “A nonempty concrete phase returns a maximal family of vertex-disjoint augmenting paths having the shortest augmenting length in the input matching.” Its source, as the card gives it: “Section 3.1 (The Blocking-Phase Contract) of the accompanying paper.”
-- [`MaximumMatching.Search.maximumMatching_isMaximum`](https://leanpool.github.io/lean-pool/LeanPool/MaximumMatching/BlockingPhase.html#MaximumMatching.Search.maximumMatching_isMaximum) (theorem; a main declaration), declared in [LeanPool/MaximumMatching/BlockingPhase.lean, line 781](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/MaximumMatching/BlockingPhase.lean#L781): “For every finite simple graph on Fin n with decidable adjacency, the executable solver returns a matching with at least as many edges as any other matching.” Its source, as the card gives it: “Section 3 (Correctness of the Lean Solver) of the accompanying paper.”
+- [`MaximumMatching.Search.blockingPhase_shortestBlocking`](https://leanpool.github.io/lean-pool/LeanPool/MaximumMatching/BlockingPhase.html#MaximumMatching.Search.blockingPhase_shortestBlocking) (theorem; a main declaration), declared in [LeanPool/MaximumMatching/BlockingPhase.lean, line 766](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/MaximumMatching/BlockingPhase.lean#L766): “A nonempty concrete phase returns a maximal family of vertex-disjoint augmenting paths having the shortest augmenting length in the input matching.” Its source, as the card gives it: “Section 3.1 (The Blocking-Phase Contract) of the accompanying paper.”
+- [`MaximumMatching.Search.maximumMatching_isMaximum`](https://leanpool.github.io/lean-pool/LeanPool/MaximumMatching/BlockingPhase.html#MaximumMatching.Search.maximumMatching_isMaximum) (theorem; a main declaration), declared in [LeanPool/MaximumMatching/BlockingPhase.lean, line 781](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/MaximumMatching/BlockingPhase.lean#L781): “For every finite simple graph on Fin n with decidable adjacency, the executable solver returns a matching with at least as many edges as any other matching.” Its source, as the card gives it: “Section 3 (Correctness of the Lean Solver) of the accompanying paper.”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: MIT, under which the project was published; Lean Pool redistributes it under Apache-2.0.
 - MSC2020: 05C70, 68R10.
-- In Lean Pool: [LeanPool/MaximumMatching](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/MaximumMatching), from the card [LeanPool/projects/maximum-matching.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/maximum-matching.yaml).
+- In Lean Pool: [LeanPool/MaximumMatching](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/MaximumMatching), from the card [LeanPool/projects/maximum-matching.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/maximum-matching.yaml).
 
 ## Sources
 
-- [Lean Pool at 8288221d: LeanPool/projects/maximum-matching.yaml](https://github.com/LeanPool/lean-pool/blob/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/projects/maximum-matching.yaml)
-- [Lean Pool at 8288221d: LeanPool/MaximumMatching](https://github.com/LeanPool/lean-pool/tree/8288221d850d9585167be84290e20aabb8447b7b/LeanPool/MaximumMatching)
+- [Lean Pool at 51313807: LeanPool/projects/maximum-matching.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/maximum-matching.yaml)
+- [Lean Pool at 51313807: LeanPool/MaximumMatching](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/MaximumMatching)

@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Matrix multiplication exponent… to Verified worst-case…
+# LeanASP executable answer set… to Verified worst-case…
 
+- [LeanASP executable answer set semantics](lean-asp.md)
 - [Matrix multiplication exponent at most 9/4 over every field](matrix-multiplication-all-fields.md)
 - [MRiscX](mriscx.md)
 - [Optimal mean comparison count for ordinary Shellsort](shellsort-mean-comparisons.md)

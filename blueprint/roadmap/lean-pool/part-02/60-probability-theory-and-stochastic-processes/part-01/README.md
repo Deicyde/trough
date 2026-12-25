@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Aumann's Agreement Theorem to The Hanson-Wright inequality…
+# Aumann's Agreement Theorem to Geodesics with a common…
 
 - [Aumann's Agreement Theorem](agree-to-disagree.md)
 - [Bennett--Bernstein, Freedman, and Hoeffding concentration inequalities](concentration-inequalities.md)
@@ -12,6 +12,7 @@ navigation: transparent
 - [Convex geometry of empty and underfilled windows in an ideal Fermi gas](c181-fermi-window-depletion.md)
 - [The Cramer-Wold theorem](cramer-wold.md)
 - [The dimension-free Kannan–Lovász–Simonovits bound](kls.md)
+- [The directed landscape and the KPZ fixed point](kpz-directed-landscape.md)
 - [Directional rank and selective hole probabilities in a spherical Fermi gas](c182-directional-rank.md)
 - [Discrete Malliavin–Stein calculus for independent random variables](stochastic-analysis-toolkit.md)
 - [Ehrhard's inequality and Gaussian log-MGF convexity](ehrhard-gaussian-convexity.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Gaussian Moments Conjecture counterexamples](gaussian-moments-counterexamples.md)
 - [Gaussian splitting and convex interaction for rigid diffusions](cutoff-rigidity.md)
 - [Geodesics with a common direction in the planar corner growth model](lpp-common-direction.md)
-- [The Hanson-Wright inequality for sub-Gaussian quadratic forms](hanson-wright.md)

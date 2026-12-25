@@ -1,13 +1,14 @@
 # Convex and discrete geometry
 
-The Lean Pool projects whose card's first MSC2020 code is in class 52, Convex and discrete geometry: 29 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 52, Convex and discrete geometry: 32 articles, one per card.
 
-## [A Conditional Fourteen-Point… to Monsky's Theorem](part-01/README.md)
+## [A Conditional Fourteen-Point… to Kalai's face-count conjecture…](part-01/README.md)
 
 - [A Conditional Fourteen-Point Case of Erdős Problem 132](part-01/erdos132-n14.md)
 - [A sharp shape-dependent Jones bound for opaque barriers](part-01/opaque-barrier-jones-gap.md)
 - [A square-root area lower bound for Erdős Problem 953](part-01/erdos-953-square-root-area.md)
 - [A strict volume bound for bodies of constant width in three dimensions](part-01/constant-width-volume.md)
+- [Almost-linear bounds for halving lines and planar k-sets](part-01/planar-halving-lines.md)
 - [An explicit improvement to the planar distinct-distance bound in general position](part-01/distinct-distances-general-position.md)
 - [The Bannai-Bannai-Stanton Bound on Distance Sets](part-01/bannai-bannai-stanton.md)
 - [Chen–Engel–Glotzer periodic tetrahedron packing](part-01/tetrahedron-packing.md)
@@ -22,11 +23,13 @@ The Lean Pool projects whose card's first MSC2020 code is in class 52, Convex an
 - [Fractional illumination and the exponential rate of Hadwiger covering](part-01/fractional-illumination.md)
 - [Gibbs’ conjecture for Bellman’s lost-in-a-forest problem](part-01/bellman-gibbs.md)
 - [The Heilbronn triangle problem for nine points in the unit square](part-01/heilbronn-nine.md)
-- [The main theorem of polytopes](part-01/main-theorem-of-polytopes.md)
-- [Monsky's Theorem](part-01/monsky.md)
+- [Kalai's face-count conjecture in dimension five](part-01/kalai-dimension-five.md)
 
-## [The number of rare distances… to Stein's equidissection…](part-02/README.md)
+## [The Kepler conjecture to Stein's equidissection…](part-02/README.md)
 
+- [The Kepler conjecture](part-02/kepler-conjecture.md)
+- [The main theorem of polytopes](part-02/main-theorem-of-polytopes.md)
+- [Monsky's Theorem](part-02/monsky.md)
 - [The number of rare distances tends to infinity](part-02/rare-distances.md)
 - [Optimality of Gerver's sofa](part-02/moving-sofa.md)
 - [Period Lengths of Rational Cut-and-Project Gap Sequences](part-02/cut-and-project.md)

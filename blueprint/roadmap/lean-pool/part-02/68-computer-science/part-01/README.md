@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# 2-Coloring Cycles in One Round to LeanASP executable answer set…
+# 2-Coloring Cycles in One Round to Lafont's interaction combinators
 
 - [2-Coloring Cycles in One Round](2-coloring-1-round.md)
 - [The Aaronson–Ambainis influence conjecture](aaronson-ambainis.md)
@@ -21,6 +21,6 @@ navigation: transparent
 - [Finite witnesses and the width hierarchy for language generation](language-generation-characterization.md)
 - [Formal Learning Theory Kernel](formal-learning-theory.md)
 - [Formalizations of theorems related to model checking](lean-model-checking.md)
+- [Functional and multivalued dependencies in relational databases](relational-dependencies.md)
 - [The Johnson–Lindenstrauss Lemma and Quantized JL](johnson-lindenstrauss-lean.md)
 - [Lafont's interaction combinators](interaction-combinators.md)
-- [LeanASP executable answer set semantics](lean-asp.md)
