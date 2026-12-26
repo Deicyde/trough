@@ -10,7 +10,7 @@ navigation: transparent
 - [BinomialHeap](binomialheap/README.md)
 - [BitVec](bitvec/README.md)
 - [Bool](bool.md)
-- [ByteArray](bytearray.md)
+- [Lemmas about `ByteArray`](bytearray.md)
 - [ByteSlice](byteslice.md)
 - [Char](char/README.md)
 - [DList](dlist/README.md)

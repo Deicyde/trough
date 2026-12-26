@@ -7,9 +7,9 @@ proof: formalized
 
 # BitVec/Basic
 
-`Batteries.Data.BitVec.Basic`, in [Batteries/Data/BitVec/Basic.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/BitVec/Basic.lean), by François G. Dorais.
+`Batteries.Data.BitVec.Basic`, in [Batteries/Data/BitVec/Basic.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/BitVec/Basic.lean), by François G. Dorais.
 
-`BitVec.ofFnLEAux` (definition, [line 13](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/BitVec/Basic.lean#L13))
+`BitVec.ofFnLEAux` (definition, [line 13](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/BitVec/Basic.lean#L13))
 
 > `ofFnLEAux f` returns the `BitVec m` whose `i`th bit is `f i` when `i < m`, little endian.
 
@@ -17,7 +17,7 @@ proof: formalized
 def ofFnLEAux (m : Nat) (f : Fin n → Bool) : BitVec m
 ```
 
-`BitVec.ofFnLE` (definition, [line 17](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/BitVec/Basic.lean#L17))
+`BitVec.ofFnLE` (definition, [line 17](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/BitVec/Basic.lean#L17))
 
 > `ofFnLE f` returns the `BitVec n` whose `i`th bit is `f i` with little endian ordering.
 
@@ -25,7 +25,7 @@ def ofFnLEAux (m : Nat) (f : Fin n → Bool) : BitVec m
 def ofFnLE (f : Fin n → Bool) : BitVec n
 ```
 
-`BitVec.ofFnBE` (definition, [line 20](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/BitVec/Basic.lean#L20))
+`BitVec.ofFnBE` (definition, [line 20](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/BitVec/Basic.lean#L20))
 
 > `ofFnBE f` returns the `BitVec n` whose `i`th bit is `f i` with big endian ordering.
 
@@ -39,5 +39,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Data/BitVec/Basic.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/BitVec/Basic.lean)
+- [Batteries/Data/BitVec/Basic.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/BitVec/Basic.lean)
 - [Declaration ledger](../../../../../sources/batteries/Batteries.Data.BitVec.Basic.json)

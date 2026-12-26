@@ -7,34 +7,34 @@ proof: formalized
 
 # Lawful instances of `MonadLift` for the Lean monad stack
 
-`Batteries.Lean.LawfulMonadLift`, in [Batteries/Lean/LawfulMonadLift.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/LawfulMonadLift.lean), by Quang Dao.
+`Batteries.Lean.LawfulMonadLift`, in [Batteries/Lean/LawfulMonadLift.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/LawfulMonadLift.lean), by Quang Dao.
 
-> ### `EIO.adapt` simp lemmas
+> ## `EIO.adapt` simp lemmas
 
-`EIO.adapt_pure` (theorem, [line 31](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/LawfulMonadLift.lean#L31))
+`EIO.adapt_pure` (theorem, [line 31](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/LawfulMonadLift.lean#L31))
 
 ```lean
 theorem EIO.adapt_pure (f : ε₁ → ε₂) (a : α) :
     EIO.adapt f (pure a : EIO ε₁ α) = (pure a : EIO ε₂ α)
 ```
 
-`EIO.adapt_bind` (theorem, [line 44](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/LawfulMonadLift.lean#L44))
+`EIO.adapt_bind` (theorem, [line 44](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/LawfulMonadLift.lean#L44))
 
 ```lean
 theorem EIO.adapt_bind (f : ε₁ → ε₂) (ma : EIO ε₁ α) (g : α → EIO ε₁ β) :
     EIO.adapt f (ma >>= g) = EIO.adapt f ma >>= fun a => EIO.adapt f (g a)
 ```
 
-> ### `StateRefT'.lift` simp lemmas
+> ## `StateRefT'.lift` simp lemmas
 
-`StateRefT'.lift_pure` (theorem, [line 50](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/LawfulMonadLift.lean#L50))
+`StateRefT'.lift_pure` (theorem, [line 50](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/LawfulMonadLift.lean#L50))
 
 ```lean
 theorem StateRefT'.lift_pure [Monad m] (a : α) :
     (StateRefT'.lift (pure a) : StateRefT' ω σ m α) = pure a
 ```
 
-`StateRefT'.lift_bind` (theorem, [line 53](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/LawfulMonadLift.lean#L53))
+`StateRefT'.lift_bind` (theorem, [line 53](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/LawfulMonadLift.lean#L53))
 
 ```lean
 theorem StateRefT'.lift_bind [Monad m] (ma : m α) (f : α → m β) :
@@ -42,7 +42,7 @@ theorem StateRefT'.lift_bind [Monad m] (ma : m α) (f : α → m β) :
       StateRefT'.lift ma >>= fun a => StateRefT'.lift (f a)
 ```
 
-> ### `LawfulMonadLift IO CoreM`
+> ## `LawfulMonadLift IO CoreM`
 
 ## Depends on
 
@@ -50,5 +50,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Lean/LawfulMonadLift.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Lean/LawfulMonadLift.lean)
+- [Batteries/Lean/LawfulMonadLift.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/LawfulMonadLift.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Lean.LawfulMonadLift.json)

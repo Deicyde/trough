@@ -4,6 +4,6 @@
 
 - [Fin/Basic](basic.md)
 - [Low-level coding recipes for `Fin` types](coding.md)
-- [Fold](fold.md)
-- [Fin/Lemmas](lemmas.md)
+- [Lemmas about `Fin` folds](fold.md)
+- [Lemmas about `Fin`](lemmas.md)
 - [OfBits](ofbits.md)

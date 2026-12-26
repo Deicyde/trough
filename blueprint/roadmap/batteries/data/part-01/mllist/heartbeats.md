@@ -7,9 +7,9 @@ proof: formalized
 
 # Truncate a `MLList` when running out of available heartbeats
 
-`Batteries.Data.MLList.Heartbeats`, in [Batteries/Data/MLList/Heartbeats.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/MLList/Heartbeats.lean), by Kim Morrison.
+`Batteries.Data.MLList.Heartbeats`, in [Batteries/Data/MLList/Heartbeats.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/MLList/Heartbeats.lean), by Kim Morrison.
 
-`MLList.whileAtLeastHeartbeatsPercent` (definition, [line 30](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/MLList/Heartbeats.lean#L30))
+`MLList.whileAtLeastHeartbeatsPercent` (definition, [line 30](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/MLList/Heartbeats.lean#L30))
 
 > Take an initial segment of a monadic lazy list,
 > stopping when there is less than `percent` of the remaining allowed heartbeats.
@@ -32,5 +32,5 @@ def MLList.whileAtLeastHeartbeatsPercent [Monad m] [MonadLiftT CoreM m]
 
 ## Sources
 
-- [Batteries/Data/MLList/Heartbeats.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/MLList/Heartbeats.lean)
+- [Batteries/Data/MLList/Heartbeats.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/MLList/Heartbeats.lean)
 - [Declaration ledger](../../../../../sources/batteries/Batteries.Data.MLList.Heartbeats.json)

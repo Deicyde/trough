@@ -5,80 +5,80 @@ statement: formalized
 proof: formalized
 ---
 
-# ByteArray
+# Lemmas about `ByteArray`
 
-`Batteries.Data.ByteArray`, in [Batteries/Data/ByteArray.lean](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean), by François G. Dorais.
+`Batteries.Data.ByteArray`, in [Batteries/Data/ByteArray.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean), by François G. Dorais.
 
-`ByteArray.getElem_eq_data_getElem` (theorem, [line 17](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L17))
+`ByteArray.getElem_eq_data_getElem` (theorem, [line 21](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L21))
 
 ```lean
 theorem getElem_eq_data_getElem (a : ByteArray) (h : i < a.size) : a[i] = a.data[i]
 ```
 
-> ### uget/uset
+> ## uget/uset
 
-`ByteArray.uset_eq_set` (theorem, [line 21](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L21))
+`ByteArray.uset_eq_set` (theorem, [line 25](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L25))
 
 ```lean
 theorem uset_eq_set (a : ByteArray) {i : USize} (h : i.toNat < a.size) (v : UInt8) :
     a.uset i v h = a.set i.toNat v
 ```
 
-> ### empty
+> ## empty
 
-`ByteArray.data_mkEmpty` (theorem, [line 26](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L26))
+`ByteArray.data_mkEmpty` (theorem, [line 30](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L30))
 
 ```lean
 theorem data_mkEmpty (cap) : (emptyWithCapacity cap).data = #[]
 ```
 
-> ### push
+> ## push
 
-`ByteArray.get_push_eq` (theorem, [line 30](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L30))
+`ByteArray.get_push_eq` (theorem, [line 34](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L34))
 
 ```lean
 theorem get_push_eq (a : ByteArray) (x : UInt8) : (a.push x)[a.size] = x
 ```
 
-`ByteArray.get_push_lt` (theorem, [line 33](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L33))
+`ByteArray.get_push_lt` (theorem, [line 37](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L37))
 
 ```lean
 theorem get_push_lt (a : ByteArray) (x : UInt8) (i : Nat) (h : i < a.size) :
     (a.push x)[i]'(size_push .. ▸ Nat.lt_succ_of_lt h) = a[i]
 ```
 
-> ### set
+> ## set
 
-`ByteArray.size_set` (theorem, [line 39](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L39))
+`ByteArray.size_set` (theorem, [line 43](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L43))
 
 ```lean
 theorem size_set (a : ByteArray) (i : Fin a.size) (v : UInt8) :
     (a.set i v).size = a.size
 ```
 
-`ByteArray.get_set_eq` (theorem, [line 43](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L43))
+`ByteArray.get_set_eq` (theorem, [line 47](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L47))
 
 ```lean
 theorem get_set_eq (a : ByteArray) (i : Fin a.size) (v : UInt8) : (a.set i v)[i.val] = v
 ```
 
-`ByteArray.get_set_ne` (theorem, [line 46](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L46))
+`ByteArray.get_set_ne` (theorem, [line 50](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L50))
 
 ```lean
 theorem get_set_ne (a : ByteArray) (i : Fin a.size) (v : UInt8) (hj : j < a.size) (h : i.val ≠ j) :
     (a.set i v)[j]'(a.size_set .. ▸ hj) = a[j]
 ```
 
-`ByteArray.set_set` (theorem, [line 50](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L50))
+`ByteArray.set_set` (theorem, [line 54](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L54))
 
 ```lean
 theorem set_set (a : ByteArray) (i : Fin a.size) (v v' : UInt8) :
     (a.set i v).set i v' = a.set i v'
 ```
 
-> ### copySlice
+> ## copySlice
 
-`ByteArray.data_copySlice` (theorem, [line 56](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L56))
+`ByteArray.data_copySlice` (theorem, [line 60](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L60))
 
 ```lean
 theorem data_copySlice (a i b j len exact) :
@@ -86,9 +86,9 @@ theorem data_copySlice (a i b j len exact) :
     ++ b.data.extract (j + min len (a.data.size - i)) b.data.size
 ```
 
-> ### append
+> ## append
 
-`ByteArray.get_append_left` (theorem, [line 62](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L62))
+`ByteArray.get_append_left` (theorem, [line 66](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L66))
 
 ```lean
 theorem get_append_left {a b : ByteArray} (hlt : i < a.size)
@@ -96,7 +96,7 @@ theorem get_append_left {a b : ByteArray} (hlt : i < a.size)
     (a ++ b)[i] = a[i]
 ```
 
-`ByteArray.get_append_right` (theorem, [line 67](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L67))
+`ByteArray.get_append_right` (theorem, [line 71](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L71))
 
 ```lean
 theorem get_append_right {a b : ByteArray} (hle : a.size ≤ i) (h : i < (a ++ b).size)
@@ -104,74 +104,74 @@ theorem get_append_right {a b : ByteArray} (hle : a.size ≤ i) (h : i < (a ++ b
     (a ++ b)[i] = b[i - a.size]
 ```
 
-> ### extract
+> ## extract
 
-`ByteArray.get_extract_aux` (theorem, [line 74](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L74))
+`ByteArray.get_extract_aux` (theorem, [line 78](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L78))
 
 ```lean
 theorem get_extract_aux {a : ByteArray} {start stop} (h : i < (a.extract start stop).size) :
     start + i < a.size
 ```
 
-`ByteArray.get_extract` (theorem, [line 79](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L79))
+`ByteArray.get_extract` (theorem, [line 83](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L83))
 
 ```lean
 theorem get_extract {a : ByteArray} {start stop} (h : i < (a.extract start stop).size) :
     (a.extract start stop)[i] = a[start+i]'(get_extract_aux h)
 ```
 
-> ### ofFn
+> ## ofFn
 
-`ByteArray.ofFn` (definition, [line 86](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L86))
+`ByteArray.ofFn` (definition, [line 90](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L90))
 
-> - `ofFn f` with `f : Fin n → UInt8` returns the byte array whose `i`th element is `f i`. -
+> `ofFn f` with `f : Fin n → UInt8` returns the byte array whose `i`th element is `f i`.
 
 ```lean
 def ofFn (f : Fin n → UInt8) : ByteArray
 ```
 
-`ByteArray.ofFn_zero` (theorem, [line 89](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L89))
+`ByteArray.ofFn_zero` (theorem, [line 93](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L93))
 
 ```lean
 theorem ofFn_zero (f : Fin 0 → UInt8) : ofFn f = empty
 ```
 
-`ByteArray.ofFn_succ` (theorem, [line 91](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L91))
+`ByteArray.ofFn_succ` (theorem, [line 95](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L95))
 
 ```lean
 theorem ofFn_succ (f : Fin (n+1) → UInt8) :
     ofFn f = (ofFn fun i => f i.castSucc).push (f (Fin.last n))
 ```
 
-`ByteArray.data_ofFn` (theorem, [line 95](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L95))
+`ByteArray.data_ofFn` (theorem, [line 99](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L99))
 
 ```lean
 theorem data_ofFn (f : Fin n → UInt8) : (ofFn f).data = .ofFn f
 ```
 
-`ByteArray.size_ofFn` (theorem, [line 100](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L100))
+`ByteArray.size_ofFn` (theorem, [line 104](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L104))
 
 ```lean
 theorem size_ofFn (f : Fin n → UInt8) : (ofFn f).size = n
 ```
 
-`ByteArray.get_ofFn` (theorem, [line 103](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L103))
+`ByteArray.get_ofFn` (theorem, [line 107](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L107))
 
 ```lean
 theorem get_ofFn (f : Fin n → UInt8) (i : Fin (ofFn f).size) :
     (ofFn f).get i = f (i.cast (size_ofFn f))
 ```
 
-`ByteArray.getElem_ofFn` (theorem, [line 107](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L107))
+`ByteArray.getElem_ofFn` (theorem, [line 111](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L111))
 
 ```lean
 theorem getElem_ofFn (f : Fin n → UInt8) (i) (h : i < (ofFn f).size) :
     (ofFn f)[i] = f ⟨i, size_ofFn f ▸ h⟩
 ```
 
-> ### map/mapM
+> ## map/mapM
 
-`ByteArray.mapMUnsafe` (definition, [line 119](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L119))
+`ByteArray.mapMUnsafe` (definition, [line 123](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L123))
 
 > Unsafe optimized implementation of `mapM`.
 >
@@ -182,7 +182,7 @@ theorem getElem_ofFn (f : Fin n → UInt8) (i) (h : i < (ofFn f).size) :
 unsafe def mapMUnsafe [Monad m] (a : ByteArray) (f : UInt8 → m UInt8) : m ByteArray
 ```
 
-`ByteArray.mapM` (definition, [line 134](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L134))
+`ByteArray.mapM` (definition, [line 138](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L138))
 
 > `mapM f a` applies the monadic function `f` to each element of the array.
 
@@ -190,7 +190,7 @@ unsafe def mapMUnsafe [Monad m] (a : ByteArray) (f : UInt8 → m UInt8) : m Byte
 def mapM [Monad m] (a : ByteArray) (f : UInt8 → m UInt8) : m ByteArray
 ```
 
-`ByteArray.map` (definition, [line 142](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean#L142))
+`ByteArray.map` (definition, [line 146](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean#L146))
 
 > `map f a` applies the function `f` to each element of the array.
 
@@ -204,5 +204,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Data/ByteArray.lean at 208461cb](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Data/ByteArray.lean)
+- [Batteries/Data/ByteArray.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/ByteArray.lean)
 - [Declaration ledger](../../../../sources/batteries/Batteries.Data.ByteArray.json)

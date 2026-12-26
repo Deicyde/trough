@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "Batteries",
  "repo": "leanprover-community/batteries",
- "rev": "208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4",
+ "rev": "5da06888b1dbd455c80946ed0e5cf438795979c5",
  "module": "Batteries.Data.Nat.Lemmas",
  "file": "Batteries/Data/Nat/Lemmas.lean",
  "public": [
@@ -62,9 +62,11 @@
   {"name": "Nat.toString_append_toString", "kind": "theorem", "line": 301},
   {"name": "Nat.mul_add_lt_mul_of_lt_of_lt", "kind": "theorem", "line": 308},
   {"name": "Nat.add_mul_lt_mul_of_lt_of_lt", "kind": "theorem", "line": 311},
-  {"name": "Nat.log2_mul_two_pow", "kind": "theorem", "line": 319},
-  {"name": "Nat.le_sqrt", "kind": "theorem", "line": 329},
-  {"name": "Nat.log2_div_two_le_log2_sqrt", "kind": "theorem", "line": 340}
+  {"name": "Nat.log2_mul_two_pow", "kind": "theorem", "line": 318},
+  {"name": "Nat.le_sqrt", "kind": "theorem", "line": 323},
+  {"name": "Nat.sqrt_lt", "kind": "theorem", "line": 328},
+  {"name": "Nat.sqrt_eq_zero", "kind": "theorem", "line": 332},
+  {"name": "Nat.log2_sqrt", "kind": "theorem", "line": 337}
  ],
  "private": [],
  "missing": [],
