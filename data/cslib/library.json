@@ -1,6 +1,6 @@
 {
  "schema": "trough-cslib/v1",
- "rev": "8279282593a9c0903f6632ff173309b06808747f",
+ "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
  "readme": [
   "The Lean library for Computer Science.",
   "Official website at <https://www.cslib.io/>.",
@@ -12,13 +12,6 @@
    "role": "Lead maintainer",
    "names": [
     "Fabrizio Montesi"
-   ]
-  },
-  {
-   "role": "Technical leads",
-   "names": [
-    "Alexandre Rademaker",
-    "Sorrachai Yingchareonthawornchai"
    ]
   },
   {
@@ -13936,12 +13929,12 @@
    "copyright": "Christian Reitwiessner",
    "authors": "Christian Reitwiessner",
    "title": "Machines on encoded values",
-   "doc": "Machines see only code words, and the machines for the default encodings of `Cslib.Encoding`\nusually do not depend on the encodings of the components of a value. The complexity of a function\non encoded values is therefore obtained in two steps: a machine computes a function on Boolean\nwords, and this function realizes the function on values in the sense of `Cslib.Encoding.Realizes`.\n\n## Main results\n\n* `Turing.MultiTapeTM.ComputesFunInTimeAndSpace.of_realizes`: a machine that computes a function\n  on Boolean words computes every function realized by it, within the same bounds.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.of_realizes`: a function realized by a computable\n  function on Boolean words is computable within the same bounds.",
+   "doc": "Machines see only code words, and the machines for the default encodings of `Cslib.Encoding`\nusually do not depend on the encodings of the components of a value. The complexity of a function\non encoded values is therefore obtained in two steps: a machine computes a function on Boolean\nwords, and this function realizes the function on values in the sense of `Cslib.Encoding.Realizes`.\n\n## Main results\n\n* `Turing.MultiTapeTM.ComputesFunInTimeAndSpace.of_realizes`: a machine that computes a function\n  on Boolean words computes every function realized by it, within the same bounds.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.of_realizes`: a function realized by a computable\n  function on Boolean words is computable within the same bounds.\n* `Turing.MultiTapeTM.ComputesFunInTimeAndSpace.congr_out`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.congr_out`: the output type and encoding of a\n  computable function can be replaced by ones that yield the same code words.",
    "items": [
     {
      "name": "Turing.MultiTapeTM.ComputesFunInTimeAndSpace.of_realizes",
      "kind": "theorem",
-     "line": 40,
+     "line": 43,
      "doc": "A machine that computes a function `g` on Boolean words computes every function on encoded\nvalues that `g` realizes, within the bounds of `g` taken at the code word of the input.",
      "statement": "theorem ComputesFunInTimeAndSpace.of_realizes {k : ℕ} {State : Type*}\n    {tm : MultiTapeTM k Bool State} (hg : tm.ComputesFunInTimeAndSpace encBits encBits g t s)\n    (h : Realizes g f encIn encOut) :\n    tm.ComputesFunInTimeAndSpace encIn encOut f (fun a => t (encIn a)) (fun a => s (encIn a))",
      "sorry": false
@@ -13949,9 +13942,25 @@
     {
      "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.of_realizes",
      "kind": "theorem",
-     "line": 48,
+     "line": 51,
      "doc": "A function on encoded values that is realized by a computable function `g` on Boolean words is\ncomputable within the bounds of `g`, taken at the code word of the input.",
      "statement": "theorem ComputableInTimeAndSpace.of_realizes (hg : ComputableInTimeAndSpace g encBits encBits t s)\n    (h : Realizes g f encIn encOut) :\n    ComputableInTimeAndSpace f encIn encOut (fun a => t (encIn a)) (fun a => s (encIn a))",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputesFunInTimeAndSpace.congr_out",
+     "kind": "theorem",
+     "line": 59,
+     "doc": "A machine that computes `f` computes every `f'` whose values have the same code words,\npossibly with another output type and encoding, within the same bounds.",
+     "statement": "theorem ComputesFunInTimeAndSpace.congr_out {k : ℕ} {Symbol State : Type*}\n    {tm : MultiTapeTM k Symbol State} {encIn : α ↪ List Symbol} {encOut : β ↪ List Symbol}\n    {encOut' : γ ↪ List Symbol} {f : α → β} {f' : α → γ} {t s : α → ℕ}\n    (h : tm.ComputesFunInTimeAndSpace encIn encOut f t s)\n    (henc : ∀ a, encOut' (f' a) = encOut (f a)) :\n    tm.ComputesFunInTimeAndSpace encIn encOut' f' t s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.congr_out",
+     "kind": "theorem",
+     "line": 69,
+     "doc": "If `f` is computable, then so is every `f'` whose values have the same code words, possibly\nwith another output type and encoding, within the same bounds.",
+     "statement": "theorem ComputableInTimeAndSpace.congr_out {f : α → β} {f' : α → γ} {encOut' : γ ↪ List Bool}\n    {t s : α → ℕ} (h : ComputableInTimeAndSpace f encIn encOut t s)\n    (henc : ∀ a, encOut' (f' a) = encOut (f a)) :\n    ComputableInTimeAndSpace f' encIn encOut' t s",
      "sorry": false
     }
    ]
@@ -13962,7 +13971,7 @@
    "copyright": "Christian Reitwiessner",
    "authors": "Christian Reitwiessner",
    "title": "Complexity of operations on delimited Boolean words",
-   "doc": "The functions `delimit`, `undelimit`, `undelimitOr`, `dropDelimited` and `undelimitAll` are\ncomputable by multitape Turing machines in linear time and zero work space.\nThe constructions use subsequential transducers for `delimit` and `undelimitOr`.\nTaking the empty default gives `undelimit`. Sequential transducers suffice for `dropDelimited`\nand `undelimitAll`.\n\n## Main definitions\n\n* `Cslib.Encoding.undelimitOr` decodes the first word like `Cslib.Encoding.undelimit` and\n  supplies a default on empty input.\n* `Cslib.Encoding.undelimitAll` concatenates all decoded words.\n\n## Main results\n\n* `Cslib.Encoding.undelimitAll_delimit_append` decodes a leading codeword and continues\n  decoding the suffix.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_delimit` bounds the cost of writing a codeword.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_undelimit` and\n  `Turing.MultiTapeTM.computableInTimeAndSpace_undelimitOr` bound the cost of decoding the first\n  word, with a configurable default on empty input for `undelimitOr`.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_dropDelimited` bounds the cost of copying the\n  suffix after the first codeword.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_undelimitAll` bounds the cost of decoding all\n  codewords and concatenating their contents.",
+   "doc": "The functions `delimit`, `undelimit`, `undelimitOr`, `dropDelimited` and `undelimitAll` are\ncomputable by multitape Turing machines in linear time and zero work space.\nThe constructions use subsequential transducers for `delimit` and `undelimitOr`.\nTaking the empty default gives `undelimit`. Sequential transducers suffice for `dropDelimited`\nand `undelimitAll`.\n\n## Main definitions\n\n* `Cslib.Encoding.undelimitOr` decodes the first word like `Cslib.Encoding.undelimit` and\n  supplies a default on empty input.\n* `Cslib.Encoding.undelimitAll` concatenates all decoded words.\n\n## Main results\n\n* `Cslib.Encoding.undelimitAll_delimit_append` decodes a leading codeword and continues\n  decoding the suffix.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.delimit`: encode the output as a delimited word.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.undelimitOr` and\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.undelimit`: decode the first word, with an\n  optional default on empty input.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.dropDelimited`: copy the suffix after the first\n  codeword.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.undelimitAll`: decode and concatenate all\n  codewords.",
    "items": [
     {
      "name": "Cslib.Encoding.undelimitOr",
@@ -14025,55 +14034,55 @@
      "note": "### Writing a delimited word"
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_delimit",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.delimit",
      "kind": "theorem",
-     "line": 103,
-     "doc": "Writing a delimited code is computable in linear time and zero work space.",
-     "statement": "theorem computableInTimeAndSpace_delimit :\n    ComputableInTimeAndSpace delimit encBits encBits (fun w => 3 * w.length + 2) (fun _ => 0)",
+     "line": 104,
+     "doc": "A function computable with some output encoding is computable with the delimited output\nencoding, in at most twice the time plus one step, and in the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.delimit {α β : Type*} {f : α → β} {encIn : α ↪ List Bool}\n    {encOut : β ↪ List Bool} {t s : α → ℕ} (h : ComputableInTimeAndSpace f encIn encOut t s) :\n    ComputableInTimeAndSpace f encIn (encDelimited encOut) (fun a => 2 * t a + 1) s",
      "sorry": false
     },
     {
-     "line": 108,
+     "line": 110,
      "note": "### The word whose delimited code starts the input"
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_undelimitOr",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.undelimitOr",
      "kind": "theorem",
-     "line": 151,
-     "doc": "`undelimitOr e` is computable in linear time and zero space.",
-     "statement": "theorem computableInTimeAndSpace_undelimitOr (e : List Bool) :\n    ComputableInTimeAndSpace (undelimitOr e) encBits encBits\n      (fun w => 2 * w.length + e.length + 1) (fun _ => 0)",
+     "line": 157,
+     "doc": "Decoding the first delimited word of a computable output adds at most the length of the\ndefault `e` to the time bound, and uses the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.undelimitOr (h : ComputableInTimeAndSpace f encIn encOut t s)\n    (e : List Bool) (henc : ∀ a, undelimitOr e (encOut (f a)) = encOut' (f' a)) :\n    ComputableInTimeAndSpace f' encIn encOut' (fun a => t a + e.length) s",
      "sorry": false
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_undelimit",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.undelimit",
      "kind": "theorem",
-     "line": 159,
-     "doc": "`undelimit` is computable in linear time and zero space.",
-     "statement": "theorem computableInTimeAndSpace_undelimit :\n    ComputableInTimeAndSpace undelimit encBits encBits (fun w => 2 * w.length + 1)\n      (fun _ => 0)",
+     "line": 166,
+     "doc": "Decoding the first delimited word of a computable output preserves both bounds.",
+     "statement": "theorem ComputableInTimeAndSpace.undelimit (h : ComputableInTimeAndSpace f encIn encOut t s)\n    (henc : ∀ a, undelimit (encOut (f a)) = encOut' (f' a)) :\n    ComputableInTimeAndSpace f' encIn encOut' t s",
      "sorry": false
     },
     {
-     "line": 164,
+     "line": 171,
      "note": "### What follows the first delimited code"
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_dropDelimited",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.dropDelimited",
      "kind": "theorem",
-     "line": 199,
-     "doc": "`dropDelimited` is computable in linear time and zero space.",
-     "statement": "theorem computableInTimeAndSpace_dropDelimited :\n    ComputableInTimeAndSpace dropDelimited encBits encBits (fun w => 2 * w.length + 1)\n      (fun _ => 0)",
+     "line": 206,
+     "doc": "Dropping the first delimited word of a computable output preserves both bounds.",
+     "statement": "theorem ComputableInTimeAndSpace.dropDelimited (h : ComputableInTimeAndSpace f encIn encOut t s)\n    (henc : ∀ a, dropDelimited (encOut (f a)) = encOut' (f' a)) :\n    ComputableInTimeAndSpace f' encIn encOut' t s",
      "sorry": false
     },
     {
-     "line": 206,
+     "line": 214,
      "note": "### All delimited codes"
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_undelimitAll",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.undelimitAll",
      "kind": "theorem",
-     "line": 228,
-     "doc": "`undelimitAll` is computable in linear time and zero space.",
-     "statement": "theorem computableInTimeAndSpace_undelimitAll :\n    ComputableInTimeAndSpace undelimitAll encBits encBits (fun w => 2 * w.length + 1)\n      (fun _ => 0)",
+     "line": 236,
+     "doc": "Decoding and concatenating all delimited words of a computable output preserves both bounds.",
+     "statement": "theorem ComputableInTimeAndSpace.undelimitAll (h : ComputableInTimeAndSpace f encIn encOut t s)\n    (henc : ∀ a, undelimitAll (encOut (f a)) = encOut' (f' a)) :\n    ComputableInTimeAndSpace f' encIn encOut' t s",
      "sorry": false
     }
    ]
@@ -14084,30 +14093,120 @@
    "copyright": "Christian Reitwiessner",
    "authors": "Christian Reitwiessner",
    "title": "Complexity of operations on the first bit of a Boolean word",
-   "doc": "A multitape Turing machine computes `headCases e g keep` in linear time and zero work space.\nThis function is useful when reading a sum tag or the least significant bit of a number.\nThe construction uses a subsequential transducer that reads the first bit to decide whether to copy\nor discard the tail.\n\n## Main definitions\n\n* `Cslib.Encoding.headCases` replaces the first bit with a word and uses that bit to decide\n  whether to copy the remaining input. It returns a supplied default on empty input.\n\n## Main results\n\n* `Cslib.Encoding.length_headCases_le` bounds the output length by the input length plus the\n  maximum length of the default and the two replacement words.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_headCases` bounds the running time by twice the\n  input length plus a constant depending on `e` and `g`, using zero work space.",
+   "doc": "A multitape Turing machine computes `headCases e g keep` in linear time and zero work space.\nThis function is useful when reading a sum tag or the least significant bit of a number.\nThe construction uses a subsequential transducer that reads the first bit to decide whether to copy\nor discard the tail.\n\n## Main definitions\n\n* `Cslib.Encoding.headCases` replaces the first bit with a word and uses that bit to decide\n  whether to copy the remaining input. It returns a supplied default on empty input.\n\n## Main results\n\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.headCases` replaces or removes the first bit\n  of computable output and optionally discards the suffix.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.headCases_add` gives an additive time bound\n  when each branch that copies the suffix replaces the first bit with at most one bit.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.cons` prepends one bit to computable output\n  in time at most `2 * t + 1` and with the same space bound.",
    "items": [
     {
      "name": "Cslib.Encoding.headCases",
      "kind": "def",
-     "line": 40,
+     "line": 41,
      "doc": "Return `e` on empty input. Otherwise replace the first bit `b` with `g b` and\ncopy the tail if `keep b` is true.",
      "statement": "def headCases (e : List Bool) (g : Bool → List Bool) (keep : Bool → Bool) : List Bool → List Bool",
      "sorry": false
     },
     {
-     "name": "Cslib.Encoding.length_headCases_le",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.headCases",
      "kind": "theorem",
-     "line": 50,
-     "doc": "The output is at most as long as the input plus the longest of `e`, `g false` and\n`g true`.",
-     "statement": "theorem length_headCases_le (w : List Bool) :\n    (headCases e g keep w).length ≤\n      w.length + max e.length (max (g false).length (g true).length)",
+     "line": 95,
+     "doc": "Apply `headCases e g keep` to a computable output. Replacements on the copying branches\ncontribute to the time factor, and replacements on the discarding branches or on empty output\ncontribute only to the additive term.",
+     "statement": "theorem ComputableInTimeAndSpace.headCases {α β γ : Type*} {f : α → β} {f' : α → γ}\n    {encIn : α ↪ List Bool} {encOut : β ↪ List Bool} {encOut' : γ ↪ List Bool} {t s : α → ℕ}\n    (h : ComputableInTimeAndSpace f encIn encOut t s)\n    (e : List Bool) (g : Bool → List Bool) (keep : Bool → Bool) {m l : ℕ}\n    (hg : ∀ b, (g b).length ≤ if keep b then max 1 m else l) (he : e.length ≤ l)\n    (henc : ∀ a, headCases e g keep (encOut (f a)) = encOut' (f' a)) :\n    ComputableInTimeAndSpace f' encIn encOut' (fun a => max 1 m * t a + l) s",
      "sorry": false
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_headCases",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.headCases_add",
      "kind": "theorem",
-     "line": 93,
-     "doc": "`headCases e g keep` is computable in linear time and zero space.",
-     "statement": "theorem computableInTimeAndSpace_headCases (e : List Bool) (g : Bool → List Bool)\n    (keep : Bool → Bool) :\n    ComputableInTimeAndSpace (headCases e g keep) encBits encBits\n      (fun w => 2 * w.length + max e.length (max (g false).length (g true).length) + 1)\n      (fun _ => 0)",
+     "line": 110,
+     "doc": "If the copying branches replace the first bit with at most one bit, only the final output\nadds to the time bound.",
+     "statement": "theorem ComputableInTimeAndSpace.headCases_add {α β γ : Type*} {f : α → β} {f' : α → γ}\n    {encIn : α ↪ List Bool} {encOut : β ↪ List Bool} {encOut' : γ ↪ List Bool} {t s : α → ℕ}\n    (h : ComputableInTimeAndSpace f encIn encOut t s)\n    (e : List Bool) (g : Bool → List Bool) (keep : Bool → Bool) {l : ℕ}\n    (hg : ∀ b, (g b).length ≤ if keep b then 1 else l) (he : e.length ≤ l)\n    (henc : ∀ a, Cslib.Encoding.headCases e g keep (encOut (f a)) = encOut' (f' a)) :\n    ComputableInTimeAndSpace f' encIn encOut' (fun a => t a + l) s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.cons",
+     "kind": "theorem",
+     "line": 121,
+     "doc": "Prepending one bit to the output of a computable function takes time at most `2 * t + 1`\nand preserves its space bound.",
+     "statement": "theorem ComputableInTimeAndSpace.cons {α β γ : Type*} {f : α → β} {f' : α → γ}\n    {encIn : α ↪ List Bool} {encOut : β ↪ List Bool} {encOut' : γ ↪ List Bool} {t s : α → ℕ}\n    (h : ComputableInTimeAndSpace f encIn encOut t s) (b : Bool)\n    (henc : ∀ a, encOut' (f' a) = b :: encOut (f a)) :\n    ComputableInTimeAndSpace f' encIn encOut' (fun a => 2 * t a + 1) s",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "Cslib.Computability.Machines.Turing.MultiTape.Encodings.List",
+   "file": "Cslib/Computability/Machines/Turing/MultiTape/Encodings/List.lean",
+   "copyright": "Christian Reitwiessner",
+   "authors": "Christian Reitwiessner",
+   "title": "Complexity of lists",
+   "doc": "The accessors of the list encoding `Cslib.Encoding.encList` are computable in linear time and zero\nspace, independently of the encoding of the elements. Lists are built from machines that compute\ntheir parts from the same input.\n\n## Main results\n\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.list_cons`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.list_append`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.list_singleton`: building lists from computable\n  functions.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.list_tail`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.list_headD`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.list_flatten`: accessors of a computable list.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.list_isEmpty`: the emptiness test.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_list_isEmpty`: the emptiness test of the input, in\n  constant time.",
+   "items": [
+    {
+     "line": 45,
+     "note": "### Constructors"
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.list_cons",
+     "kind": "theorem",
+     "line": 50,
+     "doc": "Prepending a computable element to a computable list is computable in time `4 * t₁ + t₂ + 4`\nand space `3 * (s₁ + s₂)`: the machine for the element runs with its output delimited, the input\nis rewound, and the machine for the list appends its output.",
+     "statement": "theorem ComputableInTimeAndSpace.list_cons {f₁ : γ → α} {f₂ : γ → List α} {t₁ t₂ s₁ s₂ : γ → ℕ}\n    (h₁ : ComputableInTimeAndSpace f₁ encIn enc t₁ s₁)\n    (h₂ : ComputableInTimeAndSpace f₂ encIn (encList enc) t₂ s₂) :\n    ComputableInTimeAndSpace (fun x => f₁ x :: f₂ x) encIn (encList enc)\n      (fun x => 4 * t₁ x + t₂ x + 4) (fun x => 3 * (s₁ x + s₂ x))",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.list_append",
+     "kind": "theorem",
+     "line": 59,
+     "doc": "Concatenating two computable lists is computable in time `2 * t₁ + t₂ + 2` and space\n`3 * (s₁ + s₂)`: the codes of the lists are concatenated.",
+     "statement": "theorem ComputableInTimeAndSpace.list_append {f₁ f₂ : γ → List α} {t₁ t₂ s₁ s₂ : γ → ℕ}\n    (h₁ : ComputableInTimeAndSpace f₁ encIn (encList enc) t₁ s₁)\n    (h₂ : ComputableInTimeAndSpace f₂ encIn (encList enc) t₂ s₂) :\n    ComputableInTimeAndSpace (fun x => f₁ x ++ f₂ x) encIn (encList enc)\n      (fun x => 2 * t₁ x + t₂ x + 2) (fun x => 3 * (s₁ x + s₂ x))",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.list_singleton",
+     "kind": "theorem",
+     "line": 68,
+     "doc": "The list with one computable element is computable in time `2 * t + 1` and space `s`: its\ncode is the delimited code of the element.",
+     "statement": "theorem ComputableInTimeAndSpace.list_singleton {f : γ → α} {t s : γ → ℕ}\n    (h : ComputableInTimeAndSpace f encIn enc t s) :\n    ComputableInTimeAndSpace (fun x => [f x]) encIn (encList enc) (fun x => 2 * t x + 1) s",
+     "sorry": false
+    },
+    {
+     "line": 73,
+     "note": "### Accessors"
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.list_tail",
+     "kind": "theorem",
+     "line": 76,
+     "doc": "Taking the tail of a computable list preserves both bounds.",
+     "statement": "theorem ComputableInTimeAndSpace.list_tail {f : γ → List α} {t s : γ → ℕ}\n    (h : ComputableInTimeAndSpace f encIn (encList enc) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).tail) encIn (encList enc) t s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.list_headD",
+     "kind": "theorem",
+     "line": 84,
+     "doc": "Taking the head of a computable list adds at most the length of the code of the default\n`d` to the time bound and uses the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.list_headD {f : γ → List α} {t s : γ → ℕ} (d : α)\n    (h : ComputableInTimeAndSpace f encIn (encList enc) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).headD d) encIn enc\n      (fun x => t x + (enc d).length) s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.list_flatten",
+     "kind": "theorem",
+     "line": 92,
+     "doc": "Flattening a computable list of lists preserves both bounds.",
+     "statement": "theorem ComputableInTimeAndSpace.list_flatten {f : γ → List (List α)} {t s : γ → ℕ}\n    (h : ComputableInTimeAndSpace f encIn (encList (encList enc)) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).flatten) encIn (encList enc) t s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.list_isEmpty",
+     "kind": "theorem",
+     "line": 100,
+     "doc": "Testing a computable list for emptiness adds at most one step and uses the same space: only\nthe first bit of its code is inspected.",
+     "statement": "theorem ComputableInTimeAndSpace.list_isEmpty {f : γ → List α} {t s : γ → ℕ}\n    (h : ComputableInTimeAndSpace f encIn (encList enc) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).isEmpty) encIn encBool (fun x => t x + 1) s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_list_isEmpty",
+     "kind": "theorem",
+     "line": 114,
+     "doc": "The emptiness test is computable in constant time and zero space, since it is constant except\non the empty list.",
+     "statement": "theorem computableInTimeAndSpace_list_isEmpty :\n    ComputableInTimeAndSpaceOfLength (List.isEmpty : List α → Bool) (encList enc) encBool\n      (fun _ => 4) 0",
      "sorry": false
     }
    ]
@@ -14118,16 +14217,16 @@
    "copyright": "Christian Reitwiessner",
    "authors": "Christian Reitwiessner",
    "title": "Complexity of basic operations on natural numbers",
-   "doc": "Relative to the binary encoding `Cslib.Encoding.encNat`, which has the least significant bit\nfirst, the successor, the predecessor, halving and the parity are computable in linear time and\nzero space. The successor and the predecessor are computed by subsequential transducers, since\nthe carry and the borrow run in reading order.\n\nA borrow that reaches the most significant bit turns it into a leading zero, which has to be\ndropped. The transducer for the predecessor therefore delays the bit that ends the borrow by one\nsymbol, and drops it at the end of the input.\n\n## Main definitions\n\n* `Cslib.Encoding.bitsSucc`: the successor on binary words.\n* `Cslib.Encoding.bitsPred`: the predecessor on binary words.\n\n## Main results\n\n* `Cslib.Encoding.bitsSucc_encNat`, `Cslib.Encoding.bitsPred_encNat`: these are the successor and\n  the predecessor on codes of natural numbers.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_nat_succ`: the successor.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_nat_pred`: the predecessor.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_nat_div_two`: halving.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_nat_bodd`: the parity.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_nat_decide_eq_zero`: the test for zero.",
+   "doc": "Relative to the binary encoding `Cslib.Encoding.encNat`, which has the least significant bit\nfirst, the successor, the predecessor, halving, the parity and the test for zero are computable in\nlinear time and zero space. The successor and the predecessor are computed by subsequential\ntransducers, since the carry and the borrow run in reading order.\n\nA borrow that reaches the most significant bit turns it into a leading zero, which has to be\ndropped. The transducer for the predecessor therefore buffers the bit that ends the borrow,\nemits it only if another bit follows, and buffers each subsequent bit until the next transition\nor the end of the input.\n\n## Main definitions\n\n* `Cslib.Encoding.bitsSucc`: the successor on binary words.\n* `Cslib.Encoding.bitsPred`: the predecessor on binary words.\n\n## Main results\n\n* `Cslib.Encoding.bitsSucc_encNat`, `Cslib.Encoding.bitsPred_encNat`: these are the successor and\n  the predecessor on codes of natural numbers.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_succ`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_pred`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_div_two`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_bodd`: operations on a computable output.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_decide_eq_zero`: the test for zero.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_nat_decide_eq_zero`: the test of the input for zero,\n  in constant time.",
    "items": [
     {
-     "line": 45,
+     "line": 49,
      "note": "### The successor on codes"
     },
     {
      "name": "Cslib.Encoding.bitsSucc",
      "kind": "def",
-     "line": 49,
+     "line": 53,
      "doc": "The successor on binary words, least significant bit first.",
      "statement": "def bitsSucc : List Bool → List Bool",
      "sorry": false
@@ -14135,7 +14234,7 @@
     {
      "name": "Cslib.Encoding.length_bitsSucc_le",
      "kind": "theorem",
-     "line": 54,
+     "line": 58,
      "doc": "",
      "statement": "theorem length_bitsSucc_le (w : List Bool) : (bitsSucc w).length ≤ w.length + 1",
      "sorry": false
@@ -14143,19 +14242,19 @@
     {
      "name": "Cslib.Encoding.bitsSucc_encNat",
      "kind": "theorem",
-     "line": 58,
+     "line": 62,
      "doc": "`bitsSucc` is the successor on codes of natural numbers.",
      "statement": "theorem bitsSucc_encNat (n : ℕ) : bitsSucc (encNat n) = encNat (n + 1)",
      "sorry": false
     },
     {
-     "line": 66,
+     "line": 70,
      "note": "### The predecessor on codes"
     },
     {
      "name": "Cslib.Encoding.bitsPred",
      "kind": "def",
-     "line": 76,
+     "line": 80,
      "doc": "The predecessor on binary words, least significant bit first, with the empty word and hence\nzero mapped to itself. A borrow that reaches the last bit removes it, so that codes without leading\nzeros are mapped to such codes.\n\nThis is the predecessor of the value only on the empty word and on words that contain `true`: on a\nnon-empty word of `false` bits, which is zero written with leading zeros, the borrow never ends and\nevery bit becomes `true`.",
      "statement": "def bitsPred : List Bool → List Bool",
      "sorry": false
@@ -14163,7 +14262,7 @@
     {
      "name": "Cslib.Encoding.length_bitsPred_le",
      "kind": "theorem",
-     "line": 82,
+     "line": 86,
      "doc": "",
      "statement": "theorem length_bitsPred_le (w : List Bool) : (bitsPred w).length ≤ w.length",
      "sorry": false
@@ -14171,69 +14270,229 @@
     {
      "name": "Cslib.Encoding.bitsPred_encNat",
      "kind": "theorem",
-     "line": 86,
+     "line": 90,
      "doc": "`bitsPred` is the predecessor on codes of natural numbers.",
      "statement": "theorem bitsPred_encNat (n : ℕ) : bitsPred (encNat n) = encNat (n - 1)",
      "sorry": false
     },
     {
-     "line": 102,
+     "line": 106,
      "note": "### Machines"
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_bitsSucc",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_succ",
      "kind": "theorem",
-     "line": 124,
-     "doc": "`bitsSucc` is computable in linear time and zero space.",
-     "statement": "theorem computableInTimeAndSpace_bitsSucc :\n    ComputableInTimeAndSpaceOfLength bitsSucc encBits encBits (2 * · + 2) 0",
+     "line": 125,
+     "doc": "Taking the successor of a computable number adds at most one step and uses the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.nat_succ\n    (h : ComputableInTimeAndSpace f encIn encNat t s := by exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => f x + 1) encIn encNat (fun x => t x + 1) s",
      "sorry": false
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_nat_succ",
-     "kind": "theorem",
-     "line": 130,
-     "doc": "The successor is computable in linear time and zero space.",
-     "statement": "theorem computableInTimeAndSpace_nat_succ :\n    ComputableInTimeAndSpaceOfLength (· + 1) encNat encNat (2 * · + 2) 0",
-     "sorry": false
-    },
-    {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_bitsPred",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_pred",
      "kind": "theorem",
      "line": 169,
-     "doc": "`bitsPred` is computable in linear time and zero space.",
-     "statement": "theorem computableInTimeAndSpace_bitsPred :\n    ComputableInTimeAndSpaceOfLength bitsPred encBits encBits (2 * · + 1) 0",
+     "doc": "Taking the predecessor of a computable number adds at most one step and uses the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.nat_pred\n    (h : ComputableInTimeAndSpace f encIn encNat t s := by exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => f x - 1) encIn encNat (fun x => t x + 1) s",
      "sorry": false
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_nat_pred",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_div_two",
      "kind": "theorem",
-     "line": 176,
-     "doc": "The predecessor is computable in linear time and zero space.",
-     "statement": "theorem computableInTimeAndSpace_nat_pred :\n    ComputableInTimeAndSpaceOfLength (· - 1) encNat encNat (2 * · + 1) 0",
+     "line": 178,
+     "doc": "Halving a computable number preserves both bounds: it drops the least significant bit.",
+     "statement": "theorem ComputableInTimeAndSpace.nat_div_two\n    (h : ComputableInTimeAndSpace f encIn encNat t s := by exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => f x / 2) encIn encNat t s",
      "sorry": false
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_nat_div_two",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_bodd",
      "kind": "theorem",
-     "line": 181,
-     "doc": "Halving is computable in linear time and zero space: it drops the least significant bit.",
-     "statement": "theorem computableInTimeAndSpace_nat_div_two :\n    ComputableInTimeAndSpaceOfLength (· / 2) encNat encNat (2 * · + 1) 0",
+     "line": 187,
+     "doc": "Taking the parity of a computable number adds at most one step and uses the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.nat_bodd\n    (h : ComputableInTimeAndSpace f encIn encNat t s := by exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).bodd) encIn encBool (fun x => t x + 1) s",
      "sorry": false
     },
     {
-     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_nat_bodd",
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_decide_eq_zero",
      "kind": "theorem",
-     "line": 188,
-     "doc": "The parity is computable in linear time and zero space: it is the least significant bit.",
-     "statement": "theorem computableInTimeAndSpace_nat_bodd :\n    ComputableInTimeAndSpaceOfLength Nat.bodd encNat encBool (2 * · + 2) 0",
+     "line": 197,
+     "doc": "Testing a computable number for zero adds at most one step and uses the same space: only the\nfirst bit of its code is inspected.",
+     "statement": "theorem ComputableInTimeAndSpace.nat_decide_eq_zero\n    (h : ComputableInTimeAndSpace f encIn encNat t s := by exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => decide (f x = 0)) encIn encBool (fun x => t x + 1) s",
      "sorry": false
     },
     {
      "name": "Turing.MultiTapeTM.computableInTimeAndSpace_nat_decide_eq_zero",
      "kind": "theorem",
-     "line": 197,
+     "line": 210,
      "doc": "The test for zero is computable in constant time and zero space, since it is constant except\non zero.",
      "statement": "theorem computableInTimeAndSpace_nat_decide_eq_zero :\n    ComputableInTimeAndSpaceOfLength (fun n : ℕ => decide (n = 0)) encNat encBool\n      (fun _ => 4) 0",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Prod",
+   "file": "Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean",
+   "copyright": "Christian Reitwiessner",
+   "authors": "Christian Reitwiessner",
+   "title": "Complexity of pairs",
+   "doc": "The components of a pair and the first component of a dependent pair are obtained from the code of\nthe pair in linear time and zero space, independently of the encodings of the components. A pair\nis formed from two machines that compute its components from the same input.\n\n## Main results\n\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_fst`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_snd`: the components of a computable pair,\n  within the bounds of the pair.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.sigma_fst`: the first component of a\n  computable dependent pair.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_mk`: pairing two computable functions.",
+   "items": [
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_fst",
+     "kind": "theorem",
+     "line": 39,
+     "doc": "The first component of a computable pair is computable within the same bounds.",
+     "statement": "theorem ComputableInTimeAndSpace.prod_fst {f : γ → α × β} {encIn : γ ↪ List Bool} {t s : γ → ℕ}\n    (h : ComputableInTimeAndSpace f encIn (encProd enc₁ enc₂) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).1) encIn enc₁ t s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_snd",
+     "kind": "theorem",
+     "line": 46,
+     "doc": "The second component of a computable pair is computable within the same bounds.",
+     "statement": "theorem ComputableInTimeAndSpace.prod_snd {f : γ → α × β} {encIn : γ ↪ List Bool} {t s : γ → ℕ}\n    (h : ComputableInTimeAndSpace f encIn (encProd enc₁ enc₂) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).2) encIn enc₂ t s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sigma_fst",
+     "kind": "theorem",
+     "line": 53,
+     "doc": "The first component of a computable dependent pair is computable within the same bounds.",
+     "statement": "theorem ComputableInTimeAndSpace.sigma_fst {δ : α → Type*} {encδ : ∀ a, δ a ↪ List Bool}\n    {f : γ → Sigma δ} {encIn : γ ↪ List Bool} {t s : γ → ℕ}\n    (h : ComputableInTimeAndSpace f encIn (encSigma enc₁ encδ) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).1) encIn enc₁ t s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_mk",
+     "kind": "theorem",
+     "line": 63,
+     "doc": "Pairing two computable functions is computable in time `4 * t₁ + t₂ + 4` and space\n`3 * (s₁ + s₂)`: the first machine runs with its output delimited, the input is rewound, and the\nsecond machine appends its output.",
+     "statement": "theorem ComputableInTimeAndSpace.prod_mk {f₁ : γ → α} {f₂ : γ → β} {encIn : γ ↪ List Bool}\n    {t₁ t₂ s₁ s₂ : γ → ℕ} (h₁ : ComputableInTimeAndSpace f₁ encIn enc₁ t₁ s₁)\n    (h₂ : ComputableInTimeAndSpace f₂ encIn enc₂ t₂ s₂) :\n    ComputableInTimeAndSpace (fun x => (f₁ x, f₂ x)) encIn (encProd enc₁ enc₂)\n      (fun x => 4 * t₁ x + t₂ x + 4) (fun x => 3 * (s₁ x + s₂ x))",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Sum",
+   "file": "Cslib/Computability/Machines/Turing/MultiTape/Encodings/Sum.lean",
+   "copyright": "Christian Reitwiessner",
+   "authors": "Christian Reitwiessner",
+   "title": "Complexity of sums and options",
+   "doc": "The accessors of the sum and option encodings `Cslib.Encoding.encSum` and\n`Cslib.Encoding.encOption` only inspect or change the tag bit of a code word. They are computable\nin linear time and zero space, independently of the encodings of the components. The constructors\nprepend a tag bit to the output of a machine computing the component. All accessors also apply to\ncomputed outputs, so they can be chained.\n\n## Main results\n\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_inl`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_inr`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.option_some`: the constructors, applied to a\n  computable function.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_isLeft`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_isRight`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.option_isSome`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.option_isNone`: the tests.\n* `Turing.MultiTapeTM.computableInTimeAndSpace_option_isSome`,\n  `Turing.MultiTapeTM.computableInTimeAndSpace_option_isNone`: the tests of the input, in constant\n  time.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_swap`: swapping the components of a sum.\n* `Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_getLeft?`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_getRight?`,\n  `Turing.MultiTapeTM.ComputableInTimeAndSpace.option_getD`: the partial accessors.",
+   "items": [
+    {
+     "line": 51,
+     "note": "### Constructors"
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_inl",
+     "kind": "theorem",
+     "line": 55,
+     "doc": "`Sum.inl` of a computable function prepends the left tag to its output, in time at\nmost `2 * t + 1` and the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.sum_inl {f : γ → α}\n    (h : ComputableInTimeAndSpace f encIn enc₁ t s) :\n    ComputableInTimeAndSpace (fun x => (Sum.inl (f x) : α ⊕ β)) encIn (encSum enc₁ enc₂)\n      (fun x => 2 * t x + 1) s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_inr",
+     "kind": "theorem",
+     "line": 63,
+     "doc": "`Sum.inr` of a computable function prepends the right tag to its output, in time at\nmost `2 * t + 1` and the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.sum_inr {f : γ → β}\n    (h : ComputableInTimeAndSpace f encIn enc₂ t s) :\n    ComputableInTimeAndSpace (fun x => (Sum.inr (f x) : α ⊕ β)) encIn (encSum enc₁ enc₂)\n      (fun x => 2 * t x + 1) s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.option_some",
+     "kind": "theorem",
+     "line": 71,
+     "doc": "`some` of a computable function prepends the presence tag to its output, in time at most\n`2 * t + 1` and the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.option_some {f : γ → α}\n    (h : ComputableInTimeAndSpace f encIn enc₁ t s) :\n    ComputableInTimeAndSpace (fun x => some (f x)) encIn (encOption enc₁)\n      (fun x => 2 * t x + 1) s",
+     "sorry": false
+    },
+    {
+     "line": 77,
+     "note": "### Sums"
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_isLeft",
+     "kind": "theorem",
+     "line": 80,
+     "doc": "Applying `Sum.isLeft` to a computable sum adds at most one step and uses the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.sum_isLeft {f : γ → α ⊕ β}\n    (h : ComputableInTimeAndSpace f encIn (encSum enc₁ enc₂) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).isLeft) encIn encBool (fun x => t x + 1) s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_isRight",
+     "kind": "theorem",
+     "line": 88,
+     "doc": "Applying `Sum.isRight` to a computable sum adds at most one step and uses the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.sum_isRight {f : γ → α ⊕ β}\n    (h : ComputableInTimeAndSpace f encIn (encSum enc₁ enc₂) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).isRight) encIn encBool (fun x => t x + 1) s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_swap",
+     "kind": "theorem",
+     "line": 96,
+     "doc": "Applying `Sum.swap` to a computable sum preserves both bounds.",
+     "statement": "theorem ComputableInTimeAndSpace.sum_swap {f : γ → α ⊕ β}\n    (h : ComputableInTimeAndSpace f encIn (encSum enc₁ enc₂) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).swap) encIn (encSum enc₂ enc₁) t s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_getLeft?",
+     "kind": "theorem",
+     "line": 104,
+     "doc": "Applying `Sum.getLeft?` to a computable sum adds at most one step and uses the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.sum_getLeft? {f : γ → α ⊕ β}\n    (h : ComputableInTimeAndSpace f encIn (encSum enc₁ enc₂) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).getLeft?) encIn (encOption enc₁)\n      (fun x => t x + 1) s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_getRight?",
+     "kind": "theorem",
+     "line": 113,
+     "doc": "Applying `Sum.getRight?` to a computable sum adds at most one step and uses the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.sum_getRight? {f : γ → α ⊕ β}\n    (h : ComputableInTimeAndSpace f encIn (encSum enc₁ enc₂) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).getRight?) encIn (encOption enc₂)\n      (fun x => t x + 1) s",
+     "sorry": false
+    },
+    {
+     "line": 121,
+     "note": "### Options"
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.option_isSome",
+     "kind": "theorem",
+     "line": 125,
+     "doc": "Applying `Option.isSome` to a computable option adds at most one step and uses the same\nspace.",
+     "statement": "theorem ComputableInTimeAndSpace.option_isSome {f : γ → Option α}\n    (h : ComputableInTimeAndSpace f encIn (encOption enc₁) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).isSome) encIn encBool (fun x => t x + 1) s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.option_isNone",
+     "kind": "theorem",
+     "line": 134,
+     "doc": "Applying `Option.isNone` to a computable option adds at most one step and uses the same\nspace.",
+     "statement": "theorem ComputableInTimeAndSpace.option_isNone {f : γ → Option α}\n    (h : ComputableInTimeAndSpace f encIn (encOption enc₁) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).isNone) encIn encBool (fun x => t x + 1) s",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_option_isSome",
+     "kind": "theorem",
+     "line": 143,
+     "doc": "`Option.isSome` is computable in constant time and zero space, since it is constant except on\n`none`.",
+     "statement": "theorem computableInTimeAndSpace_option_isSome :\n    ComputableInTimeAndSpaceOfLength (Option.isSome : Option α → Bool) (encOption enc₁) encBool\n      (fun _ => 5) 0",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.computableInTimeAndSpace_option_isNone",
+     "kind": "theorem",
+     "line": 151,
+     "doc": "`Option.isNone` is computable in constant time and zero space, since it is constant except on\n`none`.",
+     "statement": "theorem computableInTimeAndSpace_option_isNone :\n    ComputableInTimeAndSpaceOfLength (Option.isNone : Option α → Bool) (encOption enc₁) encBool\n      (fun _ => 5) 0",
+     "sorry": false
+    },
+    {
+     "name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.option_getD",
+     "kind": "theorem",
+     "line": 159,
+     "doc": "Applying `Option.getD` to a computable option adds at most the length of the code of the\ndefault `d` to the time bound and uses the same space.",
+     "statement": "theorem ComputableInTimeAndSpace.option_getD {f : γ → Option α} (d : α)\n    (h : ComputableInTimeAndSpace f encIn (encOption enc₁) t s := by\n      exact computableInTimeAndSpace_id) :\n    ComputableInTimeAndSpace (fun x => (f x).getD d) encIn enc₁\n      (fun x => t x + (enc₁ d).length) s",
      "sorry": false
     }
    ]
@@ -16798,6 +17057,180 @@
      "line": 239,
      "doc": "Every defined operation under `Semantics.exact` evaluates identically under\n`Semantics.totalNat`.",
      "statement": "theorem Semantics.exact_refines_totalNat : Semantics.exact.Refines Semantics.totalNat",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "Cslib.Computability.PetriNet.Basic",
+   "file": "Cslib/Computability/PetriNet/Basic.lean",
+   "copyright": "Franck Cassez",
+   "authors": "Franck Cassez",
+   "title": "Weighted P/T nets",
+   "doc": "Provides basic definitions for a weighted place/transition net (weighted P/T\nnet for short)\n\n`N = (P, T, pre, post)`,\n\nwhere `P` and `T` are the types of places and transitions, and\n`pre, post : P → T → ℕ` are the pre- and post-incidence functions.\nA zero value of `pre` or `post` denotes the absence of the corresponding arc;\nit does not represent an existing arc of weight zero.\n\nA state of the net is given by a *marking*, which assigns a natural number of\ntokens to each place, i.e. a function `P → ℕ`.\n\nThe state of the net changes by *firing* transitions.\n\nIf a marking contains at least `pre p t` tokens in each place `p`, then the\ntransition `t` is *enabled* and can *fire*.\n\nFiring a transition `t` consumes `pre p t` tokens from each place `p` and\nproduces `post p t` tokens in each place `p`.\nThe result of firing a transition `t` at a marking `M` is the marking `M'`\ngiven by\n\n```text\nforall p, M' p = M p - pre p t + post p t.\n```\n\nThis module contains only the one-step semantics of a net. Firing\nsequences and reachability are defined in `PetriNets.Reachability`.\n\n## Example\n\nA net is usually depicted as a bipartite graph with places (circles) and\ntransitions (squares), and weighted arcs connecting them.\nConsider a net with two places `p₁`, `p₂` and one transition `t`:\n\n```text\n               2          1\n       ( p₁ ) ───▶ [ t ] ───▶ ( p₂ )\n```\n\nThe transition `t` consumes two tokens from `p₁` and produces one token in\n`p₂`. It is enabled in any marking `(x, y)` with `x ≥ 2`, and firing it\nproduces the marking `(x - 2, y + 1)`. It is not enabled at `(1, 0)`, because\n`p₁` does not contain enough tokens.\n\nThis net corresponds to the tuple `(P, T, pre, post)` with:\n\n- `P = {p₁, p₂}`\n- `T = {t}`\n- `pre` and `post` given by\n\n```text\npre p₁ t = 2      post p₁ t = 0\npre p₂ t = 0      post p₂ t = 1.\n```\n\n## References\n\n* W. Reisig, *Understanding Petri Nets: Modeling Techniques, Analysis Methods,\n  Case Studies*, Springer, 2013, especially \"The Basic Concepts\", pp. 13–24.\n  DOI: 10.1007/978-3-642-33278-4.\n* T. Murata, \"Petri Nets: Properties, Analysis and Applications\",\n  *Proceedings of the IEEE* 77(4), 1989, pp. 541–580, especially Section II\n  for weighted nets, markings, enabling, and firing.\n  DOI: 10.1109/5.24143.",
+   "items": [
+    {
+     "line": 87,
+     "note": "## Nets and markings"
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet",
+     "kind": "structure",
+     "line": 95,
+     "doc": "A weighted P/T net represented by its pre- and post-incidence functions.\n\n`pre p t` is the number of tokens consumed from place `p` when transition `t`\nfires. `post p t` is the number of tokens produced in `p`.\nIn either function, zero denotes the absence of consumption or production of tokens.",
+     "statement": "structure WeightedNet (P : Type*) (T : Type*) where\n  /-- The number of tokens consumed at each place by each transition. -/\n  pre : P → T → ℕ\n  /-- The number of tokens produced at each place by each transition. -/\n  post : P → T → ℕ",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.Marking",
+     "kind": "abbrev",
+     "line": 104,
+     "doc": "A marking assigns a token count to each place.\n\nIt is the state of a net: the distribution of tokens across its places.",
+     "statement": "abbrev Marking (P : Type*)",
+     "sorry": false
+    },
+    {
+     "line": 110,
+     "note": "## Enabledness and firing"
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.Enabled",
+     "kind": "def",
+     "line": 114,
+     "doc": "A transition `t` is enabled when every place `p` contains at least the number of\ntokens required by `pre p t`.",
+     "statement": "def Enabled (net : WeightedNet P T) (m : Marking P) (t : T) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.firingResult",
+     "kind": "def",
+     "line": 127,
+     "doc": "The marking obtained by applying the token update of transition `t` to\n`src`.\n\nThis is a total function. It represents the marking that would result\nfrom firing `t` at `src`, regardless of whether `t` is actually enabled.\n\nIf `t` is not enabled, natural-number subtraction may truncate values to zero,\nso the result may not represent a valid firing.\nThe relation `net.Fires src t tgt` additionally requires enabledness, in which\ncase no truncation occurs.",
+     "statement": "def firingResult (net : WeightedNet P T) (src : Marking P) (t : T) : Marking P",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.firingResult_apply",
+     "kind": "theorem",
+     "line": 131,
+     "doc": "",
+     "statement": "theorem firingResult_apply (net : WeightedNet P T) (src : Marking P) (t : T) (p : P) :\n    net.firingResult src t p = src p - net.pre p t + net.post p t",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.firingResult_add",
+     "kind": "theorem",
+     "line": 138,
+     "doc": "For an enabled transition, adding tokens to the source adds the same\ntokens to the firing result.\nnote: this is not true if the transition is not enabled.",
+     "statement": "theorem firingResult_add (h : net.Enabled m t) (d : Marking P) :\n    net.firingResult (m + d) t = net.firingResult m t + d",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.IsDead",
+     "kind": "def",
+     "line": 146,
+     "doc": "A marking `m` is dead when no transition is enabled in `m`.",
+     "statement": "def IsDead (net : WeightedNet P T) (m : Marking P) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.Fires",
+     "kind": "def",
+     "line": 153,
+     "doc": "The one-step firing relation of the `net`.\n\n`net.Fires m t m'` means that `t` is enabled at `m` and\n`m'` is the marking computed by `net.firingResult m t`.",
+     "statement": "def Fires (net : WeightedNet P T) (m : Marking P) (t : T) (m' : Marking P) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.Fires.eq_firingResult",
+     "kind": "theorem",
+     "line": 158,
+     "doc": "The target of a valid firing is the marking computed by\n`firingResult`.",
+     "statement": "theorem Fires.eq_firingResult {m' : Marking P} {t : T}\n    (h : net.Fires m t m') : m' = net.firingResult m t",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.enabled_iff_fires_firingResult",
+     "kind": "theorem",
+     "line": 164,
+     "doc": "A transition is enabled exactly when it can fire to its computed result.",
+     "statement": "theorem enabled_iff_fires_firingResult (net : WeightedNet P T) (m : Marking P) (t : T) :\n    net.Enabled m t ↔ net.Fires m t (net.firingResult m t)",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.fires_is_deterministic",
+     "kind": "theorem",
+     "line": 173,
+     "doc": "Firing a transition from a marking has a unique result.",
+     "statement": "theorem fires_is_deterministic {m₁ m₂ : Marking P} {t : T}\n    (h₁ : net.Fires m t m₁) (h₂ : net.Fires m t m₂) : m₁ = m₂",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "Cslib.Computability.PetriNet.MarkingLTS",
+   "file": "Cslib/Computability/PetriNet/MarkingLTS.lean",
+   "copyright": "Franck Cassez",
+   "authors": "Franck Cassez",
+   "title": "Marking transition systems",
+   "doc": "Provides the labelled transition system of a weighted P/T net. Its states\nare markings, its labels are net transitions, and its steps are valid firings.",
+   "items": [
+    {
+     "name": "Cslib.PetriNet.WeightedNet.toMarkingLTS",
+     "kind": "def",
+     "line": 28,
+     "doc": "The semantics of `net` is a labelled transition system over all\nmarkings. Transitions of the weighted P/T net are the labels of the transition\nsystem.",
+     "statement": "def toMarkingLTS : Cslib.LTS (Marking P) T",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.toMarkingLTS_tr_iff",
+     "kind": "theorem",
+     "line": 33,
+     "doc": "A transition of the semantics is exactly a firing of the weighted P/T net.",
+     "statement": "theorem toMarkingLTS_tr_iff (src : Marking P) (t : T) (tgt : Marking P) :\n    net.toMarkingLTS.Tr src t tgt ↔ net.Fires src t tgt",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.toMarkingLTS_enabled_iff_exists_tr",
+     "kind": "theorem",
+     "line": 39,
+     "doc": "A transition is enabled at a marking exactly when the marking LTS has an\noutgoing edge carrying that transition as its label.",
+     "statement": "theorem toMarkingLTS_enabled_iff_exists_tr :\n    net.Enabled m t ↔ ∃ m', net.toMarkingLTS.Tr m t m'",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.isDead_iff_toMarkingLTS_isTerminal",
+     "kind": "theorem",
+     "line": 53,
+     "doc": "A marking is dead in the weighted P/T net exactly when it is terminal in the\nmarking LTS.",
+     "statement": "theorem isDead_iff_toMarkingLTS_isTerminal :\n    net.IsDead m ↔ net.toMarkingLTS.IsTerminal m",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "Cslib.Computability.PetriNet.Reachability",
+   "file": "Cslib/Computability/PetriNet/Reachability.lean",
+   "copyright": "Franck Cassez",
+   "authors": "Franck Cassez",
+   "title": "Petri net reachability",
+   "doc": "Provides finite firing sequences and reachability for weighted P/T nets,\ntogether with their correspondence to multistep transitions and reachability\nin the marking LTS.",
+   "items": [
+    {
+     "name": "Cslib.PetriNet.WeightedNet.FiresSequence",
+     "kind": "abbrev",
+     "line": 27,
+     "doc": "`net.FiresSequence src ts tgt` means that firing the transitions in `ts`\nfrom first to last takes marking `src` to marking `tgt`.",
+     "statement": "abbrev WeightedNet.FiresSequence (net : WeightedNet P T) :\n    Marking P → List T → Marking P → Prop",
+     "sorry": false
+    },
+    {
+     "name": "Cslib.PetriNet.WeightedNet.Reachable",
+     "kind": "abbrev",
+     "line": 33,
+     "doc": "A marking `tgt` is reachable from `src` if a finite firing sequence\ntakes `src` to `tgt`.",
+     "statement": "abbrev WeightedNet.Reachable (net : WeightedNet P T) :\n    Marking P → Marking P → Prop",
      "sorry": false
     }
    ]
@@ -28388,7 +28821,7 @@
     {
      "name": "Cslib.RelationAlgebra.ComplexAlgebra.isIntegral_iff",
      "kind": "theorem",
-     "line": 265,
+     "line": 266,
      "doc": "A complex algebra is integral exactly when its identity set is a singleton.",
      "statement": "theorem isIntegral_iff : IsIntegral (ComplexAlgebra A) ↔ ∃ a, A.id = {a}",
      "sorry": false
@@ -28396,7 +28829,7 @@
     {
      "name": "Cslib.RelationAlgebra.ComplexAlgebra.singleton_mem_symmetricDiversityAtoms_iff",
      "kind": "theorem",
-     "line": 271,
+     "line": 273,
      "doc": "",
      "statement": "theorem singleton_mem_symmetricDiversityAtoms_iff :\n    {a} ∈ symmetricDiversityAtoms (ComplexAlgebra A) ↔ a ∉ A.id ∧ A.conv a = a",
      "sorry": false
@@ -28404,7 +28837,7 @@
     {
      "name": "Cslib.RelationAlgebra.ComplexAlgebra.singleton_mem_nonsymmetricDiversityAtoms_iff",
      "kind": "theorem",
-     "line": 276,
+     "line": 278,
      "doc": "",
      "statement": "theorem singleton_mem_nonsymmetricDiversityAtoms_iff :\n    {a} ∈ nonsymmetricDiversityAtoms (ComplexAlgebra A) ↔ A.conv a ≠ a",
      "sorry": false
@@ -28412,7 +28845,7 @@
     {
      "name": "Cslib.RelationAlgebra.atomStructure",
      "kind": "def",
-     "line": 283,
+     "line": 285,
      "doc": "The atom structure formed by the atoms of an atomic relation algebra.",
      "statement": "def atomStructure (α : Type*) [RelationAlgebra α] : AtomStructure {a : α // IsAtom a}",
      "sorry": false
@@ -28420,7 +28853,7 @@
     {
      "name": "Cslib.RelationAlgebra.complexAlgebraEquiv",
      "kind": "def",
-     "line": 306,
+     "line": 308,
      "doc": "The isomorphism from a complete atomic relation algebra to the complex algebra of its\natom structure.",
      "statement": "noncomputable def complexAlgebraEquiv {α : Type*} [CompleteAtomicRelationAlgebra α] :\n    RelationAlgebraEquiv α (ComplexAlgebra (atomStructure α))",
      "sorry": false
@@ -28428,7 +28861,7 @@
     {
      "name": "Cslib.RelationAlgebra.complexAlgebraEquiv_apply",
      "kind": "theorem",
-     "line": 325,
+     "line": 327,
      "doc": "",
      "statement": "theorem complexAlgebraEquiv_apply {α : Type*} [CompleteAtomicRelationAlgebra α] (x : α) :\n    complexAlgebraEquiv x = ⟨{a | a.val ≤ x}⟩",
      "sorry": false
@@ -28709,32 +29142,32 @@
     },
     {
      "name": "Cslib.RelationAlgebra.IsIntegral",
-     "kind": "def",
-     "line": 232,
+     "kind": "class",
+     "line": 233,
      "doc": "A relation algebra is *integral* when its identity is an atom.",
-     "statement": "def IsIntegral (α : Type*) [RelationAlgebra α] : Prop",
+     "statement": "class IsIntegral (α : Type*) [RelationAlgebra α] : Prop where\n  isAtom_one : IsAtom (1 : α)",
      "sorry": false
     },
     {
      "name": "Cslib.RelationAlgebra.IsIntegral.one_ne_bot",
      "kind": "lemma",
-     "line": 234,
+     "line": 236,
      "doc": "",
-     "statement": "lemma IsIntegral.one_ne_bot {α : Type*} [RelationAlgebra α] (h : IsIntegral α) : (1 : α) ≠ ⊥",
+     "statement": "lemma IsIntegral.one_ne_bot [IsIntegral α] : (1 : α) ≠ ⊥",
      "sorry": false
     },
     {
      "name": "Cslib.RelationAlgebra.IsIntegral.nontrivial",
-     "kind": "lemma",
-     "line": 237,
+     "kind": "instance",
+     "line": 239,
      "doc": "",
-     "statement": "lemma IsIntegral.nontrivial {α : Type*} [RelationAlgebra α] (h : IsIntegral α) : Nontrivial α",
+     "statement": "instance (priority := 100) IsIntegral.nontrivial [IsIntegral α] : Nontrivial α",
      "sorry": false
     },
     {
      "name": "Cslib.RelationAlgebra.one_eq_bot_iff",
      "kind": "lemma",
-     "line": 240,
+     "line": 242,
      "doc": "",
      "statement": "lemma one_eq_bot_iff (α : Type*) [RelationAlgebra α] : (1 : α) = ⊥ ↔ Subsingleton α",
      "sorry": false
@@ -28742,7 +29175,7 @@
     {
      "name": "Cslib.RelationAlgebra.identityAtoms",
      "kind": "def",
-     "line": 246,
+     "line": 248,
      "doc": "The set of identity atoms.",
      "statement": "def identityAtoms (α : Type*) [RelationAlgebra α] : Set α",
      "sorry": false
@@ -28750,7 +29183,7 @@
     {
      "name": "Cslib.RelationAlgebra.symmetricDiversityAtoms",
      "kind": "def",
-     "line": 249,
+     "line": 251,
      "doc": "The set of symmetric diversity atoms, those below the complement of identity.",
      "statement": "def symmetricDiversityAtoms (α : Type*) [RelationAlgebra α] : Set α",
      "sorry": false
@@ -28758,7 +29191,7 @@
     {
      "name": "Cslib.RelationAlgebra.nonsymmetricDiversityAtoms",
      "kind": "def",
-     "line": 254,
+     "line": 256,
      "doc": "The set of nonsymmetric diversity atoms. The diversity condition follows from\n`le_compl_one_of_mem_nonsymmetricDiversityAtoms`.",
      "statement": "def nonsymmetricDiversityAtoms (α : Type*) [RelationAlgebra α] : Set α",
      "sorry": false
@@ -28766,7 +29199,7 @@
     {
      "name": "IsAtom.le_compl_iff",
      "kind": "theorem",
-     "line": 257,
+     "line": 259,
      "doc": "",
      "statement": "theorem _root_.IsAtom.le_compl_iff {α : Type*} [HeytingAlgebra α] {a b : α} (ha : IsAtom a) :\n    a ≤ bᶜ ↔ ¬a ≤ b",
      "sorry": false
@@ -28774,7 +29207,7 @@
     {
      "name": "Cslib.RelationAlgebra.le_compl_one_of_mem_nonsymmetricDiversityAtoms",
      "kind": "theorem",
-     "line": 262,
+     "line": 264,
      "doc": "Every nonsymmetric atom lies below the complement of identity.",
      "statement": "theorem le_compl_one_of_mem_nonsymmetricDiversityAtoms {a : α}\n    (h : a ∈ nonsymmetricDiversityAtoms α) : a ≤ 1ᶜ",
      "sorry": false
@@ -28782,7 +29215,7 @@
     {
      "name": "Cslib.RelationAlgebra.disjoint_identityAtoms_symmetricDiversityAtoms",
      "kind": "theorem",
-     "line": 279,
+     "line": 281,
      "doc": "",
      "statement": "theorem disjoint_identityAtoms_symmetricDiversityAtoms :\n    Disjoint (identityAtoms α) (symmetricDiversityAtoms α)",
      "sorry": false
@@ -28790,7 +29223,7 @@
     {
      "name": "Cslib.RelationAlgebra.disjoint_identityAtoms_nonsymmetricDiversityAtoms",
      "kind": "theorem",
-     "line": 286,
+     "line": 288,
      "doc": "",
      "statement": "theorem disjoint_identityAtoms_nonsymmetricDiversityAtoms :\n    Disjoint (identityAtoms α) (nonsymmetricDiversityAtoms α)",
      "sorry": false
@@ -28798,7 +29231,7 @@
     {
      "name": "Cslib.RelationAlgebra.disjoint_symmetricDiversityAtoms_nonsymmetricDiversityAtoms",
      "kind": "theorem",
-     "line": 293,
+     "line": 295,
      "doc": "",
      "statement": "theorem disjoint_symmetricDiversityAtoms_nonsymmetricDiversityAtoms :\n    Disjoint (symmetricDiversityAtoms α) (nonsymmetricDiversityAtoms α)",
      "sorry": false
@@ -28806,7 +29239,7 @@
     {
      "name": "Cslib.RelationAlgebra.setOf_isAtom_eq",
      "kind": "theorem",
-     "line": 299,
+     "line": 301,
      "doc": "",
      "statement": "theorem setOf_isAtom_eq : {a : α | IsAtom a} =\n    identityAtoms α ∪ symmetricDiversityAtoms α ∪ nonsymmetricDiversityAtoms α",
      "sorry": false
@@ -28814,15 +29247,15 @@
     {
      "name": "Cslib.RelationAlgebra.identityAtoms_eq_of_isIntegral",
      "kind": "theorem",
-     "line": 303,
+     "line": 305,
      "doc": "",
-     "statement": "theorem identityAtoms_eq_of_isIntegral (h : IsIntegral α) : identityAtoms α = {1}",
+     "statement": "theorem identityAtoms_eq_of_isIntegral [IsIntegral α] : identityAtoms α = {1}",
      "sorry": false
     },
     {
      "name": "Cslib.RelationAlgebra.even_ncard_nonsymmetricDiversityAtoms",
      "kind": "theorem",
-     "line": 311,
+     "line": 313,
      "doc": "",
      "statement": "theorem even_ncard_nonsymmetricDiversityAtoms : Even (nonsymmetricDiversityAtoms α).ncard",
      "sorry": false
@@ -28830,7 +29263,7 @@
     {
      "name": "Cslib.RelationAlgebra.ncard_setOf_isAtom",
      "kind": "theorem",
-     "line": 319,
+     "line": 321,
      "doc": "",
      "statement": "theorem ncard_setOf_isAtom [Finite α] :\n    {a : α | IsAtom a}.ncard = (identityAtoms α).ncard +\n      (symmetricDiversityAtoms α).ncard + (nonsymmetricDiversityAtoms α).ncard",
      "sorry": false
@@ -28838,15 +29271,15 @@
     {
      "name": "Cslib.RelationAlgebra.ncard_setOf_isAtom_of_isIntegral",
      "kind": "theorem",
-     "line": 324,
+     "line": 326,
      "doc": "",
-     "statement": "theorem ncard_setOf_isAtom_of_isIntegral [Finite α] (h : IsIntegral α) :\n    {a : α | IsAtom a}.ncard =\n      1 + (symmetricDiversityAtoms α).ncard + (nonsymmetricDiversityAtoms α).ncard",
+     "statement": "theorem ncard_setOf_isAtom_of_isIntegral [Finite α] [IsIntegral α] :\n    {a : α | IsAtom a}.ncard =\n      1 + (symmetricDiversityAtoms α).ncard + (nonsymmetricDiversityAtoms α).ncard",
      "sorry": false
     },
     {
      "name": "SetRel.mul_eq_comp",
      "kind": "theorem",
-     "line": 352,
+     "line": 354,
      "doc": "",
      "statement": "theorem _root_.SetRel.mul_eq_comp : R * S = R.comp S",
      "sorry": false
@@ -28854,7 +29287,7 @@
     {
      "name": "SetRel.one_eq_id",
      "kind": "theorem",
-     "line": 354,
+     "line": 356,
      "doc": "",
      "statement": "theorem _root_.SetRel.one_eq_id : (1 : SetRel α α) = SetRel.id",
      "sorry": false
@@ -28862,7 +29295,7 @@
     {
      "name": "SetRel.star_eq_inv",
      "kind": "theorem",
-     "line": 356,
+     "line": 358,
      "doc": "",
      "statement": "theorem _root_.SetRel.star_eq_inv : star R = R.inv",
      "sorry": false
@@ -28870,7 +29303,7 @@
     {
      "name": "SetRel.mem_mul",
      "kind": "theorem",
-     "line": 358,
+     "line": 360,
      "doc": "",
      "statement": "theorem _root_.SetRel.mem_mul : a ~[R * S] c ↔ ∃ b, a ~[R] b ∧ b ~[S] c",
      "sorry": false
@@ -28878,7 +29311,7 @@
     {
      "name": "SetRel.mem_one",
      "kind": "theorem",
-     "line": 360,
+     "line": 362,
      "doc": "",
      "statement": "theorem _root_.SetRel.mem_one : a ~[(1 : SetRel α α)] b ↔ a = b",
      "sorry": false
@@ -28886,7 +29319,7 @@
     {
      "name": "SetRel.mem_star",
      "kind": "theorem",
-     "line": 362,
+     "line": 364,
      "doc": "",
      "statement": "theorem _root_.SetRel.mem_star : a ~[star R] b ↔ b ~[R] a",
      "sorry": false
@@ -28894,7 +29327,7 @@
     {
      "name": "SetRel.mem_leftMulResidual",
      "kind": "theorem",
-     "line": 364,
+     "line": 366,
      "doc": "",
      "statement": "theorem _root_.SetRel.mem_leftMulResidual : a ~[R ⇨ₗ S] b ↔ ∀ c, b ~[R] c → a ~[S] c",
      "sorry": false
@@ -28902,7 +29335,7 @@
     {
      "name": "SetRel.mem_rightMulResidual",
      "kind": "theorem",
-     "line": 367,
+     "line": 369,
      "doc": "",
      "statement": "theorem _root_.SetRel.mem_rightMulResidual : a ~[R ⇨ᵣ S] b ↔ ∀ c, c ~[R] a → c ~[S] b",
      "sorry": false
@@ -29289,10 +29722,10 @@
     },
     {
      "name": "Cslib.RelationAlgebra.ComplexAlgebra.isIntegral_ofGroup",
-     "kind": "theorem",
+     "kind": "instance",
      "line": 71,
      "doc": "",
-     "statement": "theorem isIntegral_ofGroup : IsIntegral (ComplexAlgebra (ofGroup G))",
+     "statement": "instance isIntegral_ofGroup : IsIntegral (ComplexAlgebra (ofGroup G))",
      "sorry": false
     },
     {
@@ -29502,7 +29935,7 @@
      "kind": "theorem",
      "line": 85,
      "doc": "",
-     "statement": "theorem isIntegral_of_injective (f : RelationAlgebraHom α β) (hf : Function.Injective f)\n    (h : RelationAlgebra.IsIntegral β) : RelationAlgebra.IsIntegral α",
+     "statement": "theorem isIntegral_of_injective [RelationAlgebra.IsIntegral β] (f : RelationAlgebraHom α β)\n    (hf : Function.Injective f) : RelationAlgebra.IsIntegral α",
      "sorry": false
     },
     {
@@ -29728,13 +30161,13 @@
      "kind": "lemma",
      "line": 21,
      "doc": "",
-     "statement": "lemma IsIntegral.relDom_eq_one (h : IsIntegral α) (ha : a ≠ ⊥) : relDom a = 1",
+     "statement": "lemma IsIntegral.relDom_eq_one [IsIntegral α] (ha : a ≠ ⊥) : relDom a = 1",
      "sorry": false
     },
     {
      "name": "Cslib.RelationAlgebra.isIntegral_iff_forall_relDom",
      "kind": "theorem",
-     "line": 27,
+     "line": 26,
      "doc": "A relation algebra is integral iff it is nontrivial, and every non-bot element has full\ndomain.",
      "statement": "theorem isIntegral_iff_forall_relDom :\n    IsIntegral α ↔ Nontrivial α ∧ ∀ a : α, a ≠ ⊥ → relDom a = 1",
      "sorry": false
@@ -29742,15 +30175,15 @@
     {
      "name": "Cslib.RelationAlgebra.IsIntegral.relCod_eq_one",
      "kind": "lemma",
-     "line": 37,
+     "line": 36,
      "doc": "",
-     "statement": "lemma IsIntegral.relCod_eq_one (h : IsIntegral α) (ha : a ≠ ⊥) : relCod a = 1",
+     "statement": "lemma IsIntegral.relCod_eq_one [IsIntegral α] (ha : a ≠ ⊥) : relCod a = 1",
      "sorry": false
     },
     {
      "name": "Cslib.RelationAlgebra.isIntegral_iff_forall_relCod",
      "kind": "theorem",
-     "line": 43,
+     "line": 41,
      "doc": "A relation algebra is integral iff it is nontrivial, and every non-bot element has full\ncodomain.",
      "statement": "theorem isIntegral_iff_forall_relCod :\n    IsIntegral α ↔ Nontrivial α ∧ ∀ a : α, a ≠ ⊥ → relCod a = 1",
      "sorry": false
@@ -29758,15 +30191,15 @@
     {
      "name": "Cslib.RelationAlgebra.IsIntegral.mul_eq_bot_iff",
      "kind": "lemma",
-     "line": 49,
+     "line": 47,
      "doc": "",
-     "statement": "lemma IsIntegral.mul_eq_bot_iff (h : IsIntegral α) : a * b = ⊥ ↔ a = ⊥ ∨ b = ⊥",
+     "statement": "lemma IsIntegral.mul_eq_bot_iff [IsIntegral α] : a * b = ⊥ ↔ a = ⊥ ∨ b = ⊥",
      "sorry": false
     },
     {
      "name": "Cslib.RelationAlgebra.isIntegral_tfae",
      "kind": "theorem",
-     "line": 59,
+     "line": 57,
      "doc": "",
      "statement": "theorem isIntegral_tfae (α : Type*) [RelationAlgebra α] [Nontrivial α] :\n    [IsIntegral α, ∀ a b : α, a * b = ⊥ → a = ⊥ ∨ b = ⊥,\n      ∀ a : α, a ≠ ⊥ → relDom a = 1, ∀ a : α, a ≠ ⊥ → relCod a = 1,\n      ∀ a : α, a ≠ ⊥ → a * ⊤ = ⊤, ∀ a : α, a ≠ ⊥ → ⊤ * a = ⊤].TFAE",
      "sorry": false
@@ -30015,16 +30448,16 @@
     },
     {
      "name": "Cslib.RelationAlgebra.IntegralAtom.isIntegral_ofCycles",
-     "kind": "theorem",
-     "line": 197,
+     "kind": "instance",
+     "line": 196,
      "doc": "The complex algebra constructed from diversity cycles is integral.",
-     "statement": "theorem isIntegral_ofCycles (g : Set (Cycle α β)) [LawfulAtomStructure (ofCycles g)] :\n    IsIntegral (ComplexAlgebra (ofCycles g))",
+     "statement": "instance isIntegral_ofCycles (g : Set (Cycle α β)) [LawfulAtomStructure (ofCycles g)] :\n    IsIntegral (ComplexAlgebra (ofCycles g))",
      "sorry": false
     },
     {
      "name": "Cslib.RelationAlgebra.IntegralAtom.preimage_singleton_symmetricDiversityAtoms",
      "kind": "theorem",
-     "line": 201,
+     "line": 200,
      "doc": "",
      "statement": "theorem preimage_singleton_symmetricDiversityAtoms (g : Set (Cycle α β))\n    [LawfulAtomStructure (ofCycles g)] :\n    singleton ⁻¹' symmetricDiversityAtoms (ComplexAlgebra (ofCycles g)) = Set.range symm",
      "sorry": false
@@ -30032,7 +30465,7 @@
     {
      "name": "Cslib.RelationAlgebra.IntegralAtom.preimage_singleton_nonsymmetricDiversityAtoms",
      "kind": "theorem",
-     "line": 207,
+     "line": 206,
      "doc": "",
      "statement": "theorem preimage_singleton_nonsymmetricDiversityAtoms (g : Set (Cycle α β))\n    [LawfulAtomStructure (ofCycles g)] :\n    singleton ⁻¹' nonsymmetricDiversityAtoms (ComplexAlgebra (ofCycles g)) =\n      Set.range (Function.uncurry nsymm)",
      "sorry": false
@@ -30040,7 +30473,7 @@
     {
      "name": "Cslib.RelationAlgebra.IntegralAtom.ncard_symmetricDiversityAtoms_ofCycles",
      "kind": "theorem",
-     "line": 214,
+     "line": 213,
      "doc": "",
      "statement": "theorem ncard_symmetricDiversityAtoms_ofCycles (g : Set (Cycle α β))\n    [LawfulAtomStructure (ofCycles g)] :\n    (symmetricDiversityAtoms (ComplexAlgebra (ofCycles g))).ncard = Nat.card α",
      "sorry": false
@@ -30048,7 +30481,7 @@
     {
      "name": "Cslib.RelationAlgebra.IntegralAtom.ncard_nonsymmetricDiversityAtoms_ofCycles",
      "kind": "theorem",
-     "line": 221,
+     "line": 220,
      "doc": "",
      "statement": "theorem ncard_nonsymmetricDiversityAtoms_ofCycles (g : Set (Cycle α β))\n    [LawfulAtomStructure (ofCycles g)] :\n    (nonsymmetricDiversityAtoms (ComplexAlgebra (ofCycles g))).ncard = 2 * Nat.card β",
      "sorry": false
@@ -30056,7 +30489,7 @@
     {
      "name": "Cslib.RelationAlgebra.IntegralAtom.setoid",
      "kind": "instance",
-     "line": 232,
+     "line": 231,
      "doc": "",
      "statement": "instance setoid (α β : Type*) :\n    Setoid {g : Set (Cycle α β) // LawfulAtomStructure (ofCycles g)}",
      "sorry": false
@@ -30064,7 +30497,7 @@
     {
      "name": "Cslib.RelationAlgebra.IntegralAtom.IsoClass.ofSymmNsymm",
      "kind": "abbrev",
-     "line": 249,
+     "line": 248,
      "doc": "The set of isomorphism classes with `s` symmetric diversity atoms and `n` pairs of nonsymmetric\natoms. This is an abbrev for the convenience of matching the usual convention without making proofs\nmore complicated.",
      "statement": "abbrev ofSymmNsymm (s n : ℕ) : Type",
      "sorry": false
@@ -30072,7 +30505,7 @@
     {
      "name": "Cslib.RelationAlgebra.IntegralAtom.IsoClass.ofAtoms",
      "kind": "abbrev",
-     "line": 252,
+     "line": 251,
      "doc": "The set of isomorphism classes with `k` atoms.",
      "statement": "abbrev ofAtoms (k : ℕ) : Type",
      "sorry": false
@@ -30080,7 +30513,7 @@
     {
      "name": "Cslib.RelationAlgebra.IntegralAtom.IsoClass.isEmpty_ofAtoms_zero",
      "kind": "theorem",
-     "line": 254,
+     "line": 253,
      "doc": "",
      "statement": "theorem isEmpty_ofAtoms_zero : IsEmpty (ofAtoms 0)",
      "sorry": false
@@ -30088,13 +30521,13 @@
     {
      "name": "Cslib.RelationAlgebra.IntegralAtom.IsoClass.card_ofAtoms_succ_eq_sum_ofSymmNsymm",
      "kind": "theorem",
-     "line": 257,
+     "line": 256,
      "doc": "",
      "statement": "theorem card_ofAtoms_succ_eq_sum_ofSymmNsymm (k : ℕ) :\n    Nat.card (ofAtoms (k + 1)) =\n      ∑ n ∈ Finset.range (k / 2 + 1), Nat.card (ofSymmNsymm (k - 2 * n) n)",
      "sorry": false
     },
     {
-     "line": 270,
+     "line": 269,
      "note": "### Counts of isomorphism classes\n\nThe following statements are all of the known counts of isomorphism classes of finite integral\nrelation algebras, by symmetric and nonsymmetric atoms as well as overall.\n\nThey will certainly be too computationally expensive to prove here, but we\nprovide their statements as a reference. Proofs of the `ofAtoms` statements can start with\n`simp [card_ofAtoms_succ_eq_sum_ofSymmNsymm, Finset.sum_range_succ]` and then use each of\nthe `ofSymmNsymm` results."
     }
    ]

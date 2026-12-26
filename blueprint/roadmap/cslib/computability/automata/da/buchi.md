@@ -7,9 +7,9 @@ proof: formalized
 
 # Deterministic Buchi automata
 
-`Cslib.Computability.Automata.DA.Buchi`, in [Cslib/Computability/Automata/DA/Buchi.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/DA/Buchi.lean), by Ching-Tsun Chou.
+`Cslib.Computability.Automata.DA.Buchi`, in [Cslib/Computability/Automata/DA/Buchi.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/DA/Buchi.lean), by Ching-Tsun Chou.
 
-`Cslib.Automata.DA.buchi_eq_finAcc_omegaLim` (theorem, [line 26](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/DA/Buchi.lean#L26))
+`Cslib.Automata.DA.buchi_eq_finAcc_omegaLim` (theorem, [line 26](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/DA/Buchi.lean#L26))
 
 > The ω-language accepted by a deterministic Buchi automaton is the ω-limit
 > of the language accepted by the same automaton.
@@ -25,5 +25,5 @@ theorem buchi_eq_finAcc_omegaLim {da : DA State Symbol} {acc : Set State} :
 
 ## Sources
 
-- [Cslib/Computability/Automata/DA/Buchi.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/DA/Buchi.lean)
+- [Cslib/Computability/Automata/DA/Buchi.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/DA/Buchi.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Automata.DA.Buchi.json)

@@ -7,7 +7,7 @@ proof: formalized
 
 # Transducing the output of a machine
 
-`Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput`, in [Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean), by Christian Reitwiessner.
+`Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput`, in [Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean), by Christian Reitwiessner.
 
 > Composing a Turing machine with a subsequential transducer:
 > `tm.transduceOutput tr n` behaves like `tm`, but pipes its output through the subsequential
@@ -37,7 +37,7 @@ proof: formalized
 > * `Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput_add`: if each transition emits at
 >   most one symbol, only the final output adds to the time bound.
 
-`Turing.MultiTapeTM.TransduceOutput.transduced` (definition, [line 55](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L55))
+`Turing.MultiTapeTM.TransduceOutput.transduced` (definition, [line 55](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L55))
 
 > The output of `tr` on `w` from state `q`, including the final output if and only if
 > `halted` holds.
@@ -47,7 +47,7 @@ def TransduceOutput.transduced (tr : SubsequentialTransducer StateT Symbol Symbo
     (halted : Bool) → StateT → List Symbol → List Symbol
 ```
 
-`Turing.MultiTapeTM.TransduceOutput.Control` (structure, [line 63](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L63))
+`Turing.MultiTapeTM.TransduceOutput.Control` (structure, [line 63](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L63))
 
 > A non-halting state of `tm.transduceOutput tr n`.
 
@@ -62,7 +62,7 @@ structure TransduceOutput.Control (State StateT Symbol : Type*) (n : ℕ) where
   length_pending_le : pending.length ≤ n
 ```
 
-`Turing.MultiTapeTM.TransduceOutput.nextState` (definition, [line 82](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L82))
+`Turing.MultiTapeTM.TransduceOutput.nextState` (definition, [line 82](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L82))
 
 > The state of `tm.transduceOutput tr n` in which `w` is still to be emitted, where `s` is the
 > state of `tm` and `qT` the state of `tr`. If `tm` has halted and nothing is left to emit, this is
@@ -73,7 +73,7 @@ def TransduceOutput.nextState {n : ℕ} (s : Option State) (qT : StateT) (w : Li
     (hw : w.length ≤ n) : Option (TransduceOutput.Control State StateT Symbol n)
 ```
 
-`Turing.MultiTapeTM.transduceOutput` (definition, [line 97](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L97))
+`Turing.MultiTapeTM.transduceOutput` (definition, [line 97](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L97))
 
 > The machine that behaves like `tm`, but pipes its output through the subsequential
 > transducer `tr`. Its state `Control` consists of the state `tmState` of `tm` (`none` once `tm`
@@ -92,7 +92,7 @@ noncomputable def transduceOutput (tm : MultiTapeTM k Symbol State)
     MultiTapeTM k Symbol (Control State StateT Symbol n)
 ```
 
-`Turing.MultiTapeTM.ComputesInTimeAndSpace.transduceOutput` (theorem, [line 288](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L288))
+`Turing.MultiTapeTM.ComputesInTimeAndSpace.transduceOutput` (theorem, [line 288](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L288))
 
 > If the words emitted by the transducer on transitions and at the end have length at most
 > `m` and `l`, transducing the output takes time `max 1 m * t + l` and preserves the space bound.
@@ -106,7 +106,7 @@ theorem ComputesInTimeAndSpace.transduceOutput
       (max 1 m * t + l) s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput` (theorem, [line 307](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L307))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput` (theorem, [line 307](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L307))
 
 > If `f` is computable in time `t` and space `s` with output encoding `encOut`, and the finite
 > subsequential transducer `tr` translates `encOut (f a)` to `encOut' (f' a)`, then `f'` is
@@ -122,7 +122,7 @@ theorem ComputableInTimeAndSpace.transduceOutput
     ComputableInTimeAndSpace f' encIn encOut' (fun a => max 1 m * t a + l) s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput_length` (theorem, [line 319](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L319))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput_length` (theorem, [line 319](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L319))
 
 > Transducing the output of a computable function takes at most its running time plus the
 > length of the new output, in the same space.
@@ -135,7 +135,7 @@ theorem ComputableInTimeAndSpace.transduceOutput_length
     ComputableInTimeAndSpace f' encIn encOut' (fun a => t a + (encOut' (f' a)).length) s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput_add` (theorem, [line 332](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L332))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput_add` (theorem, [line 332](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean#L332))
 
 > If each transition emits at most one symbol, only the final output adds to the time bound.
 
@@ -155,5 +155,5 @@ theorem ComputableInTimeAndSpace.transduceOutput_add
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput.json)

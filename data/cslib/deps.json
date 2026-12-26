@@ -1,14 +1,14 @@
 {"stats":
- {"theorems_with_proof": 13441,
-  "theorems": 13441,
-  "statement_edges": 970,
-  "requested": 5644,
-  "proof_edges": 281,
+ {"theorems_with_proof": 13540,
+  "theorems": 13540,
+  "statement_edges": 980,
+  "requested": 5688,
+  "proof_edges": 291,
   "private": 59,
-  "modules": 350,
+  "modules": 356,
   "missing": 0},
  "schema": "trough-library-deps/v1",
- "rev": "8279282593a9c0903f6632ff173309b06808747f",
+ "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
  "private":
  ["HuntingtonAlgebra.bot_sup",
   "HuntingtonAlgebra.bot_sup_bot",
@@ -950,6 +950,16 @@
    "proof": []},
   "Cslib.Computability.QueryComplexity.Defs":
   {"statement": ["Cslib.Foundations.Data.BitString"], "proof": []},
+  "Cslib.Computability.PetriNet.Reachability":
+  {"statement":
+   ["Cslib.Computability.PetriNet.Basic",
+    "Cslib.Computability.PetriNet.MarkingLTS",
+    "Cslib.Foundations.Semantics.LTS.Basic"],
+   "proof": []},
+  "Cslib.Computability.PetriNet.MarkingLTS":
+  {"statement": ["Cslib.Computability.PetriNet.Basic", "Cslib.Foundations.Semantics.LTS.Basic"],
+   "proof": []},
+  "Cslib.Computability.PetriNet.Basic": {"statement": [], "proof": []},
   "Cslib.Computability.Machines.WordRAM.Operations":
   {"statement": ["Cslib.Computability.Circuit.Signature"], "proof": []},
   "Cslib.Computability.Machines.WordRAM.Execution":
@@ -1093,6 +1103,21 @@
     "Cslib.Computability.Machines.Turing.MultiTape.Space"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic":
   {"statement": ["Cslib.Computability.Machines.Turing.MultiTape.Configuration"], "proof": []},
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Sum":
+  {"statement":
+   ["Cslib.Computability.Encoding.Basic",
+    "Cslib.Computability.Machines.Turing.MultiTape.Deterministic"],
+   "proof":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Combinators.AlmostConstant",
+    "Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases"]},
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Prod":
+  {"statement":
+   ["Cslib.Computability.Encoding.Basic",
+    "Cslib.Computability.Machines.Turing.MultiTape.Deterministic"],
+   "proof":
+   ["Cslib.Computability.Encoding.Delimit",
+    "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Concatenate",
+    "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Delimit"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Nat":
   {"statement":
    ["Cslib.Computability.Encoding.Basic",
@@ -1101,18 +1126,26 @@
    ["Cslib.Computability.Automata.DA.Basic",
     "Cslib.Computability.Automata.DA.Transducer",
     "Cslib.Computability.Machines.Turing.MultiTape.Combinators.AlmostConstant",
-    "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic",
+    "Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput",
     "Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases",
-    "Cslib.Computability.Machines.Turing.MultiTape.Transducer",
     "Cslib.Foundations.Semantics.FLTS.Basic"]},
-  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases":
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.List":
   {"statement":
    ["Cslib.Computability.Encoding.Basic",
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic"],
    "proof":
+   ["Cslib.Computability.Encoding.Delimit",
+    "Cslib.Computability.Machines.Turing.MultiTape.Combinators.AlmostConstant",
+    "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Concatenate",
+    "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic",
+    "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Delimit",
+    "Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases"]},
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases":
+  {"statement": ["Cslib.Computability.Machines.Turing.MultiTape.Deterministic"],
+   "proof":
    ["Cslib.Computability.Automata.DA.Basic",
     "Cslib.Computability.Automata.DA.Transducer",
-    "Cslib.Computability.Machines.Turing.MultiTape.Transducer",
+    "Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput",
     "Cslib.Foundations.Semantics.FLTS.Basic"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Delimit":
   {"statement":
@@ -1122,7 +1155,7 @@
    "proof":
    ["Cslib.Computability.Automata.DA.Basic",
     "Cslib.Computability.Automata.DA.Transducer",
-    "Cslib.Computability.Machines.Turing.MultiTape.Transducer",
+    "Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput",
     "Cslib.Foundations.Semantics.FLTS.Basic"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic":
   {"statement":
@@ -1957,7 +1990,7 @@
     "Cslib.Logics.Modal.Semantics"],
    "proof": []}},
  "missing": [],
- "lean_githash": "4b0b4e960f459d46bcc702df65fcda065cba602f",
+ "lean_githash": "f0762daa887268d43a6198ba4c4eed7f8e3ad59b",
  "built":
  ["Cslib.Algorithms.CCS.VendingMachine",
   "Cslib.Algorithms.Lean.MergeSort.MergeSort",
@@ -2081,7 +2114,10 @@
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic",
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Delimit",
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases",
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.List",
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Nat",
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Prod",
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Sum",
   "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ClearWork",
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ExtendTapes",
@@ -2104,6 +2140,9 @@
   "Cslib.Computability.Machines.WordRAM.Defs",
   "Cslib.Computability.Machines.WordRAM.Execution",
   "Cslib.Computability.Machines.WordRAM.Operations",
+  "Cslib.Computability.PetriNet.Basic",
+  "Cslib.Computability.PetriNet.MarkingLTS",
+  "Cslib.Computability.PetriNet.Reachability",
   "Cslib.Computability.QueryComplexity.Defs",
   "Cslib.Computability.QueryComplexity.Measures",
   "Cslib.Computability.URM.Basic",

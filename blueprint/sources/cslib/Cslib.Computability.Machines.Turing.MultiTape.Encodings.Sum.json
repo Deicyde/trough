@@ -1,0 +1,26 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "module": "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Sum",
+ "file": "Cslib/Computability/Machines/Turing/MultiTape/Encodings/Sum.lean",
+ "public": [
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_inl", "kind": "theorem", "line": 55},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_inr", "kind": "theorem", "line": 63},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.option_some", "kind": "theorem", "line": 71},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_isLeft", "kind": "theorem", "line": 80},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_isRight", "kind": "theorem", "line": 88},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_swap", "kind": "theorem", "line": 96},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_getLeft?", "kind": "theorem", "line": 104},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sum_getRight?", "kind": "theorem", "line": 113},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.option_isSome", "kind": "theorem", "line": 125},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.option_isNone", "kind": "theorem", "line": 134},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_option_isSome", "kind": "theorem", "line": 143},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_option_isNone", "kind": "theorem", "line": 151},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.option_getD", "kind": "theorem", "line": 159}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

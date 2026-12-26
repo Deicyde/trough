@@ -7,7 +7,7 @@ proof: formalized
 
 # Deterministic Two-Way Automaton
 
-`Cslib.Computability.Automata.TwoWayDA.Basic`, in [Cslib/Computability/Automata/TwoWayDA/Basic.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean), by Ehab Saade, Mohamd Assi.
+`Cslib.Computability.Automata.TwoWayDA.Basic`, in [Cslib/Computability/Automata/TwoWayDA/Basic.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean), by Ehab Saade, Mohamd Assi.
 
 > A Deterministic Two-Way Automaton (`TwoWayDA`) reads a finite input word delimited by left and
 > right endmarkers (`⊢` and `⊣`), moving its input head one cell left or right at each step.
@@ -46,7 +46,7 @@ proof: formalized
 >   1959][Shepherdson1959]
 > * [Moshe Y. Vardi, *A Note on the Reduction of Two-Way Automata to One-Way Automata*][Vardi1989]
 
-`Cslib.Automata.TwoWayDA.TapeSymbol` (inductive type, [line 60](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L60))
+`Cslib.Automata.TwoWayDA.TapeSymbol` (inductive type, [line 60](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L60))
 
 > Tape symbols of a two-way deterministic automaton: left endmarker `⊢`, an input symbol, or
 > right endmarker `⊣`.
@@ -62,7 +62,7 @@ inductive TapeSymbol (Symbol : Type*) where
 deriving DecidableEq
 ```
 
-`Cslib.Automata.TwoWayDA.Direction` (inductive type, [line 70](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L70))
+`Cslib.Automata.TwoWayDA.Direction` (inductive type, [line 70](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L70))
 
 > Direction of head movement of a two-way deterministic automaton.
 
@@ -75,7 +75,7 @@ inductive Direction where
 deriving DecidableEq
 ```
 
-`Cslib.Automata.TwoWayDA` (structure, [line 85](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L85))
+`Cslib.Automata.TwoWayDA` (structure, [line 85](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L85))
 
 > A deterministic two-way automaton (`TwoWayDA`) with left and right endmarkers.
 >
@@ -97,7 +97,7 @@ structure TwoWayDA (State Symbol : Type*) where
   tr_leftEnd : ∀ q, (tr q .leftEnd).2 = .right
 ```
 
-`Cslib.Automata.TwoWayDACfg` (structure, [line 103](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L103))
+`Cslib.Automata.TwoWayDACfg` (structure, [line 103](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L103))
 
 > A configuration of a `TwoWayDA` running on a fixed input word `input`: the current state and
 > head position.
@@ -114,7 +114,7 @@ structure TwoWayDACfg (State : Type*) {Symbol : Type*} (input : List Symbol) whe
   pos : Fin (input.length + 3)
 ```
 
-`Cslib.Automata.TwoWayDACfg.IsHalted` (definition, [line 114](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L114))
+`Cslib.Automata.TwoWayDACfg.IsHalted` (definition, [line 114](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L114))
 
 > A configuration is halted when the head has moved right off the right endmarker.
 
@@ -122,7 +122,7 @@ structure TwoWayDACfg (State : Type*) {Symbol : Type*} (input : List Symbol) whe
 def IsHalted (c : TwoWayDACfg State input) : Prop
 ```
 
-`Cslib.Automata.TwoWayDACfg.IsAccepting` (definition, [line 118](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L118))
+`Cslib.Automata.TwoWayDACfg.IsAccepting` (definition, [line 118](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L118))
 
 > A configuration is accepting when it is halted in an accepting state of `a`.
 
@@ -130,7 +130,7 @@ def IsHalted (c : TwoWayDACfg State input) : Prop
 def IsAccepting (a : TwoWayDA State Symbol) (c : TwoWayDACfg State input) : Prop
 ```
 
-`Cslib.Automata.TwoWayDA.tape` (definition, [line 130](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L130))
+`Cslib.Automata.TwoWayDA.tape` (definition, [line 130](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L130))
 
 > Reads the tape symbol of `⊢ input ⊣` at position `i : ℕ` (`0` is `leftEnd`,
 > `1, ..., input.length` are the input symbols, and positions `≥ input.length + 1` yield
@@ -140,7 +140,7 @@ def IsAccepting (a : TwoWayDA State Symbol) (c : TwoWayDACfg State input) : Prop
 def tape (input : List Symbol) : ℕ → TapeSymbol Symbol
 ```
 
-`Cslib.Automata.TwoWayDA.step` (definition, [line 136](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L136))
+`Cslib.Automata.TwoWayDA.step` (definition, [line 136](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L136))
 
 > Performs one step of `a` on `input`. Halted configurations (`c.pos = Fin.last _`) are fixed
 > points.
@@ -150,7 +150,7 @@ def step (a : TwoWayDA State Symbol) (input : List Symbol) (c : TwoWayDACfg Stat
     TwoWayDACfg State input
 ```
 
-`Cslib.Automata.TwoWayDA.initCfg` (definition, [line 146](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L146))
+`Cslib.Automata.TwoWayDA.initCfg` (definition, [line 146](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L146))
 
 > The initial configuration of `a` on `input`: state `a.start` at the left endmarker `0`.
 
@@ -158,7 +158,7 @@ def step (a : TwoWayDA State Symbol) (input : List Symbol) (c : TwoWayDACfg Stat
 def initCfg (a : TwoWayDA State Symbol) (input : List Symbol) : TwoWayDACfg State input
 ```
 
-`Cslib.Automata.TwoWayDA.run` (definition, [line 150](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L150))
+`Cslib.Automata.TwoWayDA.run` (definition, [line 150](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L150))
 
 > The configuration of `a` on `input` after `n` steps.
 
@@ -166,7 +166,7 @@ def initCfg (a : TwoWayDA State Symbol) (input : List Symbol) : TwoWayDACfg Stat
 def run (a : TwoWayDA State Symbol) (input : List Symbol) (n : ℕ) : TwoWayDACfg State input
 ```
 
-`Cslib.Automata.TwoWayDA.tape_zero` (theorem, [line 161](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L161))
+`Cslib.Automata.TwoWayDA.tape_zero` (theorem, [line 161](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L161))
 
 > Position `0` on the tape holds the left endmarker `⊢`.
 
@@ -174,7 +174,7 @@ def run (a : TwoWayDA State Symbol) (input : List Symbol) (n : ℕ) : TwoWayDACf
 theorem tape_zero (input : List Symbol) : tape input 0 = .leftEnd
 ```
 
-`Cslib.Automata.TwoWayDA.tape_succ_lt` (theorem, [line 166](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L166))
+`Cslib.Automata.TwoWayDA.tape_succ_lt` (theorem, [line 166](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L166))
 
 > Position `i + 1` (for `i < input.length`) holds the `i`-th input symbol.
 
@@ -183,7 +183,7 @@ theorem tape_succ_lt (input : List Symbol) {i : ℕ} (h : i < input.length) :
     tape input (i + 1) = .sym input[i]
 ```
 
-`Cslib.Automata.TwoWayDA.tape_last` (theorem, [line 172](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L172))
+`Cslib.Automata.TwoWayDA.tape_last` (theorem, [line 172](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L172))
 
 > Position `input.length + 1` on the tape holds the right endmarker `⊣`.
 
@@ -192,7 +192,7 @@ theorem tape_last (input : List Symbol) :
     tape input (input.length + 1) = .rightEnd
 ```
 
-`Cslib.Automata.TwoWayDA.run_zero` (theorem, [line 178](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L178))
+`Cslib.Automata.TwoWayDA.run_zero` (theorem, [line 178](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L178))
 
 > After zero steps, `run` is at `initCfg`.
 
@@ -201,7 +201,7 @@ theorem run_zero (a : TwoWayDA State Symbol) (input : List Symbol) :
     a.run input 0 = a.initCfg input
 ```
 
-`Cslib.Automata.TwoWayDA.run_succ` (theorem, [line 184](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L184))
+`Cslib.Automata.TwoWayDA.run_succ` (theorem, [line 184](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L184))
 
 > Stepping a run once applies `step` to the current configuration.
 
@@ -210,7 +210,7 @@ theorem run_succ (a : TwoWayDA State Symbol) (input : List Symbol) (n : ℕ) :
     a.run input (n + 1) = a.step input (a.run input n)
 ```
 
-`Cslib.Automata.TwoWayDA.step_of_isHalted` (theorem, [line 190](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L190))
+`Cslib.Automata.TwoWayDA.step_of_isHalted` (theorem, [line 190](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L190))
 
 > A halted configuration is a fixed point of `step`.
 
@@ -220,7 +220,7 @@ theorem step_of_isHalted (a : TwoWayDA State Symbol) {input : List Symbol}
     a.step input c = c
 ```
 
-`Cslib.Automata.TwoWayDA.run_eq_of_isHalted_of_le` (theorem, [line 197](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L197))
+`Cslib.Automata.TwoWayDA.run_eq_of_isHalted_of_le` (theorem, [line 197](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L197))
 
 > Once a run halts at step `m`, it stays in the same configuration for all `n ≥ m`.
 
@@ -230,7 +230,7 @@ theorem run_eq_of_isHalted_of_le (a : TwoWayDA State Symbol) {input : List Symbo
     a.run input n = a.run input m
 ```
 
-`Cslib.Automata.TwoWayDA.accepts_iff_of_isHalted` (theorem, [line 207](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L207))
+`Cslib.Automata.TwoWayDA.accepts_iff_of_isHalted` (theorem, [line 207](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean#L207))
 
 > If a `TwoWayDA` halts on `input` at step `n`, it accepts `input` iff the halted state is in
 > `a.accept`.
@@ -247,5 +247,5 @@ theorem accepts_iff_of_isHalted (a : TwoWayDA State Symbol) {input : List Symbol
 
 ## Sources
 
-- [Cslib/Computability/Automata/TwoWayDA/Basic.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Automata/TwoWayDA/Basic.lean)
+- [Cslib/Computability/Automata/TwoWayDA/Basic.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/Basic.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Automata.TwoWayDA.Basic.json)

@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "8279282593a9c0903f6632ff173309b06808747f",
+ "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
  "module": "Cslib.Foundations.RelationAlgebra.AtomStructure",
  "file": "Cslib/Foundations/RelationAlgebra/AtomStructure.lean",
  "public": [
@@ -41,12 +41,12 @@
   {"name": "Cslib.RelationAlgebra.ComplexAlgebra.isAtom_iff", "kind": "theorem", "line": 200},
   {"name": "Cslib.RelationAlgebra.ComplexAlgebra.isAtom_singleton", "kind": "theorem", "line": 205},
   {"name": "Cslib.RelationAlgebra.ComplexAlgebra.ncard_preimage_singleton", "kind": "theorem", "line": 207},
-  {"name": "Cslib.RelationAlgebra.ComplexAlgebra.isIntegral_iff", "kind": "theorem", "line": 265},
-  {"name": "Cslib.RelationAlgebra.ComplexAlgebra.singleton_mem_symmetricDiversityAtoms_iff", "kind": "theorem", "line": 271},
-  {"name": "Cslib.RelationAlgebra.ComplexAlgebra.singleton_mem_nonsymmetricDiversityAtoms_iff", "kind": "theorem", "line": 276},
-  {"name": "Cslib.RelationAlgebra.atomStructure", "kind": "def", "line": 283},
-  {"name": "Cslib.RelationAlgebra.complexAlgebraEquiv", "kind": "def", "line": 306},
-  {"name": "Cslib.RelationAlgebra.complexAlgebraEquiv_apply", "kind": "theorem", "line": 325}
+  {"name": "Cslib.RelationAlgebra.ComplexAlgebra.isIntegral_iff", "kind": "theorem", "line": 266},
+  {"name": "Cslib.RelationAlgebra.ComplexAlgebra.singleton_mem_symmetricDiversityAtoms_iff", "kind": "theorem", "line": 273},
+  {"name": "Cslib.RelationAlgebra.ComplexAlgebra.singleton_mem_nonsymmetricDiversityAtoms_iff", "kind": "theorem", "line": 278},
+  {"name": "Cslib.RelationAlgebra.atomStructure", "kind": "def", "line": 285},
+  {"name": "Cslib.RelationAlgebra.complexAlgebraEquiv", "kind": "def", "line": 308},
+  {"name": "Cslib.RelationAlgebra.complexAlgebraEquiv_apply", "kind": "theorem", "line": 327}
  ],
  "private": [],
  "missing": [],

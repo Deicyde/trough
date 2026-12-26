@@ -7,7 +7,7 @@ proof: formalized
 
 # Operation signatures and semantics for word RAMs
 
-`Cslib.Computability.Machines.WordRAM.Operations`, in [Cslib/Computability/Machines/WordRAM/Operations.lean](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean), by Samuel Schlesinger.
+`Cslib.Computability.Machines.WordRAM.Operations`, in [Cslib/Computability/Machines/WordRAM/Operations.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean), by Samuel Schlesinger.
 
 > Separates word-RAM operation syntax (`Signature`, reusing `Cslib.Circuits.Signature`) from
 > per-width partial evaluation on `BitVec w` (`Semantics`), so one fixed program runs under multiple
@@ -34,7 +34,7 @@ proof: formalized
 
 > ## Operation signatures and semantics
 
-`Cslib.WordRAM.Signature` (abbreviation, [line 48](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L48))
+`Cslib.WordRAM.Signature` (abbreviation, [line 48](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L48))
 
 > A signature of primitive word-RAM operation symbols with fixed finite arities, independent of
 > their interpretation.
@@ -43,7 +43,7 @@ proof: formalized
 abbrev Signature
 ```
 
-`Cslib.WordRAM.Semantics` (structure, [line 55](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L55))
+`Cslib.WordRAM.Semantics` (structure, [line 55](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L55))
 
 > Per-width operational semantics for a `Signature`.
 >
@@ -56,7 +56,7 @@ structure Semantics (σ : Signature.{u}) where
   interp : (w : ℕ) → (f : σ.Op) → (Fin (σ.Arity f) → BitVec w) → Option (BitVec w)
 ```
 
-`Cslib.WordRAM.Semantics.Refines` (definition, [line 61](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L61))
+`Cslib.WordRAM.Semantics.Refines` (definition, [line 61](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L61))
 
 > `S₁.Refines S₂`: every value returned by `S₁` is returned identically by `S₂`, while `S₂` may
 > additionally define values where `S₁` faults.
@@ -65,7 +65,7 @@ structure Semantics (σ : Signature.{u}) where
 def Semantics.Refines {σ : Signature.{u}} (S₁ S₂ : Semantics σ) : Prop
 ```
 
-`Cslib.WordRAM.Semantics.Refines.refl` (theorem, [line 67](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L67))
+`Cslib.WordRAM.Semantics.Refines.refl` (theorem, [line 67](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L67))
 
 > Refinement of semantics is reflexive.
 
@@ -73,7 +73,7 @@ def Semantics.Refines {σ : Signature.{u}} (S₁ S₂ : Semantics σ) : Prop
 theorem Semantics.Refines.refl {σ : Signature.{u}} (S : Semantics σ) : S.Refines S
 ```
 
-`Cslib.WordRAM.Semantics.Refines.trans` (theorem, [line 72](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L72))
+`Cslib.WordRAM.Semantics.Refines.trans` (theorem, [line 72](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L72))
 
 > Refinement of semantics is transitive.
 
@@ -84,7 +84,7 @@ theorem Semantics.Refines.trans {σ : Signature.{u}} {S₁ S₂ S₃ : Semantics
 
 > ## Binary and standard operations
 
-`Cslib.WordRAM.BinOp` (inductive type, [line 79](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L79))
+`Cslib.WordRAM.BinOp` (inductive type, [line 79](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L79))
 
 > Binary arithmetic, bitwise, and shift operations of `standardSignature`.
 
@@ -113,7 +113,7 @@ inductive BinOp where
   deriving DecidableEq, Repr
 ```
 
-`Cslib.WordRAM.shiftLeftChecked` (definition, [line 106](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L106))
+`Cslib.WordRAM.shiftLeftChecked` (definition, [line 106](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L106))
 
 > Width-guarded exact left shift on `BitVec w`: returns `some 0#w` when `x = 0#w`, returns
 > `some (x <<< y)` when `y.toNat < w` and `x.toNat <<< y.toNat < 2 ^ w`, and faults (`none`)
@@ -124,7 +124,7 @@ inductive BinOp where
 def shiftLeftChecked {w : ℕ} (x y : BitVec w) : Option (BitVec w)
 ```
 
-`Cslib.WordRAM.shiftLeftChecked_eq_some_iff` (theorem, [line 113](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L113))
+`Cslib.WordRAM.shiftLeftChecked_eq_some_iff` (theorem, [line 113](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L113))
 
 > `shiftLeftChecked x y = some val` iff `x.toNat <<< y.toNat < 2 ^ w` and `x <<< y = val`.
 
@@ -133,7 +133,7 @@ theorem shiftLeftChecked_eq_some_iff {w : ℕ} {x y val : BitVec w} :
     shiftLeftChecked x y = some val ↔ x.toNat <<< y.toNat < 2 ^ w ∧ x <<< y = val
 ```
 
-`Cslib.WordRAM.BinOp.evalExact` (definition, [line 131](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L131))
+`Cslib.WordRAM.BinOp.evalExact` (definition, [line 131](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L131))
 
 > Exact partial evaluation of a binary operation on `BitVec w`: overflow on `add`, `mul`, or
 > `shiftLeft`, subtraction below zero, and division or remainder by zero return `none`.
@@ -142,7 +142,7 @@ theorem shiftLeftChecked_eq_some_iff {w : ℕ} {x y val : BitVec w} :
 def BinOp.evalExact : BinOp → {w : ℕ} → BitVec w → BitVec w → Option (BitVec w)
 ```
 
-`Cslib.WordRAM.BinOp.evalTotalNat` (definition, [line 147](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L147))
+`Cslib.WordRAM.BinOp.evalTotalNat` (definition, [line 147](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L147))
 
 > Lean-`Nat` evaluation of a binary operation on `BitVec w`: matches `BinOp.evalExact` except
 > that subtraction saturates at `0#w` and division/remainder by `0#w` follow Lean's `x / 0#w = 0#w`,
@@ -152,7 +152,7 @@ def BinOp.evalExact : BinOp → {w : ℕ} → BitVec w → BitVec w → Option (
 def BinOp.evalTotalNat : BinOp → {w : ℕ} → BitVec w → BitVec w → Option (BitVec w)
 ```
 
-`Cslib.WordRAM.BinOp.evalTotalNat_of_evalExact_eq_some` (theorem, [line 160](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L160))
+`Cslib.WordRAM.BinOp.evalTotalNat_of_evalExact_eq_some` (theorem, [line 160](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L160))
 
 > Whenever `BinOp.evalExact` succeeds, `BinOp.evalTotalNat` returns the same word.
 
@@ -161,7 +161,7 @@ theorem BinOp.evalTotalNat_of_evalExact_eq_some {w : ℕ} {f : BinOp} {x y val :
     (h : f.evalExact x y = some val) : f.evalTotalNat x y = some val
 ```
 
-`Cslib.WordRAM.StandardOp` (inductive type, [line 177](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L177))
+`Cslib.WordRAM.StandardOp` (inductive type, [line 177](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L177))
 
 > Standard operations, including nullary natural literals and a word-width query.
 
@@ -176,7 +176,7 @@ inductive StandardOp where
   deriving DecidableEq, Repr
 ```
 
-`Cslib.WordRAM.StandardOp.arity` (abbreviation, [line 187](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L187))
+`Cslib.WordRAM.StandardOp.arity` (abbreviation, [line 187](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L187))
 
 > The arity of a standard operation.
 
@@ -184,7 +184,7 @@ inductive StandardOp where
 abbrev StandardOp.arity : StandardOp → ℕ
 ```
 
-`Cslib.WordRAM.standardSignature` (abbreviation, [line 192](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L192))
+`Cslib.WordRAM.standardSignature` (abbreviation, [line 192](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L192))
 
 > The signature of `StandardOp` symbols and their arities.
 
@@ -194,7 +194,7 @@ abbrev standardSignature : Signature.{0}
 
 > ## Named semantics for `standardSignature`
 
-`Cslib.WordRAM.Semantics.ofBinOp` (definition, [line 200](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L200))
+`Cslib.WordRAM.Semantics.ofBinOp` (definition, [line 200](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L200))
 
 > Extend a choice of binary operations to the standard signature. Literals must fit in one
 > word, and the width query returns the word width itself.
@@ -204,7 +204,7 @@ def Semantics.ofBinOp (eval : BinOp → {w : ℕ} → BitVec w → BitVec w → 
     Semantics standardSignature
 ```
 
-`Cslib.WordRAM.Semantics.ofBinOp_interp_bin` (theorem, [line 209](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L209))
+`Cslib.WordRAM.Semantics.ofBinOp_interp_bin` (theorem, [line 209](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L209))
 
 > Interpreting `.bin f` under `Semantics.ofBinOp eval` evaluates `eval f`.
 
@@ -215,7 +215,7 @@ theorem Semantics.ofBinOp_interp_bin
     (Semantics.ofBinOp eval).interp w (.bin f) args = eval f (args 0) (args 1)
 ```
 
-`Cslib.WordRAM.Semantics.ofBinOp_interp_const` (theorem, [line 216](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L216))
+`Cslib.WordRAM.Semantics.ofBinOp_interp_const` (theorem, [line 216](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L216))
 
 > A literal under `Semantics.ofBinOp` faults precisely when it does not fit in one word.
 
@@ -227,7 +227,7 @@ theorem Semantics.ofBinOp_interp_const
       if n < 2 ^ w then some (BitVec.ofNat w n) else none
 ```
 
-`Cslib.WordRAM.Semantics.ofBinOp_interp_width` (theorem, [line 224](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L224))
+`Cslib.WordRAM.Semantics.ofBinOp_interp_width` (theorem, [line 224](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L224))
 
 > Interpreting `.width` under `Semantics.ofBinOp` returns `some (BitVec.ofNat w w)`.
 
@@ -238,7 +238,7 @@ theorem Semantics.ofBinOp_interp_width
     (Semantics.ofBinOp eval).interp w .width args = some (BitVec.ofNat w w)
 ```
 
-`Cslib.WordRAM.Semantics.exact` (abbreviation, [line 230](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L230))
+`Cslib.WordRAM.Semantics.exact` (abbreviation, [line 230](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L230))
 
 > Exact word-RAM semantics for `standardSignature`.
 
@@ -246,7 +246,7 @@ theorem Semantics.ofBinOp_interp_width
 abbrev Semantics.exact : Semantics standardSignature
 ```
 
-`Cslib.WordRAM.Semantics.totalNat` (abbreviation, [line 234](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L234))
+`Cslib.WordRAM.Semantics.totalNat` (abbreviation, [line 234](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L234))
 
 > Lean-`Nat` word-RAM semantics for `standardSignature`.
 
@@ -254,7 +254,7 @@ abbrev Semantics.exact : Semantics standardSignature
 abbrev Semantics.totalNat : Semantics standardSignature
 ```
 
-`Cslib.WordRAM.Semantics.exact_refines_totalNat` (theorem, [line 239](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean#L239))
+`Cslib.WordRAM.Semantics.exact_refines_totalNat` (theorem, [line 239](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean#L239))
 
 > Every defined operation under `Semantics.exact` evaluates identically under
 > `Semantics.totalNat`.
@@ -269,5 +269,5 @@ theorem Semantics.exact_refines_totalNat : Semantics.exact.Refines Semantics.tot
 
 ## Sources
 
-- [Cslib/Computability/Machines/WordRAM/Operations.lean at 82792825](https://github.com/leanprover/cslib/blob/8279282593a9c0903f6632ff173309b06808747f/Cslib/Computability/Machines/WordRAM/Operations.lean)
+- [Cslib/Computability/Machines/WordRAM/Operations.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Operations.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Machines.WordRAM.Operations.json)

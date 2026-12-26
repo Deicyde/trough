@@ -1,6 +1,6 @@
 # MultiTape
 
-27 modules under `Cslib/Computability/Machines/Turing/MultiTape/`, with 314 public declarations.
+30 modules under `Cslib/Computability/Machines/Turing/MultiTape/`, with 341 public declarations.
 
 - [Combinators](combinators/README.md)
 - [Bounds on the number of reachable configurations in bounded space](configbound.md)

@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "8279282593a9c0903f6632ff173309b06808747f",
+ "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
  "module": "Cslib.Foundations.RelationAlgebra.Group",
  "file": "Cslib/Foundations/RelationAlgebra/Group.lean",
  "public": [
@@ -10,7 +10,7 @@
   {"name": "Cslib.RelationAlgebra.AtomStructure.ofGroup_conv", "kind": "theorem", "line": 49},
   {"name": "Cslib.RelationAlgebra.AtomStructure.mem_ofGroup_id", "kind": "theorem", "line": 52},
   {"name": "Cslib.RelationAlgebra.AtomStructure.mem_ofGroup_cycles", "kind": "theorem", "line": 55},
-  {"name": "Cslib.RelationAlgebra.ComplexAlgebra.isIntegral_ofGroup", "kind": "theorem", "line": 71},
+  {"name": "Cslib.RelationAlgebra.ComplexAlgebra.isIntegral_ofGroup", "kind": "instance", "line": 71},
   {"name": "Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_isRelRefl_iff", "kind": "lemma", "line": 74},
   {"name": "Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_isRelSymm_iff", "kind": "lemma", "line": 77},
   {"name": "Cslib.RelationAlgebra.ComplexAlgebra.ofGroup_isRelTrans_iff", "kind": "lemma", "line": 80},

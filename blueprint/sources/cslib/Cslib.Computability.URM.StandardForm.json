@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "8279282593a9c0903f6632ff173309b06808747f",
+ "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
  "module": "Cslib.Computability.URM.StandardForm",
  "file": "Cslib/Computability/URM/StandardForm.lean",
  "public": [

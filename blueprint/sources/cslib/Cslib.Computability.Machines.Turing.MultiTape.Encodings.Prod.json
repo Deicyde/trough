@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "module": "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Prod",
+ "file": "Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean",
+ "public": [
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_fst", "kind": "theorem", "line": 39},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_snd", "kind": "theorem", "line": 46},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.sigma_fst", "kind": "theorem", "line": 53},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_mk", "kind": "theorem", "line": 63}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "module": "Cslib.Computability.PetriNet.Basic",
+ "file": "Cslib/Computability/PetriNet/Basic.lean",
+ "public": [
+  {"name": "Cslib.PetriNet.WeightedNet", "kind": "structure", "line": 95},
+  {"name": "Cslib.PetriNet.Marking", "kind": "abbrev", "line": 104},
+  {"name": "Cslib.PetriNet.WeightedNet.Enabled", "kind": "def", "line": 114},
+  {"name": "Cslib.PetriNet.WeightedNet.firingResult", "kind": "def", "line": 127},
+  {"name": "Cslib.PetriNet.WeightedNet.firingResult_apply", "kind": "theorem", "line": 131},
+  {"name": "Cslib.PetriNet.WeightedNet.firingResult_add", "kind": "theorem", "line": 138},
+  {"name": "Cslib.PetriNet.WeightedNet.IsDead", "kind": "def", "line": 146},
+  {"name": "Cslib.PetriNet.WeightedNet.Fires", "kind": "def", "line": 153},
+  {"name": "Cslib.PetriNet.WeightedNet.Fires.eq_firingResult", "kind": "theorem", "line": 158},
+  {"name": "Cslib.PetriNet.WeightedNet.enabled_iff_fires_firingResult", "kind": "theorem", "line": 164},
+  {"name": "Cslib.PetriNet.WeightedNet.fires_is_deterministic", "kind": "theorem", "line": 173}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}
