@@ -17,5 +17,5 @@ EuclideanGeometry.angle_eq_angle_of_dist_eq.{u_1, u_2} {V : Type u_1} {P : Type 
 ## Sources
 
 - [Mathlib documentation: `EuclideanGeometry.angle_eq_angle_of_dist_eq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Triangle.html#EuclideanGeometry.angle_eq_angle_of_dist_eq)
-- [Source of `EuclideanGeometry.angle_eq_angle_of_dist_eq` in Mathlib/Geometry/Euclidean/Triangle.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Euclidean/Triangle.lean#L280)
-- [Freek Wiedijk's 100 theorems, no. 65](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L325)
+- [Source of `EuclideanGeometry.angle_eq_angle_of_dist_eq` in Mathlib/Geometry/Euclidean/Triangle.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Geometry/Euclidean/Triangle.lean#L280)
+- [Freek Wiedijk's 100 theorems, no. 65](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L325)

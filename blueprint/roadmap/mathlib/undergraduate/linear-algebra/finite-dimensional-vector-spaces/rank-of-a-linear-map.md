@@ -16,5 +16,5 @@ LinearMap.rank.{u, v, v'} {K : Type u} {V : Type v} {V' : Type v'} [Semiring K] 
 ## Sources
 
 - [Mathlib documentation: `LinearMap.rank`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Dimension/LinearMap.html#LinearMap.rank)
-- [Source of `LinearMap.rank` in Mathlib/LinearAlgebra/Dimension/LinearMap.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/LinearAlgebra/Dimension/LinearMap.lean#L39)
-- [Mathlib undergraduate list: Linear algebra › Finite-dimensional vector spaces](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L31)
+- [Source of `LinearMap.rank` in Mathlib/LinearAlgebra/Dimension/LinearMap.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/LinearAlgebra/Dimension/LinearMap.lean#L39)
+- [Mathlib undergraduate list: Linear algebra › Finite-dimensional vector spaces](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L31)

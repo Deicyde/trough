@@ -28,9 +28,9 @@ ZMod.erdos_ginzburg_ziv.{u_1} {ι : Type u_1} {n : ℕ} {s : Finset ι} (a : ι 
 ## Sources
 
 - [Mathlib documentation: `ZMod.erdos_ginzburg_ziv`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.html#ZMod.erdos_ginzburg_ziv)
-- [Source of `ZMod.erdos_ginzburg_ziv` in Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean#L178)
-- [Mathlib overview: Combinatorics › Additive combinatorics](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L552)
-- [1000+ theorems list: Q716171](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L768)
+- [Source of `ZMod.erdos_ginzburg_ziv` in Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean#L178)
+- [Mathlib overview: Combinatorics › Additive combinatorics](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L552)
+- [1000+ theorems list: Q716171](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L768)
 - [1000+ theorems project: Q716171](https://1000-plus.github.io/all.html?length=-1#Q716171)
 - [Wikipedia: Erdős–Ginzburg–Ziv theorem](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ginzburg%E2%80%93Ziv_theorem)
 - [Wikidata: Q716171](https://www.wikidata.org/wiki/Q716171)

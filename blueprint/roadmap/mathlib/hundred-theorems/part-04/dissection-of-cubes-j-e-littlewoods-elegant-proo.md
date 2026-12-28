@@ -25,5 +25,5 @@ Theorems100.«82».cannot_cube_a_cube {n : ℕ} :
 ## Sources
 
 - [Mathlib documentation: `Theorems100.«82».cannot_cube_a_cube`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/CubingACube.html#Theorems100.%C2%AB82%C2%BB.cannot_cube_a_cube)
-- [Source of `Theorems100.«82».cannot_cube_a_cube` in Archive/Wiedijk100Theorems/CubingACube.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Archive/Wiedijk100Theorems/CubingACube.lean#L537)
-- [Freek Wiedijk's 100 theorems, no. 82](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L421)
+- [Source of `Theorems100.«82».cannot_cube_a_cube` in Archive/Wiedijk100Theorems/CubingACube.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Archive/Wiedijk100Theorems/CubingACube.lean#L537)
+- [Freek Wiedijk's 100 theorems, no. 82](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L421)

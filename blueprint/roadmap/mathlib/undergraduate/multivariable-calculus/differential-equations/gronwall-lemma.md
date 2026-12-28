@@ -34,5 +34,5 @@ norm_le_gronwallBound_of_norm_deriv_right_le.{u_1} {E : Type u_1} [NormedAddComm
 ## Sources
 
 - [Mathlib documentation: `norm_le_gronwallBound_of_norm_deriv_right_le`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/ODE/Gronwall.html#norm_le_gronwallBound_of_norm_deriv_right_le)
-- [Source of `norm_le_gronwallBound_of_norm_deriv_right_le` in Mathlib/Analysis/ODE/Gronwall.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/ODE/Gronwall.lean#L129)
-- [Mathlib undergraduate list: Multivariable calculus › Differential equations](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L478)
+- [Source of `norm_le_gronwallBound_of_norm_deriv_right_le` in Mathlib/Analysis/ODE/Gronwall.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/ODE/Gronwall.lean#L129)
+- [Mathlib undergraduate list: Multivariable calculus › Differential equations](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L478)

@@ -41,10 +41,10 @@ hasProd_eulerFunction.{u_1} {R : Type u_1} [NormedCommRing R] [NormOneClass R] [
 ## Sources
 
 - [Mathlib documentation: `PowerSeries.WithPiTopology.hasProd_one_sub_X_pow`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.html#PowerSeries.WithPiTopology.hasProd_one_sub_X_pow)
-- [Source of `PowerSeries.WithPiTopology.hasProd_one_sub_X_pow` in Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean#L180)
+- [Source of `PowerSeries.WithPiTopology.hasProd_one_sub_X_pow` in Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean#L180)
 - [Mathlib documentation: `hasProd_eulerFunction`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.html#hasProd_eulerFunction)
-- [Source of `hasProd_eulerFunction` in Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean#L149)
-- [1000+ theorems list: Q282649](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L329)
+- [Source of `hasProd_eulerFunction` in Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean#L149)
+- [1000+ theorems list: Q282649](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L329)
 - [1000+ theorems project: Q282649](https://1000-plus.github.io/all.html?length=-1#Q282649)
 - [Wikipedia: Pentagonal number theorem](https://en.wikipedia.org/wiki/Pentagonal_number_theorem)
 - [Wikidata: Q282649](https://www.wikidata.org/wiki/Q282649)

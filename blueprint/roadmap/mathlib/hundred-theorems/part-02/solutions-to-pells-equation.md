@@ -35,11 +35,11 @@ The 1000+ list (Q853067): In `pell.eq_pell`, `d` is defined to be `a*a - 1` for 
 ## Sources
 
 - [Mathlib documentation: `Pell.eq_pell`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/PellMatiyasevic.html#Pell.eq_pell)
-- [Source of `Pell.eq_pell` in Mathlib/NumberTheory/PellMatiyasevic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/PellMatiyasevic.lean#L291)
+- [Source of `Pell.eq_pell` in Mathlib/NumberTheory/PellMatiyasevic.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/NumberTheory/PellMatiyasevic.lean#L291)
 - [Mathlib documentation: `Pell.exists_of_not_isSquare`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Pell.html#Pell.exists_of_not_isSquare)
-- [Source of `Pell.exists_of_not_isSquare` in Mathlib/NumberTheory/Pell.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/Pell.lean#L321)
-- [Freek Wiedijk's 100 theorems, no. 39](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L203)
-- [1000+ theorems list: Q853067](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L983)
+- [Source of `Pell.exists_of_not_isSquare` in Mathlib/NumberTheory/Pell.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/NumberTheory/Pell.lean#L321)
+- [Freek Wiedijk's 100 theorems, no. 39](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L203)
+- [1000+ theorems list: Q853067](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L983)
 - [1000+ theorems project: Q853067](https://1000-plus.github.io/all.html?length=-1#Q853067)
 - [Wikipedia: Pell's equation](https://en.wikipedia.org/wiki/Pell's_equation)
 - [Wikidata: Q853067](https://www.wikidata.org/wiki/Q853067)

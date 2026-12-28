@@ -32,8 +32,8 @@ hahnEmbedding_isOrderedAddMonoid.{u_1} (M : Type u_1) [AddCommGroup M] [LinearOr
 ## Sources
 
 - [Mathlib documentation: `hahnEmbedding_isOrderedAddMonoid`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/HahnSeries/HahnEmbedding.html#hahnEmbedding_isOrderedAddMonoid)
-- [Source of `hahnEmbedding_isOrderedAddMonoid` in Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean#L51)
-- [1000+ theorems list: Q5638886](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L3330)
+- [Source of `hahnEmbedding_isOrderedAddMonoid` in Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean#L51)
+- [1000+ theorems list: Q5638886](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L3330)
 - [1000+ theorems project: Q5638886](https://1000-plus.github.io/all.html?length=-1#Q5638886)
 - [Wikipedia: Hahn embedding theorem](https://en.wikipedia.org/wiki/Hahn_embedding_theorem)
 - [Wikidata: Q5638886](https://www.wikidata.org/wiki/Q5638886)

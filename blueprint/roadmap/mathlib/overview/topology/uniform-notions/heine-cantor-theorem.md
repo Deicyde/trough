@@ -18,10 +18,10 @@ CompactSpace.uniformContinuous_of_continuous.{u_1, u_2} {X : Type u_1} {β : Typ
 ## Sources
 
 - [Mathlib documentation: `CompactSpace.uniformContinuous_of_continuous`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/HeineCantor.html#CompactSpace.uniformContinuous_of_continuous)
-- [Source of `CompactSpace.uniformContinuous_of_continuous` in Mathlib/Topology/UniformSpace/HeineCantor.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/UniformSpace/HeineCantor.lean#L39)
-- [Mathlib overview: Topology › Uniform notions](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L245)
-- [Mathlib undergraduate list: Topology › Topology and Metric Spaces](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L419)
-- [1000+ theorems list: Q765987](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L866)
+- [Source of `CompactSpace.uniformContinuous_of_continuous` in Mathlib/Topology/UniformSpace/HeineCantor.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Topology/UniformSpace/HeineCantor.lean#L39)
+- [Mathlib overview: Topology › Uniform notions](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L245)
+- [Mathlib undergraduate list: Topology › Topology and Metric Spaces](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L419)
+- [1000+ theorems list: Q765987](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L866)
 - [1000+ theorems project: Q765987](https://1000-plus.github.io/all.html?length=-1#Q765987)
 - [Wikipedia: Heine–Cantor theorem](https://en.wikipedia.org/wiki/Heine%E2%80%93Cantor_theorem)
 - [Wikidata: Q765987](https://www.wikidata.org/wiki/Q765987)

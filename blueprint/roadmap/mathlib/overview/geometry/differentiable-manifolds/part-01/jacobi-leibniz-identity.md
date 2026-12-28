@@ -8,10 +8,8 @@ VectorField.leibniz_identity_mlieBracket.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1}
   [NontriviallyNormedField 𝕜] {H : Type u_2} [TopologicalSpace H] {E : Type u_3}
   [NormedAddCommGroup E] [NormedSpace 𝕜 E] {I : ModelWithCorners 𝕜 E H} {M : Type u_4}
   [TopologicalSpace M] [ChartedSpace H M] [IsManifold I (minSmoothness 𝕜 3) M] [CompleteSpace E]
-  {U V W : (x : M) → TangentSpace I x}
-  (hU : ContMDiff I I.tangent (minSmoothness 𝕜 2) fun x => ⟨x, U x⟩)
-  (hV : ContMDiff I I.tangent (minSmoothness 𝕜 2) fun x => ⟨x, V x⟩)
-  (hW : ContMDiff I I.tangent (minSmoothness 𝕜 2) fun x => ⟨x, W x⟩) :
+  {U V W : (x : M) → TangentSpace I x} (hU : CMDiff (minSmoothness 𝕜 2) (T% U))
+  (hV : CMDiff (minSmoothness 𝕜 2) (T% V)) (hW : CMDiff (minSmoothness 𝕜 2) (T% W)) :
   VectorField.mlieBracket I U (VectorField.mlieBracket I V W) =
     VectorField.mlieBracket I (VectorField.mlieBracket I U V) W +
       VectorField.mlieBracket I V (VectorField.mlieBracket I U W)
@@ -37,5 +35,5 @@ VectorField.leibniz_identity_mlieBracket.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1}
 ## Sources
 
 - [Mathlib documentation: `VectorField.leibniz_identity_mlieBracket`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/VectorField/LieBracket.html#VectorField.leibniz_identity_mlieBracket)
-- [Source of `VectorField.leibniz_identity_mlieBracket` in Mathlib/Geometry/Manifold/VectorField/LieBracket.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Manifold/VectorField/LieBracket.lean#L1154)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L452)
+- [Source of `VectorField.leibniz_identity_mlieBracket` in Mathlib/Geometry/Manifold/VectorField/LieBracket.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Geometry/Manifold/VectorField/LieBracket.lean#L1154)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L452)

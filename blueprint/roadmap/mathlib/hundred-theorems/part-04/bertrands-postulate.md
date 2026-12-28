@@ -21,6 +21,7 @@ Nat.bertrand (n : ℕ) (hn0 : n ≠ 0) : ∃ p, Nat.Prime p ∧ n < p ∧ p ≤ 
 - [Associative algebra over a commutative ring](../../overview/general-algebra/algebras-over-a-ring/associative-algebra-over-a-commutative-ring.md)
 - [Characteristic zero](../../overview/general-algebra/field-theory/characteristic-zero.md)
 - [Convex function](../../overview/analysis/convexity/convex-function.md)
+- [Field $\Q$ of rational numbers](../../undergraduate/ring-theory/field-theory/field-q-of-rational-numbers.md)
 - [Finitely supported function](../../overview/data-structures/maps/finitely-supported-function.md)
 - [Linear map](../../overview/linear-algebra/fundamentals/linear-map.md)
 - [Logarithm](../../overview/analysis/special-functions/logarithm.md)
@@ -29,9 +30,9 @@ Nat.bertrand (n : ℕ) (hn0 : n ≠ 0) : ∃ p, Nat.Prime p ∧ n < p ∧ p ≤ 
 ## Sources
 
 - [Mathlib documentation: `Nat.bertrand`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bertrand.html#Nat.bertrand)
-- [Source of `Nat.bertrand` in Mathlib/NumberTheory/Bertrand.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/Bertrand.lean#L244)
-- [Freek Wiedijk's 100 theorems, no. 98](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L506)
-- [1000+ theorems list: Q632546](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L650)
+- [Source of `Nat.bertrand` in Mathlib/NumberTheory/Bertrand.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/NumberTheory/Bertrand.lean#L244)
+- [Freek Wiedijk's 100 theorems, no. 98](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L506)
+- [1000+ theorems list: Q632546](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L650)
 - [1000+ theorems project: Q632546](https://1000-plus.github.io/all.html?length=-1#Q632546)
 - [Wikipedia: Bertrand's postulate](https://en.wikipedia.org/wiki/Bertrand's_postulate)
 - [Wikidata: Q632546](https://www.wikidata.org/wiki/Q632546)

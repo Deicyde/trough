@@ -5,8 +5,8 @@ Lipschitz on a set is differentiable almost everywhere in this set.
 
 ```lean
 LipschitzOnWith.ae_differentiableWithinAt.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
-  [NormedSpace ℝ E] [MeasurableSpace E] [BorelSpace E] {F : Type u_2} [NormedAddCommGroup F]
-  [NormedSpace ℝ F] {C : NNReal} {s : Set E} {μ : MeasureTheory.Measure E} [FiniteDimensional ℝ E]
+  [NormedSpace ℝ E] [MeasurableSpace E] {F : Type u_2} [NormedAddCommGroup F] [NormedSpace ℝ F]
+  {C : NNReal} {s : Set E} {μ : MeasureTheory.Measure E} [BorelSpace E] [FiniteDimensional ℝ E]
   [FiniteDimensional ℝ F] [μ.IsAddHaarMeasure] {f : E → F} (hf : LipschitzOnWith C f s)
   (hs : MeasurableSet s) : ∀ᵐ (x : E) ∂μ.restrict s, DifferentiableWithinAt ℝ f s x
 ```
@@ -49,8 +49,8 @@ LipschitzOnWith.ae_differentiableWithinAt.{u_1, u_2} {E : Type u_1} [NormedAddCo
 ## Sources
 
 - [Mathlib documentation: `LipschitzOnWith.ae_differentiableWithinAt`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Rademacher.html#LipschitzOnWith.ae_differentiableWithinAt)
-- [Source of `LipschitzOnWith.ae_differentiableWithinAt` in Mathlib/Analysis/Calculus/Rademacher.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Calculus/Rademacher.lean#L373)
-- [1000+ theorems list: Q132427](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L45)
+- [Source of `LipschitzOnWith.ae_differentiableWithinAt` in Mathlib/Analysis/Calculus/Rademacher.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Calculus/Rademacher.lean#L373)
+- [1000+ theorems list: Q132427](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L45)
 - [1000+ theorems project: Q132427](https://1000-plus.github.io/all.html?length=-1#Q132427)
 - [Wikipedia: Rademacher's theorem](https://en.wikipedia.org/wiki/Rademacher's_theorem)
 - [Wikidata: Q132427](https://www.wikidata.org/wiki/Q132427)

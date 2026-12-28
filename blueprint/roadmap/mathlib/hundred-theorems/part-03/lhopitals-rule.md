@@ -32,5 +32,5 @@ deriv.lhopital_zero_nhds {a : ℝ} {l : Filter ℝ} {f g : ℝ → ℝ}
 ## Sources
 
 - [Mathlib documentation: `deriv.lhopital_zero_nhds`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LHopital.html#deriv.lhopital_zero_nhds)
-- [Source of `deriv.lhopital_zero_nhds` in Mathlib/Analysis/Calculus/LHopital.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Calculus/LHopital.lean#L426)
-- [Freek Wiedijk's 100 theorems, no. 64](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L321)
+- [Source of `deriv.lhopital_zero_nhds` in Mathlib/Analysis/Calculus/LHopital.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Calculus/LHopital.lean#L426)
+- [Freek Wiedijk's 100 theorems, no. 64](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L321)

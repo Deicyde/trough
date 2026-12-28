@@ -16,5 +16,5 @@ LinearMap.BilinForm.iIsOrtho.{w, u_1, u_2} {R : Type u_1} {M : Type u_2} [CommSe
 ## Sources
 
 - [Mathlib documentation: `LinearMap.BilinForm.iIsOrtho`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/BilinearForm/Orthogonal.html#LinearMap.BilinForm.iIsOrtho)
-- [Source of `LinearMap.BilinForm.iIsOrtho` in Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean#L64)
-- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L207)
+- [Source of `LinearMap.BilinForm.iIsOrtho` in Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean#L64)
+- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L207)

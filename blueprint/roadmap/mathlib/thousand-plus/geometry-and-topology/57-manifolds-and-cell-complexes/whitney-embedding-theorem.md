@@ -10,8 +10,7 @@ exists_embedding_euclidean_of_compact.{uE, uH, uM} {E : Type uE} [NormedAddCommG
   {I : ModelWithCorners ℝ E H} {M : Type uM} [TopologicalSpace M] [ChartedSpace H M]
   [IsManifold I (↑⊤) M] [T2Space M] [CompactSpace M] :
   ∃ n e,
-    ContMDiff I (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin n))) (↑⊤) e ∧
-      Topology.IsClosedEmbedding e ∧ ∀ (x : M), Function.Injective ⇑(mfderiv% e x)
+    CMDiff (↑⊤) e ∧ Topology.IsClosedEmbedding e ∧ ∀ (x : M), Function.Injective ⇑(mfderiv% e x)
 ```
 
 baby version: for compact manifolds; embedding into some *n*.
@@ -47,8 +46,8 @@ baby version: for compact manifolds; embedding into some *n*.
 ## Sources
 
 - [Mathlib documentation: `exists_embedding_euclidean_of_compact`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/WhitneyEmbedding.html#exists_embedding_euclidean_of_compact)
-- [Source of `exists_embedding_euclidean_of_compact` in Mathlib/Geometry/Manifold/WhitneyEmbedding.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Manifold/WhitneyEmbedding.lean#L129)
-- [1000+ theorems list: Q1306095](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1592)
+- [Source of `exists_embedding_euclidean_of_compact` in Mathlib/Geometry/Manifold/WhitneyEmbedding.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Geometry/Manifold/WhitneyEmbedding.lean#L129)
+- [1000+ theorems list: Q1306095](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1592)
 - [1000+ theorems project: Q1306095](https://1000-plus.github.io/all.html?length=-1#Q1306095)
 - [Wikipedia: Whitney embedding theorem](https://en.wikipedia.org/wiki/Whitney_embedding_theorem)
 - [Wikidata: Q1306095](https://www.wikidata.org/wiki/Q1306095)

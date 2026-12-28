@@ -19,8 +19,8 @@ Affine.Simplex.point_vsub_centroid_eq_smul_vsub.{u_1, u_2, u_3} {k : Type u_1} {
 ## Sources
 
 - [Mathlib documentation: `Affine.Simplex.point_vsub_centroid_eq_smul_vsub`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.html#Affine.Simplex.point_vsub_centroid_eq_smul_vsub)
-- [Source of `Affine.Simplex.point_vsub_centroid_eq_smul_vsub` in Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean#L341)
-- [1000+ theorems list: Q2226625](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2056)
+- [Source of `Affine.Simplex.point_vsub_centroid_eq_smul_vsub` in Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean#L341)
+- [1000+ theorems list: Q2226625](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L2056)
 - [1000+ theorems project: Q2226625](https://1000-plus.github.io/all.html?length=-1#Q2226625)
 - [Wikipedia: Commandino's theorem](https://en.wikipedia.org/wiki/Commandino's_theorem)
 - [Wikidata: Q2226625](https://www.wikidata.org/wiki/Q2226625)

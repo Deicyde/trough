@@ -1,6 +1,6 @@
 {"unresolved": ["Mathlib.FieldTheory.Finite.Basic", "Mathlib.Order.LiminfLimsup"],
  "stats":
- {"walked": 30741, "theorems_with_proof": 457, "theorems": 457, "listed": 942, "cited": 3062},
+ {"walked": 30752, "theorems_with_proof": 457, "theorems": 457, "listed": 942, "cited": 3066},
  "schema": "trough-concept-deps/v1",
  "modules":
  {"Mathlib.Order.LiminfLimsup":
@@ -172,7 +172,7 @@
     "taylor_integral_remainder_of_absolutelyContinuous",
     "taylor_integral_remainder"]}},
  "missing": [],
- "mathlib_rev": "b77e4ef1570993e0b0c8bc181b609e31269377a4",
+ "mathlib_rev": "a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9",
  "lean_githash": "f0762daa887268d43a6198ba4c4eed7f8e3ad59b",
  "concepts":
  {"εNFA":
@@ -332,7 +332,7 @@
    "tendsto_pi_nhds.{v, u_2, u_3} {Y : Type v} {ι : Type u_2} {A : ι → Type u_3}\n  [T : (i : ι) → TopologicalSpace (A i)] {f : Y → (i : ι) → A i} {g : (i : ι) → A i}\n  {u : Filter Y} :\n  Filter.Tendsto f u (nhds g) ↔ ∀ (x : ι), Filter.Tendsto (fun i => f i x) u (nhds (g x))",
    "proof": ["TopologicalSpace.induced"],
    "module": "Mathlib.Topology.Constructions",
-   "line": 837,
+   "line": 840,
    "kind": "theorem",
    "doc": null,
    "deprecated": null},
@@ -342,7 +342,7 @@
    "tendsto_of_tendsto_of_tendsto_of_le_of_le'.{u, v} {X : Type u} {β : Type v}\n  [ts : TopologicalSpace X] [Preorder X] [OrderTopology X] {f g h : β → X} {b : Filter β} {a : X}\n  (hg : Filter.Tendsto g b (nhds a)) (hh : Filter.Tendsto h b (nhds a))\n  (hgf : ∀ᶠ (b : β) in b, g b ≤ f b) (hfh : ∀ᶠ (b : β) in b, f b ≤ h b) :\n  Filter.Tendsto f b (nhds a)",
    "proof": ["Nat"],
    "module": "Mathlib.Topology.Order.Basic",
-   "line": 216,
+   "line": 218,
    "kind": "theorem",
    "doc":
    "**Squeeze theorem** \\(also known as **sandwich theorem**\\). This version assumes that inequalities\nhold eventually for the filter. ",
@@ -415,7 +415,7 @@
     "tendsto_integral_exp_inner_smul_cocompact",
     "tendsto_pi_nhds"],
    "module": "Mathlib.Analysis.Fourier.RiemannLebesgueLemma",
-   "line": 266,
+   "line": 255,
    "kind": "theorem",
    "doc":
    "Riemann-Lebesgue lemma for functions on a finite-dimensional real vector space, formulated via\ndual space. ",
@@ -427,26 +427,18 @@
     "Bornology",
     "CompleteSpace",
     "Complex",
-    "Complex.cos",
-    "Complex.exp",
-    "Continuous",
     "Equiv.Perm",
     "Field",
     "Filter",
     "Filter.Tendsto",
     "FiniteDimensional",
-    "Group",
     "InnerProductSpace",
     "Int",
     "IsCompact",
     "MeasurableSpace",
-    "MeasureTheory.Measure",
-    "MeasureTheory.MeasureSpace",
-    "MeasureTheory.integral",
     "MetricSpace",
     "Module",
     "MonoidHom",
-    "MulAction",
     "Nat",
     "NormedSpace",
     "Rat",
@@ -458,30 +450,43 @@
     "TopologicalSpace",
     "UniformSpace"],
    "signature":
-   "tendsto_integral_exp_inner_smul_cocompact.{u_1, u_2} {E : Type u_1} {V : Type u_2}\n  [NormedAddCommGroup E] [NormedSpace ℂ E] (f : V → E) [NormedAddCommGroup V] [MeasurableSpace V]\n  [BorelSpace V] [InnerProductSpace ℝ V] [FiniteDimensional ℝ V] :\n  Filter.Tendsto (fun w => ∫ (v : V), Real.fourierChar (-inner ℝ v w) • f v) (Filter.cocompact V)\n    (nhds 0)",
+   "tendsto_integral_exp_inner_smul_cocompact.{u_1, u_2} {E : Type u_1} {V : Type u_2}\n  [NormedAddCommGroup E] [NormedSpace ℂ E] (f : V → E) [NormedAddCommGroup V] [MeasurableSpace V]\n  [BorelSpace V] [InnerProductSpace ℝ V] [FiniteDimensional ℝ V] :\n  Filter.Tendsto (FourierTransform.fourier f) (Filter.cocompact V) (nhds 0)",
    "proof":
-   ["CharZero",
-    "Complex.instField",
-    "FiniteDimensional.proper",
+   ["Complex.cos",
+    "Complex.exp",
+    "Continuous",
+    "ContinuousLinearMap",
+    "ContinuousSMul",
     "Finset",
+    "FourierTransform.fourierCLM",
+    "Group",
     "HasSum",
-    "IsOrderedRing",
+    "IsDenseInducing.extend",
     "LinearMap",
+    "LinearMap.ker",
+    "LinearMap.range",
     "List",
-    "Measurable",
     "MeasurableSet",
     "MeasureTheory.Integrable",
-    "MeasureTheory.OuterMeasure.caratheodory",
+    "MeasureTheory.Lp",
+    "MeasureTheory.Measure",
+    "MeasureTheory.MeasureSpace",
     "MeasureTheory.ae",
-    "Metric.uniformContinuous_iff",
+    "MeasureTheory.integral",
+    "MeasureTheory.lintegral",
+    "MulAction",
+    "MultilinearMap",
     "Multiset",
-    "Real.instCompleteSpace",
-    "Real.instField",
-    "add_pow",
+    "NormSMulClass.toIsBoundedSMul",
+    "Real.fourier_eq",
+    "SchwartzMap",
+    "Submodule.hasQuotient",
+    "T2Space",
+    "TopologicalSpace.induced",
     "closure",
-    "norm_add_le"],
+    "fderiv"],
    "module": "Mathlib.Analysis.Fourier.RiemannLebesgueLemma",
-   "line": 177,
+   "line": 96,
    "kind": "theorem",
    "doc":
    "Riemann-Lebesgue lemma for functions on a real inner-product space: the integral\n`∫ v, exp (-2 * π * ⟪w, v⟫ * I) • f v` tends to 0 as `w → ∞`. ",
@@ -702,7 +707,7 @@
     "UniformSpace",
     "add_pow"],
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 321,
+   "line": 320,
    "kind": "theorem",
    "doc":
    "**Faulhaber's theorem** relating the **sum of p-th powers** to the Bernoulli numbers:\n$$\\sum_{k=0}^{n-1} k^p = \\sum_{i=0}^p B_i\\binom{p+1}{i}\\frac{n^{p+1-i}}{p+1}.$$\nSee [https://proofwiki.org/wiki/Faulhaber%27s\\_Formula](https://proofwiki.org/wiki/Faulhaber%27s_Formula) and [Orosi 2018][orosi2018faulhaber] for\nthe proof provided here. ",
@@ -738,7 +743,7 @@
     "bernoulli",
     "sum_range_pow"],
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 386,
+   "line": 385,
    "kind": "theorem",
    "doc":
    "Alternate form of **Faulhaber's theorem**, relating the sum of p-th powers to the Bernoulli\nnumbers:\n$$\\sum_{k=1}^{n} k^p = \\sum_{i=0}^p (-1)^iB_i\\binom{p+1}{i}\\frac{n^{p+1-i}}{p+1}.$$\nDeduced from `sum_range_pow`. ",
@@ -1207,7 +1212,7 @@
    "metricSpacePi.{v, u_2} {Y : Type v} {X : Y → Type u_2} [Fintype Y] [(b : Y) → MetricSpace (X b)] :\n  MetricSpace ((b : Y) → X b)",
    "proof": [],
    "module": "Mathlib.Topology.MetricSpace.Basic",
-   "line": 165,
+   "line": 173,
    "kind": "instance",
    "doc": "A finite product of metric spaces is a metric space, with the sup distance. ",
    "deprecated": null},
@@ -1626,7 +1631,7 @@
     "Subfield",
     "Subring"],
    "module": "Mathlib.FieldTheory.AbelRuffini",
-   "line": 301,
+   "line": 299,
    "kind": "theorem",
    "doc": null,
    "deprecated": null},
@@ -1665,7 +1670,7 @@
     "TopologicalSpace",
     "UniformSpace"],
    "signature":
-   "isMIntegralCurveOn_Ioo_eqOn_of_contMDiff_boundaryless.{u_1, u_2, u_3} {E : Type u_1}\n  [NormedAddCommGroup E] [NormedSpace ℝ E] {H : Type u_2} [TopologicalSpace H]\n  {I : ModelWithCorners ℝ E H} {M : Type u_3} [TopologicalSpace M] [ChartedSpace H M]\n  [IsManifold I 1 M] {γ γ' : ℝ → M} {v : (x : M) → TangentSpace I x} {t₀ : ℝ} [T2Space M] {a b : ℝ}\n  [BoundarylessManifold I M] (ht₀ : t₀ ∈ Set.Ioo a b)\n  (hv : ContMDiff I I.tangent 1 fun x => ⟨x, v x⟩) (hγ : IsMIntegralCurveOn γ v (Set.Ioo a b))\n  (hγ' : IsMIntegralCurveOn γ' v (Set.Ioo a b)) (h : γ t₀ = γ' t₀) : Set.EqOn γ γ' (Set.Ioo a b)",
+   "isMIntegralCurveOn_Ioo_eqOn_of_contMDiff_boundaryless.{u_1, u_2, u_3} {E : Type u_1}\n  [NormedAddCommGroup E] [NormedSpace ℝ E] {H : Type u_2} [TopologicalSpace H]\n  {I : ModelWithCorners ℝ E H} {M : Type u_3} [TopologicalSpace M] [ChartedSpace H M]\n  [IsManifold I 1 M] {γ γ' : ℝ → M} {v : (x : M) → TangentSpace I x} {t₀ : ℝ} [T2Space M] {a b : ℝ}\n  [BoundarylessManifold I M] (ht₀ : t₀ ∈ Set.Ioo a b) (hv : CMDiff 1 fun x => ⟨x, v x⟩)\n  (hγ : IsMIntegralCurveOn γ v (Set.Ioo a b)) (hγ' : IsMIntegralCurveOn γ' v (Set.Ioo a b))\n  (h : γ t₀ = γ' t₀) : Set.EqOn γ γ' (Set.Ioo a b)",
    "proof":
    ["Finset",
     "FormalMultilinearSeries.radius",
@@ -2714,7 +2719,7 @@
    "signature": "frobenius.{u_2} (R : Type u_2) [CommSemiring R] (p : ℕ) [ExpChar R p] : R →+* R",
    "proof": [],
    "module": "Mathlib.Algebra.CharP.Lemmas",
-   "line": 320,
+   "line": 350,
    "kind": "def",
    "doc": "The Frobenius map `x ↦ x ^ p`. ",
    "deprecated": null},
@@ -2823,7 +2828,7 @@
    "fderiv_comp.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}\n  [AddCommGroup E] [TopologicalSpace E] [_root_.Module 𝕜 E] {F : Type u_3} [AddCommGroup F]\n  [TopologicalSpace F] [_root_.Module 𝕜 F] [ContinuousAdd F] [ContinuousSMul 𝕜 F] {G : Type u_4}\n  [AddCommGroup G] [TopologicalSpace G] [_root_.Module 𝕜 G] [ContinuousAdd G] [ContinuousSMul 𝕜 G]\n  {f : E → F} (x : E) [ContinuousAdd E] [ContinuousSMul 𝕜 E] [T2Space G] {g : F → G}\n  (hg : DifferentiableAt 𝕜 g (f x)) (hf : DifferentiableAt 𝕜 f x) :\n  fderiv 𝕜 (g ∘ f) x = fderiv 𝕜 g (f x) ∘SL fderiv 𝕜 f x",
    "proof": ["HasFDerivAt.comp"],
    "module": "Mathlib.Analysis.Calculus.FDeriv.Comp",
-   "line": 164,
+   "line": 166,
    "kind": "theorem",
    "doc": null,
    "deprecated": null},
@@ -3018,7 +3023,7 @@
     "TopologicalSpace",
     "UniformSpace"],
    "signature":
-   "exists_isMIntegralCurve_of_isMIntegralCurveOn.{u_1, u_2, u_3} {E : Type u_1} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] {H : Type u_2} [TopologicalSpace H] {I : ModelWithCorners ℝ E H} {M : Type u_3}\n  [TopologicalSpace M] [ChartedSpace H M] [IsManifold I 1 M] [T2Space M] [BoundarylessManifold I M]\n  {v : (x : M) → TangentSpace I x} (hv : ContMDiff I I.tangent 1 fun x => ⟨x, v x⟩) {ε : ℝ}\n  (hε : 0 < ε) (h : ∀ (x : M), ∃ γ, γ 0 = x ∧ IsMIntegralCurveOn γ v (Set.Ioo (-ε) ε)) (x : M) :\n  ∃ γ, γ 0 = x ∧ IsMIntegralCurve γ v",
+   "exists_isMIntegralCurve_of_isMIntegralCurveOn.{u_1, u_2, u_3} {E : Type u_1} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] {H : Type u_2} [TopologicalSpace H] {I : ModelWithCorners ℝ E H} {M : Type u_3}\n  [TopologicalSpace M] [ChartedSpace H M] [IsManifold I 1 M] [T2Space M] [BoundarylessManifold I M]\n  {v : (x : M) → TangentSpace I x} (hv : CMDiff 1 fun x => ⟨x, v x⟩) {ε : ℝ} (hε : 0 < ε)\n  (h : ∀ (x : M), ∃ γ, γ 0 = x ∧ IsMIntegralCurveOn γ v (Set.Ioo (-ε) ε)) (x : M) :\n  ∃ γ, γ 0 = x ∧ IsMIntegralCurve γ v",
    "proof":
    ["CharZero",
     "IsOrderedRing",
@@ -3070,7 +3075,7 @@
     "TopologicalSpace",
     "UniformSpace"],
    "signature":
-   "exists_isMIntegralCurveAt_of_contMDiffAt_boundaryless.{u_1, u_2, u_3} {E : Type u_1}\n  [NormedAddCommGroup E] [NormedSpace ℝ E] {H : Type u_2} [TopologicalSpace H]\n  {I : ModelWithCorners ℝ E H} {M : Type u_3} [TopologicalSpace M] [ChartedSpace H M]\n  [IsManifold I 1 M] {v : (x : M) → TangentSpace I x} (t₀ : ℝ) {x₀ : M} [CompleteSpace E]\n  [BoundarylessManifold I M] (hv : ContMDiffAt I I.tangent 1 (fun x => ⟨x, v x⟩) x₀) :\n  ∃ γ, γ t₀ = x₀ ∧ IsMIntegralCurveAt γ v t₀",
+   "exists_isMIntegralCurveAt_of_contMDiffAt_boundaryless.{u_1, u_2, u_3} {E : Type u_1}\n  [NormedAddCommGroup E] [NormedSpace ℝ E] {H : Type u_2} [TopologicalSpace H]\n  {I : ModelWithCorners ℝ E H} {M : Type u_3} [TopologicalSpace M] [ChartedSpace H M]\n  [IsManifold I 1 M] {v : (x : M) → TangentSpace I x} (t₀ : ℝ) {x₀ : M} [CompleteSpace E]\n  [BoundarylessManifold I M] (hv : (CMDiffAt 1 fun x => ⟨x, v x⟩) x₀) :\n  ∃ γ, γ t₀ = x₀ ∧ IsMIntegralCurveAt γ v t₀",
    "proof":
    ["HasDerivAt",
     "HasFDerivAt",
@@ -3387,7 +3392,7 @@
     "TopologicalSpace.induced",
     "UniformSpace"],
    "signature":
-   "exists_embedding_euclidean_of_compact.{uE, uH, uM} {E : Type uE} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] [FiniteDimensional ℝ E] {H : Type uH} [TopologicalSpace H]\n  {I : ModelWithCorners ℝ E H} {M : Type uM} [TopologicalSpace M] [ChartedSpace H M]\n  [IsManifold I (↑⊤) M] [T2Space M] [CompactSpace M] :\n  ∃ n e,\n    ContMDiff I (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin n))) (↑⊤) e ∧\n      Topology.IsClosedEmbedding e ∧ ∀ (x : M), Function.Injective ⇑(mfderiv% e x)",
+   "exists_embedding_euclidean_of_compact.{uE, uH, uM} {E : Type uE} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] [FiniteDimensional ℝ E] {H : Type uH} [TopologicalSpace H]\n  {I : ModelWithCorners ℝ E H} {M : Type uM} [TopologicalSpace M] [ChartedSpace H M]\n  [IsManifold I (↑⊤) M] [T2Space M] [CompactSpace M] :\n  ∃ n e,\n    CMDiff (↑⊤) e ∧ Topology.IsClosedEmbedding e ∧ ∀ (x : M), Function.Injective ⇑(mfderiv% e x)",
    "proof":
    ["Cardinal",
     "ContinuousSMul",
@@ -4158,7 +4163,7 @@
    "signature": "bernoulli (n : ℕ) : ℚ",
    "proof": [],
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 205,
+   "line": 204,
    "kind": "def",
    "doc": "The Bernoulli numbers are defined to be `bernoulli'` with a parity sign. ",
    "deprecated": null},
@@ -4296,7 +4301,7 @@
     "Subgroup.Normal",
     "Subgroup.closure"],
    "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.Simple",
-   "line": 197,
+   "line": 206,
    "kind": "theorem",
    "doc": "When `α` has at least 5 elements, then `alternatingGroup α` is a simple group. ",
    "deprecated": null},
@@ -4374,7 +4379,7 @@
    "signature": "ZMod.unitOfCoprime {n : ℕ} (x : ℕ) (h : x.Coprime n) : (ZMod n)ˣ",
    "proof": [],
    "module": "Mathlib.Data.ZMod.Basic",
-   "line": 794,
+   "line": 796,
    "kind": "def",
    "doc":
    "`unitOfCoprime` makes an element of `(ZMod n)ˣ` given\na natural number `x` and a proof that `x` is coprime to `n` ",
@@ -4706,7 +4711,7 @@
     "UniformSpace",
     "VectorField.mlieBracket"],
    "signature":
-   "VectorField.leibniz_identity_mlieBracket.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1}\n  [NontriviallyNormedField 𝕜] {H : Type u_2} [TopologicalSpace H] {E : Type u_3}\n  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {I : ModelWithCorners 𝕜 E H} {M : Type u_4}\n  [TopologicalSpace M] [ChartedSpace H M] [IsManifold I (minSmoothness 𝕜 3) M] [CompleteSpace E]\n  {U V W : (x : M) → TangentSpace I x}\n  (hU : ContMDiff I I.tangent (minSmoothness 𝕜 2) fun x => ⟨x, U x⟩)\n  (hV : ContMDiff I I.tangent (minSmoothness 𝕜 2) fun x => ⟨x, V x⟩)\n  (hW : ContMDiff I I.tangent (minSmoothness 𝕜 2) fun x => ⟨x, W x⟩) :\n  VectorField.mlieBracket I U (VectorField.mlieBracket I V W) =\n    VectorField.mlieBracket I (VectorField.mlieBracket I U V) W +\n      VectorField.mlieBracket I V (VectorField.mlieBracket I U W)",
+   "VectorField.leibniz_identity_mlieBracket.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1}\n  [NontriviallyNormedField 𝕜] {H : Type u_2} [TopologicalSpace H] {E : Type u_3}\n  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {I : ModelWithCorners 𝕜 E H} {M : Type u_4}\n  [TopologicalSpace M] [ChartedSpace H M] [IsManifold I (minSmoothness 𝕜 3) M] [CompleteSpace E]\n  {U V W : (x : M) → TangentSpace I x} (hU : CMDiff (minSmoothness 𝕜 2) (T% U))\n  (hV : CMDiff (minSmoothness 𝕜 2) (T% V)) (hW : CMDiff (minSmoothness 𝕜 2) (T% W)) :\n  VectorField.mlieBracket I U (VectorField.mlieBracket I V W) =\n    VectorField.mlieBracket I (VectorField.mlieBracket I U V) W +\n      VectorField.mlieBracket I V (VectorField.mlieBracket I U W)",
    "proof":
    ["CharZero",
     "ClusterPt",
@@ -6005,7 +6010,7 @@
     "Sylow.isPretransitive_of_finite",
     "card_sylow_modEq_one"],
    "module": "Mathlib.GroupTheory.SchurZassenhaus",
-   "line": 291,
+   "line": 293,
    "kind": "theorem",
    "doc":
    "**Schur-Zassenhaus** for normal subgroups:\nIf `H : Subgroup G` is normal, and has order coprime to its index, then there exists a\nsubgroup `K` which is a \\(left\\) complement of `H`. ",
@@ -6711,7 +6716,7 @@
     "NormSMulClass.toIsBoundedSMul",
     "closure"],
    "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Fourier",
-   "line": 346,
+   "line": 348,
    "kind": "theorem",
    "doc": "Plancherel's theorem for Schwartz functions. ",
    "deprecated": null},
@@ -7585,7 +7590,7 @@
     "Submodule.completeLattice",
     "UniqueFactorizationMonoid.factors_unique"],
    "module": "Mathlib.NumberTheory.RatFunc.Ostrowski",
-   "line": 257,
+   "line": 256,
    "kind": "theorem",
    "doc":
    "**Ostrowski's Theorem** for `K(X)` with `K` any field:\nA valuation trivial on `K` is equivalent either to the valuation at infinity or to\nthe `p`-adic valuation for a unique maximal ideal `p` of `K[X]`. ",
@@ -8811,7 +8816,7 @@
     "add_pow",
     "norm_add_le"],
    "module": "Mathlib.Probability.Distributions.Gaussian.Fernique",
-   "line": 160,
+   "line": 162,
    "kind": "theorem",
    "doc":
    "**Fernique's theorem**: for a Gaussian measure, there exists `C > 0` such that the function\n`x ↦ exp (C * ‖x‖ ^ 2)` is integrable. ",
@@ -9184,7 +9189,7 @@
    "Polynomial.normalizedGcdMonoid.{u_1} {R : Type u_1} [CommRing R] [NormalizedGCDMonoid R] :\n  NormalizedGCDMonoid (Polynomial R)",
    "proof": [],
    "module": "Mathlib.RingTheory.Polynomial.Content",
-   "line": 475,
+   "line": 474,
    "kind": "instance",
    "doc": null,
    "deprecated": null},
@@ -9209,7 +9214,7 @@
    "Polynomial.mod_X_sub_C_eq_C_eval.{u} {R : Type u} [Field R] (p : Polynomial R) (a : R) :\n  p % (Polynomial.X - Polynomial.C a) = Polynomial.C (Polynomial.eval a p)",
    "proof": ["List", "Multiset"],
    "module": "Mathlib.Algebra.Polynomial.FieldDivision",
-   "line": 347,
+   "line": 350,
    "kind": "theorem",
    "doc": null,
    "deprecated": null},
@@ -9304,7 +9309,7 @@
    "Polynomial.instEuclideanDomain.{u} {R : Type u} [Field R] : EuclideanDomain (Polynomial R)",
    "proof": [],
    "module": "Mathlib.Algebra.Polynomial.FieldDivision",
-   "line": 355,
+   "line": 358,
    "kind": "instance",
    "doc": null,
    "deprecated": null},
@@ -9314,7 +9319,7 @@
    "signature": "Polynomial.eval.{u} {R : Type u} [Semiring R] (x : R) (p : Polynomial R) : R",
    "proof": [],
    "module": "Mathlib.Algebra.Polynomial.Eval.Defs",
-   "line": 248,
+   "line": 250,
    "kind": "def",
    "doc": "`eval x p` is the evaluation of the polynomial `p` at `x` ",
    "deprecated": null},
@@ -9662,7 +9667,7 @@
    "PointedCone.{u_5, u_6} (R : Type u_5) (E : Type u_6) [Semiring R] [PartialOrder R] [IsOrderedRing R]\n  [AddCommMonoid E] [_root_.Module R E] : Type u_6",
    "proof": [],
    "module": "Mathlib.Geometry.Convex.Cone.Pointed",
-   "line": 30,
+   "line": 34,
    "kind": "abbrev",
    "doc":
    "A pointed cone is a submodule of a module with scalars restricted to being nonnegative. ",
@@ -10119,7 +10124,7 @@
    "signature": "OrderTopology.{u_1} (X : Type u_1) [t : TopologicalSpace X] [Preorder X] : Prop",
    "proof": [],
    "module": "Mathlib.Topology.Order.Basic",
-   "line": 71,
+   "line": 73,
    "kind": "class",
    "doc":
    "The order topology on an ordered type is the topology generated by open intervals. We register\nit on a preorder, but it is mostly interesting in linear orders, where it is also order-closed.\nWe define it as a mixin. If you want to introduce the order topology on a preorder, use\n`Preorder.topology`. ",
@@ -10227,10 +10232,10 @@
     "TopologicalSpace",
     "UniformSpace"],
    "signature":
-   "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT.{u_1} (K : Type u_1) [Field K] [NumberField K] :\n  Filter.Tendsto (fun s => (↑s - 1) * NumberField.dedekindZeta K ↑s) (nhdsWithin 1 (Set.Ioi 1))\n    (nhds ↑(NumberField.dedekindZeta_residue K))",
+   "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT.{u_1} (K : Type u_1) [Field K] [NumberField K] :\n  Filter.Tendsto (fun s => (↑s - 1) * NumberField.dedekindZeta K ↑s) (nhdsWithin 1 (Set.Ioi 1))\n    (nhds ↑(NumberField.dedekindZetaResidue K))",
    "proof": ["EuclideanDomain.instIsPrincipalIdealRing", "IsOrderedRing", "Real.instCompleteSpace"],
    "module": "Mathlib.NumberTheory.NumberField.DedekindZeta",
-   "line": 79,
+   "line": 91,
    "kind": "theorem",
    "doc": "**Dirichlet class number formula**\n",
    "deprecated": null},
@@ -10896,6 +10901,7 @@
     "MulAction",
     "Multiset",
     "Rat",
+    "Rat.instField",
     "Real",
     "Real.instField",
     "Real.linearOrder",
@@ -11165,7 +11171,7 @@
    "MvPolynomial.sum_homogeneousComponent.{u_1, u_3} {σ : Type u_1} {R : Type u_3} [CommSemiring R]\n  (φ : MvPolynomial σ R) :\n  ∑ i ∈ Finset.range (φ.totalDegree + 1), (MvPolynomial.homogeneousComponent i) φ = φ",
    "proof": [],
    "module": "Mathlib.RingTheory.MvPolynomial.Homogeneous",
-   "line": 582,
+   "line": 579,
    "kind": "theorem",
    "doc": null,
    "deprecated": null},
@@ -11173,6 +11179,7 @@
   {"statement":
    ["Finset",
     "Finsupp",
+    "Int",
     "List",
     "MonoidHom",
     "Multiset",
@@ -11188,14 +11195,15 @@
    ["Algebra",
     "CharP",
     "CharZero",
-    "Int",
+    "Field",
     "IsOrderedRing",
     "LinearMap",
     "Module",
     "MulAction",
     "Polynomial",
     "Polynomial.eval",
-    "Polynomial.roots"],
+    "Polynomial.roots",
+    "Rat.instField"],
    "module": "Mathlib.Algebra.MvPolynomial.SchwartzZippel",
    "line": 69,
    "kind": "theorem",
@@ -11244,7 +11252,7 @@
    "MvPolynomial.IsSymmetric.{u_1, u_3} {σ : Type u_1} {R : Type u_3} [CommSemiring R]\n  (φ : MvPolynomial σ R) : Prop",
    "proof": [],
    "module": "Mathlib.RingTheory.MvPolynomial.Symmetric.Defs",
-   "line": 103,
+   "line": 142,
    "kind": "def",
    "doc":
    "A `MvPolynomial φ` is symmetric if it is invariant under\npermutations of its variables by the `rename` operation ",
@@ -11322,7 +11330,7 @@
    "proof":
    ["MonoidHom", "MulAction.orbitEquivQuotientStabilizer", "MulAction.stabilizer", "Subgroup"],
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 261,
+   "line": 266,
    "kind": "theorem",
    "doc":
    "**Burnside's lemma** : given a finite group `G` acting on a type `X`, the sum the orders of the\nstabilisers coincides with the number of orbits multiplied by the order of `G`. \n\n[Wikidata Q1330377](https://www.wikidata.org/wiki/Q1330377)",
@@ -11353,7 +11361,7 @@
    "MulAction.selfEquivSigmaOrbitsQuotientStabilizer.{u, v} (G : Type u) (X : Type v) [Group G]\n  [MulAction G X] : X ≃ (ω : Quotient (MulAction.orbitRel G X)) × G ⧸ MulAction.stabilizer G ω.out",
    "proof": [],
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 227,
+   "line": 232,
    "kind": "def",
    "doc":
    "**Class formula**. This is a special case of\n`MulAction.self_equiv_sigma_orbits_quotient_stabilizer'` with `φ = Quotient.out`. ",
@@ -11372,7 +11380,7 @@
    "MulAction.orbitEquivQuotientStabilizer.{u, v} (G : Type u) {X : Type v} [Group G] [MulAction G X]\n  (b : X) : ↑(MulAction.orbit G b) ≃ G ⧸ MulAction.stabilizer G b",
    "proof": [],
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 168,
+   "line": 173,
    "kind": "def",
    "doc": "**Orbit-stabilizer theorem**. ",
    "deprecated": null},
@@ -11677,7 +11685,7 @@
    "Module.End.HasEigenvector.{v, w} {R : Type v} {M : Type w} [CommRing R] [AddCommGroup M]\n  [_root_.Module R M] (f : Module.End R M) (μ : R) (x : M) : Prop",
    "proof": [],
    "module": "Mathlib.LinearAlgebra.Eigenspace.Basic",
-   "line": 432,
+   "line": 430,
    "kind": "abbrev",
    "doc":
    "A nonzero element of an eigenspace is an eigenvector. \\(Def 5.8 of\n[Axler 2024][axler2024]\\) ",
@@ -11698,7 +11706,7 @@
    "Module.End.HasEigenvalue.{v, w} {R : Type v} {M : Type w} [CommRing R] [AddCommGroup M]\n  [_root_.Module R M] (f : Module.End R M) (a : R) : Prop",
    "proof": [],
    "module": "Mathlib.LinearAlgebra.Eigenspace.Basic",
-   "line": 440,
+   "line": 438,
    "kind": "abbrev",
    "doc":
    "A scalar `μ` is an eigenvalue for a linear map `f` if there are nonzero vectors `x`\nsuch that `f x = μ • x`. \\(Def 5.5 of [Axler 2024][axler2024]\\). ",
@@ -12463,7 +12471,7 @@
     "TopologicalSpace.induced",
     "closure"],
    "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
-   "line": 852,
+   "line": 853,
    "kind": "theorem",
    "doc": "Monotone convergence theorem for real-valued functions and Bochner integrals ",
    "deprecated": null},
@@ -12572,7 +12580,7 @@
     "TopologicalSpace",
     "UniformSpace"],
    "signature":
-   "MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul.{u_1, u_2} {E : Type u_1}\n  {F : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\n  [NormedAddCommGroup F] [NormedSpace ℝ F] {s : Set E} {f : E → E} {f' : E → E →L[ℝ] E}\n  [MeasurableSpace E] [BorelSpace E] (μ : MeasureTheory.Measure E) [μ.IsAddHaarMeasure]\n  (hs : MeasurableSet s) (hf' : ∀ x ∈ s, HasFDerivWithinAt f (f' x) s x) (hf : Set.InjOn f s)\n  (g : E → F) : ∫ (x : E) in f '' s, g x ∂μ = ∫ (x : E) in s, |(f' x).det| • g (f x) ∂μ",
+   "MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul.{u_1, u_2} {E : Type u_1}\n  {F : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\n  [NormedAddCommGroup F] [NormedSpace ℝ F] {s : Set E} {f : E → E} {f' : E → E →L[ℝ] E}\n  [MeasurableSpace E] (μ : MeasureTheory.Measure E) [μ.IsAddHaarMeasure] [BorelSpace E]\n  (hs : MeasurableSet s) (hf' : ∀ x ∈ s, HasFDerivWithinAt f (f' x) s x) (hf : Set.InjOn f s)\n  (g : E → F) : ∫ (x : E) in f '' s, g x ∂μ = ∫ (x : E) in s, |(f' x).det| • g (f x) ∂μ",
    "proof":
    ["AddTorsor",
     "Besicovitch.ae_tendsto_measure_inter_div",
@@ -12612,7 +12620,7 @@
     "tendsto_of_tendsto_of_tendsto_of_le_of_le'",
     "tendsto_pi_nhds"],
    "module": "Mathlib.MeasureTheory.Function.Jacobian",
-   "line": 1208,
+   "line": 1210,
    "kind": "theorem",
    "doc":
    "Change of variable formula for differentiable functions: if a function `f` is\ninjective and differentiable on a measurable set `s`, then the Bochner integral of a function\n`g : E → F` on `f '' s` coincides with the integral of `|(f' x).det| • g ∘ f` on `s`. ",
@@ -13172,7 +13180,7 @@
     "TopologicalSpace",
     "UniformSpace"],
    "signature":
-   "MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun.{u_1} {E : Type u_1}\n  [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E]\n  [BorelSpace E] {μ₀ : MeasureTheory.ProbabilityMeasure E}\n  {μ : ℕ → MeasureTheory.ProbabilityMeasure E} :\n  Filter.Tendsto μ Filter.atTop (nhds μ₀) ↔\n    ∀ (t : E),\n      Filter.Tendsto (fun n => MeasureTheory.charFun (↑(μ n)) t) Filter.atTop\n        (nhds (MeasureTheory.charFun (↑μ₀) t))",
+   "MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun.{u_1} {E : Type u_1}\n  [NormedAddCommGroup E] [InnerProductSpace ℝ E] [MeasurableSpace E] [FiniteDimensional ℝ E]\n  [BorelSpace E] {μ₀ : MeasureTheory.ProbabilityMeasure E}\n  {μ : ℕ → MeasureTheory.ProbabilityMeasure E} :\n  Filter.Tendsto μ Filter.atTop (nhds μ₀) ↔\n    ∀ (t : E),\n      Filter.Tendsto (fun n => MeasureTheory.charFun (↑(μ n)) t) Filter.atTop\n        (nhds (MeasureTheory.charFun (↑μ₀) t))",
    "proof":
    ["CharZero",
     "Complex.exp",
@@ -13213,7 +13221,7 @@
     "tendsto_of_tendsto_of_tendsto_of_le_of_le'",
     "tendsto_pi_nhds"],
    "module": "Mathlib.MeasureTheory.Measure.LevyConvergence",
-   "line": 211,
+   "line": 212,
    "kind": "theorem",
    "doc":
    "The **Lévy convergence theorem**: the weak convergence of probability measures is equivalent\nto the pointwise convergence of their characteristic functions. ",
@@ -13672,6 +13680,7 @@
     "IsTopologicalRing",
     "Measurable",
     "MeasureTheory.lintegral",
+    "OrderIso.continuous",
     "OrderTopology",
     "Rat",
     "Real.instCompleteSpace",
@@ -13742,7 +13751,7 @@
    "MeasureTheory.Lp.fourierTransformₗᵢ.{u_1, u_2} (E : Type u_1) (F : Type u_2) [NormedAddCommGroup E]\n  [MeasurableSpace E] [BorelSpace E] [NormedAddCommGroup F] [InnerProductSpace ℂ F]\n  [CompleteSpace F] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] :\n  ↥(MeasureTheory.Lp F 2 MeasureTheory.volume) ≃ₗᵢ[ℂ] ↥(MeasureTheory.Lp F 2 MeasureTheory.volume)",
    "proof": [],
    "module": "Mathlib.Analysis.Fourier.LpSpace",
-   "line": 47,
+   "line": 51,
    "kind": "def",
    "doc": "The Fourier transform on `L2` as a linear isometry equivalence. ",
    "deprecated": null},
@@ -14101,7 +14110,7 @@
    "MeasurableSpace.pi.{u_4, u_6} {δ : Type u_4} {X : δ → Type u_6}\n  [m : (a : δ) → MeasurableSpace (X a)] : MeasurableSpace ((a : δ) → X a)",
    "proof": [],
    "module": "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
-   "line": 618,
+   "line": 632,
    "kind": "instance",
    "doc": null,
    "deprecated": null},
@@ -14181,7 +14190,7 @@
    "Matrix.specialUnitaryGroup.{u, v} (n : Type u) [DecidableEq n] [Fintype n] (α : Type v) [CommRing α]\n  [StarRing α] : Submonoid (Matrix n n α)",
    "proof": [],
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 276,
+   "line": 288,
    "kind": "def",
    "doc":
    "`Matrix.specialUnitaryGroup` is the group of unitary `n` by `n` matrices where the determinant\nis 1. \\(This definition is only correct if 2 is invertible.\\) ",
@@ -14192,7 +14201,7 @@
    "Matrix.specialOrthogonalGroup.{u, v} (n : Type u) [DecidableEq n] [Fintype n] (R : Type v)\n  [CommRing R] : Submonoid (Matrix n n R)",
    "proof": [],
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 337,
+   "line": 349,
    "kind": "abbrev",
    "doc":
    "`Matrix.specialOrthogonalGroup n` is the group of orthogonal `n` by `n` where the determinant\nis one. \\(This definition is only correct if 2 is invertible.\\) ",
@@ -14223,7 +14232,7 @@
    "Matrix.orthogonalGroup.{u, v} (n : Type u) [DecidableEq n] [Fintype n] (R : Type v) [CommRing R] :\n  Submonoid (Matrix n n R)",
    "proof": [],
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 317,
+   "line": 329,
    "kind": "abbrev",
    "doc":
    "`Matrix.orthogonalGroup n` is the group of `n` by `n` matrices where the transpose is the\ninverse. ",
@@ -14527,7 +14536,7 @@
    "module": "Batteries.Data.MLList.Basic",
    "line": 75,
    "kind": "def",
-   "doc": "A monadic lazy list, controlled by an arbitrary monad.",
+   "doc": "A monadic lazy list, controlled by an arbitrary monad. ",
    "deprecated": null},
   "LocallyConvexSpace":
   {"statement": ["Convex", "Filter", "Module", "MulAction", "Nat", "Set", "TopologicalSpace"],
@@ -14610,7 +14619,7 @@
     "TopologicalSpace",
     "UniformSpace"],
    "signature":
-   "LipschitzOnWith.ae_differentiableWithinAt.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] [MeasurableSpace E] [BorelSpace E] {F : Type u_2} [NormedAddCommGroup F]\n  [NormedSpace ℝ F] {C : NNReal} {s : Set E} {μ : MeasureTheory.Measure E} [FiniteDimensional ℝ E]\n  [FiniteDimensional ℝ F] [μ.IsAddHaarMeasure] {f : E → F} (hf : LipschitzOnWith C f s)\n  (hs : MeasurableSet s) : ∀ᵐ (x : E) ∂μ.restrict s, DifferentiableWithinAt ℝ f s x",
+   "LipschitzOnWith.ae_differentiableWithinAt.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] [MeasurableSpace E] {F : Type u_2} [NormedAddCommGroup F] [NormedSpace ℝ F]\n  {C : NNReal} {s : Set E} {μ : MeasureTheory.Measure E} [BorelSpace E] [FiniteDimensional ℝ E]\n  [FiniteDimensional ℝ F] [μ.IsAddHaarMeasure] {f : E → F} (hf : LipschitzOnWith C f s)\n  (hs : MeasurableSet s) : ∀ᵐ (x : E) ∂μ.restrict s, DifferentiableWithinAt ℝ f s x",
    "proof":
    ["CharZero",
     "CompleteSpace",
@@ -14919,7 +14928,7 @@
    "LinearMap.continuous_of_isClosed_graph.{u_1, u_3, u_5} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]\n  {E : Type u_3} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [CompleteSpace E] {F : Type u_5}\n  [NormedAddCommGroup F] [NormedSpace 𝕜 F] [CompleteSpace F] (g : E →ₗ[𝕜] F)\n  (hg : IsClosed ↑g.graph) : Continuous ⇑g",
    "proof": ["Cauchy", "LinearMap.range"],
    "module": "Mathlib.Analysis.Normed.Operator.Banach",
-   "line": 545,
+   "line": 552,
    "kind": "theorem",
    "doc":
    "The **closed graph theorem** : a linear map between two Banach spaces whose graph is closed\nis continuous. ",
@@ -15767,7 +15776,7 @@
    "signature": "IsNoetherianRing.{u_1} (R : Type u_1) [Semiring R] : Prop",
    "proof": [],
    "module": "Mathlib.RingTheory.Noetherian.Defs",
-   "line": 187,
+   "line": 188,
    "kind": "abbrev",
    "doc":
    "A \\(semi\\)ring is Noetherian if it is Noetherian as a module over itself,\ni.e. all its ideals are finitely generated. ",
@@ -16326,9 +16335,10 @@
     "Finset.lubell_yamamoto_meshalkin_inequality_sum_card_div_choose",
     "Int",
     "IsOrderedRing",
-    "Rat"],
+    "Rat",
+    "Ring"],
    "module": "Mathlib.Combinatorics.SetFamily.LYM",
-   "line": 233,
+   "line": 235,
    "kind": "theorem",
    "doc":
    "**Sperner's theorem**. The size of an antichain in `Finset α` is bounded by the size of the\nmaximal layer in `Finset α`. This precisely means that `Finset α` is a Sperner order. ",
@@ -18024,7 +18034,7 @@
    "Finset.lubell_yamamoto_meshalkin_inequality_sum_card_div_choose.{u_1, u_2} {𝕜 : Type u_1}\n  {α : Type u_2} [Semifield 𝕜] [LinearOrder 𝕜] [IsStrictOrderedRing 𝕜] [Fintype α]\n  {𝒜 : Finset (Finset α)} (h𝒜 : IsAntichain (fun x1 x2 => x1 ⊆ x2) ↑𝒜) :\n  ∑ r ∈ Finset.range (Fintype.card α + 1), ↑(𝒜.slice r).card / ↑((Fintype.card α).choose r) ≤ 1",
    "proof": ["CharZero", "Finset.card_powersetCard", "Finset.mem_powersetCard", "IsOrderedRing"],
    "module": "Mathlib.Combinatorics.SetFamily.LYM",
-   "line": 198,
+   "line": 200,
    "kind": "theorem",
    "doc":
    "The **Lubell-Yamamoto-Meshalkin inequality**, also known as the **LYM inequality**.\n\nIf `𝒜` is an antichain, then the sum of the proportion of elements it takes from each layer is less\nthan `1`. ",
@@ -18199,7 +18209,7 @@
    "The **Dyson e-transform**.\nTurns `(s, t)` into `(s ∪ e +ᵥ t, t ∩ -e +ᵥ s)`. This reduces the sum of the two sets. ",
    "deprecated": null},
   "Finset.addConst":
-  {"statement": ["Finset", "Int", "List", "Multiset", "Nat", "Rat"],
+  {"statement": ["Finset", "Int", "List", "Multiset", "Nat", "Rat", "Ring"],
    "signature":
    "Finset.addConst.{u_1} {G : Type u_1} [AddGroup G] [DecidableEq G] (A B : Finset G) : ℚ≥0",
    "proof": [],
@@ -18276,7 +18286,7 @@
     "Submodule.span",
     "T2Space"],
    "module": "Mathlib.Analysis.Normed.Module.FiniteDimension",
-   "line": 527,
+   "line": 520,
    "kind": "theorem",
    "doc":
    "Any finite-dimensional vector space over a locally compact field is proper.\nWe do not register this as an instance to avoid an instance loop when trying to prove the\nproperness of `𝕜`, and the search for `𝕜` as an unknown metavariable. Declare the instance\nexplicitly when needed. ",
@@ -18306,7 +18316,7 @@
    "FiniteDimensional.of_isCompact_closedBall.{u, u_1} (𝕜 : Type u) [NontriviallyNormedField 𝕜]\n  [CompleteSpace 𝕜] {V : Type u_1} [NormedAddCommGroup V] [_root_.Module 𝕜 V] [ContinuousSMul 𝕜 V]\n  {r : ℝ} (rpos : 0 < r) {c : V} (h : IsCompact (Metric.closedBall c r)) : FiniteDimensional 𝕜 V",
    "proof": ["Continuous", "Filter.Tendsto", "Metric.isOpen_iff", "T2Space"],
    "module": "Mathlib.Analysis.Normed.Module.FiniteDimension",
-   "line": 458,
+   "line": 451,
    "kind": "theorem",
    "doc":
    "**Riesz's theorem**: if a closed ball of positive radius is compact in a vector space, then the\nspace is finite-dimensional. ",
@@ -18943,7 +18953,7 @@
    "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two.{u_1, u_2} {V : Type u_1}\n  {P : Type u_2} [NormedAddCommGroup V] [InnerProductSpace ℝ V] [MetricSpace P]\n  [NormedAddTorsor V P] (p₁ p₂ p₃ : P) :\n  dist p₁ p₃ * dist p₁ p₃ = dist p₁ p₂ * dist p₁ p₂ + dist p₃ p₂ * dist p₃ p₂ ↔\n    EuclideanGeometry.angle p₁ p₂ p₃ = Real.pi / 2",
    "proof": [],
    "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.RightAngle",
-   "line": 325,
+   "line": 331,
    "kind": "theorem",
    "doc": "**Pythagorean theorem**, if-and-only-if angle-at-point form. ",
    "deprecated": null},
@@ -18981,7 +18991,7 @@
    "EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two.{u_1, u_2} {V : Type u_1}\n  {P : Type u_2} [NormedAddCommGroup V] [InnerProductSpace ℝ V] [MetricSpace P]\n  [NormedAddTorsor V P] {p₁ p₂ p₃ p₄ : P} (hf : Sbtw ℝ p₁ p₄ p₃)\n  (hc : EuclideanGeometry.angle p₁ p₄ p₂ = Real.pi / 2)\n  (h : EuclideanGeometry.angle p₁ p₂ p₃ = Real.pi / 2) : dist p₂ p₄ ^ 2 = dist p₁ p₄ * dist p₃ p₄",
    "proof": [],
    "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.RightAngle",
-   "line": 500,
+   "line": 506,
    "kind": "theorem",
    "doc":
    "**Geometric mean theorem** \\(or right triangle altitude theorem\\): in a right-angled triangle\n`p₁ p₂ p₃` with the right angle at `p₂`, the square of the altitude `dist p₂ p₄` to the\nhypotenuse is the product of the two segments `dist p₁ p₄` and `dist p₃ p₄` into which its foot\n`p₄` divides the hypotenuse. ",
@@ -19355,7 +19365,7 @@
    "EuclideanDomain.gcd_dvd.{u} {R : Type u} [EuclideanDomain R] [DecidableEq R] (a b : R) :\n  EuclideanDomain.gcd a b ∣ a ∧ EuclideanDomain.gcd a b ∣ b",
    "proof": [],
    "module": "Mathlib.Algebra.EuclideanDomain.Basic",
-   "line": 135,
+   "line": 138,
    "kind": "theorem",
    "doc": null,
    "deprecated": null},
@@ -19376,7 +19386,7 @@
    "EuclideanDomain.dvd_gcd.{u} {R : Type u} [EuclideanDomain R] [DecidableEq R] {a b c : R} :\n  c ∣ a → c ∣ b → c ∣ EuclideanDomain.gcd a b",
    "proof": [],
    "module": "Mathlib.Algebra.EuclideanDomain.Basic",
-   "line": 155,
+   "line": 158,
    "kind": "theorem",
    "doc": null,
    "deprecated": null},
@@ -19452,7 +19462,7 @@
    "module": "Batteries.Logic.Equiv",
    "line": 42,
    "kind": "abbrev",
-   "doc": "`Perm α` is the type of bijections from `α` to itself.",
+   "doc": "`Perm α` is the type of bijections from `α` to itself. ",
    "deprecated": null},
   "EReal":
   {"statement": ["Real"],
@@ -19842,7 +19852,7 @@
    "CovariantDerivative.{u_1, u_2, u_3, u_4, u_5, u_6} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]\n  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {H : Type u_3} [TopologicalSpace H]\n  (I : ModelWithCorners 𝕜 E H) {M : Type u_4} [TopologicalSpace M] [ChartedSpace H M] (F : Type u_5)\n  [NormedAddCommGroup F] [NormedSpace 𝕜 F] (V : M → Type u_6)\n  [TopologicalSpace (Bundle.TotalSpace F V)] [(x : M) → AddCommGroup (V x)]\n  [(x : M) → _root_.Module 𝕜 (V x)] [(x : M) → TopologicalSpace (V x)]\n  [∀ (x : M), IsTopologicalAddGroup (V x)] [∀ (x : M), ContinuousSMul 𝕜 (V x)] [FiberBundle F V] :\n  Type (max (max u_2 u_4) u_6)",
    "proof": [],
    "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
-   "line": 361,
+   "line": 360,
    "kind": "structure",
    "doc":
    "Bundled global covariant derivative on a vector bundle.\nCaution, the argument order is nonstandard: `cov σ x (X x)` corresponds to `∇_X σ x` on paper.\n",
@@ -19997,7 +20007,7 @@
    "ConvexCone.positive.{u_2, u_4} (R : Type u_2) (M : Type u_4) [Semiring R] [PartialOrder R]\n  [AddCommGroup M] [PartialOrder M] [IsOrderedAddMonoid M] [_root_.Module R M]\n  [PosSMulStrictMono R M] : ConvexCone R M",
    "proof": [],
    "module": "Mathlib.Geometry.Convex.Cone.Basic",
-   "line": 590,
+   "line": 600,
    "kind": "def",
    "doc":
    "The cone of strictly positive elements. This is also known as *strictly positive cone* in the\nliterature.\n",
@@ -20008,7 +20018,7 @@
    "ConvexCone.nonneg.{u_2, u_4} (R : Type u_2) (M : Type u_4) [Semiring R] [PartialOrder R]\n  [AddCommMonoid M] [PartialOrder M] [IsOrderedAddMonoid M] [_root_.Module R M] [PosSMulMono R M] :\n  ConvexCone R M",
    "proof": [],
    "module": "Mathlib.Geometry.Convex.Cone.Basic",
-   "line": 555,
+   "line": 565,
    "kind": "def",
    "doc":
    "The convex cone of nonnegative elements in an ordered module. This is also known as **positive\ncone** in the literature, but we use `nonneg` for consistency with `PointedCone.nonneg` and other\ncone types. ",
@@ -20019,7 +20029,7 @@
    "ConvexCone.Salient.{u_2, u_3} {R : Type u_2} {G : Type u_3} [Semiring R] [PartialOrder R]\n  [AddCommGroup G] [SMul R G] (C : ConvexCone R G) : Prop",
    "proof": [],
    "module": "Mathlib.Geometry.Convex.Cone.Basic",
-   "line": 296,
+   "line": 306,
    "kind": "def",
    "doc": "A convex cone is salient if it doesn't include `x` and `-x` for any nonzero `x`. ",
    "deprecated": null},
@@ -20029,10 +20039,10 @@
    "ConvexCone.{u_2, u_4} (R : Type u_2) (M : Type u_4) [Semiring R] [PartialOrder R] [AddCommMonoid M]\n  [SMul R M] : Type u_4",
    "proof": [],
    "module": "Mathlib.Geometry.Convex.Cone.Basic",
-   "line": 56,
+   "line": 60,
    "kind": "structure",
    "doc":
-   "A convex cone is a subset `s` of an `R`-module such that `a • x + b • y ∈ s` whenever `a, b > 0`\nand `x, y ∈ s`. ",
+   "A convex cone is a subset `s` of an `R`-module such that `a • x + b • y ∈ s` whenever `a, b > 0`\nand `x, y ∈ s`.\n\nWe plan to change the definition of `ConvexCone` to a submodule over the non-negative scalars,\nwhich is the current definition of `PointedCone`. Usages of `ConvexCone` are being deprecated\nin favour of `PointedCone` in advance of a rename, and no new ones should be added.\n",
    "deprecated": null},
   "Convex.radon_partition":
   {"statement":
@@ -20243,7 +20253,7 @@
    "ContinuousOn.image_Icc.{u_2, u_3} {X : Type u_2} {Y : Type u_3} [ConditionallyCompleteLinearOrder X]\n  [TopologicalSpace X] [OrderTopology X] [TopologicalSpace Y] [DenselyOrdered X]\n  [ConditionallyCompleteLinearOrder Y] [OrderTopology Y] {f : X → Y} {a b : X} (hab : a ≤ b)\n  (h : ContinuousOn f (Set.Icc a b)) :\n  f '' Set.Icc a b = Set.Icc (sInf (f '' Set.Icc a b)) (sSup (f '' Set.Icc a b))",
    "proof": ["IsCompact", "T2Space"],
    "module": "Mathlib.Topology.Order.Compact",
-   "line": 547,
+   "line": 553,
    "kind": "theorem",
    "doc": null,
    "deprecated": null},
@@ -20773,10 +20783,10 @@
    "ContDiff.{u, uE, uF} (𝕜 : Type u) [NontriviallyNormedField 𝕜] {E : Type uE} [NormedAddCommGroup E]\n  [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (n : WithTop ℕ∞)\n  (f : E → F) : Prop",
    "proof": [],
    "module": "Mathlib.Analysis.Calculus.ContDiff.Defs",
-   "line": 1055,
+   "line": 1058,
    "kind": "def",
    "doc":
-   "A function is continuously differentiable up to `n` if it admits derivatives up to\norder `n`, which are continuous. Contrary to the case of definitions in domains \\(where derivatives\nmight not be unique\\) we do not need to localize the definition in space or time.\nThe parameter `n` belongs to `ℕ∞ω` \\(accessible in the `ContDiff` scope\\), i.e. it can be a natural\nnumber, `∞`, or `ω`.\n\nFor `n = ω`, we require the function to be analytic. The precise\ndefinition we give \\(all the derivatives should be analytic\\) is more involved to work around issues\nwhen the space is not complete, but it is equivalent when the space is complete.\n",
+   "A function is continuously differentiable up to `n` if it admits derivatives up to\norder `n`, which are continuous. Contrary to the case of definitions in domains \\(where derivatives\nmight not be unique\\) we do not need to localize the definition in space or time.\nThe parameter `n` belongs to `ℕ∞ω` \\(accessible in the `ContDiff` scope\\), i.e. it can be a natural\nnumber, `∞`, or `ω`. Note that bare `⊤` \\(as `⊤ : WithTop ℕ∞`\\) elaborates to `ω` \\(analytic\\),\nwhereas `C^∞` smoothness is `(⊤ : ℕ∞)` \\(or `∞` with `open scoped ContDiff`\\). In particular,\nwriting `ContDiff ℝ ⊤ f` together with `HasCompactSupport f` on a connected non-compact space\nforces `f = 0`.\n\nFor `n = ω`, we require the function to be analytic. The precise\ndefinition we give \\(all the derivatives should be analytic\\) is more involved to work around issues\nwhen the space is not complete, but it is equivalent when the space is complete.\n",
    "deprecated": null},
   "ConnectedSpace":
   {"statement": ["Set", "TopologicalSpace"],
@@ -22075,7 +22085,7 @@
    "ChainCompletePartialOrder.nonempty_fixedPoints_of_inflationary.{u_1} {α : Type u_1}\n  [ChainCompletePartialOrder α] {f : α → α} [Nonempty α] (le_map : ∀ (x : α), x ≤ f x) :\n  (Function.fixedPoints f).Nonempty",
    "proof": [],
    "module": "Mathlib.Order.BourbakiWitt",
-   "line": 186,
+   "line": 188,
    "kind": "theorem",
    "doc":
    "**The Bourbaki-Witt Theorem**: If `α` is a chain complete partial order and `f : α → α` is\ninflationary, then `f` has a fixed point ",
@@ -23023,7 +23033,7 @@
     "add_pow",
     "sum_range_pow"],
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 696,
+   "line": 695,
    "kind": "theorem",
    "doc":
    "**von Staudt-Clausen theorem:** For any natural number `k`, the sum\n$$B_{2k} + \\sum_{p - 1 \\mid 2k} \\frac{1}{p}$$ is an integer.\n",
@@ -23063,6 +23073,7 @@
     "NormedSpace",
     "PiLp.normedSpace",
     "Rat",
+    "Rat.instField",
     "Real.instField",
     "Ring",
     "RingHom",
@@ -23083,7 +23094,7 @@
    "line": 11,
    "kind": "structure",
    "doc":
-   "A difference List is a Function that, given a List, returns the original\ncontents of the difference List prepended to the given List.\nThis structure supports `O(1)` `append` and `push` operations on lists, making it\nuseful for append-heavy uses such as logging and pretty printing.",
+   "A difference List is a Function that, given a List, returns the original\ncontents of the difference List prepended to the given List.\nThis structure supports `O(1)` `append` and `push` operations on lists, making it\nuseful for append-heavy uses such as logging and pretty printing.\n",
    "deprecated": null},
   "Ballot.ballot_problem":
   {"statement":
@@ -23706,7 +23717,7 @@
     "Rat.instField",
     "Ring"],
    "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
-   "line": 428,
+   "line": 427,
    "kind": "theorem",
    "doc": "The **Ahlswede-Zhang Identity**. ",
    "deprecated": null},
@@ -24075,7 +24086,7 @@
     "exists_continuous_zero_one_of_isClosed",
     "lp.completeSpace"],
    "module": "Mathlib.Analysis.Fourier.AddCircle",
-   "line": 455,
+   "line": 456,
    "kind": "theorem",
    "doc": null,
    "deprecated": null},
@@ -24198,7 +24209,7 @@
     "exists_continuous_zero_one_of_isClosed",
     "lp.completeSpace"],
    "module": "Mathlib.Analysis.Fourier.AddCircle",
-   "line": 434,
+   "line": 435,
    "kind": "theorem",
    "doc":
    "The Fourier series of an `L2` function `f` sums to `f`, in the `L²` space of `AddCircle T`. ",
@@ -24242,7 +24253,7 @@
    "AddCircle.fourierCoeff.{u_1} {T : ℝ} [hT : Fact (0 < T)] {E : Type u_1} [NormedAddCommGroup E]\n  [NormedSpace ℂ E] (f : AddCircle T → E) (n : ℤ) : E",
    "proof": [],
    "module": "Mathlib.Analysis.Fourier.AddCircle",
-   "line": 299,
+   "line": 300,
    "kind": "def",
    "doc":
    "The `n`-th Fourier coefficient of a function `AddCircle T → E`, for `E` a complete normed\n`ℂ`-vector space, defined as the integral over `AddCircle T` of `fourier (-n) t • f t`. ",
@@ -24303,7 +24314,7 @@
    "AddCircle.fourierBasis {T : ℝ} [hT : Fact (0 < T)] :\n  HilbertBasis ℤ ℂ ↥(MeasureTheory.Lp ℂ 2 AddCircle.haarAddCircle)",
    "proof": [],
    "module": "Mathlib.Analysis.Fourier.AddCircle",
-   "line": 411,
+   "line": 412,
    "kind": "def",
    "doc":
    "We define `fourierBasis` to be a `ℤ`-indexed Hilbert basis for `Lp ℂ 2 haarAddCircle`,\nwhich by definition is an isometric isomorphism from `Lp ℂ 2 haarAddCircle` to `ℓ²(ℤ, ℂ)`. ",
@@ -24493,7 +24504,7 @@
   {"signature":
    "uniqueOfRight.{u_1, u_2, u_3} {R : Type u_1} {S : Type u_2} {T : Type u_3} [CommSemiring R]\n  [Semiring S] [Semiring T] [Algebra R S] [Algebra R T] [Subsingleton T] : Unique (S →ₐ[R] T)",
    "module": "Mathlib.Algebra.Algebra.Hom",
-   "line": 582,
+   "line": 603,
    "kind": "instance",
    "deprecated": null},
   "tsum_geometric_of_norm_lt_one":
@@ -24653,21 +24664,21 @@
   {"signature":
    "sum_range_pow (n p : ℕ) :\n  ∑ k ∈ Finset.range n, ↑k ^ p =\n    ∑ i ∈ Finset.range (p + 1), bernoulli i * ↑((p + 1).choose i) * ↑n ^ (p + 1 - i) / (↑p + 1)",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 321,
+   "line": 320,
    "kind": "theorem",
    "deprecated": null},
   "sum_bernoulli":
   {"signature":
    "sum_bernoulli (n : ℕ) : ∑ k ∈ Finset.range n, ↑(n.choose k) * bernoulli k = if n = 1 then 1 else 0",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 255,
+   "line": 254,
    "kind": "theorem",
    "deprecated": null},
   "sum_Ico_pow":
   {"signature":
    "sum_Ico_pow (n p : ℕ) :\n  ∑ k ∈ Finset.Ico 1 (n + 1), ↑k ^ p =\n    ∑ i ∈ Finset.range (p + 1), bernoulli' i * ↑((p + 1).choose i) * ↑n ^ (p + 1 - i) / (↑p + 1)",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 386,
+   "line": 385,
    "kind": "theorem",
    "deprecated": null},
   "subsingleton_iff_zero_eq_one":
@@ -24679,9 +24690,9 @@
    "deprecated": null},
   "sub_pow_char":
   {"signature":
-   "sub_pow_char.{u_1} {R : Type u_1} [CommRing R] (x y : R) {p : ℕ} [hp : Fact (Nat.Prime p)]\n  [CharP R p] : (x - y) ^ p = x ^ p - y ^ p",
+   "sub_pow_char.{u_1} {R : Type u_1} [CommRing R] {p : ℕ} (x y : R) [hp : Fact (Nat.Prime p)]\n  [CharP R p] : (x - y) ^ p = x ^ p - y ^ p",
    "module": "Mathlib.Algebra.CharP.Lemmas",
-   "line": 263,
+   "line": 293,
    "kind": "theorem",
    "deprecated": null},
   "sq_nonneg":
@@ -24702,7 +24713,7 @@
   {"signature":
    "splits_X_pow_sub_one_of_X_pow_sub_C.{u_3, u_4} {F : Type u_3} [Field F] {E : Type u_4} [Field E]\n  (i : F →+* E) (n : ℕ) {a : F} (ha : a ≠ 0)\n  (h : (Polynomial.map i (Polynomial.X ^ n - Polynomial.C a)).Splits) :\n  (Polynomial.map i (Polynomial.X ^ n - 1)).Splits",
    "module": "Mathlib.FieldTheory.AbelRuffini",
-   "line": 136,
+   "line": 134,
    "kind": "theorem",
    "deprecated": null},
   "spinGroup":
@@ -24737,21 +24748,21 @@
   {"signature":
    "solvableByRad.rad_mem.{u_1, u_2} {F : Type u_1} {E : Type u_2} [Field F] [Field E] [Algebra F E]\n  {x : E} {n : ℕ} (hn : n ≠ 0) (hx : x ^ n ∈ solvableByRad F E) : x ∈ solvableByRad F E",
    "module": "Mathlib.FieldTheory.AbelRuffini",
-   "line": 201,
+   "line": 199,
    "kind": "theorem",
    "deprecated": null},
   "solvableByRad.induction":
   {"signature":
    "solvableByRad.induction.{u_1, u_2} {F : Type u_1} {E : Type u_2} [Field F] [Field E] [Algebra F E]\n  (motive : (x : E) → x ∈ solvableByRad F E → Prop) (mem : ∀ (x : F), motive ((algebraMap F E) x) ⋯)\n  (add :\n    ∀ (x y : E) (hx : x ∈ solvableByRad F E) (hy : y ∈ solvableByRad F E),\n      motive x hx → motive y hy → motive (x + y) ⋯)\n  (mul :\n    ∀ (x y : E) (hx : x ∈ solvableByRad F E) (hy : y ∈ solvableByRad F E),\n      motive x hx → motive y hy → motive (x * y) ⋯)\n  (rad :\n    ∀ (n : ℕ) (x : E) (hn : n ≠ 0) (hx : x ^ n ∈ solvableByRad F E), motive (x ^ n) hx → motive x ⋯)\n  {x : E} (hx : x ∈ solvableByRad F E) : motive x hx",
    "module": "Mathlib.FieldTheory.AbelRuffini",
-   "line": 221,
+   "line": 219,
    "kind": "theorem",
    "deprecated": null},
   "solvableByRad":
   {"signature":
    "solvableByRad.{u_1, u_2} (F : Type u_1) (E : Type u_2) [Field F] [Field E] [Algebra F E] :\n  IntermediateField F E",
    "module": "Mathlib.FieldTheory.AbelRuffini",
-   "line": 192,
+   "line": 190,
    "kind": "def",
    "deprecated": null},
   "smul_lie":
@@ -24772,7 +24783,7 @@
   {"signature":
    "set_has_maximal_iff_noetherian.{u_1, u_2} {R : Type u_1} {M : Type u_2} [Semiring R]\n  [AddCommMonoid M] [_root_.Module R M] :\n  (∀ (a : Set (Submodule R M)), a.Nonempty → ∃ M' ∈ a, ∀ I ∈ a, ¬M' < I) ↔ IsNoetherian R M",
    "module": "Mathlib.RingTheory.Noetherian.Defs",
-   "line": 148,
+   "line": 149,
    "kind": "theorem",
    "deprecated": null},
   "rootsOfUnity_zero":
@@ -24887,7 +24898,7 @@
   {"signature":
    "quadraticChar_card_card.{u_1, u_2} {F : Type u_1} [Field F] [Fintype F] [DecidableEq F]\n  (hF : ringChar F ≠ 2) {F' : Type u_2} [Field F'] [Fintype F'] [DecidableEq F']\n  (hF' : ringChar F' ≠ 2) (h : ringChar F' ≠ ringChar F) :\n  (quadraticChar F) ↑(Fintype.card F') =\n    (quadraticChar F') (↑((quadraticChar F) (-1)) * ↑(Fintype.card F))",
    "module": "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.GaussSum",
-   "line": 71,
+   "line": 85,
    "kind": "theorem",
    "deprecated": null},
   "pow_card_eq_one'":
@@ -25098,7 +25109,7 @@
   {"signature":
    "norm_condExp_le.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E]\n  {α : Type u_2} {m mα : MeasurableSpace α} {μ : MeasureTheory.Measure α} (f : α → E) :\n  (fun x => ‖μ[f | m] x‖) ≤ᵐ[μ] μ[fun x => ‖f x‖ | m]",
    "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
-   "line": 248,
+   "line": 242,
    "kind": "theorem",
    "deprecated": null},
   "neg_one_mul":
@@ -25194,7 +25205,7 @@
   {"signature":
    "monotone_stabilizes_iff_noetherian.{u_1, u_2} {R : Type u_1} {M : Type u_2} [Semiring R]\n  [AddCommMonoid M] [_root_.Module R M] :\n  (∀ (f : ℕ →o Submodule R M), ∃ n, ∀ (m : ℕ), n ≤ m → f n = f m) ↔ IsNoetherian R M",
    "module": "Mathlib.RingTheory.Noetherian.Defs",
-   "line": 154,
+   "line": 155,
    "kind": "theorem",
    "deprecated": null},
   "monomial_has_deriv_aux":
@@ -25501,14 +25512,14 @@
   {"signature":
    "isSolvable_gal_of_irreducible.{u_1, u_2} {F : Type u_1} {E : Type u_2} [Field F] [Field E]\n  [Algebra F E] {x : E} (hx : x ∈ solvableByRad F E) {q : Polynomial F} (q_irred : Irreducible q)\n  (q_aeval : (Polynomial.aeval x) q = 0) : Group.IsSolvable q.Gal",
    "module": "Mathlib.FieldTheory.AbelRuffini",
-   "line": 311,
+   "line": 309,
    "kind": "theorem",
    "deprecated": null},
   "isSolvable_gal_minpoly":
   {"signature":
    "isSolvable_gal_minpoly.{u_1, u_2} {F : Type u_1} {E : Type u_2} [Field F] [Field E] [Algebra F E]\n  {x : E} (hx : x ∈ solvableByRad F E) : Group.IsSolvable (minpoly F x).Gal",
    "module": "Mathlib.FieldTheory.AbelRuffini",
-   "line": 301,
+   "line": 299,
    "kind": "theorem",
    "deprecated": null},
   "isSimpleGroup_of_prime_card":
@@ -25550,7 +25561,7 @@
   {"signature":
    "isNoetherianRing_iff_ideal_fg.{u_1} (R : Type u_1) [Semiring R] :\n  IsNoetherianRing R ↔ ∀ (I : Ideal R), I.FG",
    "module": "Mathlib.RingTheory.Noetherian.Defs",
-   "line": 196,
+   "line": 197,
    "kind": "theorem",
    "deprecated": null},
   "isMulCommutative_of_isCyclic_quotient_center_self":
@@ -25571,7 +25582,7 @@
   {"signature":
    "isIntegral_of_mem_solvableByRad.{u_1, u_2} {F : Type u_1} {E : Type u_2} [Field F] [Field E]\n  [Algebra F E] {x : E} (hx : x ∈ solvableByRad F E) : IsIntegral F x",
    "module": "Mathlib.FieldTheory.AbelRuffini",
-   "line": 218,
+   "line": 216,
    "kind": "theorem",
    "deprecated": null},
   "isInteger_of_is_root_of_monic":
@@ -25592,7 +25603,7 @@
   {"signature":
    "isDedekindDomain_iff_mul_inv_cancel.{u_2, u_3} {A : Type u_2} {K : Type u_3} [CommRing A] [Field K]\n  [Algebra A K] [IsFractionRing A K] [IsDomain A] :\n  IsDedekindDomain A ↔ ∀ (I : FractionalIdeal (nonZeroDivisors A) K), I ≠ ⊥ → I * I⁻¹ = 1",
    "module": "Mathlib.RingTheory.DedekindDomain.Ideal.Basic",
-   "line": 332,
+   "line": 341,
    "kind": "theorem",
    "deprecated": null},
   "isCyclic_subgroup_units":
@@ -25701,7 +25712,7 @@
   {"signature":
    "isBounded_image_of_isCadlag_of_isCompact.{u_1, u_2} {X : Type u_1} {Y : Type u_2}\n  [TopologicalSpace X] {f : X → Y} [LinearOrder X] [PseudoMetricSpace Y] (hf : IsCadlag f)\n  {s : Set X} (hs : IsCompact s) : Bornology.IsBounded (f '' s)",
    "module": "Mathlib.Topology.Order.Cadlag",
-   "line": 354,
+   "line": 367,
    "kind": "theorem",
    "deprecated": null},
   "isArtinianRing_iff_isNoetherianRing_krullDimLE_zero":
@@ -25741,7 +25752,7 @@
   "irrational_pi":
   {"signature": "irrational_pi : Irrational Real.pi",
    "module": "Mathlib.Analysis.Real.Pi.Irrational",
-   "line": 284,
+   "line": 283,
    "kind": "theorem",
    "deprecated": null},
   "inv_zero":
@@ -25982,14 +25993,14 @@
   {"signature":
    "gal_isSolvable_of_splits.{u_1} {F : Type u_1} [Field F] {p q : Polynomial F} :\n  Fact (Polynomial.map (algebraMap F q.SplittingField) p).Splits →\n    ∀ (hq : Group.IsSolvable q.Gal), Group.IsSolvable p.Gal",
    "module": "Mathlib.FieldTheory.AbelRuffini",
-   "line": 56,
+   "line": 54,
    "kind": "theorem",
    "deprecated": null},
   "gal_X_pow_sub_C_isSolvable":
   {"signature":
    "gal_X_pow_sub_C_isSolvable.{u_1} {F : Type u_1} [Field F] (n : ℕ) (x : F) :\n  Group.IsSolvable (Polynomial.X ^ n - Polynomial.C x).Gal",
    "module": "Mathlib.FieldTheory.AbelRuffini",
-   "line": 175,
+   "line": 173,
    "kind": "theorem",
    "deprecated": null},
   "frobenius_inj":
@@ -26009,7 +26020,7 @@
   "frobenius":
   {"signature": "frobenius.{u_2} (R : Type u_2) [CommSemiring R] (p : ℕ) [ExpChar R p] : R →+* R",
    "module": "Mathlib.Algebra.CharP.Lemmas",
-   "line": 320,
+   "line": 350,
    "kind": "def",
    "deprecated": null},
   "forall_liouvilleWith_iff":
@@ -26022,7 +26033,7 @@
   {"signature":
    "finrank_quotient_span_eq_natDegree.{u_5} {K : Type u_5} [Field K] {f : Polynomial K} :\n  Module.finrank K (Polynomial K ⧸ Ideal.span {f}) = f.natDegree",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 839,
+   "line": 834,
    "kind": "theorem",
    "deprecated": null},
   "faithfulSMul_iff_algebraMap_injective":
@@ -26119,7 +26130,7 @@
   {"signature":
    "eVariationOn.{u_1, u_2} {α : Type u_1} [LinearOrder α] {E : Type u_2} [TopologicalSpace E]\n  [WeakPseudoEMetricSpace E] (f : α → E) (s : Set α) : ENNReal",
    "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
-   "line": 57,
+   "line": 58,
    "kind": "def",
    "deprecated": null},
   "dvd_lcm_right":
@@ -26329,45 +26340,45 @@
   "bernoulli_zero":
   {"signature": "bernoulli_zero : bernoulli 0 = 1",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 217,
+   "line": 216,
    "kind": "theorem",
    "deprecated": null},
   "bernoulli_two":
   {"signature": "bernoulli_two : bernoulli 2 = 6⁻¹",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 223,
+   "line": 222,
    "kind": "theorem",
    "deprecated": null},
   "bernoulli_one":
   {"signature": "bernoulli_one : bernoulli 1 = -2⁻¹",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 220,
+   "line": 219,
    "kind": "theorem",
    "deprecated": null},
   "bernoulli_eq_zero_of_odd":
   {"signature": "bernoulli_eq_zero_of_odd {n : ℕ} (h_odd : Odd n) (hlt : 1 < n) : bernoulli n = 0",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 243,
+   "line": 242,
    "kind": "theorem",
    "deprecated": null},
   "bernoulli_eq_bernoulli'_of_ne_one":
   {"signature":
    "bernoulli_eq_bernoulli'_of_ne_one {n : ℕ} (hn : n ≠ 1) : bernoulli n = bernoulli' n",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 247,
+   "line": 246,
    "kind": "theorem",
    "deprecated": null},
   "bernoulliPowerSeries_mul_exp_sub_one":
   {"signature":
    "bernoulliPowerSeries_mul_exp_sub_one.{u_1} (A : Type u_1) [CommRing A] [Algebra ℚ A] :\n  bernoulliPowerSeries A * (PowerSeries.exp A - 1) = PowerSeries.X",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 301,
+   "line": 300,
    "kind": "theorem",
    "deprecated": null},
   "bernoulli":
   {"signature": "bernoulli (n : ℕ) : ℚ",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 205,
+   "line": 204,
    "kind": "def",
    "deprecated": null},
   "alternatingGroup_eq_sign_ker":
@@ -26402,21 +26413,21 @@
   {"signature":
    "alternatingGroup.isSolvable.{u_1} {α : Type u_1} [DecidableEq α] [Fintype α] (hα : Nat.card α ≤ 4) :\n  Group.IsSolvable ↥(alternatingGroup α)",
    "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.Simple",
-   "line": 206,
+   "line": 215,
    "kind": "theorem",
    "deprecated": null},
   "alternatingGroup.isSimpleGroup":
   {"signature":
    "alternatingGroup.isSimpleGroup.{u_1} {α : Type u_1} [DecidableEq α] [Fintype α]\n  (hα : 5 ≤ Nat.card α) : IsSimpleGroup ↥(alternatingGroup α)",
    "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.Simple",
-   "line": 197,
+   "line": 206,
    "kind": "theorem",
    "deprecated": null},
   "alternatingGroup.isMultiplyPretransitive":
   {"signature":
    "alternatingGroup.isMultiplyPretransitive.{u_1} (α : Type u_1) [Fintype α] [DecidableEq α] :\n  MulAction.IsMultiplyPretransitive (↥(alternatingGroup α)) α (Nat.card α - 2)",
    "module": "Mathlib.GroupTheory.GroupAction.MultipleTransitivity",
-   "line": 570,
+   "line": 585,
    "kind": "theorem",
    "deprecated": null},
   "alternatingGroup.isMulCommutative_iff_card_le_three":
@@ -26512,16 +26523,16 @@
    "deprecated": null},
   "add_pow_char_pow":
   {"signature":
-   "add_pow_char_pow.{u_1} {R : Type u_1} [CommSemiring R] (x y : R) (p n : ℕ) [hp : Fact (Nat.Prime p)]\n  [CharP R p] : (x + y) ^ p ^ n = x ^ p ^ n + y ^ p ^ n",
+   "add_pow_char_pow.{u_1} {R : Type u_1} [CommSemiring R] (p n : ℕ) (x y : R) [hp : Fact (Nat.Prime p)]\n  [CharP R p] : (x + y) ^ p ^ n = x ^ p ^ n + y ^ p ^ n",
    "module": "Mathlib.Algebra.CharP.Lemmas",
-   "line": 178,
+   "line": 187,
    "kind": "theorem",
    "deprecated": null},
   "add_pow_char":
   {"signature":
-   "add_pow_char.{u_1} {R : Type u_1} [CommSemiring R] (x y : R) (p : ℕ) [hp : Fact (Nat.Prime p)]\n  [CharP R p] : (x + y) ^ p = x ^ p + y ^ p",
+   "add_pow_char.{u_1} {R : Type u_1} [CommSemiring R] (p : ℕ) (x y : R) [hp : Fact (Nat.Prime p)]\n  [CharP R p] : (x + y) ^ p = x ^ p + y ^ p",
    "module": "Mathlib.Algebra.CharP.Lemmas",
-   "line": 177,
+   "line": 186,
    "kind": "theorem",
    "deprecated": null},
   "add_pow":
@@ -26560,14 +26571,14 @@
   "ZMod.unitOfCoprime":
   {"signature": "ZMod.unitOfCoprime {n : ℕ} (x : ℕ) (h : x.Coprime n) : (ZMod n)ˣ",
    "module": "Mathlib.Data.ZMod.Basic",
-   "line": 794,
+   "line": 796,
    "kind": "def",
    "deprecated": null},
   "ZMod.sum_mul_div_add_sum_mul_div_eq_mul":
   {"signature":
    "ZMod.sum_mul_div_add_sum_mul_div_eq_mul (p q : ℕ) [hp : Fact (Nat.Prime p)] (hq0 : ↑q ≠ 0) :\n  ∑ a ∈ Finset.Ico 1 (p / 2).succ, a * q / p + ∑ a ∈ Finset.Ico 1 (q / 2).succ, a * p / q =\n    p / 2 * (q / 2)",
    "module": "Mathlib.NumberTheory.LegendreSymbol.GaussEisensteinLemmas",
-   "line": 168,
+   "line": 172,
    "kind": "theorem",
    "deprecated": null},
   "ZMod.sq_add_sq":
@@ -26580,7 +26591,7 @@
   "ZMod.ringChar_zmod_n":
   {"signature": "ZMod.ringChar_zmod_n (n : ℕ) : ringChar (ZMod n) = n",
    "module": "Mathlib.Data.ZMod.Basic",
-   "line": 137,
+   "line": 139,
    "kind": "theorem",
    "deprecated": null},
   "ZMod.prodEquivPi":
@@ -26620,7 +26631,7 @@
   {"signature":
    "ZMod.isSquare_neg_one_of_eq_sq_add_sq_of_coprime {n x y : ℕ} (h : n = x ^ 2 + y ^ 2)\n  (hc : x.Coprime y) : IsSquare (-1)",
    "module": "Mathlib.NumberTheory.SumTwoSquares",
-   "line": 170,
+   "line": 172,
    "kind": "theorem",
    "deprecated": null},
   "ZMod.isCyclic_units_prime":
@@ -26653,7 +26664,7 @@
   {"signature":
    "ZMod.gauss_lemma {p : ℕ} [h : Fact (Nat.Prime p)] {a : ℤ} (hp : p ≠ 2) (ha0 : ↑a ≠ 0) :\n  legendreSym p a = (-1) ^ {x ∈ Finset.Ico 1 (p / 2).succ | p / 2 < (↑a * ↑x).val}.card",
    "module": "Mathlib.NumberTheory.LegendreSymbol.GaussEisensteinLemmas",
-   "line": 93,
+   "line": 97,
    "kind": "theorem",
    "deprecated": null},
   "ZMod.frobenius_zmod":
@@ -26709,7 +26720,7 @@
   {"signature":
    "ZMod.eisenstein_lemma {p : ℕ} [Fact (Nat.Prime p)] (hp : p ≠ 2) {a : ℕ} (ha1 : a % 2 = 1)\n  (ha0 : ↑a ≠ 0) : legendreSym p ↑a = (-1) ^ ∑ x ∈ Finset.Ico 1 (p / 2).succ, x * a / p",
    "module": "Mathlib.NumberTheory.LegendreSymbol.GaussEisensteinLemmas",
-   "line": 204,
+   "line": 208,
    "kind": "theorem",
    "deprecated": null},
   "ZMod.commRing":
@@ -26722,7 +26733,7 @@
   {"signature":
    "ZMod.chineseRemainder {m n : ℕ} (h : m.Coprime n) : ZMod (m * n) ≃+* ZMod m × ZMod n",
    "module": "Mathlib.Data.ZMod.Basic",
-   "line": 885,
+   "line": 887,
    "kind": "def",
    "deprecated": null},
   "ZMod.charZero":
@@ -26734,14 +26745,14 @@
   "ZMod.charP":
   {"signature": "ZMod.charP (n : ℕ) : CharP (ZMod n) n",
    "module": "Mathlib.Data.ZMod.Basic",
-   "line": 108,
+   "line": 110,
    "kind": "theorem",
    "deprecated": null},
   "ZMod.castHom":
   {"signature":
    "ZMod.castHom.{u_2} {n m : ℕ} (h : m ∣ n) (R : Type u_2) [Ring R] [CharP R m] : ZMod n →+* R",
    "module": "Mathlib.Data.ZMod.Basic",
-   "line": 322,
+   "line": 324,
    "kind": "def",
    "deprecated": null},
   "ZMod.card_units_eq_totient":
@@ -26754,13 +26765,13 @@
   "ZMod.addOrderOf_one":
   {"signature": "ZMod.addOrderOf_one (n : ℕ) : addOrderOf 1 = n",
    "module": "Mathlib.Data.ZMod.Basic",
-   "line": 118,
+   "line": 120,
    "kind": "theorem",
    "deprecated": null},
   "ZMod.addOrderOf_coe":
   {"signature": "ZMod.addOrderOf_coe (a : ℕ) {n : ℕ} (n0 : n ≠ 0) : addOrderOf ↑a = n / n.gcd a",
    "module": "Mathlib.Data.ZMod.Basic",
-   "line": 122,
+   "line": 124,
    "kind": "theorem",
    "deprecated": null},
   "WittVector.verschiebung_mul_frobenius":
@@ -27018,7 +27029,7 @@
   {"signature":
    "UniqueFactorizationMonoid.of_existsUnique_irreducible_factors.{u_1} {α : Type u_1}\n  [CommMonoidWithZero α] [IsCancelMulZero α]\n  (eif : ∀ (a : α), a ≠ 0 → ∃ f, (∀ b ∈ f, Irreducible b) ∧ Associated f.prod a)\n  (uif :\n    ∀ (f g : Multiset α),\n      (∀ x ∈ f, Irreducible x) →\n        (∀ x ∈ g, Irreducible x) → Associated f.prod g.prod → Multiset.Rel Associated f g) :\n  UniqueFactorizationMonoid α",
    "module": "Mathlib.RingTheory.UniqueFactorizationDomain.Basic",
-   "line": 413,
+   "line": 415,
    "kind": "theorem",
    "deprecated": null},
   "UniqueFactorizationMonoid.irreducible_iff_prime":
@@ -27046,7 +27057,7 @@
   {"signature":
    "UniqueFactorizationMonoid.iff_forall_isPrincipal_of_height_eq_one.{u_1} {R : Type u_1} [CommRing R]\n  [IsDomain R] [IsNoetherianRing R] :\n  UniqueFactorizationMonoid R ↔ ∀ (p : Ideal R) [p.IsPrime], p.height = 1 → Submodule.IsPrincipal p",
    "module": "Mathlib.RingTheory.Ideal.UFD",
-   "line": 85,
+   "line": 84,
    "kind": "theorem",
    "deprecated": null},
   "UniqueFactorizationMonoid.iff_exists_prime_mem_of_isPrime":
@@ -27060,7 +27071,7 @@
   {"signature":
    "UniqueFactorizationMonoid.iff_exists_prime_factors.{u_1} {α : Type u_1} [CommMonoidWithZero α]\n  [IsCancelMulZero α] :\n  UniqueFactorizationMonoid α ↔ ∀ (a : α), a ≠ 0 → ∃ f, (∀ b ∈ f, Prime b) ∧ Associated f.prod a",
    "module": "Mathlib.RingTheory.UniqueFactorizationDomain.Basic",
-   "line": 375,
+   "line": 377,
    "kind": "theorem",
    "deprecated": null},
   "UniqueFactorizationMonoid.factors_unique":
@@ -27166,7 +27177,7 @@
   {"signature":
    "TopCat.Presheaf.isSheaf_iff_isSheafEqualizerProducts.{v', v, u} {C : Type u}\n  [CategoryTheory.Category.{v, u} C] [CategoryTheory.Limits.HasProducts.{v', v, u} C] {X : TopCat}\n  (F : TopCat.Presheaf C X) : F.IsSheaf ↔ F.IsSheafEqualizerProducts",
    "module": "Mathlib.Topology.Sheaves.SheafCondition.EqualizerProducts",
-   "line": 454,
+   "line": 453,
    "kind": "theorem",
    "deprecated": null},
   "TopCat":
@@ -27177,7 +27188,7 @@
    "deprecated": null},
   "Tilt":
   {"signature":
-   "Tilt.{u₁, u₂} (K : Type u₁) [Field K] (v : Valuation K NNReal) (O : Type u₂) [CommRing O]\n  [Algebra O K] (hv : v.Integers O) (p : ℕ) [Fact (Nat.Prime p)] [hvp : Fact (v ↑p ≠ 1)] : Type u₂",
+   "Tilt.{u₁, u₂} (K : Type u₁) [Field K] (v : Valuation K NNReal) (O : Type u₂) [CommRing O]\n  [Algebra O K] (hv : v.IsIntegers O) (p : ℕ) [Fact (Nat.Prime p)] [hvp : Fact (v ↑p ≠ 1)] : Type u₂",
    "module": "Mathlib.RingTheory.Perfection",
    "line": 813,
    "kind": "def",
@@ -27381,7 +27392,14 @@
   {"signature":
    "Sylow.unique_of_normal.{u} {G : Type u} [Group G] {p : ℕ} [Fact (Nat.Prime p)] [Finite (Sylow p G)]\n  (P : Sylow p G) (h : (↑P).Normal) : Unique (Sylow p G)",
    "module": "Mathlib.GroupTheory.Sylow",
-   "line": 863,
+   "line": 872,
+   "kind": "def",
+   "deprecated": {"replacement": "Sylow.uniqueOfNormal"}},
+  "Sylow.uniqueOfNormal":
+  {"signature":
+   "Sylow.uniqueOfNormal.{u} {G : Type u} [Group G] {p : ℕ} [Fact (Nat.Prime p)] [Finite (Sylow p G)]\n  (P : Sylow p G) (h : (↑P).Normal) : Unique (Sylow p G)",
+   "module": "Mathlib.GroupTheory.Sylow",
+   "line": 862,
    "kind": "def",
    "deprecated": null},
   "Sylow.stabilizer_eq_normalizer":
@@ -27416,7 +27434,7 @@
   {"signature":
    "Sylow.normal_of_subsingleton.{u} {G : Type u} [Group G] {p : ℕ} [Subsingleton (Sylow p G)]\n  (P : Sylow p G) : (↑P).Normal",
    "module": "Mathlib.GroupTheory.Sylow",
-   "line": 879,
+   "line": 881,
    "kind": "theorem",
    "deprecated": null},
   "Sylow.isPretransitive_of_finite":
@@ -27451,7 +27469,7 @@
   {"signature":
    "Sylow.exists_orderEmbedding.{u} {G : Type u} [Group G] [Finite G] {p n : ℕ} (hp : Nat.Prime p)\n  (h : p ^ n ∣ Nat.card G) : ∃ f, ∀ (k : Fin (n + 1)), Nat.card ↥(f k) = p ^ ↑k",
    "module": "Mathlib.GroupTheory.Sylow",
-   "line": 780,
+   "line": 779,
    "kind": "theorem",
    "deprecated": null},
   "Sylow.equiv":
@@ -27465,7 +27483,7 @@
   {"signature":
    "Sylow.card_eq_multiplicity.{u} {G : Type u} [Group G] [Finite G] {p : ℕ} [hp : Fact (Nat.Prime p)]\n  (P : Sylow p G) : Nat.card ↥↑P = p ^ (Nat.card G).factorization p",
    "module": "Mathlib.GroupTheory.Sylow",
-   "line": 841,
+   "line": 840,
    "kind": "theorem",
    "deprecated": null},
   "Sylow.card_eq_index_normalizer":
@@ -27527,7 +27545,7 @@
   {"signature":
    "Subring.subset_closure.{u} {R : Type u} [NonAssocRing R] {s : Set R} : s ⊆ ↑(Subring.closure s)",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 479,
+   "line": 483,
    "kind": "theorem",
    "deprecated": null},
   "Subring.sub_mem":
@@ -27541,20 +27559,20 @@
   {"signature":
    "Subring.mem_closure_iff.{u} {R : Type u} [NonAssocRing R] {s : Set R} {x : R} :\n  x ∈ Subring.closure s ↔ x ∈ AddSubgroup.closure ↑(Submonoid.closure s)",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 552,
+   "line": 562,
    "kind": "theorem",
    "deprecated": null},
   "Subring.mem_center_iff":
   {"signature":
    "Subring.mem_center_iff.{u_1} {R : Type u_1} [Ring R] {z : R} :\n  z ∈ Subring.center R ↔ ∀ (g : R), g * z = z * g",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 364,
+   "line": 368,
    "kind": "theorem",
    "deprecated": null},
   "Subring.mem_bot":
   {"signature": "Subring.mem_bot.{u} {R : Type u} [NonAssocRing R] {x : R} : x ∈ ⊥ ↔ ∃ n, ↑n = x",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 276,
+   "line": 280,
    "kind": "theorem",
    "deprecated": null},
   "Subring.map":
@@ -27567,7 +27585,7 @@
   "Subring.instField":
   {"signature": "Subring.instField.{u} {K : Type u} [DivisionRing K] : Field ↥(Subring.center K)",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 407,
+   "line": 411,
    "kind": "instance",
    "deprecated": null},
   "Subring.comap":
@@ -27581,46 +27599,46 @@
   {"signature":
    "Subring.coe_sInf.{u} {R : Type u} [NonAssocRing R] (S : Set (Subring R)) : ↑(sInf S) = ⋂ s ∈ S, ↑s",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 299,
+   "line": 303,
    "kind": "theorem",
    "deprecated": null},
   "Subring.coe_iSup_of_directed":
   {"signature":
    "Subring.coe_iSup_of_directed.{u, u_1} {R : Type u} [NonAssocRing R] {ι : Sort u_1} [hι : Nonempty ι]\n  {S : ι → Subring R} (hS : Directed (fun x1 x2 => x1 ≤ x2) S) : ↑(⨆ i, S i) = ⋃ i, ↑(S i)",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 764,
+   "line": 774,
    "kind": "theorem",
    "deprecated": null},
   "Subring.coe_bot":
   {"signature": "Subring.coe_bot.{u} {R : Type u} [NonAssocRing R] : ↑⊥ = Set.range Int.cast",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 272,
+   "line": 276,
    "kind": "theorem",
    "deprecated": null},
   "Subring.closure_union":
   {"signature":
    "Subring.closure_union.{u} {R : Type u} [NonAssocRing R] (s t : Set R) :\n  Subring.closure (s ∪ t) = Subring.closure s ⊔ Subring.closure t",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 639,
+   "line": 649,
    "kind": "theorem",
    "deprecated": null},
   "Subring.closure_le":
   {"signature":
    "Subring.closure_le.{u} {R : Type u} [NonAssocRing R] {s : Set R} {t : Subring R} :\n  Subring.closure s ≤ t ↔ s ⊆ ↑t",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 489,
+   "line": 493,
    "kind": "theorem",
    "deprecated": null},
   "Subring.closure":
   {"signature": "Subring.closure.{u} {R : Type u} [NonAssocRing R] (s : Set R) : Subring R",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 472,
+   "line": 476,
    "kind": "def",
    "deprecated": null},
   "Subring.center":
   {"signature": "Subring.center.{u} (R : Type u) [NonAssocRing R] : Subring R",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 349,
+   "line": 353,
    "kind": "def",
    "deprecated": null},
   "Subring":
@@ -27689,7 +27707,7 @@
   {"signature":
    "Submodule.mem_sup.{u_1, u_2} {R : Type u_1} {M : Type u_2} [Semiring R] [AddCommMonoid M]\n  [_root_.Module R M] {x : M} {p p' : Submodule R M} : x ∈ p ⊔ p' ↔ ∃ y ∈ p, ∃ z ∈ p', y + z = x",
    "module": "Mathlib.LinearAlgebra.Span.Defs",
-   "line": 380,
+   "line": 386,
    "kind": "theorem",
    "deprecated": null},
   "Submodule.isPrimary_decomposition_pairwise_ne_radical":
@@ -27887,7 +27905,7 @@
   {"signature":
    "Subgroup.normalCore_eq_ker.{u_1} {G : Type u_1} [Group G] (H : Subgroup G) :\n  H.normalCore = (MulAction.toPermHom G (G ⧸ H)).ker",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 429,
+   "line": 434,
    "kind": "theorem",
    "deprecated": null},
   "Subgroup.normalClosure_le_normal":
@@ -27921,14 +27939,14 @@
   {"signature":
    "Subgroup.mul_normal.{u_2} {G : Type u_2} [Group G] (H N : Subgroup G) [hN : N.Normal] :\n  ↑(H ⊔ N) = ↑H * ↑N",
    "module": "Mathlib.Algebra.Group.Subgroup.Pointwise",
-   "line": 304,
+   "line": 318,
    "kind": "theorem",
    "deprecated": null},
   "Subgroup.mem_closure_singleton":
   {"signature":
    "Subgroup.mem_closure_singleton.{u_1} {G : Type u_1} [Group G] {x y : G} :\n  y ∈ Subgroup.closure {x} ↔ ∃ n, x ^ n = y",
    "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
-   "line": 470,
+   "line": 474,
    "kind": "theorem",
    "deprecated": null},
   "Subgroup.map":
@@ -28079,7 +28097,7 @@
   {"signature":
    "Subgroup.gi.{u_1} (G : Type u_1) [Group G] : GaloisInsertion Subgroup.closure SetLike.coe",
    "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
-   "line": 422,
+   "line": 426,
    "kind": "def",
    "deprecated": null},
   "Subgroup.fg_of_index_ne_zero":
@@ -28156,7 +28174,7 @@
   {"signature":
    "Subgroup.closure_union.{u_1} {G : Type u_1} [Group G] (s t : Set G) :\n  Subgroup.closure (s ∪ t) = Subgroup.closure s ⊔ Subgroup.closure t",
    "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
-   "line": 451,
+   "line": 455,
    "kind": "theorem",
    "deprecated": null},
   "Subgroup.closure_toSubmonoid":
@@ -28198,7 +28216,7 @@
   {"signature":
    "Subgroup.closure_mono.{u_1} {G : Type u_1} [Group G] ⦃h k : Set G⦄ (h' : h ⊆ k) :\n  Subgroup.closure h ≤ Subgroup.closure k",
    "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
-   "line": 430,
+   "line": 434,
    "kind": "theorem",
    "deprecated": null},
   "Subgroup.closure_le":
@@ -28210,7 +28228,7 @@
    "deprecated": null},
   "Subgroup.closure_induction":
   {"signature":
-   "Subgroup.closure_induction.{u_1} {G : Type u_1} [Group G] {k : Set G}\n  {p : (g : G) → g ∈ Subgroup.closure k → Prop} (mem : ∀ (x : G) (hx : x ∈ k), p x ⋯) (one : p 1 ⋯)\n  (mul :\n    ∀ (x y : G) (hx : x ∈ Subgroup.closure k) (hy : y ∈ Subgroup.closure k),\n      p x hx → p y hy → p (x * y) ⋯)\n  (inv : ∀ (x : G) (hx : x ∈ Subgroup.closure k), p x hx → p x⁻¹ ⋯) {x : G}\n  (hx : x ∈ Subgroup.closure k) : p x hx",
+   "Subgroup.closure_induction.{u_1} {G : Type u_1} [Group G] {k : Set G}\n  {motive : (g : G) → g ∈ Subgroup.closure k → Prop} (mem : ∀ (x : G) (hx : x ∈ k), motive x ⋯)\n  (one : motive 1 ⋯)\n  (mul :\n    ∀ (x y : G) (hx : x ∈ Subgroup.closure k) (hy : y ∈ Subgroup.closure k),\n      motive x hx → motive y hy → motive (x * y) ⋯)\n  (inv : ∀ (x : G) (hx : x ∈ Subgroup.closure k), motive x hx → motive x⁻¹ ⋯) {x : G}\n  (hx : x ∈ Subgroup.closure k) : motive x hx",
    "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
    "line": 369,
    "kind": "theorem",
@@ -28219,13 +28237,13 @@
   {"signature":
    "Subgroup.closure_eq.{u_1} {G : Type u_1} [Group G] (K : Subgroup G) : Subgroup.closure ↑K = K",
    "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
-   "line": 438,
+   "line": 442,
    "kind": "theorem",
    "deprecated": null},
   "Subgroup.closure_empty":
   {"signature": "Subgroup.closure_empty.{u_1} {G : Type u_1} [Group G] : Subgroup.closure ∅ = ⊥",
    "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
-   "line": 443,
+   "line": 447,
    "kind": "theorem",
    "deprecated": null},
   "Subgroup.closure":
@@ -28501,14 +28519,14 @@
   {"signature":
    "Setoid.quotientQuotientEquivQuotient.{u_1} {α : Type u_1} (r s : Setoid α) (h : r ≤ s) :\n  Quotient (Setoid.ker (Quot.mapRight h)) ≃ Quotient s",
    "module": "Mathlib.Order.Setoid.Basic",
-   "line": 577,
+   "line": 580,
    "kind": "def",
    "deprecated": null},
   "Setoid.quotientKerEquivRange":
   {"signature":
    "Setoid.quotientKerEquivRange.{u_1, u_2} {α : Type u_1} {β : Type u_2} (f : α → β) :\n  Quotient (Setoid.ker f) ≃ ↑(Set.range f)",
    "module": "Mathlib.Order.Setoid.Basic",
-   "line": 400,
+   "line": 403,
    "kind": "def",
    "deprecated": null},
   "Set":
@@ -28598,28 +28616,28 @@
   {"signature":
    "RingHom.mem_ker.{u, v} {R : Type u} {S : Type v} [Semiring R] [Semiring S] {f : R →+* S} {r : R} :\n  r ∈ f.ker ↔ f r = 0",
    "module": "Mathlib.RingTheory.Ideal.Maps",
-   "line": 756,
+   "line": 755,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.map_sub":
   {"signature":
    "RingHom.map_sub.{u_2, u_3} {α : Type u_2} {β : Type u_3} [NonAssocRing α] [NonAssocRing β]\n  (f : α →+* β) (x y : α) : f (x - y) = f x - f y",
    "module": "Mathlib.Algebra.Ring.Hom.Defs",
-   "line": 547,
+   "line": 538,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.map_pow":
   {"signature":
    "RingHom.map_pow.{u_2, u_3} {α : Type u_2} {β : Type u_3} [Semiring α] [Semiring β] (f : α →+* β)\n  (a : α) (n : ℕ) : f (a ^ n) = f a ^ n",
    "module": "Mathlib.Algebra.Ring.Hom.Defs",
-   "line": 655,
+   "line": 646,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.map_neg":
   {"signature":
    "RingHom.map_neg.{u_2, u_3} {α : Type u_2} {β : Type u_3} [NonAssocRing α] [NonAssocRing β]\n  (f : α →+* β) (x : α) : f (-x) = -f x",
    "module": "Mathlib.Algebra.Ring.Hom.Defs",
-   "line": 543,
+   "line": 534,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.map_frobenius":
@@ -28633,14 +28651,14 @@
   {"signature":
    "RingHom.ker_isPrime.{u, v} {R : Type u} {S : Type v} [Semiring R] [Semiring S] [Nontrivial S]\n  [NoZeroDivisors S] (f : R →+* S) : f.ker.IsPrime",
    "module": "Mathlib.RingTheory.Ideal.Maps",
-   "line": 844,
+   "line": 847,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.ker_isMaximal_of_surjective":
   {"signature":
    "RingHom.ker_isMaximal_of_surjective.{u_1, u_2} {R : Type u_1} {K : Type u_2} [Ring R]\n  [DivisionRing K] (f : R →+* K) (hf : Function.Surjective ⇑f) : f.ker.IsMaximal",
    "module": "Mathlib.RingTheory.Ideal.Maps",
-   "line": 851,
+   "line": 854,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.kerLift_injective":
@@ -28654,14 +28672,14 @@
   {"signature":
    "RingHom.ker.{u, v} {R : Type u} {S : Type v} [Semiring R] [Semiring S] (f : R →+* S) : Ideal R",
    "module": "Mathlib.RingTheory.Ideal.Maps",
-   "line": 749,
+   "line": 748,
    "kind": "def",
    "deprecated": null},
   "RingHom.injective_iff_ker_eq_bot":
   {"signature":
    "RingHom.injective_iff_ker_eq_bot.{u, v} {R : Type u} {S : Type v} [Ring R] [Semiring S]\n  (f : R →+* S) : Function.Injective ⇑f ↔ f.ker = ⊥",
    "module": "Mathlib.RingTheory.Ideal.Maps",
-   "line": 813,
+   "line": 816,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.injective":
@@ -28674,7 +28692,7 @@
   "RingHom.id":
   {"signature": "RingHom.id.{u_5} (α : Type u_5) [NonAssocSemiring α] : α →+* α",
    "module": "Mathlib.Algebra.Ring.Hom.Defs",
-   "line": 559,
+   "line": 550,
    "kind": "def",
    "deprecated": null},
   "RingHom.fst":
@@ -28695,13 +28713,13 @@
   {"signature":
    "RingHom.ext_rat.{u_1, u_4} {F : Type u_1} {R : Type u_4} [Semiring R] [FunLike F ℚ R]\n  [RingHomClass F ℚ R] (f g : F) : f = g",
    "module": "Mathlib.Data.Rat.Cast.Defs",
-   "line": 283,
+   "line": 282,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.ext_int":
   {"signature": "RingHom.ext_int.{u_4} {R : Type u_4} [NonAssocSemiring R] (f g : ℤ →+* R) : f = g",
    "module": "Mathlib.Data.Int.Cast.Lemmas",
-   "line": 350,
+   "line": 352,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.eq_of_eqOn_of_field_closure_eq_top":
@@ -28715,7 +28733,7 @@
   {"signature":
    "RingHom.eq_intCast'.{u_2} {α : Type u_2} [NonAssocRing α] (f : ℤ →+* α) : f = Int.castRingHom α",
    "module": "Mathlib.Data.Int.Cast.Lemmas",
-   "line": 347,
+   "line": 349,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.eqLocusField":
@@ -28729,21 +28747,21 @@
   {"signature":
    "RingHom.eqLocus.{u, v} {R : Type u} [NonAssocRing R] {S : Type v} [Semiring S] (f g : R →+* S) :\n  Subring R",
    "module": "Mathlib.Algebra.Ring.Subring.Basic",
-   "line": 849,
+   "line": 859,
    "kind": "def",
    "deprecated": null},
   "RingHom.domain_nontrivial":
   {"signature":
    "RingHom.domain_nontrivial.{u_2, u_3} {α : Type u_2} {β : Type u_3} {x✝ : NonAssocSemiring α}\n  {x✝¹ : NonAssocSemiring β} (f : α →+* β) [Nontrivial β] : Nontrivial α",
    "module": "Mathlib.Algebra.Ring.Hom.Defs",
-   "line": 533,
+   "line": 524,
    "kind": "theorem",
    "deprecated": null},
   "RingHom.comp":
   {"signature":
    "RingHom.comp.{u_2, u_3, u_4} {α : Type u_2} {β : Type u_3} {γ : Type u_4} {x✝ : NonAssocSemiring α}\n  {x✝¹ : NonAssocSemiring β} {x✝² : NonAssocSemiring γ} (g : β →+* γ) (f : α →+* β) : α →+* γ",
    "module": "Mathlib.Algebra.Ring.Hom.Defs",
-   "line": 594,
+   "line": 585,
    "kind": "def",
    "deprecated": null},
   "RingHom.charZero":
@@ -28785,7 +28803,7 @@
   {"signature":
    "RingEquiv.euclideanDomain.{u_1, u_2} {R : Type u_1} {S : Type u_2} [EuclideanDomain R] [CommRing S]\n  (e : S ≃+* R) : EuclideanDomain S",
    "module": "Mathlib.Algebra.EuclideanDomain.Basic",
-   "line": 420,
+   "line": 423,
    "kind": "abbrev",
    "deprecated": null},
   "RingCat.ofHom_hom":
@@ -28819,7 +28837,7 @@
   "RingCat.hasLimits":
   {"signature": "RingCat.hasLimits.{u} : CategoryTheory.Limits.HasLimits RingCat",
    "module": "Mathlib.Algebra.Category.Ring.Limits",
-   "line": 354,
+   "line": 353,
    "kind": "theorem",
    "deprecated": null},
   "RingCat.fullyFaithfulForget₂ToSemiRingCat":
@@ -28833,14 +28851,14 @@
   {"signature":
    "RingCat.forget₂AddCommGroup_preservesLimits.{u} :\n  CategoryTheory.Limits.PreservesLimits (CategoryTheory.forget₂ RingCat AddCommGrpCat)",
    "module": "Mathlib.Algebra.Category.Ring.Limits",
-   "line": 386,
+   "line": 385,
    "kind": "theorem",
    "deprecated": null},
   "RingCat.forget_preservesLimits":
   {"signature":
    "RingCat.forget_preservesLimits.{u} :\n  CategoryTheory.Limits.PreservesLimits (CategoryTheory.forget RingCat)",
    "module": "Mathlib.Algebra.Category.Ring.Limits",
-   "line": 400,
+   "line": 399,
    "kind": "theorem",
    "deprecated": null},
   "RingCat.forgetReflectIsos":
@@ -28887,14 +28905,14 @@
   {"signature":
    "Ring.isField_iff_maximal_bot.{u_4} {R : Type u_4} [CommSemiring R] [Nontrivial R] :\n  IsField R ↔ ⊥.IsMaximal",
    "module": "Mathlib.RingTheory.Ideal.Basic",
-   "line": 256,
+   "line": 253,
    "kind": "theorem",
    "deprecated": null},
   "Ring.isField_iff_isSimpleOrder_ideal":
   {"signature":
    "Ring.isField_iff_isSimpleOrder_ideal.{u_4} {R : Type u_4} [CommSemiring R] :\n  IsField R ↔ IsSimpleOrder (Ideal R)",
    "module": "Mathlib.RingTheory.Ideal.Basic",
-   "line": 286,
+   "line": 283,
    "kind": "theorem",
    "deprecated": null},
   "Ring.HasFiniteQuotients.finite_absNorm_le":
@@ -29096,7 +29114,7 @@
   {"signature":
    "Rep.quotientToInvariantsFunctor.{w, u, v} (k : Type u) {G : Type v} [CommRing k] [Group G]\n  (S : Subgroup G) [S.Normal] : CategoryTheory.Functor (Rep.{w, u, v} k G) (Rep.{w, u, v} k (G ⧸ S))",
    "module": "Mathlib.RepresentationTheory.Invariants",
-   "line": 261,
+   "line": 271,
    "kind": "def",
    "deprecated": null},
   "Rep.norm_comm":
@@ -29573,7 +29591,7 @@
   "Rat.classNumber_eq":
   {"signature": "Rat.classNumber_eq : NumberField.classNumber ℚ = 1",
    "module": "Mathlib.NumberTheory.NumberField.ClassNumber",
-   "line": 231,
+   "line": 225,
    "kind": "theorem",
    "deprecated": null},
   "Rat.cast_injective":
@@ -29613,7 +29631,7 @@
   {"signature":
    "RCLike.toIsStrictOrderedRing.{u_1} {K : Type u_1} [RCLike K] : IsStrictOrderedRing K",
    "module": "Mathlib.Analysis.RCLike.Basic",
-   "line": 986,
+   "line": 988,
    "kind": "theorem",
    "deprecated": null},
   "QuotientGroup.subsingleton_iff":
@@ -29960,7 +29978,7 @@
   {"signature":
    "ProbabilityTheory.riskIncrease_comp_le.{u_1, u_2, u_3, u_4} {Θ : Type u_1} {𝓧 : Type u_2}\n  {𝓧' : Type u_3} {𝓨 : Type u_4} {mΘ : MeasurableSpace Θ} {m𝓧 : MeasurableSpace 𝓧}\n  {m𝓧' : MeasurableSpace 𝓧'} [MeasurableSpace 𝓨] (ℓ : Θ → 𝓨 → ENNReal)\n  (P : ProbabilityTheory.Kernel Θ 𝓧) (π : MeasureTheory.Measure Θ)\n  (η : ProbabilityTheory.Kernel 𝓧 𝓧') [ProbabilityTheory.IsMarkovKernel η] :\n  ProbabilityTheory.riskIncrease ℓ (η.comp P) π ≤ ProbabilityTheory.riskIncrease ℓ P π",
    "module": "Mathlib.Probability.Decision.Risk.RiskIncrease",
-   "line": 107,
+   "line": 109,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.riskIncrease":
@@ -30084,9 +30102,9 @@
    "deprecated": null},
   "ProbabilityTheory.isGaussian_map":
   {"signature":
-   "ProbabilityTheory.isGaussian_map.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] [MeasurableSpace E] [BorelSpace E] [NormedAddCommGroup F] [NormedSpace ℝ F]\n  [MeasurableSpace F] [BorelSpace F] {μ : MeasureTheory.Measure E} [ProbabilityTheory.IsGaussian μ]\n  (L : E →L[ℝ] F) : ProbabilityTheory.IsGaussian (MeasureTheory.Measure.map (⇑L) μ)",
+   "ProbabilityTheory.isGaussian_map.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] [MeasurableSpace E] [NormedAddCommGroup F] [NormedSpace ℝ F] [MeasurableSpace F]\n  [BorelSpace F] {μ : MeasureTheory.Measure E} [ProbabilityTheory.IsGaussian μ]\n  [OpensMeasurableSpace E] (L : E →L[ℝ] F) :\n  ProbabilityTheory.IsGaussian (MeasureTheory.Measure.map (⇑L) μ)",
    "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
-   "line": 135,
+   "line": 132,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.isGaussian_iff_gaussian_charFun":
@@ -30098,23 +30116,23 @@
    "deprecated": null},
   "ProbabilityTheory.isGaussian_iff_charFun_eq":
   {"signature":
-   "ProbabilityTheory.isGaussian_iff_charFun_eq.{u_3} {E : Type u_3} [NormedAddCommGroup E]\n  [InnerProductSpace ℝ E] [MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure E}\n  [CompleteSpace E] [MeasureTheory.IsFiniteMeasure μ] :\n  ProbabilityTheory.IsGaussian μ ↔\n    ∀ (t : E),\n      MeasureTheory.charFun μ t =\n        Complex.exp\n          ((∫ (x : E), ↑((fun x => inner ℝ t x) x) ∂μ) * Complex.I -\n            ↑(ProbabilityTheory.variance (fun x => inner ℝ t x) μ) / 2)",
+   "ProbabilityTheory.isGaussian_iff_charFun_eq.{u_3} {E : Type u_3} [NormedAddCommGroup E]\n  [InnerProductSpace ℝ E] [MeasurableSpace E] [OpensMeasurableSpace E] {μ : MeasureTheory.Measure E}\n  [CompleteSpace E] [MeasureTheory.IsFiniteMeasure μ] :\n  ProbabilityTheory.IsGaussian μ ↔\n    ∀ (t : E),\n      MeasureTheory.charFun μ t =\n        Complex.exp\n          ((∫ (x : E), ↑((fun x => inner ℝ t x) x) ∂μ) * Complex.I -\n            ↑(ProbabilityTheory.variance (fun x => inner ℝ t x) μ) / 2)",
    "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
-   "line": 200,
+   "line": 192,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.isGaussian_iff_charFunDual_eq":
   {"signature":
-   "ProbabilityTheory.isGaussian_iff_charFunDual_eq.{u_1} {E : Type u_1} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] [MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure E}\n  [MeasureTheory.IsFiniteMeasure μ] :\n  ProbabilityTheory.IsGaussian μ ↔\n    ∀ (L : StrongDual ℝ E),\n      MeasureTheory.charFunDual μ L =\n        Complex.exp ((∫ (x : E), ↑(L x) ∂μ) * Complex.I - ↑(ProbabilityTheory.variance (⇑L) μ) / 2)",
+   "ProbabilityTheory.isGaussian_iff_charFunDual_eq.{u_1} {E : Type u_1} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] [MeasurableSpace E] [OpensMeasurableSpace E] {μ : MeasureTheory.Measure E}\n  [MeasureTheory.IsFiniteMeasure μ] :\n  ProbabilityTheory.IsGaussian μ ↔\n    ∀ (L : StrongDual ℝ E),\n      MeasureTheory.charFunDual μ L =\n        Complex.exp ((∫ (x : E), ↑(L x) ∂μ) * Complex.I - ↑(ProbabilityTheory.variance (⇑L) μ) / 2)",
    "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
-   "line": 167,
+   "line": 157,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.isGaussian_conv":
   {"signature":
    "ProbabilityTheory.isGaussian_conv.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]\n  [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] {μ ν : MeasureTheory.Measure E}\n  [ProbabilityTheory.IsGaussian μ] [ProbabilityTheory.IsGaussian ν] :\n  ProbabilityTheory.IsGaussian (μ.conv ν)",
    "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
-   "line": 209,
+   "line": 218,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.integral_strongDual_stdGaussian":
@@ -30155,7 +30173,7 @@
   {"signature":
    "ProbabilityTheory.exists_integrable_exp_sq_of_map_rotation_eq_self.{u_1} {E : Type u_1}\n  [SeminormedAddCommGroup E] [NormedSpace ℝ E] [SecondCountableTopology E] [MeasurableSpace E]\n  [BorelSpace E] {μ : MeasureTheory.Measure E} [MeasureTheory.IsFiniteMeasure μ]\n  (h_rot :\n    MeasureTheory.Measure.map (⇑(ContinuousLinearMap.rotation (-(Real.pi / 4)))) (μ.prod μ) =\n      μ.prod μ) :\n  ∃ C, 0 < C ∧ MeasureTheory.Integrable (fun x => Real.exp (C * ‖x‖ ^ 2)) μ",
    "module": "Mathlib.Probability.Distributions.Fernique",
-   "line": 590,
+   "line": 580,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.covarianceBilin_multivariateGaussian":
@@ -30330,7 +30348,7 @@
   {"signature":
    "ProbabilityTheory.Kernel.rnDeriv_eq_rnDeriv_measure.{u_1, u_2} {α : Type u_1} {γ : Type u_2}\n  {mα : MeasurableSpace α} {mγ : MeasurableSpace γ} {κ η : ProbabilityTheory.Kernel α γ}\n  [hαγ : MeasurableSpace.CountableOrCountablyGenerated α γ] [ProbabilityTheory.IsFiniteKernel η]\n  [ProbabilityTheory.IsFiniteKernel κ] {a : α} : κ.rnDeriv η a =ᵐ[η a] (κ a).rnDeriv (η a)",
    "module": "Mathlib.Probability.Kernel.RadonNikodym",
-   "line": 507,
+   "line": 509,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.Kernel.rnDeriv":
@@ -30365,7 +30383,7 @@
   {"signature":
    "ProbabilityTheory.Kernel.eq_rnDeriv_measure.{u_1, u_2} {α : Type u_1} {γ : Type u_2}\n  {mα : MeasurableSpace α} {mγ : MeasurableSpace γ} {κ η ξ : ProbabilityTheory.Kernel α γ}\n  {f : α → γ → ENNReal} [ProbabilityTheory.IsFiniteKernel η] (h : κ = η.withDensity f + ξ)\n  (hf : Measurable (Function.uncurry f)) (a : α) (hξ : (ξ a).MutuallySingular (η a)) :\n  f a =ᵐ[η a] (κ a).rnDeriv (η a)",
    "module": "Mathlib.Probability.Kernel.RadonNikodym",
-   "line": 490,
+   "line": 492,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.Kernel.disintegrate":
@@ -30456,7 +30474,7 @@
   {"signature":
    "ProbabilityTheory.IsSFiniteKernel.{u_1, u_2} {α : Type u_1} {β : Type u_2} {mα : MeasurableSpace α}\n  {mβ : MeasurableSpace β} (κ : ProbabilityTheory.Kernel α β) : Prop",
    "module": "Mathlib.Probability.Kernel.Defs",
-   "line": 338,
+   "line": 339,
    "kind": "class",
    "deprecated": null},
   "ProbabilityTheory.IsPreLocalizingSequence":
@@ -30512,14 +30530,14 @@
   {"signature":
    "ProbabilityTheory.IsGaussian.memLp_id.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]\n  [MeasurableSpace E] [BorelSpace E] [CompleteSpace E] [SecondCountableTopology E]\n  (μ : MeasureTheory.Measure E) [ProbabilityTheory.IsGaussian μ] (p : ENNReal) (hp : p ≠ ⊤) :\n  MeasureTheory.MemLp id p μ",
    "module": "Mathlib.Probability.Distributions.Gaussian.Fernique",
-   "line": 183,
+   "line": 185,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.IsGaussian.map_rotation_eq_self_of_forall_strongDual_eq_zero":
   {"signature":
-   "ProbabilityTheory.IsGaussian.map_rotation_eq_self_of_forall_strongDual_eq_zero.{u_1} {E : Type u_1}\n  [NormedAddCommGroup E] [NormedSpace ℝ E] [MeasurableSpace E] [BorelSpace E]\n  {μ : MeasureTheory.Measure E} [ProbabilityTheory.IsGaussian μ] [SecondCountableTopology E]\n  [CompleteSpace E] (hμ : ∀ (L : StrongDual ℝ E), ∫ (x : E), L x ∂μ = 0) (θ : ℝ) :\n  MeasureTheory.Measure.map (⇑(ContinuousLinearMap.rotation θ)) (μ.prod μ) = μ.prod μ",
+   "ProbabilityTheory.IsGaussian.map_rotation_eq_self_of_forall_strongDual_eq_zero.{u_1} {E : Type u_1}\n  [NormedAddCommGroup E] [NormedSpace ℝ E] [MeasurableSpace E] {μ : MeasureTheory.Measure E}\n  [ProbabilityTheory.IsGaussian μ] [BorelSpace E] [SecondCountableTopology E] [CompleteSpace E]\n  (hμ : ∀ (L : StrongDual ℝ E), ∫ (x : E), L x ∂μ = 0) (θ : ℝ) :\n  MeasureTheory.Measure.map (⇑(ContinuousLinearMap.rotation θ)) (μ.prod μ) = μ.prod μ",
    "module": "Mathlib.Probability.Distributions.Gaussian.Fernique",
-   "line": 53,
+   "line": 55,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.IsGaussian.ext_iff":
@@ -30540,14 +30558,14 @@
   {"signature":
    "ProbabilityTheory.IsGaussian.exists_integrable_exp_sq.{u_1} {E : Type u_1} [NormedAddCommGroup E]\n  [NormedSpace ℝ E] [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] [CompleteSpace E]\n  (μ : MeasureTheory.Measure E) [ProbabilityTheory.IsGaussian μ] :\n  ∃ C, 0 < C ∧ MeasureTheory.Integrable (fun x => Real.exp (C * ‖x‖ ^ 2)) μ",
    "module": "Mathlib.Probability.Distributions.Gaussian.Fernique",
-   "line": 160,
+   "line": 162,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.IsGaussian.charFun_eq":
   {"signature":
-   "ProbabilityTheory.IsGaussian.charFun_eq.{u_3} {E : Type u_3} [NormedAddCommGroup E]\n  [InnerProductSpace ℝ E] [MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure E}\n  [ProbabilityTheory.IsGaussian μ] (t : E) :\n  MeasureTheory.charFun μ t =\n    Complex.exp\n      ((∫ (x : E), ↑((fun x => inner ℝ t x) x) ∂μ) * Complex.I -\n        ↑(ProbabilityTheory.variance (fun x => inner ℝ t x) μ) / 2)",
+   "ProbabilityTheory.IsGaussian.charFun_eq.{u_3} {E : Type u_3} [NormedAddCommGroup E]\n  [InnerProductSpace ℝ E] [MeasurableSpace E] [OpensMeasurableSpace E] {μ : MeasureTheory.Measure E}\n  [ProbabilityTheory.IsGaussian μ] (t : E) :\n  MeasureTheory.charFun μ t =\n    Complex.exp\n      ((∫ (x : E), ↑((fun x => inner ℝ t x) x) ∂μ) * Complex.I -\n        ↑(ProbabilityTheory.variance (fun x => inner ℝ t x) μ) / 2)",
    "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
-   "line": 193,
+   "line": 185,
    "kind": "theorem",
    "deprecated": null},
   "ProbabilityTheory.IsGaussian":
@@ -30759,7 +30777,7 @@
    "deprecated": null},
   "PreTilt.isDomain":
   {"signature":
-   "PreTilt.isDomain.{u₁, u₂} (K : Type u₁) [Field K] (v : Valuation K NNReal) (O : Type u₂)\n  [CommRing O] [Algebra O K] (hv : v.Integers O) (p : ℕ) [Fact (Nat.Prime p)] [Fact ¬IsUnit ↑p] :\n  IsDomain (PreTilt O p)",
+   "PreTilt.isDomain.{u₁, u₂} (K : Type u₁) [Field K] (v : Valuation K NNReal) (O : Type u₂)\n  [CommRing O] [Algebra O K] (hv : v.IsIntegers O) (p : ℕ) [Fact (Nat.Prime p)] [Fact ¬IsUnit ↑p] :\n  IsDomain (PreTilt O p)",
    "module": "Mathlib.RingTheory.Perfection",
    "line": 802,
    "kind": "theorem",
@@ -30795,7 +30813,7 @@
   {"signature":
    "PowerSeries.maximalIdeal_eq_span_X.{u_2} {k : Type u_2} [Field k] :\n  IsLocalRing.maximalIdeal (PowerSeries k) = Ideal.span {PowerSeries.X}",
    "module": "Mathlib.RingTheory.PowerSeries.Inverse",
-   "line": 268,
+   "line": 279,
    "kind": "theorem",
    "deprecated": null},
   "PowerSeries.isUnit_iff_constantCoeff":
@@ -31116,7 +31134,7 @@
   {"signature":
    "Polynomial.ringKrullDim_of_isNoetherianRing.{u_1} {R : Type u_1} [CommRing R] [IsNoetherianRing R] :\n  ringKrullDim (Polynomial R) = ringKrullDim R + 1",
    "module": "Mathlib.RingTheory.KrullDimension.Polynomial",
-   "line": 107,
+   "line": 104,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.quotientSpanXSubCAlgEquiv":
@@ -31172,7 +31190,7 @@
   {"signature":
    "Polynomial.normalizedGcdMonoid.{u_1} {R : Type u_1} [CommRing R] [NormalizedGCDMonoid R] :\n  NormalizedGCDMonoid (Polynomial R)",
    "module": "Mathlib.RingTheory.Polynomial.Content",
-   "line": 475,
+   "line": 474,
    "kind": "instance",
    "deprecated": null},
   "Polynomial.nodup_roots":
@@ -31214,14 +31232,14 @@
   {"signature":
    "Polynomial.monic_normalize.{u} {R : Type u} [Field R] {p : Polynomial R} [DecidableEq R]\n  (hp0 : p ≠ 0) : (normalize p).Monic",
    "module": "Mathlib.Algebra.Polynomial.FieldDivision",
-   "line": 557,
+   "line": 560,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.mod_X_sub_C_eq_C_eval":
   {"signature":
    "Polynomial.mod_X_sub_C_eq_C_eval.{u} {R : Type u} [Field R] (p : Polynomial R) (a : R) :\n  p % (Polynomial.X - Polynomial.C a) = Polynomial.C (Polynomial.eval a p)",
    "module": "Mathlib.Algebra.Polynomial.FieldDivision",
-   "line": 347,
+   "line": 350,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.modByMonic_add_div":
@@ -31333,7 +31351,7 @@
   {"signature":
    "Polynomial.irreducible_of_degree_eq_one.{u} {R : Type u} [Field R] {p : Polynomial R}\n  (hp1 : p.degree = 1) : Irreducible p",
    "module": "Mathlib.Algebra.Polynomial.FieldDivision",
-   "line": 636,
+   "line": 639,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.irreducible_iff_roots_eq_zero_of_degree_le_three":
@@ -31347,7 +31365,7 @@
   {"signature":
    "Polynomial.instEuclideanDomain.{u} {R : Type u} [Field R] : EuclideanDomain (Polynomial R)",
    "module": "Mathlib.Algebra.Polynomial.FieldDivision",
-   "line": 355,
+   "line": 358,
    "kind": "instance",
    "deprecated": null},
   "Polynomial.generalizedEisenstein":
@@ -31375,7 +31393,7 @@
   {"signature":
    "Polynomial.exists_primitive_lcm_of_isPrimitive.{u_1} {R : Type u_1} [CommRing R]\n  [NormalizedGCDMonoid R] {p q : Polynomial R} (hp : p.IsPrimitive) (hq : q.IsPrimitive) :\n  ∃ r, r.IsPrimitive ∧ ∀ (s : Polynomial R), p ∣ s ∧ q ∣ s ↔ r ∣ s",
    "module": "Mathlib.RingTheory.Polynomial.Content",
-   "line": 421,
+   "line": 420,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.exists_forall_norm_le":
@@ -31396,19 +31414,19 @@
   {"signature":
    "Polynomial.eval₂RingHom.{u, v} {R : Type u} {S : Type v} [Semiring R] [CommSemiring S] (f : R →+* S)\n  (x : S) : Polynomial R →+* S",
    "module": "Mathlib.Algebra.Polynomial.Eval.Defs",
-   "line": 211,
+   "line": 213,
    "kind": "def",
    "deprecated": null},
   "Polynomial.evalRingHom":
   {"signature": "Polynomial.evalRingHom.{u} {R : Type u} [CommSemiring R] : R → Polynomial R →+* R",
    "module": "Mathlib.Algebra.Polynomial.Eval.Defs",
-   "line": 613,
+   "line": 615,
    "kind": "def",
    "deprecated": null},
   "Polynomial.eval":
   {"signature": "Polynomial.eval.{u} {R : Type u} [Semiring R] (x : R) (p : Polynomial R) : R",
    "module": "Mathlib.Algebra.Polynomial.Eval.Defs",
-   "line": 248,
+   "line": 250,
    "kind": "def",
    "deprecated": null},
   "Polynomial.eq_zero_of_natDegree_lt_card_of_eval_eq_zero'":
@@ -31436,7 +31454,7 @@
   {"signature":
    "Polynomial.dvd_iff_content_dvd_content_and_primPart_dvd_primPart.{u_1} {R : Type u_1} [CommRing R]\n  [NormalizedGCDMonoid R] {p q : Polynomial R} (hq : q ≠ 0) :\n  p ∣ q ↔ p.content ∣ q.content ∧ p.primPart ∣ q.primPart",
    "module": "Mathlib.RingTheory.Polynomial.Content",
-   "line": 464,
+   "line": 463,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.div_modByMonic_unique":
@@ -31484,7 +31502,7 @@
   {"signature":
    "Polynomial.degree_pos_of_irreducible.{u} {R : Type u} [Field R] {p : Polynomial R}\n  (hp : Irreducible p) : 0 < p.degree",
    "module": "Mathlib.Algebra.Polynomial.FieldDivision",
-   "line": 648,
+   "line": 651,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.degree_mul'":
@@ -31505,7 +31523,7 @@
   {"signature":
    "Polynomial.degree_mod_lt.{u} {R : Type u} [Field R] (p : Polynomial R) {q : Polynomial R}\n  (hq : q ≠ 0) : (p % q).degree < q.degree",
    "module": "Mathlib.Algebra.Polynomial.FieldDivision",
-   "line": 434,
+   "line": 437,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.degree_modByMonic_lt":
@@ -31519,7 +31537,7 @@
   {"signature":
    "Polynomial.degree_gcd_le_left.{u_1} {R : Type u_1} [CommRing R] [NormalizedGCDMonoid R]\n  {p : Polynomial R} (hp : p ≠ 0) (q : Polynomial R) : (gcd p q).degree ≤ p.degree",
    "module": "Mathlib.RingTheory.Polynomial.Content",
-   "line": 495,
+   "line": 494,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.cyclotomic_eq_prod_X_sub_primitiveRoots":
@@ -31560,7 +31578,7 @@
   {"signature":
    "Polynomial.content_mul.{u_2} {R : Type u_2} [CommRing R] [StrongNormalizedGCDMonoid R]\n  {p q : Polynomial R} : (p * q).content = p.content * q.content",
    "module": "Mathlib.RingTheory.Polynomial.Content",
-   "line": 384,
+   "line": 383,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.content":
@@ -31602,14 +31620,14 @@
   {"signature":
    "Polynomial.coe_mul.{u_1} {R : Type u_1} [Semiring R] (φ ψ : Polynomial R) : ↑(φ * ψ) = ↑φ * ↑ψ",
    "module": "Mathlib.RingTheory.PowerSeries.Basic",
-   "line": 803,
+   "line": 809,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.coe_injective":
   {"signature":
    "Polynomial.coe_injective.{u_1} (R : Type u_1) [Semiring R] :\n  Function.Injective Polynomial.toPowerSeries",
    "module": "Mathlib.RingTheory.PowerSeries.Basic",
-   "line": 832,
+   "line": 838,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.charZero":
@@ -31671,7 +31689,7 @@
   {"signature":
    "Polynomial.associated_content_mul.{u_1} {R : Type u_1} [CommRing R] [NormalizedGCDMonoid R]\n  (p q : Polynomial R) : Associated (p * q).content (p.content * q.content)",
    "module": "Mathlib.RingTheory.Polynomial.Content",
-   "line": 337,
+   "line": 336,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.as_sum_range_C_mul_X_pow":
@@ -31822,14 +31840,14 @@
   "Polynomial.IsRoot":
   {"signature": "Polynomial.IsRoot.{u} {R : Type u} [Semiring R] (p : Polynomial R) (a : R) : Prop",
    "module": "Mathlib.Algebra.Polynomial.Eval.Defs",
-   "line": 351,
+   "line": 353,
    "kind": "def",
    "deprecated": null},
   "Polynomial.IsPrimitive.mul":
   {"signature":
    "Polynomial.IsPrimitive.mul.{u_1} {R : Type u_1} [CommRing R] [NormalizedGCDMonoid R]\n  {p q : Polynomial R} (hp : p.IsPrimitive) (hq : q.IsPrimitive) : (p * q).IsPrimitive",
    "module": "Mathlib.RingTheory.Polynomial.Content",
-   "line": 389,
+   "line": 388,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.IsPrimitive.irreducible_iff_irreducible_map_fraction_map":
@@ -31857,7 +31875,7 @@
   {"signature":
    "Polynomial.IsEisensteinAt.irreducible.{u} {R : Type u} [CommRing R] [IsDomain R] {𝓟 : Ideal R}\n  {f : Polynomial R} (hf : f.IsEisensteinAt 𝓟) (hprime : 𝓟.IsPrime) (hu : f.IsPrimitive)\n  (hfd0 : 0 < f.natDegree) : Irreducible f",
    "module": "Mathlib.RingTheory.Polynomial.Eisenstein.Basic",
-   "line": 229,
+   "line": 230,
    "kind": "theorem",
    "deprecated": null},
   "Polynomial.IsEisensteinAt":
@@ -32382,7 +32400,7 @@
   {"signature":
    "Pell.eq_pow_of_pell {m n k : ℕ} :\n  n ^ k = m ↔\n    k = 0 ∧ m = 1 ∨\n      0 < k ∧\n        (n = 0 ∧ m = 0 ∨\n          0 < n ∧\n            ∃ w a t z,\n              ∃ (a1 : 1 < a),\n                Pell.xn a1 k ≡ Pell.yn a1 k * (a - n) + m [MOD t] ∧\n                  2 * a * n = t + (n * n + 1) ∧\n                    m < t ∧ n ≤ w ∧ k ≤ w ∧ a * a - ((w + 1) * (w + 1) - 1) * (w * z) * (w * z) = 1)",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
-   "line": 823,
+   "line": 822,
    "kind": "theorem",
    "deprecated": null},
   "Pell.eq_pell":
@@ -32786,8 +32804,8 @@
   "PNat":
   {"signature": "PNat : Type",
    "module": "Mathlib.Data.PNat.Notation",
-   "line": 14,
-   "kind": "def",
+   "line": 15,
+   "kind": "abbrev",
    "deprecated": null},
   "OrthonormalBasis.toMatrix_orthonormalBasis_mem_unitary":
   {"signature":
@@ -32847,7 +32865,7 @@
   "OrderTopology":
   {"signature": "OrderTopology.{u_1} (X : Type u_1) [t : TopologicalSpace X] [Preorder X] : Prop",
    "module": "Mathlib.Topology.Order.Basic",
-   "line": 71,
+   "line": 73,
    "kind": "class",
    "deprecated": null},
   "OrderClosedTopology":
@@ -32872,9 +32890,9 @@
    "deprecated": null},
   "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT":
   {"signature":
-   "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT.{u_1} (K : Type u_1) [Field K] [NumberField K] :\n  Filter.Tendsto (fun s => (↑s - 1) * NumberField.dedekindZeta K ↑s) (nhdsWithin 1 (Set.Ioi 1))\n    (nhds ↑(NumberField.dedekindZeta_residue K))",
+   "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT.{u_1} (K : Type u_1) [Field K] [NumberField K] :\n  Filter.Tendsto (fun s => (↑s - 1) * NumberField.dedekindZeta K ↑s) (nhdsWithin 1 (Set.Ioi 1))\n    (nhds ↑(NumberField.dedekindZetaResidue K))",
    "module": "Mathlib.NumberTheory.NumberField.DedekindZeta",
-   "line": 79,
+   "line": 91,
    "kind": "theorem",
    "deprecated": null},
   "NumberField.isUnit_iff_norm":
@@ -32906,14 +32924,28 @@
    "deprecated": null},
   "NumberField.dedekindZeta_residue_pos":
   {"signature":
-   "NumberField.dedekindZeta_residue_pos.{u_1} (K : Type u_1) [Field K] [NumberField K] :\n  0 < NumberField.dedekindZeta_residue K",
+   "NumberField.dedekindZeta_residue_pos.{u_1} (K : Type u_1) [Field K] [NumberField K] :\n  0 < NumberField.dedekindZetaResidue K",
    "module": "Mathlib.NumberTheory.NumberField.DedekindZeta",
-   "line": 70,
+   "line": 82,
    "kind": "theorem",
-   "deprecated": null},
+   "deprecated": {"replacement": "NumberField.dedekindZetaResidue_pos"}},
   "NumberField.dedekindZeta_residue":
   {"signature":
    "NumberField.dedekindZeta_residue.{u_1} (K : Type u_1) [Field K] [NumberField K] : ℝ",
+   "module": "Mathlib.NumberTheory.NumberField.DedekindZeta",
+   "line": 65,
+   "kind": "def",
+   "deprecated": {"replacement": "NumberField.dedekindZetaResidue"}},
+  "NumberField.dedekindZetaResidue_pos":
+  {"signature":
+   "NumberField.dedekindZetaResidue_pos.{u_1} (K : Type u_1) [Field K] [NumberField K] :\n  0 < NumberField.dedekindZetaResidue K",
+   "module": "Mathlib.NumberTheory.NumberField.DedekindZeta",
+   "line": 76,
+   "kind": "theorem",
+   "deprecated": null},
+  "NumberField.dedekindZetaResidue":
+  {"signature":
+   "NumberField.dedekindZetaResidue.{u_1} (K : Type u_1) [Field K] [NumberField K] : ℝ",
    "module": "Mathlib.NumberTheory.NumberField.DedekindZeta",
    "line": 57,
    "kind": "def",
@@ -33031,7 +33063,7 @@
   {"signature":
    "NumberField.RingOfIntegers.isPrincipalIdealRing_of_abs_discr_lt.{u_1} {K : Type u_1} [Field K]\n  [NumberField K]\n  (h :\n    ↑|NumberField.discr K| <\n      (2 * (Real.pi / 4) ^ NumberField.InfinitePlace.nrComplexPlaces K *\n          (↑(Module.finrank ℚ K) ^ Module.finrank ℚ K / ↑(Module.finrank ℚ K).factorial)) ^\n        2) :\n  IsPrincipalIdealRing (NumberField.RingOfIntegers K)",
    "module": "Mathlib.NumberTheory.NumberField.ClassNumber",
-   "line": 211,
+   "line": 205,
    "kind": "theorem",
    "deprecated": null},
   "NumberField.RingOfIntegers.instFintypeClassGroup":
@@ -33045,14 +33077,14 @@
   {"signature":
    "NumberField.InfinitePlace.card_eq_nrRealPlaces_add_nrComplexPlaces.{u_1} (K : Type u_1) [Field K]\n  [NumberField K] :\n  Fintype.card (NumberField.InfinitePlace K) =\n    NumberField.InfinitePlace.nrRealPlaces K + NumberField.InfinitePlace.nrComplexPlaces K",
    "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
-   "line": 443,
+   "line": 451,
    "kind": "theorem",
    "deprecated": null},
   "NumberField.InfinitePlace.card_add_two_mul_card_eq_rank":
   {"signature":
    "NumberField.InfinitePlace.card_add_two_mul_card_eq_rank.{u_1} (K : Type u_1) [Field K]\n  [NumberField K] :\n  NumberField.InfinitePlace.nrRealPlaces K + 2 * NumberField.InfinitePlace.nrComplexPlaces K =\n    Module.finrank ℚ K",
    "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
-   "line": 471,
+   "line": 479,
    "kind": "theorem",
    "deprecated": null},
   "NumberField.Ideal.tendsto_norm_le_div_atTop₀":
@@ -33311,7 +33343,7 @@
   {"signature":
    "Nat.pepin_primality' (n : ℕ) (h : 3 ^ ((n.fermatNumber - 1) / 2) = -1) : Nat.Prime n.fermatNumber",
    "module": "Mathlib.NumberTheory.Fermat",
-   "line": 150,
+   "line": 149,
    "kind": "theorem",
    "deprecated": null},
   "Nat.mod_zero":
@@ -33330,20 +33362,20 @@
   {"signature":
    "Nat.modEq_and_modEq_iff_modEq_mul {a b m n : ℕ} (hmn : m.Coprime n) :\n  a ≡ b [MOD m] ∧ a ≡ b [MOD n] ↔ a ≡ b [MOD m * n]",
    "module": "Mathlib.Data.Nat.ModEq",
-   "line": 509,
+   "line": 516,
    "kind": "theorem",
    "deprecated": null},
   "Nat.modEq_and_modEq_iff_modEq_lcm":
   {"signature":
    "Nat.modEq_and_modEq_iff_modEq_lcm {a b m n : ℕ} :\n  a ≡ b [MOD m] ∧ a ≡ b [MOD n] ↔ a ≡ b [MOD m.lcm n]",
    "module": "Mathlib.Data.Nat.ModEq",
-   "line": 504,
+   "line": 511,
    "kind": "theorem",
    "deprecated": null},
   "Nat.minFac_sq_le_self":
   {"signature": "Nat.minFac_sq_le_self {n : ℕ} (w : 0 < n) (h : ¬Nat.Prime n) : n.minFac ^ 2 ≤ n",
    "module": "Mathlib.Data.Nat.Prime.Defs",
-   "line": 366,
+   "line": 365,
    "kind": "theorem",
    "deprecated": null},
   "Nat.le_induction":
@@ -33494,21 +33526,21 @@
   {"signature":
    "Nat.eq_sq_add_sq_of_isSquare_mod_neg_one {n : ℕ} (h : IsSquare (-1)) : ∃ x y, n = x ^ 2 + y ^ 2",
    "module": "Mathlib.NumberTheory.SumTwoSquares",
-   "line": 142,
+   "line": 144,
    "kind": "theorem",
    "deprecated": null},
   "Nat.eq_sq_add_sq_iff_eq_sq_mul":
   {"signature":
    "Nat.eq_sq_add_sq_iff_eq_sq_mul {n : ℕ} :\n  (∃ x y, n = x ^ 2 + y ^ 2) ↔ ∃ a b, n = a ^ 2 * b ∧ IsSquare (-1)",
    "module": "Mathlib.NumberTheory.SumTwoSquares",
-   "line": 178,
+   "line": 180,
    "kind": "theorem",
    "deprecated": null},
   "Nat.eq_sq_add_sq_iff":
   {"signature":
    "Nat.eq_sq_add_sq_iff {n : ℕ} :\n  (∃ x y, n = x ^ 2 + y ^ 2) ↔ ∀ q ∈ n.primeFactors, q % 4 = 3 → Even (padicValNat q n)",
    "module": "Mathlib.NumberTheory.SumTwoSquares",
-   "line": 203,
+   "line": 205,
    "kind": "theorem",
    "deprecated": null},
   "Nat.div_zero":
@@ -33527,14 +33559,14 @@
   {"signature":
    "Nat.chineseRemainder_lt_mul {m n : ℕ} (co : n.Coprime m) (a b : ℕ) (hn : n ≠ 0) (hm : m ≠ 0) :\n  ↑(Nat.chineseRemainder co a b) < n * m",
    "module": "Mathlib.Data.Nat.ModEq",
-   "line": 491,
+   "line": 498,
    "kind": "theorem",
    "deprecated": null},
   "Nat.chineseRemainder":
   {"signature":
    "Nat.chineseRemainder {m n : ℕ} (co : n.Coprime m) (a b : ℕ) : { k // k ≡ a [MOD n] ∧ k ≡ b [MOD m] }",
    "module": "Mathlib.Data.Nat.ModEq",
-   "line": 480,
+   "line": 487,
    "kind": "def",
    "deprecated": null},
   "Nat.cast_eq_zero":
@@ -33795,7 +33827,7 @@
   {"signature":
    "MvPolynomial.sum_homogeneousComponent.{u_1, u_3} {σ : Type u_1} {R : Type u_3} [CommSemiring R]\n  (φ : MvPolynomial σ R) :\n  ∑ i ∈ Finset.range (φ.totalDegree + 1), (MvPolynomial.homogeneousComponent i) φ = φ",
    "module": "Mathlib.RingTheory.MvPolynomial.Homogeneous",
-   "line": 582,
+   "line": 579,
    "kind": "theorem",
    "deprecated": null},
   "MvPolynomial.sum_eval_eq_zero":
@@ -33935,14 +33967,14 @@
   {"signature":
    "MvPolynomial.aeval_X.{u, v, u_1} {R : Type u} {S₁ : Type v} {σ : Type u_1} [CommSemiring R]\n  [CommSemiring S₁] [Algebra R S₁] (f : σ → S₁) (s : σ) :\n  (MvPolynomial.aeval f) (MvPolynomial.X s) = f s",
    "module": "Mathlib.Algebra.MvPolynomial.Eval",
-   "line": 592,
+   "line": 600,
    "kind": "theorem",
    "deprecated": null},
   "MvPolynomial.IsSymmetric":
   {"signature":
    "MvPolynomial.IsSymmetric.{u_1, u_3} {σ : Type u_1} {R : Type u_3} [CommSemiring R]\n  (φ : MvPolynomial σ R) : Prop",
    "module": "Mathlib.RingTheory.MvPolynomial.Symmetric.Defs",
-   "line": 103,
+   "line": 142,
    "kind": "def",
    "deprecated": null},
   "MvPolynomial.C_injective":
@@ -33969,21 +34001,21 @@
   {"signature":
    "MulSemiringAction.monic_charpoly.{u_2, u_3} {B : Type u_2} (G : Type u_3) [CommRing B] [Group G]\n  [MulSemiringAction G B] [Fintype G] (b : B) : (MulSemiringAction.charpoly G b).Monic",
    "module": "Mathlib.RingTheory.Invariant.Basic",
-   "line": 102,
+   "line": 124,
    "kind": "theorem",
    "deprecated": null},
   "MulSemiringAction.charpoly":
   {"signature":
    "MulSemiringAction.charpoly.{u_2, u_3} {B : Type u_2} (G : Type u_3) [CommRing B] [Group G]\n  [MulSemiringAction G B] [Fintype G] (b : B) : Polynomial B",
    "module": "Mathlib.RingTheory.Invariant.Basic",
-   "line": 94,
+   "line": 116,
    "kind": "def",
    "deprecated": null},
   "MulEquiv.uniqueFactorizationMonoid":
   {"signature":
    "MulEquiv.uniqueFactorizationMonoid.{u_1, u_2} {α : Type u_1} {β : Type u_2} [CommMonoidWithZero α]\n  [CommMonoidWithZero β] (e : α ≃* β) (hα : UniqueFactorizationMonoid α) :\n  UniqueFactorizationMonoid β",
    "module": "Mathlib.RingTheory.UniqueFactorizationDomain.Basic",
-   "line": 386,
+   "line": 388,
    "kind": "theorem",
    "deprecated": null},
   "MulEquiv.prodComm":
@@ -34046,7 +34078,7 @@
   {"signature":
    "MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group.{u, v} (G : Type u) (X : Type v) [Group G]\n  [MulAction G X] [Fintype G] [(g : G) → Fintype ↑(MulAction.fixedBy X g)]\n  [Fintype (Quotient (MulAction.orbitRel G X))] :\n  ∑ g, Fintype.card ↑(MulAction.fixedBy X g) =\n    Fintype.card (Quotient (MulAction.orbitRel G X)) * Fintype.card G",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 261,
+   "line": 266,
    "kind": "theorem",
    "deprecated": null},
   "MulAction.subsingleton_orbit_iff_mem_fixedPoints":
@@ -34067,7 +34099,7 @@
   {"signature":
    "MulAction.stabilizer_quotient.{u_1} {G : Type u_1} [Group G] (H : Subgroup G) :\n  MulAction.stabilizer G ↑1 = H",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 195,
+   "line": 200,
    "kind": "theorem",
    "deprecated": null},
   "MulAction.stabilizerEquivStabilizer_apply":
@@ -34102,14 +34134,14 @@
   {"signature":
    "MulAction.sigmaFixedByEquivOrbitsProdGroup.{u, v} (G : Type u) (X : Type v) [Group G]\n  [MulAction G X] : (g : G) × ↑(MulAction.fixedBy X g) ≃ Quotient (MulAction.orbitRel G X) × G",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 235,
+   "line": 240,
    "kind": "def",
    "deprecated": null},
   "MulAction.selfEquivSigmaOrbitsQuotientStabilizer":
   {"signature":
    "MulAction.selfEquivSigmaOrbitsQuotientStabilizer.{u, v} (G : Type u) (X : Type v) [Group G]\n  [MulAction G X] : X ≃ (ω : Quotient (MulAction.orbitRel G X)) × G ⧸ MulAction.stabilizer G ω.out",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 227,
+   "line": 232,
    "kind": "def",
    "deprecated": null},
   "MulAction.selfEquivSigmaOrbits":
@@ -34144,14 +34176,14 @@
   {"signature":
    "MulAction.orbitEquivQuotientStabilizer_symm_apply.{u, v} (G : Type u) {X : Type v} [Group G]\n  [MulAction G X] (b : X) (g : G) : ↑((MulAction.orbitEquivQuotientStabilizer G b).symm ↑g) = g • b",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 190,
+   "line": 195,
    "kind": "theorem",
    "deprecated": null},
   "MulAction.orbitEquivQuotientStabilizer":
   {"signature":
    "MulAction.orbitEquivQuotientStabilizer.{u, v} (G : Type u) {X : Type v} [Group G] [MulAction G X]\n  (b : X) : ↑(MulAction.orbit G b) ≃ G ⧸ MulAction.stabilizer G b",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 168,
+   "line": 173,
    "kind": "def",
    "deprecated": null},
   "MulAction.orbit":
@@ -34165,7 +34197,7 @@
   {"signature":
    "MulAction.ofQuotientStabilizer_smul.{u, v} (G : Type u) {X : Type v} [Group G] [MulAction G X]\n  (x : X) (g : G) (g' : G ⧸ MulAction.stabilizer G x) :\n  MulAction.ofQuotientStabilizer G x (g • g') = g • MulAction.ofQuotientStabilizer G x g'",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 154,
+   "line": 159,
    "kind": "theorem",
    "deprecated": null},
   "MulAction.ofEndHom":
@@ -34207,7 +34239,7 @@
   {"signature":
    "MulAction.isPretransitive_quotient.{u_1} (G : Type u_1) [Group G] (H : Subgroup G) :\n  MulAction.IsPretransitive G (G ⧸ H)",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 273,
+   "line": 278,
    "kind": "theorem",
    "deprecated": null},
   "MulAction.isPretransitive_iff_orbit_eq_univ":
@@ -34256,7 +34288,7 @@
   {"signature":
    "MulAction.card_orbit_mul_card_stabilizer_eq_card_group.{u, v} (G : Type u) {X : Type v} [Group G]\n  [MulAction G X] (b : X) [Fintype G] [Fintype ↑(MulAction.orbit G b)]\n  [Fintype ↥(MulAction.stabilizer G b)] :\n  Fintype.card ↑(MulAction.orbit G b) * Fintype.card ↥(MulAction.stabilizer G b) = Fintype.card G",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 182,
+   "line": 187,
    "kind": "theorem",
    "deprecated": null},
   "MulAction.card_eq_sum_card_group_div_card_stabilizer":
@@ -34319,7 +34351,7 @@
   {"signature":
    "MonoidHom.range_eq_top.{u_1, u_6} {G : Type u_1} [Group G] {N : Type u_6} [Group N] {f : G →* N} :\n  f.range = ⊤ ↔ Function.Surjective ⇑f",
    "module": "Mathlib.Algebra.Group.Subgroup.Ker",
-   "line": 147,
+   "line": 151,
    "kind": "theorem",
    "deprecated": null},
   "MonoidHom.range":
@@ -34340,14 +34372,14 @@
   {"signature":
    "MonoidHom.ofInjective.{u_1, u_4} {G : Type u_1} [Group G] {N : Type u_4} [Group N] {f : G →* N}\n  (hf : Function.Injective ⇑f) : G ≃* ↥f.range",
    "module": "Mathlib.Algebra.Group.Subgroup.Ker",
-   "line": 204,
+   "line": 216,
    "kind": "def",
    "deprecated": null},
   "MonoidHom.normal_ker":
   {"signature":
    "MonoidHom.normal_ker.{u_1, u_6} {G : Type u_1} [Group G] {M : Type u_6} [MulOneClass M]\n  (f : G →* M) : f.ker.Normal",
    "module": "Mathlib.Algebra.Group.Subgroup.Ker",
-   "line": 377,
+   "line": 389,
    "kind": "theorem",
    "deprecated": null},
   "MonoidHom.mk'":
@@ -34382,14 +34414,14 @@
   {"signature":
    "MonoidHom.ker_eq_bot_iff.{u_1, u_6} {G : Type u_1} [Group G] {M : Type u_6} [MulOneClass M]\n  (f : G →* M) : f.ker = ⊥ ↔ Function.Injective ⇑f",
    "module": "Mathlib.Algebra.Group.Subgroup.Ker",
-   "line": 324,
+   "line": 336,
    "kind": "theorem",
    "deprecated": null},
   "MonoidHom.ker":
   {"signature":
    "MonoidHom.ker.{u_1, u_6} {G : Type u_1} [Group G] {M : Type u_6} [MulOneClass M] (f : G →* M) :\n  Subgroup G",
    "module": "Mathlib.Algebra.Group.Subgroup.Ker",
-   "line": 235,
+   "line": 247,
    "kind": "def",
    "deprecated": null},
   "MonoidHom.id":
@@ -34553,7 +34585,7 @@
   {"signature":
    "Module.End.HasEigenvalue.{v, w} {R : Type v} {M : Type w} [CommRing R] [AddCommGroup M]\n  [_root_.Module R M] (f : Module.End R M) (a : R) : Prop",
    "module": "Mathlib.LinearAlgebra.Eigenspace.Basic",
-   "line": 440,
+   "line": 438,
    "kind": "abbrev",
    "deprecated": null},
   "Module.Dual":
@@ -34733,7 +34765,7 @@
   {"signature":
    "MeasureTheory.upcrossings.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [Preorder ι] [OrderBot ι]\n  [InfSet ι] (a b : ℝ) (f : ι → Ω → ℝ) (ω : Ω) : ENNReal",
    "module": "Mathlib.Probability.Martingale.Upcrossing",
-   "line": 757,
+   "line": 761,
    "kind": "def",
    "deprecated": null},
   "MeasureTheory.tvDist_eq_integral_abs_rnDeriv_add_singularPart":
@@ -34941,7 +34973,7 @@
    "deprecated": null},
   "MeasureTheory.isPredictable_predictablePart":
   {"signature":
-   "MeasureTheory.isPredictable_predictablePart.{u_1, u_2} {Ω : Type u_1} {E : Type u_2}\n  {m0 : MeasurableSpace Ω} {μ : MeasureTheory.Measure Ω} [NormedAddCommGroup E] [NormedSpace ℝ E]\n  {f : ℕ → Ω → E} {ℱ : MeasureTheory.Filtration ℕ m0} [SecondCountableTopology E]\n  [MeasurableSpace E] [BorelSpace E] :\n  MeasureTheory.IsStronglyPredictable ℱ (MeasureTheory.predictablePart f ℱ μ)",
+   "MeasureTheory.isPredictable_predictablePart.{u_1, u_2} {Ω : Type u_1} {E : Type u_2}\n  {m0 : MeasurableSpace Ω} {μ : MeasureTheory.Measure Ω} [NormedAddCommGroup E] [NormedSpace ℝ E]\n  {f : ℕ → Ω → E} {ℱ : MeasureTheory.Filtration ℕ m0} [SecondCountableTopology E]\n  [MeasurableSpace E] [OpensMeasurableSpace E] :\n  MeasureTheory.IsStronglyPredictable ℱ (MeasureTheory.predictablePart f ℱ μ)",
    "module": "Mathlib.Probability.Martingale.Centering",
    "line": 114,
    "kind": "theorem",
@@ -35097,14 +35129,14 @@
   {"signature":
    "MeasureTheory.Measure.mutuallySingular_of_mutuallySingular_compProd.{u_1, u_2} {α : Type u_1}\n  {β : Type u_2} {mα : MeasurableSpace α} {mβ : MeasurableSpace β} {μ ν : MeasureTheory.Measure α}\n  {κ η : ProbabilityTheory.Kernel α β} {ξ : MeasureTheory.Measure α} [MeasureTheory.SFinite μ]\n  [MeasureTheory.SFinite ν] [ProbabilityTheory.IsSFiniteKernel κ]\n  [ProbabilityTheory.IsSFiniteKernel η] (h : (μ.compProd κ).MutuallySingular (ν.compProd η))\n  (hμ : ξ.AbsolutelyContinuous μ) (hν : ξ.AbsolutelyContinuous ν) :\n  ∀ᵐ (x : α) ∂ξ, (κ x).MutuallySingular (η x)",
    "module": "Mathlib.Probability.Kernel.Composition.MeasureCompProd",
-   "line": 354,
+   "line": 360,
    "kind": "theorem",
    "deprecated": null},
   "MeasureTheory.Measure.mutuallySingular_compProd_iff":
   {"signature":
    "MeasureTheory.Measure.mutuallySingular_compProd_iff.{u_1, u_2} {α : Type u_1} {β : Type u_2}\n  {mα : MeasurableSpace α} {mβ : MeasurableSpace β} {μ ν : MeasureTheory.Measure α}\n  {κ η : ProbabilityTheory.Kernel α β} [MeasureTheory.SigmaFinite μ] [MeasureTheory.SigmaFinite ν] :\n  (μ.compProd κ).MutuallySingular (ν.compProd η) ↔\n    ∀ (ξ : MeasureTheory.Measure α),\n      MeasureTheory.SFinite ξ →\n        ξ.AbsolutelyContinuous μ →\n          ξ.AbsolutelyContinuous ν → (ξ.compProd κ).MutuallySingular (ξ.compProd η)",
    "module": "Mathlib.Probability.Kernel.Composition.MeasureCompProd",
-   "line": 392,
+   "line": 398,
    "kind": "theorem",
    "deprecated": null},
   "MeasureTheory.Measure.measurable_of_measurable_coe":
@@ -35153,21 +35185,21 @@
   {"signature":
    "MeasureTheory.Measure.absolutelyContinuous_of_compProd.{u_1, u_2} {α : Type u_1} {β : Type u_2}\n  {mα : MeasurableSpace α} {mβ : MeasurableSpace β} {μ ν : MeasureTheory.Measure α}\n  {κ η : ProbabilityTheory.Kernel α β} [MeasureTheory.SFinite μ]\n  [ProbabilityTheory.IsSFiniteKernel κ] [h_zero : ∀ (a : α), NeZero (κ a)]\n  (h : (μ.compProd κ).AbsolutelyContinuous (ν.compProd η)) : μ.AbsolutelyContinuous ν",
    "module": "Mathlib.Probability.Kernel.Composition.MeasureCompProd",
-   "line": 297,
+   "line": 301,
    "kind": "theorem",
    "deprecated": null},
   "MeasureTheory.Measure.absolutelyContinuous_compProd_of_compProd":
   {"signature":
    "MeasureTheory.Measure.absolutelyContinuous_compProd_of_compProd.{u_1, u_2} {α : Type u_1}\n  {β : Type u_2} {mα : MeasurableSpace α} {mβ : MeasurableSpace β} {μ ν : MeasureTheory.Measure α}\n  {κ η : ProbabilityTheory.Kernel α β} [MeasureTheory.SigmaFinite μ] [MeasureTheory.SigmaFinite ν]\n  (hκη : (μ.compProd κ).AbsolutelyContinuous (ν.compProd η)) :\n  (μ.compProd κ).AbsolutelyContinuous (μ.compProd η)",
    "module": "Mathlib.Probability.Kernel.Composition.MeasureCompProd",
-   "line": 408,
+   "line": 414,
    "kind": "theorem",
    "deprecated": null},
   "MeasureTheory.Measure.MutuallySingular.compProd_of_left":
   {"signature":
    "MeasureTheory.Measure.MutuallySingular.compProd_of_left.{u_1, u_2} {α : Type u_1} {β : Type u_2}\n  {mα : MeasurableSpace α} {mβ : MeasurableSpace β} {μ ν : MeasureTheory.Measure α}\n  (hμν : μ.MutuallySingular ν) (κ η : ProbabilityTheory.Kernel α β) :\n  (μ.compProd κ).MutuallySingular (ν.compProd η)",
    "module": "Mathlib.Probability.Kernel.Composition.MeasureCompProd",
-   "line": 337,
+   "line": 343,
    "kind": "theorem",
    "deprecated": null},
   "MeasureTheory.Martingale.stoppedValue_min_ae_eq_condExp":
@@ -35417,42 +35449,42 @@
   {"signature":
    "MeasureTheory.Filtration.limitProcess_smul.{u_1, u_2, u_3, u_8} {ι : Type u_1} {Ω : Type u_2}\n  {E : Type u_3} [Preorder ι] {mΩ : MeasurableSpace Ω} [TopologicalSpace E]\n  {P : MeasureTheory.Measure Ω} {𝓕 : MeasureTheory.Filtration ι mΩ} [IsDirectedOrder ι] [Nonempty ι]\n  [T2Space E] [Zero E] {G : Type u_8} [GroupWithZero G] [MulActionWithZero G E]\n  [ContinuousConstSMul G E] (X : ι → Ω → E) (c : G) :\n  MeasureTheory.Filtration.limitProcess (c • X) 𝓕 P =ᵐ[P]\n    c • MeasureTheory.Filtration.limitProcess X 𝓕 P",
    "module": "Mathlib.Probability.Process.LimitProcess",
-   "line": 248,
+   "line": 252,
    "kind": "theorem",
    "deprecated": null},
   "MeasureTheory.Filtration.limitProcess_neg":
   {"signature":
    "MeasureTheory.Filtration.limitProcess_neg.{u_1, u_2, u_3} {ι : Type u_1} {Ω : Type u_2}\n  {E : Type u_3} [Preorder ι] {mΩ : MeasurableSpace Ω} [TopologicalSpace E]\n  {P : MeasureTheory.Measure Ω} {𝓕 : MeasureTheory.Filtration ι mΩ} [IsDirectedOrder ι] [Nonempty ι]\n  [T2Space E] [AddGroup E] [ContinuousNeg E] (X : ι → Ω → E) :\n  MeasureTheory.Filtration.limitProcess (-X) 𝓕 P =ᵐ[P] -MeasureTheory.Filtration.limitProcess X 𝓕 P",
    "module": "Mathlib.Probability.Process.LimitProcess",
-   "line": 261,
+   "line": 265,
    "kind": "theorem",
    "deprecated": null},
   "MeasureTheory.Filtration.limitProcess_const":
   {"signature":
    "MeasureTheory.Filtration.limitProcess_const.{u_1, u_2, u_3} {ι : Type u_1} {Ω : Type u_2}\n  {E : Type u_3} [Preorder ι] {mΩ : MeasurableSpace Ω} [TopologicalSpace E]\n  {P : MeasureTheory.Measure Ω} {𝓕 : MeasureTheory.Filtration ι mΩ} [IsDirectedOrder ι] [Nonempty ι]\n  [T2Space E] [Zero E] (c : E) :\n  MeasureTheory.Filtration.limitProcess (fun x x_1 => c) 𝓕 P =ᵐ[P] fun x => c",
    "module": "Mathlib.Probability.Process.LimitProcess",
-   "line": 210,
+   "line": 214,
    "kind": "theorem",
    "deprecated": null},
   "MeasureTheory.Filtration.limitProcess_congr":
   {"signature":
    "MeasureTheory.Filtration.limitProcess_congr.{u_1, u_2, u_3} {ι : Type u_1} {Ω : Type u_2}\n  {E : Type u_3} [Preorder ι] {mΩ : MeasurableSpace Ω} [TopologicalSpace E]\n  {P : MeasureTheory.Measure Ω} {𝓕 : MeasureTheory.Filtration ι mΩ} {X Y : ι → Ω → E}\n  [IsDirectedOrder ι] [T2Space E] [Zero E] (hXY : X ≡ᵐ[P] Y) :\n  MeasureTheory.Filtration.limitProcess X 𝓕 P =ᵐ[P] MeasureTheory.Filtration.limitProcess Y 𝓕 P",
    "module": "Mathlib.Probability.Process.LimitProcess",
-   "line": 197,
+   "line": 201,
    "kind": "theorem",
    "deprecated": null},
   "MeasureTheory.Filtration.limitProcess_ae_eq":
   {"signature":
    "MeasureTheory.Filtration.limitProcess_ae_eq.{u_1, u_2, u_3} {ι : Type u_1} {Ω : Type u_2}\n  {E : Type u_3} [Preorder ι] {mΩ : MeasurableSpace Ω} [TopologicalSpace E]\n  {P : MeasureTheory.Measure Ω} {𝓕 : MeasureTheory.Filtration ι mΩ} {X : ι → Ω → E} {g : Ω → E}\n  [IsDirectedOrder ι] [Nonempty ι] [T2Space E] [Zero E] (mg : MeasureTheory.StronglyMeasurable g)\n  (hg : ∀ᵐ (ω : Ω) ∂P, Filter.Tendsto (fun x => X x ω) Filter.atTop (nhds (g ω))) :\n  MeasureTheory.Filtration.limitProcess X 𝓕 P =ᵐ[P] g",
    "module": "Mathlib.Probability.Process.LimitProcess",
-   "line": 187,
+   "line": 191,
    "kind": "theorem",
    "deprecated": null},
   "MeasureTheory.Filtration.limitProcess":
   {"signature":
    "MeasureTheory.Filtration.limitProcess.{u_1, u_2, u_3} {ι : Type u_1} {Ω : Type u_2} {E : Type u_3}\n  [Preorder ι] {mΩ : MeasurableSpace Ω} [TopologicalSpace E] [Zero E] (X : ι → Ω → E)\n  (𝓕 : MeasureTheory.Filtration ι mΩ) (P : MeasureTheory.Measure Ω) : Ω → E",
    "module": "Mathlib.Probability.Process.LimitProcess",
-   "line": 154,
+   "line": 158,
    "kind": "def",
    "deprecated": null},
   "MeasureTheory.Filtration.le_rightCont":
@@ -35556,35 +35588,35 @@
   {"signature":
    "Matrix.star_eq_inv.{u, v} {n : Type u} [DecidableEq n] [Fintype n] {α : Type v} [CommRing α]\n  [StarRing α] (A : ↥(Matrix.specialUnitaryGroup n α)) : star A = A⁻¹",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 300,
+   "line": 312,
    "kind": "theorem",
    "deprecated": null},
   "Matrix.star_eq_conjTranspose":
   {"signature":
    "Matrix.star_eq_conjTranspose.{v, u_2} {m : Type u_2} {α : Type v} [Star α] (M : Matrix m m α) :\n  star M = M.conjTranspose",
    "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
-   "line": 419,
+   "line": 418,
    "kind": "theorem",
    "deprecated": null},
   "Matrix.specialUnitaryGroup_le_unitaryGroup":
   {"signature":
    "Matrix.specialUnitaryGroup_le_unitaryGroup.{u, v} {n : Type u} [DecidableEq n] [Fintype n]\n  {α : Type v} [CommRing α] [StarRing α] : Matrix.specialUnitaryGroup n α ≤ Matrix.unitaryGroup n α",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 282,
+   "line": 294,
    "kind": "theorem",
    "deprecated": null},
   "Matrix.specialUnitaryGroup":
   {"signature":
    "Matrix.specialUnitaryGroup.{u, v} (n : Type u) [DecidableEq n] [Fintype n] (α : Type v) [CommRing α]\n  [StarRing α] : Submonoid (Matrix n n α)",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 276,
+   "line": 288,
    "kind": "def",
    "deprecated": null},
   "Matrix.specialOrthogonalGroup":
   {"signature":
    "Matrix.specialOrthogonalGroup.{u, v} (n : Type u) [DecidableEq n] [Fintype n] (R : Type v)\n  [CommRing R] : Submonoid (Matrix n n R)",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 337,
+   "line": 349,
    "kind": "abbrev",
    "deprecated": null},
   "Matrix.posSemidef_gram":
@@ -35598,7 +35630,7 @@
   {"signature":
    "Matrix.orthogonalGroup.{u, v} (n : Type u) [DecidableEq n] [Fintype n] (R : Type v) [CommRing R] :\n  Submonoid (Matrix n n R)",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 317,
+   "line": 329,
    "kind": "abbrev",
    "deprecated": null},
   "Matrix.mem_unitaryGroup_iff'":
@@ -35619,35 +35651,35 @@
   {"signature":
    "Matrix.mem_specialUnitaryGroup_iff.{u, v} {n : Type u} [DecidableEq n] [Fintype n] {α : Type v}\n  [CommRing α] [StarRing α] {A : Matrix n n α} :\n  A ∈ Matrix.specialUnitaryGroup n α ↔ A ∈ Matrix.unitaryGroup n α ∧ A.det = 1",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 285,
+   "line": 297,
    "kind": "theorem",
    "deprecated": null},
   "Matrix.mem_specialOrthogonalGroup_iff":
   {"signature":
    "Matrix.mem_specialOrthogonalGroup_iff.{u, v} {n : Type u} [DecidableEq n] [Fintype n] {R : Type v}\n  [CommRing R] {A : Matrix n n R} :\n  A ∈ Matrix.specialOrthogonalGroup n R ↔ A ∈ Matrix.orthogonalGroup n R ∧ A.det = 1",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 347,
+   "line": 359,
    "kind": "theorem",
    "deprecated": null},
   "Matrix.mem_specialOrthogonalGroup_fin_two_iff":
   {"signature":
    "Matrix.mem_specialOrthogonalGroup_fin_two_iff.{v} {R : Type v} [CommRing R]\n  {M : Matrix (Fin 2) (Fin 2) R} :\n  M ∈ Matrix.specialOrthogonalGroup (Fin 2) R ↔\n    M 0 0 = M 1 1 ∧ M 0 1 = -M 1 0 ∧ M 0 0 ^ 2 + M 0 1 ^ 2 = 1",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 361,
+   "line": 373,
    "kind": "theorem",
    "deprecated": null},
   "Matrix.mem_orthogonalGroup_iff'":
   {"signature":
    "Matrix.mem_orthogonalGroup_iff'.{u, v} (n : Type u) [DecidableEq n] [Fintype n] (R : Type v)\n  [CommRing R] {A : Matrix n n R} : A ∈ Matrix.orthogonalGroup n R ↔ A.transpose * A = 1",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 325,
+   "line": 337,
    "kind": "theorem",
    "deprecated": null},
   "Matrix.mem_orthogonalGroup_iff":
   {"signature":
    "Matrix.mem_orthogonalGroup_iff.{u, v} (n : Type u) [DecidableEq n] [Fintype n] (R : Type v)\n  [CommRing R] {A : Matrix n n R} : A ∈ Matrix.orthogonalGroup n R ↔ A * A.transpose = 1",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
-   "line": 321,
+   "line": 333,
    "kind": "theorem",
    "deprecated": null},
   "Matrix.map_star_mem_unitaryGroup_iff":
@@ -35917,7 +35949,7 @@
   {"signature":
    "LocallyBoundedVariationOn.{u_1, u_2} {α : Type u_1} [LinearOrder α] {E : Type u_2}\n  [TopologicalSpace E] [WeakPseudoEMetricSpace E] (f : α → E) (s : Set α) : Prop",
    "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
-   "line": 68,
+   "line": 69,
    "kind": "def",
    "deprecated": null},
   "LocalizedModule.equivTensorProduct":
@@ -35938,7 +35970,7 @@
   {"signature":
    "Localization.r_iff_of_le_nonZeroDivisors.{u_1} {R : Type u_1} [CommRing R] {M : Submonoid R}\n  (hM : M ≤ nonZeroDivisors R) (a c : R) (b d : ↥M) :\n  (Localization.r M) (a, b) (c, d) ↔ a * ↑d = ↑b * c",
    "module": "Mathlib.RingTheory.Localization.Basic",
-   "line": 655,
+   "line": 664,
    "kind": "theorem",
    "deprecated": null},
   "Localization.r_iff_exists":
@@ -36163,7 +36195,7 @@
   {"signature":
    "LinearIndependent.tmul_of_isDomain.{u_1, u_2, u_3, u_6, u_7} {R : Type u_1} {M : Type u_2}\n  {N : Type u_3} [CommRing R] [IsDomain R] [AddCommGroup M] [_root_.Module R M] [AddCommGroup N]\n  [_root_.Module R N] {ι : Type u_6} {κ : Type u_7} {v : ι → M} {w : κ → N}\n  (hv : LinearIndependent R v) (hw : LinearIndependent R w) :\n  LinearIndependent R fun i => v i.1 ⊗ₜ[R] w i.2",
    "module": "Mathlib.RingTheory.Flat.Domain",
-   "line": 60,
+   "line": 57,
    "kind": "theorem",
    "deprecated": null},
   "LinearIndependent":
@@ -36491,7 +36523,7 @@
   {"signature":
    "IsPrimitiveRoot.nthRoots_one_eq_biUnion_primitiveRoots.{u_4} {R : Type u_4} [CommRing R]\n  [IsDomain R] [DecidableEq R] {n : ℕ} :\n  Polynomial.nthRootsFinset n 1 = n.divisors.biUnion fun i => primitiveRoots i R",
    "module": "Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots",
-   "line": 773,
+   "line": 775,
    "kind": "theorem",
    "deprecated": null},
   "IsPrimitiveRoot.norm'_eq_one":
@@ -36519,21 +36551,21 @@
   {"signature":
    "IsPrimitiveRoot.geom_sum_eq_zero.{u_4} {R : Type u_4} {k : ℕ} [CommRing R] [IsDomain R] {ζ : R}\n  (hζ : IsPrimitiveRoot ζ k) (hk : 1 < k) : ∑ i ∈ Finset.range k, ζ ^ i = 0",
    "module": "Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots",
-   "line": 442,
+   "line": 444,
    "kind": "theorem",
    "deprecated": null},
   "IsPrimitiveRoot.eq_pow_of_pow_eq_one":
   {"signature":
    "IsPrimitiveRoot.eq_pow_of_pow_eq_one.{u_4} {R : Type u_4} [CommRing R] [IsDomain R] {k : ℕ}\n  [NeZero k] {ζ ξ : R} (h : IsPrimitiveRoot ζ k) (hξ : ξ ^ k = 1) : ∃ i < k, ζ ^ i = ξ",
    "module": "Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots",
-   "line": 571,
+   "line": 573,
    "kind": "theorem",
    "deprecated": null},
   "IsPrimitiveRoot.card_primitiveRoots":
   {"signature":
    "IsPrimitiveRoot.card_primitiveRoots.{u_4} {R : Type u_4} [CommRing R] [IsDomain R] {ζ : R} {k : ℕ}\n  (h : IsPrimitiveRoot ζ k) : (primitiveRoots k R).card = k.totient",
    "module": "Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots",
-   "line": 701,
+   "line": 703,
    "kind": "theorem",
    "deprecated": null},
   "IsPrime.to_maximal_ideal":
@@ -36711,7 +36743,7 @@
   "IsNoetherianRing":
   {"signature": "IsNoetherianRing.{u_1} (R : Type u_1) [Semiring R] : Prop",
    "module": "Mathlib.RingTheory.Noetherian.Defs",
-   "line": 187,
+   "line": 188,
    "kind": "abbrev",
    "deprecated": null},
   "IsNoetherian.injective_of_surjective_endomorphism":
@@ -36879,7 +36911,7 @@
   {"signature":
    "IsLocalRing.local_hom_tfae.{u_1, u_2} {R : Type u_1} {S : Type u_2} [CommSemiring R] [IsLocalRing R]\n  [CommSemiring S] [IsLocalRing S] (f : R →+* S) :\n  [IsLocalHom f, ⇑f '' ↑(IsLocalRing.maximalIdeal R) ⊆ ↑(IsLocalRing.maximalIdeal S),\n      Ideal.map f (IsLocalRing.maximalIdeal R) ≤ IsLocalRing.maximalIdeal S,\n      IsLocalRing.maximalIdeal R ≤ Ideal.comap f (IsLocalRing.maximalIdeal S),\n      Ideal.comap f (IsLocalRing.maximalIdeal S) = IsLocalRing.maximalIdeal R].TFAE",
    "module": "Mathlib.RingTheory.LocalRing.RingHom.Basic",
-   "line": 73,
+   "line": 84,
    "kind": "theorem",
    "deprecated": null},
   "IsLocalRing.le_maximalIdeal":
@@ -37085,14 +37117,14 @@
   {"signature":
    "IsFractionRing.stabilizerHom_surjective.{u_1, u_2, u_3, u_4, u_5} {A : Type u_1} {B : Type u_2}\n  [CommRing A] [CommRing B] [Algebra A B] (G : Type u_3) [Group G] [Finite G]\n  [MulSemiringAction G B] [SMulCommClass G A B] (P : Ideal A) (Q : Ideal B) [Q.IsPrime]\n  [Q.LiesOver P] (K : Type u_4) (L : Type u_5) [Field K] [Field L] [Algebra (A ⧸ P) K]\n  [Algebra (B ⧸ Q) L] [Algebra (A ⧸ P) L] [IsScalarTower (A ⧸ P) (B ⧸ Q) L] [Algebra K L]\n  [IsScalarTower (A ⧸ P) K L] [Algebra.IsInvariant A B G] [IsFractionRing (A ⧸ P) K]\n  [IsFractionRing (B ⧸ Q) L] : Function.Surjective ⇑(IsFractionRing.stabilizerHom G P Q K L)",
    "module": "Mathlib.RingTheory.Invariant.Basic",
-   "line": 354,
+   "line": 379,
    "kind": "theorem",
    "deprecated": null},
   "IsFractionRing.stabilizerHom":
   {"signature":
    "IsFractionRing.stabilizerHom.{u_1, u_2, u_3, u_4, u_5} {A : Type u_1} {B : Type u_2} [CommRing A]\n  [CommRing B] [Algebra A B] (G : Type u_3) [Group G] [MulSemiringAction G B] [SMulCommClass G A B]\n  (P : Ideal A) (Q : Ideal B) [Q.LiesOver P] (K : Type u_4) (L : Type u_5) [Field K] [Field L]\n  [Algebra (A ⧸ P) K] [Algebra (B ⧸ Q) L] [Algebra (A ⧸ P) L] [IsScalarTower (A ⧸ P) (B ⧸ Q) L]\n  [Algebra K L] [IsScalarTower (A ⧸ P) K L] [IsFractionRing (A ⧸ P) K] [IsFractionRing (B ⧸ Q) L] :\n  ↥(MulAction.stabilizer G Q) →* Gal(L/K)",
    "module": "Mathlib.RingTheory.Invariant.Basic",
-   "line": 314,
+   "line": 339,
    "kind": "def",
    "deprecated": null},
   "IsFractionRing.self_iff_nonZeroDivisors_le_isUnit":
@@ -37207,7 +37239,7 @@
   {"signature":
    "IsDiscreteValuationRing.toEuclideanDomain.{u_2} (R : Type u_2) [CommRing R] [IsDomain R]\n  [IsDiscreteValuationRing R] : EuclideanDomain R",
    "module": "Mathlib.RingTheory.DiscreteValuationRing.Basic",
-   "line": 617,
+   "line": 616,
    "kind": "def",
    "deprecated": null},
   "IsDedekindDomain.quotientEquivPiFactors":
@@ -37221,7 +37253,7 @@
   {"signature":
    "IsCyclotomicExtension.isSplittingField_X_pow_sub_one.{w, z} (n : ℕ) [NeZero n] (K : Type w)\n  (L : Type z) [Field K] [Field L] [Algebra K L] [IsCyclotomicExtension {n} K L] :\n  Polynomial.IsSplittingField K L (Polynomial.X ^ n - 1)",
    "module": "Mathlib.NumberTheory.Cyclotomic.Basic",
-   "line": 615,
+   "line": 614,
    "kind": "theorem",
    "deprecated": null},
   "IsCyclotomicExtension.Rat.three_pid":
@@ -37399,7 +37431,7 @@
   {"signature":
    "IsAlgebraic.exists_smul_eq_mul.{u_1, u_2} {R : Type u_1} {S : Type u_2} [CommRing R] [Ring S]\n  [Algebra R S] (a : S) {b : S} (hRb : IsAlgebraic R b) (hb : b ∈ nonZeroDivisors S) :\n  ∃ c d, d ≠ 0 ∧ d • a = b * c",
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 585,
+   "line": 579,
    "kind": "theorem",
    "deprecated": null},
   "IsAlgebraic":
@@ -37800,7 +37832,7 @@
   {"signature":
    "Int.ideal_span_absNorm_eq_self (J : Ideal ℤ) : Ideal.span {↑(Ideal.absNorm J)} = J",
    "module": "Mathlib.RingTheory.Ideal.Norm.AbsNorm",
-   "line": 628,
+   "line": 629,
    "kind": "theorem",
    "deprecated": null},
   "Int.gcd_nonneg":
@@ -38001,7 +38033,7 @@
   {"signature":
    "Ideal.span_singleton_prime.{u} {α : Type u} [CommSemiring α] {p : α} (hp : p ≠ 0) :\n  (Ideal.span {p}).IsPrime ↔ Prime p",
    "module": "Mathlib.RingTheory.Ideal.Maximal",
-   "line": 146,
+   "line": 148,
    "kind": "theorem",
    "deprecated": null},
   "Ideal.span_singleton_mul_span_singleton":
@@ -38039,18 +38071,25 @@
    "line": 70,
    "kind": "theorem",
    "deprecated": null},
-  "Ideal.sInf_isPrime_of_isChain":
+  "Ideal.sInf_isPrime_of_isLEChain":
   {"signature":
-   "Ideal.sInf_isPrime_of_isChain.{u} {α : Type u} [Semiring α] {s : Set (Ideal α)} (hs : s.Nonempty)\n  (hs' : IsChain (fun x1 x2 => x1 ≤ x2) s) (H : ∀ p ∈ s, p.IsPrime) : (sInf s).IsPrime",
+   "Ideal.sInf_isPrime_of_isLEChain.{u} {α : Type u} [Semiring α] {s : Set (Ideal α)} (hs : s.Nonempty)\n  (hs' : IsLEChain s) (H : ∀ p ∈ s, p.IsPrime) : (sInf s).IsPrime",
    "module": "Mathlib.RingTheory.Ideal.Maximal",
    "line": 117,
    "kind": "theorem",
    "deprecated": null},
+  "Ideal.sInf_isPrime_of_isChain":
+  {"signature":
+   "Ideal.sInf_isPrime_of_isChain.{u} {α : Type u} [Semiring α] {s : Set (Ideal α)} (hs : s.Nonempty)\n  (hs' : IsLEChain s) (H : ∀ p ∈ s, p.IsPrime) : (sInf s).IsPrime",
+   "module": "Mathlib.RingTheory.Ideal.Maximal",
+   "line": 132,
+   "kind": "theorem",
+   "deprecated": {"replacement": "Ideal.sInf_isPrime_of_isLEChain"}},
   "Ideal.relIsoOfSurjective":
   {"signature":
    "Ideal.relIsoOfSurjective.{u, v} {R : Type u} {S : Type v} [Ring R] [Ring S] (f : R →+* S)\n  (hf : Function.Surjective ⇑f) : Ideal S ≃o { p // Ideal.comap f ⊥ ≤ p }",
    "module": "Mathlib.RingTheory.Ideal.Maps",
-   "line": 615,
+   "line": 614,
    "kind": "def",
    "deprecated": null},
   "Ideal.radical_eq_sInf":
@@ -38071,7 +38110,7 @@
   {"signature":
    "Ideal.quotientKerAlgEquivOfSurjective.{u_1, u_3, u_4} {R₁ : Type u_1} {A : Type u_3} {B : Type u_4}\n  [CommSemiring R₁] [Ring A] [Algebra R₁ A] [Semiring B] [Algebra R₁ B] {f : A →ₐ[R₁] B}\n  (hf : Function.Surjective ⇑f) : (A ⧸ (↑f).ker) ≃ₐ[R₁] B",
    "module": "Mathlib.RingTheory.Ideal.Quotient.Operations",
-   "line": 566,
+   "line": 574,
    "kind": "def",
    "deprecated": null},
   "Ideal.quotientInfToPiQuotient_inj":
@@ -38183,14 +38222,14 @@
   {"signature":
    "Ideal.isPrime_of_maximally_disjoint.{u} {α : Type u} [CommSemiring α] (I : Ideal α)\n  (S : Submonoid α) (disjoint : Disjoint ↑I ↑S)\n  (maximally_disjoint : ∀ (J : Ideal α), I < J → ¬Disjoint ↑J ↑S) : I.IsPrime",
    "module": "Mathlib.RingTheory.Ideal.Maximal",
-   "line": 184,
+   "line": 186,
    "kind": "theorem",
    "deprecated": null},
   "Ideal.isPrime_iff_of_isPrincipalIdealRing":
   {"signature":
    "Ideal.isPrime_iff_of_isPrincipalIdealRing.{u} {α : Type u} [CommSemiring α] [IsPrincipalIdealRing α]\n  {P : Ideal α} (hP : P ≠ ⊥) : P.IsPrime ↔ ∃ p, Prime p ∧ P = Ideal.span {p}",
    "module": "Mathlib.RingTheory.Ideal.Maximal",
-   "line": 260,
+   "line": 262,
    "kind": "theorem",
    "deprecated": null},
   "Ideal.isPrime_bot":
@@ -38281,7 +38320,7 @@
   {"signature":
    "Ideal.exists_le_prime_disjoint.{u} {α : Type u} [CommSemiring α] (I : Ideal α) (S : Submonoid α)\n  (disjoint : Disjoint ↑I ↑S) : ∃ p, p.IsPrime ∧ I ≤ p ∧ Disjoint ↑p ↑S",
    "module": "Mathlib.RingTheory.Ideal.Maximal",
-   "line": 208,
+   "line": 210,
    "kind": "theorem",
    "deprecated": null},
   "Ideal.exists_le_maximal":
@@ -38329,14 +38368,14 @@
   {"signature":
    "Ideal.comap_isPrime.{u, v} {R : Type u} {S : Type v} [Semiring R] [Semiring S] (K : Ideal S)\n  (f : R →+* S) [H : K.IsPrime] : (Ideal.comap f K).IsPrime",
    "module": "Mathlib.RingTheory.Ideal.Maps",
-   "line": 264,
+   "line": 262,
    "kind": "theorem",
    "deprecated": null},
   "Ideal.comap_isMaximal_of_surjective":
   {"signature":
    "Ideal.comap_isMaximal_of_surjective.{u, v} {R : Type u} {S : Type v} [Ring R] [Ring S] (f : R →+* S)\n  (hf : Function.Surjective ⇑f) {K : Ideal S} [H : K.IsMaximal] : (Ideal.comap f K).IsMaximal",
    "module": "Mathlib.RingTheory.Ideal.Maps",
-   "line": 630,
+   "line": 629,
    "kind": "theorem",
    "deprecated": null},
   "Ideal.comap":
@@ -38349,7 +38388,7 @@
   "Ideal.bot_isMaximal":
   {"signature": "Ideal.bot_isMaximal.{u} {K : Type u} [DivisionSemiring K] : ⊥.IsMaximal",
    "module": "Mathlib.RingTheory.Ideal.Maximal",
-   "line": 287,
+   "line": 289,
    "kind": "theorem",
    "deprecated": null},
   "Ideal.Quotient.zero_eq_one_iff":
@@ -38391,7 +38430,7 @@
   {"signature":
    "Ideal.Quotient.maximal_ideal_iff_isField_quotient.{u_4} {R : Type u_4} [CommRing R] (I : Ideal R) :\n  I.IsMaximal ↔ IsField (R ⧸ I)",
    "module": "Mathlib.RingTheory.Ideal.Quotient.Basic",
-   "line": 162,
+   "line": 161,
    "kind": "theorem",
    "deprecated": null},
   "Ideal.Quotient.lift_mk":
@@ -38509,7 +38548,7 @@
   {"signature":
    "Ideal.IsMaximal.isPrime.{u} {α : Type u} [CommSemiring α] {I : Ideal α} (H : I.IsMaximal) :\n  I.IsPrime",
    "module": "Mathlib.RingTheory.Ideal.Maximal",
-   "line": 152,
+   "line": 154,
    "kind": "theorem",
    "deprecated": null},
   "Ideal.IsMaximal.coprime_of_ne":
@@ -39117,7 +39156,7 @@
   {"signature":
    "GenContFract.terminates_iff_rat.{u_1} {K : Type u_1} [Field K] [LinearOrder K] [FloorRing K]\n  [IsStrictOrderedRing K] (v : K) : (GenContFract.of v).Terminates ↔ ∃ q, v = ↑q",
    "module": "Mathlib.Algebra.ContinuedFractions.Computation.TerminatesIffRat",
-   "line": 305,
+   "line": 301,
    "kind": "theorem",
    "deprecated": null},
   "GenContFract.succ_nth_fib_le_of_nth_den":
@@ -39532,7 +39571,7 @@
   {"signature":
    "FractionalIdeal.semifield.{u_2, u_3} {A : Type u_2} (K : Type u_3) [CommRing A] [Field K]\n  [IsDedekindDomain A] [Algebra A K] [IsFractionRing A K] :\n  Semifield (FractionalIdeal (nonZeroDivisors A) K)",
    "module": "Mathlib.RingTheory.DedekindDomain.Ideal.Basic",
-   "line": 347,
+   "line": 356,
    "kind": "instance",
    "deprecated": null},
   "FractionalIdeal.right_inverse_eq":
@@ -39651,20 +39690,20 @@
   {"signature":
    "FractionRing.field.{u_4} (A : Type u_4) [CommRing A] [IsDomain A] : Field (FractionRing A)",
    "module": "Mathlib.RingTheory.Localization.FractionRing",
-   "line": 769,
+   "line": 768,
    "kind": "instance",
    "deprecated": null},
   "FractionRing.algEquiv":
   {"signature":
    "FractionRing.algEquiv.{u_4, u_6} (A : Type u_4) [CommRing A] (K : Type u_6) [CommRing K]\n  [Algebra A K] [IsFractionRing A K] : FractionRing A ≃ₐ[A] K",
    "module": "Mathlib.RingTheory.Localization.FractionRing",
-   "line": 805,
+   "line": 804,
    "kind": "def",
    "deprecated": null},
   "FractionRing":
   {"signature": "FractionRing.{u_1} (R : Type u_1) [CommRing R] : Type u_1",
    "module": "Mathlib.RingTheory.Localization.FractionRing",
-   "line": 741,
+   "line": 740,
    "kind": "abbrev",
    "deprecated": null},
   "FormalMultilinearSeries.radius":
@@ -40476,21 +40515,21 @@
   {"signature":
    "EuclideanDomain.gcd_val.{u} {R : Type u} [EuclideanDomain R] [DecidableEq R] (a b : R) :\n  EuclideanDomain.gcd a b = EuclideanDomain.gcd (b % a) a",
    "module": "Mathlib.Algebra.EuclideanDomain.Basic",
-   "line": 131,
+   "line": 134,
    "kind": "theorem",
    "deprecated": null},
   "EuclideanDomain.gcd_eq_gcd_ab":
   {"signature":
    "EuclideanDomain.gcd_eq_gcd_ab.{u} {R : Type u} [EuclideanDomain R] [DecidableEq R] (a b : R) :\n  EuclideanDomain.gcd a b = a * EuclideanDomain.gcdA a b + b * EuclideanDomain.gcdB a b",
    "module": "Mathlib.Algebra.EuclideanDomain.Basic",
-   "line": 204,
+   "line": 207,
    "kind": "theorem",
    "deprecated": null},
   "EuclideanDomain.gcd_dvd":
   {"signature":
    "EuclideanDomain.gcd_dvd.{u} {R : Type u} [EuclideanDomain R] [DecidableEq R] (a b : R) :\n  EuclideanDomain.gcd a b ∣ a ∧ EuclideanDomain.gcd a b ∣ b",
    "module": "Mathlib.Algebra.EuclideanDomain.Basic",
-   "line": 135,
+   "line": 138,
    "kind": "theorem",
    "deprecated": null},
   "EuclideanDomain.gcd":
@@ -40511,7 +40550,7 @@
   {"signature":
    "EuclideanDomain.dvd_gcd.{u} {R : Type u} [EuclideanDomain R] [DecidableEq R] {a b c : R} :\n  c ∣ a → c ∣ b → c ∣ EuclideanDomain.gcd a b",
    "module": "Mathlib.Algebra.EuclideanDomain.Basic",
-   "line": 155,
+   "line": 158,
    "kind": "theorem",
    "deprecated": null},
   "EuclideanDomain.div_add_mod":
@@ -40759,7 +40798,7 @@
   {"signature":
    "Equiv.Perm.isSolvable.{u_1} {α : Type u_1} [Finite α] (hα : Nat.card α ≤ 4) :\n  Group.IsSolvable (Equiv.Perm α)",
    "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.Simple",
-   "line": 218,
+   "line": 227,
    "kind": "theorem",
    "deprecated": null},
   "Equiv.Perm.isCycle_cycleOf":
@@ -40842,7 +40881,7 @@
   {"signature":
    "Equiv.Perm.closure_prime_cycle_swap.{u_1} {α : Type u_1} [DecidableEq α] [Fintype α]\n  {σ τ : Equiv.Perm α} (h0 : Nat.Prime (Fintype.card α)) (h1 : σ.IsCycle)\n  (h2 : σ.supportFinset = Finset.univ) (h3 : τ.IsSwap) : Subgroup.closure {σ, τ} = ⊤",
    "module": "Mathlib.GroupTheory.Perm.Closure",
-   "line": 111,
+   "line": 112,
    "kind": "theorem",
    "deprecated": null},
   "Equiv.Perm.closure_isSwap":
@@ -40869,7 +40908,7 @@
   {"signature":
    "Equiv.Perm.alternatingGroup_le_of_normal.{u_2} {α : Type u_2} [DecidableEq α] [Fintype α]\n  (hα : 5 ≤ Nat.card α) {N : Subgroup (Equiv.Perm α)} [N.Normal] (ntN : Nontrivial ↥N) :\n  alternatingGroup α ≤ N",
    "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.Simple",
-   "line": 82,
+   "line": 85,
    "kind": "theorem",
    "deprecated": null},
   "Equiv.Perm.IsThreeCycle.sign":
@@ -41232,7 +41271,7 @@
   {"signature":
    "DoubleQuot.quotQuotEquivQuotOfLE.{u} {R : Type u} [CommRing R] {I J : Ideal R} (h : I ≤ J) :\n  (R ⧸ I) ⧸ Ideal.map (Ideal.Quotient.mk I) J ≃+* R ⧸ J",
    "module": "Mathlib.RingTheory.Ideal.Quotient.Operations",
-   "line": 965,
+   "line": 976,
    "kind": "def",
    "deprecated": null},
   "DivisionRing.toRatAlgebra":
@@ -41348,14 +41387,14 @@
   {"signature":
    "ConvexOn.map_condExp_le_univ.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]\n  [CompleteSpace E] {α : Type u_2} {f : α → E} {φ : E → ℝ} {m mα : MeasurableSpace α}\n  {μ : MeasureTheory.Measure α} (hm : m ≤ mα) [MeasureTheory.SigmaFinite (μ.trim hm)]\n  (hφ_cvx : ConvexOn ℝ Set.univ φ) (hφ_cont : LowerSemicontinuous φ)\n  (hf_int : MeasureTheory.Integrable f μ) (hφ_int : MeasureTheory.Integrable (φ ∘ f) μ) :\n  φ ∘ μ[f | m] ≤ᵐ[μ] μ[φ ∘ f | m]",
    "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
-   "line": 214,
+   "line": 208,
    "kind": "theorem",
    "deprecated": null},
   "ConvexOn.map_condExp_le":
   {"signature":
    "ConvexOn.map_condExp_le.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]\n  [CompleteSpace E] {α : Type u_2} {f : α → E} {φ : E → ℝ} {m mα : MeasurableSpace α}\n  {μ : MeasureTheory.Measure α} {s : Set E} (hm : m ≤ mα) [MeasureTheory.SigmaFinite (μ.trim hm)]\n  (hφ_cvx : ConvexOn ℝ s φ) (hφ_cont : LowerSemicontinuousOn φ s) (hf : ∀ᵐ (a : α) ∂μ, f a ∈ s)\n  (hs : IsClosed s) (hf_int : MeasureTheory.Integrable f μ)\n  (hφ_int : MeasureTheory.Integrable (φ ∘ f) μ) : φ ∘ μ[f | m] ≤ᵐ[μ] μ[φ ∘ f | m]",
    "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
-   "line": 168,
+   "line": 164,
    "kind": "theorem",
    "deprecated": null},
   "ContinuousMap.borel_eq_iSup_comap_eval":
@@ -41423,7 +41462,7 @@
   {"signature":
    "ConjClasses.card_carrier.{u_1} {G : Type u_1} [Group G] [Fintype G] (g : G)\n  [Fintype ↑(ConjClasses.mk g).carrier] [Fintype ↥(MulAction.stabilizer (ConjAct G) g)] :\n  Fintype.card ↑(ConjClasses.mk g).carrier =\n    Fintype.card G / Fintype.card ↥(MulAction.stabilizer (ConjAct G) g)",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 415,
+   "line": 420,
    "kind": "theorem",
    "deprecated": null},
   "ConjClasses":
@@ -41457,7 +41496,7 @@
   {"signature":
    "ConditionallyCompleteLinearOrderedField.uniqueOrderRingIso.{u_2, u_3} (β : Type u_2) (γ : Type u_3)\n  [Field β] [ConditionallyCompleteLinearOrder β] [IsStrictOrderedRing β] [Field γ]\n  [ConditionallyCompleteLinearOrder γ] [IsStrictOrderedRing γ] : Unique (β ≃+*o γ)",
    "module": "Mathlib.Algebra.Order.CompleteField",
-   "line": 308,
+   "line": 309,
    "kind": "def",
    "deprecated": null},
   "ConditionallyCompleteLinearOrderedField.to_archimedean":
@@ -42132,14 +42171,14 @@
   {"signature":
    "CharP.ringChar_ne_zero_of_finite.{u_1} (R : Type u_1) [NonAssocRing R] [Finite R] : ringChar R ≠ 0",
    "module": "Mathlib.Algebra.CharP.Lemmas",
-   "line": 291,
+   "line": 321,
    "kind": "theorem",
    "deprecated": null},
   "CharP.prime_ringChar":
   {"signature":
    "CharP.prime_ringChar.{u_1} (R : Type u_1) [Ring R] [NoZeroDivisors R] [Nontrivial R] [Finite R] :\n  Nat.Prime (ringChar R)",
    "module": "Mathlib.Algebra.CharP.Lemmas",
-   "line": 303,
+   "line": 333,
    "kind": "theorem",
    "deprecated": null},
   "CharP.ker_intAlgebraMap_eq_span":
@@ -42173,7 +42212,7 @@
   {"signature":
    "CharP.char_ne_zero_of_finite.{u_1} (R : Type u_1) [NonAssocRing R] (p : ℕ) [CharP R p] [Finite R] :\n  p ≠ 0",
    "module": "Mathlib.Algebra.CharP.Lemmas",
-   "line": 285,
+   "line": 315,
    "kind": "theorem",
    "deprecated": null},
   "CharP.char_is_prime_or_zero":
@@ -42187,7 +42226,7 @@
   {"signature":
    "CharP.char_is_prime.{u_1} (R : Type u_1) [Ring R] [NoZeroDivisors R] [Nontrivial R] [Finite R]\n  (p : ℕ) [CharP R p] : Nat.Prime p",
    "module": "Mathlib.Algebra.CharP.Lemmas",
-   "line": 300,
+   "line": 330,
    "kind": "theorem",
    "deprecated": null},
   "CharP.charP_zero_iff_charZero":
@@ -43143,14 +43182,14 @@
   {"signature":
    "CategoryTheory.Limits.Types.hasLimit_iff_small_sections.{v, u, w} {J : Type v}\n  [CategoryTheory.Category.{w, v} J] (F : CategoryTheory.Functor J (Type u)) :\n  CategoryTheory.Limits.HasLimit F ↔ Small.{u, max u v} ↑F.sections",
    "module": "Mathlib.CategoryTheory.Limits.Types.Limits",
-   "line": 134,
+   "line": 133,
    "kind": "theorem",
    "deprecated": null},
   "CategoryTheory.Limits.Types.hasLimit":
   {"signature":
    "CategoryTheory.Limits.Types.hasLimit.{v, u, w} {J : Type v} [CategoryTheory.Category.{w, v} J]\n  [Small.{u, v} J] (F : CategoryTheory.Functor J (Type u)) : CategoryTheory.Limits.HasLimit F",
    "module": "Mathlib.CategoryTheory.Limits.Types.Limits",
-   "line": 175,
+   "line": 174,
    "kind": "theorem",
    "deprecated": null},
   "CategoryTheory.Limits.Types.equalizerLimit":
@@ -43813,7 +43852,7 @@
   {"signature":
    "CategoryTheory.ConcreteCategory.isIso_iff_bijective.{w, v, u, u_1} {C : Type u}\n  [CategoryTheory.Category.{v, u} C] {FC : C → C → Type u_1} {CC : C → Type w}\n  [(X Y : C) → FunLike (FC X Y) (CC X) (CC Y)] [CategoryTheory.ConcreteCategory C FC]\n  [(CategoryTheory.forget C).ReflectsIsomorphisms] {X Y : C} (f : X ⟶ Y) :\n  CategoryTheory.IsIso f ↔ Function.Bijective ⇑(CategoryTheory.ConcreteCategory.hom f)",
    "module": "Mathlib.CategoryTheory.ConcreteCategory.EpiMono",
-   "line": 180,
+   "line": 178,
    "kind": "theorem",
    "deprecated": null},
   "CategoryTheory.Comonad":
@@ -44210,7 +44249,7 @@
   {"signature":
    "BoundedVariationOn.{u_1, u_2} {α : Type u_1} [LinearOrder α] {E : Type u_2} [TopologicalSpace E]\n  [WeakPseudoEMetricSpace E] (f : α → E) (s : Set α) : Prop",
    "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
-   "line": 64,
+   "line": 65,
    "kind": "def",
    "deprecated": null},
   "BialgCat":
@@ -44223,21 +44262,21 @@
   {"signature":
    "Bernoulli.vonStaudt_clausen (k : ℕ) :\n  bernoulli (2 * k) + ∑ p ∈ Finset.range (2 * k + 2) with Nat.Prime p ∧ p - 1 ∣ 2 * k, 1 / ↑p ∈\n    Set.range Int.cast",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 696,
+   "line": 695,
    "kind": "theorem",
    "deprecated": null},
   "Bernoulli.not_sq_dvd_den_bernoulli":
   {"signature":
    "Bernoulli.not_sq_dvd_den_bernoulli {k p : ℕ} [Fact (Nat.Prime p)] (hk : 0 < k)\n  (hpk : p - 1 ∣ 2 * k) : ¬p ^ 2 ∣ (bernoulli (2 * k)).den",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 745,
+   "line": 744,
    "kind": "theorem",
    "deprecated": null},
   "Bernoulli.dvd_den_bernoulli":
   {"signature":
    "Bernoulli.dvd_den_bernoulli {k p : ℕ} [Fact (Nat.Prime p)] (hk : 0 < k) (hpk : p - 1 ∣ 2 * k) :\n  p ∣ (bernoulli (2 * k)).den",
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 731,
+   "line": 730,
    "kind": "theorem",
    "deprecated": null},
   "Associated.irreducible":
@@ -44791,7 +44830,7 @@
   {"signature":
    "Algebra.ofId.{u, v} (R : Type u) (A : Type v) [CommSemiring R] [Semiring A] [Algebra R A] :\n  R →ₐ[R] A",
    "module": "Mathlib.Algebra.Algebra.Hom",
-   "line": 486,
+   "line": 507,
    "kind": "def",
    "deprecated": null},
   "Algebra.mul_smul_comm":
@@ -44812,7 +44851,7 @@
   {"signature":
    "Algebra.ext_id.{u, v} {R : Type u} (A : Type v) [CommSemiring R] [Semiring A] [Algebra R A]\n  (f g : R →ₐ[R] A) : f = g",
    "module": "Mathlib.Algebra.Algebra.Hom",
-   "line": 506,
+   "line": 527,
    "kind": "theorem",
    "deprecated": null},
   "Algebra.compHom":
@@ -44987,35 +45026,35 @@
   {"signature":
    "Algebra.IsInvariant.isIntegral.{u_1, u_2, u_3} (A : Type u_1) (B : Type u_2) (G : Type u_3)\n  [CommRing A] [CommRing B] [Algebra A B] [Group G] [MulSemiringAction G B]\n  [Algebra.IsInvariant A B G] [Finite G] : Algebra.IsIntegral A B",
    "module": "Mathlib.RingTheory.Invariant.Basic",
-   "line": 134,
+   "line": 156,
    "kind": "theorem",
    "deprecated": null},
   "Algebra.IsInvariant.charpoly_mem_lifts":
   {"signature":
    "Algebra.IsInvariant.charpoly_mem_lifts.{u_1, u_2, u_3} (A : Type u_1) (B : Type u_2) (G : Type u_3)\n  [CommRing A] [CommRing B] [Algebra A B] [Group G] [MulSemiringAction G B]\n  [Algebra.IsInvariant A B G] [Fintype G] (b : B) :\n  MulSemiringAction.charpoly G b ∈ Polynomial.lifts (algebraMap A B)",
    "module": "Mathlib.RingTheory.Invariant.Basic",
-   "line": 130,
+   "line": 152,
    "kind": "theorem",
    "deprecated": null},
   "Algebra.IsAlgebraic.trans":
   {"signature":
    "Algebra.IsAlgebraic.trans.{u_1, u_2, u_3} (R : Type u_1) (S : Type u_2) (A : Type u_3) [CommRing R]\n  [CommRing S] [Ring A] [Algebra R S] [Algebra R A] [Algebra S A] [IsScalarTower R S A]\n  [NoZeroDivisors S] [Algebra.IsAlgebraic R S] [alg : Algebra.IsAlgebraic S A] :\n  Algebra.IsAlgebraic R A",
    "module": "Mathlib.RingTheory.Algebraic.Integral",
-   "line": 362,
+   "line": 361,
    "kind": "theorem",
    "deprecated": null},
   "Algebra.IsAlgebraic.tower_top":
   {"signature":
    "Algebra.IsAlgebraic.tower_top.{u_1, u_2, u_5} {K : Type u_1} (L : Type u_2) {A : Type u_5} [Field K]\n  [Field L] [Ring A] [Algebra K L] [Algebra L A] [Algebra K A] [IsScalarTower K L A]\n  [Algebra.IsAlgebraic K A] : Algebra.IsAlgebraic L A",
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 476,
+   "line": 470,
    "kind": "theorem",
    "deprecated": null},
   "Algebra.IsAlgebraic.tower_bot":
   {"signature":
    "Algebra.IsAlgebraic.tower_bot.{u_6, u_7, u_8} (K : Type u_6) (L : Type u_7) (A : Type u_8)\n  [CommRing K] [Field L] [Ring A] [Algebra K L] [Algebra L A] [Algebra K A] [IsScalarTower K L A]\n  [Nontrivial A] [Algebra.IsAlgebraic K A] : Algebra.IsAlgebraic K L",
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 483,
+   "line": 477,
    "kind": "theorem",
    "deprecated": null},
   "Algebra.IsAlgebraic.of_finite":
@@ -45043,7 +45082,7 @@
   {"signature":
    "Algebra.IsAlgebraic.algHom_bijective.{u_1, u_2} {K : Type u_1} {L : Type u_2} [CommRing K]\n  [IsDomain K] [Field L] [Algebra K L] [Module.IsTorsionFree K L] [Algebra.IsAlgebraic K L]\n  (f : L →ₐ[K] L) : Function.Bijective ⇑f",
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 499,
+   "line": 493,
    "kind": "theorem",
    "deprecated": null},
   "Algebra.IsAlgebraic":
@@ -45078,14 +45117,14 @@
   {"signature":
    "AlgHom.toLinearMap.{u, v, w} {R : Type u} {A : Type v} {B : Type w} [CommSemiring R] [Semiring A]\n  [Semiring B] [Algebra R A] [Algebra R B] (φ : A →ₐ[R] B) : A →ₗ[R] B",
    "module": "Mathlib.Algebra.Algebra.Hom",
-   "line": 293,
+   "line": 306,
    "kind": "def",
    "deprecated": null},
   "AlgHom.ofLinearMap":
   {"signature":
    "AlgHom.ofLinearMap.{u, v, w} {R : Type u} {A : Type v} {B : Type w} [CommSemiring R] [Semiring A]\n  [Semiring B] [Algebra R A] [Algebra R B] (f : A →ₗ[R] B) (map_one : f 1 = 1)\n  (map_mul : ∀ (x y : A), f (x * y) = f x * f y) : A →ₐ[R] B",
    "module": "Mathlib.Algebra.Algebra.Hom",
-   "line": 325,
+   "line": 338,
    "kind": "def",
    "deprecated": null},
   "AlgHom":
@@ -45209,105 +45248,105 @@
   {"signature":
    "AdjoinRoot.root_isInv.{u_1} {R : Type u_1} [CommRing R] (r : R) :\n  (AdjoinRoot.of (Polynomial.C r * Polynomial.X - 1)) r *\n      AdjoinRoot.root (Polynomial.C r * Polynomial.X - 1) =\n    1",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 364,
+   "line": 367,
    "kind": "theorem",
    "deprecated": null},
   "AdjoinRoot.root":
   {"signature":
    "AdjoinRoot.root.{u_1} {R : Type u_1} [CommRing R] (f : Polynomial R) : AdjoinRoot f",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 165,
+   "line": 168,
    "kind": "def",
    "deprecated": null},
   "AdjoinRoot.ringHom_ext":
   {"signature":
    "AdjoinRoot.ringHom_ext.{u_1, u_3} {R : Type u_1} {T : Type u_3} [CommRing R] [Semiring T]\n  {p : Polynomial R} {f g : AdjoinRoot p →+* T}\n  (hAlg : f.comp (AdjoinRoot.of p) = g.comp (AdjoinRoot.of p))\n  (hRoot : f (AdjoinRoot.root p) = g (AdjoinRoot.root p)) : f = g",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 182,
+   "line": 185,
    "kind": "theorem",
    "deprecated": null},
   "AdjoinRoot.powerBasis'":
   {"signature":
    "AdjoinRoot.powerBasis'.{u_1} {R : Type u_1} [CommRing R] {g : Polynomial R} (hg : g.Monic) :\n  PowerBasis R (AdjoinRoot g)",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 745,
+   "line": 740,
    "kind": "def",
    "deprecated": null},
   "AdjoinRoot.powerBasis":
   {"signature":
    "AdjoinRoot.powerBasis.{u_5} {K : Type u_5} [Field K] {f : Polynomial K} (hf : f ≠ 0) :\n  PowerBasis K (AdjoinRoot f)",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 822,
+   "line": 817,
    "kind": "def",
    "deprecated": null},
   "AdjoinRoot.of.injective_of_degree_ne_zero":
   {"signature":
    "AdjoinRoot.of.injective_of_degree_ne_zero.{u_1} {R : Type u_1} [CommRing R] {f : Polynomial R}\n  [IsDomain R] (hf : f.degree ≠ 0) : Function.Injective ⇑(AdjoinRoot.of f)",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 267,
+   "line": 270,
    "kind": "theorem",
    "deprecated": null},
   "AdjoinRoot.mk_eq_mk":
   {"signature":
    "AdjoinRoot.mk_eq_mk.{u_1} {R : Type u_1} [CommRing R] {f g h : Polynomial R} :\n  (AdjoinRoot.mk f) g = (AdjoinRoot.mk f) h ↔ f ∣ g - h",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 210,
+   "line": 213,
    "kind": "theorem",
    "deprecated": null},
   "AdjoinRoot.minpoly_root":
   {"signature":
    "AdjoinRoot.minpoly_root.{u_5} {K : Type u_5} [Field K] {f : Polynomial K} (hf : f ≠ 0) :\n  minpoly K (AdjoinRoot.root f) = f * Polynomial.C f.leadingCoeff⁻¹",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 785,
+   "line": 780,
    "kind": "theorem",
    "deprecated": null},
   "AdjoinRoot.lift_root":
   {"signature":
    "AdjoinRoot.lift_root.{u_1, u_2} {R : Type u_1} {S : Type u_2} [CommRing R] {f : Polynomial R}\n  [CommRing S] {i : R →+* S} {a : S} (h : Polynomial.eval₂ i a f = 0) :\n  (AdjoinRoot.lift i a h) (AdjoinRoot.root f) = a",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 305,
+   "line": 308,
    "kind": "theorem",
    "deprecated": null},
   "AdjoinRoot.lift_comp_of":
   {"signature":
    "AdjoinRoot.lift_comp_of.{u_1, u_2} {R : Type u_1} {S : Type u_2} [CommRing R] {f : Polynomial R}\n  [CommRing S] {i : R →+* S} {a : S} (h : Polynomial.eval₂ i a f = 0) :\n  (AdjoinRoot.lift i a h).comp (AdjoinRoot.of f) = i",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 311,
+   "line": 314,
    "kind": "theorem",
    "deprecated": null},
   "AdjoinRoot.isRoot_root":
   {"signature":
    "AdjoinRoot.isRoot_root.{u_1} {R : Type u_1} [CommRing R] (f : Polynomial R) :\n  (Polynomial.map (AdjoinRoot.of f) f).IsRoot (AdjoinRoot.root f)",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 261,
+   "line": 264,
    "kind": "theorem",
    "deprecated": null},
   "AdjoinRoot.isField_iff_irreducible":
   {"signature":
    "AdjoinRoot.isField_iff_irreducible.{u_5} {K : Type u_5} [Field K] {f : Polynomial K} :\n  IsField (AdjoinRoot f) ↔ Irreducible f",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 612,
+   "line": 607,
    "kind": "theorem",
    "deprecated": null},
   "AdjoinRoot.isDomain_of_prime":
   {"signature":
    "AdjoinRoot.isDomain_of_prime.{u_1} {R : Type u_1} [CommRing R] {f : Polynomial R} (hf : Prime f) :\n  IsDomain (AdjoinRoot f)",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 386,
+   "line": 389,
    "kind": "theorem",
    "deprecated": null},
   "AdjoinRoot.instField":
   {"signature":
    "AdjoinRoot.instField.{u_5} {K : Type u_5} [Field K] {f : Polynomial K} [Fact (Irreducible f)] :\n  Field (AdjoinRoot f)",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 622,
+   "line": 617,
    "kind": "instance",
    "deprecated": null},
   "AdjoinRoot.equiv":
   {"signature":
    "AdjoinRoot.equiv.{u_6, u_7} (L : Type u_6) (F : Type u_7) [Field F] [CommRing L] [IsDomain L]\n  [Algebra F L] (f : Polynomial F) (hf : f ≠ 0) : (AdjoinRoot f →ₐ[F] L) ≃ { x // x ∈ f.aroots L }",
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 931,
+   "line": 926,
    "kind": "def",
    "deprecated": null},
   "AdjoinRoot":

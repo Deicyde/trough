@@ -23,9 +23,9 @@ SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph.{u_1} {V : Type u_1} [Fin
 ## Sources
 
 - [Mathlib documentation: `SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.html#SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph)
-- [Source of `SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph` in Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean#L290)
-- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L530)
-- [1000+ theorems list: Q1047749](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1227)
+- [Source of `SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph` in Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean#L290)
+- [Mathlib overview: Combinatorics › Graph theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L530)
+- [1000+ theorems list: Q1047749](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1227)
 - [1000+ theorems project: Q1047749](https://1000-plus.github.io/all.html?length=-1#Q1047749)
 - [Wikipedia: Turán's theorem](https://en.wikipedia.org/wiki/Tur%C3%A1n's_theorem)
 - [Wikidata: Q1047749](https://www.wikidata.org/wiki/Q1047749)

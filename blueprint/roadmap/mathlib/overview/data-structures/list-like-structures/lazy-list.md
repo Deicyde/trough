@@ -13,4 +13,4 @@ Its statement uses no other concept on these lists.
 ## Sources
 
 - [Mathlib documentation: `MLList`](https://leanprover-community.github.io/mathlib4_docs/Batteries/Data/MLList/Basic.html#MLList)
-- [Mathlib overview: Data structures › List-like structures](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L574)
+- [Mathlib overview: Data structures › List-like structures](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L574)

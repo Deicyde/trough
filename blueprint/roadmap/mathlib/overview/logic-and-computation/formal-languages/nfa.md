@@ -16,5 +16,5 @@ NFA.{u, v} (α : Type u) (σ : Type v) : Type (max u v)
 ## Sources
 
 - [Mathlib documentation: `NFA`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/NFA.html#NFA)
-- [Source of `NFA` in Mathlib/Computability/NFA.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Computability/NFA.lean#L51)
-- [Mathlib overview: Logic and computation › Formal languages](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L618)
+- [Source of `NFA` in Mathlib/Computability/NFA.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Computability/NFA.lean#L51)
+- [Mathlib overview: Logic and computation › Formal languages](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L618)

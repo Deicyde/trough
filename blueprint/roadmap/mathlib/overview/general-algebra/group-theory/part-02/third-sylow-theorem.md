@@ -42,7 +42,7 @@ and [$n_p$ divides the index of $P$](https://leanprover-community.github.io/math
 
 - **Uniqueness and normality.** By the second Sylow theorem all Sylow $p$-subgroups are
   conjugate, so a Sylow $p$-subgroup is normal exactly when it is the only one:
-  [a normal Sylow $p$-subgroup is unique](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Sylow.html#Sylow.unique_of_normal), and
+  [a normal Sylow $p$-subgroup is unique](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Sylow.html#Sylow.uniqueOfNormal), and
   [a unique Sylow $p$-subgroup is normal](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Sylow.html#Sylow.normal_of_subsingleton).
 - **Simplicity tests.** If the two conditions force $n_p = 1$ for some prime $p$ dividing $|G|$
   with $p^n < |G|$, then $G$ is not [simple](../part-01/simple-group.md). For instance, in a group of
@@ -105,5 +105,5 @@ of $n_p$ with the index of a normalizer are proved under the same finiteness ass
 ## Sources
 
 - [Mathlib documentation: `card_sylow_modEq_one`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Sylow.html#card_sylow_modEq_one)
-- [Source of `card_sylow_modEq_one` in Mathlib/GroupTheory/Sylow.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/GroupTheory/Sylow.lean#L374)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L62)
+- [Source of `card_sylow_modEq_one` in Mathlib/GroupTheory/Sylow.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/GroupTheory/Sylow.lean#L374)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L62)

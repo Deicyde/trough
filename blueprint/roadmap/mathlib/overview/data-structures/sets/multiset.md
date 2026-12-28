@@ -14,5 +14,5 @@ Multiset.{u} (α : Type u) : Type u
 ## Sources
 
 - [Mathlib documentation: `Multiset`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Multiset/Defs.html#Multiset)
-- [Source of `Multiset` in Mathlib/Data/Multiset/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Data/Multiset/Defs.lean#L65)
-- [Mathlib overview: Data structures › Sets](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L582)
+- [Source of `Multiset` in Mathlib/Data/Multiset/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Data/Multiset/Defs.lean#L65)
+- [Mathlib overview: Data structures › Sets](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L582)

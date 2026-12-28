@@ -35,5 +35,5 @@ CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq.{u_1} {G 
 ## Sources
 
 - [Mathlib documentation: `CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.html#CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq)
-- [Source of `CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq` in Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean#L819)
-- [Mathlib overview: Dynamics › Circle dynamics](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L559)
+- [Source of `CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq` in Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean#L819)
+- [Mathlib overview: Dynamics › Circle dynamics](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L559)

@@ -63,5 +63,5 @@ Mathlib defines the perfection for any type with natural-number powers and any n
 ## Sources
 
 - [Mathlib documentation: `Perfection`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Perfection.html#Perfection)
-- [Source of `Perfection` in Mathlib/RingTheory/Perfection.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/RingTheory/Perfection.lean#L33)
-- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L152)
+- [Source of `Perfection` in Mathlib/RingTheory/Perfection.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/RingTheory/Perfection.lean#L33)
+- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L152)

@@ -53,5 +53,5 @@ Mathlib works with complexes of an arbitrary shape: the degrees form any type, a
 ## Sources
 
 - [Mathlib documentation: `HomologicalComplex.homology`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.html#HomologicalComplex.homology)
-- [Source of `HomologicalComplex.homology` in Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean#L121)
-- [Mathlib overview: General algebra › Homological algebra](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L139)
+- [Source of `HomologicalComplex.homology` in Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean#L121)
+- [Mathlib overview: General algebra › Homological algebra](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L139)

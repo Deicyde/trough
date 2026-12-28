@@ -26,8 +26,8 @@ Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn.{u_1} {E : Type
 ## Sources
 
 - [Mathlib documentation: `Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/HasPrimitives.html#Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn)
-- [Source of `Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn` in Mathlib/Analysis/Complex/HasPrimitives.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Complex/HasPrimitives.lean#L283)
-- [1000+ theorems list: Q1140119](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1419)
+- [Source of `Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn` in Mathlib/Analysis/Complex/HasPrimitives.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Complex/HasPrimitives.lean#L283)
+- [1000+ theorems list: Q1140119](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1419)
 - [1000+ theorems project: Q1140119](https://1000-plus.github.io/all.html?length=-1#Q1140119)
 - [Wikipedia: Morera's theorem](https://en.wikipedia.org/wiki/Morera's_theorem)
 - [Wikidata: Q1140119](https://www.wikidata.org/wiki/Q1140119)

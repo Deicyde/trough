@@ -29,5 +29,5 @@ setOfPred_isPreconnected_eq_of_ordered.{u} {X : Type u} [TopologicalSpace X]
 ## Sources
 
 - [Mathlib documentation: `setOfPred_isPreconnected_eq_of_ordered`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/IntermediateValue.html#setOfPred_isPreconnected_eq_of_ordered)
-- [Source of `setOfPred_isPreconnected_eq_of_ordered` in Mathlib/Topology/Order/IntermediateValue.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/Order/IntermediateValue.lean#L537)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Topology of R](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L294)
+- [Source of `setOfPred_isPreconnected_eq_of_ordered` in Mathlib/Topology/Order/IntermediateValue.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Topology/Order/IntermediateValue.lean#L537)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Topology of R](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L294)

@@ -28,9 +28,9 @@ The 1000+ list (Q189136) also cites `exists_ratio_deriv_eq_ratio_slope`.
 ## Sources
 
 - [Mathlib documentation: `exists_deriv_eq_slope`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Deriv/MeanValue.html#exists_deriv_eq_slope)
-- [Source of `exists_deriv_eq_slope` in Mathlib/Analysis/Calculus/Deriv/MeanValue.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean#L147)
-- [Freek Wiedijk's 100 theorems, no. 75](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L379)
-- [1000+ theorems list: Q189136](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L126)
+- [Source of `exists_deriv_eq_slope` in Mathlib/Analysis/Calculus/Deriv/MeanValue.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean#L147)
+- [Freek Wiedijk's 100 theorems, no. 75](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L379)
+- [1000+ theorems list: Q189136](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L126)
 - [1000+ theorems project: Q189136](https://1000-plus.github.io/all.html?length=-1#Q189136)
 - [Wikipedia: Mean value theorem](https://en.wikipedia.org/wiki/Mean_value_theorem)
 - [Wikidata: Q189136](https://www.wikidata.org/wiki/Q189136)

@@ -32,10 +32,10 @@ QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared.{u_2} {M : Type u
 ## Sources
 
 - [Mathlib documentation: `QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/QuadraticForm/Real.html#QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared)
-- [Source of `QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared` in Mathlib/LinearAlgebra/QuadraticForm/Real.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/LinearAlgebra/QuadraticForm/Real.lean#L84)
-- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L209)
-- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L211)
-- [1000+ theorems list: Q1752621](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1876)
+- [Source of `QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared` in Mathlib/LinearAlgebra/QuadraticForm/Real.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/LinearAlgebra/QuadraticForm/Real.lean#L84)
+- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L209)
+- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L211)
+- [1000+ theorems list: Q1752621](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1876)
 - [1000+ theorems project: Q1752621](https://1000-plus.github.io/all.html?length=-1#Q1752621)
 - [Wikipedia: Sylvester's law of inertia](https://en.wikipedia.org/wiki/Sylvester's_law_of_inertia)
 - [Wikidata: Q1752621](https://www.wikidata.org/wiki/Q1752621)

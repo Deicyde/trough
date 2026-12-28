@@ -8,7 +8,7 @@ exists_isMIntegralCurveAt_of_contMDiffAt_boundaryless.{u_1, u_2, u_3} {E : Type 
   [NormedAddCommGroup E] [NormedSpace ℝ E] {H : Type u_2} [TopologicalSpace H]
   {I : ModelWithCorners ℝ E H} {M : Type u_3} [TopologicalSpace M] [ChartedSpace H M]
   [IsManifold I 1 M] {v : (x : M) → TangentSpace I x} (t₀ : ℝ) {x₀ : M} [CompleteSpace E]
-  [BoundarylessManifold I M] (hv : ContMDiffAt I I.tangent 1 (fun x => ⟨x, v x⟩) x₀) :
+  [BoundarylessManifold I M] (hv : (CMDiffAt 1 fun x => ⟨x, v x⟩) x₀) :
   ∃ γ, γ t₀ = x₀ ∧ IsMIntegralCurveAt γ v t₀
 ```
 
@@ -29,5 +29,5 @@ exists_isMIntegralCurveAt_of_contMDiffAt_boundaryless.{u_1, u_2, u_3} {E : Type 
 ## Sources
 
 - [Mathlib documentation: `exists_isMIntegralCurveAt_of_contMDiffAt_boundaryless`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.html#exists_isMIntegralCurveAt_of_contMDiffAt_boundaryless)
-- [Source of `exists_isMIntegralCurveAt_of_contMDiffAt_boundaryless` in Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean#L119)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L454)
+- [Source of `exists_isMIntegralCurveAt_of_contMDiffAt_boundaryless` in Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean#L119)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L454)

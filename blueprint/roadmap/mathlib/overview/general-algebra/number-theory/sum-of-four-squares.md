@@ -117,10 +117,10 @@ counting lemma about two quadratic polynomials over a finite field of odd order.
 ## Sources
 
 - [Mathlib documentation: `Nat.sum_four_squares`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/SumFourSquares.html#Nat.sum_four_squares)
-- [Source of `Nat.sum_four_squares` in Mathlib/NumberTheory/SumFourSquares.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/SumFourSquares.lean#L197)
-- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L143)
-- [Freek Wiedijk's 100 theorems, no. 19](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L95)
-- [1000+ theorems list: Q756946](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L854)
+- [Source of `Nat.sum_four_squares` in Mathlib/NumberTheory/SumFourSquares.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/NumberTheory/SumFourSquares.lean#L197)
+- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L143)
+- [Freek Wiedijk's 100 theorems, no. 19](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L95)
+- [1000+ theorems list: Q756946](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L854)
 - [1000+ theorems project: Q756946](https://1000-plus.github.io/all.html?length=-1#Q756946)
 - [Wikipedia: Lagrange's four-square theorem](https://en.wikipedia.org/wiki/Lagrange's_four-square_theorem)
 - [Wikidata: Q756946](https://www.wikidata.org/wiki/Q756946)

@@ -22,8 +22,8 @@ EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two.{u_1, u_2} {V 
 ## Sources
 
 - [Mathlib documentation: `EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.html#EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two)
-- [Source of `EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two` in Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean#L500)
-- [1000+ theorems list: Q2226868](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2125)
+- [Source of `EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two` in Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean#L506)
+- [1000+ theorems list: Q2226868](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L2125)
 - [1000+ theorems project: Q2226868](https://1000-plus.github.io/all.html?length=-1#Q2226868)
 - [Wikipedia: Geometric mean theorem](https://en.wikipedia.org/wiki/Geometric_mean_theorem)
 - [Wikidata: Q2226868](https://www.wikidata.org/wiki/Q2226868)

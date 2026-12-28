@@ -109,5 +109,5 @@ commutative once there are two generators.
 ## Sources
 
 - [Mathlib documentation: `FreeGroup`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/FreeGroup/Basic.html#FreeGroup)
-- [Source of `FreeGroup` in Mathlib/GroupTheory/FreeGroup/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/GroupTheory/FreeGroup/Basic.lean#L427)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L48)
+- [Source of `FreeGroup` in Mathlib/GroupTheory/FreeGroup/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/GroupTheory/FreeGroup/Basic.lean#L427)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L48)

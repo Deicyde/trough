@@ -16,5 +16,5 @@ SequentialSpace.{u_1} (X : Type u_1) [TopologicalSpace X] : Prop
 ## Sources
 
 - [Mathlib documentation: `SequentialSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Sequences.html#SequentialSpace)
-- [Source of `SequentialSpace` in Mathlib/Topology/Defs/Sequences.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/Defs/Sequences.lean#L92)
-- [Mathlib overview: Topology › General topology](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L226)
+- [Source of `SequentialSpace` in Mathlib/Topology/Defs/Sequences.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Topology/Defs/Sequences.lean#L92)
+- [Mathlib overview: Topology › General topology](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L226)

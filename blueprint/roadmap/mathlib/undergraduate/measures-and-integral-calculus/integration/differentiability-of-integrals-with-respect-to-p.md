@@ -28,5 +28,5 @@ IntervalIntegrable.ae_hasDerivAt_integral.{u_1} {E : Type u_1} [NormedAddCommGro
 ## Sources
 
 - [Mathlib documentation: `IntervalIntegrable.ae_hasDerivAt_integral`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.html#IntervalIntegrable.ae_hasDerivAt_integral)
-- [Source of `IntervalIntegrable.ae_hasDerivAt_integral` in Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean#L63)
-- [Mathlib undergraduate list: Measures and integral calculus › Integration](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L520)
+- [Source of `IntervalIntegrable.ae_hasDerivAt_integral` in Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean#L63)
+- [Mathlib undergraduate list: Measures and integral calculus › Integration](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L520)

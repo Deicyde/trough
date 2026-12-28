@@ -36,7 +36,7 @@ not_summable_one_div_on_primes : ¬Summable ({p | Nat.Prime p}.indicator fun n =
 ## Sources
 
 - [Mathlib documentation: `Theorems100.Real.tendsto_sum_one_div_prime_atTop`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.html#Theorems100.Real.tendsto_sum_one_div_prime_atTop)
-- [Source of `Theorems100.Real.tendsto_sum_one_div_prime_atTop` in Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.lean#L198)
+- [Source of `Theorems100.Real.tendsto_sum_one_div_prime_atTop` in Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.lean#L198)
 - [Mathlib documentation: `not_summable_one_div_on_primes`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/SumPrimeReciprocals.html#not_summable_one_div_on_primes)
-- [Source of `not_summable_one_div_on_primes` in Mathlib/NumberTheory/SumPrimeReciprocals.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/SumPrimeReciprocals.lean#L103)
-- [Freek Wiedijk's 100 theorems, no. 81](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L415)
+- [Source of `not_summable_one_div_on_primes` in Mathlib/NumberTheory/SumPrimeReciprocals.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/NumberTheory/SumPrimeReciprocals.lean#L103)
+- [Freek Wiedijk's 100 theorems, no. 81](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L415)

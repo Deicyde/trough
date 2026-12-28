@@ -136,5 +136,5 @@ $F$, and the minimal polynomial is taken over $F$.
 ## Sources
 
 - [Mathlib documentation: `isSolvable_gal_minpoly`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/AbelRuffini.html#isSolvable_gal_minpoly)
-- [Source of `isSolvable_gal_minpoly` in Mathlib/FieldTheory/AbelRuffini.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/FieldTheory/AbelRuffini.lean#L301)
-- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L135)
+- [Source of `isSolvable_gal_minpoly` in Mathlib/FieldTheory/AbelRuffini.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/FieldTheory/AbelRuffini.lean#L299)
+- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L135)

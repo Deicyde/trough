@@ -22,5 +22,5 @@ tsum_geometric_of_norm_lt_one.{u_2} {K : Type u_2} [NormedDivisionRing K] {ξ : 
 ## Sources
 
 - [Mathlib documentation: `tsum_geometric_of_norm_lt_one`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecificLimits/Normed.html#tsum_geometric_of_norm_lt_one)
-- [Source of `tsum_geometric_of_norm_lt_one` in Mathlib/Analysis/SpecificLimits/Normed.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/SpecificLimits/Normed.lean#L511)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Numerical series](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L298)
+- [Source of `tsum_geometric_of_norm_lt_one` in Mathlib/Analysis/SpecificLimits/Normed.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/SpecificLimits/Normed.lean#L511)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Numerical series](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L298)

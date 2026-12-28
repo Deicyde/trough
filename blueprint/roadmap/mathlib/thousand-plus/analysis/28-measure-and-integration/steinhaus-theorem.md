@@ -31,8 +31,8 @@ MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos.{u_1} {G : Type u_1} [Group G
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Haar/Basic.html#MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos)
-- [Source of `MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos` in Mathlib/MeasureTheory/Measure/Haar/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Measure/Haar/Basic.lean#L626)
-- [1000+ theorems list: Q3527166](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2522)
+- [Source of `MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos` in Mathlib/MeasureTheory/Measure/Haar/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/MeasureTheory/Measure/Haar/Basic.lean#L626)
+- [1000+ theorems list: Q3527166](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L2522)
 - [1000+ theorems project: Q3527166](https://1000-plus.github.io/all.html?length=-1#Q3527166)
 - [Wikipedia: Steinhaus theorem](https://en.wikipedia.org/wiki/Steinhaus_theorem)
 - [Wikidata: Q3527166](https://www.wikidata.org/wiki/Q3527166)

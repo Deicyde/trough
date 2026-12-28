@@ -36,10 +36,10 @@ MeasureTheory.AddContent.measure_eq.{u_1} {α : Type u_1} {C : Set (Set α)} {s 
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.AddContent.measure`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/OuterMeasure/OfAddContent.html#MeasureTheory.AddContent.measure)
-- [Source of `MeasureTheory.AddContent.measure` in Mathlib/MeasureTheory/OuterMeasure/OfAddContent.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/OuterMeasure/OfAddContent.lean#L161)
+- [Source of `MeasureTheory.AddContent.measure` in Mathlib/MeasureTheory/OuterMeasure/OfAddContent.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/MeasureTheory/OuterMeasure/OfAddContent.lean#L161)
 - [Mathlib documentation: `MeasureTheory.AddContent.measure_eq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/OuterMeasure/OfAddContent.html#MeasureTheory.AddContent.measure_eq)
-- [Source of `MeasureTheory.AddContent.measure_eq` in Mathlib/MeasureTheory/OuterMeasure/OfAddContent.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/OuterMeasure/OfAddContent.lean#L170)
-- [1000+ theorems list: Q2631152](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2281)
+- [Source of `MeasureTheory.AddContent.measure_eq` in Mathlib/MeasureTheory/OuterMeasure/OfAddContent.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/MeasureTheory/OuterMeasure/OfAddContent.lean#L170)
+- [1000+ theorems list: Q2631152](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L2281)
 - [1000+ theorems project: Q2631152](https://1000-plus.github.io/all.html?length=-1#Q2631152)
 - [Wikipedia: Carathéodory's extension theorem](https://en.wikipedia.org/wiki/Carath%C3%A9odory's_extension_theorem)
 - [Wikidata: Q2631152](https://www.wikidata.org/wiki/Q2631152)

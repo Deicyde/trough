@@ -16,10 +16,10 @@ AddCircle.tsum_sq_fourierCoeff {T : ℝ} [hT : Fact (0 < T)]
 ## Sources
 
 - [Mathlib documentation: `AddCircle.tsum_sq_fourierCoeff`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/AddCircle.html#AddCircle.tsum_sq_fourierCoeff)
-- [Source of `AddCircle.tsum_sq_fourierCoeff` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Fourier/AddCircle.lean#L455)
-- [Mathlib overview: Analysis › Fourier analysis](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L388)
-- [Mathlib undergraduate list: Measures and integral calculus › Fourier analysis](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L537)
-- [1000+ theorems list: Q1443036](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1697)
+- [Source of `AddCircle.tsum_sq_fourierCoeff` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Fourier/AddCircle.lean#L456)
+- [Mathlib overview: Analysis › Fourier analysis](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L388)
+- [Mathlib undergraduate list: Measures and integral calculus › Fourier analysis](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L537)
+- [1000+ theorems list: Q1443036](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1697)
 - [1000+ theorems project: Q1443036](https://1000-plus.github.io/all.html?length=-1#Q1443036)
 - [Wikipedia: Parseval's theorem](https://en.wikipedia.org/wiki/Parseval's_theorem)
 - [Wikidata: Q1443036](https://www.wikidata.org/wiki/Q1443036)

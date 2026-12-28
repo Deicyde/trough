@@ -33,7 +33,7 @@ NNReal.hasSum_geometric {r : NNReal} (hr : r < 1) : HasSum (fun n => r ^ n) (1 -
 ## Sources
 
 - [Mathlib documentation: `geom_sum_Ico`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/GeomSum.html#geom_sum_Ico)
-- [Source of `geom_sum_Ico` in Mathlib/Algebra/Field/GeomSum.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Field/GeomSum.lean#L52)
+- [Source of `geom_sum_Ico` in Mathlib/Algebra/Field/GeomSum.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Algebra/Field/GeomSum.lean#L52)
 - [Mathlib documentation: `NNReal.hasSum_geometric`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecificLimits/Basic.html#NNReal.hasSum_geometric)
-- [Source of `NNReal.hasSum_geometric` in Mathlib/Analysis/SpecificLimits/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/SpecificLimits/Basic.lean#L382)
-- [Freek Wiedijk's 100 theorems, no. 66](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L329)
+- [Source of `NNReal.hasSum_geometric` in Mathlib/Analysis/SpecificLimits/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/SpecificLimits/Basic.lean#L382)
+- [Freek Wiedijk's 100 theorems, no. 66](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L329)

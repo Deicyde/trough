@@ -56,12 +56,12 @@ The first two are over the complex numbers (with different assumptions), the thi
 ## Sources
 
 - [Mathlib documentation: `NormedRing.algEquivComplexOfComplete`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Algebra/GelfandFormula.html#NormedRing.algEquivComplexOfComplete)
-- [Source of `NormedRing.algEquivComplexOfComplete` in Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean#L256)
+- [Source of `NormedRing.algEquivComplexOfComplete` in Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean#L256)
 - [Mathlib documentation: `NormedAlgebra.Complex.algEquivOfNormMul`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Algebra/GelfandMazur.html#NormedAlgebra.Complex.algEquivOfNormMul)
-- [Source of `NormedAlgebra.Complex.algEquivOfNormMul` in Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean#L239)
+- [Source of `NormedAlgebra.Complex.algEquivOfNormMul` in Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean#L239)
 - [Mathlib documentation: `NormedAlgebra.Real.nonempty_algEquiv_or`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Algebra/GelfandMazur.html#NormedAlgebra.Real.nonempty_algEquiv_or)
-- [Source of `NormedAlgebra.Real.nonempty_algEquiv_or` in Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean#L405)
-- [1000+ theorems list: Q2226677](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L2070)
+- [Source of `NormedAlgebra.Real.nonempty_algEquiv_or` in Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean#L405)
+- [1000+ theorems list: Q2226677](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L2070)
 - [1000+ theorems project: Q2226677](https://1000-plus.github.io/all.html?length=-1#Q2226677)
 - [Wikipedia: Gelfand–Mazur theorem](https://en.wikipedia.org/wiki/Gelfand%E2%80%93Mazur_theorem)
 - [Wikidata: Q2226677](https://www.wikidata.org/wiki/Q2226677)

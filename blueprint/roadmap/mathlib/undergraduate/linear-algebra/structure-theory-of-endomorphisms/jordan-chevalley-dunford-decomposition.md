@@ -27,5 +27,5 @@ Module.End.exists_isNilpotent_isSemisimple.{u_1, u_2} {K : Type u_1} {V : Type u
 ## Sources
 
 - [Mathlib documentation: `Module.End.exists_isNilpotent_isSemisimple`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/JordanChevalley.html#Module.End.exists_isNilpotent_isSemisimple)
-- [Source of `Module.End.exists_isNilpotent_isSemisimple` in Mathlib/LinearAlgebra/JordanChevalley.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/LinearAlgebra/JordanChevalley.lean#L72)
-- [Mathlib undergraduate list: Linear algebra › Structure theory of endomorphisms](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L66)
+- [Source of `Module.End.exists_isNilpotent_isSemisimple` in Mathlib/LinearAlgebra/JordanChevalley.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/LinearAlgebra/JordanChevalley.lean#L72)
+- [Mathlib undergraduate list: Linear algebra › Structure theory of endomorphisms](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L66)

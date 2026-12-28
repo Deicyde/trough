@@ -43,9 +43,9 @@ Module.equiv_free_prod_directSum.{u, v} (R : Type u) [CommRing R] [IsPrincipalId
 ## Sources
 
 - [Mathlib documentation: `Module.equiv_free_prod_directSum`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/PID.html#Module.equiv_free_prod_directSum)
-- [Source of `Module.equiv_free_prod_directSum` in Mathlib/Algebra/Module/PID.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Module/PID.lean#L252)
-- [Mathlib overview: Linear algebra › Finitely generated modules over a PID](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L188)
-- [1000+ theorems list: Q7888360](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L3960)
+- [Source of `Module.equiv_free_prod_directSum` in Mathlib/Algebra/Module/PID.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Algebra/Module/PID.lean#L252)
+- [Mathlib overview: Linear algebra › Finitely generated modules over a PID](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L188)
+- [1000+ theorems list: Q7888360](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L3960)
 - [1000+ theorems project: Q7888360](https://1000-plus.github.io/all.html?length=-1#Q7888360)
 - [Wikipedia: Structure theorem for finitely generated modules over a principal ideal domain](https://en.wikipedia.org/wiki/Structure_theorem_for_finitely_generated_modules_over_a_principal_ideal_domain)
 - [Wikidata: Q7888360](https://www.wikidata.org/wiki/Q7888360)

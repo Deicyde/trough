@@ -92,7 +92,7 @@ meets $S$. Then [$I$ is prime](https://leanprover-community.github.io/mathlib4_d
 Combined with Zorn's lemma, this shows that
 [every ideal disjoint from $S$ is contained in a prime ideal disjoint from $S$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Maximal.html#Ideal.exists_le_prime_disjoint);
 such an ideal exists only when $0 \notin S$. Similarly,
-[the intersection of a nonempty chain of prime ideals is prime](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Maximal.html#Ideal.sInf_isPrime_of_isChain),
+[the intersection of a nonempty chain of prime ideals is prime](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Maximal.html#Ideal.sInf_isPrime_of_isLEChain),
 so, by Zorn's lemma applied to reverse inclusion, every prime ideal contains a
 minimal prime ideal, one that contains no strictly smaller prime ideal.
 
@@ -136,6 +136,6 @@ a separate notion with their own definition.
 ## Sources
 
 - [Mathlib documentation: `Ideal.IsPrime`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Prime.html#Ideal.IsPrime)
-- [Source of `Ideal.IsPrime` in Mathlib/RingTheory/Ideal/Prime.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/RingTheory/Ideal/Prime.lean#L37)
-- [Mathlib overview: General algebra › Ideals and quotients](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L77)
-- [Mathlib undergraduate list: Ring Theory › Ideals and Quotients](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L134)
+- [Source of `Ideal.IsPrime` in Mathlib/RingTheory/Ideal/Prime.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/RingTheory/Ideal/Prime.lean#L37)
+- [Mathlib overview: General algebra › Ideals and quotients](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L77)
+- [Mathlib undergraduate list: Ring Theory › Ideals and Quotients](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L134)

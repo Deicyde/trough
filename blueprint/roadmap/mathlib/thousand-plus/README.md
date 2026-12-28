@@ -1,6 +1,6 @@
 # 1000+ theorems
 
-The theorems of Wikipedia's list of theorems, as collected by the [1000+ theorems project](https://1000-plus.github.io/), grouped by Mathematics Subject Classification ([docs/1000.yaml](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml)). Mathlib does not have 977 of its 1,199 items; they have no article here.
+The theorems of Wikipedia's list of theorems, as collected by the [1000+ theorems project](https://1000-plus.github.io/), grouped by Mathematics Subject Classification ([docs/1000.yaml](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml)). Mathlib does not have 977 of its 1,199 items; they have no article here.
 
 - [General topics, history and foundations](general-topics-history-and-foundations/README.md)
 - [Combinatorics and ordered structures](combinatorics-and-ordered-structures/README.md)

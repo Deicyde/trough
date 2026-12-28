@@ -14,5 +14,5 @@ Rat.instDenumerable : Denumerable ℚ
 ## Sources
 
 - [Mathlib documentation: `Rat.instDenumerable`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Rat/Denumerable.html#Rat.instDenumerable)
-- [Source of `Rat.instDenumerable` in Mathlib/Data/Rat/Denumerable.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Data/Rat/Denumerable.lean#L29)
-- [Freek Wiedijk's 100 theorems, no. 3](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L16)
+- [Source of `Rat.instDenumerable` in Mathlib/Data/Rat/Denumerable.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Data/Rat/Denumerable.lean#L29)
+- [Freek Wiedijk's 100 theorems, no. 3](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L16)

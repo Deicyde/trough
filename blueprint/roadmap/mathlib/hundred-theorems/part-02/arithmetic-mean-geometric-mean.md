@@ -23,5 +23,5 @@ Real.geom_mean_le_arith_mean_weighted.{u} {ι : Type u} (s : Finset ι) (w z : �
 ## Sources
 
 - [Mathlib documentation: `Real.geom_mean_le_arith_mean_weighted`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/MeanInequalities.html#Real.geom_mean_le_arith_mean_weighted)
-- [Source of `Real.geom_mean_le_arith_mean_weighted` in Mathlib/Analysis/MeanInequalities.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/MeanInequalities.lean#L126)
-- [Freek Wiedijk's 100 theorems, no. 38](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L199)
+- [Source of `Real.geom_mean_le_arith_mean_weighted` in Mathlib/Analysis/MeanInequalities.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/MeanInequalities.lean#L126)
+- [Freek Wiedijk's 100 theorems, no. 38](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L199)

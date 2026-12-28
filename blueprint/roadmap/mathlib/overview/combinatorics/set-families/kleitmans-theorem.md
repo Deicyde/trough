@@ -24,5 +24,5 @@ Finset.card_biUnion_le_of_intersecting.{u_1, u_2} {ι : Type u_1} {α : Type u_2
 ## Sources
 
 - [Mathlib documentation: `Finset.card_biUnion_le_of_intersecting`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/Kleitman.html#Finset.card_biUnion_le_of_intersecting)
-- [Source of `Finset.card_biUnion_le_of_intersecting` in Mathlib/Combinatorics/SetFamily/Kleitman.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/SetFamily/Kleitman.lean#L36)
-- [Mathlib overview: Combinatorics › Set families](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L518)
+- [Source of `Finset.card_biUnion_le_of_intersecting` in Mathlib/Combinatorics/SetFamily/Kleitman.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Combinatorics/SetFamily/Kleitman.lean#L36)
+- [Mathlib overview: Combinatorics › Set families](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L518)

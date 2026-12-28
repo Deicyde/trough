@@ -18,5 +18,5 @@ PointedCone.dual.{u_1, u_2, u_3} {R : Type u_1} [CommSemiring R] [PartialOrder R
 ## Sources
 
 - [Mathlib documentation: `PointedCone.dual`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Convex/Cone/Dual.html#PointedCone.dual)
-- [Source of `PointedCone.dual` in Mathlib/Geometry/Convex/Cone/Dual.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Convex/Cone/Dual.lean#L47)
-- [Mathlib overview: Geometry › Convex geometry](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L493)
+- [Source of `PointedCone.dual` in Mathlib/Geometry/Convex/Cone/Dual.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Geometry/Convex/Cone/Dual.lean#L47)
+- [Mathlib overview: Geometry › Convex geometry](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L493)

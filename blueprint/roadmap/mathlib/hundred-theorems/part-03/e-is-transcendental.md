@@ -19,7 +19,7 @@ Complex.transcendental_e : Transcendental ℤ (Complex.exp 1)
 ## Sources
 
 - [Mathlib documentation: `Complex.transcendental_e`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Transcendental/Lindemann/Basic.html#Complex.transcendental_e)
-- [Source of `Complex.transcendental_e` in Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean#L238)
-- [Freek Wiedijk's 100 theorems, no. 67](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/100.yaml#L335)
+- [Source of `Complex.transcendental_e` in Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean#L238)
+- [Freek Wiedijk's 100 theorems, no. 67](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/100.yaml#L335)
 - [Outside Mathlib: result](https://github.com/jjaassoonn/transcendental/blob/master/src/e_transcendental.lean)
 - [Outside Mathlib: website](https://jjaassoonn.github.io/transcendental/)

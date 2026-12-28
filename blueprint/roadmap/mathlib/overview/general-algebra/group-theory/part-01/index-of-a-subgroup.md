@@ -92,5 +92,5 @@ subgroup come with additive versions for additive groups, stated for additive su
 ## Sources
 
 - [Mathlib documentation: `Subgroup.index`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Index.html#Subgroup.index)
-- [Source of `Subgroup.index` in Mathlib/GroupTheory/Index.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/GroupTheory/Index.lean#L52)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L39)
+- [Source of `Subgroup.index` in Mathlib/GroupTheory/Index.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/GroupTheory/Index.lean#L52)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L39)

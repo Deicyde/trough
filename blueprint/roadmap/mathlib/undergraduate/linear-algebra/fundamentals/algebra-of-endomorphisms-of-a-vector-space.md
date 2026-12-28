@@ -16,5 +16,5 @@ Module.End.instAlgebra.{u, v, w} (R : Type u) (S : Type v) (M : Type w) [CommSem
 ## Sources
 
 - [Mathlib documentation: `Module.End.instAlgebra`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Basic.html#Module.End.instAlgebra)
-- [Source of `Module.End.instAlgebra` in Mathlib/Algebra/Algebra/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Algebra/Basic.lean#L204)
-- [Mathlib undergraduate list: Linear algebra › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L21)
+- [Source of `Module.End.instAlgebra` in Mathlib/Algebra/Algebra/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Algebra/Algebra/Basic.lean#L204)
+- [Mathlib undergraduate list: Linear algebra › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L21)

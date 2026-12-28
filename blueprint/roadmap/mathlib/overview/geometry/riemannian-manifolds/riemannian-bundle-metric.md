@@ -24,5 +24,5 @@ Bundle.RiemannianMetric.{u_4, u_6} {B : Type u_4} (E : B → Type u_6)
 ## Sources
 
 - [Mathlib documentation: `Bundle.RiemannianMetric`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/VectorBundle/Riemannian.html#Bundle.RiemannianMetric)
-- [Source of `Bundle.RiemannianMetric` in Mathlib/Topology/VectorBundle/Riemannian.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/VectorBundle/Riemannian.lean#L364)
-- [Mathlib overview: Geometry › Riemannian manifolds](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L476)
+- [Source of `Bundle.RiemannianMetric` in Mathlib/Topology/VectorBundle/Riemannian.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Topology/VectorBundle/Riemannian.lean#L364)
+- [Mathlib overview: Geometry › Riemannian manifolds](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L476)

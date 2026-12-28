@@ -26,5 +26,5 @@ NormedSpace.exp.{u_2} {𝔸 : Type u_2} [Ring 𝔸] [TopologicalSpace 𝔸] [IsT
 ## Sources
 
 - [Mathlib documentation: `NormedSpace.exp`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Algebra/Exponential.html#NormedSpace.exp)
-- [Source of `NormedSpace.exp` in Mathlib/Analysis/Normed/Algebra/Exponential.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Normed/Algebra/Exponential.lean#L119)
-- [Mathlib undergraduate list: Linear algebra › Exponential](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L74)
+- [Source of `NormedSpace.exp` in Mathlib/Analysis/Normed/Algebra/Exponential.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Normed/Algebra/Exponential.lean#L119)
+- [Mathlib undergraduate list: Linear algebra › Exponential](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L74)

@@ -24,10 +24,10 @@ MeasureTheory.tendsto_integral_of_dominated_convergence.{u_1, u_3} {α : Type u_
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.tendsto_integral_of_dominated_convergence`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/DominatedConvergence.html#MeasureTheory.tendsto_integral_of_dominated_convergence)
-- [Source of `MeasureTheory.tendsto_integral_of_dominated_convergence` in Mathlib/MeasureTheory/Integral/DominatedConvergence.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Integral/DominatedConvergence.lean#L53)
-- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L354)
-- [Mathlib undergraduate list: Measures and integral calculus › Integration](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L517)
-- [1000+ theorems list: Q1067156](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1302)
+- [Source of `MeasureTheory.tendsto_integral_of_dominated_convergence` in Mathlib/MeasureTheory/Integral/DominatedConvergence.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/MeasureTheory/Integral/DominatedConvergence.lean#L53)
+- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L354)
+- [Mathlib undergraduate list: Measures and integral calculus › Integration](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L517)
+- [1000+ theorems list: Q1067156](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1302)
 - [1000+ theorems project: Q1067156](https://1000-plus.github.io/all.html?length=-1#Q1067156)
 - [Wikipedia: Dominated convergence theorem](https://en.wikipedia.org/wiki/Dominated_convergence_theorem)
 - [Wikidata: Q1067156](https://www.wikidata.org/wiki/Q1067156)

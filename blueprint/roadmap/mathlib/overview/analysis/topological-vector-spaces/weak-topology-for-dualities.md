@@ -17,5 +17,5 @@ WeakBilin.instTopologicalSpace.{u_2, u_4, u_5} {𝕜 : Type u_2} {E : Type u_4} 
 ## Sources
 
 - [Mathlib documentation: `WeakBilin.instTopologicalSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.html#WeakBilin.instTopologicalSpace)
-- [Source of `WeakBilin.instTopologicalSpace` in Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean#L126)
-- [Mathlib overview: Analysis › Topological vector spaces](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L276)
+- [Source of `WeakBilin.instTopologicalSpace` in Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean#L126)
+- [Mathlib overview: Analysis › Topological vector spaces](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L276)

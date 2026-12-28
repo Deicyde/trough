@@ -41,8 +41,8 @@ Besicovitch.exists_disjoint_closedBall_covering_ae.{u_1} {X : Type u_1} [MetricS
 ## Sources
 
 - [Mathlib documentation: `Besicovitch.exists_disjoint_closedBall_covering_ae`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Covering/Besicovitch.html#Besicovitch.exists_disjoint_closedBall_covering_ae)
-- [Source of `Besicovitch.exists_disjoint_closedBall_covering_ae` in Mathlib/MeasureTheory/Covering/Besicovitch.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/MeasureTheory/Covering/Besicovitch.lean#L821)
-- [1000+ theorems list: Q137164](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L56)
+- [Source of `Besicovitch.exists_disjoint_closedBall_covering_ae` in Mathlib/MeasureTheory/Covering/Besicovitch.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/MeasureTheory/Covering/Besicovitch.lean#L821)
+- [1000+ theorems list: Q137164](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L56)
 - [1000+ theorems project: Q137164](https://1000-plus.github.io/all.html?length=-1#Q137164)
 - [Wikipedia: Besicovitch covering theorem](https://en.wikipedia.org/wiki/Besicovitch_covering_theorem)
 - [Wikidata: Q137164](https://www.wikidata.org/wiki/Q137164)

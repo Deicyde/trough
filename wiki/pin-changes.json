@@ -604,5 +604,35 @@
   "article_id": "af_714377bb7665902543fcc564",
   "mathlib_rev": "475d1b919b5edd716dfb8217c4495a632616e700",
   "change": "lean:Equiv.Perm.IsCycle.two_le_card_support is deprecated: it now cites lean:Equiv.Perm.IsCycle.two_le_card_supportFinset"
+ },
+ {
+  "file": "dirichlet-class-number-formula.md",
+  "article_id": "af_5613a68680892121d5be3db0",
+  "mathlib_rev": "a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9",
+  "change": "lean:NumberField.dedekindZeta_residue is deprecated: it now cites lean:NumberField.dedekindZetaResidue"
+ },
+ {
+  "file": "dirichlet-class-number-formula.md",
+  "article_id": "af_5613a68680892121d5be3db0",
+  "mathlib_rev": "a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9",
+  "change": "lean:NumberField.dedekindZeta_residue_pos is deprecated: it now cites lean:NumberField.dedekindZetaResidue_pos"
+ },
+ {
+  "file": "prime-ideal.md",
+  "article_id": "af_640b330a32a3d615794ae436",
+  "mathlib_rev": "a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9",
+  "change": "lean:Ideal.sInf_isPrime_of_isChain is deprecated: it now cites lean:Ideal.sInf_isPrime_of_isLEChain"
+ },
+ {
+  "file": "second-sylow-theorem.md",
+  "article_id": "af_7d8d25ac4e777bdd74493fbd",
+  "mathlib_rev": "a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9",
+  "change": "lean:Sylow.unique_of_normal is deprecated: it now cites lean:Sylow.uniqueOfNormal"
+ },
+ {
+  "file": "third-sylow-theorem.md",
+  "article_id": "af_5aa4e75cab828ea3f9dafa8b",
+  "mathlib_rev": "a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9",
+  "change": "lean:Sylow.unique_of_normal is deprecated: it now cites lean:Sylow.uniqueOfNormal"
  }
 ]

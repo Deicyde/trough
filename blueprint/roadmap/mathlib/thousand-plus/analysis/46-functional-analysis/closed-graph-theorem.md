@@ -25,8 +25,8 @@ LinearMap.continuous_of_isClosed_graph.{u_1, u_3, u_5} {𝕜 : Type u_1} [Nontri
 ## Sources
 
 - [Mathlib documentation: `LinearMap.continuous_of_isClosed_graph`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/Banach.html#LinearMap.continuous_of_isClosed_graph)
-- [Source of `LinearMap.continuous_of_isClosed_graph` in Mathlib/Analysis/Normed/Operator/Banach.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Normed/Operator/Banach.lean#L545)
-- [1000+ theorems list: Q1068085](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1312)
+- [Source of `LinearMap.continuous_of_isClosed_graph` in Mathlib/Analysis/Normed/Operator/Banach.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Normed/Operator/Banach.lean#L552)
+- [1000+ theorems list: Q1068085](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1312)
 - [1000+ theorems project: Q1068085](https://1000-plus.github.io/all.html?length=-1#Q1068085)
 - [Wikipedia: Closed graph theorem](https://en.wikipedia.org/wiki/Closed_graph_theorem)
 - [Wikidata: Q1068085](https://www.wikidata.org/wiki/Q1068085)

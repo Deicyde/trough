@@ -37,5 +37,5 @@ polynomialFunctions_closure_eq_top (a b : ℝ) :
 ## Sources
 
 - [Mathlib documentation: `polynomialFunctions_closure_eq_top`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/ContinuousMap/Weierstrass.html#polynomialFunctions_closure_eq_top)
-- [Source of `polynomialFunctions_closure_eq_top` in Mathlib/Topology/ContinuousMap/Weierstrass.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/ContinuousMap/Weierstrass.lean#L44)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Sequences and series of functions](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L356)
+- [Source of `polynomialFunctions_closure_eq_top` in Mathlib/Topology/ContinuousMap/Weierstrass.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Topology/ContinuousMap/Weierstrass.lean#L44)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Sequences and series of functions](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L356)

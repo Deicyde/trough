@@ -13,5 +13,5 @@ Complex.sin (z : ℂ) : ℂ
 ## Sources
 
 - [Mathlib documentation: `Complex.sin`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Trigonometric.html#Complex.sin)
-- [Source of `Complex.sin` in Mathlib/Analysis/Complex/Trigonometric.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Complex/Trigonometric.lean#L26)
-- [Mathlib undergraduate list: Single Variable Complex Analysis › Complex-valued series › extension of trigonometric functions to the complex plane](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L377)
+- [Source of `Complex.sin` in Mathlib/Analysis/Complex/Trigonometric.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Complex/Trigonometric.lean#L26)
+- [Mathlib undergraduate list: Single Variable Complex Analysis › Complex-valued series › extension of trigonometric functions to the complex plane](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L377)

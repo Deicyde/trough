@@ -23,8 +23,8 @@ Subgroup.isFreeGroupOfIsFreeGroup.{u} {G : Type u} [Group G] [IsFreeGroup G] (H 
 ## Sources
 
 - [Mathlib documentation: `Subgroup.isFreeGroupOfIsFreeGroup`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/FreeGroup/NielsenSchreier.html#Subgroup.isFreeGroupOfIsFreeGroup)
-- [Source of `Subgroup.isFreeGroupOfIsFreeGroup` in Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean#L326)
-- [1000+ theorems list: Q1259814](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1579)
+- [Source of `Subgroup.isFreeGroupOfIsFreeGroup` in Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean#L326)
+- [1000+ theorems list: Q1259814](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1579)
 - [1000+ theorems project: Q1259814](https://1000-plus.github.io/all.html?length=-1#Q1259814)
 - [Wikipedia: Nielsen–Schreier theorem](https://en.wikipedia.org/wiki/Nielsen%E2%80%93Schreier_theorem)
 - [Wikidata: Q1259814](https://www.wikidata.org/wiki/Q1259814)

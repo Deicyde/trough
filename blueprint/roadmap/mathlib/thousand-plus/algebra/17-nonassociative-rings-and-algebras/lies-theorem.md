@@ -44,8 +44,8 @@ LieModule.exists_nontrivial_weightSpace_of_isSolvable.{u_1, u_2, u_3} (k : Type 
 ## Sources
 
 - [Mathlib documentation: `LieModule.exists_nontrivial_weightSpace_of_isSolvable`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Lie/LieTheorem.html#LieModule.exists_nontrivial_weightSpace_of_isSolvable)
-- [Source of `LieModule.exists_nontrivial_weightSpace_of_isSolvable` in Mathlib/Algebra/Lie/LieTheorem.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Algebra/Lie/LieTheorem.lean#L234)
-- [1000+ theorems list: Q20971632](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L4204)
+- [Source of `LieModule.exists_nontrivial_weightSpace_of_isSolvable` in Mathlib/Algebra/Lie/LieTheorem.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Algebra/Lie/LieTheorem.lean#L234)
+- [1000+ theorems list: Q20971632](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L4204)
 - [1000+ theorems project: Q20971632](https://1000-plus.github.io/all.html?length=-1#Q20971632)
 - [Wikipedia: Lie's theorem](https://en.wikipedia.org/wiki/Lie's_theorem)
 - [Wikidata: Q20971632](https://www.wikidata.org/wiki/Q20971632)

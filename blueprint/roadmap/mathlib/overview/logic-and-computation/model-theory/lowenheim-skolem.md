@@ -27,9 +27,9 @@ FirstOrder.Language.exists_elementaryEmbedding_card_eq.{u, v, w, w'} (L : FirstO
 ## Sources
 
 - [Mathlib documentation: `FirstOrder.Language.exists_elementaryEmbedding_card_eq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/Satisfiability.html#FirstOrder.Language.exists_elementaryEmbedding_card_eq)
-- [Source of `FirstOrder.Language.exists_elementaryEmbedding_card_eq` in Mathlib/ModelTheory/Satisfiability.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/ModelTheory/Satisfiability.lean#L236)
-- [Mathlib overview: Logic and computation › Model theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L644)
-- [1000+ theorems list: Q1068283](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1316)
+- [Source of `FirstOrder.Language.exists_elementaryEmbedding_card_eq` in Mathlib/ModelTheory/Satisfiability.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/ModelTheory/Satisfiability.lean#L236)
+- [Mathlib overview: Logic and computation › Model theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L644)
+- [1000+ theorems list: Q1068283](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1316)
 - [1000+ theorems project: Q1068283](https://1000-plus.github.io/all.html?length=-1#Q1068283)
 - [Wikipedia: Löwenheim–Skolem theorem](https://en.wikipedia.org/wiki/L%C3%B6wenheim%E2%80%93Skolem_theorem)
 - [Wikidata: Q1068283](https://www.wikidata.org/wiki/Q1068283)

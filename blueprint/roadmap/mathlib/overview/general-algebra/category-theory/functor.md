@@ -145,5 +145,5 @@ morphisms are functors wrapped in a thin structure.
 ## Sources
 
 - [Mathlib documentation: `CategoryTheory.Functor`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Functor/Basic.html#CategoryTheory.Functor)
-- [Source of `CategoryTheory.Functor` in Mathlib/CategoryTheory/Functor/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/CategoryTheory/Functor/Basic.lean#L33)
-- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L5)
+- [Source of `CategoryTheory.Functor` in Mathlib/CategoryTheory/Functor/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/CategoryTheory/Functor/Basic.lean#L33)
+- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L5)

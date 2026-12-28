@@ -26,8 +26,8 @@ MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem.{u_1} {α : Type u_1}
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Dynamics/Ergodic/Conservative.html#MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem)
-- [Source of `MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem` in Mathlib/Dynamics/Ergodic/Conservative.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Dynamics/Ergodic/Conservative.lean#L154)
-- [1000+ theorems list: Q226014](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L247)
+- [Source of `MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem` in Mathlib/Dynamics/Ergodic/Conservative.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Dynamics/Ergodic/Conservative.lean#L154)
+- [1000+ theorems list: Q226014](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L247)
 - [1000+ theorems project: Q226014](https://1000-plus.github.io/all.html?length=-1#Q226014)
 - [Wikipedia: Poincaré recurrence theorem](https://en.wikipedia.org/wiki/Poincar%C3%A9_recurrence_theorem)
 - [Wikidata: Q226014](https://www.wikidata.org/wiki/Q226014)

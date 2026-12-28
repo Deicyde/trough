@@ -137,5 +137,5 @@ degree of an infinite extension and the index of an infinite-index subgroup are 
 ## Sources
 
 - [Mathlib documentation: `IsGalois.intermediateFieldEquivSubgroup`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Galois/Basic.html#IsGalois.intermediateFieldEquivSubgroup)
-- [Source of `IsGalois.intermediateFieldEquivSubgroup` in Mathlib/FieldTheory/Galois/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/FieldTheory/Galois/Basic.lean#L368)
-- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L134)
+- [Source of `IsGalois.intermediateFieldEquivSubgroup` in Mathlib/FieldTheory/Galois/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/FieldTheory/Galois/Basic.lean#L368)
+- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L134)

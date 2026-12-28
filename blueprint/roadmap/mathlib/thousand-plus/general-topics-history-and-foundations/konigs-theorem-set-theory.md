@@ -18,8 +18,8 @@ Cardinal.sum_lt_prod.{u_1, u_2} {ι : Type u_1} (f g : ι → Cardinal.{u_2})
 ## Sources
 
 - [Mathlib documentation: `Cardinal.sum_lt_prod`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Order.html#Cardinal.sum_lt_prod)
-- [Source of `Cardinal.sum_lt_prod` in Mathlib/SetTheory/Cardinal/Order.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/SetTheory/Cardinal/Order.lean#L543)
-- [1000+ theorems list: Q1077462](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1334)
+- [Source of `Cardinal.sum_lt_prod` in Mathlib/SetTheory/Cardinal/Order.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/SetTheory/Cardinal/Order.lean#L543)
+- [1000+ theorems list: Q1077462](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1334)
 - [1000+ theorems project: Q1077462](https://1000-plus.github.io/all.html?length=-1#Q1077462)
 - [Wikipedia: König's theorem (set theory)](https://en.wikipedia.org/wiki/K%C3%B6nig's_theorem_%28set_theory%29)
 - [Wikidata: Q1077462](https://www.wikidata.org/wiki/Q1077462)

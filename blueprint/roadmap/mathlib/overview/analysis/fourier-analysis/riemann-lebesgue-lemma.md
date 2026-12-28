@@ -7,34 +7,31 @@ Riemann-Lebesgue lemma for functions on a real inner-product space: the integral
 tendsto_integral_exp_inner_smul_cocompact.{u_1, u_2} {E : Type u_1} {V : Type u_2}
   [NormedAddCommGroup E] [NormedSpace ℂ E] (f : V → E) [NormedAddCommGroup V] [MeasurableSpace V]
   [BorelSpace V] [InnerProductSpace ℝ V] [FiniteDimensional ℝ V] :
-  Filter.Tendsto (fun w => ∫ (v : V), Real.fourierChar (-inner ℝ v w) • f v) (Filter.cocompact V)
-    (nhds 0)
+  Filter.Tendsto (FourierTransform.fourier f) (Filter.cocompact V) (nhds 0)
 ```
 
 ## Depends on
 
-- [Bochner integral](../measures-and-integral-calculus/part-01/bochner-integral.md)
 - [Borel sigma-algebra](../measures-and-integral-calculus/part-01/borel-sigma-algebra.md)
 - [Compactness in terms of filters](../../topology/general-topology/part-01/compactness-in-terms-of-filters.md)
-- [Cos (extension of trigonometric functions to the complex plane)](../../../undergraduate/single-variable-complex-analysis/complex-valued-series/extension-of-trigonometric-functions-to-the-comp/cos.md)
+- [Complex number](../../general-algebra/numbers/complex-number.md)
 - [Finite-dimensionality](../../linear-algebra/finite-dimensional-vector-spaces/finite-dimensionality.md)
 - [Inner product space, over $R$ or $C$](../hilbert-spaces/inner-product-space-over-r-or-c.md)
-- [Lebesgue measure (Measure theory)](../../../undergraduate/measures-and-integral-calculus/measure-theory/lebesgue-measure.md)
 
 ## Proof depends on
 
-- [Carathéodory's theorem (measure theory)](../../../thousand-plus/analysis/28-measure-and-integration/caratheodorys-theorem-measure-theory.md)
-- [Characteristic zero](../../general-algebra/field-theory/characteristic-zero.md)
-- [Completeness of R](../../../undergraduate/single-variable-real-analysis/topology-of-r/completeness-of-r.md)
-- [Field $\C$ of complex numbers](../../../undergraduate/ring-theory/field-theory/field-c-of-complex-numbers.md)
-- [Heine-Borel theorem (finite-dimensional normed spaces are proper)](../normed-vector-spaces-banach-spaces/heine-borel-theorem-finite-dimensional-normed-sp.md)
-- [Measurable function](../measures-and-integral-calculus/part-01/measurable-function.md)
-- [The Binomial Theorem](../../../hundred-theorems/part-02/the-binomial-theorem.md)
-- [The Triangle Inequality](../../../hundred-theorems/part-04/the-triangle-inequality.md)
-- [Uniformly continuous function](../../topology/uniform-notions/uniformly-continuous-function.md)
+- [Fourier transform as an integral](fourier-transform-as-an-integral.md)
+- [Fourier transforms](../../../undergraduate/distribution-calculus/tempered-distributions/fourier-transforms.md)
+- [Hausdorff space](../../topology/general-topology/part-01/hausdorff-space.md)
+- [Kernel of a linear map](../../../undergraduate/linear-algebra/fundamentals/kernel-of-a-linear-map.md)
+- [Quotient space (Fundamentals)](../../linear-algebra/fundamentals/quotient-space.md)
+- [Range of a linear map](../../../undergraduate/linear-algebra/fundamentals/range-of-a-linear-map.md)
+- [Schwartz space](../distribution-theory/schwartz-space.md)
+- [Topological module](../../topology/topological-algebra/topological-module.md)
+- [Topology on a normed vector space](../normed-vector-spaces-banach-spaces/topology-on-a-normed-vector-space.md)
 
 ## Sources
 
 - [Mathlib documentation: `tendsto_integral_exp_inner_smul_cocompact`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/RiemannLebesgueLemma.html#tendsto_integral_exp_inner_smul_cocompact)
-- [Source of `tendsto_integral_exp_inner_smul_cocompact` in Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean#L177)
-- [Mathlib overview: Analysis › Fourier analysis](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L387)
+- [Source of `tendsto_integral_exp_inner_smul_cocompact` in Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean#L96)
+- [Mathlib overview: Analysis › Fourier analysis](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L387)

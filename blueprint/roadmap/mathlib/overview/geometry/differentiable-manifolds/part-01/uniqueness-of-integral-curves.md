@@ -7,9 +7,9 @@ isMIntegralCurveOn_Ioo_eqOn_of_contMDiff_boundaryless.{u_1, u_2, u_3} {E : Type 
   [NormedAddCommGroup E] [NormedSpace ℝ E] {H : Type u_2} [TopologicalSpace H]
   {I : ModelWithCorners ℝ E H} {M : Type u_3} [TopologicalSpace M] [ChartedSpace H M]
   [IsManifold I 1 M] {γ γ' : ℝ → M} {v : (x : M) → TangentSpace I x} {t₀ : ℝ} [T2Space M] {a b : ℝ}
-  [BoundarylessManifold I M] (ht₀ : t₀ ∈ Set.Ioo a b)
-  (hv : ContMDiff I I.tangent 1 fun x => ⟨x, v x⟩) (hγ : IsMIntegralCurveOn γ v (Set.Ioo a b))
-  (hγ' : IsMIntegralCurveOn γ' v (Set.Ioo a b)) (h : γ t₀ = γ' t₀) : Set.EqOn γ γ' (Set.Ioo a b)
+  [BoundarylessManifold I M] (ht₀ : t₀ ∈ Set.Ioo a b) (hv : CMDiff 1 fun x => ⟨x, v x⟩)
+  (hγ : IsMIntegralCurveOn γ v (Set.Ioo a b)) (hγ' : IsMIntegralCurveOn γ' v (Set.Ioo a b))
+  (h : γ t₀ = γ' t₀) : Set.EqOn γ γ' (Set.Ioo a b)
 ```
 
 ## Depends on
@@ -31,5 +31,5 @@ isMIntegralCurveOn_Ioo_eqOn_of_contMDiff_boundaryless.{u_1, u_2, u_3} {E : Type 
 ## Sources
 
 - [Mathlib documentation: `isMIntegralCurveOn_Ioo_eqOn_of_contMDiff_boundaryless`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.html#isMIntegralCurveOn_Ioo_eqOn_of_contMDiff_boundaryless)
-- [Source of `isMIntegralCurveOn_Ioo_eqOn_of_contMDiff_boundaryless` in Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean#L228)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L457)
+- [Source of `isMIntegralCurveOn_Ioo_eqOn_of_contMDiff_boundaryless` in Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean#L228)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L457)

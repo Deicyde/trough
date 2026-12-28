@@ -20,8 +20,8 @@ Monotone.tendstoLocallyUniformly_of_forall_tendsto.{u_1, u_2, u_3} {ι : Type u_
 ## Sources
 
 - [Mathlib documentation: `Monotone.tendstoLocallyUniformly_of_forall_tendsto`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Dini.html#Monotone.tendstoLocallyUniformly_of_forall_tendsto)
-- [Source of `Monotone.tendstoLocallyUniformly_of_forall_tendsto` in Mathlib/Topology/UniformSpace/Dini.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/UniformSpace/Dini.lean#L52)
-- [1000+ theorems list: Q595466](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L611)
+- [Source of `Monotone.tendstoLocallyUniformly_of_forall_tendsto` in Mathlib/Topology/UniformSpace/Dini.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Topology/UniformSpace/Dini.lean#L52)
+- [1000+ theorems list: Q595466](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L611)
 - [1000+ theorems project: Q595466](https://1000-plus.github.io/all.html?length=-1#Q595466)
 - [Wikipedia: Dini's theorem](https://en.wikipedia.org/wiki/Dini's_theorem)
 - [Wikidata: Q595466](https://www.wikidata.org/wiki/Q595466)

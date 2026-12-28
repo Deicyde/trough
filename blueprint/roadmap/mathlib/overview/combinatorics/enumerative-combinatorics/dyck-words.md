@@ -15,5 +15,5 @@ DyckWord : Type
 ## Sources
 
 - [Mathlib documentation: `DyckWord`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Enumerative/DyckWord.html#DyckWord)
-- [Source of `DyckWord` in Mathlib/Combinatorics/Enumerative/DyckWord.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/Enumerative/DyckWord.lean#L62)
-- [Mathlib overview: Combinatorics › Enumerative combinatorics](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L507)
+- [Source of `DyckWord` in Mathlib/Combinatorics/Enumerative/DyckWord.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Combinatorics/Enumerative/DyckWord.lean#L62)
+- [Mathlib overview: Combinatorics › Enumerative combinatorics](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L507)

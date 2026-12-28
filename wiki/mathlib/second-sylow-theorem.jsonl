@@ -8,7 +8,7 @@
 {"subject": [{"type": "generic", "uri": "second-sylow-theorem.md", "location": {"quote": {"exact": "the stabilizer is the normalizer"}}}], "object": [{"location": {"declaration": "Sylow.stabilizer_eq_normalizer"}}]}
 {"subject": [{"type": "generic", "uri": "second-sylow-theorem.md", "location": {"quote": {"exact": "the number of Sylow subgroups is the index of the normalizer"}}}], "object": [{"location": {"declaration": "Sylow.card_eq_index_normalizer"}}]}
 {"subject": [{"type": "generic", "uri": "second-sylow-theorem.md", "location": {"quote": {"exact": "$n_p$ divides the index of $P$"}}}], "object": [{"location": {"declaration": "Sylow.card_dvd_index"}}]}
-{"subject": [{"type": "generic", "uri": "second-sylow-theorem.md", "location": {"quote": {"exact": "no other Sylow $p$-subgroup exists"}}}], "object": [{"location": {"declaration": "Sylow.unique_of_normal"}}]}
+{"subject": [{"type": "generic", "uri": "second-sylow-theorem.md", "location": {"quote": {"exact": "no other Sylow $p$-subgroup exists"}}}], "object": [{"location": {"declaration": "Sylow.uniqueOfNormal"}}]}
 {"subject": [{"type": "generic", "uri": "second-sylow-theorem.md", "location": {"quote": {"exact": "a Sylow $p$-subgroup that is the only one is normal"}}}], "object": [{"location": {"declaration": "Sylow.normal_of_subsingleton"}}]}
 {"subject": [{"type": "generic", "uri": "second-sylow-theorem.md", "location": {"quote": {"exact": "$G = N_G(P)\\,N$"}}}], "object": [{"location": {"declaration": "Sylow.normalizer_sup_eq_top"}}]}
 {"subject": [{"type": "generic", "uri": "second-sylow-theorem.md", "location": {"quote": {"exact": "$|X|$ is congruent modulo $p$ to the number of fixed points"}}}], "object": [{"location": {"declaration": "IsPGroup.card_modEq_card_fixedPoints"}}]}

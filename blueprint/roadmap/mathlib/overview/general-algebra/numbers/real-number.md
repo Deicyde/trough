@@ -133,6 +133,6 @@ complete linearly ordered fields.
 ## Sources
 
 - [Mathlib documentation: `Real`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/Real/Basic.html#Real)
-- [Source of `Real` in Mathlib/Basic/Real/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Basic/Real/Basic.lean#L32)
-- [Mathlib overview: General algebra › Numbers](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L25)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Real numbers](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L280)
+- [Source of `Real` in Mathlib/Basic/Real/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Basic/Real/Basic.lean#L32)
+- [Mathlib overview: General algebra › Numbers](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L25)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Real numbers](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L280)

@@ -18,5 +18,5 @@ Structomorph.{u, u_5, u_6} {H : Type u} [TopologicalSpace H] (G : StructureGroup
 ## Sources
 
 - [Mathlib documentation: `Structomorph`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/HasGroupoid.html#Structomorph)
-- [Source of `Structomorph` in Mathlib/Geometry/Manifold/HasGroupoid.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Geometry/Manifold/HasGroupoid.lean#L366)
-- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L472)
+- [Source of `Structomorph` in Mathlib/Geometry/Manifold/HasGroupoid.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Geometry/Manifold/HasGroupoid.lean#L366)
+- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L472)

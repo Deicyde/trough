@@ -15,5 +15,5 @@ GromovHausdorff.GHSpace : Type
 ## Sources
 
 - [Mathlib documentation: `GromovHausdorff.GHSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/GromovHausdorff.html#GromovHausdorff.GHSpace)
-- [Source of `GromovHausdorff.GHSpace` in Mathlib/Topology/MetricSpace/GromovHausdorff.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Topology/MetricSpace/GromovHausdorff.lean#L84)
-- [Mathlib overview: Topology › Metric spaces](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L270)
+- [Source of `GromovHausdorff.GHSpace` in Mathlib/Topology/MetricSpace/GromovHausdorff.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Topology/MetricSpace/GromovHausdorff.lean#L84)
+- [Mathlib overview: Topology › Metric spaces](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L270)

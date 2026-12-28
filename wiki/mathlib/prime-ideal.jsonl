@@ -20,5 +20,5 @@
 {"subject": [{"type": "generic", "uri": "prime-ideal.md", "location": {"quote": {"exact": "the kernel of a ring morphism into an integral domain is a prime ideal"}}}], "object": [{"location": {"declaration": "RingHom.ker_isPrime"}}]}
 {"subject": [{"type": "generic", "uri": "prime-ideal.md", "location": {"quote": {"exact": "$I$ is prime"}}}], "object": [{"location": {"declaration": "Ideal.isPrime_of_maximally_disjoint"}}]}
 {"subject": [{"type": "generic", "uri": "prime-ideal.md", "location": {"quote": {"exact": "every ideal disjoint from $S$ is contained in a prime ideal disjoint from $S$"}}}], "object": [{"location": {"declaration": "Ideal.exists_le_prime_disjoint"}}]}
-{"subject": [{"type": "generic", "uri": "prime-ideal.md", "location": {"quote": {"exact": "the intersection of a nonempty chain of prime ideals is prime"}}}], "object": [{"location": {"declaration": "Ideal.sInf_isPrime_of_isChain"}}]}
+{"subject": [{"type": "generic", "uri": "prime-ideal.md", "location": {"quote": {"exact": "the intersection of a nonempty chain of prime ideals is prime"}}}], "object": [{"location": {"declaration": "Ideal.sInf_isPrime_of_isLEChain"}}]}
 {"subject": [{"type": "generic", "uri": "prime-ideal.md", "location": {"quote": {"exact": "The resulting ring $R_P$ is a local ring"}}}], "object": [{"location": {"declaration": "Localization.AtPrime.isLocalRing"}}]}

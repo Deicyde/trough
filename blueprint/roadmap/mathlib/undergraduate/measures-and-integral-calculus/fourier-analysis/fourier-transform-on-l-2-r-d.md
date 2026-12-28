@@ -27,5 +27,5 @@ MeasureTheory.Lp.fourierTransformₗᵢ.{u_1, u_2} (E : Type u_1) (F : Type u_2)
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.Lp.fourierTransformₗᵢ`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/LpSpace.html#MeasureTheory.Lp.fourierTransform%E2%82%97%E1%B5%A2)
-- [Source of `MeasureTheory.Lp.fourierTransformₗᵢ` in Mathlib/Analysis/Fourier/LpSpace.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Analysis/Fourier/LpSpace.lean#L47)
-- [Mathlib undergraduate list: Measures and integral calculus › Fourier analysis](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/undergrad.yaml#L539)
+- [Source of `MeasureTheory.Lp.fourierTransformₗᵢ` in Mathlib/Analysis/Fourier/LpSpace.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Analysis/Fourier/LpSpace.lean#L51)
+- [Mathlib undergraduate list: Measures and integral calculus › Fourier analysis](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/undergrad.yaml#L539)

@@ -19,8 +19,8 @@ Nat.Partrec.Code.smn :
 ## Sources
 
 - [Mathlib documentation: `Nat.Partrec.Code.smn`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/PartrecCode.html#Nat.Partrec.Code.smn)
-- [Source of `Nat.Partrec.Code.smn` in Mathlib/Computability/PartrecCode.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Computability/PartrecCode.lean#L520)
-- [1000+ theorems list: Q1766814](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/1000.yaml#L1889)
+- [Source of `Nat.Partrec.Code.smn` in Mathlib/Computability/PartrecCode.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Computability/PartrecCode.lean#L520)
+- [1000+ theorems list: Q1766814](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/1000.yaml#L1889)
 - [1000+ theorems project: Q1766814](https://1000-plus.github.io/all.html?length=-1#Q1766814)
 - [Wikipedia: Smn theorem](https://en.wikipedia.org/wiki/Smn_theorem)
 - [Wikidata: Q1766814](https://www.wikidata.org/wiki/Q1766814)

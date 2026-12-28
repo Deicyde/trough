@@ -60,7 +60,7 @@ $p$-subgroup; this follows by combining the statement above with the fact that
   $[G : P] = m$.
 - **Normality.** A Sylow $p$-subgroup is normal exactly when it is the only one. If $P$ is normal,
   conjugation fixes it, and transitivity shows that
-  [no other Sylow $p$-subgroup exists](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Sylow.html#Sylow.unique_of_normal); conversely,
+  [no other Sylow $p$-subgroup exists](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Sylow.html#Sylow.uniqueOfNormal); conversely,
   [a Sylow $p$-subgroup that is the only one is normal](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Sylow.html#Sylow.normal_of_subsingleton), since
   each conjugate of it is again a Sylow $p$-subgroup.
 - **Frattini's argument.** If $N$ is a normal subgroup of $G$ and $P$ is a Sylow $p$-subgroup of $N$,
@@ -119,5 +119,5 @@ normalizer needs none), while Frattini's argument asks for it only in the normal
 ## Sources
 
 - [Mathlib documentation: `Sylow.isPretransitive_of_finite`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Sylow.html#Sylow.isPretransitive_of_finite)
-- [Source of `Sylow.isPretransitive_of_finite` in Mathlib/GroupTheory/Sylow.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/GroupTheory/Sylow.lean#L346)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L61)
+- [Source of `Sylow.isPretransitive_of_finite` in Mathlib/GroupTheory/Sylow.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/GroupTheory/Sylow.lean#L346)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L61)

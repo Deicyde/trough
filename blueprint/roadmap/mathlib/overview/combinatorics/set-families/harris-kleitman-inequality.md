@@ -20,5 +20,5 @@ IsLowerSet.le_card_inter_finset.{u_1} {α : Type u_1} [DecidableEq α] {𝒜 ℬ
 ## Sources
 
 - [Mathlib documentation: `IsLowerSet.le_card_inter_finset`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/HarrisKleitman.html#IsLowerSet.le_card_inter_finset)
-- [Source of `IsLowerSet.le_card_inter_finset` in Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean#L91)
-- [Mathlib overview: Combinatorics › Set families](https://github.com/leanprover-community/mathlib4/blob/b77e4ef1570993e0b0c8bc181b609e31269377a4/docs/overview.yaml#L511)
+- [Source of `IsLowerSet.le_card_inter_finset` in Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean#L91)
+- [Mathlib overview: Combinatorics › Set families](https://github.com/leanprover-community/mathlib4/blob/a75e65fc89ab867c3d7046a4b7bf28f7ce57eff9/docs/overview.yaml#L511)
