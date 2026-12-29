@@ -33,4 +33,4 @@ Formalized as [`KLDiv_add_le_KLDiv_of_indep`](https://teorth.github.io/pfr/docs/
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/further_improvement.tex, line 56](https://github.com/teorth/pfr/blob/f494b1178185ae80757f60a08276e1b2fbdbc66f/blueprint/src/chapter/further_improvement.tex#L56)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/further_improvement.tex, line 56](https://github.com/teorth/pfr/blob/52454fd707e7257b7c404423193ea2531c6509ff/blueprint/src/chapter/further_improvement.tex#L56)

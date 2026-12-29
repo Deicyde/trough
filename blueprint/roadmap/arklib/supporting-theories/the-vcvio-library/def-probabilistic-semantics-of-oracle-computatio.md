@@ -19,4 +19,4 @@ Formalized as [`evalDist`](https://verified-zkevm.github.io/ArkLib/docs/find/#do
 
 ## Sources
 
-- [ArkLib blueprint: vcv/defs.tex, line 71](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/vcv/defs.tex#L71)
+- [ArkLib blueprint: vcv/defs.tex, line 71](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/blueprint/src/vcv/defs.tex#L71)

@@ -21,4 +21,4 @@ Stated as [`Interactive.DuplexSponge.prEvent_nativeWordGameThen_word_le_challeng
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/dsfs/soundness.tex, line 259](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/oracle_reductions/dsfs/soundness.tex#L259)
+- [ArkLib blueprint: oracle_reductions/dsfs/soundness.tex, line 259](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/blueprint/src/oracle_reductions/dsfs/soundness.tex#L259)

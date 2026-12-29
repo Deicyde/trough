@@ -35,4 +35,4 @@ Formalized as [`rdist_add_rdist_add_condMutual_eq`](https://teorth.github.io/pfr
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy_pfr.tex, line 79](https://github.com/teorth/pfr/blob/f494b1178185ae80757f60a08276e1b2fbdbc66f/blueprint/src/chapter/entropy_pfr.tex#L79)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy_pfr.tex, line 79](https://github.com/teorth/pfr/blob/52454fd707e7257b7c404423193ea2531c6509ff/blueprint/src/chapter/entropy_pfr.tex#L79)

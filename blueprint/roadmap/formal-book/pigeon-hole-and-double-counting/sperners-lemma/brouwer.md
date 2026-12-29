@@ -38,4 +38,4 @@ Formalized as [`chapter28.brouwer_fixed_point_2d`](https://mo271.github.io/Forma
 
 ## Sources
 
-- [Formal Book blueprint: chapter/chapter28.tex, line 368](https://github.com/mo271/FormalBook/blob/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8/blueprint/src/chapter/chapter28.tex#L368)
+- [Formal Book blueprint: chapter/chapter28.tex, line 368](https://github.com/mo271/FormalBook/blob/f135196bfadc453efdf79866659d66c1e75406bc/blueprint/src/chapter/chapter28.tex#L368)

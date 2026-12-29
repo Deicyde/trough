@@ -140,4 +140,4 @@ Stated as [`chapter3.binomials_coefficients_never_powers`](https://mo271.github.
 
 ## Sources
 
-- [Formal Book blueprint: chapter/chapter03.tex, line 18](https://github.com/mo271/FormalBook/blob/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8/blueprint/src/chapter/chapter03.tex#L18)
+- [Formal Book blueprint: chapter/chapter03.tex, line 18](https://github.com/mo271/FormalBook/blob/f135196bfadc453efdf79866659d66c1e75406bc/blueprint/src/chapter/chapter03.tex#L18)

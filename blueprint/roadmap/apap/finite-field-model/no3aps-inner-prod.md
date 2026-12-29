@@ -28,4 +28,4 @@ Formalized as [`ThreeAPFree.wInner_one_mu_ddconv_mu_mu_two_smul_mu`](https://yae
 
 ## Sources
 
-- [Kelley-Meka bound blueprint: chapter/ff.tex, line 176](https://github.com/YaelDillies/apap/blob/ca703d2781333f2896032807a09c42fd6d792430/blueprint/src/chapter/ff.tex#L176)
+- [Kelley-Meka bound blueprint: chapter/ff.tex, line 176](https://github.com/YaelDillies/apap/blob/04de0e7386c0cab0403ae00a1253f78f53b3d0e8/blueprint/src/chapter/ff.tex#L176)

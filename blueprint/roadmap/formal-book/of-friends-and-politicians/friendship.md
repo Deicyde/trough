@@ -72,4 +72,4 @@ Stated as [`chapter44.friendship_theorem`](https://mo271.github.io/FormalBook/do
 
 ## Sources
 
-- [Formal Book blueprint: chapter/chapter44.tex, line 3](https://github.com/mo271/FormalBook/blob/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8/blueprint/src/chapter/chapter44.tex#L3)
+- [Formal Book blueprint: chapter/chapter44.tex, line 3](https://github.com/mo271/FormalBook/blob/f135196bfadc453efdf79866659d66c1e75406bc/blueprint/src/chapter/chapter44.tex#L3)

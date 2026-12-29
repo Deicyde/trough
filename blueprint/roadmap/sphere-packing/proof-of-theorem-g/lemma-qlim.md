@@ -54,4 +54,4 @@ Formalized as [`FmodG_rightLimitAt_zero`](https://thefundamentaltheor3m.github.i
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modform-ineq.tex, line 155](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modform-ineq.tex#L155)
+- [Sphere packing in dimension 8 blueprint: subsections/modform-ineq.tex, line 155](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/modform-ineq.tex#L155)

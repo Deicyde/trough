@@ -27,4 +27,4 @@ Formalized as [`Θ₂`](https://thefundamentaltheor3m.github.io/Sphere-Packing-L
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 336](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modular-forms.tex#L336)
+- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 336](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/modular-forms.tex#L336)

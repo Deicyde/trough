@@ -35,4 +35,4 @@ Stated as [`ch04.lemma₁`](https://mo271.github.io/FormalBook/docs/find/#doc/ch
 
 ## Sources
 
-- [Formal Book blueprint: chapter/chapter04.tex, line 3](https://github.com/mo271/FormalBook/blob/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8/blueprint/src/chapter/chapter04.tex#L3)
+- [Formal Book blueprint: chapter/chapter04.tex, line 3](https://github.com/mo271/FormalBook/blob/f135196bfadc453efdf79866659d66c1e75406bc/blueprint/src/chapter/chapter04.tex#L3)

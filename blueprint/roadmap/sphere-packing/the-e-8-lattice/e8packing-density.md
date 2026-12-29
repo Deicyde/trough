@@ -25,4 +25,4 @@ Formalized as [`E8Packing_density`](https://thefundamentaltheor3m.github.io/Sphe
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/E8-defs.tex, line 110](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/E8-defs.tex#L110)
+- [Sphere packing in dimension 8 blueprint: subsections/E8-defs.tex, line 110](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/E8-defs.tex#L110)

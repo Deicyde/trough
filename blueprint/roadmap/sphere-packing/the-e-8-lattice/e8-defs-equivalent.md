@@ -31,4 +31,4 @@ Formalized as [`span_E8Matrix`](https://thefundamentaltheor3m.github.io/Sphere-P
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/E8-defs.tex, line 42](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/E8-defs.tex#L42)
+- [Sphere packing in dimension 8 blueprint: subsections/E8-defs.tex, line 42](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/E8-defs.tex#L42)

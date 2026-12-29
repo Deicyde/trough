@@ -42,4 +42,4 @@ Formalized as [`TileStructure.Forest.𝔗_subset_𝔖₀`](https://fpvandoorn.gi
 
 ## Sources
 
-- [Carleson's theorem blueprint: chapter/main.tex, line 5360](https://github.com/fpvandoorn/carleson/blob/e91a52f1c5450c5fae788716d161ccddac6f4391/blueprint/src/chapter/main.tex#L5360)
+- [Carleson's theorem blueprint: chapter/main.tex, line 5360](https://github.com/fpvandoorn/carleson/blob/1e6035263958c4f205ad23aec2de548c7fa01f64/blueprint/src/chapter/main.tex#L5360)

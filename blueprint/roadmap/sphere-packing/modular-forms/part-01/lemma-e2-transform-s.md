@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: E₂_transform
+lean: E₂_S_transform
 statement: formalized
 proof: formalized
 ---
@@ -24,8 +24,8 @@ This is exercise 1.2.8 of (4).
 
 ## Lean
 
-Formalized as [`E₂_transform`](https://thefundamentaltheor3m.github.io/Sphere-Packing-Lean/docs/find/#doc/E₂_transform).
+Formalized as [`E₂_S_transform`](https://thefundamentaltheor3m.github.io/Sphere-Packing-Lean/docs/find/#doc/E₂_S_transform).
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 178](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modular-forms.tex#L178)
+- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 178](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/modular-forms.tex#L178)

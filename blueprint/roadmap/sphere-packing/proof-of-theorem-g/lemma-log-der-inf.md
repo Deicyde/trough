@@ -32,4 +32,4 @@ Formalized as [`logderiv_tendsto_of_div_exp_tendsto`](https://thefundamentaltheo
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modform-ineq.tex, line 181](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modform-ineq.tex#L181)
+- [Sphere packing in dimension 8 blueprint: subsections/modform-ineq.tex, line 181](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/modform-ineq.tex#L181)

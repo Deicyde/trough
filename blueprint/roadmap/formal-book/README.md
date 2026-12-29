@@ -4,7 +4,7 @@
 
 > A collaborative, work-in-progress attempt to formalize [Proofs from THE BOOK](https://link.springer.com/book/10.1007/978-3-662-57265-8) using [Lean4](https://leanprover.github.io/lean4/doc/whatIsLean.html).
 
-Its blueprint, read at commit [4e276c1f](https://github.com/mo271/FormalBook/tree/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8) (2026-12-18): one article for each of its 66 nodes whose Lean declarations it names and marks formalized, or in Mathlib. Its other 127 nodes have no article, and a section of only those is left out: the map records what the project contains, not what it plans. A statement for which the blueprint marks no proof `\leanok` says so. Dependencies are the blueprint's `\uses`: a statement's under *Depends on*, a proof's under *Proof depends on*.
+Its blueprint, read at commit [f135196b](https://github.com/mo271/FormalBook/tree/f135196bfadc453efdf79866659d66c1e75406bc) (2026-12-29): one article for each of its 67 nodes whose Lean declarations it names and marks formalized, or in Mathlib. Its other 126 nodes have no article, and a section of only those is left out: the map records what the project contains, not what it plans. A statement for which the blueprint marks no proof `\leanok` says so. Dependencies are the blueprint's `\uses`: a statement's under *Depends on*, a proof's under *Proof depends on*.
 
 The text is the blueprint's, under its Apache-2.0 license: each page has a section's prose, remarks and examples in the blueprint's order, with each node's statement and proof where the node stands.
 
@@ -21,5 +21,6 @@ The text is the blueprint's, under its Apache-2.0 license: each page has a secti
 - [In praise of inequalities](in-praise-of-inequalities/README.md)
 - [Pigeon-hole and double counting](pigeon-hole-and-double-counting/README.md)
 - [Three famous theorems on finite sets](three-famous-theorems-on-finite-sets/README.md)
+- [The chromatic number of Kneser graphs](the-chromatic-number-of-kneser-graphs/README.md)
 - [Of friends and politicians](of-friends-and-politicians/README.md)
 - [Probability makes counting (sometimes) easy](probability-makes-counting-sometimes-easy/README.md)

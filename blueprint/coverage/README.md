@@ -10,7 +10,7 @@ Each library is a row. A mapped library has one row per source it is mapped from
 | Mathlib / 1000+ theorems | `DECOMPOSED` | [222 of 1,199 list items](../roadmap/mathlib/thousand-plus/README.md) in Mathlib, one article per concept. |
 | Fermat's Last Theorem (Imperial) | `DECOMPOSED` | [172 blueprint nodes in Lean](../roadmap/flt/README.md), one article per node. |
 | PNT+ | `DECOMPOSED` | [383 blueprint nodes in Lean](../roadmap/pnt-plus/README.md), one article per node. |
-| Polynomial Freiman-Ruzsa | `DECOMPOSED` | [213 blueprint nodes in Lean](../roadmap/pfr/README.md), one article per node. |
+| Polynomial Freiman-Ruzsa | `DECOMPOSED` | [216 blueprint nodes in Lean](../roadmap/pfr/README.md), one article per node. |
 | Equational Theories | `DECOMPOSED` | [137 blueprint nodes in Lean](../roadmap/equational-theories/README.md), one article per node. |
 | Strong PNT (Math Inc) | `DECOMPOSED` | [615 blueprint nodes in Lean](../roadmap/strongpnt/README.md), one article per node. |
 | Carleson's theorem | `DECOMPOSED` | [179 blueprint nodes in Lean](../roadmap/carleson/README.md), one article per node. |
@@ -27,7 +27,7 @@ Each library is a row. A mapped library has one row per source it is mapped from
 | Lower bounds for hypothesis testing | `DECOMPOSED` | [180 blueprint nodes in Lean](../roadmap/testing-lower-bounds/README.md), one article per node. |
 | MIP* = RE | `DECOMPOSED` | [667 blueprint nodes in Lean](../roadmap/mip-re/README.md), one article per node. |
 | ArkLib | `DECOMPOSED` | [313 blueprint nodes in Lean](../roadmap/arklib/README.md), one article per node. |
-| Formal Book | `DECOMPOSED` | [66 blueprint nodes in Lean](../roadmap/formal-book/README.md), one article per node. |
+| Formal Book | `DECOMPOSED` | [67 blueprint nodes in Lean](../roadmap/formal-book/README.md), one article per node. |
 | Toric varieties | `DECOMPOSED` | [66 blueprint nodes in Lean](../roadmap/toric/README.md), one article per node. |
 | Tau Ceti | `DECOMPOSED` | [4,014 articles on 5,619 declarations](../roadmap/tauceti/README.md) its roadmaps' statuses name or its docstrings name as results, the forms of one result in one article. |
 | Formal Frontier / Adic modules | `DECOMPOSED` | [1 highlight of its formalization.yaml](../roadmap/formal-frontier/commutative-algebra/adic-modules/README.md) whose declarations the scan finds in the linked file, one article each. |

@@ -13,7 +13,7 @@ Away from the paired case the normal test implies $w\cdot QS\ge q+E$.
 ## Depends on
 
 - [Tabulated scores](lem-scores.md)
-- [Copositivity certificate](../../quadratic-forms-on-a-box/thm-polar-bound.md)
+- [Nonnegativity on the box](../../quadratic-forms-on-a-box/thm-polar-bound.md)
 - [charts](../../the-reduction/two-alignment-charts/def-charts.md)
 
 ## Proof
@@ -32,4 +32,4 @@ Formalized as [`Cayley.Projective.ordinary`](https://jcreedcmu.github.io/Noperth
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 127](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/certificates.tex#L127)
+- [Noperthedron blueprint: chapters/certificates.tex, line 127](https://github.com/jcreedcmu/Noperthedron/blob/5ed2491642ba6eb31050116ce291229b2af6e2fb/blueprint/src/chapters/certificates.tex#L127)

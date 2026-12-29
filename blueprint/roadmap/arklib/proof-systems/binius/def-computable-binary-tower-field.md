@@ -26,4 +26,4 @@ Formalized as [`ConcreteBinaryTower.instFieldConcrete`](https://verified-zkevm.g
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/binius.tex, line 52](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/proof_systems/binius.tex#L52)
+- [ArkLib blueprint: proof_systems/binius.tex, line 52](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/blueprint/src/proof_systems/binius.tex#L52)

@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: Cayley.Polar.cube, Cayley.Polar.real_cube, Cayley.Polar.cube_nonneg
+lean: Cayley.Polar.cube, Cayley.Polar.real_cube, Cayley.Polar.cube_eval
 statement: formalized
 proof: formalized
 ---
@@ -20,8 +20,8 @@ In normalized coordinates $t\in[-1,1]$ interpolate between endpoints with weight
 
 ## Lean
 
-Formalized as [`Cayley.Polar.cube`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Polar.cube), [`Cayley.Polar.real_cube`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Polar.real_cube), [`Cayley.Polar.cube_nonneg`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Polar.cube_nonneg).
+Formalized as [`Cayley.Polar.cube`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Polar.cube), [`Cayley.Polar.real_cube`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Polar.real_cube), [`Cayley.Polar.cube_eval`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Polar.cube_eval).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/polybounds.tex, line 39](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/polybounds.tex#L39)
+- [Noperthedron blueprint: chapters/polybounds.tex, line 39](https://github.com/jcreedcmu/Noperthedron/blob/5ed2491642ba6eb31050116ce291229b2af6e2fb/blueprint/src/chapters/polybounds.tex#L39)

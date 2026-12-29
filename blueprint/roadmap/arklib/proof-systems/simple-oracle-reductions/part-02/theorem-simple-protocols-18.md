@@ -19,4 +19,4 @@ Stated as [`CheckClaim.oracleReduction_completeness`](https://verified-zkevm.git
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/simple_protocols.tex, line 400](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/proof_systems/simple_protocols.tex#L400)
+- [ArkLib blueprint: proof_systems/simple_protocols.tex, line 400](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/blueprint/src/proof_systems/simple_protocols.tex#L400)

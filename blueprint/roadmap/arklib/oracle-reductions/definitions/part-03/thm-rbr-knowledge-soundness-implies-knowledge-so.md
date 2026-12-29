@@ -21,4 +21,4 @@ Stated as [`Verifier.GuardedForm.knowledgeSoundness_of_rbrKnowledgeSoundness`](h
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 930](https://github.com/Verified-zkEVM/ArkLib/blob/0dff5590c8f90e4849782d922f5b28b5704fdad9/blueprint/src/oracle_reductions/defs.tex#L930)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 930](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/blueprint/src/oracle_reductions/defs.tex#L930)

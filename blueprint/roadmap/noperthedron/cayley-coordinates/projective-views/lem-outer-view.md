@@ -24,4 +24,4 @@ Formalized as [`Cayley.Projective.view_square`](https://jcreedcmu.github.io/Nope
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/cayley.tex, line 114](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/cayley.tex#L114)
+- [Noperthedron blueprint: chapters/cayley.tex, line 114](https://github.com/jcreedcmu/Noperthedron/blob/5ed2491642ba6eb31050116ce291229b2af6e2fb/blueprint/src/chapters/cayley.tex#L114)

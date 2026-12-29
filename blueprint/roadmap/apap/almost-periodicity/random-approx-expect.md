@@ -72,4 +72,4 @@ Formalized as [`AlmostPeriodicity.lemma28`](https://yaeldillies.github.io/apap/d
 
 ## Sources
 
-- [Kelley-Meka bound blueprint: chapter/ap.tex, line 54](https://github.com/YaelDillies/apap/blob/ca703d2781333f2896032807a09c42fd6d792430/blueprint/src/chapter/ap.tex#L54)
+- [Kelley-Meka bound blueprint: chapter/ap.tex, line 54](https://github.com/YaelDillies/apap/blob/04de0e7386c0cab0403ae00a1253f78f53b3d0e8/blueprint/src/chapter/ap.tex#L54)

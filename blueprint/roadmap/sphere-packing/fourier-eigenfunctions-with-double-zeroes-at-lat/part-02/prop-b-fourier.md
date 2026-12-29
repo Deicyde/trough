@@ -32,4 +32,4 @@ Formalized as [`MagicFunction.b.Fourier.eig_b`](https://thefundamentaltheor3m.gi
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 705](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/construct-a-b.tex#L705)
+- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 705](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/construct-a-b.tex#L705)

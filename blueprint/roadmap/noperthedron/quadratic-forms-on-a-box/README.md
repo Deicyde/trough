@@ -14,5 +14,5 @@ $$
 At contact subtract $d\hat S$ from this vector and replace the factor $2\rho$ in the margin by $\alpha \rho'+\beta \rho$. The checker applies $B_j$ once and uses the resulting vector for both dot products.
 
 - [Corner interpolation](lem-lift-cube.md)
-- [Packed corner pairs](lem-polar-packed.md)
-- [Copositivity certificate](thm-polar-bound.md)
+- [Packed Bernstein coefficients](lem-polar-packed.md)
+- [Nonnegativity on the box](thm-polar-bound.md)

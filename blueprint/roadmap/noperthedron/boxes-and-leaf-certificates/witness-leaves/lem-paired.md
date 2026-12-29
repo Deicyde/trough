@@ -16,7 +16,7 @@ In a box meeting $\rho=0$, suppose $S$ is a vertex and $B_jS$ is its known paire
 - [tau_pair](../../the-reduction/step-b-the-relative-rotation/lem-tau-pair.md)
 - [Rodrigues form](../../cayley-coordinates/lem-cayley-rodrigues.md)
 - [faces](../../the-reduction/blowing-up-the-alignments/def-faces.md)
-- [Copositivity certificate](../../quadratic-forms-on-a-box/thm-polar-bound.md)
+- [Nonnegativity on the box](../../quadratic-forms-on-a-box/thm-polar-bound.md)
 
 ## Proof
 
@@ -41,4 +41,4 @@ Formalized as [`Cayley.Checker.contact`](https://jcreedcmu.github.io/Noperthedro
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 146](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/certificates.tex#L146)
+- [Noperthedron blueprint: chapters/certificates.tex, line 146](https://github.com/jcreedcmu/Noperthedron/blob/5ed2491642ba6eb31050116ce291229b2af6e2fb/blueprint/src/chapters/certificates.tex#L146)

@@ -52,4 +52,4 @@ Formalized as [`sub_mem_symmGroup`](https://teorth.github.io/pfr/docs/find/#doc/
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/100_percent.tex, line 16](https://github.com/teorth/pfr/blob/f494b1178185ae80757f60a08276e1b2fbdbc66f/blueprint/src/chapter/100_percent.tex#L16)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/100_percent.tex, line 16](https://github.com/teorth/pfr/blob/52454fd707e7257b7c404423193ea2531c6509ff/blueprint/src/chapter/100_percent.tex#L16)

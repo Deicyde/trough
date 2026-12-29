@@ -24,4 +24,4 @@ Formalized as [`Cayley.Checker.certified_split`](https://jcreedcmu.github.io/Nop
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/main.tex, line 84](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/main.tex#L84)
+- [Noperthedron blueprint: chapters/main.tex, line 84](https://github.com/jcreedcmu/Noperthedron/blob/5ed2491642ba6eb31050116ce291229b2af6e2fb/blueprint/src/chapters/main.tex#L84)

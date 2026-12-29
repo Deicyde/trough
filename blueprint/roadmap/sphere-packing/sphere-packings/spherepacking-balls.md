@@ -23,4 +23,4 @@ Formalized as [`SpherePacking.balls`](https://thefundamentaltheor3m.github.io/Sp
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/sphere-packings.tex, line 11](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/sphere-packings.tex#L11)
+- [Sphere packing in dimension 8 blueprint: subsections/sphere-packings.tex, line 11](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/sphere-packings.tex#L11)

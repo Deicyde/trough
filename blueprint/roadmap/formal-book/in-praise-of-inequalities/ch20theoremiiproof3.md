@@ -58,4 +58,4 @@ Formalized as [`harmonic_geometric_arithmetic₃`](https://mo271.github.io/Forma
 
 ## Sources
 
-- [Formal Book blueprint: chapter/chapter20.tex, line 118](https://github.com/mo271/FormalBook/blob/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8/blueprint/src/chapter/chapter20.tex#L118)
+- [Formal Book blueprint: chapter/chapter20.tex, line 118](https://github.com/mo271/FormalBook/blob/f135196bfadc453efdf79866659d66c1e75406bc/blueprint/src/chapter/chapter20.tex#L118)

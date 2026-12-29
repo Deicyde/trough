@@ -30,4 +30,4 @@ Formalized as [`Cayley.not_rupPair_of_sep`](https://jcreedcmu.github.io/Noperthe
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/prelims.tex, line 75](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/prelims.tex#L75)
+- [Noperthedron blueprint: chapters/prelims.tex, line 75](https://github.com/jcreedcmu/Noperthedron/blob/5ed2491642ba6eb31050116ce291229b2af6e2fb/blueprint/src/chapters/prelims.tex#L75)

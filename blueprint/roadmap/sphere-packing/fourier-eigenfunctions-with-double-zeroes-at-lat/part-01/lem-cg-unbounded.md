@@ -28,4 +28,4 @@ Formalized as [`Complex.integral_boundary_unbounded_rect_eq_zero_of_differentiab
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 361](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/construct-a-b.tex#L361)
+- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 361](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/construct-a-b.tex#L361)

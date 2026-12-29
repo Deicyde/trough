@@ -51,4 +51,4 @@ Stated as [`book.quadratic_reciprocity.mult_cyclic`](https://mo271.github.io/For
 
 ## Sources
 
-- [Formal Book blueprint: chapter/chapter05.tex, line 122](https://github.com/mo271/FormalBook/blob/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8/blueprint/src/chapter/chapter05.tex#L122)
+- [Formal Book blueprint: chapter/chapter05.tex, line 122](https://github.com/mo271/FormalBook/blob/f135196bfadc453efdf79866659d66c1e75406bc/blueprint/src/chapter/chapter05.tex#L122)

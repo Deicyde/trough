@@ -27,4 +27,4 @@ Formalized as [`Cayley.Checker.Lift`](https://jcreedcmu.github.io/Noperthedron/d
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/polybounds.tex, line 9](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/polybounds.tex#L9)
+- [Noperthedron blueprint: chapters/polybounds.tex, line 9](https://github.com/jcreedcmu/Noperthedron/blob/5ed2491642ba6eb31050116ce291229b2af6e2fb/blueprint/src/chapters/polybounds.tex#L9)

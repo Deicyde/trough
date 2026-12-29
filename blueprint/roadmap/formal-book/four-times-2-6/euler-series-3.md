@@ -129,4 +129,4 @@ Stated as [`euler_series_3`](https://mo271.github.io/FormalBook/docs/find/#doc/e
 
 ## Sources
 
-- [Formal Book blueprint: chapter/chapter09.tex, line 96](https://github.com/mo271/FormalBook/blob/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8/blueprint/src/chapter/chapter09.tex#L96)
+- [Formal Book blueprint: chapter/chapter09.tex, line 96](https://github.com/mo271/FormalBook/blob/f135196bfadc453efdf79866659d66c1e75406bc/blueprint/src/chapter/chapter09.tex#L96)

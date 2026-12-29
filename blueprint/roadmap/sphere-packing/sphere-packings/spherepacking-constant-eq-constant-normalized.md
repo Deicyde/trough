@@ -31,4 +31,4 @@ Formalized as [`SpherePacking.constant_eq_constant_normalized`](https://thefunda
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/sphere-packings-scaling.tex, line 44](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/sphere-packings-scaling.tex#L44)
+- [Sphere packing in dimension 8 blueprint: subsections/sphere-packings-scaling.tex, line 44](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/sphere-packings-scaling.tex#L44)

@@ -28,4 +28,4 @@ Formalized as [`volume_ball_ratio_tendsto_nhds_one''`](https://thefundamentalthe
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/packings-density.tex, line 62](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/packings-density.tex#L62)
+- [Sphere packing in dimension 8 blueprint: subsections/packings-density.tex, line 62](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/packings-density.tex#L62)

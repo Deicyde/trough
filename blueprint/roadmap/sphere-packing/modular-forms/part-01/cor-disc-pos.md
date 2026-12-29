@@ -28,4 +28,4 @@ Formalized as [`Δ_imag_axis_pos`](https://thefundamentaltheor3m.github.io/Spher
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 255](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modular-forms.tex#L255)
+- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 255](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/modular-forms.tex#L255)

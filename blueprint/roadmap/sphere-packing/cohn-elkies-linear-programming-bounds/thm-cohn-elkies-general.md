@@ -33,4 +33,4 @@ Formalized as [`LinearProgrammingBound`](https://thefundamentaltheor3m.github.io
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/cohn-elkies.tex, line 36](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/cohn-elkies.tex#L36)
+- [Sphere packing in dimension 8 blueprint: subsections/cohn-elkies.tex, line 36](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/cohn-elkies.tex#L36)

@@ -24,4 +24,4 @@ Formalized as [`ProbabilityTheory.exists_isUniform`](https://teorth.github.io/pf
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy.tex, line 42](https://github.com/teorth/pfr/blob/f494b1178185ae80757f60a08276e1b2fbdbc66f/blueprint/src/chapter/entropy.tex#L42)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy.tex, line 42](https://github.com/teorth/pfr/blob/52454fd707e7257b7c404423193ea2531c6509ff/blueprint/src/chapter/entropy.tex#L42)

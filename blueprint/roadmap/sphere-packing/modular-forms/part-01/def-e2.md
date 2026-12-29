@@ -1,7 +1,7 @@
 ---
 declaration: definition
 origin: cited
-lean: E₂_eq
+lean: EisensteinSeries.E2, EisensteinSeries.E2_eq_tsum_cexp
 statement: formalized
 ---
 
@@ -19,8 +19,8 @@ Its statement uses no other node of the blueprint.
 
 ## Lean
 
-Formalized as [`E₂_eq`](https://thefundamentaltheor3m.github.io/Sphere-Packing-Lean/docs/find/#doc/E₂_eq).
+Formalized as [`EisensteinSeries.E2`](https://thefundamentaltheor3m.github.io/Sphere-Packing-Lean/docs/find/#doc/EisensteinSeries.E2), [`EisensteinSeries.E2_eq_tsum_cexp`](https://thefundamentaltheor3m.github.io/Sphere-Packing-Lean/docs/find/#doc/EisensteinSeries.E2_eq_tsum_cexp).
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 171](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/modular-forms.tex#L171)
+- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 171](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/modular-forms.tex#L171)

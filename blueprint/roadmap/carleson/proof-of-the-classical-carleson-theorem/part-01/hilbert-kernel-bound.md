@@ -40,4 +40,4 @@ Formalized as [`Hilbert_kernel_bound`](https://fpvandoorn.github.io/carleson/doc
 
 ## Sources
 
-- [Carleson's theorem blueprint: chapter/main.tex, line 8427](https://github.com/fpvandoorn/carleson/blob/e91a52f1c5450c5fae788716d161ccddac6f4391/blueprint/src/chapter/main.tex#L8427)
+- [Carleson's theorem blueprint: chapter/main.tex, line 8427](https://github.com/fpvandoorn/carleson/blob/1e6035263958c4f205ad23aec2de548c7fa01f64/blueprint/src/chapter/main.tex#L8427)

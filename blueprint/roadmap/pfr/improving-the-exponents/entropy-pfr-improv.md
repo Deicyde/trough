@@ -36,4 +36,4 @@ Formalized as [`entropic_PFR_conjecture_improv`](https://teorth.github.io/pfr/do
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/improved_exponent.tex, line 197](https://github.com/teorth/pfr/blob/f494b1178185ae80757f60a08276e1b2fbdbc66f/blueprint/src/chapter/improved_exponent.tex#L197)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/improved_exponent.tex, line 197](https://github.com/teorth/pfr/blob/52454fd707e7257b7c404423193ea2531c6509ff/blueprint/src/chapter/improved_exponent.tex#L197)

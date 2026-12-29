@@ -19,4 +19,4 @@ Formalized as [`SchwartzMap`](https://thefundamentaltheor3m.github.io/Sphere-Pac
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/fourier-analysis.tex, line 34](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/fourier-analysis.tex#L34)
+- [Sphere packing in dimension 8 blueprint: subsections/fourier-analysis.tex, line 34](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/fourier-analysis.tex#L34)

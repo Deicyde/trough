@@ -61,4 +61,4 @@ Formalized as [`erdos_gallai_A_ge_two_thirds_T`](https://mo271.github.io/FormalB
 
 ## Sources
 
-- [Formal Book blueprint: chapter/chapter20.tex, line 188](https://github.com/mo271/FormalBook/blob/4e276c1f93ff74fa6e35b9da2295be12c5ecd9c8/blueprint/src/chapter/chapter20.tex#L188)
+- [Formal Book blueprint: chapter/chapter20.tex, line 188](https://github.com/mo271/FormalBook/blob/f135196bfadc453efdf79866659d66c1e75406bc/blueprint/src/chapter/chapter20.tex#L188)

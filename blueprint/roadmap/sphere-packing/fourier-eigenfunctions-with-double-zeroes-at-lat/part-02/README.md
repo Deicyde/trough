@@ -16,6 +16,6 @@ We will also need the following identity.
 
 At the end of this section we find another integral representation of $b(r)$ for $r\in\mathbb{R}_{\geq0}$ and compute special values of $b$.
 
-We see from [Proposition b-another-integral](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/blueprint/src/subsections/construct-a-b.tex#L785) that $b(r)\in i\mathbb{R}$ for all $r\in\mathbb{R}_{\geq0}$. Another immediate corollary of this proposition is
+We see from [Proposition b-another-integral](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/blueprint/src/subsections/construct-a-b.tex#L785) that $b(r)\in i\mathbb{R}$ for all $r\in\mathbb{R}_{\geq0}$. Another immediate corollary of this proposition is
 
 - [b0](prop-b0.md)

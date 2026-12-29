@@ -19,4 +19,4 @@ Formalized as [`Cayley.faceR`](https://jcreedcmu.github.io/Noperthedron/docs/fin
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/reduction.tex, line 300](https://github.com/jcreedcmu/Noperthedron/blob/8de0a8066cfb07024a955184c1558d2c3eb0e1db/blueprint/src/chapters/reduction.tex#L300)
+- [Noperthedron blueprint: chapters/reduction.tex, line 300](https://github.com/jcreedcmu/Noperthedron/blob/5ed2491642ba6eb31050116ce291229b2af6e2fb/blueprint/src/chapters/reduction.tex#L300)
