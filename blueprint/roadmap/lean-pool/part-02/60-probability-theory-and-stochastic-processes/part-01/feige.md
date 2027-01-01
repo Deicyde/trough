@@ -10,7 +10,7 @@ proof: formalized
 
 > For small-universe probability spaces, proves the sharp fixed-dimensional unit-slack lower bound for sums of independent nonnegative random variables: if each coordinate has mean at most one, then the probability that the sum lies below its mean plus one is at least (n/(n+1))^n, and this constant is optimal. The supporting library formalizes the Vlassis--Thomas exact distribution-free calibration theorem, Grünbaum's centroid-halfspace inequality and sharp simplex example, and the normalized-exponential bridge joining them.
 
-*Quoted from the card [LeanPool/projects/feige.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/feige.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/feige.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/feige.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`Feige.sharp_unit_slack_feige_complete`](https://leanpool.github.io/lean-pool/LeanPool/Feige/MainTheorem.html#Feige.sharp_unit_slack_feige_complete) (theorem; a main declaration), declared in [LeanPool/Feige/MainTheorem.lean, line 26](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Feige/MainTheorem.lean#L26): “For every positive dimension n and every small-universe probability space, the sharp fixed-dimensional lower bound for the strict event that a sum of independent nonnegative random variables is below its expectation plus one is (n/(n+1))^n, and an explicit finite family proves optimality.”
-- [`VlassisThomas.exactCalibration`](https://leanpool.github.io/lean-pool/LeanPool/Feige/VlassisThomas/Main.html#VlassisThomas.exactCalibration) (theorem), declared in [LeanPool/Feige/VlassisThomas/Main.lean, line 30](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Feige/VlassisThomas/Main.lean#L30): “On every small-universe probability space, the Dirichlet statistic used in the proof is super-uniform for every independent family of measurable, integrable, nonnegative random variables whose coordinate means are at most one.”
-- [`Grunbaum.grunbaum_centroid_halfspace`](https://leanpool.github.io/lean-pool/LeanPool/Feige/Grunbaum/Main.html#Grunbaum.grunbaum_centroid_halfspace) (theorem), declared in [LeanPool/Feige/Grunbaum/Main.lean, line 187](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Feige/Grunbaum/Main.lean#L187): “Every closed halfspace containing the centroid of a positive-volume convex body in finite-dimensional Euclidean space contains at least the sharp Grünbaum fraction of the body's volume.”
+- [`Feige.sharp_unit_slack_feige_complete`](https://leanpool.github.io/lean-pool/LeanPool/Feige/MainTheorem.html#Feige.sharp_unit_slack_feige_complete) (theorem; a main declaration), declared in [LeanPool/Feige/MainTheorem.lean, line 26](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Feige/MainTheorem.lean#L26): “For every positive dimension n and every small-universe probability space, the sharp fixed-dimensional lower bound for the strict event that a sum of independent nonnegative random variables is below its expectation plus one is (n/(n+1))^n, and an explicit finite family proves optimality.”
+- [`VlassisThomas.exactCalibration`](https://leanpool.github.io/lean-pool/LeanPool/Feige/VlassisThomas/Main.html#VlassisThomas.exactCalibration) (theorem), declared in [LeanPool/Feige/VlassisThomas/Main.lean, line 30](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Feige/VlassisThomas/Main.lean#L30): “On every small-universe probability space, the Dirichlet statistic used in the proof is super-uniform for every independent family of measurable, integrable, nonnegative random variables whose coordinate means are at most one.”
+- [`Grunbaum.grunbaum_centroid_halfspace`](https://leanpool.github.io/lean-pool/LeanPool/Feige/Grunbaum/Main.html#Grunbaum.grunbaum_centroid_halfspace) (theorem), declared in [LeanPool/Feige/Grunbaum/Main.lean, line 187](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Feige/Grunbaum/Main.lean#L187): “Every closed halfspace containing the centroid of a positive-volume convex body in finite-dimensional Euclidean space contains at least the sharp Grünbaum fraction of the body's volume.”
 
 ## Project
 
@@ -32,9 +32,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 60E15, 52A20.
-- In Lean Pool: [LeanPool/Feige](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Feige), from the card [LeanPool/projects/feige.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/feige.yaml).
+- In Lean Pool: [LeanPool/Feige](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Feige), from the card [LeanPool/projects/feige.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/feige.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/feige.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/feige.yaml)
-- [Lean Pool at 51313807: LeanPool/Feige](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Feige)
+- [Lean Pool at e17b2049: LeanPool/projects/feige.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/feige.yaml)
+- [Lean Pool at e17b2049: LeanPool/Feige](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Feige)

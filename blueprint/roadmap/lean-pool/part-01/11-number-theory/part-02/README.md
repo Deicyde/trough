@@ -9,7 +9,7 @@ navigation: transparent
 - [The de Bruijn–Newman constant and the Riemann hypothesis](de-bruijn-newman.md)
 - [Dead Ends in Square-Free Digit Walks](dead-ends.md)
 - [Density-One GKP Divisibility and Its Carry-Language Characterization](gkp-density-one.md)
-- [Divisor sums, the Legendre symbol at 3, perfect powers, two series and 2 cos(2π/n)](number-theory-toolkit.md)
+- [Divisor sums, the Legendre symbol at 3, perfect powers, three series and 2 cos(2π/n)](number-theory-toolkit.md)
 - [Erdős Problem 346: Ratio Limit Forces the Golden Ratio](erdos346.md)
 - [Erdős Problem \#137: powerful products of consecutive integers](erdos137.md)
 - [Erdős Problem \#367](erdos367.md)

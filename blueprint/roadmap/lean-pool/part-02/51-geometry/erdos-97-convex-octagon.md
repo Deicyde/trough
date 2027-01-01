@@ -10,7 +10,7 @@ proof: formalized
 
 > Proves that among eight labelled points in the Euclidean plane in convex position, at least one point has no four other points at a common distance. The development reduces a geometric counterexample to a finite incidence model, classifies normalized row patterns up to symmetry, proves geometric and algebraic obstructions, and excludes seven canonical first-row masks with a kernel-audited exhaustive search over the remaining legal row masks and checked geometric obstruction witnesses. This is the modern four-equidistant formulation; Erdős's 1946 paper posed the stronger three-equidistant version. This is the convex-octagon case only; the general Erdős Problem 97 remains open.
 
-*Quoted from the card [LeanPool/projects/erdos-97-convex-octagon.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/erdos-97-convex-octagon.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/erdos-97-convex-octagon.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/erdos-97-convex-octagon.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`Erdos97Octagon.erdos97_convex_octagon`](https://leanpool.github.io/lean-pool/LeanPool/Erdos97ConvexOctagon/Classification.html#Erdos97Octagon.erdos97_convex_octagon) (theorem; a main declaration), declared in [LeanPool/Erdos97ConvexOctagon/Classification.lean, line 39](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Erdos97ConvexOctagon/Classification.lean#L39): “Among eight labelled points in the Euclidean plane in convex position, some point has no four other points at a common distance.”
+- [`Erdos97Octagon.erdos97_convex_octagon`](https://leanpool.github.io/lean-pool/LeanPool/Erdos97ConvexOctagon/Classification.html#Erdos97Octagon.erdos97_convex_octagon) (theorem; a main declaration), declared in [LeanPool/Erdos97ConvexOctagon/Classification.lean, line 39](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Erdos97ConvexOctagon/Classification.lean#L39): “Among eight labelled points in the Euclidean plane in convex position, some point has no four other points at a common distance.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 51K05, 52A10.
-- In Lean Pool: [LeanPool/Erdos97ConvexOctagon](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Erdos97ConvexOctagon), from the card [LeanPool/projects/erdos-97-convex-octagon.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/erdos-97-convex-octagon.yaml).
+- In Lean Pool: [LeanPool/Erdos97ConvexOctagon](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Erdos97ConvexOctagon), from the card [LeanPool/projects/erdos-97-convex-octagon.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/erdos-97-convex-octagon.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/erdos-97-convex-octagon.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/erdos-97-convex-octagon.yaml)
-- [Lean Pool at 51313807: LeanPool/Erdos97ConvexOctagon](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Erdos97ConvexOctagon)
+- [Lean Pool at e17b2049: LeanPool/projects/erdos-97-convex-octagon.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/erdos-97-convex-octagon.yaml)
+- [Lean Pool at e17b2049: LeanPool/Erdos97ConvexOctagon](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Erdos97ConvexOctagon)

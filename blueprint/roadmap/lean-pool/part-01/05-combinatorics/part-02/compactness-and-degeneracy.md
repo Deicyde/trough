@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes two counterexamples in extremal graph theory. The first gives a finite family of connected bipartite cyclic graphs whose family extremal number grows strictly slower than every member's extremal number, disproving the Erdős--Simonovits compactness conjecture. The second constructs a connected bipartite two-degenerate graph with extremal number at least c n^(3/2+ε), disproving the proposed universal n^(3/2) upper bound under the stated bipartition degree condition.
 
-*Quoted from the card [LeanPool/projects/compactness-and-degeneracy.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/compactness-and-degeneracy.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/compactness-and-degeneracy.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/compactness-and-degeneracy.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,10 +18,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`CompactnessConjecture.quantitativeCompactnessCounterexample`](https://leanpool.github.io/lean-pool/LeanPool/CompactnessAndDegeneracy/Compactness.html#CompactnessConjecture.quantitativeCompactnessCounterexample) (theorem; a main declaration), declared in [LeanPool/CompactnessAndDegeneracy/Compactness.lean, line 9547](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/CompactnessAndDegeneracy/Compactness.lean#L9547): “There is a nonempty finite family of connected bipartite cyclic graphs such that every member has a uniform positive n^(4/3)-scale extremal lower bound, while every family-free host on n vertices has its sixteenth power of the edge count bounded by a constant times n^21. Consequently the family is not compact and the Erdős--Simonovits compactness conjecture is false.”
-- [`TwoDegenerateGraphs.twoDegenerateExtremalCounterexample`](https://leanpool.github.io/lean-pool/LeanPool/CompactnessAndDegeneracy/Degeneracy.html#TwoDegenerateGraphs.twoDegenerateExtremalCounterexample) (theorem), declared in [LeanPool/CompactnessAndDegeneracy/Degeneracy.lean, line 9185](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/CompactnessAndDegeneracy/Degeneracy.lean#L9185): “There is a connected bipartite two-degenerate finite graph H such that each side of every two-coloring has a vertex of degree greater than two, yet ex(n,H) is eventually at least c n^(3/2+ε) for some positive constants c and ε.”
+- [`CompactnessConjecture.quantitativeCompactnessCounterexample`](https://leanpool.github.io/lean-pool/LeanPool/CompactnessAndDegeneracy/Compactness.html#CompactnessConjecture.quantitativeCompactnessCounterexample) (theorem; a main declaration), declared in [LeanPool/CompactnessAndDegeneracy/Compactness.lean, line 9547](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/CompactnessAndDegeneracy/Compactness.lean#L9547): “There is a nonempty finite family of connected bipartite cyclic graphs such that every member has a uniform positive n^(4/3)-scale extremal lower bound, while every family-free host on n vertices has its sixteenth power of the edge count bounded by a constant times n^21. Consequently the family is not compact and the Erdős--Simonovits compactness conjecture is false.”
+- [`TwoDegenerateGraphs.twoDegenerateExtremalCounterexample`](https://leanpool.github.io/lean-pool/LeanPool/CompactnessAndDegeneracy/Degeneracy.html#TwoDegenerateGraphs.twoDegenerateExtremalCounterexample) (theorem), declared in [LeanPool/CompactnessAndDegeneracy/Degeneracy.lean, line 9185](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/CompactnessAndDegeneracy/Degeneracy.lean#L9185): “There is a connected bipartite two-degenerate finite graph H such that each side of every two-coloring has a vertex of degree greater than two, yet ex(n,H) is eventually at least c n^(3/2+ε) for some positive constants c and ε.”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: mix, which in Lean Pool's terms means people and AI “both contributed substantially” to its Lean proofs.
 - License: Apache-2.0.
 - MSC2020: 05C35, 05C75.
-- In Lean Pool: [LeanPool/CompactnessAndDegeneracy](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/CompactnessAndDegeneracy), from the card [LeanPool/projects/compactness-and-degeneracy.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/compactness-and-degeneracy.yaml).
+- In Lean Pool: [LeanPool/CompactnessAndDegeneracy](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/CompactnessAndDegeneracy), from the card [LeanPool/projects/compactness-and-degeneracy.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/compactness-and-degeneracy.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/compactness-and-degeneracy.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/compactness-and-degeneracy.yaml)
-- [Lean Pool at 51313807: LeanPool/CompactnessAndDegeneracy](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/CompactnessAndDegeneracy)
+- [Lean Pool at e17b2049: LeanPool/projects/compactness-and-degeneracy.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/compactness-and-degeneracy.yaml)
+- [Lean Pool at e17b2049: LeanPool/CompactnessAndDegeneracy](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/CompactnessAndDegeneracy)

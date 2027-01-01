@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Selberg Sieve to Weierstrass models and singular…
+# Rational approximations to… to The Three-Gap (Steinhaus)…
 
+- [Rational approximations to exponentials of algebraic numbers](exp-alpha-irrationality.md)
+- [The Riemann hypothesis and GRH for Dirichlet L-functions](generalized-riemann-hypothesis.md)
+- [Rowland's prime-generating recurrence](rowland-primes.md)
+- [Roy's strong six exponentials theorem](roy-strong-six.md)
 - [Selberg Sieve](selberg-sieve4.md)
 - [Serre's mass formula for totally ramified local-field extensions](serre-mass-formula.md)
 - [Seven cosines on a line](seven-cosines.md)
@@ -20,6 +24,3 @@ navigation: transparent
 - [Sums of Three Squares](sumsthreesquares.md)
 - [Thakur's hypotheses on power sums of F_q\[t\]](zeta-h123.md)
 - [The Three-Gap (Steinhaus) Theorem](three-gap-theorem.md)
-- [The transcendence of π](istranscendentalpi.md)
-- [Verified bounded-height rational-point search on hyperelliptic curves](ratpoints.md)
-- [Weierstrass models and singular points for Tate's algorithm](ec-tate-lean.md)

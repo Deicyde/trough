@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# A discrete Combes–Thomas… to SOLA are unique
+# A discrete Combes–Thomas… to Regularity of asymptotically…
 
 - [A discrete Combes–Thomas estimate](discrete-combes-thomas.md)
 - [A fast dynamo with zero topological entropy](fast-dynamo.md)
@@ -20,7 +20,7 @@ navigation: transparent
 - [Homogenization at a polynomial scale in high contrast](high-contrast-homogenization.md)
 - [Li–Yau inequalities on Dirichlet spaces](li-yau-dirichlet.md)
 - [Linear elliptic PDE: solvability, regularity and spectral theory](elliptic-pde.md)
+- [Madelung dynamics and moving Choquard convergence on a cubic lattice](madelung-choquard-convergence.md)
 - [Mean-field derivation and well-posedness of the Vlasov equation](vlasov-mean-field.md)
 - [Regular tree and couple asymptotics in wave turbulence](wave-turbulence-regular-asymptotics.md)
 - [Regularity of asymptotically axisymmetric Navier–Stokes solutions](civ-axisymmetric.md)
-- [SOLA are unique](sola-unique.md)

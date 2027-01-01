@@ -2,10 +2,15 @@
 navigation: transparent
 ---
 
-# A finite lower bound for… to Classical matching and factor…
+# The 1 mod k chromatic index of… to Chip-Firing with Lean 4
 
+- [The 1 mod k chromatic index of d-degenerate graphs](modk.md)
+- [A counterexample to Lee's conjecture on apex hypergraphs](lee-apex.md)
+- [A counterexample to the d-degree Erdős–Ko–Rado conjecture](d-degree-erdos-ko-rado.md)
 - [A finite lower bound for Erdős’s minimum-overlap problem](erdos36-minimum-overlap-lower.md)
 - [A proof of the Regts–Sevenster conjecture, formalized](regts-sevenster.md)
+- [A quotient product for the six-state Hamiltonian-cycle join](signed-join-repair.md)
+- [A sharp bound for independent domination after deleting maximum-degree vertices](independent-domination-extremal.md)
 - [An exponential improvement for diagonal Ramsey](cgms.md)
 - [Asymptotically attaining the Moore bound](asymptotic-moore-bound.md)
 - [Average-degree lower bounds for hypercube subdivisions](hypercube-subdivisions.md)
@@ -19,8 +24,3 @@ navigation: transparent
 - [Brooks' theorem for subcubic graphs](brooks-subcubic.md)
 - [Chebyshev Quotients and Demazure Multiplicities](biswal.md)
 - [Chip-Firing with Lean 4](chip-firing-with-lean.md)
-- [Chordal graphs: minimal separators and simplicial vertices](erdos81-paper-ii-chordal-heredity.md)
-- [Chvátal's conjecture and sharp Boolean correlation](chvatal-conjecture.md)
-- [Circular-arc graphs are chromatic-choosable](circular-arc-choosability.md)
-- [Classical graph colouring through lists, orientations and spectra](classical-graph-colouring.md)
-- [Classical matching and factor theorems in finite graphs](classical-matching-factors.md)

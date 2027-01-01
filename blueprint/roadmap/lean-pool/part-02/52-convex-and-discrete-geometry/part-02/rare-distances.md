@@ -10,7 +10,7 @@ proof: formalized
 
 > Proves the second part of Erdős Problem 132. In a finite set of n points in the Euclidean plane, a distance is rare if it occurs between at least one and at most n unordered pairs. For each K, every sufficiently large set has more than K rare distances. The proof develops bounds for convex layers, circle incidences, and congruence classes of point configurations.
 
-*Quoted from the card [LeanPool/projects/rare-distances.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/rare-distances.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/rare-distances.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/rare-distances.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`RareDistances.FC.tendsto_minLowMultiplicityDistances`](https://leanpool.github.io/lean-pool/LeanPool/RareDistances/Erdos132.html#RareDistances.FC.tendsto_minLowMultiplicityDistances) (theorem; a main declaration), declared in [LeanPool/RareDistances/Erdos132.lean, line 83](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/RareDistances/Erdos132.lean#L83): “The minimum number of rare distances over all n-point sets tends to infinity with n.”
-- [`RareDistances.FC.rare_distances_unbounded`](https://leanpool.github.io/lean-pool/LeanPool/RareDistances/Erdos132.html#RareDistances.FC.rare_distances_unbounded) (theorem; a main declaration), declared in [LeanPool/RareDistances/Erdos132.lean, line 68](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/RareDistances/Erdos132.lean#L68): “For every K, every sufficiently large finite set of planar points has more than K rare distances.”
-- [`RareDistances.FC.two_rare_distances_eventually`](https://leanpool.github.io/lean-pool/LeanPool/RareDistances/Erdos132.html#RareDistances.FC.two_rare_distances_eventually) (theorem; a main declaration), declared in [LeanPool/RareDistances/Erdos132.lean, line 76](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/RareDistances/Erdos132.lean#L76): “Every sufficiently large finite set of planar points has at least two rare distances.”
+- [`RareDistances.FC.tendsto_minLowMultiplicityDistances`](https://leanpool.github.io/lean-pool/LeanPool/RareDistances/Erdos132.html#RareDistances.FC.tendsto_minLowMultiplicityDistances) (theorem; a main declaration), declared in [LeanPool/RareDistances/Erdos132.lean, line 83](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/RareDistances/Erdos132.lean#L83): “The minimum number of rare distances over all n-point sets tends to infinity with n.”
+- [`RareDistances.FC.rare_distances_unbounded`](https://leanpool.github.io/lean-pool/LeanPool/RareDistances/Erdos132.html#RareDistances.FC.rare_distances_unbounded) (theorem; a main declaration), declared in [LeanPool/RareDistances/Erdos132.lean, line 68](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/RareDistances/Erdos132.lean#L68): “For every K, every sufficiently large finite set of planar points has more than K rare distances.”
+- [`RareDistances.FC.two_rare_distances_eventually`](https://leanpool.github.io/lean-pool/LeanPool/RareDistances/Erdos132.html#RareDistances.FC.two_rare_distances_eventually) (theorem; a main declaration), declared in [LeanPool/RareDistances/Erdos132.lean, line 76](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/RareDistances/Erdos132.lean#L76): “Every sufficiently large finite set of planar points has at least two rare distances.”
 
 ## Project
 
@@ -32,9 +32,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 52C10.
-- In Lean Pool: [LeanPool/RareDistances](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/RareDistances), from the card [LeanPool/projects/rare-distances.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/rare-distances.yaml).
+- In Lean Pool: [LeanPool/RareDistances](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/RareDistances), from the card [LeanPool/projects/rare-distances.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/rare-distances.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/rare-distances.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/rare-distances.yaml)
-- [Lean Pool at 51313807: LeanPool/RareDistances](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/RareDistances)
+- [Lean Pool at e17b2049: LeanPool/projects/rare-distances.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/rare-distances.yaml)
+- [Lean Pool at e17b2049: LeanPool/RareDistances](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/RareDistances)

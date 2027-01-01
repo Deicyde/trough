@@ -10,7 +10,7 @@ proof: formalized
 
 > Let C be an irreducible curve of bidegree (n, n), n ≥ 2, in P¹ × P¹ over the complex numbers, real for the structure (x, y) ↦ (ȳ, x̄), whose real points lie on the sphere of fixed points (z, z̄). Let F be a finite group of Möbius and anti-Möbius maps of the sphere preserving C, whose holomorphic part is cyclic or dihedral. The project proves that F has order at most 4n. More precisely, if N is the largest order of a holomorphic element of F, then |F| ≤ 4N when N ≤ n, and when N > n the number N is even, N ≤ 2n − 2 and |F| ≤ 2N. The bound is sharp in every degree: for every n ≥ 2 there are such a curve, with infinitely many real points, and such a group, with dihedral holomorphic part of order 2n, for which |F| = 4n. Preserving the curve is stated on the equation: the map sends the equation to a nonzero multiple of itself. Polyhedral holomorphic parts are outside the theorem. The library also proves that the explicit curve XⁿYⁿ − 2(Xⁿ + Yⁿ) + 1 = 0 attains the bound. The upper bound is the equation-based generalization of Theorem 4 described in Remark 7 of the author's draft, without an infinitude assumption on the real locus. Sharpness is the existential consequence of Theorem 8.
 
-*Quoted from the card [LeanPool/projects/moebius-symmetry-curves.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/moebius-symmetry-curves.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/moebius-symmetry-curves.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/moebius-symmetry-curves.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`MoebiusSymmetry.Main.sharp_four_n_bound`](https://leanpool.github.io/lean-pool/LeanPool/MoebiusSymmetry/MainTheorem.html#MoebiusSymmetry.Main.sharp_four_n_bound) (theorem; a main declaration), declared in [LeanPool/MoebiusSymmetry/MainTheorem.lean, line 45](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/MoebiusSymmetry/MainTheorem.lean#L45): “For an irreducible real curve of bidegree (n, n), n ≥ 2, and a finite group F of Möbius and anti-Möbius maps preserving it with cyclic or dihedral holomorphic part, |F| ≤ 4n, with the refined bounds in terms of the largest holomorphic order N; and for every n ≥ 2 some such curve, with infinitely many real points, and group, with dihedral holomorphic part of order 2n, have |F| = 4n.” Its source, as the card gives it: “Equation-based generalization of Theorem 4 (Remark 7) and the existential consequence of Theorem 8”
+- [`MoebiusSymmetry.Main.sharp_four_n_bound`](https://leanpool.github.io/lean-pool/LeanPool/MoebiusSymmetry/MainTheorem.html#MoebiusSymmetry.Main.sharp_four_n_bound) (theorem; a main declaration), declared in [LeanPool/MoebiusSymmetry/MainTheorem.lean, line 45](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/MoebiusSymmetry/MainTheorem.lean#L45): “For an irreducible real curve of bidegree (n, n), n ≥ 2, and a finite group F of Möbius and anti-Möbius maps preserving it with cyclic or dihedral holomorphic part, |F| ≤ 4n, with the refined bounds in terms of the largest holomorphic order N; and for every n ≥ 2 some such curve, with infinitely many real points, and group, with dihedral holomorphic part of order 2n, have |F| = 4n.” Its source, as the card gives it: “Equation-based generalization of Theorem 4 (Remark 7) and the existential consequence of Theorem 8”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: MIT, under which the project was published; Lean Pool redistributes it under Apache-2.0.
 - MSC2020: 14H37, 14P05, 51B10.
-- In Lean Pool: [LeanPool/MoebiusSymmetry](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/MoebiusSymmetry), from the card [LeanPool/projects/moebius-symmetry-curves.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/moebius-symmetry-curves.yaml).
+- In Lean Pool: [LeanPool/MoebiusSymmetry](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/MoebiusSymmetry), from the card [LeanPool/projects/moebius-symmetry-curves.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/moebius-symmetry-curves.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/moebius-symmetry-curves.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/moebius-symmetry-curves.yaml)
-- [Lean Pool at 51313807: LeanPool/MoebiusSymmetry](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/MoebiusSymmetry)
+- [Lean Pool at e17b2049: LeanPool/projects/moebius-symmetry-curves.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/moebius-symmetry-curves.yaml)
+- [Lean Pool at e17b2049: LeanPool/MoebiusSymmetry](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/MoebiusSymmetry)

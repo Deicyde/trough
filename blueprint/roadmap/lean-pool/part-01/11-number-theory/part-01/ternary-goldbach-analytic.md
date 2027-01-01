@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes the circle method proof that every odd natural number at least 10²⁷ is a sum of three primes, given Platt’s finite-height verifications for zeta at conductor one and for primitive Dirichlet L-functions at larger conductors. The proof includes explicit major and minor arc estimates and removes nonprime contributions from the weighted count.
 
-*Quoted from the card [LeanPool/projects/ternary-goldbach-analytic.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/ternary-goldbach-analytic.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/ternary-goldbach-analytic.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/ternary-goldbach-analytic.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`TernaryGoldbach.ternary_goldbach_large_of_hypotheses`](https://leanpool.github.io/lean-pool/LeanPool/TernaryGoldbach/MainTheorems.html#TernaryGoldbach.ternary_goldbach_large_of_hypotheses) (theorem; a main declaration), declared in [LeanPool/TernaryGoldbach/MainTheorems.lean, line 27](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/TernaryGoldbach/MainTheorems.lean#L27): “Platt’s finite-height zero verification implies that every odd natural number at least 10²⁷ is a sum of three primes.” Its source, as the card gives it: “Helfgott, The ternary Goldbach problem, §14.4. Platt, Numerical computations concerning the GRH, Theorem 7.1 (arXiv:1305.3087), for conductors greater than one. Platt, Isolating some non-trivial zeros of zeta, Theorem 5.1 (https://doi.org/10.1090/mcom/3198), for conductor one.”
+- [`TernaryGoldbach.ternary_goldbach_large_of_hypotheses`](https://leanpool.github.io/lean-pool/LeanPool/TernaryGoldbach/MainTheorems.html#TernaryGoldbach.ternary_goldbach_large_of_hypotheses) (theorem; a main declaration), declared in [LeanPool/TernaryGoldbach/MainTheorems.lean, line 27](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/TernaryGoldbach/MainTheorems.lean#L27): “Platt’s finite-height zero verification implies that every odd natural number at least 10²⁷ is a sum of three primes.” Its source, as the card gives it: “Helfgott, The ternary Goldbach problem, §14.4. Platt, Numerical computations concerning the GRH, Theorem 7.1 (arXiv:1305.3087), for conductors greater than one. Platt, Isolating some non-trivial zeros of zeta, Theorem 5.1 (https://doi.org/10.1090/mcom/3198), for conductor one.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 11P32, 11P55.
-- In Lean Pool: [LeanPool/TernaryGoldbach](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/TernaryGoldbach), from the card [LeanPool/projects/ternary-goldbach-analytic.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/ternary-goldbach-analytic.yaml).
+- In Lean Pool: [LeanPool/TernaryGoldbach](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/TernaryGoldbach), from the card [LeanPool/projects/ternary-goldbach-analytic.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/ternary-goldbach-analytic.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/ternary-goldbach-analytic.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/ternary-goldbach-analytic.yaml)
-- [Lean Pool at 51313807: LeanPool/TernaryGoldbach](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/TernaryGoldbach)
+- [Lean Pool at e17b2049: LeanPool/projects/ternary-goldbach-analytic.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/ternary-goldbach-analytic.yaml)
+- [Lean Pool at e17b2049: LeanPool/TernaryGoldbach](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/TernaryGoldbach)

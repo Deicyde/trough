@@ -2,10 +2,12 @@
 navigation: transparent
 ---
 
-# The Kepler conjecture to Stein's equidissection…
+# The Heilbronn triangle problem… to Stein's equidissection…
 
+- [The Heilbronn triangle problem for nine points in the unit square](heilbronn-nine.md)
+- [Kalai's face-count conjecture in dimension five](kalai-dimension-five.md)
 - [The Kepler conjecture](kepler-conjecture.md)
-- [The main theorem of polytopes](main-theorem-of-polytopes.md)
+- [The main theorem of polytopes and Euler's relation](main-theorem-of-polytopes.md)
 - [Monsky's Theorem](monsky.md)
 - [The number of rare distances tends to infinity](rare-distances.md)
 - [Optimality of Gerver's sofa](moving-sofa.md)
@@ -15,4 +17,5 @@ navigation: transparent
 - [Rupert passages for convex solids with at most six vertices](rupert-minimality.md)
 - [The Rupert Problem for convex polyhedra](rupert.md)
 - [Sharp asymptotic upper bounds for sphere packing](sphere-packing.md)
+- [Steffen's flexible polyhedron is embedded](steffen-polyhedron.md)
 - [Stein's equidissection conjecture](stein-equidissection.md)

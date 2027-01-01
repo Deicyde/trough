@@ -2,11 +2,12 @@
 navigation: transparent
 ---
 
-# MSC2020 classes 03 to 33
+# MSC2020 classes 03 to 32
 
 - [Mathematical logic and foundations](03-mathematical-logic-and-foundations/README.md)
 - [Combinatorics](05-combinatorics/README.md)
 - [Order, lattices, ordered algebraic structures](06-order/README.md)
+- [General algebraic systems](08-general-algebraic-systems/README.md)
 - [Number theory](11-number-theory/README.md)
 - [Field theory and polynomials](12-field-theory-and-polynomials/README.md)
 - [Commutative algebra](13-commutative-algebra/README.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Functions of a complex variable](30-functions-of-a-complex-variable/README.md)
 - [Potential theory](31-potential-theory/README.md)
 - [Several complex variables and analytic spaces](32-several-complex-variables-and-analytic-spaces/README.md)
-- [Special functions](33-special-functions/README.md)

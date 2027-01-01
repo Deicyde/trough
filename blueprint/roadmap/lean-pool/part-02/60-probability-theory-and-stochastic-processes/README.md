@@ -1,12 +1,13 @@
 # Probability theory and stochastic processes
 
-The Lean Pool projects whose card's first MSC2020 code is in class 60, Probability theory and stochastic processes: 41 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 60, Probability theory and stochastic processes: 43 articles, one per card.
 
-## [Aumann's Agreement Theorem to Geodesics with a common…](part-01/README.md)
+## [Aumann's Agreement Theorem to Gaussian splitting and convex…](part-01/README.md)
 
 - [Aumann's Agreement Theorem](part-01/agree-to-disagree.md)
 - [Bennett--Bernstein, Freedman, and Hoeffding concentration inequalities](part-01/concentration-inequalities.md)
 - [Burkholder Martingale Transform Inequality](part-01/burkholder.md)
+- [The Clark-Ocone formula for Poisson random measures](part-01/poisson-clark-ocone.md)
 - [Conditional Gaussian and unconditional Ising odds limits](part-01/c183-conditioned-ising.md)
 - [Construction and convergence of the critical two-dimensional KPZ process](part-01/critical-kpz.md)
 - [Convex geometry of empty and underfilled windows in an ideal Fermi gas](part-01/c181-fermi-window-depletion.md)
@@ -17,16 +18,16 @@ The Lean Pool projects whose card's first MSC2020 code is in class 60, Probabili
 - [Discrete Malliavin–Stein calculus for independent random variables](part-01/stochastic-analysis-toolkit.md)
 - [Ehrhard's inequality and Gaussian log-MGF convexity](part-01/ehrhard-gaussian-convexity.md)
 - [Feige's sharp unit-slack inequality](part-01/feige.md)
+- [Finite C19 Feynman–Kac path formula and killed-kernel bounds](part-01/c19-feynman-kac.md)
 - [Finite-dimensional copulas and Sklar's theorem](part-01/finite-dimensional-copulas.md)
-- [Fixed-table identification of hidden cycle affinities](part-01/weighted-clock-identifiability.md)
 - [Fixed-target Fourier limits and exact noisy-shift bounds](part-01/fixed-target-fourier-limits.md)
 - [Fluctuations and curvature in planar first-passage percolation](part-01/first-passage-fluctuations.md)
 - [Gaussian Moments Conjecture counterexamples](part-01/gaussian-moments-counterexamples.md)
 - [Gaussian splitting and convex interaction for rigid diffusions](part-01/cutoff-rigidity.md)
-- [Geodesics with a common direction in the planar corner growth model](part-01/lpp-common-direction.md)
 
-## [The Hanson-Wright inequality… to Whole-square Poisson experiments](part-02/README.md)
+## [Geodesics with a common… to Three-state negative-parity…](part-02/README.md)
 
+- [Geodesics with a common direction in the planar corner growth model](part-02/lpp-common-direction.md)
 - [The Hanson-Wright inequality for sub-Gaussian quadratic forms](part-02/hanson-wright.md)
 - [Identification and fixed-window weak-nonlinearity limits of a thermal network](part-02/c173.md)
 - [Infinite cycles in the interchange process in five dimensions](part-02/elboim-sly.md)
@@ -37,17 +38,18 @@ The Lean Pool projects whose card's first MSC2020 code is in class 60, Probabili
 - [MarkovProcess](part-02/markovprocess.md)
 - [Moment limits for the critical two-dimensional Gaussian polymer](part-02/critical-polymer-moments.md)
 - [Optimal fully dynamic matching on the line](part-02/fd1d-lean.md)
+- [Quantitative fourth moment theorem on Gaussian Wiener chaos](part-02/gaussian-fourth-moment.md)
 - [Quasi-Borel Spaces](part-02/quasi-borel-spaces.md)
 - [Rare subtree patterns in conditioned Bienaymé trees](part-02/rare-subtree-patterns.md)
 - [Sharp coupon collection and randomized local search](part-02/ec-runtime-coupon-collector.md)
-- [The sharp entropy price of two prescribed harmonics](part-02/c201-two-harmonic-price.md)
-- [Sharp resource costs for approximating a reversible binary movie](part-02/binary-movie-approximation.md)
+- [Sharp forward moment comparison for centered log-concave laws](part-02/log-concave-moments.md)
 - [Sharp symmetric Poincaré inequality for the complex Ginibre log-gas](part-02/ginibre-poincare.md)
 - [Superdiffusion and anomalous regularization in self-similar random flows](part-02/superdiffusion.md)
 - [Talagrand's convexity problem in countable Gaussian space](part-02/talagrand-convexity.md)
 - [Three-state negative-parity floor and stationary four-state boundary](part-02/three-four-state-parity.md)
-- [Whole-square Poisson experiments](part-02/c185-whole-square.md)
 
-## [Wigner Semicircle Distribution](part-03/README.md)
+## [Which powers are characteristic… to Wigner Semicircle Distribution](part-03/README.md)
 
+- [Which powers are characteristic functions?](part-03/dugue-power-domains.md)
+- [Whole-square Poisson experiments](part-03/c185-whole-square.md)
 - [Wigner Semicircle Distribution](part-03/semicirclelaw.md)

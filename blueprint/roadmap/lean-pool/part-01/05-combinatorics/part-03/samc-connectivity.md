@@ -10,7 +10,7 @@ proof: formalized
 
 > Proves that legal endpoint swaps connect fully packed states with a fixed positive number of paths on a finite connected bipartite graph admitting a spanning two-factor with long cycles. Develops graph lemmas for completion, gap transport, edge replacement, and maximal neighborhoods.
 
-*Quoted from the card [LeanPool/projects/samc-connectivity.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/samc-connectivity.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/samc-connectivity.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/samc-connectivity.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`Samc.thm_samc_connected`](https://leanpool.github.io/lean-pool/LeanPool/Samc/Connected.html#Samc.thm_samc_connected) (theorem; a main declaration), declared in [LeanPool/Samc/Connected.lean, line 51](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Samc/Connected.lean#L51): “On a finite simple connected bipartite graph with a spanning two-factor whose cycles have length greater than twice the positive path count, any two fully packed configurations with that path count are joined by a finite sequence of legal endpoint edge swaps.” Its source, as the card gives it: “Cantarella and Nelson, arXiv:2612.17966, Theorem 1.1.”
+- [`Samc.thm_samc_connected`](https://leanpool.github.io/lean-pool/LeanPool/Samc/Connected.html#Samc.thm_samc_connected) (theorem; a main declaration), declared in [LeanPool/Samc/Connected.lean, line 51](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Samc/Connected.lean#L51): “On a finite simple connected bipartite graph with a spanning two-factor whose cycles have length greater than twice the positive path count, any two fully packed configurations with that path count are joined by a finite sequence of legal endpoint edge swaps.” Its source, as the card gives it: “Cantarella and Nelson, arXiv:2612.17966, Theorem 1.1.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”. The card's note: “The authors credit Claude Fable 5.2 for the initial Lean development and OpenAI Codex for proof completion and repairs. Jason Cantarella directed the work and reviewed the main statement and its definitions.”
 - License: MIT, under which the project was published; Lean Pool redistributes it under Apache-2.0.
 - MSC2020: 05C38, 05C70.
-- In Lean Pool: [LeanPool/Samc](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Samc), from the card [LeanPool/projects/samc-connectivity.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/samc-connectivity.yaml).
+- In Lean Pool: [LeanPool/Samc](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Samc), from the card [LeanPool/projects/samc-connectivity.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/samc-connectivity.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/samc-connectivity.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/samc-connectivity.yaml)
-- [Lean Pool at 51313807: LeanPool/Samc](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Samc)
+- [Lean Pool at e17b2049: LeanPool/projects/samc-connectivity.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/samc-connectivity.yaml)
+- [Lean Pool at e17b2049: LeanPool/Samc](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Samc)

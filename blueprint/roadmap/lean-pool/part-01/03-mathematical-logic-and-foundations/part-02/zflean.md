@@ -10,7 +10,7 @@ proof: formalized
 
 > Develops a practical ZFC set-theory framework with von Neumann naturals, integers, rationals, functions, embeddings, isomorphisms, booleans, and sums.
 
-*Quoted from the card [LeanPool/projects/zflean.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/zflean.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/zflean.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/zflean.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`ZFSet.isIso_of_biembedding`](https://leanpool.github.io/lean-pool/LeanPool/ZFLean/Isomorphisms.html#ZFSet.isIso_of_biembedding) (theorem; a main declaration), declared in [LeanPool/ZFLean/Isomorphisms.lean, line 143](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/ZFLean/Isomorphisms.lean#L143): “Proves a Cantor-Bernstein theorem for ZF sets.”
-- [`ZFSet.ZFNat.induction`](https://leanpool.github.io/lean-pool/LeanPool/ZFLean/Naturals.html#ZFSet.ZFNat.induction) (theorem; a main declaration), declared in [LeanPool/ZFLean/Naturals.lean, line 318](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/ZFLean/Naturals.lean#L318): “Provides induction for the von Neumann natural numbers.”
-- [`ZFSet.ZFInt.induction`](https://leanpool.github.io/lean-pool/LeanPool/ZFLean/Integers.html#ZFSet.ZFInt.induction) (theorem; a main declaration), declared in [LeanPool/ZFLean/Integers.lean, line 569](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/ZFLean/Integers.lean#L569): “Provides induction for the quotient construction of ZF integers.”
+- [`ZFSet.isIso_of_biembedding`](https://leanpool.github.io/lean-pool/LeanPool/ZFLean/Isomorphisms.html#ZFSet.isIso_of_biembedding) (theorem; a main declaration), declared in [LeanPool/ZFLean/Isomorphisms.lean, line 143](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/ZFLean/Isomorphisms.lean#L143): “Proves a Cantor-Bernstein theorem for ZF sets.”
+- [`ZFSet.ZFNat.induction`](https://leanpool.github.io/lean-pool/LeanPool/ZFLean/Naturals.html#ZFSet.ZFNat.induction) (theorem; a main declaration), declared in [LeanPool/ZFLean/Naturals.lean, line 318](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/ZFLean/Naturals.lean#L318): “Provides induction for the von Neumann natural numbers.”
+- [`ZFSet.ZFInt.induction`](https://leanpool.github.io/lean-pool/LeanPool/ZFLean/Integers.html#ZFSet.ZFInt.induction) (theorem; a main declaration), declared in [LeanPool/ZFLean/Integers.lean, line 569](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/ZFLean/Integers.lean#L569): “Provides induction for the quotient construction of ZF integers.”
 
 ## Project
 
@@ -32,9 +32,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: Apache-2.0.
 - MSC2020: 03E30, 03B35.
-- In Lean Pool: [LeanPool/ZFLean](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/ZFLean), from the card [LeanPool/projects/zflean.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/zflean.yaml).
+- In Lean Pool: [LeanPool/ZFLean](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/ZFLean), from the card [LeanPool/projects/zflean.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/zflean.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/zflean.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/zflean.yaml)
-- [Lean Pool at 51313807: LeanPool/ZFLean](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/ZFLean)
+- [Lean Pool at e17b2049: LeanPool/projects/zflean.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/zflean.yaml)
+- [Lean Pool at e17b2049: LeanPool/ZFLean](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/ZFLean)

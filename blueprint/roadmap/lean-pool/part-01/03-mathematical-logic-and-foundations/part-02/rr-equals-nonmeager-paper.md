@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes the inequality non(M) ≤ rr in ZFC via relational systems, category and slalom bounds, finite-vector constructions, and rearrangements of conditionally convergent real series. The reverse inequality from the accompanying manuscript is outside the upstream Lean formalization.
 
-*Quoted from the card [LeanPool/projects/rr-equals-nonmeager-paper.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/rr-equals-nonmeager-paper.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/rr-equals-nonmeager-paper.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/rr-equals-nonmeager-paper.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`NonMRR.nonM_le_rr`](https://leanpool.github.io/lean-pool/LeanPool/RearrangementNumber/NonMRR/Main.html#NonMRR.nonM_le_rr) (theorem; a main declaration), declared in [LeanPool/RearrangementNumber/NonMRR/Main.lean, line 40](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/RearrangementNumber/NonMRR/Main.lean#L40): “The uniformity of the meagre ideal is at most the rearrangement number.”
+- [`NonMRR.nonM_le_rr`](https://leanpool.github.io/lean-pool/LeanPool/RearrangementNumber/NonMRR/Main.html#NonMRR.nonM_le_rr) (theorem; a main declaration), declared in [LeanPool/RearrangementNumber/NonMRR/Main.lean, line 40](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/RearrangementNumber/NonMRR/Main.lean#L40): “The uniformity of the meagre ideal is at most the rearrangement number.”
 
 ## Project
 
@@ -29,9 +29,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 03E17, 40A05.
-- In Lean Pool: [LeanPool/RearrangementNumber](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/RearrangementNumber), from the card [LeanPool/projects/rr-equals-nonmeager-paper.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/rr-equals-nonmeager-paper.yaml).
+- In Lean Pool: [LeanPool/RearrangementNumber](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/RearrangementNumber), from the card [LeanPool/projects/rr-equals-nonmeager-paper.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/rr-equals-nonmeager-paper.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/rr-equals-nonmeager-paper.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/rr-equals-nonmeager-paper.yaml)
-- [Lean Pool at 51313807: LeanPool/RearrangementNumber](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/RearrangementNumber)
+- [Lean Pool at e17b2049: LeanPool/projects/rr-equals-nonmeager-paper.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/rr-equals-nonmeager-paper.yaml)
+- [Lean Pool at e17b2049: LeanPool/RearrangementNumber](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/RearrangementNumber)

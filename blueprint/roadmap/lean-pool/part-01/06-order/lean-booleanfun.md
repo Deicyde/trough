@@ -10,7 +10,7 @@ proof: formalized
 
 > Walsh-Fourier analysis on Boolean functions, including Arrow's theorem and BLR linearity testing.
 
-*Quoted from the card [LeanPool/projects/lean-booleanfun.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/lean-booleanfun.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/lean-booleanfun.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/lean-booleanfun.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`LeanPool.LeanBooleanfun.BooleanFun.BV.dictator_of_condorcet_and_unanimous`](https://leanpool.github.io/lean-pool/LeanPool/LeanBooleanfun/Arrow.html#LeanPool.LeanBooleanfun.BooleanFun.BV.dictator_of_condorcet_and_unanimous) (theorem; a main declaration), declared in [LeanPool/LeanBooleanfun/Arrow.lean, line 271](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/LeanBooleanfun/Arrow.lean#L271): “Arrow's theorem for two-candidate Boolean voting rules.”
+- [`LeanPool.LeanBooleanfun.BooleanFun.BV.dictator_of_condorcet_and_unanimous`](https://leanpool.github.io/lean-pool/LeanPool/LeanBooleanfun/Arrow.html#LeanPool.LeanBooleanfun.BooleanFun.BV.dictator_of_condorcet_and_unanimous) (theorem; a main declaration), declared in [LeanPool/LeanBooleanfun/Arrow.lean, line 271](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/LeanBooleanfun/Arrow.lean#L271): “Arrow's theorem for two-candidate Boolean voting rules.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: Apache-2.0.
 - MSC2020: 06E30, 42C10, 91B14.
-- In Lean Pool: [LeanPool/LeanBooleanfun](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/LeanBooleanfun), from the card [LeanPool/projects/lean-booleanfun.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/lean-booleanfun.yaml).
+- In Lean Pool: [LeanPool/LeanBooleanfun](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/LeanBooleanfun), from the card [LeanPool/projects/lean-booleanfun.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/lean-booleanfun.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/lean-booleanfun.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/lean-booleanfun.yaml)
-- [Lean Pool at 51313807: LeanPool/LeanBooleanfun](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/LeanBooleanfun)
+- [Lean Pool at e17b2049: LeanPool/projects/lean-booleanfun.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/lean-booleanfun.yaml)
+- [Lean Pool at e17b2049: LeanPool/LeanBooleanfun](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/LeanBooleanfun)

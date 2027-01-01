@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes Grothendieck's vanishing theorem for sheaf cohomology on Noetherian topological spaces.
 
-*Quoted from the card [LeanPool/projects/grothendieck-vanishing.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/grothendieck-vanishing.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/grothendieck-vanishing.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/grothendieck-vanishing.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`GrothendieckVanishing`](https://leanpool.github.io/lean-pool/LeanPool/GrothendieckVanishing/GrothendieckVanishing.html#GrothendieckVanishing) (theorem; a main declaration), declared in [LeanPool/GrothendieckVanishing/GrothendieckVanishing.lean, line 59](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/GrothendieckVanishing/GrothendieckVanishing.lean#L59): “Proves vanishing of sheaf cohomology above the topological Krull dimension.”
+- [`GrothendieckVanishing`](https://leanpool.github.io/lean-pool/LeanPool/GrothendieckVanishing/GrothendieckVanishing.html#GrothendieckVanishing) (theorem; a main declaration), declared in [LeanPool/GrothendieckVanishing/GrothendieckVanishing.lean, line 59](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/GrothendieckVanishing/GrothendieckVanishing.lean#L59): “Proves vanishing of sheaf cohomology above the topological Krull dimension.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 14F06, 18F20.
-- In Lean Pool: [LeanPool/GrothendieckVanishing](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/GrothendieckVanishing), from the card [LeanPool/projects/grothendieck-vanishing.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/grothendieck-vanishing.yaml).
+- In Lean Pool: [LeanPool/GrothendieckVanishing](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/GrothendieckVanishing), from the card [LeanPool/projects/grothendieck-vanishing.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/grothendieck-vanishing.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/grothendieck-vanishing.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/grothendieck-vanishing.yaml)
-- [Lean Pool at 51313807: LeanPool/GrothendieckVanishing](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/GrothendieckVanishing)
+- [Lean Pool at e17b2049: LeanPool/projects/grothendieck-vanishing.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/grothendieck-vanishing.yaml)
+- [Lean Pool at e17b2049: LeanPool/GrothendieckVanishing](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/GrothendieckVanishing)

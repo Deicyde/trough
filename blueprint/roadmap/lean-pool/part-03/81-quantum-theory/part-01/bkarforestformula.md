@@ -10,7 +10,7 @@ proof: formalized
 
 > Proves the Brydges–Kennedy–Abdesselam–Rivasseau forest interpolation formula for smooth functions on a finite complete graph’s edge-coupling space, with unordered forest-cube contributions, ordered sector variants, and choice independence.
 
-*Quoted from the card [LeanPool/projects/bkarforestformula.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/bkarforestformula.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/bkarforestformula.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/bkarforestformula.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`BKAR.bkar_formula_forestIndex_cube_contributions`](https://leanpool.github.io/lean-pool/LeanPool/BKARForestFormula/BKAR/Formula.html#BKAR.bkar_formula_forestIndex_cube_contributions) (theorem; a main declaration), declared in [LeanPool/BKARForestFormula/BKAR/Formula.lean, line 362](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/BKARForestFormula/BKAR/Formula.lean#L362): “A smooth function evaluated at the all-one configuration is the sum over forests of cube integrals of mixed partial derivatives at path-minimum interpolation points.”
+- [`BKAR.bkar_formula_forestIndex_cube_contributions`](https://leanpool.github.io/lean-pool/LeanPool/BKARForestFormula/BKAR/Formula.html#BKAR.bkar_formula_forestIndex_cube_contributions) (theorem; a main declaration), declared in [LeanPool/BKARForestFormula/BKAR/Formula.lean, line 362](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/BKARForestFormula/BKAR/Formula.lean#L362): “A smooth function evaluated at the all-one configuration is the sum over forests of cube integrals of mixed partial derivatives at path-minimum interpolation points.”
 
 ## Project
 
@@ -29,9 +29,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 81T08, 05C05.
-- In Lean Pool: [LeanPool/BKARForestFormula](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/BKARForestFormula), from the card [LeanPool/projects/bkarforestformula.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/bkarforestformula.yaml).
+- In Lean Pool: [LeanPool/BKARForestFormula](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/BKARForestFormula), from the card [LeanPool/projects/bkarforestformula.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/bkarforestformula.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/bkarforestformula.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/bkarforestformula.yaml)
-- [Lean Pool at 51313807: LeanPool/BKARForestFormula](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/BKARForestFormula)
+- [Lean Pool at e17b2049: LeanPool/projects/bkarforestformula.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/bkarforestformula.yaml)
+- [Lean Pool at e17b2049: LeanPool/BKARForestFormula](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/BKARForestFormula)

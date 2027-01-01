@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes Euler's pentagonal number theorem as a generating-function identity for power series and for real/complex numbers, with a partition-recurrence corollary and a self-contained Franklin-style combinatorial proof.
 
-*Quoted from the card [LeanPool/projects/pentagonal-number-theorem.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/pentagonal-number-theorem.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/pentagonal-number-theorem.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/pentagonal-number-theorem.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`pentagonalNumberTheorem_powerSeries`](https://leanpool.github.io/lean-pool/LeanPool/PentagonalNumberTheorem/PowerSeries.html#pentagonalNumberTheorem_powerSeries) (theorem; a main declaration), declared in [LeanPool/PentagonalNumberTheorem/PowerSeries.lean, line 82](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/PentagonalNumberTheorem/PowerSeries.lean#L82): “Proves Euler's pentagonal number theorem as a formal power series identity ∏(1-xⁿ) = Σ(-1)ᵏ x^(k(3k-1)/2).”
-- [`pentagonalNumberTheorem_complex`](https://leanpool.github.io/lean-pool/LeanPool/PentagonalNumberTheorem/Complex.html#pentagonalNumberTheorem_complex) (theorem), declared in [LeanPool/PentagonalNumberTheorem/Complex.lean, line 117](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/PentagonalNumberTheorem/Complex.lean#L117): “Proves the analytic version of the pentagonal number theorem for real or complex numbers of norm less than one.”
-- [`Nat.Partition.sum_partition`](https://leanpool.github.io/lean-pool/LeanPool/PentagonalNumberTheorem/Partition.html#Nat.Partition.sum_partition) (theorem; a main declaration), declared in [LeanPool/PentagonalNumberTheorem/Partition.lean, line 134](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/PentagonalNumberTheorem/Partition.lean#L134): “Derives Euler's pentagonal recurrence for the partition function from the pentagonal number theorem.”
+- [`pentagonalNumberTheorem_powerSeries`](https://leanpool.github.io/lean-pool/LeanPool/PentagonalNumberTheorem/PowerSeries.html#pentagonalNumberTheorem_powerSeries) (theorem; a main declaration), declared in [LeanPool/PentagonalNumberTheorem/PowerSeries.lean, line 82](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/PentagonalNumberTheorem/PowerSeries.lean#L82): “Proves Euler's pentagonal number theorem as a formal power series identity ∏(1-xⁿ) = Σ(-1)ᵏ x^(k(3k-1)/2).”
+- [`pentagonalNumberTheorem_complex`](https://leanpool.github.io/lean-pool/LeanPool/PentagonalNumberTheorem/Complex.html#pentagonalNumberTheorem_complex) (theorem), declared in [LeanPool/PentagonalNumberTheorem/Complex.lean, line 117](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/PentagonalNumberTheorem/Complex.lean#L117): “Proves the analytic version of the pentagonal number theorem for real or complex numbers of norm less than one.”
+- [`Nat.Partition.sum_partition`](https://leanpool.github.io/lean-pool/LeanPool/PentagonalNumberTheorem/Partition.html#Nat.Partition.sum_partition) (theorem; a main declaration), declared in [LeanPool/PentagonalNumberTheorem/Partition.lean, line 134](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/PentagonalNumberTheorem/Partition.lean#L134): “Derives Euler's pentagonal recurrence for the partition function from the pentagonal number theorem.”
 
 ## Project
 
@@ -32,9 +32,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: Apache-2.0.
 - MSC2020: 11P81, 05A17.
-- In Lean Pool: [LeanPool/PentagonalNumberTheorem](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/PentagonalNumberTheorem), from the card [LeanPool/projects/pentagonal-number-theorem.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/pentagonal-number-theorem.yaml).
+- In Lean Pool: [LeanPool/PentagonalNumberTheorem](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/PentagonalNumberTheorem), from the card [LeanPool/projects/pentagonal-number-theorem.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/pentagonal-number-theorem.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/pentagonal-number-theorem.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/pentagonal-number-theorem.yaml)
-- [Lean Pool at 51313807: LeanPool/PentagonalNumberTheorem](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/PentagonalNumberTheorem)
+- [Lean Pool at e17b2049: LeanPool/projects/pentagonal-number-theorem.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/pentagonal-number-theorem.yaml)
+- [Lean Pool at e17b2049: LeanPool/PentagonalNumberTheorem](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/PentagonalNumberTheorem)

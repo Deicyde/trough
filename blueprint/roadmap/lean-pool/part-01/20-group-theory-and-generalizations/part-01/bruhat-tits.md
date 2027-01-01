@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes the Bruhat-Tits tree for GL₂ over the fraction field of a discrete valuation ring.
 
-*Quoted from the card [LeanPool/projects/bruhat-tits.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/bruhat-tits.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/bruhat-tits.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/bruhat-tits.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`BruhatTits.BTtree`](https://leanpool.github.io/lean-pool/LeanPool/BruhatTits/Graph/Tree.html#BruhatTits.BTtree) (theorem; a main declaration), declared in [LeanPool/BruhatTits/Graph/Tree.lean, line 217](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/BruhatTits/Graph/Tree.lean#L217): “Proves that the Bruhat-Tits graph is a tree.”
-- [`BruhatTits.btgraph_regular`](https://leanpool.github.io/lean-pool/LeanPool/BruhatTits/Graph/Regular.html#BruhatTits.btgraph_regular) (theorem), declared in [LeanPool/BruhatTits/Graph/Regular.lean, line 310](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/BruhatTits/Graph/Regular.lean#L310): “Proves regularity of the Bruhat-Tits graph when the residue field is finite.”
-- [`BruhatTits.BTlaplace_surjective`](https://leanpool.github.io/lean-pool/LeanPool/BruhatTits/Harmonic/Application.html#BruhatTits.BTlaplace_surjective) (lemma; a main declaration), declared in [LeanPool/BruhatTits/Harmonic/Application.lean, line 45](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/BruhatTits/Harmonic/Application.lean#L45): “Proves surjectivity of the Bruhat-Tits Laplacian on harmonic cochains.”
+- [`BruhatTits.BTtree`](https://leanpool.github.io/lean-pool/LeanPool/BruhatTits/Graph/Tree.html#BruhatTits.BTtree) (theorem; a main declaration), declared in [LeanPool/BruhatTits/Graph/Tree.lean, line 217](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/BruhatTits/Graph/Tree.lean#L217): “Proves that the Bruhat-Tits graph is a tree.”
+- [`BruhatTits.btgraph_regular`](https://leanpool.github.io/lean-pool/LeanPool/BruhatTits/Graph/Regular.html#BruhatTits.btgraph_regular) (theorem), declared in [LeanPool/BruhatTits/Graph/Regular.lean, line 310](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/BruhatTits/Graph/Regular.lean#L310): “Proves regularity of the Bruhat-Tits graph when the residue field is finite.”
+- [`BruhatTits.BTlaplace_surjective`](https://leanpool.github.io/lean-pool/LeanPool/BruhatTits/Harmonic/Application.html#BruhatTits.BTlaplace_surjective) (lemma; a main declaration), declared in [LeanPool/BruhatTits/Harmonic/Application.lean, line 45](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/BruhatTits/Harmonic/Application.lean#L45): “Proves surjectivity of the Bruhat-Tits Laplacian on harmonic cochains.”
 
 ## Project
 
@@ -32,9 +32,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: Apache-2.0.
 - MSC2020: 20E42, 05C25, 13H05.
-- In Lean Pool: [LeanPool/BruhatTits](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/BruhatTits), from the card [LeanPool/projects/bruhat-tits.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/bruhat-tits.yaml).
+- In Lean Pool: [LeanPool/BruhatTits](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/BruhatTits), from the card [LeanPool/projects/bruhat-tits.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/bruhat-tits.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/bruhat-tits.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/bruhat-tits.yaml)
-- [Lean Pool at 51313807: LeanPool/BruhatTits](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/BruhatTits)
+- [Lean Pool at e17b2049: LeanPool/projects/bruhat-tits.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/bruhat-tits.yaml)
+- [Lean Pool at e17b2049: LeanPool/BruhatTits](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/BruhatTits)

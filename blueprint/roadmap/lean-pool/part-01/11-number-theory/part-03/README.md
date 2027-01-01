@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# The four exponentials theorem… to Modular forms and the…
+# Four conjectures of Merca on… to Markoff mod p
 
+- [Four conjectures of Merca on divisor-count congruences](merca-divisor-conjectures.md)
 - [The four exponentials theorem in transcendence degree one](four-exponentials-trdeg-one.md)
 - [Galois groups of quadratic polynomial iterates](quadratic-iterates.md)
 - [The Hasse–Minkowski theorem over ℚ](hasse-minkowski.md)
@@ -21,6 +22,5 @@ navigation: transparent
 - [Leo Moser's finite distinct-subset-sums inequality](erdos-moser-distinct-subset-sums.md)
 - [Li's criterion for the Riemann Hypothesis](li-criterion-rh-equivalence-lean.md)
 - [Linear independence of 1, zeta(2), and zeta(3)](zeta2-zeta3-linear-independence.md)
+- [The lonely runner conjecture up to ten runners](lonely-runner-ten.md)
 - [Markoff mod p](markoff-modp.md)
-- [Minimum modulus for the unique multiset-sum problem](min-modulus-unique-multiset-sum.md)
-- [Modular forms and the generalized residue theorem](leanmodularforms.md)

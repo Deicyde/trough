@@ -10,7 +10,7 @@ proof: formalized
 
 > Proves Ben Green's Problem 54, a countable-product formulation of Talagrand's convexity problem. The Lean proof develops the Gaussian decomposition of Hua, Song, and Tudose using a discrete Gaussian bridge. It uses Michel Talagrand's Hahn–Banach separation argument, as presented in Section 5 of their paper, and transfers the estimates to countable product space.
 
-*Quoted from the card [LeanPool/projects/talagrand-convexity.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/talagrand-convexity.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/talagrand-convexity.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/talagrand-convexity.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`GreenOpenProblem54.green_54_proved`](https://leanpool.github.io/lean-pool/LeanPool/GreenOpenProblem54/Proof.html#GreenOpenProblem54.green_54_proved) (theorem; a main declaration), declared in [LeanPool/GreenOpenProblem54/Proof.lean, line 5353](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/GreenOpenProblem54/Proof.lean#L5353): “The ten-fold Minkowski sum of a balanced compact subset of countable product Gaussian space of measure at least 0.99 contains a compact convex set of measure at least 0.01.” Its source, as the card gives it: “Ben Green, 100 Open Problems, Problem 54 (p. 27)”
+- [`GreenOpenProblem54.green_54_proved`](https://leanpool.github.io/lean-pool/LeanPool/GreenOpenProblem54/Proof.html#GreenOpenProblem54.green_54_proved) (theorem; a main declaration), declared in [LeanPool/GreenOpenProblem54/Proof.lean, line 5345](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/GreenOpenProblem54/Proof.lean#L5345): “The ten-fold Minkowski sum of a balanced compact subset of countable product Gaussian space of measure at least 0.99 contains a compact convex set of measure at least 0.01.” Its source, as the card gives it: “Ben Green, 100 Open Problems, Problem 54 (p. 27)”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 60G15, 52A07.
-- In Lean Pool: [LeanPool/GreenOpenProblem54](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/GreenOpenProblem54), from the card [LeanPool/projects/talagrand-convexity.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/talagrand-convexity.yaml).
+- In Lean Pool: [LeanPool/GreenOpenProblem54](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/GreenOpenProblem54), from the card [LeanPool/projects/talagrand-convexity.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/talagrand-convexity.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/talagrand-convexity.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/talagrand-convexity.yaml)
-- [Lean Pool at 51313807: LeanPool/GreenOpenProblem54](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/GreenOpenProblem54)
+- [Lean Pool at e17b2049: LeanPool/projects/talagrand-convexity.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/talagrand-convexity.yaml)
+- [Lean Pool at e17b2049: LeanPool/GreenOpenProblem54](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/GreenOpenProblem54)

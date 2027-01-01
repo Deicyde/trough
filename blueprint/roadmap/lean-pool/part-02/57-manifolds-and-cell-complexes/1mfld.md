@@ -10,7 +10,7 @@ proof: formalized
 
 > A Lean 4 (mathlib) proof of the classification of 1-manifolds, specifically that every compact, connected, Hausdorff topological space charted on the half-line [0,∞) is homeomorphic to the circle S¹ or to the closed unit interval [0,1]. The proof follows David Gale's outline: shrink to a finite atlas of interval charts, then induct on the atlas size, merging two overlapping charts at each step; a connected overlap glues two charts into one (two boundary charts glue onto [0, 1]), while a disconnected overlap has exactly two components and yields the circle.
 
-*Quoted from the card [LeanPool/projects/1mfld.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/1mfld.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/1mfld.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/1mfld.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`OneMfld.homeomorph_circle_or_unitInterval`](https://leanpool.github.io/lean-pool/LeanPool/OneManifold/Solution.html#OneMfld.homeomorph_circle_or_unitInterval) (theorem; a main declaration), declared in [LeanPool/OneManifold/Solution.lean, line 26](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OneManifold/Solution.lean#L26): “Every compact connected Hausdorff space charted on the nonnegative real half-line is homeomorphic to the circle or the closed unit interval.”
+- [`OneMfld.homeomorph_circle_or_unitInterval`](https://leanpool.github.io/lean-pool/LeanPool/OneManifold/Solution.html#OneMfld.homeomorph_circle_or_unitInterval) (theorem; a main declaration), declared in [LeanPool/OneManifold/Solution.lean, line 26](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/OneManifold/Solution.lean#L26): “Every compact connected Hausdorff space charted on the nonnegative real half-line is homeomorphic to the circle or the closed unit interval.”
 
 ## Project
 
@@ -29,9 +29,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: mix, which in Lean Pool's terms means people and AI “both contributed substantially” to its Lean proofs.
 - License: Apache-2.0.
 - MSC2020: 57N99, 54F65, 68V20.
-- In Lean Pool: [LeanPool/OneManifold](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OneManifold), from the card [LeanPool/projects/1mfld.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/1mfld.yaml).
+- In Lean Pool: [LeanPool/OneManifold](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/OneManifold), from the card [LeanPool/projects/1mfld.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/1mfld.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/1mfld.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/1mfld.yaml)
-- [Lean Pool at 51313807: LeanPool/OneManifold](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OneManifold)
+- [Lean Pool at e17b2049: LeanPool/projects/1mfld.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/1mfld.yaml)
+- [Lean Pool at e17b2049: LeanPool/OneManifold](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/OneManifold)

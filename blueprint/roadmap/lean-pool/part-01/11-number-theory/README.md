@@ -1,6 +1,6 @@
 # Number theory
 
-The Lean Pool projects whose card's first MSC2020 code is in class 11, Number theory: 99 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 11, Number theory: 104 articles, one per card.
 
 ## [A 27-variable anisotropic… to Collatz dynamics, stopping…](part-01/README.md)
 
@@ -32,7 +32,7 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 - [The de Bruijn–Newman constant and the Riemann hypothesis](part-02/de-bruijn-newman.md)
 - [Dead Ends in Square-Free Digit Walks](part-02/dead-ends.md)
 - [Density-One GKP Divisibility and Its Carry-Language Characterization](part-02/gkp-density-one.md)
-- [Divisor sums, the Legendre symbol at 3, perfect powers, two series and 2 cos(2π/n)](part-02/number-theory-toolkit.md)
+- [Divisor sums, the Legendre symbol at 3, perfect powers, three series and 2 cos(2π/n)](part-02/number-theory-toolkit.md)
 - [Erdős Problem 346: Ratio Limit Forces the Golden Ratio](part-02/erdos346.md)
 - [Erdős Problem \#137: powerful products of consecutive integers](part-02/erdos137.md)
 - [Erdős Problem \#367](part-02/erdos367.md)
@@ -48,8 +48,9 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 - [FLT Eichler-Shimura](part-02/flt-eichler-shimura.md)
 - [Forbidden differences, intersectivity, and clique certificates](part-02/forbidden-differences.md)
 
-## [The four exponentials theorem… to Modular forms and the…](part-03/README.md)
+## [Four conjectures of Merca on… to Markoff mod p](part-03/README.md)
 
+- [Four conjectures of Merca on divisor-count congruences](part-03/merca-divisor-conjectures.md)
 - [The four exponentials theorem in transcendence degree one](part-03/four-exponentials-trdeg-one.md)
 - [Galois groups of quadratic polynomial iterates](part-03/quadratic-iterates.md)
 - [The Hasse–Minkowski theorem over ℚ](part-03/hasse-minkowski.md)
@@ -67,16 +68,19 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 - [Leo Moser's finite distinct-subset-sums inequality](part-03/erdos-moser-distinct-subset-sums.md)
 - [Li's criterion for the Riemann Hypothesis](part-03/li-criterion-rh-equivalence-lean.md)
 - [Linear independence of 1, zeta(2), and zeta(3)](part-03/zeta2-zeta3-linear-independence.md)
+- [The lonely runner conjecture up to ten runners](part-03/lonely-runner-ten.md)
 - [Markoff mod p](part-03/markoff-modp.md)
-- [Minimum modulus for the unique multiset-sum problem](part-03/min-modulus-unique-multiset-sum.md)
-- [Modular forms and the generalized residue theorem](part-03/leanmodularforms.md)
 
-## [Nair–Tenenbaum short sums of… to Roy's strong six exponentials…](part-04/README.md)
+## [Minimum modulus for the unique… to The Ramanujan-Nagell theorem](part-04/README.md)
 
+- [Minimum modulus for the unique multiset-sum problem](part-04/min-modulus-unique-multiset-sum.md)
+- [Modular forms and the generalized residue theorem](part-04/leanmodularforms.md)
+- [Modularity of elliptic curves over the rational numbers](part-04/elliptic-curve-modularity.md)
 - [Nair–Tenenbaum short sums of arithmetic functions](part-04/nair-tenenbaum-short-sums.md)
 - [Neukirch's Algebraic Number Theory: Hilbert ramification theory](part-04/neukirch.md)
 - [Newman normalizer bounds for congruence subgroups](part-04/congruence-normalizers.md)
 - [Normal sequences and finite-state dimension](part-04/finite-state-normality.md)
+- [Odd zeta values and the Hoffman basis](part-04/odd-zeta-values.md)
 - [On the paucity of lattice triangles](part-04/lattice-triangle.md)
 - [The optimal exponent relating sumsets and difference sets](part-04/sum-difference-exponent.md)
 - [Ordinary Chowla correlations of all orders](part-04/ordinary-chowla.md)
@@ -89,13 +93,13 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 - [Primitive Sets Above x (Erdos Problem 1196)](part-04/erdos1196.md)
 - [Quadratic-order prime classification](part-04/singular-moduli.md)
 - [The Ramanujan-Nagell theorem](part-04/ramanujan-nagell.md)
-- [Rational approximations to exponentials of algebraic numbers](part-04/exp-alpha-irrationality.md)
-- [The Riemann hypothesis and GRH for Dirichlet L-functions](part-04/generalized-riemann-hypothesis.md)
-- [Rowland's prime-generating recurrence](part-04/rowland-primes.md)
-- [Roy's strong six exponentials theorem](part-04/roy-strong-six.md)
 
-## [Selberg Sieve to Weierstrass models and singular…](part-05/README.md)
+## [Rational approximations to… to The Three-Gap (Steinhaus)…](part-05/README.md)
 
+- [Rational approximations to exponentials of algebraic numbers](part-05/exp-alpha-irrationality.md)
+- [The Riemann hypothesis and GRH for Dirichlet L-functions](part-05/generalized-riemann-hypothesis.md)
+- [Rowland's prime-generating recurrence](part-05/rowland-primes.md)
+- [Roy's strong six exponentials theorem](part-05/roy-strong-six.md)
 - [Selberg Sieve](part-05/selberg-sieve4.md)
 - [Serre's mass formula for totally ramified local-field extensions](part-05/serre-mass-formula.md)
 - [Seven cosines on a line](part-05/seven-cosines.md)
@@ -112,6 +116,10 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 - [Sums of Three Squares](part-05/sumsthreesquares.md)
 - [Thakur's hypotheses on power sums of F_q\[t\]](part-05/zeta-h123.md)
 - [The Three-Gap (Steinhaus) Theorem](part-05/three-gap-theorem.md)
-- [The transcendence of π](part-05/istranscendentalpi.md)
-- [Verified bounded-height rational-point search on hyperelliptic curves](part-05/ratpoints.md)
-- [Weierstrass models and singular points for Tate's algorithm](part-05/ec-tate-lean.md)
+
+## [The transcendence of π to Weierstrass models and singular…](part-06/README.md)
+
+- [The transcendence of π](part-06/istranscendentalpi.md)
+- [Uniform bounds for visits to rational grids in OEIS A096535](part-06/moving-modulus-returns.md)
+- [Verified bounded-height rational-point search on hyperelliptic curves](part-06/ratpoints.md)
+- [Weierstrass models and singular points for Tate's algorithm](part-06/ec-tate-lean.md)

@@ -10,7 +10,7 @@ proof: formalized
 
 > Proves unitary power dilation for Hilbert-space contractions, von Neumann’s polynomial inequality, and the Crouzeix–Palencia polynomial spectral-set estimate for the closed numerical range.
 
-*Quoted from the card [LeanPool/projects/lean-operator-theory.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/lean-operator-theory.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/lean-operator-theory.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/lean-operator-theory.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`PalomarCrouzeixPalencia.exists_unitary_power_dilation`](https://leanpool.github.io/lean-pool/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.html#PalomarCrouzeixPalencia.exists_unitary_power_dilation) (theorem), declared in [LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean, line 49](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean#L49): “Every contraction on a complex Hilbert space admits a unitary power dilation.”
-- [`PalomarCrouzeixPalencia.vonNeumann_inequality`](https://leanpool.github.io/lean-pool/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.html#PalomarCrouzeixPalencia.vonNeumann_inequality) (theorem), declared in [LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean, line 58](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean#L58): “Polynomial evaluation on a contraction is bounded by the polynomial supremum on the closed unit disk.”
-- [`PalomarCrouzeixPalencia.crouzeix_palencia`](https://leanpool.github.io/lean-pool/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.html#PalomarCrouzeixPalencia.crouzeix_palencia) (theorem; a main declaration), declared in [LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean, line 64](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean#L64): “The closure of the numerical range is a polynomial spectral set with constant 1 + √2.”
+- [`PalomarCrouzeixPalencia.exists_unitary_power_dilation`](https://leanpool.github.io/lean-pool/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.html#PalomarCrouzeixPalencia.exists_unitary_power_dilation) (theorem), declared in [LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean, line 49](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean#L49): “Every contraction on a complex Hilbert space admits a unitary power dilation.”
+- [`PalomarCrouzeixPalencia.vonNeumann_inequality`](https://leanpool.github.io/lean-pool/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.html#PalomarCrouzeixPalencia.vonNeumann_inequality) (theorem), declared in [LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean, line 58](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean#L58): “Polynomial evaluation on a contraction is bounded by the polynomial supremum on the closed unit disk.”
+- [`PalomarCrouzeixPalencia.crouzeix_palencia`](https://leanpool.github.io/lean-pool/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.html#PalomarCrouzeixPalencia.crouzeix_palencia) (theorem; a main declaration), declared in [LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean, line 64](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/OperatorTheory/CrouzeixPalenciaSolution.lean#L64): “The closure of the numerical range is a polynomial spectral set with constant 1 + √2.”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 47A12, 47A20, 47A25.
-- In Lean Pool: [LeanPool/OperatorTheory](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OperatorTheory), from the card [LeanPool/projects/lean-operator-theory.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/lean-operator-theory.yaml).
+- In Lean Pool: [LeanPool/OperatorTheory](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/OperatorTheory), from the card [LeanPool/projects/lean-operator-theory.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/lean-operator-theory.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/lean-operator-theory.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/lean-operator-theory.yaml)
-- [Lean Pool at 51313807: LeanPool/OperatorTheory](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/OperatorTheory)
+- [Lean Pool at e17b2049: LeanPool/projects/lean-operator-theory.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/lean-operator-theory.yaml)
+- [Lean Pool at e17b2049: LeanPool/OperatorTheory](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/OperatorTheory)

@@ -10,7 +10,7 @@ proof: formalized
 
 > Proves the symmetric L³ estimate and principal-value existence for the triangular Hilbert form on complex Schwartz inputs, and its unique bounded trilinear extension to L³. The proof develops matrix trace estimates, Gaussian scale kernels, heat-flow identities and the passage from finite lattice sums to the Euclidean estimate. As an application it reduces continuous periodic Fourier convergence to the triangular estimate through localized modulated kernel estimates. Lean Pool's CarlesonLT project proves the convergence theorem for periodic functions that are square-integrable on a period.
 
-*Quoted from the card [LeanPool/projects/triangular-hilbert.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/triangular-hilbert.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/triangular-hilbert.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/triangular-hilbert.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`Triangular.triangular_ht_bound`](https://leanpool.github.io/lean-pool/LeanPool/Triangular/Theorems.html#Triangular.triangular_ht_bound) (theorem; a main declaration), declared in [LeanPool/Triangular/Theorems.lean, line 28](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Triangular/Theorems.lean#L28): “The norm of the triangular Hilbert trilinear form is at most an absolute constant times the product of the three L³ norms for complex Schwartz inputs.”
-- [`Triangular.Auto.tendsto_truncatedForm`](https://leanpool.github.io/lean-pool/LeanPool/Triangular/Auto/TriangularHT.html#Triangular.Auto.tendsto_truncatedForm) (theorem; a main declaration), declared in [LeanPool/Triangular/Auto/TriangularHT.lean, line 990](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Triangular/Auto/TriangularHT.lean#L990): “The trilinear truncations converge to the principal value as the cutoff decreases to zero.”
-- [`Triangular.Auto.triangularHilbert_unique_extension`](https://leanpool.github.io/lean-pool/LeanPool/Triangular/Auto/TriangularHT.html#Triangular.Auto.triangularHilbert_unique_extension) (theorem; a main declaration), declared in [LeanPool/Triangular/Auto/TriangularHT.lean, line 952](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Triangular/Auto/TriangularHT.lean#L952): “The principal-value form extends uniquely to a continuous complex trilinear form on L³, with the same norm bound.”
+- [`Triangular.triangular_ht_bound`](https://leanpool.github.io/lean-pool/LeanPool/Triangular/Theorems.html#Triangular.triangular_ht_bound) (theorem; a main declaration), declared in [LeanPool/Triangular/Theorems.lean, line 28](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Triangular/Theorems.lean#L28): “The norm of the triangular Hilbert trilinear form is at most an absolute constant times the product of the three L³ norms for complex Schwartz inputs.”
+- [`Triangular.Auto.tendsto_truncatedForm`](https://leanpool.github.io/lean-pool/LeanPool/Triangular/Auto/TriangularHT.html#Triangular.Auto.tendsto_truncatedForm) (theorem; a main declaration), declared in [LeanPool/Triangular/Auto/TriangularHT.lean, line 991](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Triangular/Auto/TriangularHT.lean#L991): “The trilinear truncations converge to the principal value as the cutoff decreases to zero.”
+- [`Triangular.Auto.triangularHilbert_unique_extension`](https://leanpool.github.io/lean-pool/LeanPool/Triangular/Auto/TriangularHT.html#Triangular.Auto.triangularHilbert_unique_extension) (theorem; a main declaration), declared in [LeanPool/Triangular/Auto/TriangularHT.lean, line 952](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Triangular/Auto/TriangularHT.lean#L952): “The principal-value form extends uniquely to a continuous complex trilinear form on L³, with the same norm bound.”
 
 ## Project
 
@@ -32,9 +32,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 42B20, 42A20.
-- In Lean Pool: [LeanPool/Triangular](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Triangular), from the card [LeanPool/projects/triangular-hilbert.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/triangular-hilbert.yaml).
+- In Lean Pool: [LeanPool/Triangular](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Triangular), from the card [LeanPool/projects/triangular-hilbert.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/triangular-hilbert.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/triangular-hilbert.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/triangular-hilbert.yaml)
-- [Lean Pool at 51313807: LeanPool/Triangular](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Triangular)
+- [Lean Pool at e17b2049: LeanPool/projects/triangular-hilbert.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/triangular-hilbert.yaml)
+- [Lean Pool at e17b2049: LeanPool/Triangular](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Triangular)

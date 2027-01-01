@@ -1,10 +1,11 @@
 # Convex and discrete geometry
 
-The Lean Pool projects whose card's first MSC2020 code is in class 52, Convex and discrete geometry: 32 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 52, Convex and discrete geometry: 35 articles, one per card.
 
-## [A Conditional Fourteen-Point… to Kalai's face-count conjecture…](part-01/README.md)
+## [A Conditional Fourteen-Point… to Gibbs’ conjecture for Bellman’s…](part-01/README.md)
 
 - [A Conditional Fourteen-Point Case of Erdős Problem 132](part-01/erdos132-n14.md)
+- [A flexible polyhedron without self-intersections, all of whose dihedral angles change](part-01/flexible-dihedral-angles.md)
 - [A sharp shape-dependent Jones bound for opaque barriers](part-01/opaque-barrier-jones-gap.md)
 - [A square-root area lower bound for Erdős Problem 953](part-01/erdos-953-square-root-area.md)
 - [A strict volume bound for bodies of constant width in three dimensions](part-01/constant-width-volume.md)
@@ -20,15 +21,16 @@ The Lean Pool projects whose card's first MSC2020 code is in class 52, Convex an
 - [Equal-area and equal-perimeter convex partitions](part-01/nrr-aak.md)
 - [The Erdős–Tuza–Valtr conjecture](part-01/erdos-tuza-valtr.md)
 - [Finitely generated cones and finite LP duality](part-01/erdos81-paper-i-contrib.md)
+- [Four translations between regular polygons](part-01/four-translations.md)
 - [Fractional illumination and the exponential rate of Hadwiger covering](part-01/fractional-illumination.md)
 - [Gibbs’ conjecture for Bellman’s lost-in-a-forest problem](part-01/bellman-gibbs.md)
-- [The Heilbronn triangle problem for nine points in the unit square](part-01/heilbronn-nine.md)
-- [Kalai's face-count conjecture in dimension five](part-01/kalai-dimension-five.md)
 
-## [The Kepler conjecture to Stein's equidissection…](part-02/README.md)
+## [The Heilbronn triangle problem… to Stein's equidissection…](part-02/README.md)
 
+- [The Heilbronn triangle problem for nine points in the unit square](part-02/heilbronn-nine.md)
+- [Kalai's face-count conjecture in dimension five](part-02/kalai-dimension-five.md)
 - [The Kepler conjecture](part-02/kepler-conjecture.md)
-- [The main theorem of polytopes](part-02/main-theorem-of-polytopes.md)
+- [The main theorem of polytopes and Euler's relation](part-02/main-theorem-of-polytopes.md)
 - [Monsky's Theorem](part-02/monsky.md)
 - [The number of rare distances tends to infinity](part-02/rare-distances.md)
 - [Optimality of Gerver's sofa](part-02/moving-sofa.md)
@@ -38,4 +40,5 @@ The Lean Pool projects whose card's first MSC2020 code is in class 52, Convex an
 - [Rupert passages for convex solids with at most six vertices](part-02/rupert-minimality.md)
 - [The Rupert Problem for convex polyhedra](part-02/rupert.md)
 - [Sharp asymptotic upper bounds for sphere packing](part-02/sphere-packing.md)
+- [Steffen's flexible polyhedron is embedded](part-02/steffen-polyhedron.md)
 - [Stein's equidissection conjecture](part-02/stein-equidissection.md)

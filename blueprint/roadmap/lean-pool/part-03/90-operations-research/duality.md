@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes Farkas-like theorems and strong LP duality, including extensions to a linearly ordered field with bot and top.
 
-*Quoted from the card [LeanPool/projects/duality.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/duality.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/duality.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/duality.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,13 +18,13 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 5 main results, each with its informal statement quoted from the card. The scan finds 5 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 5 main results, each with its informal statement quoted from the card. The scan finds 5 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`equalityFarkas`](https://leanpool.github.io/lean-pool/LeanPool/Duality/FarkasBasic.html#equalityFarkas) (theorem), declared in [LeanPool/Duality/FarkasBasic.lean, line 43](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Duality/FarkasBasic.lean#L43): “Farkas' lemma for linear equalities over nonnegative variables.”
-- [`inequalityFarkas`](https://leanpool.github.io/lean-pool/LeanPool/Duality/FarkasBasic.html#inequalityFarkas) (theorem), declared in [LeanPool/Duality/FarkasBasic.lean, line 128](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Duality/FarkasBasic.lean#L128): “Farkas' lemma for linear inequalities over nonnegative variables.”
-- [`extendedFarkas`](https://leanpool.github.io/lean-pool/LeanPool/Duality/FarkasSpecial.html#extendedFarkas) (theorem; a main declaration), declared in [LeanPool/Duality/FarkasSpecial.lean, line 572](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Duality/FarkasSpecial.lean#L572): “Extended Farkas theorem for matrices and vectors over a linearly ordered field with bot and top.”
-- [`ValidELP.strongDuality`](https://leanpool.github.io/lean-pool/LeanPool/Duality/LinearProgramming.html#ValidELP.strongDuality) (theorem), declared in [LeanPool/Duality/LinearProgramming.lean, line 1151](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Duality/LinearProgramming.lean#L1151): “Strong duality theorem for extended linear programs.”
-- [`StandardLP.strongDuality`](https://leanpool.github.io/lean-pool/LeanPool/Duality/LinearProgrammingB.html#StandardLP.strongDuality) (theorem; a main declaration), declared in [LeanPool/Duality/LinearProgrammingB.lean, line 242](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Duality/LinearProgrammingB.lean#L242): “Strong duality theorem for linear programs in standard form.”
+- [`equalityFarkas`](https://leanpool.github.io/lean-pool/LeanPool/Duality/FarkasBasic.html#equalityFarkas) (theorem), declared in [LeanPool/Duality/FarkasBasic.lean, line 43](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Duality/FarkasBasic.lean#L43): “Farkas' lemma for linear equalities over nonnegative variables.”
+- [`inequalityFarkas`](https://leanpool.github.io/lean-pool/LeanPool/Duality/FarkasBasic.html#inequalityFarkas) (theorem), declared in [LeanPool/Duality/FarkasBasic.lean, line 128](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Duality/FarkasBasic.lean#L128): “Farkas' lemma for linear inequalities over nonnegative variables.”
+- [`extendedFarkas`](https://leanpool.github.io/lean-pool/LeanPool/Duality/FarkasSpecial.html#extendedFarkas) (theorem; a main declaration), declared in [LeanPool/Duality/FarkasSpecial.lean, line 572](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Duality/FarkasSpecial.lean#L572): “Extended Farkas theorem for matrices and vectors over a linearly ordered field with bot and top.”
+- [`ValidELP.strongDuality`](https://leanpool.github.io/lean-pool/LeanPool/Duality/LinearProgramming.html#ValidELP.strongDuality) (theorem), declared in [LeanPool/Duality/LinearProgramming.lean, line 1151](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Duality/LinearProgramming.lean#L1151): “Strong duality theorem for extended linear programs.”
+- [`StandardLP.strongDuality`](https://leanpool.github.io/lean-pool/LeanPool/Duality/LinearProgrammingB.html#StandardLP.strongDuality) (theorem; a main declaration), declared in [LeanPool/Duality/LinearProgrammingB.lean, line 248](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Duality/LinearProgrammingB.lean#L248): “Strong duality theorem for linear programs in standard form.”
 
 ## Project
 
@@ -34,9 +34,9 @@ The card lists 5 main results, each with its informal statement quoted from the 
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: Apache-2.0.
 - MSC2020: 90C05, 90C46.
-- In Lean Pool: [LeanPool/Duality](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Duality), from the card [LeanPool/projects/duality.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/duality.yaml).
+- In Lean Pool: [LeanPool/Duality](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Duality), from the card [LeanPool/projects/duality.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/duality.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/duality.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/duality.yaml)
-- [Lean Pool at 51313807: LeanPool/Duality](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/Duality)
+- [Lean Pool at e17b2049: LeanPool/projects/duality.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/duality.yaml)
+- [Lean Pool at e17b2049: LeanPool/Duality](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/Duality)

@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# MSC2020 classes 34 to 68
+# MSC2020 classes 33 to 65
 
+- [Special functions](33-special-functions/README.md)
 - [Ordinary differential equations](34-ordinary-differential-equations/README.md)
 - [Partial differential equations](35-partial-differential-equations/README.md)
 - [Dynamical systems and ergodic theory](37-dynamical-systems-and-ergodic-theory/README.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Probability theory and stochastic processes](60-probability-theory-and-stochastic-processes/README.md)
 - [Statistics](62-statistics/README.md)
 - [Numerical analysis](65-numerical-analysis/README.md)
-- [Computer science](68-computer-science/README.md)

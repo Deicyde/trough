@@ -1,8 +1,8 @@
 # Partial differential equations
 
-The Lean Pool projects whose card's first MSC2020 code is in class 35, Partial differential equations: 21 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 35, Partial differential equations: 23 articles, one per card.
 
-## [A discrete Combes–Thomas… to SOLA are unique](part-01/README.md)
+## [A discrete Combes–Thomas… to Regularity of asymptotically…](part-01/README.md)
 
 - [A discrete Combes–Thomas estimate](part-01/discrete-combes-thomas.md)
 - [A fast dynamo with zero topological entropy](part-01/fast-dynamo.md)
@@ -20,11 +20,13 @@ The Lean Pool projects whose card's first MSC2020 code is in class 35, Partial d
 - [Homogenization at a polynomial scale in high contrast](part-01/high-contrast-homogenization.md)
 - [Li–Yau inequalities on Dirichlet spaces](part-01/li-yau-dirichlet.md)
 - [Linear elliptic PDE: solvability, regularity and spectral theory](part-01/elliptic-pde.md)
+- [Madelung dynamics and moving Choquard convergence on a cubic lattice](part-01/madelung-choquard-convergence.md)
 - [Mean-field derivation and well-posedness of the Vlasov equation](part-01/vlasov-mean-field.md)
 - [Regular tree and couple asymptotics in wave turbulence](part-01/wave-turbulence-regular-asymptotics.md)
 - [Regularity of asymptotically axisymmetric Navier–Stokes solutions](part-01/civ-axisymmetric.md)
-- [SOLA are unique](part-01/sola-unique.md)
 
-## [Viscosity solutions…](part-02/README.md)
+## [SOLA are unique to Viscosity solutions…](part-02/README.md)
 
+- [SOLA are unique](part-02/sola-unique.md)
+- [Standing Schrödinger–Poisson convergence on a cubic lattice](part-02/schrodinger-poisson-convergence.md)
 - [Viscosity solutions, Aleksandrov differentiability and harmonic Dirichlet problems](part-02/viscosity-solution-theory.md)

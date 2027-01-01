@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# MSC2020 classes 70 to 94
+# MSC2020 classes 68 to 94
 
+- [Computer science](68-computer-science/README.md)
 - [Mechanics of particles and systems](70-mechanics-of-particles-and-systems/README.md)
 - [Optics, electromagnetic theory](78-optics/README.md)
 - [Quantum theory](81-quantum-theory/README.md)

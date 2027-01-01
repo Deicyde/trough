@@ -2,9 +2,10 @@
 navigation: transparent
 ---
 
-# A Conditional Fourteen-Point… to Kalai's face-count conjecture…
+# A Conditional Fourteen-Point… to Gibbs’ conjecture for Bellman’s…
 
 - [A Conditional Fourteen-Point Case of Erdős Problem 132](erdos132-n14.md)
+- [A flexible polyhedron without self-intersections, all of whose dihedral angles change](flexible-dihedral-angles.md)
 - [A sharp shape-dependent Jones bound for opaque barriers](opaque-barrier-jones-gap.md)
 - [A square-root area lower bound for Erdős Problem 953](erdos-953-square-root-area.md)
 - [A strict volume bound for bodies of constant width in three dimensions](constant-width-volume.md)
@@ -20,7 +21,6 @@ navigation: transparent
 - [Equal-area and equal-perimeter convex partitions](nrr-aak.md)
 - [The Erdős–Tuza–Valtr conjecture](erdos-tuza-valtr.md)
 - [Finitely generated cones and finite LP duality](erdos81-paper-i-contrib.md)
+- [Four translations between regular polygons](four-translations.md)
 - [Fractional illumination and the exponential rate of Hadwiger covering](fractional-illumination.md)
 - [Gibbs’ conjecture for Bellman’s lost-in-a-forest problem](bellman-gibbs.md)
-- [The Heilbronn triangle problem for nine points in the unit square](heilbronn-nine.md)
-- [Kalai's face-count conjecture in dimension five](kalai-dimension-five.md)

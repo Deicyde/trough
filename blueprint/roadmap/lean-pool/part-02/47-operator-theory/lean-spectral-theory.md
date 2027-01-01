@@ -10,7 +10,7 @@ proof: formalized
 
 > The spectral theorem for possibly unbounded self-adjoint operators on complex Hilbert spaces, formalized through the Cayley transform and real projection-valued measures. The selected spectral theorem constructs a PVM whose scalar measures give the exact finite-second-moment domain and first-moment quadratic form, with measurable-set uniqueness, and is proved equivalent to equality with the unbounded coordinate spectral integral. The selected Stone theorem proves both that strongly continuous one-parameter unitary groups have self-adjoint generators and that every self-adjoint operator generates such a group.
 
-*Quoted from the card [LeanPool/projects/lean-spectral-theory.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/lean-spectral-theory.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/lean-spectral-theory.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/lean-spectral-theory.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,10 +18,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`PalomarSpectralStone.spectral_theorem_intrinsic`](https://leanpool.github.io/lean-pool/LeanPool/SpectralTheory/SpectralStoneSolution.html#PalomarSpectralStone.spectral_theorem_intrinsic) (theorem; a main declaration), declared in [LeanPool/SpectralTheory/SpectralStoneSolution.lean, line 85](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/SpectralTheory/SpectralStoneSolution.lean#L85): “Every self-adjoint partial linear operator on a complex Hilbert space has a real projection-valued measure representing its domain and scalar moments, unique on Borel sets.”
-- [`PalomarSpectralStone.stone_theorem_intrinsic`](https://leanpool.github.io/lean-pool/LeanPool/SpectralTheory/SpectralStoneSolution.html#PalomarSpectralStone.stone_theorem_intrinsic) (theorem), declared in [LeanPool/SpectralTheory/SpectralStoneSolution.lean, line 137](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/SpectralTheory/SpectralStoneSolution.lean#L137): “Every strongly continuous one-parameter unitary group has a self-adjoint generator, and every self-adjoint operator generates such a group.”
+- [`PalomarSpectralStone.spectral_theorem_intrinsic`](https://leanpool.github.io/lean-pool/LeanPool/SpectralTheory/SpectralStoneSolution.html#PalomarSpectralStone.spectral_theorem_intrinsic) (theorem; a main declaration), declared in [LeanPool/SpectralTheory/SpectralStoneSolution.lean, line 85](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/SpectralTheory/SpectralStoneSolution.lean#L85): “Every self-adjoint partial linear operator on a complex Hilbert space has a real projection-valued measure representing its domain and scalar moments, unique on Borel sets.”
+- [`PalomarSpectralStone.stone_theorem_intrinsic`](https://leanpool.github.io/lean-pool/LeanPool/SpectralTheory/SpectralStoneSolution.html#PalomarSpectralStone.stone_theorem_intrinsic) (theorem), declared in [LeanPool/SpectralTheory/SpectralStoneSolution.lean, line 137](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/SpectralTheory/SpectralStoneSolution.lean#L137): “Every strongly continuous one-parameter unitary group has a self-adjoint generator, and every self-adjoint operator generates such a group.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 47A10, 47B15.
-- In Lean Pool: [LeanPool/SpectralTheory](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/SpectralTheory), from the card [LeanPool/projects/lean-spectral-theory.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/lean-spectral-theory.yaml).
+- In Lean Pool: [LeanPool/SpectralTheory](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/SpectralTheory), from the card [LeanPool/projects/lean-spectral-theory.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/lean-spectral-theory.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/lean-spectral-theory.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/lean-spectral-theory.yaml)
-- [Lean Pool at 51313807: LeanPool/SpectralTheory](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/SpectralTheory)
+- [Lean Pool at e17b2049: LeanPool/projects/lean-spectral-theory.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/lean-spectral-theory.yaml)
+- [Lean Pool at e17b2049: LeanPool/SpectralTheory](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/SpectralTheory)

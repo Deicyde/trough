@@ -9,7 +9,7 @@ statement: formalized
 
 > Formalizes ZF set theory inside Lean's `FirstOrder.Language` framework, enabling meta-mathematical arguments such as elementary submodels.
 
-*Quoted from the card [LeanPool/projects/fo-zfc.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/fo-zfc.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/fo-zfc.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/fo-zfc.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -17,10 +17,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`FirstOrder.ZFC.ModelZF`](https://leanpool.github.io/lean-pool/LeanPool/FoZfc/Replacement.html#FirstOrder.ZFC.ModelZF) (class; a main declaration), declared in [LeanPool/FoZfc/Replacement.lean, line 163](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/FoZfc/Replacement.lean#L163): “Bundles the ZF axioms (Emptyset, Pairing, Union, Powerset, Infinity, Regularity, Comprehension, Replacement) into a single model class.”
-- [`FirstOrder.ZFC.ext_induction`](https://leanpool.github.io/lean-pool/LeanPool/FoZfc/Axioms.html#FirstOrder.ZFC.ext_induction) (theorem; a main declaration), declared in [LeanPool/FoZfc/Axioms.lean, line 977](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/FoZfc/Axioms.lean#L977): “States the principle of mathematical induction over ω externally for any bounded formula in LZFC.”
+- [`FirstOrder.ZFC.ModelZF`](https://leanpool.github.io/lean-pool/LeanPool/FoZfc/Replacement.html#FirstOrder.ZFC.ModelZF) (class; a main declaration), declared in [LeanPool/FoZfc/Replacement.lean, line 163](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/FoZfc/Replacement.lean#L163): “Bundles the ZF axioms (Emptyset, Pairing, Union, Powerset, Infinity, Regularity, Comprehension, Replacement) into a single model class.”
+- [`FirstOrder.ZFC.ext_induction`](https://leanpool.github.io/lean-pool/LeanPool/FoZfc/Axioms.html#FirstOrder.ZFC.ext_induction) (theorem; a main declaration), declared in [LeanPool/FoZfc/Axioms.lean, line 977](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/FoZfc/Axioms.lean#L977): “States the principle of mathematical induction over ω externally for any bounded formula in LZFC.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: Apache-2.0.
 - MSC2020: 03B10, 03E30.
-- In Lean Pool: [LeanPool/FoZfc](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/FoZfc), from the card [LeanPool/projects/fo-zfc.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/fo-zfc.yaml).
+- In Lean Pool: [LeanPool/FoZfc](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/FoZfc), from the card [LeanPool/projects/fo-zfc.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/fo-zfc.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/fo-zfc.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/fo-zfc.yaml)
-- [Lean Pool at 51313807: LeanPool/FoZfc](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/FoZfc)
+- [Lean Pool at e17b2049: LeanPool/projects/fo-zfc.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/fo-zfc.yaml)
+- [Lean Pool at e17b2049: LeanPool/FoZfc](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/FoZfc)

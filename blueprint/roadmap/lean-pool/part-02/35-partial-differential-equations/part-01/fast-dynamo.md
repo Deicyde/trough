@@ -10,7 +10,7 @@ proof: formalized
 
 > Constructs a Lipschitz divergence-free velocity on the flat three-torus that drives uniform exponential growth in the resistive kinematic induction equation at small positive diffusivity. The particle flow has zero topological entropy and the ideal induction group has zero exponential growth rate.
 
-*Quoted from the card [LeanPool/projects/fast-dynamo.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/fast-dynamo.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/fast-dynamo.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/fast-dynamo.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [51313807](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [e17b2049](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`FastDynamo.challenge_statement`](https://leanpool.github.io/lean-pool/LeanPool/FastDynamo/Palomar/Main.html#FastDynamo.challenge_statement) (theorem; a main declaration), declared in [LeanPool/FastDynamo/Palomar/Main.lean, line 138](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/FastDynamo/Palomar/Main.lean#L138): “A single velocity yields a uniform positive resistive growth rate with a growing real solution, a zero-entropy particle flow and a unique ideal solution group of zero exponential growth rate.”
-- [`FastDynamo.main_theorem_strengthened`](https://leanpool.github.io/lean-pool/LeanPool/FastDynamo/MainTheoremStrengthened.html#FastDynamo.main_theorem_strengthened) (theorem; a main declaration), declared in [LeanPool/FastDynamo/MainTheoremStrengthened.lean, line 553](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/FastDynamo/MainTheoremStrengthened.lean#L553): “The construction supplies explicit velocity regularity, spectral and solution witnesses.”
-- [`FastDynamo.tendstoUniformlyOn_resistiveEvolution_mainIdealGroup`](https://leanpool.github.io/lean-pool/LeanPool/FastDynamo/Dynamics/VanishingDiffusivity/Limit.html#FastDynamo.tendstoUniformlyOn_resistiveEvolution_mainIdealGroup) (theorem; a main declaration), declared in [LeanPool/FastDynamo/Dynamics/VanishingDiffusivity/Limit.lean, line 429](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/FastDynamo/Dynamics/VanishingDiffusivity/Limit.lean#L429): “For each fixed divergence-free L² datum, as positive diffusivity tends to zero, the resistive evolution converges in L² to the ideal group uniformly on bounded intervals of nonnegative time.”
+- [`FastDynamo.challenge_statement`](https://leanpool.github.io/lean-pool/LeanPool/FastDynamo/Palomar/Main.html#FastDynamo.challenge_statement) (theorem; a main declaration), declared in [LeanPool/FastDynamo/Palomar/Main.lean, line 138](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/FastDynamo/Palomar/Main.lean#L138): “A single velocity yields a uniform positive resistive growth rate with a growing real solution, a zero-entropy particle flow and a unique ideal solution group of zero exponential growth rate.”
+- [`FastDynamo.main_theorem_strengthened`](https://leanpool.github.io/lean-pool/LeanPool/FastDynamo/MainTheoremStrengthened.html#FastDynamo.main_theorem_strengthened) (theorem; a main declaration), declared in [LeanPool/FastDynamo/MainTheoremStrengthened.lean, line 553](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/FastDynamo/MainTheoremStrengthened.lean#L553): “The construction supplies explicit velocity regularity, spectral and solution witnesses.”
+- [`FastDynamo.tendstoUniformlyOn_resistiveEvolution_mainIdealGroup`](https://leanpool.github.io/lean-pool/LeanPool/FastDynamo/Dynamics/VanishingDiffusivity/Limit.html#FastDynamo.tendstoUniformlyOn_resistiveEvolution_mainIdealGroup) (theorem; a main declaration), declared in [LeanPool/FastDynamo/Dynamics/VanishingDiffusivity/Limit.lean, line 429](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/FastDynamo/Dynamics/VanishingDiffusivity/Limit.lean#L429): “For each fixed divergence-free L² datum, as positive diffusivity tends to zero, the resistive evolution converges in L² to the ideal group uniformly on bounded intervals of nonnegative time.”
 
 ## Project
 
@@ -32,9 +32,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 35Q35, 76W05, 37B40.
-- In Lean Pool: [LeanPool/FastDynamo](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/FastDynamo), from the card [LeanPool/projects/fast-dynamo.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/fast-dynamo.yaml).
+- In Lean Pool: [LeanPool/FastDynamo](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/FastDynamo), from the card [LeanPool/projects/fast-dynamo.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/fast-dynamo.yaml).
 
 ## Sources
 
-- [Lean Pool at 51313807: LeanPool/projects/fast-dynamo.yaml](https://github.com/LeanPool/lean-pool/blob/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/projects/fast-dynamo.yaml)
-- [Lean Pool at 51313807: LeanPool/FastDynamo](https://github.com/LeanPool/lean-pool/tree/51313807534a39e058e6267ea2468b0e1b226f95/LeanPool/FastDynamo)
+- [Lean Pool at e17b2049: LeanPool/projects/fast-dynamo.yaml](https://github.com/LeanPool/lean-pool/blob/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/projects/fast-dynamo.yaml)
+- [Lean Pool at e17b2049: LeanPool/FastDynamo](https://github.com/LeanPool/lean-pool/tree/e17b20495593b6877267a3fdd9856c17959b4e30/LeanPool/FastDynamo)
