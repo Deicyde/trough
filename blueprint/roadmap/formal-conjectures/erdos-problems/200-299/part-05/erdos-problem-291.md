@@ -14,8 +14,11 @@ statement: formalized
 > - [Sh16] P. Shiu, The denominators of harmonic numbers. arXiv:1607.02863 (2016).
 > - [WuYa22] Wu, Bing-Ling and Yan, Xiao-Hui, On the denominators of harmonic numbers. {IV}. C. R.
 >   Math. Acad. Sci. Paris (2022), 53--57.
+> - [OAI26] OpenAI, OpenAI Math Release (December 2026), Lean theorem
+>   `OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_pi_primeLogs`, not yet refereed.
+>   [NumericalPeriods.lean](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/MixedTate/NumericalPeriods.lean)
 
-*Quoted from [FormalConjectures/ErdosProblems/291.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/291.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/291.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/291.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/291](https://www.erdosproblems.com/291).
 
@@ -35,7 +38,7 @@ theorem erdos_291.parts.i :
     { n : ℕ | Nat.gcd (a n) (L n) = 1 }.Infinite
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/291.lean#L63).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/291.lean#L66).
 
 ## `Erdos291.erdos_291.parts.ii`
 
@@ -51,7 +54,7 @@ theorem erdos_291.parts.ii :
     { n : ℕ | Nat.gcd (a n) (L n) > 1 }.Infinite
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 100](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/291.lean#L100).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/291.lean#L103).
 
 ## `Erdos291.erdos_291.variants.steinerberger_generalization`
 
@@ -70,7 +73,7 @@ theorem erdos_291.variants.steinerberger_generalization (n p : ℕ) (hp : p.Prim
     p ∣ Nat.gcd (a n) (L n) ↔ (p : ℤ) ∣ (∑ i ∈ Finset.Icc 1 k, (1 : ℚ) / i).num
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/291.lean#L120).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 123](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/291.lean#L123).
 
 ## `Erdos291.erdos_291.variants.shiu_heuristic_asymptotic`
 
@@ -86,7 +89,7 @@ theorem erdos_291.variants.shiu_heuristic_asymptotic :
       (fun x : ℕ ↦ (x : ℝ) / Real.log x)
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 130](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/291.lean#L130).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/291.lean#L133).
 
 ## `Erdos291.erdos_291.variants.shiu_heuristic_density_zero`
 
@@ -102,15 +105,19 @@ theorem erdos_291.variants.shiu_heuristic_density_zero :
       atTop (nhds 0)
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/291.lean#L141).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/291.lean#L144).
 
 ## `Erdos291.erdos_291.variants.wu_yan`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000066](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000066).
 
 > Wu and Yan [WuYa22] have proved, conditional on $\frac{1}{\log p}$ being linearly independent
 > over $\mathbb{Q}$ for any finite collection of primes $p$ (itself a consequence of Schanuel's
 > conjecture), that the set of $n$ for which $(a_n,L_n)>1$ has upper density $1$.
+>
+> OpenAI [OAI26] claims a proof that $\pi$ and the numbers $\log p$, $p$ prime, are algebraically
+> independent over $\overline{\mathbb{Q}}$, which implies the hypothesis `h_indep`. This would make
+> the conclusion unconditional.
 
 ```lean
 theorem erdos_291.variants.wu_yan
@@ -120,7 +127,7 @@ theorem erdos_291.variants.wu_yan
         (N : ℝ) : EReal)) = 1
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 153](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/291.lean#L153).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/291.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/291.lean#L161).
 
 ## Depends on
 
@@ -128,5 +135,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/291.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/291.lean)
+- [FormalConjectures/ErdosProblems/291.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/291.lean)
 - [erdosproblems.com/291](https://www.erdosproblems.com/291)

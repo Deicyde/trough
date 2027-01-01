@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Representation of sequence… to Representations with prime…
+# Writing $n = x^2 + y$ with $2xy… to Triples summing to $n$ with…
 
+- [Writing $n = x^2 + y$ with $2xy - 1$ prime](../../../../../oeis/part-01/part-14/writing-n-x-2-y-with-2xy-1-prime.md)
+- [Trajectory of $64$ under the map $n \to \text{A006368}(n)$](../../../../../oeis/part-01/part-14/trajectory-of-64-under-the-map-n-to-a006368-n.md)
+- [Existence of integers $k$ with $k^2 \operatorname{XOR} (k+1)^2 = (2n+1)^2$](../../../../../oeis/part-01/part-14/existence-of-integers-k-with-k-2-xor-k-1-2-2n-1.md)
+- [Prime values of $p_n + q - 1$ for smaller primes $q$](../../../../../oeis/part-01/part-14/prime-values-of-p-n-q-1-for-smaller-primes-q.md)
+- [Determinant of Legendre symbol matrix with factorial shifts](../../../../../oeis/part-01/part-14/determinant-of-legendre-symbol-matrix-with-facto.md)
 - [Representation of sequence terms by harmonic numbers $\lfloor \frac{1}{2H(n) - H(n^2+n-1) - \gamma} \rfloor$](../../../../../oeis/part-01/part-14/representation-of-sequence-terms-by-harmonic-num.md)
 - [Representations using Sophie Germain primes and twin prime pairs](../../../../../oeis/part-01/part-14/representations-using-sophie-germain-primes-and.md)
 - [Eighth root of the generating function of an Apéry-like sequence](../../../../../oeis/part-01/part-14/eighth-root-of-the-generating-function-of-an-ape.md)
@@ -17,10 +22,5 @@ navigation: transparent
 - [Undirected circular permutations with adjacent products minus one all prime](../../../../../oeis/part-01/part-14/undirected-circular-permutations-with-adjacent-p.md)
 - [Ways to write $n = x + y + z$ with six linear and quadratic forms prime](../../../../../oeis/part-01/part-14/ways-to-write-n-x-y-z-with-six-linear-and-quadra.md)
 - [Distinct prime counts in intervals of equal length](../../../../../oeis/part-01/part-14/distinct-prime-counts-in-intervals-of-equal-leng.md)
-- [Partitions $n = p + q$ with $p$, $3p - 10$, and $(p - 1)q - 1$ prime](../../../../../oeis/part-01/part-14/partitions-n-p-q-with-p-3p-10-and-p-1-q-1-prime.md)
-- [Triples summing to $n$ with $2m+1$ and $2m^3+1$ prime](../../../../../oeis/part-01/part-14/triples-summing-to-n-with-2m-1-and-2m-3-1-prime.md)
-- [Smallest $n$-th power equal to a sum of consecutive immediately preceding positive $n$-th powers](../../../../../oeis/part-01/part-14/smallest-n-th-power-equal-to-a-sum-of-consecutiv.md)
-- [Sum of two numbers with prime conditions](../../../../../oeis/part-01/part-15/sum-of-two-numbers-with-prime-conditions.md)
-- [Ways to write $n = x + y$ with $2^x + y(y+1)/2$ prime](../../../../../oeis/part-01/part-15/ways-to-write-n-x-y-with-2-x-y-y-1-2-prime.md)
-- [Sequence designed to show there are infinitely many primes congruent to $1$ modulo $4$](../../../../../oeis/part-01/part-15/sequence-designed-to-show-there-are-infinitely-m.md)
-- [Representations with prime conditions](../../../../../oeis/part-01/part-15/representations-with-prime-conditions.md)
+- [Partitions $n = p + q$ with $p$, $3p - 10$, and $(p - 1)q - 1$ prime](../../../../../oeis/part-01/part-15/partitions-n-p-q-with-p-3p-10-and-p-1-q-1-prime.md)
+- [Triples summing to $n$ with $2m+1$ and $2m^3+1$ prime](../../../../../oeis/part-01/part-15/triples-summing-to-n-with-2m-1-and-2m-3-1-prime.md)

@@ -1,6 +1,6 @@
 # Measure and integration
 
-The 23 problems with a statement whose `AMS` attribute names 28, Measure and integration, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 24 problems with a statement whose `AMS` attribute names 28, Measure and integration, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 114 to Ben Green's Open Problem 94](part-01/README.md)
 
@@ -19,14 +19,15 @@ The 23 problems with a statement whose `AMS` attribute names 28, Measure and int
 - [Erdős Problem 1154](../../../erdos-problems/1100-1199/part-03/erdos-problem-1154.md)
 - [Erdős Problem 1195](../../../erdos-problems/1100-1199/part-05/erdos-problem-1195.md)
 - [Erdős Problem 1197](../../../erdos-problems/1100-1199/part-05/erdos-problem-1197.md)
-- [Falconer's distance set conjecture](../../../wikipedia/part-04/falconers-distance-set-conjecture.md)
+- [Falconer's distance set conjecture](../../../wikipedia/part-05/falconers-distance-set-conjecture.md)
 - [Ben Green's Open Problem 35](../../../greens-open-problems/part-02/ben-greens-open-problem-35.md)
 - [Ben Green's Open Problem 78](../../../greens-open-problems/part-04/ben-greens-open-problem-78.md)
 - [Green's Open Problem 85](../../../greens-open-problems/part-04/greens-open-problem-85.md)
-- [Ben Green's Open Problem 94](../../../greens-open-problems/part-04/ben-greens-open-problem-94.md)
+- [Ben Green's Open Problem 94](../../../greens-open-problems/part-05/ben-greens-open-problem-94.md)
 
-## [Equivalents to the Riemann… to The boundary between blunt…](part-02/README.md)
+## [Equivalents to the Riemann… to Mathoverflow 509304…](part-02/README.md)
 
-- [Equivalents to the Riemann Hypothesis](../../../papers/part-04/equivalents-to-the-riemann-hypothesis.md)
+- [Equivalents to the Riemann Hypothesis](../../../papers/part-05/equivalents-to-the-riemann-hypothesis.md)
 - [Pointwise convergence of multiple ergodic averages](../../../arxiv/part-01/pointwise-convergence-of-multiple-ergodic-averag.md)
-- [The boundary between blunt bunching and customization](../../../arxiv/part-05/the-boundary-between-blunt-bunching-and-customiz.md)
+- [The boundary between blunt bunching and customization](../../../arxiv/part-07/the-boundary-between-blunt-bunching-and-customiz.md)
+- [Mathoverflow 509304: Irrationality of the Hausdorff dimension of the Apollonian gasket](../../../mathoverflow/part-09/mathoverflow-509304-irrationality-of-the-hausdor.md)

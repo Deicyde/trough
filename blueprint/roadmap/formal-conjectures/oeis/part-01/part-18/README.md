@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Sums of a cube, a square, and a… to Sum of two squares, a power of…
+# Sums of four binary palindromes to Period of $p$-th powers modulo…
 
+- [Sums of four binary palindromes](sums-of-four-binary-palindromes.md)
+- [Refining Lagrange's four-square theorem with $(5x^2 + 7y^2 + 9z^2)yz$ a square](refining-lagranges-four-square-theorem-with-5x-2.md)
+- [Additive decompositions of $\pi(T(n))$](additive-decompositions-of-pi-t-n.md)
+- [Additive decompositions of $\pi(\frac{n(n+1)}{2} + 1)$](additive-decompositions-of-pi-frac-n-n-1-2-1.md)
+- [Representations of $n$ as $x^2 + \phi(y^2) + \phi(z^2)$](representations-of-n-as-x-2-phi-y-2-phi-z-2.md)
 - [Sums of a cube, a square, and a positive triangular number](sums-of-a-cube-a-square-and-a-positive-triangula.md)
 - [Sums of a square and three weighted cubes](sums-of-a-square-and-three-weighted-cubes.md)
 - [Sums of a triangular number and three weighted cubes](sums-of-a-triangular-number-and-three-weighted-c.md)
@@ -19,8 +24,3 @@ navigation: transparent
 - [Sums of a prime and a squarefree semiprime](sums-of-a-prime-and-a-squarefree-semiprime.md)
 - [Sums of a prime with prime index and a semiprime](sums-of-a-prime-with-prime-index-and-a-semiprime.md)
 - [Period of $p$-th powers modulo $n$](period-of-p-th-powers-modulo-n.md)
-- [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](sum-of-a-triangular-number-a-generalized-pentago.md)
-- [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)
-- [Step difference bound $a(n+1) - a(n) \in \{1, 2\}$ in mass-redistribution cellular automata](step-difference-bound-a-n-1-a-n-in-1-2-in-mass-r.md)
-- [Sum of two squares and two central-binomial-type terms](sum-of-two-squares-and-two-central-binomial-type.md)
-- [Sum of two squares, a power of 3, and a power of 5](sum-of-two-squares-a-power-of-3-and-a-power-of-5.md)

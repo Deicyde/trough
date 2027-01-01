@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Number of digits of n raised to… to Number of primes in $n$-th row…
+# Integer part of… to Partial sums of…
 
+- [Integer part of $\mathrm{prime}(n)/\pi(n)$](../../../../../oeis/part-01/part-09/integer-part-of-prime-n-pi-n.md)
+- [Number of refactorable numbers (A033950) $\le 10^n$](../../../../../oeis/part-01/part-09/number-of-refactorable-numbers-a033950-le-10-n.md)
+- [Sequence related to NOR bracketings](../../../../../oeis/part-01/part-09/sequence-related-to-nor-bracketings.md)
+- [A generalized Stern sequence](../../../../../oeis/part-01/part-09/a-generalized-stern-sequence.md)
 - [Number of digits of n raised to the power of the sum of the digits of n](../../../../../oeis/part-01/part-09/number-of-digits-of-n-raised-to-the-power-of-the.md)
 - [Number of digits of n raised to the power of the digital root of n](../../../../../oeis/part-01/part-09/number-of-digits-of-n-raised-to-the-power-of-the-2.md)
 - [Smallest number $m$ such that $2^n - m$ and $2^n + m$ are primes](../../../../../oeis/part-01/part-09/smallest-number-m-such-that-2-n-m-and-2-n-m-are.md)
@@ -18,9 +22,5 @@ navigation: transparent
 - [Difference between first odd semiprime $> 2^n$ and $2^n$](../../../../../oeis/part-01/part-09/difference-between-first-odd-semiprime-2-n-and-2.md)
 - [Largest odd divisor of $a(n-1) + \textrm{prime}(n)$](../../../../../oeis/part-01/part-09/largest-odd-divisor-of-a-n-1-textrm-prime-n.md)
 - [Numerator of $\zeta(4n)/\zeta(2n)^2$ (with $a(0)=2$ instead of $-2$)](../../../../../oeis/part-01/part-09/numerator-of-zeta-4n-zeta-2n-2-with-a-0-2-instea.md)
-- [Each term is previous term plus floor of harmonic mean of two previous terms.](../../../../../oeis/part-01/part-09/each-term-is-previous-term-plus-floor-of-harmoni.md)
-- [Partial sums of $\binom{2n}{n}^2$](../../../../../oeis/part-01/part-09/partial-sums-of-binom-2n-n-2.md)
-- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](../../../../../oeis/part-01/part-10/a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
-- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](../../../../../oeis/part-01/part-10/a-n-sum-j-1-n-3-j-2-j.md)
-- [Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes](../../../../../oeis/part-01/part-10/determinants-of-2-x-2-matrices-of-non-overlappin.md)
-- [Number of primes in $n$-th row of triangle $k^2 - k + p_n$](../../../../../oeis/part-01/part-10/number-of-primes-in-n-th-row-of-triangle-k-2-k-p.md)
+- [Each term is previous term plus floor of harmonic mean of two previous terms.](../../../../../oeis/part-01/part-10/each-term-is-previous-term-plus-floor-of-harmoni.md)
+- [Partial sums of $\binom{2n}{n}^2$](../../../../../oeis/part-01/part-10/partial-sums-of-binom-2n-n-2.md)

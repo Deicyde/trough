@@ -43,7 +43,7 @@ statement: formalized
 > * [LN26] Liu, X., Ning, B. (2026). "Removable forests in k-connected and k-edge-connected
 >   graphs." [arXiv:2611.23647](https://arxiv.org/abs/2611.23647)
 
-*Quoted from [FormalConjectures/Other/LovaszPathRemoval.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/LovaszPathRemoval.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/LovaszPathRemoval.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/LovaszPathRemoval.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 open.
 
@@ -62,7 +62,7 @@ theorem lovasz_path_removal :
         P.IsPath ∧ P.toSubgraph.IsInduced ∧ IsKConnected (G.induce {v | v ∉ P.support}) k
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/LovaszPathRemoval.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/LovaszPathRemoval.lean#L72).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/LovaszPathRemoval.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/LovaszPathRemoval.lean#L72).
 
 ## `LovaszPathRemoval.lovasz_path_removal.variants.not_induced`
 
@@ -78,7 +78,7 @@ theorem lovasz_path_removal.variants.not_induced :
         P.IsPath ∧ IsKConnected (G.induce {v | v ∉ P.support}) k
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/LovaszPathRemoval.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/LovaszPathRemoval.lean#L81).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/LovaszPathRemoval.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/LovaszPathRemoval.lean#L81).
 
 ## Depends on
 
@@ -86,5 +86,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/LovaszPathRemoval.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/LovaszPathRemoval.lean)
+- [FormalConjectures/Other/LovaszPathRemoval.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/LovaszPathRemoval.lean)
 - [Open Problem Garden](https://www.openproblemgarden.org/op/lovasz_path_removal_conjecture)

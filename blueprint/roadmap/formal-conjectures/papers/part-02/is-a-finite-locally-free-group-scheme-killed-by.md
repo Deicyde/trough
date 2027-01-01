@@ -32,7 +32,7 @@ statement: formalized
 >   four*](https://leanprover-community.github.io/mathlib4_docs/Counterexamples/GrothendieckPower.html),
 >   the counterexample
 
-*Quoted from [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 12 research or textbook statements: 1 open and 11 solved. It also has 5 test statements and 2 API statements, counted here but not shown.
 
@@ -52,7 +52,7 @@ theorem killed_by_rank :
     ¬ ∀ n : ℕ+, IsUniversalKillingExponent.{0, 0} n n
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 157](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L157).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 157](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L157).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field`
 
@@ -67,7 +67,7 @@ theorem killed_by_rank.variants.field (n : ℕ+) (k : Type*) [Field k] (A : Type
     IsKilledBy k A n
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 170](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L170).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 170](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L170).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.reduced_base`
 
@@ -84,7 +84,7 @@ theorem killed_by_rank.variants.reduced_base (n : ℕ+) (R : Type*) [CommRing R]
     IsKilledBy R A n
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 185](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L185).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 185](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L185).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.commutative`
 
@@ -102,7 +102,7 @@ theorem killed_by_rank.variants.commutative (n : ℕ+) (R : Type*) [CommRing R] 
     IsKilledBy R A n
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 201](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L201).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 201](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L201).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.optimal_exponent`
 
@@ -123,7 +123,7 @@ theorem optimal_exponent :
       n
 ```
 
-Category `research open`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 221](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L221).
+Category `research open`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 221](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L221).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.exists_power`
 
@@ -137,7 +137,7 @@ theorem optimal_exponent.variants.exists_power (n : ℕ+) :
     ∃ k : ℕ+, IsUniversalKillingExponent.{0, 0} n (n ^ (k : ℕ))
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 232](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L232).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 232](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L232).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.ne_zero`
 
@@ -150,7 +150,7 @@ theorem optimal_exponent.variants.ne_zero (n : ℕ+) :
     sInf ((↑) '' {m | IsUniversalKillingExponent.{0, 0} n m} : Set ℕ) ≠ 0
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 241](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L241).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 241](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L241).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.prime_dvd_iff`
 
@@ -163,7 +163,7 @@ theorem optimal_exponent.variants.prime_dvd_iff (n : ℕ+) (p : ℕ) (hp : p.Pri
     p ∣ sInf ((↑) '' {m | IsUniversalKillingExponent.{0, 0} n m} : Set ℕ) ↔ p ∣ (n : ℕ)
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 250](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L250).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 250](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L250).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.one`
 
@@ -176,7 +176,7 @@ theorem optimal_exponent.variants.one :
     sInf ((↑) '' {m | IsUniversalKillingExponent.{0, 0} 1 m} : Set ℕ) = 1
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 259](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L259).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 259](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L259).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.two`
 
@@ -189,7 +189,7 @@ theorem optimal_exponent.variants.two :
     sInf ((↑) '' {m | IsUniversalKillingExponent.{0, 0} 2 m} : Set ℕ) = 2
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 268](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L268).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 268](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L268).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.three`
 
@@ -202,7 +202,7 @@ theorem optimal_exponent.variants.three :
     sInf ((↑) '' {m | IsUniversalKillingExponent.{0, 0} 3 m} : Set ℕ) = 3
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 277](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L277).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 277](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L277).
 
 ## `FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.four`
 
@@ -215,7 +215,7 @@ theorem optimal_exponent.variants.four :
     sInf ((↑) '' {m | IsUniversalKillingExponent.{0, 0} 4 m} : Set ℕ) = 8
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 286](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L286).
+Category `research solved`; AMS [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean, line 286](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L286).
 
 ## Depends on
 
@@ -223,6 +223,6 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean)
+- [FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean)
 - [M. Demazure and A. Grothendieck, *Schémas en groupes* (SGA 3), re-edition by P. Gille and
   P. Polo](https://webusers.imj-prg.fr/~patrick.polo/SGA3/)

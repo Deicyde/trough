@@ -27,7 +27,7 @@ statement: formalized
 >   graphs with large maximum degree." arXiv preprint.
 >   [arXiv:2603.16670](https://arxiv.org/abs/2603.16670)
 
-*Quoted from [FormalConjectures/Other/BorodinKostochkaConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/BorodinKostochkaConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/BorodinKostochkaConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/BorodinKostochkaConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 1 open and 4 solved.
 
@@ -45,7 +45,7 @@ theorem borodin_kostochka_conjecture :
       G.chromaticNumber ≤ (max G.cliqueNum (G.maxDegree - 1) : ℕ)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/BorodinKostochkaConjecture.lean, line 55](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/BorodinKostochkaConjecture.lean#L55).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/BorodinKostochkaConjecture.lean, line 55](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/BorodinKostochkaConjecture.lean#L55).
 
 ## `BorodinKostochkaConjecture.borodin_kostochka_conjecture.variants.reed`
 
@@ -60,7 +60,7 @@ theorem borodin_kostochka_conjecture.variants.reed :
       G.chromaticNumber ≤ (max G.cliqueNum (G.maxDegree - 1) : ℕ)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/BorodinKostochkaConjecture.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/BorodinKostochkaConjecture.lean#L63).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/BorodinKostochkaConjecture.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/BorodinKostochkaConjecture.lean#L63).
 
 ## `BorodinKostochkaConjecture.borodin_kostochka_conjecture.variants.large_degree`
 
@@ -77,7 +77,7 @@ theorem borodin_kostochka_conjecture.variants.large_degree :
       G.chromaticNumber ≤ (G.maxDegree - 1 : ℕ)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/BorodinKostochkaConjecture.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/BorodinKostochkaConjecture.lean#L73).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/BorodinKostochkaConjecture.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/BorodinKostochkaConjecture.lean#L73).
 
 ## `BorodinKostochkaConjecture.borodin_kostochka_conjecture.variants.claw_free`
 
@@ -94,7 +94,7 @@ theorem borodin_kostochka_conjecture.variants.claw_free :
       G.chromaticNumber ≤ (G.maxDegree - 1 : ℕ)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/BorodinKostochkaConjecture.lean, line 82](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/BorodinKostochkaConjecture.lean#L82).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/BorodinKostochkaConjecture.lean, line 82](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/BorodinKostochkaConjecture.lean#L82).
 
 ## `BorodinKostochkaConjecture.borodin_kostochka_conjecture.variants.big_cliques`
 
@@ -110,7 +110,7 @@ theorem borodin_kostochka_conjecture.variants.big_cliques :
       G.chromaticNumber ≤ (G.maxDegree - 1 : ℕ)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/BorodinKostochkaConjecture.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/BorodinKostochkaConjecture.lean#L93).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/BorodinKostochkaConjecture.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/BorodinKostochkaConjecture.lean#L93).
 
 ## Depends on
 
@@ -118,5 +118,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/BorodinKostochkaConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/BorodinKostochkaConjecture.lean)
+- [FormalConjectures/Other/BorodinKostochkaConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/BorodinKostochkaConjecture.lean)
 - [Open Problem Garden](https://www.openproblemgarden.org/op/the_borodin_kostochka_conjecture)

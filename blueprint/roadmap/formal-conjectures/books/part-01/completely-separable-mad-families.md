@@ -18,7 +18,7 @@ statement: formalized
 > * D. Chodounský and O. Guzmán, *Indestructibility of ideals and MAD families*,
 >   Ann. Pure Appl. Logic 172 (2021), 102905, Definition 5 and Proposition 20.
 
-*Quoted from [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 11 research or textbook statements: 11 open.
 
@@ -32,7 +32,7 @@ Open: stated without proof.
 theorem problem_405 : ∃ 𝒜, IsCompletelySeparableMAD 𝒜
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L56).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L56).
 
 ## `OpenProblemsInTopologyII.Chapter19.problem_406`
 
@@ -44,7 +44,7 @@ Open: stated without proof.
 theorem problem_406 : {κ | ∃ 𝒜, IsPartitionableMAD κ 𝒜} = problem_406.answer
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L75).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L75).
 
 ## `OpenProblemsInTopologyII.Chapter19.problem_407`
 
@@ -57,7 +57,7 @@ Open: stated without proof.
 theorem problem_407 : ∀ 𝒜, IsMAD 𝒜 → HasADRefinement 𝒜
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 86](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L86).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 86](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L86).
 
 ## `OpenProblemsInTopologyII.Chapter19.problem_408`
 
@@ -72,7 +72,7 @@ theorem problem_408 :
       ∀ 𝒜, IsNowhereMAD 𝒜 → ∃ ℬ, 𝒜 ⊆ ℬ ∧ IsCompletelySeparableMAD ℬ
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L92).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L92).
 
 ## `OpenProblemsInTopologyII.Chapter19.problem_407_c_set`
 
@@ -84,7 +84,7 @@ Open: stated without proof.
 theorem problem_407_c_set : ∀ S, IsNowhereDense S → IsKappaSet 𝔠 S
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L108).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L108).
 
 ## `OpenProblemsInTopologyII.Chapter19.problem_409`
 
@@ -96,7 +96,7 @@ Open: stated without proof.
 theorem problem_409 : ∀ S, IsNowhereDense S → IsKappaSet 2 S
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L113).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L113).
 
 ## `OpenProblemsInTopologyII.Chapter19.problem_407_veksler`
 
@@ -112,7 +112,7 @@ theorem problem_407_veksler :
         IsNowhereDense (Subtype.val ⁻¹' C : Set D)
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 119](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L119).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 119](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L119).
 
 ## `OpenProblemsInTopologyII.Chapter19.problem_410`
 
@@ -124,7 +124,7 @@ Open: stated without proof.
 theorem problem_410 : ∃ 𝒜, IsTotallyMAD 𝒜
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L137).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L137).
 
 ## `OpenProblemsInTopologyII.Chapter19.problem_410_bounding`
 
@@ -140,7 +140,7 @@ theorem problem_410_bounding :
       ∃ 𝒜, IsTotallyMAD 𝒜
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L144).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L144).
 
 ## `OpenProblemsInTopologyII.Chapter19.problem_412`
 
@@ -154,7 +154,7 @@ theorem problem_412 :
     ∃ 𝒜, IsMAD 𝒜 ∧ ∀ f : ℚ → ℕ, ∃ A ∈ 𝒜, ¬ IsNowhereDense (f ⁻¹' A)
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L152).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L152).
 
 ## `OpenProblemsInTopologyII.Chapter19.problem_413`
 
@@ -170,7 +170,7 @@ theorem problem_413 :
       (∃ ℬ ⊆ 𝒜, ℬ.Finite ∧ (X \ ⋃₀ ℬ).Finite) ∧ ¬ (branchSet (f ⁻¹' X)).Countable
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 164](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L164).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean, line 164](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean#L164).
 
 ## Depends on
 
@@ -178,4 +178,4 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean)
+- [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter19.lean)

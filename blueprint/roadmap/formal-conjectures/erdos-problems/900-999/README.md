@@ -48,7 +48,7 @@ The Erdős problems numbered 900 to 999 that Formal Conjectures states, one arti
 - [Erdős Problem 941](part-02/erdos-problem-941.md)
 - [Erdős Problem 942](part-02/erdos-problem-942.md)
 
-## [Erdős Problem 943 to Erdős Problem 965](part-03/README.md)
+## [Erdős Problem 943 to Erdős Problem 964](part-03/README.md)
 
 - [Erdős Problem 943](part-03/erdos-problem-943.md)
 - [Erdős Problem 944](part-03/erdos-problem-944.md)
@@ -62,6 +62,7 @@ The Erdős problems numbered 900 to 999 that Formal Conjectures states, one arti
 - [Erdős Problem 952](part-03/erdos-problem-952.md)
 - [Erdős Problem 954](part-03/erdos-problem-954.md)
 - [Erdős Problem 955](part-03/erdos-problem-955.md)
+- [Erdős Problem 956](part-03/erdos-problem-956.md)
 - [Erdős Problem 957](part-03/erdos-problem-957.md)
 - [Erdős Problem 958](part-03/erdos-problem-958.md)
 - [Erdős Problem 959](part-03/erdos-problem-959.md)
@@ -69,10 +70,10 @@ The Erdős problems numbered 900 to 999 that Formal Conjectures states, one arti
 - [Erdős Problem 962](part-03/erdos-problem-962.md)
 - [Erdős Problem 963](part-03/erdos-problem-963.md)
 - [Erdős Problem 964](part-03/erdos-problem-964.md)
-- [Erdős Problem 965](part-03/erdos-problem-965.md)
 
-## [Erdős Problem 966 to Erdős Problem 986](part-04/README.md)
+## [Erdős Problem 965 to Erdős Problem 985](part-04/README.md)
 
+- [Erdős Problem 965](part-04/erdos-problem-965.md)
 - [Erdős Problem 966](part-04/erdos-problem-966.md)
 - [Erdős Problem 967](part-04/erdos-problem-967.md)
 - [Erdős Problem 968](part-04/erdos-problem-968.md)
@@ -92,10 +93,10 @@ The Erdős problems numbered 900 to 999 that Formal Conjectures states, one arti
 - [Erdős Problem 982](part-04/erdos-problem-982.md)
 - [Erdős Problem 983](part-04/erdos-problem-983.md)
 - [Erdős Problem 985](part-04/erdos-problem-985.md)
-- [Erdős Problem 986](part-04/erdos-problem-986.md)
 
-## [Erdős Problem 987 to Erdős Problem 999](part-05/README.md)
+## [Erdős Problem 986 to Erdős Problem 999](part-05/README.md)
 
+- [Erdős Problem 986](part-05/erdos-problem-986.md)
 - [Erdős Problem 987](part-05/erdos-problem-987.md)
 - [Erdős Problem 989](part-05/erdos-problem-989.md)
 - [Erdős Problem 990](part-05/erdos-problem-990.md)

@@ -18,7 +18,7 @@ statement: formalized
 >
 > We use the book's marginal numbers. The function spaces have the compact-open topology.
 
-*Quoted from [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 11 research or textbook statements: 11 open.
 
@@ -33,7 +33,7 @@ theorem problem_353 :
     ∀ (X : Type) (_ : TopologicalSpace X), Stratifiable X → IsM1 X
 ```
 
-Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L65).
+Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L65).
 
 ## `OpenProblemsInTopologyII.Chapter15.problem_354`
 
@@ -46,7 +46,7 @@ theorem problem_354 :
     ∀ (X : Type) (_ : TopologicalSpace X), Stratifiable X → IsMuSpace X
 ```
 
-Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L79).
+Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L79).
 
 ## `OpenProblemsInTopologyII.Chapter15.problem_355`
 
@@ -60,7 +60,7 @@ theorem problem_355 :
       IsMuSpace X → ∀ f : X → Y, IsProperMap f → f.Surjective → IsMuSpace Y
 ```
 
-Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L85).
+Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L85).
 
 ## `OpenProblemsInTopologyII.Chapter15.problem_356`
 
@@ -75,7 +75,7 @@ theorem problem_356 :
       IsM1 X → IsM0 X
 ```
 
-Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L93).
+Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L93).
 
 ## `OpenProblemsInTopologyII.Chapter15.problem_356_perfect`
 
@@ -91,7 +91,7 @@ theorem problem_356_perfect :
       ∀ f : Y → X, IsProperMap f → f.Surjective → IsM0 X
 ```
 
-Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L101).
+Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L101).
 
 ## `OpenProblemsInTopologyII.Chapter15.problem_357`
 
@@ -107,7 +107,7 @@ theorem problem_357 :
         ∃ f : Y → X, IsProperMap f ∧ f.Surjective
 ```
 
-Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 110](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L110).
+Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 110](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L110).
 
 ## `OpenProblemsInTopologyII.Chapter15.problem_357_closed`
 
@@ -123,7 +123,7 @@ theorem problem_357_closed :
         ∃ f : Y → X, Continuous f ∧ IsClosedMap f ∧ f.Surjective
 ```
 
-Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 119](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L119).
+Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 119](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L119).
 
 ## `OpenProblemsInTopologyII.Chapter15.problem_358`
 
@@ -139,7 +139,7 @@ theorem problem_358 :
       (indLT (n + 1) X ↔ HasCPBasis X (fun U ↦ indLT n (frontier U)))
 ```
 
-Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L136).
+Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L136).
 
 ## `OpenProblemsInTopologyII.Chapter15.problem_359`
 
@@ -154,7 +154,7 @@ theorem problem_359 :
       (HasLebesgueCoveringDimensionLE X n ↔ indLT (n + 1) X)
 ```
 
-Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L144).
+Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L144).
 
 ## `OpenProblemsInTopologyII.Chapter15.problem_359_separable`
 
@@ -169,7 +169,7 @@ theorem problem_359_separable :
       (HasLebesgueCoveringDimensionLE X n ↔ indLT (n + 1) X)
 ```
 
-Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L152).
+Category `research open`; AMS [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L152).
 
 ## `OpenProblemsInTopologyII.Chapter15.problem_361`
 
@@ -185,7 +185,7 @@ theorem problem_361 :
       ∀ A : Set C(X, ℝ), ¬ IsClosed A → ∃ B ⊆ A, ∃ f, closure B \ A = {f}
 ```
 
-Category `research open`; AMS [46 Functional analysis](../../by-subject/part-02/46-functional-analysis/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L161).
+Category `research open`; AMS [46 Functional analysis](../../by-subject/part-02/46-functional-analysis/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean#L161).
 
 ## Depends on
 
@@ -193,5 +193,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean)
+- [FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean)
 - [Are stratifiable spaces $M_1$?](https://doi.org/10.1016/B978-044452208-5/50015-6)

@@ -14,16 +14,17 @@ statement: formalized
 > - [Er97e] Erdős, Paul, Some of my favourite unsolved problems. Math. Japon. (1997), 527-537.
 > - [ErFi95] Erdős, Paul and Fishburn, Peter C., Multiplicities of interpoint distances in finite planar sets. Discrete Appl. Math. (1995), 141--147.
 > - [HoPa34] Hopf, H. and Pannwitz, E., Aufgabe 167. Jber. Deutsch. Math. Verein. (1934), 114.
+> - J. Shi, [Rare Distances in Finite Planar Point Sets and Erdős Problem #132](https://github.com/shijc25/erdos-132/blob/v1.0.0/paper/main.pdf) (2026).
 
-*Quoted from [FormalConjectures/ErdosProblems/132.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/132.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/132.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/132.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/132](https://www.erdosproblems.com/132).
 
-The file states 8 research or textbook statements: 4 open and 4 solved.
+The file states 8 research or textbook statements: 1 open and 7 solved.
 
 ## `Erdos132.erdos_132.parts.i`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000044&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000044&version=1).
 
 > Let $A\subset \mathbb{R}^2$ be a set of $n$ points. Must there be two distances which occur at
 > least once but between at most $n$ pairs of points?
@@ -37,11 +38,11 @@ theorem erdos_132.parts.i : ∀ P : Finset ℝ², 5 ≤ P.card →
     2 ≤ (lowMultiplicityDistances P).ncard
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/132.lean#L67).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/132.lean#L68).
 
 ## `Erdos132.erdos_132.parts.ii`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000044&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000044&version=1).
 
 > Must the number of such distances (occurring at least once but between at most $n$ pairs of
 > points) $\to \infty$ as $n\to \infty$?
@@ -51,7 +52,7 @@ theorem erdos_132.parts.ii :
     Tendsto minLowMultiplicityDistances atTop atTop
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/132.lean#L76).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/132.lean#L77).
 
 ## `Erdos132.erdos_132.variants.hopf_pannwitz`
 
@@ -65,11 +66,11 @@ theorem erdos_132.variants.hopf_pannwitz (P : Finset ℝ²) (hP : P.Nonempty) :
     distanceMultiplicity P (Metric.diam (P : Set ℝ²)) ≤ P.card
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/132.lean#L85).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 86](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/132.lean#L86).
 
 ## `Erdos132.erdos_132.variants.second_distance`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000044&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000044&version=1).
 
 > By [HoPa34] the diameter always occurs at least once but at most $n$ times, so
 > `erdos_132.parts.i` is equivalent to asking whether a *second* such distance must occur:
@@ -81,7 +82,7 @@ theorem erdos_132.variants.second_distance : ∀ P : Finset ℝ², 5 ≤ P.card 
     ∃ d ∈ lowMultiplicityDistances P, d ≠ Metric.diam (P : Set ℝ²)
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/132.lean#L96).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/132.lean#L97).
 
 ## `Erdos132.erdos_132.variants.four_points`
 
@@ -96,7 +97,7 @@ theorem erdos_132.variants.four_points :
     ∃ P : Finset ℝ², P.card = 4 ∧ (lowMultiplicityDistances P).ncard < 2
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/132.lean#L106).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/132.lean#L107).
 
 ## `Erdos132.erdos_132.variants.erdos_fishburn`
 
@@ -111,7 +112,7 @@ theorem erdos_132.variants.erdos_fishburn (P : Finset ℝ²)
     2 ≤ (lowMultiplicityDistances P).ncard
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/132.lean#L161).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 162](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/132.lean#L162).
 
 ## `Erdos132.erdos_132.variants.convex_position`
 
@@ -129,7 +130,7 @@ theorem erdos_132.variants.convex_position (P : Finset ℝ²) (hcard : 5 ≤ P.c
     2 ≤ (lowMultiplicityDistances P).ncard
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 174](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/132.lean#L174).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 175](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/132.lean#L175).
 
 ## `Erdos132.erdos_132.variants.polynomial_count`
 
@@ -143,7 +144,7 @@ theorem erdos_132.variants.polynomial_count :
       ∀ᶠ n : ℕ in atTop, (n : ℝ) ^ (1 - E n) ≤ (minLowMultiplicityDistances n : ℝ)
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 183](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/132.lean#L183).
+Category `research open`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/132.lean, line 184](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/132.lean#L184).
 
 ## Depends on
 
@@ -151,5 +152,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/132.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/132.lean)
+- [FormalConjectures/ErdosProblems/132.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/132.lean)
 - [erdosproblems.com/132](https://www.erdosproblems.com/132)

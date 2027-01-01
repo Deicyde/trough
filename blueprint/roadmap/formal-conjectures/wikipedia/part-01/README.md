@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# \*abc\* conjecture to Betrothed numbers
+# Aanderaa–Karp–Rosenberg… to Bell primes
 
+- [Aanderaa–Karp–Rosenberg conjecture (Evasiveness conjecture)](aanderaa-karp-rosenberg-conjecture-evasiveness-c.md)
 - [\*abc\* conjecture](abc-conjecture.md)
 - [Agoh-Giuga conjecture](agoh-giuga-conjecture.md)
 - [Agrawal's conjecture](agrawals-conjecture.md)
@@ -15,6 +16,7 @@ navigation: transparent
 - [Amicable numbers](amicable-numbers.md)
 - [The Andrews-Curtis conjecture](the-andrews-curtis-conjecture.md)
 - [Andrica's conjecture](andricas-conjecture.md)
+- [The Hartsfield–Ringel antimagic graph conjecture](the-hartsfield-ringel-antimagic-graph-conjecture.md)
 - [Artin's conjecture on primitive roots](artins-conjecture-on-primitive-roots.md)
 - [Torsion-Freeness of Artin–Tits Groups](torsion-freeness-of-artin-tits-groups.md)
 - [Balanced prime conjecture](balanced-prime-conjecture.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Beal conjecture](beal-conjecture.md)
 - [Beck–Fiala theorem and conjecture](beck-fiala-theorem-and-conjecture.md)
 - [Bell primes](bell-primes.md)
-- [The Berge–Fulkerson conjecture](the-berge-fulkerson-conjecture.md)
-- [Betrothed numbers](betrothed-numbers.md)

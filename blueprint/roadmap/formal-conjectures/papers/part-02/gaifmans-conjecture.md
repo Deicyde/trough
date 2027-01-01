@@ -16,7 +16,7 @@ statement: formalized
 > * [Saharon Shelah and Alexander Usvyatsov, *Stable amalgamation over a predicate and the Gaifman
 >   property*](https://arxiv.org/abs/2507.12631), 2025 (Introduction and Section 2.1).
 
-*Quoted from [FormalConjectures/Paper/GaifmanConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/GaifmanConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/GaifmanConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/GaifmanConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open.
 
@@ -40,7 +40,7 @@ theorem gaifman_conjecture {L : FirstOrder.Language.{u, v}} [L.IsRelational]
       ∃ M : Theory.ModelType.{u, v, w} T, Nonempty (pPart P M ≃[L] B)
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Paper/GaifmanConjecture.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/GaifmanConjecture.lean#L59).
+Category `research open`; AMS [03 Mathematical logic and foundations](../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md). Declared in [FormalConjectures/Paper/GaifmanConjecture.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/GaifmanConjecture.lean#L59).
 
 ## Depends on
 
@@ -48,6 +48,6 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/GaifmanConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/GaifmanConjecture.lean)
+- [FormalConjectures/Paper/GaifmanConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/GaifmanConjecture.lean)
 - [Saharon Shelah and Alexander Usvyatsov, *Stable amalgamation over a predicate and the Gaifman
   property*](https://arxiv.org/abs/2507.12631)

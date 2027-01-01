@@ -22,7 +22,7 @@ statement: formalized
 >   [Nonbinary Stabilizer Codes over Finite Fields](https://arxiv.org/abs/quant-ph/0508070),
 >   Theorem 13 and Lemma 14.
 
-*Quoted from [FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open. It also has 11 test statements, counted here but not shown.
 
@@ -39,7 +39,7 @@ theorem quantum_mds (p : ℕ) [Finite F] [Algebra (ZMod p) F] [DecidableEq F]
     p.Prime → 3 ≤ d → IsStabilizerQMDS p C k d → WithinBound (Nat.card F) n k d
 ```
 
-Category `research open`; AMS [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean, line 148](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean#L148).
+Category `research open`; AMS [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean, line 148](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean#L148).
 
 ## Depends on
 
@@ -47,5 +47,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean)
+- [FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean)
 - [arXiv:1907.07733](https://arxiv.org/abs/1907.07733)

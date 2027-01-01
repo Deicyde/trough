@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos643.erdos_643.parts.i, Erdos643.erdos_643.parts.ii, Erdos643.erdos_643.variants.exact_t_ge_four
+lean: Erdos643.erdos_643.parts.i, Erdos643.erdos_643.parts.ii, Erdos643.erdos_643.variants.exact_t_ge_four, Erdos643.erdos_643.variants.exact_t_ge_four_all_n
 statement: formalized
 ---
 
@@ -21,12 +21,14 @@ statement: formalized
 >   and [Lean formalization](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000012&version=1).
 > - [Zh26] Zhang, Leilei, *Extremal 3-uniform hypergraphs without generalized 4-cycles*.
 >   [arXiv:2610.34038](https://arxiv.org/abs/2610.34038) (2026), Theorem 1.4.
+> - [Ov26] Ovul, Tuna, *Distinct unions of disjoint pairs, for all n at once* (2026).
+>   [Manuscript and Lean proof](https://github.com/tunaovul/erdos643-uniform).
 
-*Quoted from [FormalConjectures/ErdosProblems/643.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/643.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/643.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/643.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/643](https://www.erdosproblems.com/643).
 
-The file states 3 research or textbook statements: 3 solved. It also has 1 test statement and 2 API statements, counted here but not shown.
+The file states 4 research or textbook statements: 4 solved. It also has 1 test statement and 2 API statements, counted here but not shown.
 
 ## `Erdos643.erdos_643.parts.i`
 
@@ -51,7 +53,7 @@ theorem erdos_643.parts.i :
       (fun n ↦ (forcingThreshold n t : ℝ)) ~[atTop] erdos_643.parts.i.answer t
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/643.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/643.lean#L70).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/643.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/643.lean#L72).
 
 ## `Erdos643.erdos_643.parts.ii`
 
@@ -71,7 +73,7 @@ theorem erdos_643.parts.ii :
         (fun n ↦ (n.choose (t - 1) : ℝ))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/643.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/643.lean#L85).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/643.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/643.lean#L87).
 
 ## `Erdos643.erdos_643.variants.exact_t_ge_four`
 
@@ -91,7 +93,23 @@ theorem erdos_643.variants.exact_t_ge_four :
         (n - 1).choose (t - 1) + (n - 1) / t
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/643.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/643.lean#L97).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/643.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/643.lean#L99).
+
+## `Erdos643.erdos_643.variants.exact_t_ge_four_all_n`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000035&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000035&version=1).
+
+> The formula in `erdos_643.variants.exact_t_ge_four` holds for every $n\geq 2t+1$, with no
+> "sufficiently large" [Ov26]. For $t=3$ it fails for infinitely many $n$ [Zh26].
+
+```lean
+theorem erdos_643.variants.exact_t_ge_four_all_n :
+    ∀ t : ℕ, 4 ≤ t → ∀ n : ℕ, 2 * t + 1 ≤ n →
+      Hypergraph.extremalNumber n t (fun H ↦ ¬ H.HasRepeatedDisjointUnion) =
+        (n - 1).choose (t - 1) + (n - 1) / t
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/643.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/643.lean#L109).
 
 ## Depends on
 
@@ -99,5 +117,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/643.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/643.lean)
+- [FormalConjectures/ErdosProblems/643.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/643.lean)
 - [erdosproblems.com/643](https://www.erdosproblems.com/643)

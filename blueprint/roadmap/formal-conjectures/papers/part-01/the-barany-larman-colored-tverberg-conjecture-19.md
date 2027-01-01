@@ -29,7 +29,7 @@ statement: formalized
 > * P. Soberón, *The topological Bárány–Larman conjecture for prime numbers*,
 >   [arXiv:2609.37876](https://arxiv.org/abs/2609.37876) (2026).
 
-*Quoted from [FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 1 open and 1 solved. It also has 3 test statements and 3 API statements, counted here but not shown.
 
@@ -48,7 +48,7 @@ theorem barany_larman_colored_tverberg_conjecture {d r : ℕ} (hd : 1 ≤ d) (hr
     HasColoredTverbergPartition C
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean#L66).
+Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean#L66).
 
 ## `BaranyLarmanColoredTverbergConjecture.hasColoredTverbergPartition_dim_one`
 
@@ -65,7 +65,7 @@ theorem hasColoredTverbergPartition_dim_one {r : ℕ} (hr : 1 ≤ r)
     HasColoredTverbergPartition C
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean#L149).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean#L149).
 
 ## Depends on
 
@@ -73,5 +73,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean)
+- [FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/BaranyLarmanColoredTverbergConjecture.lean)
 - [doi:10.1112/jlms/s2-45.2.314](https://doi.org/10.1112/jlms/s2-45.2.314)

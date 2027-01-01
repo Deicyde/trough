@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos1097.erdos_1097, Erdos1097.erdos_1097.variants.weaker, Erdos1097.erdos_1097.variants.lower_bound
+lean: Erdos1097.erdos_1097, Erdos1097.erdos_1097.variants.weaker, Erdos1097.erdos_1097.variants.lower_bound, Erdos1097.erdos_1097.variants.graph_to_ap, Erdos1097.erdos_1097.variants.ap_to_graph
 statement: formalized
 ---
 
@@ -16,11 +16,11 @@ statement: formalized
 > - [Le15] Lemm, Marius, New counterexamples for sums-differences. Proc. Amer. Math. Soc. (2015), 3863--3868.
 > - [GGTW25] B. Georgiev, J. Gómez-Serrano, T. Tao, and A. Wagner, Mathematical exploration and discovery at scale. arXiv:2511.02864 (2025).
 
-*Quoted from [FormalConjectures/ErdosProblems/1097.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1097.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1097.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1097.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1097](https://www.erdosproblems.com/1097).
 
-The file states 3 research or textbook statements: 1 solved and 2 textbook results.
+The file states 5 research or textbook statements: 1 solved and 4 textbook results.
 
 ## `Erdos1097.erdos_1097`
 
@@ -49,7 +49,7 @@ theorem erdos_1097 : ¬ ∃ C > (0 : ℝ), ∀ (A : Finset ℤ),
     (CommonDifferencesThreeTermAP A).ncard ≤ C * (A.card : ℝ) ^ (3 / 2 : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1097.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1097.lean#L66).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1097.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1097.lean#L66).
 
 ## `Erdos1097.erdos_1097.variants.weaker`
 
@@ -62,7 +62,7 @@ theorem erdos_1097.variants.weaker :
     ∀ A, (CommonDifferencesThreeTermAP A).ncard ≤ A.card ^ 2
 ```
 
-Category `textbook`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1097.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1097.lean#L74).
+Category `textbook`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1097.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1097.lean#L74).
 
 ## `Erdos1097.erdos_1097.variants.lower_bound`
 
@@ -76,7 +76,44 @@ theorem erdos_1097.variants.lower_bound : ∃ c > (0 : ℝ), ∀ᶠ n in Filter.
     A.card = n ∧ c * (n : ℝ) ≤ (CommonDifferencesThreeTermAP A).ncard
 ```
 
-Category `textbook`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1097.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1097.lean#L94).
+Category `textbook`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1097.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1097.lean#L94).
+
+## `Erdos1097.erdos_1097.variants.graph_to_ap`
+
+Textbook result, proved here.
+
+> For a finite graph $G \subseteq X \times Y$, take the union of $2X + 2t$, $2Y$ and
+> $(X +_G Y) + t$, where $t$ exceeds every graph difference in absolute value.
+> Each edge $(x,y)$ gives a progression of difference $x-y+t>0$. Reversing it gives
+> the opposite difference, so even a diagonal edge contributes two nonzero differences.
+
+```lean
+theorem erdos_1097.variants.graph_to_ap (G : Finset (ℤ × ℤ)) :
+    ∃ A : Finset ℤ,
+      A.card ≤ (G.image Prod.fst).card + (G.image Prod.snd).card + (GraphSums G).card ∧
+      2 * (GraphDifferences G).card ≤ (CommonDifferencesThreeTermAP A).ncard
+```
+
+Category `textbook`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1097.lean, line 163](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1097.lean#L163).
+
+## `Erdos1097.erdos_1097.variants.ap_to_graph`
+
+Textbook result, proved here.
+
+> Take as edges all pairs of endpoints of three-term progressions in $A$, including
+> constant progressions. Each nonzero difference $d$ gives graph difference $-2d$.
+> A diagonal edge supplies the additional difference zero.
+
+```lean
+theorem erdos_1097.variants.ap_to_graph (A : Finset ℤ) (hA : A.Nonempty) :
+    ∃ G : Finset (ℤ × ℤ),
+      (G.image Prod.fst).card ≤ A.card ∧
+      (G.image Prod.snd).card ≤ A.card ∧
+      (GraphSums G).card ≤ A.card ∧
+      (CommonDifferencesThreeTermAP A).ncard + 1 ≤ (GraphDifferences G).card
+```
+
+Category `textbook`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1097.lean, line 219](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1097.lean#L219).
 
 ## Depends on
 
@@ -84,5 +121,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1097.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1097.lean)
+- [FormalConjectures/ErdosProblems/1097.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1097.lean)
 - [erdosproblems.com/1097](https://www.erdosproblems.com/1097)

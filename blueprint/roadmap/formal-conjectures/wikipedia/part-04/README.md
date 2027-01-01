@@ -2,8 +2,17 @@
 navigation: transparent
 ---
 
-# Some conjectures about ranks of… to Finite lattice representation…
+# Determinantal conjecture to Global Regularity of Smooth…
 
+- [Determinantal conjecture](determinantal-conjecture.md)
+- [Babai–Seress Conjectures on the Diameter of Finite Groups](babai-seress-conjectures-on-the-diameter-of-fini.md)
+- [Dickson's conjecture](dicksons-conjecture.md)
+- [Diophantine $m$-tuples](diophantine-m-tuples.md)
+- [Dirichlet divisor problem](dirichlet-divisor-problem.md)
+- [Polynomial-time computability of the discrete logarithm](polynomial-time-computability-of-the-discrete-lo.md)
+- [The disk covering problem](the-disk-covering-problem.md)
+- [Lee's edge-graceful tree conjecture](lees-edge-graceful-tree-conjecture.md)
+- [Elliott–Halberstam conjecture](elliott-halberstam-conjecture.md)
 - [Some conjectures about ranks of elliptic curves over ℚ](some-conjectures-about-ranks-of-elliptic-curves.md)
 - [Prime values and primitive divisors in elliptic divisibility sequences](prime-values-and-primitive-divisors-in-elliptic.md)
 - [Emirps](emirps.md)
@@ -14,13 +23,4 @@ navigation: transparent
 - [Eternal domination](eternal-domination.md)
 - [Euclid Numbers conjecture](euclid-numbers-conjecture.md)
 - [Open questions regarding the existence of Euler bricks](open-questions-regarding-the-existence-of-euler.md)
-- [Euler's sum of powers conjecture](eulers-sum-of-powers-conjecture.md)
-- [Exponentials conjectures and theorems](exponentials-conjectures-and-theorems.md)
-- [Exponent pair conjecture](exponent-pair-conjecture.md)
-- [Factorial primes](factorial-primes.md)
-- [Falconer's distance set conjecture](falconers-distance-set-conjecture.md)
-- [Feit-Thompson conjecture on primes](feit-thompson-conjecture-on-primes.md)
-- [Open questions about Fermat numbers](open-questions-about-fermat-numbers.md)
-- [Fermat-Catalan conjecture](fermat-catalan-conjecture.md)
-- [Fibonacci Primes](fibonacci-primes.md)
-- [Finite lattice representation problem](finite-lattice-representation-problem.md)
+- [Global Regularity of Smooth Solutions to the 3D Incompressible Euler Equations](global-regularity-of-smooth-solutions-to-the-3d.md)

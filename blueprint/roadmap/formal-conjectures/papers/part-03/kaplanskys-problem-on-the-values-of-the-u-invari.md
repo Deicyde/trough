@@ -57,7 +57,7 @@ statement: formalized
 >   Amer. Math. Soc. 72 (2025), no. 7, 711–718,
 >   [doi:10.1090/noti3192](https://doi.org/10.1090/noti3192).
 
-*Quoted from [FormalConjectures/Paper/KaplanskyUInvariant.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/KaplanskyUInvariant.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 14 research or textbook statements: 4 open and 10 solved. It also has 2 test statements, counted here but not shown.
 
@@ -81,7 +81,7 @@ theorem u_invariant_values :
     ∀ n, n ∈ u_invariant_values.answer ↔ IsUInvariant n
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L136).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L136).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture`
 
@@ -96,7 +96,7 @@ theorem u_invariant_values.variants.kaplansky_conjecture :
     ¬ ∀ n, IsUInvariant n → ∃ k, n = 2 ^ k
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L146).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L146).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.not_three`
 
@@ -109,7 +109,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem u_invariant_values.variants.not_three : ¬ IsUInvariant 3
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L154).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L154).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.not_five`
 
@@ -121,7 +121,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem u_invariant_values.variants.not_five : ¬ IsUInvariant 5
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 160](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L160).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 160](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L160).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.not_seven`
 
@@ -133,7 +133,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem u_invariant_values.variants.not_seven : ¬ IsUInvariant 7
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L166).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L166).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.two_pow`
 
@@ -147,7 +147,7 @@ Solved: stated here; a Lean proof is at [https://github.com/anatoliiohorodnyk/le
 theorem u_invariant_values.variants.two_pow (k : ℕ) : IsUInvariant (2 ^ k)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 176](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L176).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 176](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L176).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.even`
 
@@ -162,7 +162,7 @@ theorem u_invariant_values.variants.even (n : ℕ) (hn : Even n) (hn₀ : n ≠ 
     IsUInvariant n
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 185](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L185).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 185](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L185).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.nine`
 
@@ -175,7 +175,7 @@ Solved: stated here without proof.
 theorem u_invariant_values.variants.nine : IsUInvariant 9
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L192).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L192).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.two_pow_add_one`
 
@@ -189,7 +189,7 @@ theorem u_invariant_values.variants.two_pow_add_one (r : ℕ) (hr : 3 ≤ r) :
     IsUInvariant (2 ^ r + 1)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 198](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L198).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 198](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L198).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.karpenko`
 
@@ -205,7 +205,7 @@ theorem u_invariant_values.variants.karpenko (n : ℕ) (h₁ : ∀ r, 2 ^ r ≠ 
     (h₃ : ∀ r, 2 ^ r ≠ n + 3) : IsUInvariant n
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 209](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L209).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 209](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L209).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.eleven`
 
@@ -220,7 +220,7 @@ Proved here.
 theorem u_invariant_values.variants.eleven : IsUInvariant 11
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 220](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L220).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 220](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L220).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.odd`
 
@@ -235,7 +235,7 @@ theorem u_invariant_values.variants.odd :
     ∀ n, Odd n → 9 ≤ n → IsUInvariant n
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 233](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L233).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 233](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L233).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.thirteen`
 
@@ -247,7 +247,7 @@ Open: stated without proof.
 theorem u_invariant_values.variants.thirteen : IsUInvariant 13
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 239](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L239).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 239](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L239).
 
 ## `KaplanskyUInvariant.u_invariant_values.variants.fifteen`
 
@@ -259,7 +259,7 @@ Open: stated without proof.
 theorem u_invariant_values.variants.fifteen : IsUInvariant 15
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 244](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean#L244).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/Paper/KaplanskyUInvariant.lean, line 244](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean#L244).
 
 ## Depends on
 
@@ -267,5 +267,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/KaplanskyUInvariant.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KaplanskyUInvariant.lean)
+- [FormalConjectures/Paper/KaplanskyUInvariant.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KaplanskyUInvariant.lean)
 - [doi:10.2969/jmsj/00520200](https://doi.org/10.2969/jmsj/00520200)

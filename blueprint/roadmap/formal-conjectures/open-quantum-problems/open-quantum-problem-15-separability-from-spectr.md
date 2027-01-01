@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: OpenQuantumProblem15.IsDensityMatrix.isAbsolutelySeparable_smul_one, OpenQuantumProblem15.separability_from_spectrum, OpenQuantumProblem15.separability_from_spectrum.variants.purity
+lean: OpenQuantumProblem15.IsDensityMatrix.isAbsolutelySeparable_smul_one, OpenQuantumProblem15.separability_from_spectrum, OpenQuantumProblem15.separability_from_spectrum.variants.purity, OpenQuantumProblem15.separability_from_spectrum.variants.two_qubit, OpenQuantumProblem15.separability_from_spectrum.variants.verstraete_audenaert_de_moor
 statement: formalized
 ---
 
@@ -53,9 +53,9 @@ statement: formalized
 >   *Is absolute separability determined by the partial transpose?*,
 >   Quantum Inf. Comput. 15, 0694–0720 (2015), [arXiv:1405.5853](https://arxiv.org/abs/1405.5853).
 
-*Quoted from [FormalConjectures/OpenQuantumProblems/15.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/15.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OpenQuantumProblems/15.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/15.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 3 research or textbook statements: 1 open, 1 solved and 1 textbook result. It also has 2 test statements and 4 API statements, counted here but not shown.
+The file states 5 research or textbook statements: 1 open, 3 solved and 1 textbook result. It also has 2 test statements and 4 API statements, counted here but not shown.
 
 ## `OpenQuantumProblem15.IsDensityMatrix.isAbsolutelySeparable_smul_one`
 
@@ -69,7 +69,7 @@ theorem IsDensityMatrix.isAbsolutelySeparable_smul_one {c : ℝ}
     IsAbsolutelySeparable (c • (1 : Matrix (n × m) (n × m) ℂ))
 ```
 
-Category `textbook`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/15.lean, line 176](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/15.lean#L176).
+Category `textbook`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/15.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/15.lean#L171).
 
 ## `OpenQuantumProblem15.separability_from_spectrum`
 
@@ -87,7 +87,7 @@ theorem separability_from_spectrum :
       IsAbsolutelyPPT ρ → IsAbsolutelySeparable ρ
 ```
 
-Category `research open`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/15.lean, line 196](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/15.lean#L196).
+Category `research open`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/15.lean, line 191](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/15.lean#L191).
 
 ## `OpenQuantumProblem15.separability_from_spectrum.variants.purity`
 
@@ -103,7 +103,46 @@ theorem separability_from_spectrum.variants.purity (N M : ℕ)
     (h : (ρ * ρ).trace.re ≤ 1 / ((N : ℝ) * M - 1)) : IsAbsolutelySeparable ρ
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/15.lean, line 208](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/15.lean#L208).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/15.lean, line 203](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/15.lean#L203).
+
+## `OpenQuantumProblem15.separability_from_spectrum.variants.two_qubit`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000036](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000036).
+
+> Positive resolution of **Open Quantum Problem 15** on $\mathbb{C}^2 \otimes \mathbb{C}^2$
+> ([VADD01, Theorem 1]; [Jo13, Theorem 1] for $M = 2$): every two-qubit density matrix that is
+> absolutely PPT is absolutely separable.
+
+```lean
+theorem separability_from_spectrum.variants.two_qubit
+    (ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ) (hρ : IsDensityMatrix ρ)
+    (h : IsAbsolutelyPPT ρ) : IsAbsolutelySeparable ρ
+```
+
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/15.lean, line 215](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/15.lean#L215).
+
+## `OpenQuantumProblem15.separability_from_spectrum.variants.verstraete_audenaert_de_moor`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000036](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000036).
+
+> Verstraete, Audenaert, De Bie and De Moor [VADD01, Theorem 1]: a two-qubit density matrix $\rho$
+> with ordered spectrum $\mu_1 \ge \mu_2 \ge \mu_3 \ge \mu_4 \ge 0$ ($\sum_i \mu_i = 1$) is
+> absolutely separable if and only if $\mu_1 \le \mu_3 + 2\sqrt{\mu_2 \mu_4}$.
+
+```lean
+theorem separability_from_spectrum.variants.verstraete_audenaert_de_moor
+    (ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
+    (μ₁ μ₂ μ₃ μ₄ : ℝ)
+    (h4 : 0 ≤ μ₄) (h34 : μ₄ ≤ μ₃) (h23 : μ₃ ≤ μ₂) (h12 : μ₂ ≤ μ₁)
+    (htr : μ₁ + μ₂ + μ₃ + μ₄ = 1)
+    (hspec : ∃ V ∈ Matrix.unitaryGroup (Fin 2 × Fin 2) ℂ,
+      ρ = V * Matrix.diagonal (fun p : Fin 2 × Fin 2 =>
+        ((if p = (0, 0) then μ₁ else if p = (0, 1) then μ₂
+          else if p = (1, 0) then μ₃ else μ₄ : ℝ) : ℂ)) * star V) :
+    IsAbsolutelySeparable ρ ↔ μ₁ ≤ μ₃ + 2 * Real.sqrt (μ₂ * μ₄)
+```
+
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/15.lean, line 227](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/15.lean#L227).
 
 ## Depends on
 
@@ -111,5 +150,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OpenQuantumProblems/15.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/15.lean)
+- [FormalConjectures/OpenQuantumProblems/15.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/15.lean)
 - [https://oqp.iqoqi.oeaw.ac.at/separability-from-spectrum](https://oqp.iqoqi.oeaw.ac.at/separability-from-spectrum)

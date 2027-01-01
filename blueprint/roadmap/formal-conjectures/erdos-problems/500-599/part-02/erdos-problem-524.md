@@ -34,7 +34,7 @@ statement: formalized
 >
 > The binary expansion is the terminating one at dyadic rationals, a null set.
 
-*Quoted from [FormalConjectures/ErdosProblems/524.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/524.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/524.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/524.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/524](https://www.erdosproblems.com/524).
 
@@ -59,7 +59,7 @@ theorem erdos_524 :
       liminf (fun n => polyMax (coefficients (binaryCode t)) n / lowerScale n) atTop = K
 ```
 
-Category `research solved`; AMS [26 Real functions](../../../by-subject/part-01/26-real-functions/README.md), [60 Probability theory and stochastic processes](../../../by-subject/part-02/60-probability-theory-and-stochastic-processes/README.md). Declared in [FormalConjectures/ErdosProblems/524.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/524.lean#L92).
+Category `research solved`; AMS [26 Real functions](../../../by-subject/part-01/26-real-functions/README.md), [60 Probability theory and stochastic processes](../../../by-subject/part-02/60-probability-theory-and-stochastic-processes/README.md). Declared in [FormalConjectures/ErdosProblems/524.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/524.lean#L92).
 
 ## `Erdos524.erdos_524.variants.upper_envelope`
 
@@ -74,7 +74,7 @@ theorem erdos_524.variants.upper_envelope :
       limsup (fun n => polyMax (coefficients (binaryCode t)) n / lilScale n) atTop = 1
 ```
 
-Category `research solved`; AMS [26 Real functions](../../../by-subject/part-01/26-real-functions/README.md), [60 Probability theory and stochastic processes](../../../by-subject/part-02/60-probability-theory-and-stochastic-processes/README.md). Declared in [FormalConjectures/ErdosProblems/524.lean, line 104](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/524.lean#L104).
+Category `research solved`; AMS [26 Real functions](../../../by-subject/part-01/26-real-functions/README.md), [60 Probability theory and stochastic processes](../../../by-subject/part-02/60-probability-theory-and-stochastic-processes/README.md). Declared in [FormalConjectures/ErdosProblems/524.lean, line 104](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/524.lean#L104).
 
 ## `Erdos524.erdos_524.variants.log_lower_envelope`
 
@@ -91,7 +91,7 @@ theorem erdos_524.variants.log_lower_envelope :
           -((3 * Real.pi ^ 2 / 4) ^ ((1 : ℝ) / 3))
 ```
 
-Category `research solved`; AMS [26 Real functions](../../../by-subject/part-01/26-real-functions/README.md), [60 Probability theory and stochastic processes](../../../by-subject/part-02/60-probability-theory-and-stochastic-processes/README.md). Declared in [FormalConjectures/ErdosProblems/524.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/524.lean#L115).
+Category `research solved`; AMS [26 Real functions](../../../by-subject/part-01/26-real-functions/README.md), [60 Probability theory and stochastic processes](../../../by-subject/part-02/60-probability-theory-and-stochastic-processes/README.md). Declared in [FormalConjectures/ErdosProblems/524.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/524.lean#L115).
 
 ## Depends on
 
@@ -99,5 +99,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/524.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/524.lean)
+- [FormalConjectures/ErdosProblems/524.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/524.lean)
 - [erdosproblems.com/524](https://www.erdosproblems.com/524)

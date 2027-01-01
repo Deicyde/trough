@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Primes of the form 2^n + 2^i + 1 to Expansion of g.f.…
+# Conjecture relating two… to Coefficients in a simultaneous…
 
+- [Conjecture relating two characterizations of a set of integers.](conjecture-relating-two-characterizations-of-a-s.md)
+- [Denominator of $\sum_{k=1}^n k^{\mu(k)}$](denominator-of-sum-k-1-n-k-mu-k.md)
 - [Primes of the form 2^n + 2^i + 1](primes-of-the-form-2-n-2-i-1.md)
 - [Expansion of $\exp(x/(1-x)^2)$](expansion-of-exp-x-1-x-2.md)
 - [Smallest palindrome with exactly $n$ divisors](smallest-palindrome-with-exactly-n-divisors.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Lesser twin primes between consecutive powers of two](lesser-twin-primes-between-consecutive-powers-of.md)
 - [Recurrence $a(n) = (a(n-1) + a(n-2)) \pmod n$](recurrence-a-n-a-n-1-a-n-2-pmod-n.md)
 - [Coefficients in a simultaneous approximation to two polylogarithms](coefficients-in-a-simultaneous-approximation-to.md)
-- [The Yellowstone permutation](the-yellowstone-permutation.md)
-- [Expansion of g.f. $(1+x)(3+x)/(1+6x^2+x^4)$](expansion-of-g-f-1-x-3-x-1-6x-2-x-4.md)

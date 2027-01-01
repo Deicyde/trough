@@ -10,22 +10,29 @@ statement: formalized
 > *References:*
 > - [erdosproblems.com/1002](https://www.erdosproblems.com/1002)
 > - [Ke60] Kesten, Harry, Uniform distribution {${\rm mod}\,1$}. Ann. of Math. (2) (1960), 445--471.
+> - [Kw26] S. Kwon, [A Cauchy Limit for a Sawtooth Sum](https://doi.org/10.5281/zenodo.24737691) (2026)
+> - [KMS26] S. Kwon, I. Mian and S. Siddique, [Lean formalisation of Kwon's proof of Erdős problem 1002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022&version=1) (2026)
+> - [Wa26] S. Wang, [Proof and Lean formalisation of Erdős problem 1002](https://github.com/ShouqiaoW/erdos/tree/b43def81f902a087cc0f27cd8a270986a84aa0f5/1002) (2026)
 
-*Quoted from [FormalConjectures/ErdosProblems/1002.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1002.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1002.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1002.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1002](https://www.erdosproblems.com/1002).
 
-The file states 2 research or textbook statements: 1 open and 1 solved.
+The file states 2 research or textbook statements: 2 solved.
 
 ## `Erdos1002.erdos_1002`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022&version=1).
 
 > For any $0\lt \alpha<1$, let $f(\alpha,n)=\frac{1}{\log n}\sum_{1\leq k\leq n}(\tfrac{1}{2}-
 > \{ \alpha k\})$. Does $f(\alpha,n)$ have an asymptotic distribution function?
 >
 > In other words, is there a non-decreasing function $g$ such that $g(-\infty)=0$, $g(\infty)=1$,
 > and $\lim_{n\to \infty}\lvert \{ \alpha\in (0,1): f(\alpha,n)\leq c\}\rvert=g(c)$?
+>
+> The answer is yes, with $g(c)=\tfrac{1}{2}+\tfrac{1}{\pi}\arctan(2\pi c)$. This was proved
+> independently by Kwon [Kw26] and by Wang [Wa26]. Lean formalisations are available in [KMS26]
+> and [Wa26].
 
 ```lean
 theorem erdos_1002 :
@@ -38,7 +45,7 @@ theorem erdos_1002 :
       atTop (𝓝 (g c))
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1002.lean, line 42](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1002.lean#L42).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1002.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1002.lean#L50).
 
 ## `Erdos1002.erdos_1002.variants.kesten`
 
@@ -59,7 +66,7 @@ theorem erdos_1002.variants.kesten :
         atTop (𝓝 (g c))
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1002.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1002.lean#L59).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1002.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1002.lean#L67).
 
 ## Depends on
 
@@ -67,5 +74,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1002.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1002.lean)
+- [FormalConjectures/ErdosProblems/1002.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1002.lean)
 - [erdosproblems.com/1002](https://www.erdosproblems.com/1002)

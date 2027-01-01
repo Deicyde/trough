@@ -41,7 +41,7 @@ statement: formalized
 > - [GGL25] L. Guo, V. Z. Guo, and L. Lu, *The Piatetski-Shapiro prime number theorem*,
 >   arXiv:2505.10391.
 
-*Quoted from [FormalConjectures/Paper/PiatetskiShapiroConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/PiatetskiShapiroConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/PiatetskiShapiroConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/PiatetskiShapiroConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 open. It also has 5 test statements and 1 API statement, counted here but not shown.
 
@@ -63,7 +63,7 @@ theorem piatetski_shapiro_conjecture (c : ℝ) (hc1 : 1 < c) (hc2 : c < 2) :
       (fun x : ℝ => x / (c * Real.log x))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/PiatetskiShapiroConjecture.lean, line 78](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/PiatetskiShapiroConjecture.lean#L78).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/PiatetskiShapiroConjecture.lean, line 78](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/PiatetskiShapiroConjecture.lean#L78).
 
 ## `PiatetskiShapiroConjecture.piatetski_shapiro_conjecture.variants.infinitely_many`
 
@@ -80,7 +80,7 @@ theorem piatetski_shapiro_conjecture.variants.infinitely_many
     Set.Infinite {n : ℕ | 1 ≤ n ∧ Nat.Prime (piatetskiShapiroSeq c n)}
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/PiatetskiShapiroConjecture.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/PiatetskiShapiroConjecture.lean#L90).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Paper/PiatetskiShapiroConjecture.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/PiatetskiShapiroConjecture.lean#L90).
 
 ## Depends on
 
@@ -88,4 +88,4 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/PiatetskiShapiroConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/PiatetskiShapiroConjecture.lean)
+- [FormalConjectures/Paper/PiatetskiShapiroConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/PiatetskiShapiroConjecture.lean)

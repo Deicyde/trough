@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos589.erdos_589.lower_bound, Erdos589.erdos_589.upper_bound, Erdos589.erdos_589.variants.furedi_lower_bound, Erdos589.erdos_589.variants.sublinear, Erdos589.erdos_589.variants.balogh_solymosi
+lean: Erdos589.erdos_589, Erdos589.erdos_589.variants.furedi_lower_bound, Erdos589.erdos_589.variants.sublinear, Erdos589.erdos_589.variants.balogh_solymosi
 statement: formalized
 ---
 
@@ -14,41 +14,26 @@ statement: formalized
 > - [BaSo18] Balogh, József and Solymosi, József, *On the number of points in general
 >   position in the plane*. Discrete Anal. (2018), Paper No. 16, 20.
 
-*Quoted from [FormalConjectures/ErdosProblems/589.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/589.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/589.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/589.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/589](https://www.erdosproblems.com/589).
 
-The file states 5 research or textbook statements: 2 open and 3 solved. It also has 2 API statements, counted here but not shown.
+The file states 4 research or textbook statements: 1 open and 3 solved. It also has 2 API statements, counted here but not shown.
 
-## `Erdos589.erdos_589.lower_bound`
+## `Erdos589.erdos_589`
 
 Open: stated without proof.
 
 > Let $g(n)$ be maximal such that in any set of $n$ points in $\mathbb{R}^2$ with no four
 > points on a line there exists a subset on $g(n)$ points with no three points on a line.
 > Estimate $g(n)$.
->
-> This asks for an asymptotic lower bound.
 
 ```lean
-theorem erdos_589.lower_bound :
-    (erdos_589.lower_bound.answer : ℕ → ℝ) =O[atTop] (fun n => (g n : ℝ))
+theorem erdos_589 :
+    (fun n => (g n : ℝ)) =Θ[atTop] erdos_589.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/589.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/589.lean#L64).
-
-## `Erdos589.erdos_589.upper_bound`
-
-Open: stated without proof.
-
-> Estimate $g(n)$: this asks for an asymptotic upper bound.
-
-```lean
-theorem erdos_589.upper_bound :
-    (fun n => (g n : ℝ)) =O[atTop] (erdos_589.upper_bound.answer : ℕ → ℝ)
-```
-
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/589.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/589.lean#L72).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/589.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/589.lean#L62).
 
 ## `Erdos589.erdos_589.variants.furedi_lower_bound`
 
@@ -62,7 +47,7 @@ theorem erdos_589.variants.furedi_lower_bound :
       (fun n => (g n : ℝ))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/589.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/589.lean#L79).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/589.lean, line 69](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/589.lean#L69).
 
 ## `Erdos589.erdos_589.variants.sublinear`
 
@@ -76,7 +61,7 @@ theorem erdos_589.variants.sublinear :
     (fun n => (g n : ℝ)) =o[atTop] (fun n : ℕ => (n : ℝ))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/589.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/589.lean#L87).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/589.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/589.lean#L77).
 
 ## `Erdos589.erdos_589.variants.balogh_solymosi`
 
@@ -92,7 +77,7 @@ theorem erdos_589.variants.balogh_solymosi :
       (fun n : ℕ => (n : ℝ) ^ (5 / 6 + ε : ℝ))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/589.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/589.lean#L95).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/589.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/589.lean#L85).
 
 ## Depends on
 
@@ -100,5 +85,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/589.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/589.lean)
+- [FormalConjectures/ErdosProblems/589.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/589.lean)
 - [erdosproblems.com/589](https://www.erdosproblems.com/589)

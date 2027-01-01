@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos36.minimum_overlap.variants.lower.erdos_1955, Erdos36.minimum_overlap.variants.lower.scherk_1955, Erdos36.minimum_overlap.variants.lower.swierczkowski_1958, Erdos36.minimum_overlap.variants.lower.haugland_1996, Erdos36.minimum_overlap.variants.lower.white_2022, Erdos36.minimum_overlap.variants.upper.erdos_1955, Erdos36.minimum_overlap.variants.upper.MRS_1956, Erdos36.minimum_overlap.variants.upper.haugland_1996, Erdos36.minimum_overlap.variants.upper.haugland_2022, Erdos36.erdos_36.variants.lower, Erdos36.erdos_36.variants.upper, Erdos36.erdos_36.variants.exists, Erdos36.erdos_36
+lean: Erdos36.minimum_overlap.variants.lower.erdos_1955, Erdos36.minimum_overlap.variants.lower.scherk_1955, Erdos36.minimum_overlap.variants.lower.swierczkowski_1958, Erdos36.minimum_overlap.variants.lower.haugland_1996, Erdos36.minimum_overlap.variants.lower.white_2022, Erdos36.minimum_overlap.variants.lower.bound_38058_100000, Erdos36.minimum_overlap.variants.upper.erdos_1955, Erdos36.minimum_overlap.variants.upper.MRS_1956, Erdos36.minimum_overlap.variants.upper.haugland_1996, Erdos36.minimum_overlap.variants.upper.haugland_2022, Erdos36.erdos_36.variants.lower, Erdos36.erdos_36.variants.upper, Erdos36.erdos_36.variants.exists, Erdos36.erdos_36
 statement: formalized
 ---
 
@@ -11,11 +11,11 @@ statement: formalized
 >  - [erdosproblems.com/36](https://www.erdosproblems.com/36)
 >  - [Wikipedia: Minimum overlap problem](https://en.wikipedia.org/wiki/Minimum_overlap_problem)
 
-*Quoted from [FormalConjectures/ErdosProblems/36.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/36.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/36](https://www.erdosproblems.com/36).
 
-The file states 13 research or textbook statements: 3 open, 9 solved and 1 textbook result. It also has 5 test statements, counted here but not shown.
+The file states 14 research or textbook statements: 3 open, 10 solved and 1 textbook result. It also has 5 test statements, counted here but not shown.
 
 ## `Erdos36.minimum_overlap.variants.lower.erdos_1955`
 
@@ -30,7 +30,7 @@ theorem minimum_overlap.variants.lower.erdos_1955 :
     (1 : ℝ) / 4 ≤ atTop.liminf MinOverlapQuotient
 ```
 
-Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 269](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L269).
+Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 269](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L269).
 
 ## `Erdos36.minimum_overlap.variants.lower.scherk_1955`
 
@@ -46,7 +46,7 @@ theorem minimum_overlap.variants.lower.scherk_1955 :
     1 - (√2)⁻¹ < atTop.liminf MinOverlapQuotient
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 282](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L282).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 282](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L282).
 
 ## `Erdos36.minimum_overlap.variants.lower.swierczkowski_1958`
 
@@ -61,7 +61,7 @@ theorem minimum_overlap.variants.lower.swierczkowski_1958 :
     (4 - 6 ^ ((1 : ℝ) / 2)) / 5 < atTop.liminf MinOverlapQuotient
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 295](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L295).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 295](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L295).
 
 ## `Erdos36.minimum_overlap.variants.lower.haugland_1996`
 
@@ -74,7 +74,7 @@ theorem minimum_overlap.variants.lower.haugland_1996 :
     (4 - 15 ^((1 : ℝ) / 2)) ^ ((1 : ℝ) / 2) < atTop.liminf MinOverlapQuotient
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 303](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L303).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 303](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L303).
 
 ## `Erdos36.minimum_overlap.variants.lower.white_2022`
 
@@ -89,7 +89,22 @@ theorem minimum_overlap.variants.lower.white_2022 :
     0.379005 ≤ atTop.liminf MinOverlapQuotient
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 313](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L313).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 313](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L313).
+
+## `Erdos36.minimum_overlap.variants.lower.bound_38058_100000`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000043&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000043&version=1).
+
+> A lower bound of $38058 / 100000 = 0.380580$: the minimum overlap constant is at least $0.380580$
+> (holding uniformly as $M(N) / N \ge 0.380580$ for every integer $N \ge 1$).
+> See [PALOMAR-2026-12-05-000043](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000043&version=1).
+
+```lean
+theorem minimum_overlap.variants.lower.bound_38058_100000 :
+    (38058 : ℝ) / 100000 ≤ atTop.liminf MinOverlapQuotient
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 324](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L324).
 
 ## `Erdos36.minimum_overlap.variants.upper.erdos_1955`
 
@@ -103,7 +118,7 @@ theorem minimum_overlap.variants.upper.erdos_1955 :
     atTop.limsup MinOverlapQuotient ≤ (1 : ℝ) / 2
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 324](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L324).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 335](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L335).
 
 ## `Erdos36.minimum_overlap.variants.upper.MRS_1956`
 
@@ -119,7 +134,7 @@ theorem minimum_overlap.variants.upper.MRS_1956 :
     atTop.limsup MinOverlapQuotient ≤ (2 : ℝ) / 5
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 335](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L335).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 346](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L346).
 
 ## `Erdos36.minimum_overlap.variants.upper.haugland_1996`
 
@@ -134,7 +149,7 @@ theorem minimum_overlap.variants.upper.haugland_1996 :
     atTop.limsup MinOverlapQuotient ≤ 0.38200298812318988
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 345](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L345).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 356](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L356).
 
 ## `Erdos36.minimum_overlap.variants.upper.haugland_2022`
 
@@ -149,7 +164,7 @@ theorem minimum_overlap.variants.upper.haugland_2022 :
     atTop.limsup MinOverlapQuotient ≤ 0.3809268534330870
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 355](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L355).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 366](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L366).
 
 ## `Erdos36.erdos_36.variants.lower`
 
@@ -159,11 +174,11 @@ Open: stated without proof.
 
 ```lean
 theorem erdos_36.variants.lower:
-    ∃ (c : ℝ), 0.379005 < c ∧ c ≤ atTop.liminf MinOverlapQuotient ∧ c =
+    ∃ (c : ℝ), 0.380580 < c ∧ c ≤ atTop.liminf MinOverlapQuotient ∧ c =
       erdos_36.variants.lower.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 364](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L364).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 375](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L375).
 
 ## `Erdos36.erdos_36.variants.upper`
 
@@ -177,7 +192,7 @@ theorem erdos_36.variants.upper :
       erdos_36.variants.upper.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 375](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L375).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 386](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L386).
 
 ## `Erdos36.erdos_36.variants.exists`
 
@@ -189,7 +204,7 @@ Solved: stated here without proof.
 theorem erdos_36.variants.exists : ∃ c, atTop.Tendsto MinOverlapQuotient (𝓝 c) ∧ c < 0.385694
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 384](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L384).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 395](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L395).
 
 ## `Erdos36.erdos_36`
 
@@ -201,7 +216,7 @@ Open: stated without proof.
 theorem erdos_36 : atTop.Tendsto MinOverlapQuotient (𝓝 erdos_36.answer)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 393](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean#L393).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/36.lean, line 404](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean#L404).
 
 ## Depends on
 
@@ -209,5 +224,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/36.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/36.lean)
+- [FormalConjectures/ErdosProblems/36.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/36.lean)
 - [erdosproblems.com/36](https://www.erdosproblems.com/36)

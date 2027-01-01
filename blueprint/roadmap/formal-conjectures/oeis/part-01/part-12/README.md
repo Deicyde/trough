@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Number of odd primes between… to Sequence $\frac{(8n)! n!}{(4n)!…
+# Prime factors of $2^n - 1$ of… to Expansion of $\sum_{n \ge 0}…
 
+- [Prime factors of $2^n - 1$ of the form $kn + 1$](prime-factors-of-2-n-1-of-the-form-kn-1.md)
+- [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+1}$](hannas-exponential-series-for-binom-n-k-1-k-k-2.md)
+- [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+k}$](hannas-exponential-series-for-binom-n-k-1-k-k-2-2.md)
 - [Number of odd primes between $n^2$ and $(n+1)^2$ with $(n/p) = 1$](number-of-odd-primes-between-n-2-and-n-1-2-with.md)
 - [Number of $0 \le k < n$ such that $n + k$ and $n + k^2$ are both prime](number-of-0-le-k-n-such-that-n-k-and-n-k-2-are-b.md)
 - [Coefficients of $\prod_{k>0} (1 - x^k/k!)$](coefficients-of-prod-k-0-1-x-k-k.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Lerch quotients of odd primes](lerch-quotients-of-odd-primes.md)
 - [Position of $n$-th partial sum of the harmonic series when jointly ranked with $\{\log(k+1)\}$](position-of-n-th-partial-sum-of-the-harmonic-ser.md)
 - [Expansion of $\sum_{n \ge 0} \frac{(3n)!}{n!^3} \frac{x^{2n}}{(1-x)^{3n+1}}$](expansion-of-sum-n-ge-0-frac-3n-n-3-frac-x-2n-1.md)
-- [Least integer $m > 1$ dividing no sum of two distinct primorials up to $P_n$](least-integer-m-1-dividing-no-sum-of-two-distinc.md)
-- [Integrality and supercongruences of the factorial ratio $\frac{(6n)! n!}{(3n)! (2n)!^2}$](integrality-and-supercongruences-of-the-factoria.md)
-- [Sequence $\frac{(8n)! n!}{(4n)! (3n)! (2n)!}$](sequence-frac-8n-n-4n-3n-2n.md)

@@ -19,7 +19,7 @@ statement: formalized
 > $3^{16 q^3} \not\equiv 1 \pmod p$. This reduction is sketched in a comment on the Open Problem
 > Garden page, which gives no bibliography for the conjecture.
 
-*Quoted from [FormalConjectures/Other/ThreePrimitiveRoot.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThreePrimitiveRoot.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/ThreePrimitiveRoot.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThreePrimitiveRoot.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 2 open and 1 textbook result. It also has 1 test statement, counted here but not shown.
 
@@ -35,7 +35,7 @@ theorem three_primitive_root (p q : ℕ) (hq : q.Prime) (hq3 : 3 < q) (hp : p.Pr
     (hpq : p = 16 * q ^ 4 + 1) : orderOf (3 : ZMod p) = p - 1
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Other/ThreePrimitiveRoot.lean, line 45](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThreePrimitiveRoot.lean#L45).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Other/ThreePrimitiveRoot.lean, line 45](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThreePrimitiveRoot.lean#L45).
 
 ## `ThreePrimitiveRoot.three_primitive_root.variants.not_qth_power_residue`
 
@@ -50,7 +50,7 @@ theorem three_primitive_root.variants.not_qth_power_residue (p q : ℕ) (hq : q.
     (3 : ZMod p) ^ (16 * q ^ 3) ≠ 1
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Other/ThreePrimitiveRoot.lean, line 54](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThreePrimitiveRoot.lean#L54).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Other/ThreePrimitiveRoot.lean, line 54](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThreePrimitiveRoot.lean#L54).
 
 ## `ThreePrimitiveRoot.three_not_isSquare`
 
@@ -65,7 +65,7 @@ theorem three_not_isSquare (p q : ℕ) (hq : q.Prime) (hq3 : 3 < q) (hp : p.Prim
     (hpq : p = 16 * q ^ 4 + 1) : ¬ IsSquare (3 : ZMod p)
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Other/ThreePrimitiveRoot.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThreePrimitiveRoot.lean#L65).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Other/ThreePrimitiveRoot.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThreePrimitiveRoot.lean#L65).
 
 ## Depends on
 
@@ -73,5 +73,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/ThreePrimitiveRoot.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThreePrimitiveRoot.lean)
+- [FormalConjectures/Other/ThreePrimitiveRoot.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThreePrimitiveRoot.lean)
 - [Open Problem Garden](http://www.openproblemgarden.org/op/primes_p_such_that_3_is_a_primitive_root_modulo_p)

@@ -40,7 +40,7 @@ statement: formalized
 >   Tuczyński, M., Vena, L., Zając, M. (2026). "Alon–Tarsi for hypergraphs." *Electron. J.
 >   Combin.* 33. [arXiv:2501.00157](https://arxiv.org/abs/2501.00157)
 
-*Quoted from [FormalConjectures/Other/KahnPermanentConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/KahnPermanentConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/KahnPermanentConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/KahnPermanentConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 6 research or textbook statements: 2 open, 3 solved and 1 textbook result.
 
@@ -57,11 +57,11 @@ theorem kahn_permanent_conjecture :
       ∃ c : Fin n ↪ Fin n ⊕ Fin n, ((fromCols A A).submatrix id c).permanent ≠ 0
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/KahnPermanentConjecture.lean#L68).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/KahnPermanentConjecture.lean#L68).
 
 ## `KahnPermanentConjecture.kahn_permanent_conjecture.variants.char_two`
 
-Textbook result, stated without proof.
+Textbook result, proved here.
 
 > In characteristic $2$ the conjecture holds, since there the permanent equals the
 > determinant.
@@ -72,7 +72,7 @@ theorem kahn_permanent_conjecture.variants.char_two (F : Type) [Field F] [CharP 
     ∃ c : Fin n ↪ Fin n ⊕ Fin n, ((fromCols A A).submatrix id c).permanent ≠ 0
 ```
 
-Category `textbook`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/KahnPermanentConjecture.lean#L76).
+Category `textbook`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/KahnPermanentConjecture.lean#L76).
 
 ## `KahnPermanentConjecture.kahn_permanent_conjecture.variants.char_three`
 
@@ -87,7 +87,7 @@ theorem kahn_permanent_conjecture.variants.char_three (F : Type) [Field F] [Char
     ∃ c : Fin n ↪ Fin n ⊕ Fin n, ((fromCols A A).submatrix id c).permanent ≠ 0
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/KahnPermanentConjecture.lean#L84).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/KahnPermanentConjecture.lean#L90).
 
 ## `KahnPermanentConjecture.kahn_permanent_conjecture.variants.two_matrices`
 
@@ -103,7 +103,7 @@ theorem kahn_permanent_conjecture.variants.two_matrices :
       ∃ c : Fin n ↪ Fin n ⊕ Fin n, ((fromCols A B).submatrix id c).permanent ≠ 0
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/KahnPermanentConjecture.lean#L93).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/KahnPermanentConjecture.lean#L99).
 
 ## `KahnPermanentConjecture.kahn_permanent_conjecture.variants.half`
 
@@ -118,7 +118,7 @@ theorem kahn_permanent_conjecture.variants.half (F : Type) [Field F] (n : ℕ)
     ∃ k, n ≤ 2 * k ∧ ∃ r c : Fin k ↪ Fin n, (A.submatrix r c).permanent ≠ 0
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/KahnPermanentConjecture.lean#L101).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/KahnPermanentConjecture.lean#L107).
 
 ## `KahnPermanentConjecture.kahn_permanent_conjecture.variants.three_quarters`
 
@@ -134,7 +134,7 @@ theorem kahn_permanent_conjecture.variants.three_quarters (F : Type) [Field F] (
       ((fromCols A B).submatrix r c).permanent ≠ 0
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/KahnPermanentConjecture.lean#L109).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md). Declared in [FormalConjectures/Other/KahnPermanentConjecture.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/KahnPermanentConjecture.lean#L115).
 
 ## Depends on
 
@@ -142,5 +142,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/KahnPermanentConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/KahnPermanentConjecture.lean)
+- [FormalConjectures/Other/KahnPermanentConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/KahnPermanentConjecture.lean)
 - [Open Problem Garden](https://www.openproblemgarden.org/op/the_permanent_conjecture)

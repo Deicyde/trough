@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Erdős Problem 421 to Erdős Problem 441
+# Erdős Problem 419 to Erdős Problem 439
 
+- [Erdős Problem 419](../../../../../erdos-problems/400-499/part-01/erdos-problem-419.md)
+- [Erdős Problem 420](../../../../../erdos-problems/400-499/part-01/erdos-problem-420.md)
 - [Erdős Problem 421](../../../../../erdos-problems/400-499/part-02/erdos-problem-421.md)
 - [Erdős Problem 422](../../../../../erdos-problems/400-499/part-02/erdos-problem-422.md)
 - [Erdős Problem 423](../../../../../erdos-problems/400-499/part-02/erdos-problem-423.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Erdős Problem 437](../../../../../erdos-problems/400-499/part-02/erdos-problem-437.md)
 - [Erdős Problem 438](../../../../../erdos-problems/400-499/part-02/erdos-problem-438.md)
 - [Erdős Problem 439](../../../../../erdos-problems/400-499/part-02/erdos-problem-439.md)
-- [Erdős Problem 440](../../../../../erdos-problems/400-499/part-02/erdos-problem-440.md)
-- [Erdős Problem 441](../../../../../erdos-problems/400-499/part-03/erdos-problem-441.md)

@@ -25,7 +25,7 @@ statement: formalized
 > Expanding the floor for even and odd $\Delta$ gives exactly the two
 > statements below.
 
-*Quoted from [FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 solved.
 
@@ -48,7 +48,7 @@ theorem independentDominationEven (hIso : 0 < G.minDegree) (hEven : Even G.maxDe
     (D + 2)^2 * i ≤ (D^2 + 4) * n
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean#L56).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean#L56).
 
 ## `Arxiv.«2107.00295».independentDominationOdd`
 
@@ -69,7 +69,7 @@ theorem independentDominationOdd (hIso : 0 < G.minDegree) (hOdd : Odd G.maxDegre
     (D + 1) * (D + 3) * i ≤ (D^2 + 3) * n
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean#L73).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean#L73).
 
 ## Depends on
 
@@ -77,5 +77,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean)
+- [FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean)
 - [arxiv/2107.00295](https://arxiv.org/abs/2107.00295)

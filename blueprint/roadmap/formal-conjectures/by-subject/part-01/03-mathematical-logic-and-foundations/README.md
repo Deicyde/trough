@@ -1,6 +1,6 @@
 # Mathematical logic and foundations
 
-The 53 problems with a statement whose `AMS` attribute names 03, Mathematical logic and foundations, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 61 problems with a statement whose `AMS` attribute names 03, Mathematical logic and foundations, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 62 to Erdős Problem 1128](part-01/README.md)
 
@@ -20,12 +20,12 @@ The 53 problems with a statement whose `AMS` attribute names 03, Mathematical lo
 - [Erdős Problem 638](../../../erdos-problems/600-699/part-02/erdos-problem-638.md)
 - [Erdős Problem 739](../../../erdos-problems/700-799/part-02/erdos-problem-739.md)
 - [Erdős Problem 919](../../../erdos-problems/900-999/part-01/erdos-problem-919.md)
-- [Erdős Problem 965](../../../erdos-problems/900-999/part-03/erdos-problem-965.md)
+- [Erdős Problem 965](../../../erdos-problems/900-999/part-04/erdos-problem-965.md)
 - [Erdős Problem 1119](../../../erdos-problems/1100-1199/part-01/erdos-problem-1119.md)
 - [Erdős Problem 1127](../../../erdos-problems/1100-1199/part-02/erdos-problem-1127.md)
 - [Erdős Problem 1128](../../../erdos-problems/1100-1199/part-02/erdos-problem-1128.md)
 
-## [Erdős Problem 1169 to Boxdot Conjecture](part-02/README.md)
+## [Erdős Problem 1169 to Pudlák's conjectures on…](part-02/README.md)
 
 - [Erdős Problem 1169](../../../erdos-problems/1100-1199/part-04/erdos-problem-1169.md)
 - [Erdős Problem 1173](../../../erdos-problems/1100-1199/part-04/erdos-problem-1173.md)
@@ -37,24 +37,32 @@ The 53 problems with a statement whose `AMS` attribute names 03, Mathematical lo
 - [Erdős Problem 1220](../../../erdos-problems/1200-1299/erdos-problem-1220.md)
 - [The Boone–Higman Conjecture](../../../wikipedia/part-02/the-boone-higman-conjecture.md)
 - [Busy Beaver](../../../wikipedia/part-02/busy-beaver.md)
-- [Post correspondence problem for a fixed number of word pairs](../../../wikipedia/part-09/post-correspondence-problem-for-a-fixed-number-o.md)
-- [Stable field conjecture](../../../wikipedia/part-12/stable-field-conjecture.md)
-- [Tarski's exponential function problem](../../../wikipedia/part-12/tarskis-exponential-function-problem.md)
-- [Vaught conjecture](../../../wikipedia/part-13/vaught-conjecture.md)
+- [First-row periods of Laver tables](../../../wikipedia/part-07/first-row-periods-of-laver-tables.md)
+- [Post correspondence problem for a fixed number of word pairs](../../../wikipedia/part-11/post-correspondence-problem-for-a-fixed-number-o.md)
+- [Stable field conjecture](../../../wikipedia/part-13/stable-field-conjecture.md)
+- [Tarski's exponential function problem](../../../wikipedia/part-14/tarskis-exponential-function-problem.md)
+- [Vaught conjecture](../../../wikipedia/part-15/vaught-conjecture.md)
 - [Decidability of reachability for branching vector addition systems](../../../papers/part-01/decidability-of-reachability-for-branching-vecto.md)
+- [The Cherlin–Zilber algebraicity conjecture](../../../papers/part-01/the-cherlin-zilber-algebraicity-conjecture.md)
 - [Complete disjoint NP pairs](../../../papers/part-02/complete-disjoint-np-pairs.md)
 - [Gaifman's Conjecture](../../../papers/part-02/gaifmans-conjecture.md)
-- [Pudlák's conjectures on incompleteness in the finite domain](../../../papers/part-04/pudlaks-conjectures-on-incompleteness-in-the-fin.md)
-- [Shelah-Spencer's Zero-One Law for Sparse Random Graphs](../../../papers/part-04/shelah-spencers-zero-one-law-for-sparse-random-g.md)
+- [Pudlák's conjectures on incompleteness in the finite domain](../../../papers/part-05/pudlaks-conjectures-on-incompleteness-in-the-fin.md)
+
+## [Shelah's bound on… to The Scarborough–Stone problem](part-03/README.md)
+
+- [Shelah's bound on $2^{\aleph_\omega}$](../../../papers/part-05/shelahs-bound-on-2-aleph-omega.md)
+- [Shelah-Spencer's Zero-One Law for Sparse Random Graphs](../../../papers/part-05/shelah-spencers-zero-one-law-for-sparse-random-g.md)
 - [Boxdot Conjecture](../../../arxiv/part-01/boxdot-conjecture.md)
-
-## [Twenty problems in… to Tao's Optimization Constant 14…](part-03/README.md)
-
+- [Extremally disconnected spaces and paracompactness](../../../arxiv/part-03/extremally-disconnected-spaces-and-paracompactne.md)
+- [Problems on $\beta\mathbb{N}$](../../../arxiv/part-03/problems-on-beta-n.md)
+- [NIP local rings are henselian](../../../arxiv/part-05/nip-local-rings-are-henselian.md)
+- [Mathoverflow 278747: Is the set of integers $a/(b+c)+b/(a+c)+c/(a+b)$ computable?](../../../mathoverflow/part-03/mathoverflow-278747-is-the-set-of-integers-a-b-c.md)
+- [Mathoverflow 515601: Expressing decimal digit deletion using floor and arithmetic](../../../mathoverflow/part-10/mathoverflow-515601-expressing-decimal-digit-del.md)
 - [Twenty problems in set-theoretic topology](../../../books/part-01/twenty-problems-in-set-theoretic-topology.md)
 - [On D-spaces](../../../books/part-01/on-d-spaces.md)
 - [Efimov's problem](../../../books/part-01/efimovs-problem.md)
 - [Completely separable MAD families](../../../books/part-01/completely-separable-mad-families.md)
-- [Good, splendid and Jakovlev spaces](../../../books/part-01/good-splendid-and-jakovlev-spaces.md)
+- [Good, splendid and Jakovlev spaces](../../../books/part-02/good-splendid-and-jakovlev-spaces.md)
 - [Homogeneous compacta](../../../books/part-02/homogeneous-compacta.md)
 - [Compact spaces with hereditarily normal squares](../../../books/part-02/compact-spaces-with-hereditarily-normal-squares.md)
 - [The metrization problem for Fréchet groups](../../../books/part-02/the-metrization-problem-for-frechet-groups.md)
@@ -62,4 +70,7 @@ The 53 problems with a statement whose `AMS` attribute names 03, Mathematical lo
 - [Linearly Lindelöf problems](../../../books/part-02/linearly-lindelof-problems.md)
 - [Small Dowker spaces](../../../books/part-02/small-dowker-spaces.md)
 - [The Scarborough–Stone problem](../../../books/part-02/the-scarborough-stone-problem.md)
+
+## [Tao's Optimization Constant 14…](part-04/README.md)
+
 - [Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable](../../../optimization-constants/taos-optimization-constant-14-smallest-n-for-whi.md)

@@ -1,30 +1,56 @@
 ---
 declaration: theorem
 origin: cited
-lean: BealConjecture.beal_conjecture, BealConjecture.beal_conjecture.variants.eleven_eleven_five_residual, BealConjecture.beal_conjecture.variants.seventeen_seventeen_five, BealConjecture.flt_of_beal_conjecture
+lean: BealConjecture.beal_conjecture, BealConjecture.beal_conjecture.variants.finite_of_abc, BealConjecture.beal_conjecture.variants.eleven_eleven_five_residual, BealConjecture.beal_conjecture.variants.seventeen_seventeen_five, BealConjecture.flt_of_beal_conjecture
 statement: formalized
 ---
 
 # Beal conjecture
 
-> *Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Beal_conjecture)
+> *References:*
+> - [Wikipedia](https://en.wikipedia.org/wiki/Beal_conjecture)
+> - [OAI26] OpenAI, *Beal's conjecture and primes of order three*, OpenAI Math Release preprint
+>   (14 December 2026, not yet refereed),
+>   [preprint](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf),
+>   [Lean development](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/GCD.lean).
 
-*Quoted from [FormalConjectures/Wikipedia/BealConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BealConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/BealConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/BealConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 4 research or textbook statements: 1 open, 2 solved and 1 textbook result.
+The file states 5 research or textbook statements: 4 solved and 1 textbook result.
 
 ## `BealConjecture.beal_conjecture`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000279](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000279).
 
 > The **Beal Conjecture**: if we are given positive integers $A, B, C, x, y, z$ such that
 > $x, y, z > 2$ and $A^x + B^y = C^z$ then $A, B, C$ have a common divisor.
+>
+> The linked Lean proof is a port of OpenAI's Lean development [OAI26].
 
 ```lean
 theorem beal_conjecture : bealConjecture
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BealConjecture.lean, line 39](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BealConjecture.lean#L39).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BealConjecture.lean, line 48](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/BealConjecture.lean#L48).
+
+## `BealConjecture.beal_conjecture.variants.finite_of_abc`
+
+Proved here.
+
+> Assuming the *abc* conjecture, only finitely many distinct triples $(A^x,B^y,C^z)$ satisfy
+> $A^x+B^y=C^z$ with $A,B,C$ positive, $A,B$ coprime and $x,y,z>2$.
+>
+> See [Waldschmidt, §3.3](https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/abcLahoreProceedings.pdf)
+> for the more general Fermat–Catalan bound under *abc*.
+
+```lean
+theorem beal_conjecture.variants.finite_of_abc
+    (habc : type_of% ABC.abc) :
+    {t : ℕ × ℕ × ℕ | ∃ A B C x y z : ℕ, 0 < A ∧ 0 < B ∧ 0 < C ∧ A.Coprime B ∧
+      2 < x ∧ 2 < y ∧ 2 < z ∧ A ^ x + B ^ y = C ^ z ∧ t = (A ^ x, B ^ y, C ^ z)}.Finite
+```
+
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BealConjecture.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/BealConjecture.lean#L59).
 
 ## `BealConjecture.beal_conjecture.variants.eleven_eleven_five_residual`
 
@@ -46,7 +72,7 @@ theorem beal_conjecture.variants.eleven_eleven_five_residual (a b c : ℤ)
     (h10 : (10 : ℤ) ∣ a * b) : (11 : ℤ) ∣ a + b
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BealConjecture.lean, line 55](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BealConjecture.lean#L55).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BealConjecture.lean, line 122](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/BealConjecture.lean#L122).
 
 ## `BealConjecture.beal_conjecture.variants.seventeen_seventeen_five`
 
@@ -64,7 +90,7 @@ theorem beal_conjecture.variants.seventeen_seventeen_five {A B C : ℕ} :
     A ≠ 0 → B ≠ 0 → C ≠ 0 → A ^ 17 + B ^ 17 = C ^ 5 → 1 < Finset.gcd {A, B, C} id
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BealConjecture.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BealConjecture.lean#L70).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BealConjecture.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/BealConjecture.lean#L137).
 
 ## `BealConjecture.flt_of_beal_conjecture`
 
@@ -77,7 +103,7 @@ theorem flt_of_beal_conjecture (H : bealConjecture) :
     FermatLastTheorem
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BealConjecture.lean, line 78](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BealConjecture.lean#L78).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BealConjecture.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/BealConjecture.lean#L145).
 
 ## Depends on
 
@@ -85,5 +111,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/BealConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/BealConjecture.lean)
+- [FormalConjectures/Wikipedia/BealConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/BealConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Beal_conjecture)

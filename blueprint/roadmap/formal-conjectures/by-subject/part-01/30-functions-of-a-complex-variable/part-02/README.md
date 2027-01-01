@@ -23,4 +23,4 @@ navigation: transparent
 - [Bloch and Landau constants](../../../../wikipedia/part-02/bloch-and-landau-constants.md)
 - [Brennan's Conjecture](../../../../wikipedia/part-02/brennans-conjecture.md)
 - [Density hypothesis for Riemann zeta zeros](../../../../wikipedia/part-03/density-hypothesis-for-riemann-zeta-zeros.md)
-- [Goodman's conjecture on coefficients of $p$-valent functions](../../../../wikipedia/part-05/goodmans-conjecture-on-coefficients-of-p-valent.md)
+- [Goodman's conjecture on coefficients of $p$-valent functions](../../../../wikipedia/part-06/goodmans-conjecture-on-coefficients-of-p-valent.md)

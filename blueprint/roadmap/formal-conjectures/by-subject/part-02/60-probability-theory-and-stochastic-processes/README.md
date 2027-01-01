@@ -1,6 +1,6 @@
 # Probability theory and stochastic processes
 
-The 41 problems with a statement whose `AMS` attribute names 60, Probability theory and stochastic processes, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 43 problems with a statement whose `AMS` attribute names 60, Probability theory and stochastic processes, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 395 to Optimal payout in the…](part-01/README.md)
 
@@ -23,31 +23,33 @@ The 41 problems with a statement whose `AMS` attribute names 60, Probability the
 - [Erdős Problem 1165](../../../erdos-problems/1100-1199/part-03/erdos-problem-1165.md)
 - [Erdős Problem 1166](../../../erdos-problems/1100-1199/part-04/erdos-problem-1166.md)
 - [Expansion of $(1 - x)/(1 - 2 x + 3 x^2)$](../../../oeis/part-01/part-06/expansion-of-1-x-1-2-x-3-x-2.md)
-- [Optimal payout in the two-basket coin game](../../../oeis/part-01/part-20/optimal-payout-in-the-two-basket-coin-game.md)
+- [Optimal payout in the two-basket coin game](../../../oeis/part-02/part-01/optimal-payout-in-the-two-basket-coin-game.md)
 
-## [Green's Open Problem 28 to Negative association in uniform…](part-02/README.md)
+## [Green's Open Problem 28 to Mathoverflow 339137](part-02/README.md)
 
 - [Green's Open Problem 28](../../../greens-open-problems/part-02/greens-open-problem-28.md)
 - [Green's Open Problem 39](../../../greens-open-problems/part-02/greens-open-problem-39.md)
 - [Ben Green's Open Problem 54](../../../greens-open-problems/part-03/ben-greens-open-problem-54.md)
 - [Green's Open Problem 87](../../../greens-open-problems/part-04/greens-open-problem-87.md)
-- [Ben Green's Open Problem 91](../../../greens-open-problems/part-04/ben-greens-open-problem-91.md)
-- [Ben Green's Open Problem 92](../../../greens-open-problems/part-04/ben-greens-open-problem-92.md)
-- [Ben Green's Open Problem 93](../../../greens-open-problems/part-04/ben-greens-open-problem-93.md)
+- [Ben Green's Open Problem 91](../../../greens-open-problems/part-05/ben-greens-open-problem-91.md)
+- [Ben Green's Open Problem 92](../../../greens-open-problems/part-05/ben-greens-open-problem-92.md)
+- [Ben Green's Open Problem 93](../../../greens-open-problems/part-05/ben-greens-open-problem-93.md)
+- [The KPZ fluctuation exponent for first-passage percolation on $\mathbb{Z}^2$](../../../papers/part-02/the-kpz-fluctuation-exponent-for-first-passage-p.md)
 - [Knuth's extremal conjectures for stable marriage](../../../papers/part-03/knuths-extremal-conjectures-for-stable-marriage.md)
-- [Lennon–Pittel conjecture on random stable matchings](../../../papers/part-03/lennon-pittel-conjecture-on-random-stable-matchi.md)
-- [Recurrence of once-reinforced random walk on $\mathbb{Z}^2$](../../../papers/part-03/recurrence-of-once-reinforced-random-walk-on-z-2.md)
+- [Lennon–Pittel conjecture on random stable matchings](../../../papers/part-04/lennon-pittel-conjecture-on-random-stable-matchi.md)
+- [Recurrence of once-reinforced random walk on $\mathbb{Z}^2$](../../../papers/part-04/recurrence-of-once-reinforced-random-walk-on-z-2.md)
 - [Central Binomial Tail Bounds, Conjecture 6.3](../../../arxiv/part-01/central-binomial-tail-bounds-conjecture-6-3.md)
 - [Pittel's second-moment conjecture for nearly balanced markets](../../../arxiv/part-01/pittels-second-moment-conjecture-for-nearly-bala.md)
 - [The zero permanent of a random sign matrix](../../../arxiv/part-02/the-zero-permanent-of-a-random-sign-matrix.md)
-- [Pittel's stable-matching hyperbola threshold conjecture](../../../arxiv/part-03/pittels-stable-matching-hyperbola-threshold-conj.md)
-- [Random $k$-majority tournaments](../../../arxiv/part-04/random-k-majority-tournaments.md)
-- [Convexity of Fisher information along the heat flow](../../../arxiv/part-05/convexity-of-fisher-information-along-the-heat-f.md)
-- [Alpha-stability of Boolean functions](../../../arxiv/part-06/alpha-stability-of-boolean-functions.md)
-- [Optimal monotone families for the discrete isoperimetric inequality](../../../mathoverflow/optimal-monotone-families-for-the-discrete-isope.md)
-- [Mathoverflow 339137](../../../mathoverflow/mathoverflow-339137.md)
+- [Pittel's stable-matching hyperbola threshold conjecture](../../../arxiv/part-04/pittels-stable-matching-hyperbola-threshold-conj.md)
+- [Random $k$-majority tournaments](../../../arxiv/part-06/random-k-majority-tournaments.md)
+- [Convexity of Fisher information along the heat flow](../../../arxiv/part-07/convexity-of-fisher-information-along-the-heat-f.md)
+- [Alpha-stability of Boolean functions](../../../arxiv/part-09/alpha-stability-of-boolean-functions.md)
+- [Optimal monotone families for the discrete isoperimetric inequality](../../../mathoverflow/part-01/optimal-monotone-families-for-the-discrete-isope.md)
+- [Mathoverflow 339137](../../../mathoverflow/part-03/mathoverflow-339137.md)
+
+## [The last vertex discovered by a… to The Kannan--Lovász--Simonovits…](part-03/README.md)
+
+- [The last vertex discovered by a simple random walk](../../../mathoverflow/part-12/the-last-vertex-discovered-by-a-simple-random-wa.md)
 - [Negative association in uniform forests](../../../other/part-02/negative-association-in-uniform-forests.md)
-
-## [The Kannan--Lovász--Simonovits…](part-03/README.md)
-
 - [The Kannan--Lovász--Simonovits inequality](../../../randomstrasse/the-kannan-lovasz-simonovits-inequality.md)

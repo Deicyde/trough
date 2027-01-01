@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 309 to Erdős Problem 329: Maximum…
+# Erdős Problem 308 to Erdős Problem 328
 
+- [Erdős Problem 308](../../../../../erdos-problems/300-399/part-01/erdos-problem-308.md)
 - [Erdős Problem 309](../../../../../erdos-problems/300-399/part-01/erdos-problem-309.md)
 - [Erdős Problem 310](../../../../../erdos-problems/300-399/part-01/erdos-problem-310.md)
 - [Erdős Problem 311](../../../../../erdos-problems/300-399/part-01/erdos-problem-311.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 326](../../../../../erdos-problems/300-399/part-02/erdos-problem-326.md)
 - [Erdős Problem 327](../../../../../erdos-problems/300-399/part-02/erdos-problem-327.md)
 - [Erdős Problem 328](../../../../../erdos-problems/300-399/part-02/erdos-problem-328.md)
-- [Erdős Problem 329: Maximum Density of Sidon Sets](../../../../../erdos-problems/300-399/part-02/erdos-problem-329-maximum-density-of-sidon-sets.md)

@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Balanced walks on a… to Writing $n = x^2 + y$ with $2xy…
+# Least integer $m > 1$ dividing… to Writing $n = x + y$ with $2xy +…
 
+- [Least integer $m > 1$ dividing no sum of two distinct primorials up to $P_n$](least-integer-m-1-dividing-no-sum-of-two-distinc.md)
+- [Integrality and supercongruences of the factorial ratio $\frac{(6n)! n!}{(3n)! (2n)!^2}$](integrality-and-supercongruences-of-the-factoria.md)
+- [Sequence $\frac{(8n)! n!}{(4n)! (3n)! (2n)!}$](sequence-frac-8n-n-4n-3n-2n.md)
 - [Balanced walks on a 4-dimensional cubic lattice with neighbor steps](balanced-walks-on-a-4-dimensional-cubic-lattice.md)
 - [Partial sums of $(-1)^{k - \Omega(k)}$](partial-sums-of-1-k-omega-k.md)
 - [Remainder of $2^{n+2}$ modulo $n$](remainder-of-2-n-2-modulo-n.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Partitions of $n$ into $x + y$ with $(xy)^2 + 1$ prime](partitions-of-n-into-x-y-with-xy-2-1-prime.md)
 - [Partitions of $n$ into $x + y$ with $(xy)^2 + xy + 1$ prime](partitions-of-n-into-x-y-with-xy-2-xy-1-prime.md)
 - [Writing $n = x + y$ with $2xy + 1$ prime](writing-n-x-y-with-2xy-1-prime.md)
-- [Writing $n = p + q$ with $p$ and $2pq + 1$ prime](writing-n-p-q-with-p-and-2pq-1-prime.md)
-- [A double sum of five binomial factors](a-double-sum-of-five-binomial-factors.md)
-- [Writing $n = x^2 + y$ with $2xy - 1$ prime](writing-n-x-2-y-with-2xy-1-prime.md)

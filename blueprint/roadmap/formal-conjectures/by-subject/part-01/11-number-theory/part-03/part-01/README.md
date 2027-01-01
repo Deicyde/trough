@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Least $k$ such that cyclotomic… to The PrimeLatz map
+# $a(n)$ = the number of values… to Smallest $m$ such that $n^3 +…
 
+- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](../../../../../oeis/part-01/part-10/a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
+- [Perfect powers followed by a prime-free gap](../../../../../oeis/part-01/part-10/perfect-powers-followed-by-a-prime-free-gap.md)
+- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](../../../../../oeis/part-01/part-10/a-n-sum-j-1-n-3-j-2-j.md)
+- [Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes](../../../../../oeis/part-01/part-10/determinants-of-2-x-2-matrices-of-non-overlappin.md)
+- [Number of primes in $n$-th row of triangle $k^2 - k + p_n$](../../../../../oeis/part-01/part-10/number-of-primes-in-n-th-row-of-triangle-k-2-k-p.md)
 - [Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime](../../../../../oeis/part-01/part-10/least-k-such-that-cyclotomic-polynomial-phi-k-n.md)
 - [Sum of Fermat number and Mersenne number minus 1: $2^{2^n} + 2^n - 1$](../../../../../oeis/part-01/part-10/sum-of-fermat-number-and-mersenne-number-minus-1.md)
 - [Least $k \ge 1$ such that $2 \cdot n^k - 1$ is prime](../../../../../oeis/part-01/part-10/least-k-ge-1-such-that-2-cdot-n-k-1-is-prime.md)
@@ -17,10 +22,5 @@ navigation: transparent
 - [Collatz step differences](../../../../../oeis/part-01/part-10/collatz-step-differences.md)
 - [Representations as $p + 2^x + 7 \cdot 2^y$ with $p \equiv 5 \pmod 6$](../../../../../oeis/part-01/part-10/representations-as-p-2-x-7-cdot-2-y-with-p-equiv.md)
 - [Representations as $p + 2^x + 11 \cdot 2^y$ with $p \equiv 1 \pmod 6$](../../../../../oeis/part-01/part-10/representations-as-p-2-x-11-cdot-2-y-with-p-equi.md)
-- [Exponentials of $\sum_{n \ge 1} q^{n^m} x^n / n$](../../../../../oeis/part-01/part-10/exponentials-of-sum-n-ge-1-q-n-m-x-n-n.md)
-- [Smallest $m$ such that $n^3 + m^3 + 1$ is prime](../../../../../oeis/part-01/part-10/smallest-m-such-that-n-3-m-3-1-is-prime.md)
-- [Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers](../../../../../oeis/part-01/part-10/number-of-ways-to-express-n-as-sum-of-square-pen.md)
-- [Rowland-style prime-generating recurrence](../../../../../oeis/part-01/part-11/rowland-style-prime-generating-recurrence.md)
-- [Chua's Euclidean prime sequence](../../../../../oeis/part-01/part-11/chuas-euclidean-prime-sequence.md)
-- [Smallest index $k > n$ such that $(p_k+p_{k+1})/(p_n+p_{n+1})$ is an integer $\ge 2$](../../../../../oeis/part-01/part-11/smallest-index-k-n-such-that-p-k-p-k-1-p-n-p-n-1.md)
-- [The PrimeLatz map](../../../../../oeis/part-01/part-11/the-primelatz-map.md)
+- [Exponentials of $\sum_{n \ge 1} q^{n^m} x^n / n$](../../../../../oeis/part-01/part-11/exponentials-of-sum-n-ge-1-q-n-m-x-n-n.md)
+- [Smallest $m$ such that $n^3 + m^3 + 1$ is prime](../../../../../oeis/part-01/part-11/smallest-m-such-that-n-3-m-3-1-is-prime.md)

@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 753 to Erdős Problem 792
+# Erdős Problem 751 to Erdős Problem 790
 
+- [Erdős Problem 751](../../../../../erdos-problems/700-799/part-03/erdos-problem-751.md)
 - [Erdős Problem 753](../../../../../erdos-problems/700-799/part-03/erdos-problem-753.md)
 - [Erdős Problem 757](../../../../../erdos-problems/700-799/part-03/erdos-problem-757.md)
 - [Erdős Problem 760](../../../../../erdos-problems/700-799/part-03/erdos-problem-760.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 787](../../../../../erdos-problems/700-799/part-04/erdos-problem-787.md)
 - [Erdős Problem 789](../../../../../erdos-problems/700-799/part-04/erdos-problem-789.md)
 - [Erdős Problem 790](../../../../../erdos-problems/700-799/part-04/erdos-problem-790.md)
-- [Erdős Problem 792](../../../../../erdos-problems/700-799/part-04/erdos-problem-792.md)

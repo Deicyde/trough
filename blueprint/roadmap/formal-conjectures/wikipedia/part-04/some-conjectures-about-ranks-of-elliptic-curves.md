@@ -18,12 +18,15 @@ statement: formalized
 >    https://doi.org/10.1007/BFb0062705
 > - [Smith2025] Alexander Smith. The Birch and Swinnerton-Dyer conjecture implies Goldfeld's
 >    conjecture, https://arxiv.org/abs/2503.17619
+> - [OAI26] OpenAI. The two-primary Birch–Swinnerton-Dyer formula in Selmer corank at most one,
+>    OpenAI Math Release preprint (2026),
+>    https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-two-primary-Birch-Swinnerton-Dyer-formula-in-Selmer-corank-at-most-one-September-24-2026/paper.pdf
 > - [Wikipedia](https://en.wikipedia.org/wiki/Rank_of_an_elliptic_curve)
 > - [ICARM](https://elliptic-rank.icarm.cloud/curve/273)
 > - [Stoll] Michael Stoll. EllipticCurves, a Lean 4 formalization of the Mordell–Weil theorem
 >    and explicit 2-descent, https://github.com/MichaelStollBayreuth/EllipticCurves
 
-*Quoted from [FormalConjectures/Wikipedia/EllipticCurveRank.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/EllipticCurveRank.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 23 research or textbook statements: 11 open, 11 solved and 1 textbook result. It also has 6 test statements and 4 API statements, counted here but not shown.
 
@@ -43,7 +46,7 @@ theorem mordell_weil {K} [Field K] [NumberField K] [DecidableEq K] (E : Affine K
     Module.Finite ℤ E.Point
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 68](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L68).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 71](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L71).
 
 ## `EllipticCurveRank.RatEllipticCurve.card_heightLE_div_pow_five_div_six_tensto`
 
@@ -58,7 +61,7 @@ theorem card_heightLE_div_pow_five_div_six_tensto :
       (𝓝 (2 ^ (4 / 3 : ℝ) * 3 ^ (-3 / 2 : ℝ) / (riemannZeta 10).re))
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 100](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L100).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L103).
 
 ## `EllipticCurveRank.RatEllipticCurve.half_rank_zero_and_half_rank_one`
 
@@ -74,7 +77,7 @@ theorem half_rank_zero_and_half_rank_one (r : ℕ) (hr : r = 0 ∨ r = 1) :
       (fun H ↦ ({E ∈ heightLE H | E.rank = r}.ncard / (heightLE H).ncard : ℝ)) (𝓝 (1 / 2))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L109).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L112).
 
 ## `EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885`
 
@@ -94,7 +97,7 @@ theorem avg_rank_lt_0885 :
       atTop.limsup (fun H ↦ ((∑ᶠ E : heightLE H, E.1.rank) / (heightLE H).ncard : ℝ)) < 0.885
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L121).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L124).
 
 ## `EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one`
 
@@ -109,7 +112,7 @@ theorem _08375_le_density_rank_zero_one : 0.8375 ≤ atTop.liminf
     fun H ↦ ({E ∈ heightLE H | E.rank = 0 ∨ E.rank = 1}.ncard / (heightLE H).ncard : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 131](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L131).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L134).
 
 ## `EllipticCurveRank.RatEllipticCurve._02062_le_density_rank_zero`
 
@@ -123,7 +126,7 @@ theorem _02062_le_density_rank_zero : 0.2062 ≤ atTop.liminf
     fun H ↦ ({E ∈ heightLE H | E.rank = 0}.ncard / (heightLE H).ncard : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 138](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L138).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L141).
 
 ## `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture`
 
@@ -138,6 +141,11 @@ Open: stated without proof.
 > Swinnerton-Dyer conjecture predicts is equal to the Mordell–Weil rank used here. Corollary 1.2
 > of [Smith2025] proves that the Birch and Swinnerton-Dyer conjecture for the quadratic twist
 > family of $E$ implies Goldfeld's conjecture for $E$.
+>
+> OpenAI proposes a proof in an unrefereed preprint. By [OAI26, Theorem 1.1], an elliptic curve
+> over $\mathbb{Q}$ whose $2^\infty$-Selmer group has corank at most $1$ has Mordell–Weil rank and
+> analytic rank equal to that corank. By [Smith2025, Theorem 1.1], ordered by $|d|$, 50% of the
+> twists $E^d$ have $2^\infty$-Selmer corank $0$ and 50% have corank $1$.
 
 ```lean
 theorem goldfeld_conjecture (E : RatEllipticCurve) (r : ℕ) (hr : r = 0 ∨ r = 1) :
@@ -146,7 +154,7 @@ theorem goldfeld_conjecture (E : RatEllipticCurve) (r : ℕ) (hr : r = 0 ∨ r =
       (𝓝 (1 / 2))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 199](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L199).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 207](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L207).
 
 ## `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le`
 
@@ -169,7 +177,7 @@ theorem goldfeld_conjecture.variants.two_le (E : RatEllipticCurve) (r : ℕ) (hr
       (𝓝 0)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 215](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L215).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 223](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L223).
 
 ## `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree`
 
@@ -180,6 +188,10 @@ Open: stated without proof.
 > twist $E^d$ only depends on the class of $d$ modulo nonzero rational squares, and the squarefree
 > integers are a system of representatives of these classes. (They need not give pairwise
 > non-isomorphic curves: if $B = 0$ then $E^{-d} = E^d$.)
+>
+> OpenAI states this as [OAI26, Corollary 16.1] in an unrefereed preprint: among the squarefree
+> $d$ with $0 < |d| \le X$, the twists of $2^\infty$-Selmer corank $j$ have density $1/2$ for
+> $j = 0, 1$, and they have rank $j$.
 
 ```lean
 theorem goldfeld_conjecture.variants.squarefree (E : RatEllipticCurve) (r : ℕ)
@@ -190,7 +202,7 @@ theorem goldfeld_conjecture.variants.squarefree (E : RatEllipticCurve) (r : ℕ)
       (𝓝 (1 / 2))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 227](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L227).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 239](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L239).
 
 ## `EllipticCurveRank.RatEllipticCurve.unbounded_rank_conjecture`
 
@@ -203,7 +215,7 @@ Open: stated without proof.
 theorem unbounded_rank_conjecture (n : ℕ) : ∃ E : RatEllipticCurve, n ≤ E.rank
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 238](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L238).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 250](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L250).
 
 ## `EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank`
 
@@ -219,7 +231,7 @@ Open: stated without proof.
 theorem finite_twentyone_lt_finrank : {E : RatEllipticCurve | 21 < E.rank}.Finite
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 247](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L247).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 259](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L259).
 
 ## `EllipticCurveRank.RatEllipticCurve.rank_height_count_asymptotic`
 
@@ -244,7 +256,7 @@ theorem rank_height_count_asymptotic (r : ℕ) (h₁ : 1 ≤ r) (h₂ : r ≤ 20
         {E ∈ heightLE H | r ≤ E.rank}.ncard = (H : ℝ) ^ ((21 - r) / 24 + f H)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 262](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L262).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 274](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L274).
 
 ## `EllipticCurveRank.RatEllipticCurve.twentyone_le_rank_height_count_asymptotic`
 
@@ -259,7 +271,7 @@ theorem twentyone_le_rank_height_count_asymptotic :
       ∀ H : ℕ, 1 < H → {E ∈ heightLE H | 21 ≤ E.rank}.ncard ≤ (H : ℝ) ^ f H
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 271](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L271).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 283](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L283).
 
 ## `EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtyone`
 
@@ -275,7 +287,7 @@ Solved: stated here without proof.
 theorem exists_rank_ge_thirtyone : ∃ E : RatEllipticCurve, 31 ≤ E.rank
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 282](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L282).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 294](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L294).
 
 ## `EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo`
 
@@ -290,7 +302,7 @@ Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html
 theorem exists_rank_ge_thirtytwo : ∃ E : RatEllipticCurve, 32 ≤ E.rank
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 291](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L291).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 303](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L303).
 
 ## `EllipticCurveRank.WeierstrassCurve.thirtyone_le_rank_claudeAlpogeHowell31`
 
@@ -302,7 +314,7 @@ Solved: stated here without proof.
 theorem thirtyone_le_rank_claudeAlpogeHowell31 : 31 ≤ finrank ℤ claudeAlpogeHowell31.Point
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 328](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L328).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 340](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L340).
 
 ## `EllipticCurveRank.WeierstrassCurve.rank_claudeAlpogeHowell31`
 
@@ -316,7 +328,7 @@ Open: stated without proof.
 theorem rank_claudeAlpogeHowell31 : finrank ℤ claudeAlpogeHowell31.Point = 31
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 336](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L336).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 348](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L348).
 
 ## `EllipticCurveRank.WeierstrassCurve.thirty_le_rank_ranksunbounded30`
 
@@ -328,7 +340,7 @@ Solved: stated here without proof.
 theorem thirty_le_rank_ranksunbounded30 : 30 ≤ finrank ℤ ranksunbounded30.Point
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 364](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L364).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 376](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L376).
 
 ## `EllipticCurveRank.WeierstrassCurve.rank_ranksunbounded30`
 
@@ -340,7 +352,7 @@ Open: stated without proof.
 theorem rank_ranksunbounded30 : finrank ℤ ranksunbounded30.Point = 30
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 369](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L369).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 381](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L381).
 
 ## `EllipticCurveRank.WeierstrassCurve.twentynine_le_rank_elkiesKlagsbrun29`
 
@@ -352,7 +364,7 @@ Solved: stated here without proof.
 theorem twentynine_le_rank_elkiesKlagsbrun29 : 29 ≤ finrank ℤ elkiesKlagsbrun29.Point
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 396](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L396).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 408](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L408).
 
 ## `EllipticCurveRank.WeierstrassCurve.rank_elkiesKlagsbrun29`
 
@@ -364,7 +376,7 @@ Open: stated without proof.
 theorem rank_elkiesKlagsbrun29 : finrank ℤ elkiesKlagsbrun29.Point = 29
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 401](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L401).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 413](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L413).
 
 ## `EllipticCurveRank.WeierstrassCurve.twentyeight_le_rank_elkies28`
 
@@ -376,7 +388,7 @@ Solved: stated here without proof.
 theorem twentyeight_le_rank_elkies28 : 28 ≤ finrank ℤ elkies28.Point
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 427](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L427).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 439](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L439).
 
 ## `EllipticCurveRank.WeierstrassCurve.rank_elkies28`
 
@@ -388,7 +400,7 @@ Open: stated without proof.
 theorem rank_elkies28 : finrank ℤ elkies28.Point = 28
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 432](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L432).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Wikipedia/EllipticCurveRank.lean, line 444](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean#L444).
 
 ## Depends on
 
@@ -396,5 +408,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/EllipticCurveRank.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/EllipticCurveRank.lean)
+- [FormalConjectures/Wikipedia/EllipticCurveRank.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/EllipticCurveRank.lean)
 - [https://ems.press/journals/jems/articles/16228](https://ems.press/journals/jems/articles/16228)

@@ -9,7 +9,7 @@ statement: formalized
 
 > **Reference:** https://en.wikipedia.org/wiki/Lander,_Parkin,_and_Selfridge_conjecture
 
-*Quoted from [FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 open.
 
@@ -39,7 +39,7 @@ theorem lander_parkin_selfridge :
       k ≤ n + m
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean, line 40](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L40).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean, line 40](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L40).
 
 ## `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three`
 
@@ -64,7 +64,7 @@ theorem lander_parkin_selfridge.variants.five_three :
       x₁ ^ 5 + x₂ ^ 5 + x₃ ^ 5 ≠ y ^ 5
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L57).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L57).
 
 ## Depends on
 
@@ -72,5 +72,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean)
+- [FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean)
 - [https://en.wikipedia.org/wiki/Lander,_Parkin,_and_Selfridge_conjecture](https://en.wikipedia.org/wiki/Lander,_Parkin,_and_Selfridge_conjecture)

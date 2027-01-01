@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Rowland-style prime-generating… to Hanna's exponential series for…
+# Exponentials of $\sum_{n \ge 1}… to Recurrence with bitwise XOR
 
+- [Exponentials of $\sum_{n \ge 1} q^{n^m} x^n / n$](exponentials-of-sum-n-ge-1-q-n-m-x-n-n.md)
+- [Smallest $m$ such that $n^3 + m^3 + 1$ is prime](smallest-m-such-that-n-3-m-3-1-is-prime.md)
+- [Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers](number-of-ways-to-express-n-as-sum-of-square-pen.md)
 - [Rowland-style prime-generating recurrence](rowland-style-prime-generating-recurrence.md)
 - [Chua's Euclidean prime sequence](chuas-euclidean-prime-sequence.md)
 - [Smallest index $k > n$ such that $(p_k+p_{k+1})/(p_n+p_{n+1})$ is an integer $\ge 2$](smallest-index-k-n-such-that-p-k-p-k-1-p-n-p-n-1.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Sum of fourth powers of Fibonacci-like binomial coefficients](sum-of-fourth-powers-of-fibonacci-like-binomial.md)
 - [Product of two consecutive primes modulo the next prime](product-of-two-consecutive-primes-modulo-the-nex.md)
 - [Recurrence with bitwise XOR](recurrence-with-bitwise-xor.md)
-- [Prime factors of $2^n - 1$ of the form $kn + 1$](prime-factors-of-2-n-1-of-the-form-kn-1.md)
-- [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+1}$](hannas-exponential-series-for-binom-n-k-1-k-k-2.md)
-- [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+k}$](hannas-exponential-series-for-binom-n-k-1-k-k-2-2.md)

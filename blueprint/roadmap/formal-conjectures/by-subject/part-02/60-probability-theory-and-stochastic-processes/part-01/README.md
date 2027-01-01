@@ -23,4 +23,4 @@ navigation: transparent
 - [Erdős Problem 1165](../../../../erdos-problems/1100-1199/part-03/erdos-problem-1165.md)
 - [Erdős Problem 1166](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1166.md)
 - [Expansion of $(1 - x)/(1 - 2 x + 3 x^2)$](../../../../oeis/part-01/part-06/expansion-of-1-x-1-2-x-3-x-2.md)
-- [Optimal payout in the two-basket coin game](../../../../oeis/part-01/part-20/optimal-payout-in-the-two-basket-coin-game.md)
+- [Optimal payout in the two-basket coin game](../../../../oeis/part-02/part-01/optimal-payout-in-the-two-basket-coin-game.md)

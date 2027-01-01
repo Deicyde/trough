@@ -9,6 +9,7 @@ statement: formalized
 
 > *References:*
 > * [Wikipedia](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ulam_problem)
+> * [Erdős Problem 212](https://www.erdosproblems.com/212)
 > * [Ul60] Ulam, S. M. (1960). *A Collection of Mathematical Problems.* Interscience, p. 40.
 > * [SdZ10] Solymosi, J. and de Zeeuw, F. (2010). "On a question of Erdős and Ulam."
 >   *Discrete Comput. Geom.* 43, pp. 393--401. [arXiv:0806.3095](https://arxiv.org/abs/0806.3095)
@@ -18,27 +19,28 @@ statement: formalized
 > * [AE45] Anning, N. H. and Erdős, P. (1945). "Integral distances." *Bull. Amer. Math. Soc.* 51,
 >   pp. 598--600.
 
-*Quoted from [FormalConjectures/Wikipedia/ErdosUlamProblem.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ErdosUlamProblem.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/ErdosUlamProblem.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ErdosUlamProblem.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 3 research or textbook statements: 1 open and 2 solved. It also has 1 test statement, counted here but not shown.
+The file states 3 research or textbook statements: 3 solved. It also has 1 test statement, counted here but not shown.
 
 ## `ErdosUlamProblem.erdos_ulam_problem`
 
-Open: stated without proof.
+Solved: stated here without proof.
 
 > **The Erdős–Ulam problem (Ulam 1945).**
 >
 > Is there a dense subset of the plane whose points are at pairwise rational distances?
-> Conjecturally, no such set exists. Solymosi and de Zeeuw [SdZ10] proved that if a
-> rational-distance set has infinitely many points on a line or circle, all but finitely many
-> points lie on that line or circle.
+> The answer is no. Guillabert gave a Lean proof for the complex-plane formulation
+> (`Erdos212.erdos_212`), registered as
+> [PALOMAR-2026-12-19-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000062).
+> The real and imaginary coordinate map preserves distances and density.
 
 ```lean
 theorem erdos_ulam_problem :
-    ∃ S : Set (EuclideanSpace ℝ (Fin 2)), Dense S ∧ PairwiseRationalDistances S
+    ¬ ∃ S : Set (EuclideanSpace ℝ (Fin 2)), Dense S ∧ PairwiseRationalDistances S
 ```
 
-Category `research open`; AMS [51 Geometry](../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/ErdosUlamProblem.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ErdosUlamProblem.lean#L56).
+Category `research solved`; AMS [51 Geometry](../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/ErdosUlamProblem.lean, line 58](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ErdosUlamProblem.lean#L58).
 
 ## `ErdosUlamProblem.erdos_ulam_problem.variants.anning_erdos`
 
@@ -59,7 +61,7 @@ theorem erdos_ulam_problem.variants.anning_erdos
       S ⊆ {x | ∃ t : ℝ, x = a + t • (b - a)}
 ```
 
-Category `research solved`; AMS [51 Geometry](../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/ErdosUlamProblem.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ErdosUlamProblem.lean#L83).
+Category `research solved`; AMS [51 Geometry](../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/ErdosUlamProblem.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ErdosUlamProblem.lean#L85).
 
 ## `ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw`
 
@@ -84,7 +86,7 @@ theorem erdos_ulam_problem.variants.solymosi_de_zeeuw
         {x ∈ S | dist x c ≠ ρ}.Finite)
 ```
 
-Category `research solved`; AMS [51 Geometry](../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/ErdosUlamProblem.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ErdosUlamProblem.lean#L97).
+Category `research solved`; AMS [51 Geometry](../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Wikipedia/ErdosUlamProblem.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ErdosUlamProblem.lean#L99).
 
 ## Depends on
 
@@ -92,5 +94,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/ErdosUlamProblem.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ErdosUlamProblem.lean)
+- [FormalConjectures/Wikipedia/ErdosUlamProblem.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ErdosUlamProblem.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ulam_problem)

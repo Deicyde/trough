@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Number of $0$'s in the binary… to Determinant of Legendre symbol…
+# Sequence $\frac{(8n)! n!}{(4n)!… to A double sum of five binomial…
 
+- [Sequence $\frac{(8n)! n!}{(4n)! (3n)! (2n)!}$](../../../../../oeis/part-01/part-13/sequence-frac-8n-n-4n-3n-2n.md)
+- [Balanced walks on a 4-dimensional cubic lattice with neighbor steps](../../../../../oeis/part-01/part-13/balanced-walks-on-a-4-dimensional-cubic-lattice.md)
+- [Partial sums of $(-1)^{k - \Omega(k)}$](../../../../../oeis/part-01/part-13/partial-sums-of-1-k-omega-k.md)
+- [Remainder of $2^{n+2}$ modulo $n$](../../../../../oeis/part-01/part-13/remainder-of-2-n-2-modulo-n.md)
+- [Twin primes of the form $(3^n - k) 2^n \pm 1$](../../../../../oeis/part-01/part-13/twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
 - [Number of $0$'s in the binary expansion of $n^2$](../../../../../oeis/part-01/part-13/number-of-0-s-in-the-binary-expansion-of-n-2.md)
 - [Smallest deficient multiplier for non-deficiency](../../../../../oeis/part-01/part-13/smallest-deficient-multiplier-for-non-deficiency.md)
 - [Number of primes between $n^3 - n$ and $n^3$](../../../../../oeis/part-01/part-13/number-of-primes-between-n-3-n-and-n-3.md)
@@ -17,10 +22,5 @@ navigation: transparent
 - [Partitions of $n$ into $x + y$ with $(xy)^2 + 1$ prime](../../../../../oeis/part-01/part-13/partitions-of-n-into-x-y-with-xy-2-1-prime.md)
 - [Partitions of $n$ into $x + y$ with $(xy)^2 + xy + 1$ prime](../../../../../oeis/part-01/part-13/partitions-of-n-into-x-y-with-xy-2-xy-1-prime.md)
 - [Writing $n = x + y$ with $2xy + 1$ prime](../../../../../oeis/part-01/part-13/writing-n-x-y-with-2xy-1-prime.md)
-- [Writing $n = p + q$ with $p$ and $2pq + 1$ prime](../../../../../oeis/part-01/part-13/writing-n-p-q-with-p-and-2pq-1-prime.md)
-- [A double sum of five binomial factors](../../../../../oeis/part-01/part-13/a-double-sum-of-five-binomial-factors.md)
-- [Writing $n = x^2 + y$ with $2xy - 1$ prime](../../../../../oeis/part-01/part-13/writing-n-x-2-y-with-2xy-1-prime.md)
-- [Trajectory of $64$ under the map $n \to \text{A006368}(n)$](../../../../../oeis/part-01/part-14/trajectory-of-64-under-the-map-n-to-a006368-n.md)
-- [Existence of integers $k$ with $k^2 \operatorname{XOR} (k+1)^2 = (2n+1)^2$](../../../../../oeis/part-01/part-14/existence-of-integers-k-with-k-2-xor-k-1-2-2n-1.md)
-- [Prime values of $p_n + q - 1$ for smaller primes $q$](../../../../../oeis/part-01/part-14/prime-values-of-p-n-q-1-for-smaller-primes-q.md)
-- [Determinant of Legendre symbol matrix with factorial shifts](../../../../../oeis/part-01/part-14/determinant-of-legendre-symbol-matrix-with-facto.md)
+- [Writing $n = p + q$ with $p$ and $2pq + 1$ prime](../../../../../oeis/part-01/part-14/writing-n-p-q-with-p-and-2pq-1-prime.md)
+- [A double sum of five binomial factors](../../../../../oeis/part-01/part-14/a-double-sum-of-five-binomial-factors.md)

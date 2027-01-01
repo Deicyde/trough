@@ -39,7 +39,7 @@ statement: formalized
 > * [CHL26] Chen, B., Hou, J., Liu, S. (2026). "Feedback edge set in bipartite digraph."
 >   [arXiv:2609.06462](https://arxiv.org/abs/2609.06462)
 
-*Quoted from [FormalConjectures/Other/ChudnovskySeymourSullivan.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ChudnovskySeymourSullivan.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/ChudnovskySeymourSullivan.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ChudnovskySeymourSullivan.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 8 research or textbook statements: 2 open and 6 solved. It also has 2 API statements, counted here but not shown.
 
@@ -56,7 +56,7 @@ theorem chudnovsky_seymour_sullivan :
       ∃ F : Finset (V × V), 2 * F.card ≤ nonEdgeCount G ∧ IsAcyclic (deleteArcs G F)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L102).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L102).
 
 ## `ChudnovskySeymourSullivan.chudnovsky_seymour_sullivan.variants.le_gamma`
 
@@ -70,11 +70,11 @@ theorem chudnovsky_seymour_sullivan.variants.le_gamma {V : Type} [Fintype V] (G 
     ∃ F : Finset (V × V), F.card ≤ nonEdgeCount G ∧ IsAcyclic (deleteArcs G F)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L109).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L109).
 
 ## `ChudnovskySeymourSullivan.chudnovsky_seymour_sullivan.variants.dunkum_hamburger_por`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000170](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000170).
 
 > If $G$ is $3$-free, then $\beta(G) \le 0.88\,\gamma(G)$ [DHP11].
 
@@ -85,11 +85,11 @@ theorem chudnovsky_seymour_sullivan.variants.dunkum_hamburger_por {V : Type} [Fi
       IsAcyclic (deleteArcs G F)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 116](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L116).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L117).
 
 ## `ChudnovskySeymourSullivan.chudnovsky_seymour_sullivan.variants.chen_karson_liu_shen`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000170](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000170).
 
 > If $G$ is $3$-free, then $\beta(G) \le 0.8616\,\gamma(G)$ [CKLS15].
 
@@ -100,7 +100,7 @@ theorem chudnovsky_seymour_sullivan.variants.chen_karson_liu_shen {V : Type} [Fi
       IsAcyclic (deleteArcs G F)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L124).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 126](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L126).
 
 ## `ChudnovskySeymourSullivan.chudnovsky_seymour_sullivan.variants.two_cliques`
 
@@ -116,7 +116,7 @@ theorem chudnovsky_seymour_sullivan.variants.two_cliques {V : Type} [Fintype V] 
     ∃ F : Finset (V × V), 2 * F.card ≤ nonEdgeCount G ∧ IsAcyclic (deleteArcs G F)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L134).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L136).
 
 ## `ChudnovskySeymourSullivan.chudnovsky_seymour_sullivan.variants.sullivan`
 
@@ -133,11 +133,11 @@ theorem chudnovsky_seymour_sullivan.variants.sullivan :
         IsAcyclic (deleteArcs G F)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L144).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L146).
 
 ## `ChudnovskySeymourSullivan.chudnovsky_seymour_sullivan.variants.liang_xu`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000171](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000171).
 
 > If $G$ is $m$-free with $m \ge 4$, then $\beta(G) \le \gamma(G)/(m-2)$ [LX13, Theorem 1.4].
 > Here $m = k + 4$.
@@ -148,11 +148,11 @@ theorem chudnovsky_seymour_sullivan.variants.liang_xu {V : Type} [Fintype V] (G 
     ∃ F : Finset (V × V), (k + 2) * F.card ≤ nonEdgeCount G ∧ IsAcyclic (deleteArcs G F)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 153](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L153).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 156](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L156).
 
 ## `ChudnovskySeymourSullivan.chudnovsky_seymour_sullivan.variants.fox_keevash_sudakov`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000038](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000038).
 
 > There is a constant $c$ such that $\beta(G) \le c\,\gamma(G)/r^2$ whenever every directed cycle
 > of $G$ has length at least $r \ge 4$ [FKS10].
@@ -164,7 +164,7 @@ theorem chudnovsky_seymour_sullivan.variants.fox_keevash_sudakov :
         (F.card : ℝ) ≤ c * nonEdgeCount G / r ^ 2 ∧ IsAcyclic (deleteArcs G F)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L161).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ChudnovskySeymourSullivan.lean, line 165](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ChudnovskySeymourSullivan.lean#L165).
 
 ## Depends on
 
@@ -172,5 +172,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/ChudnovskySeymourSullivan.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ChudnovskySeymourSullivan.lean)
+- [FormalConjectures/Other/ChudnovskySeymourSullivan.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ChudnovskySeymourSullivan.lean)
 - [Open Problem Garden](https://www.openproblemgarden.org/op/non_edges_vs_feedback_edge_sets_in_digraphs)

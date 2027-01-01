@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Hilbert17.hilbert_17th_problem, Hilbert17.f_nonneg, Hilbert17.f_not_sum_of_squares, Hilbert17.hilbert_17th_problem_poly
+lean: Hilbert17.hilbert_17th_problem, Hilbert17.f_nonneg, Hilbert17.f_not_sum_of_squares, Hilbert17.Hilbert17thProblemHomogenousPoly_degree_two, Hilbert17.hilbert_17th_problem_poly
 statement: formalized
 ---
 
@@ -15,9 +15,9 @@ statement: formalized
 > - [Wikipedia](https://en.wikipedia.org/wiki/Hilbert%27s_seventeenth_problem)
 > - Motzkin, "The arithmetic-geometric inequality". In Shisha, Oved (ed.). Inequalities. Academic Press. pp. 205–224.
 
-*Quoted from [FormalConjectures/HilbertProblems/17.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/HilbertProblems/17.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/HilbertProblems/17.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/HilbertProblems/17.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 4 research or textbook statements: 2 solved and 2 textbook results. It also has 2 test statements, counted here but not shown.
+The file states 5 research or textbook statements: 2 solved and 3 textbook results. It also has 2 test statements, counted here but not shown.
 
 ## `Hilbert17.hilbert_17th_problem`
 
@@ -32,7 +32,7 @@ theorem hilbert_17th_problem {n : ℕ} (hn : 0 < n) (f : MvPolynomial (Fin n) �
     ∃ (m : ℕ) (g : Fin m → MvRatFunc (Fin n) ℝ), algebraMap _ _ f = ∑ i, (g i) ^ 2
 ```
 
-Category `research solved`; AMS [12 Field theory and polynomials](../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/HilbertProblems/17.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/HilbertProblems/17.lean#L43).
+Category `research solved`; AMS [12 Field theory and polynomials](../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/HilbertProblems/17.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/HilbertProblems/17.lean#L43).
 
 ## `Hilbert17.f_nonneg`
 
@@ -44,7 +44,7 @@ Textbook result, proved here.
 theorem f_nonneg : ∀ x y : ℝ, 0 ≤ f.eval ![x, y]
 ```
 
-Category `textbook`; AMS [12 Field theory and polynomials](../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/HilbertProblems/17.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/HilbertProblems/17.lean#L59).
+Category `textbook`; AMS [12 Field theory and polynomials](../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/HilbertProblems/17.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/HilbertProblems/17.lean#L59).
 
 ## `Hilbert17.f_not_sum_of_squares`
 
@@ -57,7 +57,24 @@ theorem f_not_sum_of_squares :
     ¬∃ (n : ℕ) (hn : 0 < n) (S : Fin n → MvPolynomial (Fin 2) ℝ), f = ∑ i, S i ^ 2
 ```
 
-Category `textbook`; AMS [12 Field theory and polynomials](../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/HilbertProblems/17.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/HilbertProblems/17.lean#L73).
+Category `textbook`; AMS [12 Field theory and polynomials](../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/HilbertProblems/17.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/HilbertProblems/17.lean#L73).
+
+## `Hilbert17.Hilbert17thProblemHomogenousPoly_degree_two`
+
+Textbook result, stated without proof.
+
+> A nonnegative homogeneous quadratic over the reals is a sum of polynomial squares.
+>
+> The [Lean proof at the pinned revision](https://github.com/AItoBit/formal-conjectures/blob/abd0ef9bd15853380491bc1ec2621ab232a8c070/FormalConjectures/HilbertProblems/17.lean#L186)
+> uses a symmetric matrix representation and a Gram factorization of its positive semidefinite
+> matrix.
+
+```lean
+theorem Hilbert17thProblemHomogenousPoly_degree_two (n : ℕ) :
+    Hilbert17thProblemHomogenousPoly n 1
+```
+
+Category `textbook`; AMS [12 Field theory and polynomials](../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/HilbertProblems/17.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/HilbertProblems/17.lean#L118).
 
 ## `Hilbert17.hilbert_17th_problem_poly`
 
@@ -71,7 +88,7 @@ theorem hilbert_17th_problem_poly {n d : ℕ} (hn : 0 < n) (hd : 0 < d) :
     Hilbert17thProblemHomogenousPoly n d ↔ n = 1 ∨ n = 2 ∨ d = 1 ∨ n = 3 ∧ d = 2
 ```
 
-Category `research solved`; AMS [12 Field theory and polynomials](../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/HilbertProblems/17.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/HilbertProblems/17.lean#L115).
+Category `research solved`; AMS [12 Field theory and polynomials](../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/HilbertProblems/17.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/HilbertProblems/17.lean#L127).
 
 ## Depends on
 
@@ -79,5 +96,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/HilbertProblems/17.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/HilbertProblems/17.lean)
+- [FormalConjectures/HilbertProblems/17.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/HilbertProblems/17.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Hilbert%27s_seventeenth_problem)

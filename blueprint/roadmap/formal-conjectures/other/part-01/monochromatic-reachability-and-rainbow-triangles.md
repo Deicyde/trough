@@ -40,7 +40,7 @@ statement: formalized
 > * [AB19] Aikin, J., Bland, A. (2019). "Monochromatic sinks in 3-switched tournaments."
 >   *Australas. J. Combin.* 73(1), pp. 71--83.
 
-*Quoted from [FormalConjectures/Other/SandsSauerWoodrow.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/SandsSauerWoodrow.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/SandsSauerWoodrow.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/SandsSauerWoodrow.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 6 research or textbook statements: 2 open and 4 solved. It also has 3 test statements and 1 API statement, counted here but not shown.
 
@@ -58,11 +58,11 @@ theorem sands_sauer_woodrow :
       G.IsTournament → ¬ HasRainbowTriangle G c → ∃ v, ∀ w, MonoReachable G c v w
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/SandsSauerWoodrow.lean#L84).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/SandsSauerWoodrow.lean#L84).
 
 ## `SandsSauerWoodrow.sands_sauer_woodrow.variants.two_colours`
 
-Solved: stated here without proof.
+Proved here.
 
 > In a finite tournament whose arcs are coloured with two colours, some vertex reaches every
 > other vertex by a monochromatic directed path [SSW82].
@@ -73,11 +73,11 @@ theorem sands_sauer_woodrow.variants.two_colours {V : Type} [Fintype V] [Nonempt
     ∃ v, ∀ w, MonoReachable G c v w
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/SandsSauerWoodrow.lean#L92).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/SandsSauerWoodrow.lean#L92).
 
 ## `SandsSauerWoodrow.sands_sauer_woodrow.variants.shen`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000168](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000168).
 
 > **Shen's theorem.** For any number of colours, if a finite tournament has neither a rainbow
 > directed triangle nor a rainbow transitive triangle, some vertex reaches every other vertex by a
@@ -91,7 +91,7 @@ theorem sands_sauer_woodrow.variants.shen {V : Type} [Fintype V] [Nonempty V] (G
     ∃ v, ∀ w, MonoReachable G c v w
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/SandsSauerWoodrow.lean#L101).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 138](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/SandsSauerWoodrow.lean#L138).
 
 ## `SandsSauerWoodrow.sands_sauer_woodrow.variants.four_colours`
 
@@ -105,7 +105,7 @@ theorem sands_sauer_woodrow.variants.four_colours :
       G.IsTournament → ¬ HasRainbowTriangle G c → ∃ v, ∀ w, MonoReachable G c v w
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 160](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/SandsSauerWoodrow.lean#L160).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 197](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/SandsSauerWoodrow.lean#L197).
 
 ## `SandsSauerWoodrow.sands_sauer_woodrow.variants.two_colours_at_each_vertex`
 
@@ -122,7 +122,7 @@ theorem sands_sauer_woodrow.variants.two_colours_at_each_vertex {V : Type} [Fint
     ∃ v, ∀ w, MonoReachable G c v w
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/SandsSauerWoodrow.lean#L171).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 208](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/SandsSauerWoodrow.lean#L208).
 
 ## `SandsSauerWoodrow.sands_sauer_woodrow.variants.rainbow_cycle`
 
@@ -141,7 +141,7 @@ theorem sands_sauer_woodrow.variants.rainbow_cycle :
       ∃ v, ∀ w, MonoReachable G c v w
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 183](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/SandsSauerWoodrow.lean#L183).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/SandsSauerWoodrow.lean, line 220](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/SandsSauerWoodrow.lean#L220).
 
 ## Depends on
 
@@ -149,5 +149,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/SandsSauerWoodrow.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/SandsSauerWoodrow.lean)
+- [FormalConjectures/Other/SandsSauerWoodrow.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/SandsSauerWoodrow.lean)
 - [Open Problem Garden](https://www.openproblemgarden.org/op/monochromatic_reachability_vs_rainbow_triangles)

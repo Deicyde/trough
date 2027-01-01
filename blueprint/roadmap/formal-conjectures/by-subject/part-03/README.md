@@ -6,6 +6,7 @@ navigation: transparent
 
 - [Computer science](68-computer-science/README.md)
 - [Mechanics of particles and systems](70-mechanics-of-particles-and-systems/README.md)
+- [Fluid mechanics](76-fluid-mechanics/README.md)
 - [Optics, electromagnetic theory](78-optics-electromagnetic-theory/README.md)
 - [Quantum theory](81-quantum-theory/README.md)
 - [Statistical mechanics, structure of matter](82-statistical-mechanics-structure-of-matter/README.md)

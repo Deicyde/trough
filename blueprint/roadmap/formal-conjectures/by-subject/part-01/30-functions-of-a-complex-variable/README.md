@@ -1,6 +1,6 @@
 # Functions of a complex variable
 
-The 46 problems with a statement whose `AMS` attribute names 30, Functions of a complex variable, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 48 problems with a statement whose `AMS` attribute names 30, Functions of a complex variable, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 114 to Erdős Problem 974](part-01/README.md)
 
@@ -46,13 +46,15 @@ The 46 problems with a statement whose `AMS` attribute names 30, Functions of a 
 - [Bloch and Landau constants](../../../wikipedia/part-02/bloch-and-landau-constants.md)
 - [Brennan's Conjecture](../../../wikipedia/part-02/brennans-conjecture.md)
 - [Density hypothesis for Riemann zeta zeros](../../../wikipedia/part-03/density-hypothesis-for-riemann-zeta-zeros.md)
-- [Goodman's conjecture on coefficients of $p$-valent functions](../../../wikipedia/part-05/goodmans-conjecture-on-coefficients-of-p-valent.md)
+- [Goodman's conjecture on coefficients of $p$-valent functions](../../../wikipedia/part-06/goodmans-conjecture-on-coefficients-of-p-valent.md)
 
-## [Montgomery's GUE pair… to Krzyż's conjecture](part-03/README.md)
+## [Montgomery's GUE pair… to Mathoverflow 503219](part-03/README.md)
 
-- [Montgomery's GUE pair correlation conjecture for zeta zeros](../../../wikipedia/part-08/montgomerys-gue-pair-correlation-conjecture-for.md)
-- [Sendov's conjecture](../../../wikipedia/part-11/sendovs-conjecture.md)
+- [Montgomery's GUE pair correlation conjecture for zeta zeros](../../../wikipedia/part-09/montgomerys-gue-pair-correlation-conjecture-for.md)
+- [Sendov's conjecture](../../../wikipedia/part-12/sendovs-conjecture.md)
 - [Ben Green's Open Problem 84](../../../greens-open-problems/part-04/ben-greens-open-problem-84.md)
 - [The zero-product problem for Bergman Toeplitz operators](../../../papers/part-01/the-zero-product-problem-for-bergman-toeplitz-op.md)
-- [Gonek's conjecture on the negative second moment of $\zeta'(\rho)$](../../../papers/part-02/goneks-conjecture-on-the-negative-second-moment.md)
-- [Krzyż's conjecture](../../../arxiv/part-06/krzyzs-conjecture.md)
+- [The Clunie–Sheil-Small coefficient conjecture for harmonic univalent functions](../../../papers/part-02/the-clunie-sheil-small-coefficient-conjecture-fo.md)
+- [Gonek's conjecture on the negative second moment of $\zeta'(\rho)$](../../../papers/part-03/goneks-conjecture-on-the-negative-second-moment.md)
+- [Krzyż's conjecture](../../../arxiv/part-08/krzyzs-conjecture.md)
+- [Mathoverflow 503219](../../../mathoverflow/part-08/mathoverflow-503219.md)

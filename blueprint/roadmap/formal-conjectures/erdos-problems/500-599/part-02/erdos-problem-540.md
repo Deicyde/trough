@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos540.erdos_540
+lean: Erdos540.erdos_540, Erdos540.erdos_540.variants.balandraud
 statement: formalized
 ---
 
@@ -26,11 +26,11 @@ statement: formalized
 > - [Sz70] Szemerédi, E., *On a conjecture of Erdős and Heilbronn*. Acta Arith.
 >   (1970), 227-229.
 
-*Quoted from [FormalConjectures/ErdosProblems/540.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/540.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/540.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/540.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/540](https://www.erdosproblems.com/540).
 
-The file states 1 research or textbook statement: 1 solved.
+The file states 2 research or textbook statements: 2 solved.
 
 ## `Erdos540.erdos_540`
 
@@ -49,7 +49,31 @@ theorem erdos_540 :
           HasZeroSubsetSum A
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/540.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/540.lean#L59).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/540.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/540.lean#L59).
+
+## `Erdos540.erdos_540.variants.balandraud`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000101&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000101&version=1).
+
+> Let $p$ be a prime. The largest $A\subseteq \mathbb{Z}/p\mathbb{Z}$ with no non-empty
+> $S\subseteq A$ such that $\sum_{n\in S}n\equiv 0\pmod{p}$ has exactly $k$ elements, where $k$ is
+> the largest integer with $k(k+1)/2 < p$.
+>
+> Erdős speculated that the correct threshold in `erdos_540` is $(2N)^{1/2}$; this is also a
+> conjecture of Selfridge. Balandraud [Ba12] proved it for prime $N$.
+>
+> The statement has two parts: every such $A$ satisfies $|A|(|A|+1) < 2p$, and every $k$ with
+> $k(k+1) < 2p$ is the size of such an $A$.
+
+```lean
+theorem erdos_540.variants.balandraud :
+    ∀ p : ℕ, p.Prime →
+      (∀ A : Finset (ZMod p), ¬ HasZeroSubsetSum A → A.card * (A.card + 1) < 2 * p) ∧
+      (∀ k : ℕ, k * (k + 1) < 2 * p →
+        ∃ A : Finset (ZMod p), A.card = k ∧ ¬ HasZeroSubsetSum A)
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/540.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/540.lean#L79).
 
 ## Depends on
 
@@ -57,5 +81,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/540.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/540.lean)
+- [FormalConjectures/ErdosProblems/540.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/540.lean)
 - [erdosproblems.com/540](https://www.erdosproblems.com/540)

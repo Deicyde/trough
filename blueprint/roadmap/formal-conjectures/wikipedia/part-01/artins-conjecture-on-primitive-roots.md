@@ -33,32 +33,43 @@ statement: formalized
 > for the Dedekind zeta functions of the Kummer fields $\mathbb{Q}(\zeta_k, a^{1/k})$, $k$
 > squarefree. These fields are in general non-abelian over $\mathbb{Q}$, so this hypothesis is not
 > covered by the Generalized Riemann Hypothesis for Dirichlet $L$-functions.
+> OpenAI gave a Lean proof of the extended Riemann hypothesis for all Dedekind zeta functions [OAI26],
+> which implies `HooleyHypothesis a` for every `a`. Palomar entry PALOMAR-2026-12-15-000073 combines
+> it with the Lean proofs of the conditional statements in this file (PALOMAR-2026-12-09-000042).
 >
 > *References:*
 > - [Wikipedia](https://en.wikipedia.org/wiki/Artin%27s_conjecture_on_primitive_roots)
 > - [A85397](https://oeis.org/A85397)
 > - [LMS14](https://arxiv.org/pdf/1112.4816) Lenstra, H.W. et al. "Character sums for primitive root densities" _arXiv:1112.4816_ [math.NT] (2014).
+> - [OAI26] OpenAI, *The extended Riemann hypothesis for Dedekind zeta functions*, OpenAI Math
+>   Release preprint (11 December 2026, not yet refereed),
+>   [preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf), Lean theorem
+>   `OAI.NumberTheory.ERH.extended_riemann_hypothesis` in [FormalConjectures.lean](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean).
 > - [Ho67] Hooley, C. "On Artin's conjecture." _Journal für die reine und angewandte Mathematik_ 225 (1967): 209-220.
 
-*Quoted from [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 9 research or textbook statements: 4 open and 5 solved. It also has 1 API statement, counted here but not shown.
+The file states 9 research or textbook statements: 9 solved. It also has 1 API statement, counted here but not shown.
 
 ## `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000073](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000073).
 
 > **Artin's Conjecture on Primitive Roots**, first half.
 > Let $a$ be an integer that is not a square number and not $−1$. Then the set $S(a)$
 > of primes $p$ such that $a$ is a primitive root modulo $p$ has a positive asymptotic
 > density inside the set of primes. In particular, $S(a)$ is infinite.
+>
+> This follows from Hooley's theorem [Ho67] (the corresponding `conditional_` statement) and the
+> extended Riemann hypothesis. The linked Lean proof combines both, using OpenAI's Lean proof of the
+> latter [OAI26].
 
 ```lean
 theorem artin_primitive_roots.parts.i (a : ℤ) (ha : ¬IsSquare a) (ha' : a ≠ -1) :
     ∃ x > 0, (S a).HasDensity x {p | p.Prime}
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L108).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L121).
 
 ## `ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.i`
 
@@ -74,17 +85,21 @@ theorem conditional_artin_primitive_roots.parts.i (a : ℤ) (ha : ¬IsSquare a) 
     ∃ x > 0, (S a).HasDensity x {p | p.Prime}
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L120).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L133).
 
 ## `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000073](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000073).
 
 > **Artin's Conjecture on Primitive Roots**, second half.
 > Write $a = a_0 b^2$ where $a_0$ is squarefree. Under the conditions that $a$ is not a perfect
 > power and $a_0\not\equiv 1\pmod{4}$ (sequence A85397 in the OEIS), the density of the set
 > $S(a)$ of primes $p$ such that $a$ is a primitive root modulo $p$ is independent of $a$ and
 > equals Artin's constant.
+>
+> This follows from Hooley's theorem [Ho67] (the corresponding `conditional_` statement) and the
+> extended Riemann hypothesis. The linked Lean proof combines both, using OpenAI's Lean proof of the
+> latter [OAI26].
 
 ```lean
 theorem artin_primitive_roots.parts.ii
@@ -94,7 +109,7 @@ theorem artin_primitive_roots.parts.ii
     (S a).HasDensity ArtinConstant {p | p.Prime}
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L133).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L152).
 
 ## `ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.ii`
 
@@ -113,7 +128,7 @@ theorem conditional_artin_primitive_roots.parts.ii
     (S a).HasDensity ArtinConstant {p | p.Prime}
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L149).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L168).
 
 ## `ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_square_or_minus_one`
 
@@ -129,11 +144,11 @@ theorem artin_primitive_roots.variants.part_ii_square_or_minus_one
     (S a).HasDensity 0 {p | p.Prime}
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 190](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L190).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 209](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L209).
 
 ## `ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000073](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000073).
 
 > **Artin's Conjecture on Primitive Roots**, second half, power version
 > If $a = b^m$ is a perfect odd power of a number $b$ whose squarefree part
@@ -144,6 +159,10 @@ Open: stated without proof.
 >
 > ,
 > where $C$ is Artin's constant.
+>
+> This follows from Hooley's theorem [Ho67] (the corresponding `conditional_` statement) and the
+> extended Riemann hypothesis. The linked Lean proof combines both, using OpenAI's Lean proof of the
+> latter [OAI26].
 
 ```lean
 theorem artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one
@@ -152,7 +171,7 @@ theorem artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_on
     (S a).HasDensity (ArtinConstant * powCorrectionFactor m) {p | p.Prime}
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 206](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L206).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 231](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L231).
 
 ## `ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one`
 
@@ -170,11 +189,11 @@ theorem conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_
     (S a).HasDensity (ArtinConstant * powCorrectionFactor m) {p | p.Prime}
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 220](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L220).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 245](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L245).
 
 ## `ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000073](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000073).
 
 > **Artin's Conjecture on Primitive Roots**, second half, power version
 > If $a = b^m$ is a perfect power of a number $b$ whose squarefree part $b_0\equiv 1 \pmod{4}$,
@@ -186,6 +205,10 @@ Open: stated without proof.
 > \prod_{p \mid b_0, p\nmid m} \frac{1}{(1 + p - p ^ 2)}\right),$$
 >
 > where $C$ is Artin's constant.
+>
+> This follows from Hooley's theorem [Ho67] (the corresponding `conditional_` statement) and the
+> extended Riemann hypothesis. The linked Lean proof combines both, using OpenAI's Lean proof of the
+> latter [OAI26].
 
 ```lean
 theorem artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one
@@ -196,7 +219,7 @@ theorem artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one
       {p | p.Prime}
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 238](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L238).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 269](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L269).
 
 ## `ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one`
 
@@ -216,7 +239,7 @@ theorem conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_
       {p | p.Prime}
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 254](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L254).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean, line 285](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L285).
 
 ## Depends on
 
@@ -224,5 +247,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean)
+- [FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Artin%27s_conjecture_on_primitive_roots)

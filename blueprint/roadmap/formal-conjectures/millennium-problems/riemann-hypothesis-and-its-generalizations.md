@@ -25,8 +25,14 @@ statement: formalized
 > - [Wikipedia: Dedekind zeta function](https://en.wikipedia.org/wiki/Dedekind_zeta_function)
 > - J. Neukirch, *Algebraic Number Theory*, Springer (Grundlehren 322), 1999, Chapter VII, §5.
 > - D. A. Marcus, *Number Fields*, Springer (GTM 81), 1977, Chapter VII.
+>
+> OpenAI has announced a proof: *The extended Riemann hypothesis for Dedekind zeta functions*,
+> OpenAI Math Release preprint, 11 December 2026, not yet refereed
+> ([preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf)).
+> Its [Lean development](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean)
+> claims a Lean proof of `OAI.NumberTheory.ERH.extended_riemann_hypothesis` with the statement given here.
 
-*Quoted from [FormalConjectures/Millennium/RiemannHypothesis.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/RiemannHypothesis.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Millennium/RiemannHypothesis.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/RiemannHypothesis.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 1 open and 2 solved. It also has 1 test statement, counted here but not shown.
 
@@ -48,7 +54,7 @@ Solved: stated here; a Lean proof is at [https://github.com/leanprover-community
 theorem riemannHypothesis : RiemannHypothesis
 ```
 
-Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Millennium/RiemannHypothesis.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/RiemannHypothesis.lean#L59).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Millennium/RiemannHypothesis.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/RiemannHypothesis.lean#L65).
 
 ## `GRH.generalized_riemann_hypothesis`
 
@@ -69,7 +75,7 @@ theorem generalized_riemann_hypothesis (q : ℕ) [NeZero q] (χ : DirichletChara
     s.re = 1 / 2
 ```
 
-Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Millennium/RiemannHypothesis.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/RiemannHypothesis.lean#L87).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Millennium/RiemannHypothesis.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/RiemannHypothesis.lean#L93).
 
 ## `ERH.extended_riemann_hypothesis`
 
@@ -84,7 +90,7 @@ theorem extended_riemann_hypothesis (K : Type*) [Field K] [NumberField K] :
     ExtendedRiemannHypothesis K
 ```
 
-Category `research open`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Millennium/RiemannHypothesis.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/RiemannHypothesis.lean#L124).
+Category `research open`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Millennium/RiemannHypothesis.lean, line 130](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/RiemannHypothesis.lean#L130).
 
 ## Depends on
 
@@ -92,5 +98,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Millennium/RiemannHypothesis.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/RiemannHypothesis.lean)
+- [FormalConjectures/Millennium/RiemannHypothesis.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/RiemannHypothesis.lean)
 - [The Clay Institute](https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf)

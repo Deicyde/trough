@@ -18,11 +18,11 @@ statement: formalized
 > - [Sh90] Shelah, S., Incompactness for chromatic numbers of graphs. A tribute to Paul Erdős,
 >   Cambridge Univ. Press (1990), 361--371.
 
-*Quoted from [FormalConjectures/ErdosProblems/919.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/919.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/919.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/919.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/919](https://www.erdosproblems.com/919).
 
-The file states 6 research or textbook statements: 1 open and 5 solved.
+The file states 6 research or textbook statements: 6 solved.
 
 ## `Erdos919.erdos_919`
 
@@ -50,18 +50,21 @@ theorem erdos_919 :
         (G.induce X).chromaticCardinal ≤ ℵ₀
 ```
 
-Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/919.lean#L61).
+Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/919.lean#L61).
 
 ## `Erdos919.erdos_919.variants.aleph_1`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000194](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000194).
 
 > What if instead we ask for $G$ to have chromatic number $\aleph_1$?
 >
+> The answer is yes: DotCSV gave a Lean proof, registered as
+> [PALOMAR-2026-12-22-000194](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000194).
+>
 > By `erdos_919.variants.aleph_1_iff` this asks whether there is a graph on $\aleph_2$ vertices with
 > uncountable chromatic number all of whose subgraphs on $\aleph_1$ vertices have chromatic number
-> $\leq \aleph_0$. The answer is yes under CH (`erdos_919.variants.aleph_1_of_CH`) and whenever
-> the $\aleph_2$ question has a positive answer (`erdos_919.variants.aleph_2_imp_aleph_1`).
+> $\leq \aleph_0$. The answer was known to be yes under CH (`erdos_919.variants.aleph_1_of_CH`) and
+> whenever the $\aleph_2$ question has a positive answer (`erdos_919.variants.aleph_2_imp_aleph_1`).
 
 ```lean
 theorem erdos_919.variants.aleph_1 :
@@ -70,7 +73,7 @@ theorem erdos_919.variants.aleph_1 :
         (G.induce X).chromaticCardinal ≤ ℵ₀
 ```
 
-Category `research open`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/919.lean#L76).
+Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/919.lean#L81).
 
 ## `Erdos919.erdos_919.variants.iff_erdos_918_i`
 
@@ -91,7 +94,7 @@ theorem erdos_919.variants.iff_erdos_918_i :
       ∀ (W : Set V) (_ : #W = ℵ₁), (G.induce W).chromaticCardinal ≤ ℵ₀
 ```
 
-Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/919.lean#L91).
+Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/919.lean#L96).
 
 ## `Erdos919.erdos_919.variants.aleph_1_iff`
 
@@ -110,7 +113,7 @@ theorem erdos_919.variants.aleph_1_iff :
       ∀ (W : Set V) (_ : #W = ℵ₁), (G.induce W).chromaticCardinal ≤ ℵ₀
 ```
 
-Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/919.lean#L106).
+Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/919.lean#L111).
 
 ## `Erdos919.erdos_919.variants.aleph_2_imp_aleph_1`
 
@@ -128,7 +131,7 @@ theorem erdos_919.variants.aleph_2_imp_aleph_1 :
         (G.induce X).chromaticCardinal ≤ ℵ₀
 ```
 
-Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 119](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/919.lean#L119).
+Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/919.lean#L124).
 
 ## `Erdos919.erdos_919.variants.aleph_1_of_CH`
 
@@ -146,7 +149,7 @@ theorem erdos_919.variants.aleph_1_of_CH (hCH : 𝔠 = ℵ₁) :
         (G.induce X).chromaticCardinal ≤ ℵ₀
 ```
 
-Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/919.lean#L136).
+Category `research solved`; AMS [03 Mathematical logic and foundations](../../../by-subject/part-01/03-mathematical-logic-and-foundations/README.md), [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/919.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/919.lean#L141).
 
 ## Depends on
 
@@ -154,5 +157,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/919.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/919.lean)
+- [FormalConjectures/ErdosProblems/919.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/919.lean)
 - [erdosproblems.com/919](https://www.erdosproblems.com/919)

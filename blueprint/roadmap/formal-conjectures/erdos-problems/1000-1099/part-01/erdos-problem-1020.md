@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos1020.erdos_1020
+lean: Erdos1020.erdos_1020, Erdos1020.erdos_1020.variants.lower_bound
 statement: formalized
 ---
 
@@ -32,11 +32,11 @@ statement: formalized
 > - [LuMi14] Łuczak, Tomasz and Mieczkowska, Katarzyna, *On {E}rdős' extremal problem on matchings in
 >   hypergraphs*. J. Combin. Theory Ser. A (2014), 178--194.
 
-*Quoted from [FormalConjectures/ErdosProblems/1020.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1020.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1020.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1020.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1020](https://www.erdosproblems.com/1020).
 
-The file states 1 research or textbook statement: 1 open.
+The file states 2 research or textbook statements: 1 open and 1 textbook result.
 
 ## `Erdos1020.erdos_1020`
 
@@ -64,7 +64,23 @@ theorem erdos_1020 (r : ℕ) (hr : 3 ≤ r) (n k : ℕ) (hk : 0 < k)
       (n.choose r - (n - k + 1).choose r)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1020.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1020.lean#L73).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1020.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1020.lean#L73).
+
+## `Erdos1020.erdos_1020.variants.lower_bound`
+
+Textbook result, stated without proof. A Lean proof is at [https://github.com/Svyable/formal-conjectures/blob/cf3676124b22b0bf945745c5365e96d6577fc53d/FormalConjectures/ErdosProblems/1020.lean#L203](https://github.com/Svyable/formal-conjectures/blob/cf3676124b22b0bf945745c5365e96d6577fc53d/FormalConjectures/ErdosProblems/1020.lean#L203).
+
+> The two classical constructions give the lower bound predicted by Erdős Problem 1020:
+> all $r$-subsets of an $(rk-1)$-element set, and all $r$-subsets meeting a fixed
+> $(k-1)$-element set. Neither contains $k$ pairwise disjoint edges.
+
+```lean
+theorem erdos_1020.variants.lower_bound (r n k : ℕ) (hr : 0 < r) (hk : 0 < k)
+    (hrk : r * k - 1 ≤ n) :
+    max ((r * k - 1).choose r) (n.choose r - (n - k + 1).choose r) ≤ f n r k
+```
+
+Category `textbook`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/1020.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1020.lean#L87).
 
 ## Depends on
 
@@ -72,5 +88,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1020.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1020.lean)
+- [FormalConjectures/ErdosProblems/1020.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1020.lean)
 - [erdosproblems.com/1020](https://www.erdosproblems.com/1020)

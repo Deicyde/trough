@@ -49,7 +49,7 @@ statement: formalized
 >   Fourier analysis and convexity, Appl. Numer. Harmon. Anal., Birkhäuser (2004), 217–243,
 >   [arXiv:math/0311181](https://arxiv.org/abs/math/0311181).
 
-*Quoted from [FormalConjectures/Paper/FourierRestrictionConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FourierRestrictionConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/FourierRestrictionConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FourierRestrictionConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 open. It also has 2 test statements and 3 API statements, counted here but not shown.
 
@@ -80,7 +80,7 @@ theorem fourier_restriction_conjecture (n : ℕ) (hn : 3 ≤ n) (p : ℝ≥0∞)
         (C : ℝ≥0∞) * eLpNorm f p (volume.restrict (Metric.ball 0 1))
 ```
 
-Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Paper/FourierRestrictionConjecture.lean, line 159](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FourierRestrictionConjecture.lean#L159).
+Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Paper/FourierRestrictionConjecture.lean, line 159](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FourierRestrictionConjecture.lean#L159).
 
 ## `FourierRestrictionConjecture.fourier_restriction_conjecture.variants.dim_three_linfty`
 
@@ -100,7 +100,7 @@ theorem fourier_restriction_conjecture.variants.dim_three_linfty (q : ℝ) (hq :
         (C : ℝ≥0∞) * eLpNorm f ⊤ (volume.restrict (Metric.ball 0 1))
 ```
 
-Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Paper/FourierRestrictionConjecture.lean, line 174](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FourierRestrictionConjecture.lean#L174).
+Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md). Declared in [FormalConjectures/Paper/FourierRestrictionConjecture.lean, line 174](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FourierRestrictionConjecture.lean#L174).
 
 ## Depends on
 
@@ -108,5 +108,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/FourierRestrictionConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/FourierRestrictionConjecture.lean)
+- [FormalConjectures/Paper/FourierRestrictionConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/FourierRestrictionConjecture.lean)
 - [arXiv:math/0311181](https://arxiv.org/abs/math/0311181)

@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Trajectory of $64$ under the… to Smallest $n$-th power equal to…
+# Writing $n = p + q$ with $p$… to Distinct prime counts in…
 
+- [Writing $n = p + q$ with $p$ and $2pq + 1$ prime](writing-n-p-q-with-p-and-2pq-1-prime.md)
+- [A double sum of five binomial factors](a-double-sum-of-five-binomial-factors.md)
+- [Writing $n = x^2 + y$ with $2xy - 1$ prime](writing-n-x-2-y-with-2xy-1-prime.md)
 - [Trajectory of $64$ under the map $n \to \text{A006368}(n)$](trajectory-of-64-under-the-map-n-to-a006368-n.md)
 - [Existence of integers $k$ with $k^2 \operatorname{XOR} (k+1)^2 = (2n+1)^2$](existence-of-integers-k-with-k-2-xor-k-1-2-2n-1.md)
 - [Prime values of $p_n + q - 1$ for smaller primes $q$](prime-values-of-p-n-q-1-for-smaller-primes-q.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Undirected circular permutations with adjacent products minus one all prime](undirected-circular-permutations-with-adjacent-p.md)
 - [Ways to write $n = x + y + z$ with six linear and quadratic forms prime](ways-to-write-n-x-y-z-with-six-linear-and-quadra.md)
 - [Distinct prime counts in intervals of equal length](distinct-prime-counts-in-intervals-of-equal-leng.md)
-- [Partitions $n = p + q$ with $p$, $3p - 10$, and $(p - 1)q - 1$ prime](partitions-n-p-q-with-p-3p-10-and-p-1-q-1-prime.md)
-- [Triples summing to $n$ with $2m+1$ and $2m^3+1$ prime](triples-summing-to-n-with-2m-1-and-2m-3-1-prime.md)
-- [Smallest $n$-th power equal to a sum of consecutive immediately preceding positive $n$-th powers](smallest-n-th-power-equal-to-a-sum-of-consecutiv.md)

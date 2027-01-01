@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Erdős Problem 464 to Erdős Problem 486: Logarithmic…
+# Erdős Problem 462 to Erdős Problem 484
 
+- [Erdős Problem 462](../../../../../erdos-problems/400-499/part-04/erdos-problem-462.md)
+- [Erdős Problem 463](../../../../../erdos-problems/400-499/part-04/erdos-problem-463.md)
 - [Erdős Problem 464](../../../../../erdos-problems/400-499/part-04/erdos-problem-464.md)
 - [Erdős Problem 466](../../../../../erdos-problems/400-499/part-04/erdos-problem-466.md)
 - [Erdős Problem 467](../../../../../erdos-problems/400-499/part-04/erdos-problem-467.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Erdős Problem 482](../../../../../erdos-problems/400-499/part-04/erdos-problem-482.md)
 - [Erdős Problem 483](../../../../../erdos-problems/400-499/part-04/erdos-problem-483.md)
 - [Erdős Problem 484](../../../../../erdos-problems/400-499/part-05/erdos-problem-484.md)
-- [Erdős Problem 485](../../../../../erdos-problems/400-499/part-05/erdos-problem-485.md)
-- [Erdős Problem 486: Logarithmic density for sets avoiding modular subsets](../../../../../erdos-problems/400-499/part-05/erdos-problem-486-logarithmic-density-for-sets-a.md)

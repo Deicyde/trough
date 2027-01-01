@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: ABC.abc, ABC.abc.variants.lt_constant_mul, ABC.abc.variants.quality
+lean: ABC.abc, ABC.abc.variants.lt_constant_mul, ABC.abc.variants.quality, ABC.fermatLastTheoremFor_eventually_of_abc
 statement: formalized
 ---
 
@@ -9,9 +9,9 @@ statement: formalized
 
 > *Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Abc_conjecture)
 
-*Quoted from [FormalConjectures/Wikipedia/ABC.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ABC.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/ABC.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ABC.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 3 research or textbook statements: 3 open. It also has 3 test statements, counted here but not shown.
+The file states 4 research or textbook statements: 3 open and 1 textbook result. It also has 3 test statements, counted here but not shown.
 
 ## `ABC.abc`
 
@@ -25,7 +25,7 @@ theorem abc (ε : ℝ) (hε : 0 < ε) :
     a + b = c ∧ (radical <| a * b * c : ℝ)^(1 + ε) < c}.Finite
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ABC.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ABC.lean#L63).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ABC.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ABC.lean#L63).
 
 ## `ABC.abc.variants.lt_constant_mul`
 
@@ -39,7 +39,7 @@ theorem abc.variants.lt_constant_mul (ε : ℝ) (hε : 0 < ε) : ∃ K,
     c < K * (radical <| a * b * c : ℝ)^(1 + ε)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ABC.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ABC.lean#L72).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ABC.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ABC.lean#L72).
 
 ## `ABC.abc.variants.quality`
 
@@ -53,7 +53,24 @@ theorem abc.variants.quality (ε : ℝ) (hε : 0 < ε) :
     a + b = c ∧ quality a b c > (1 + ε)}.Finite
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ABC.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ABC.lean#L81).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ABC.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ABC.lean#L81).
+
+## `ABC.fermatLastTheoremFor_eventually_of_abc`
+
+Textbook result, stated without proof. A Lean proof is at [https://github.com/AlejandroUN/abc-implies-flt/blob/f44ac6a82e0e7890be9c87cf5179e8be85c1ddbd/AbcImpliesFlt.lean](https://github.com/AlejandroUN/abc-implies-flt/blob/f44ac6a82e0e7890be9c87cf5179e8be85c1ddbd/AbcImpliesFlt.lean).
+
+> The $abc$ conjecture implies Fermat's Last Theorem for all sufficiently large exponents. After
+> dividing out $\gcd(x, y)$, applying $abc$ with $\varepsilon = 1$ to $x^n + y^n = z^n$ gives
+> $z^n < K \operatorname{rad}(x^n y^n z^n)^2 \le K (xyz)^2 < K z^6$, which fails once $n$ is large.
+>
+> *Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Abc_conjecture#Consequences)
+
+```lean
+theorem fermatLastTheoremFor_eventually_of_abc (habc : type_of% abc) :
+    ∀ᶠ n in Filter.atTop, FermatLastTheoremFor n
+```
+
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ABC.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ABC.lean#L95).
 
 ## Depends on
 
@@ -61,5 +78,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/ABC.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/ABC.lean)
+- [FormalConjectures/Wikipedia/ABC.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/ABC.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Abc_conjecture)

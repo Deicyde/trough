@@ -28,7 +28,7 @@ statement: formalized
 >   using Tutte paths in claw-free graphs." *J. Graph Theory* (2026).
 >   [arXiv:1907.08029](https://arxiv.org/abs/1907.08029)
 
-*Quoted from [FormalConjectures/Other/ThomassenLineGraphConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThomassenLineGraphConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/ThomassenLineGraphConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThomassenLineGraphConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 2 open and 2 solved.
 
@@ -48,7 +48,7 @@ theorem thomassen_line_graph_conjecture :
       IsKConnected G.lineGraph 4 → G.lineGraph.IsHamiltonian
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ThomassenLineGraphConjecture.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThomassenLineGraphConjecture.lean#L59).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ThomassenLineGraphConjecture.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThomassenLineGraphConjecture.lean#L59).
 
 ## `ThomassenLineGraphConjecture.thomassen_line_graph_conjecture.variants.matthews_sumner`
 
@@ -65,7 +65,7 @@ theorem thomassen_line_graph_conjecture.variants.matthews_sumner :
       IsKConnected G 4 → G.IsHamiltonian
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ThomassenLineGraphConjecture.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThomassenLineGraphConjecture.lean#L70).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ThomassenLineGraphConjecture.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThomassenLineGraphConjecture.lean#L70).
 
 ## `ThomassenLineGraphConjecture.thomassen_line_graph_conjecture.variants.seven_connected`
 
@@ -79,7 +79,7 @@ theorem thomassen_line_graph_conjecture.variants.seven_connected :
       IsKConnected G.lineGraph 7 → G.lineGraph.IsHamiltonian
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ThomassenLineGraphConjecture.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThomassenLineGraphConjecture.lean#L79).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ThomassenLineGraphConjecture.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThomassenLineGraphConjecture.lean#L79).
 
 ## `ThomassenLineGraphConjecture.thomassen_line_graph_conjecture.variants.five_connected_minDegree_six`
 
@@ -93,7 +93,7 @@ theorem thomassen_line_graph_conjecture.variants.five_connected_minDegree_six :
       IsKConnected G.lineGraph 5 → 6 ≤ G.lineGraph.minDegree → G.lineGraph.IsHamiltonian
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ThomassenLineGraphConjecture.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThomassenLineGraphConjecture.lean#L87).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/ThomassenLineGraphConjecture.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThomassenLineGraphConjecture.lean#L87).
 
 ## Depends on
 
@@ -101,5 +101,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/ThomassenLineGraphConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/ThomassenLineGraphConjecture.lean)
+- [FormalConjectures/Other/ThomassenLineGraphConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/ThomassenLineGraphConjecture.lean)
 - [Open Problem Garden](https://www.openproblemgarden.org/op/hamiltonian_cycles_in_line_graphs)

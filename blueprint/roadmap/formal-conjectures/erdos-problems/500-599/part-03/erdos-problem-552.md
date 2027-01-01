@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos552.erdos_552.parts.i, Erdos552.erdos_552.parts.ii, Erdos552.erdos_552.variants.succ_le_add_two
+lean: Erdos552.erdos_552.parts.i, Erdos552.erdos_552.parts.ii, Erdos552.erdos_552.variants.succ_le_add_two, Erdos552.erdos_552.variants.parsons_upper, Erdos552.erdos_552.variants.parsons_prime_power_sq, Erdos552.erdos_552.variants.parsons_prime_power_sq_succ
 statement: formalized
 ---
 
@@ -14,12 +14,14 @@ statement: formalized
 >   1985) (1989), 79-89.
 > - [Ch97] Chen, G., *A result on $C_4$-star Ramsey numbers*. Discrete Mathematics **163** (1997),
 >   243-246.
+> - [Pa75] Parsons, T. D., *Ramsey graphs and block designs. I*. Transactions of the American
+>   Mathematical Society **209** (1975), 33-44.
 
-*Quoted from [FormalConjectures/ErdosProblems/552.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/552.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/552.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/552.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/552](https://www.erdosproblems.com/552).
 
-The file states 3 research or textbook statements: 2 open and 1 solved.
+The file states 6 research or textbook statements: 2 open and 4 solved.
 
 ## `Erdos552.erdos_552.parts.i`
 
@@ -43,7 +45,7 @@ theorem erdos_552.parts.i :
         erdos_552.parts.i.answer n
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/552.lean, line 48](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/552.lean#L48).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/552.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/552.lean#L50).
 
 ## `Erdos552.erdos_552.parts.ii`
 
@@ -61,7 +63,7 @@ theorem erdos_552.parts.ii :
           (completeBipartiteGraph (Fin 1) (Fin n)) : ℝ) ≤ (n : ℝ) + Real.sqrt n - c}
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/552.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/552.lean#L60).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/552.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/552.lean#L62).
 
 ## `Erdos552.erdos_552.variants.succ_le_add_two`
 
@@ -79,7 +81,54 @@ theorem erdos_552.variants.succ_le_add_two (n : ℕ) (hn : 1 ≤ n) :
         (completeBipartiteGraph (Fin 1) (Fin n)) + 2
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/552.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/552.lean#L75).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/552.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/552.lean#L77).
+
+## `Erdos552.erdos_552.variants.parsons_upper`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000119&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000119&version=1).
+
+> Parsons [Pa75, Theorem 1] proved that $R(C_4, S_n) \le n + \lceil \sqrt{n} \rceil + 1$ for all
+> $n \ge 2$. He states the bound as $n + \sqrt{n - 1} + 2$. This is the same bound, since
+> $R(C_4, S_n)$ is an integer and $\lfloor \sqrt{n - 1} \rfloor + 1 = \lceil \sqrt{n} \rceil$ for
+> $n \ge 1$. The bound fails for $n = 1$, since $R(C_4, S_1) = 4$.
+
+```lean
+theorem erdos_552.variants.parsons_upper (n : ℕ) (hn : 2 ≤ n) :
+    SimpleGraph.graphRamsey (SimpleGraph.cycleGraph 4)
+        (completeBipartiteGraph (Fin 1) (Fin n)) ≤ n + ⌈Real.sqrt n⌉₊ + 1
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/552.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/552.lean#L92).
+
+## `Erdos552.erdos_552.variants.parsons_prime_power_sq`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000119&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000119&version=1).
+
+> Parsons and Lawrence [Pa75, Theorem 2] proved that $R(C_4, S_{q^2}) = q^2 + q + 1$ for every
+> prime power $q$.
+
+```lean
+theorem erdos_552.variants.parsons_prime_power_sq (q : ℕ) (hq : IsPrimePow q) :
+    SimpleGraph.graphRamsey (SimpleGraph.cycleGraph 4)
+        (completeBipartiteGraph (Fin 1) (Fin (q ^ 2))) = q ^ 2 + q + 1
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/552.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/552.lean#L103).
+
+## `Erdos552.erdos_552.variants.parsons_prime_power_sq_succ`
+
+Solved: stated here without proof.
+
+> Parsons [Pa75, Theorem 1] proved that $R(C_4, S_{q^2 + 1}) = q^2 + q + 2$ when $q = 1$ or $q$ is
+> a prime power. The paper omits the details of the upper bound for $q = 5$.
+
+```lean
+theorem erdos_552.variants.parsons_prime_power_sq_succ (q : ℕ) (hq : q = 1 ∨ IsPrimePow q) :
+    SimpleGraph.graphRamsey (SimpleGraph.cycleGraph 4)
+        (completeBipartiteGraph (Fin 1) (Fin (q ^ 2 + 1))) = q ^ 2 + q + 2
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/552.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/552.lean#L113).
 
 ## Depends on
 
@@ -87,5 +136,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/552.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/552.lean)
+- [FormalConjectures/ErdosProblems/552.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/552.lean)
 - [erdosproblems.com/552](https://www.erdosproblems.com/552)

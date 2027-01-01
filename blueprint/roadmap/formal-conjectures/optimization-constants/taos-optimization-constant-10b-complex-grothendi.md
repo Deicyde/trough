@@ -44,7 +44,7 @@ statement: formalized
 > - [Pis12] G. Pisier, Grothendieck’s theorem, past and present,
 >   Bull. Amer. Math. Soc. 49 (2012), 237-323.
 
-*Quoted from [FormalConjectures/OptimizationConstants/10b.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OptimizationConstants/10b.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OptimizationConstants/10b.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OptimizationConstants/10b.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 2 open and 3 solved. It also has 2 test statements, counted here but not shown.
 
@@ -59,7 +59,7 @@ Solved: stated here without proof.
 theorem grothendieck_set_bounded : BddAbove grothendieckSet
 ```
 
-Category `research solved`; AMS [42 Harmonic analysis on Euclidean spaces](../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [47 Operator theory](../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/OptimizationConstants/10b.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OptimizationConstants/10b.lean#L133).
+Category `research solved`; AMS [42 Harmonic analysis on Euclidean spaces](../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [47 Operator theory](../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/OptimizationConstants/10b.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OptimizationConstants/10b.lean#L133).
 
 ## `Constant10b.c10b_lower_bound`
 
@@ -71,7 +71,7 @@ Solved: stated here without proof.
 theorem c10b_lower_bound : 1.35584631827168 < C10b
 ```
 
-Category `research solved`; AMS [42 Harmonic analysis on Euclidean spaces](../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [47 Operator theory](../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/OptimizationConstants/10b.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OptimizationConstants/10b.lean#L145).
+Category `research solved`; AMS [42 Harmonic analysis on Euclidean spaces](../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [47 Operator theory](../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/OptimizationConstants/10b.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OptimizationConstants/10b.lean#L145).
 
 ## `Constant10b.c10b_upper_bound`
 
@@ -83,7 +83,7 @@ Solved: stated here without proof.
 theorem c10b_upper_bound : C10b < 1.40491
 ```
 
-Category `research solved`; AMS [42 Harmonic analysis on Euclidean spaces](../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [47 Operator theory](../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/OptimizationConstants/10b.lean, line 150](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OptimizationConstants/10b.lean#L150).
+Category `research solved`; AMS [42 Harmonic analysis on Euclidean spaces](../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [47 Operator theory](../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/OptimizationConstants/10b.lean, line 150](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OptimizationConstants/10b.lean#L150).
 
 ## `Constant10b.c10b_eq`
 
@@ -95,7 +95,7 @@ Open: stated without proof.
 theorem c10b_eq : C10b = c10b_eq.answer
 ```
 
-Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [47 Operator theory](../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/OptimizationConstants/10b.lean, line 157](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OptimizationConstants/10b.lean#L157).
+Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [47 Operator theory](../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/OptimizationConstants/10b.lean, line 157](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OptimizationConstants/10b.lean#L157).
 
 ## `Constant10b.c10b_eq_haagerup`
 
@@ -109,7 +109,7 @@ Open: stated without proof.
 theorem c10b_eq_haagerup : C10b = haagerup_c10b_candidate
 ```
 
-Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [47 Operator theory](../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/OptimizationConstants/10b.lean, line 174](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OptimizationConstants/10b.lean#L174).
+Category `research open`; AMS [42 Harmonic analysis on Euclidean spaces](../by-subject/part-02/42-harmonic-analysis-on-euclidean-spaces/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [47 Operator theory](../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/OptimizationConstants/10b.lean, line 174](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OptimizationConstants/10b.lean#L174).
 
 ## Depends on
 
@@ -117,5 +117,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OptimizationConstants/10b.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OptimizationConstants/10b.lean)
+- [FormalConjectures/OptimizationConstants/10b.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OptimizationConstants/10b.lean)
 - [Tao's optimization constant 10b](https://teorth.github.io/optimizationproblems/constants/10b.html)

@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Homogeneous compacta to Equidistributed Sequences
+# Good, splendid and Jakovlev… to Equidistributed Sequences
 
+- [Good, splendid and Jakovlev spaces](good-splendid-and-jakovlev-spaces.md)
 - [Homogeneous compacta](homogeneous-compacta.md)
 - [Compact spaces with hereditarily normal squares](compact-spaces-with-hereditarily-normal-squares.md)
 - [The metrization problem for Fréchet groups](the-metrization-problem-for-frechet-groups.md)

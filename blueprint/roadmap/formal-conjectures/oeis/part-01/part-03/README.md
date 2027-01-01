@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Sum of next $n$ primes to $a(n) = \sum_{k=1}^n (k^2 \bmod…
+# Wolstenholme numbers to Denominators of coefficients in…
 
+- [Wolstenholme numbers](wolstenholme-numbers.md)
 - [Sum of next $n$ primes](sum-of-next-n-primes.md)
 - [Decimal concatenations of consecutive positive integers](decimal-concatenations-of-consecutive-positive-i.md)
 - [Least prime $\ge n$](least-prime-ge-n.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Smallest composite $c$ such that $\textrm{primorial}(n) + c$ is prime](smallest-composite-c-such-that-textrm-primorial.md)
 - [Unordered Goldbach partitions](unordered-goldbach-partitions.md)
 - [Denominators of coefficients in Stirling's expansion for $\log(\Gamma(z))$](denominators-of-coefficients-in-stirlings-expans.md)
-- [$a(n) = \sum_{k=1}^n (k^2 \bmod n)$](a-n-sum-k-1-n-k-2-bmod-n.md)

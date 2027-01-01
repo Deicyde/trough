@@ -71,7 +71,7 @@ The Erdős problems numbered 300 to 399 that Formal Conjectures states, one arti
 - [Erdős Problem 361](part-03/erdos-problem-361.md)
 - [Erdős Problem 362](part-03/erdos-problem-362.md)
 
-## [Erdős Problem 363 to Erdős Problem 385](part-04/README.md)
+## [Erdős Problem 363 to Erdős Problem 384](part-04/README.md)
 
 - [Erdős Problem 363](part-04/erdos-problem-363.md)
 - [Erdős Problem 364](part-04/erdos-problem-364.md)
@@ -89,13 +89,14 @@ The Erdős problems numbered 300 to 399 that Formal Conjectures states, one arti
 - [Erdős Problem 376](part-04/erdos-problem-376.md)
 - [Erdős Problem 377](part-04/erdos-problem-377.md)
 - [Erdős Problem 379](part-04/erdos-problem-379.md)
+- [Erdős Problem 380](part-04/erdos-problem-380.md)
 - [Erdős Problem 382](part-04/erdos-problem-382.md)
 - [Erdős Problem 383](part-04/erdos-problem-383.md)
 - [Erdős Problem 384](part-04/erdos-problem-384.md)
-- [Erdős Problem 385](part-04/erdos-problem-385.md)
 
-## [Erdős Problem 386 to Erdős Problem 399](part-05/README.md)
+## [Erdős Problem 385 to Erdős Problem 399](part-05/README.md)
 
+- [Erdős Problem 385](part-05/erdos-problem-385.md)
 - [Erdős Problem 386](part-05/erdos-problem-386.md)
 - [Erdős Problem 387](part-05/erdos-problem-387.md)
 - [Erdős Problem 388](part-05/erdos-problem-388.md)

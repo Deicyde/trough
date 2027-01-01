@@ -82,7 +82,7 @@ statement: formalized
 >   <https://github.com/google-deepmind/formal-papers-2026/tree/74af66e0efa81b88015ad1a417c9749fe05e2636/arxiv/2609.18865>
 >   and <https://github.com/liuchliuch/nonsemialgebraic-quantum-behaviors-lean>.
 
-*Quoted from [FormalConjectures/OpenQuantumProblems/34.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OpenQuantumProblems/34.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 9 research or textbook statements: 2 open and 7 solved. It also has 5 test statements, counted here but not shown.
 
@@ -100,7 +100,7 @@ theorem oqp_34 :
       IsSemialgebraicTables (Cqa X A)
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 197](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean#L197).
+Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 197](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean#L197).
 
 ## `OpenQuantumProblem34.oqp_34.variants.two_binary_settings`
 
@@ -117,7 +117,7 @@ theorem oqp_34.variants.two_binary_settings (n : ℕ) :
     IsSemialgebraicTables (Cqa (fun _ : Fin n => Fin 2) (fun _ : Fin n => Fin 2))
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 210](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean#L210).
+Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 210](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean#L210).
 
 ## `OpenQuantumProblem34.oqp_34.variants.four_binary_settings`
 
@@ -133,7 +133,7 @@ theorem oqp_34.variants.four_binary_settings
     (hq : Cq _ _ ⊆ C) (hqc : C ⊆ Cqc _ _) : ¬ IsSemialgebraicTables C
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 218](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean#L218).
+Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 218](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean#L218).
 
 ## `OpenQuantumProblem34.oqp_34.variants.three_settings_three_outcomes`
 
@@ -149,7 +149,7 @@ theorem oqp_34.variants.three_settings_three_outcomes
     (hq : Cq _ _ ⊆ C) (hqc : C ⊆ Cqc _ _) : ¬ IsSemialgebraicTables C
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 228](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean#L228).
+Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 228](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean#L228).
 
 ## `OpenQuantumProblem34.oqp_34.variants.three_settings_three_outcomes_closure`
 
@@ -163,7 +163,7 @@ theorem oqp_34.variants.three_settings_three_outcomes_closure :
     ¬ IsSemialgebraicTables (Cqa (fun _ : Fin 2 => Fin 3) (fun _ : Fin 2 => Fin 3))
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 237](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean#L237).
+Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 237](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean#L237).
 
 ## `OpenQuantumProblem34.oqp_34.variants.many_parties`
 
@@ -183,7 +183,7 @@ theorem oqp_34.variants.many_parties {m : ℕ} {X A : Fin (m + 2) → Type*}
     ¬ IsSemialgebraicTables C
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 246](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean#L246).
+Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 246](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean#L246).
 
 ## `OpenQuantumProblem34.oqp_34.variants.many_parties_closure`
 
@@ -201,7 +201,7 @@ theorem oqp_34.variants.many_parties_closure {m : ℕ} {X A : Fin (m + 2) → Ty
     ¬ IsSemialgebraicTables (Cqa X A)
 ```
 
-Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 259](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean#L259).
+Category `research solved`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 259](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean#L259).
 
 ## `OpenQuantumProblem34.oqp_34.variants.three_settings_two_outcomes`
 
@@ -214,7 +214,7 @@ theorem oqp_34.variants.three_settings_two_outcomes :
     IsSemialgebraicTables (Cqa (fun _ : Fin 2 => Fin 3) (fun _ : Fin 2 => Fin 2))
 ```
 
-Category `research open`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 271](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean#L271).
+Category `research open`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 271](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean#L271).
 
 ## `OpenQuantumProblem34.oqp_34.variants.two_settings_three_outcomes`
 
@@ -227,7 +227,7 @@ theorem oqp_34.variants.two_settings_three_outcomes :
     IsSemialgebraicTables (Cqa (fun _ : Fin 2 => Fin 2) (fun _ : Fin 2 => Fin 3))
 ```
 
-Category `research open`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 277](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean#L277).
+Category `research open`; AMS [14 Algebraic geometry](../by-subject/part-01/14-algebraic-geometry/README.md), [46 Functional analysis](../by-subject/part-02/46-functional-analysis/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/OpenQuantumProblems/34.lean, line 277](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean#L277).
 
 ## Depends on
 
@@ -235,5 +235,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OpenQuantumProblems/34.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/34.lean)
+- [FormalConjectures/OpenQuantumProblems/34.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/34.lean)
 - [https://oqp.iqoqi.oeaw.ac.at/the-geometry-of-quantum-nonlocality/](https://oqp.iqoqi.oeaw.ac.at/the-geometry-of-quantum-nonlocality/)

@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Sum of squares of nonacci… to Conjectures associated with…
+# Imaginary part of… to $a(n) =…
 
+- [Imaginary part of $\prod_{k=0}^n (1 + k \cdot i)$, $i = \sqrt{-1}$](imaginary-part-of-prod-k-0-n-1-k-cdot-i-i-sqrt-1.md)
+- [Fibonacci-Collatz sequence](fibonacci-collatz-sequence.md)
 - [Sum of squares of nonacci numbers](sum-of-squares-of-nonacci-numbers.md)
 - [$a(n) = \sum_{i=0}^n \binom{2n-i}{n+i}$](a-n-sum-i-0-n-binom-2n-i-n-i.md)
 - [Riesel Problem](riesel-problem.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Conjectures associated with A109909](conjectures-associated-with-a109909.md)
 - [Number of symbols '\*' and '^' to write the canonical prime factorization of n](number-of-symbols-and-to-write-the-canonical-pri.md)
 - [$a(n) = \operatorname{lcm}\{1,2,\dots,n\}/\operatorname{denom}(H(n))$](a-n-lcm-1-2-dots-n-denom-h-n.md)
-- [Smallest $m > 0$ such that there are no primes between $nm$ and $n(m+1)$ inclusive.](smallest-m-0-such-that-there-are-no-primes-betwe.md)
-- [Conjectures associated with A110854](conjectures-associated-with-a110854.md)

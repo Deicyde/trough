@@ -16,11 +16,11 @@ statement: formalized
 > - [Le26] G. Lecomte, *Abelian covers and the index of the centre in a group*.
 >   [arXiv:2611.15068](https://arxiv.org/abs/2611.15068) (2026).
 
-*Quoted from [FormalConjectures/ErdosProblems/117.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/117.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/117.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/117.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/117](https://www.erdosproblems.com/117).
 
-The file states 3 research or textbook statements: 3 solved. It also has 2 test statements and 5 API statements, counted here but not shown.
+The file states 3 research or textbook statements: 3 solved. It also has 2 test statements and 7 API statements, counted here but not shown.
 
 ## `Erdos117.erdos_117`
 
@@ -37,7 +37,7 @@ theorem erdos_117 : ∃ c₁ c₂ : ℝ, 1 < c₁ ∧ 1 < c₂ ∧
     ∀ n : ℕ, 3 ≤ n → c₁ ^ n ≤ (erdos117H n : ℝ) ∧ (erdos117H n : ℝ) ≤ c₂ ^ n
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/ErdosProblems/117.lean, line 210](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/117.lean#L210).
+Category `research solved`; AMS [20 Group theory and generalizations](../../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/ErdosProblems/117.lean, line 278](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/117.lean#L278).
 
 ## `Erdos117.erdos_117.variants.lecomte_exact`
 
@@ -51,7 +51,7 @@ theorem erdos_117.variants.lecomte_exact (n : ℕ) (hn : 9 ≤ n) :
     erdos117H n = 2 ^ ((n - 1) / 2) + 1
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/ErdosProblems/117.lean, line 219](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/117.lean#L219).
+Category `research solved`; AMS [20 Group theory and generalizations](../../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/ErdosProblems/117.lean, line 287](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/117.lean#L287).
 
 ## `Erdos117.erdos_117.variants.lecomte_small`
 
@@ -65,7 +65,7 @@ theorem erdos_117.variants.lecomte_small :
     (∀ n : ℕ, 3 ≤ n → n ≤ 6 → erdos117H n = n) ∧ erdos117H 7 = 10 ∧ erdos117H 8 = 10
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/ErdosProblems/117.lean, line 228](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/117.lean#L228).
+Category `research solved`; AMS [20 Group theory and generalizations](../../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/ErdosProblems/117.lean, line 296](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/117.lean#L296).
 
 ## Depends on
 
@@ -73,5 +73,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/117.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/117.lean)
+- [FormalConjectures/ErdosProblems/117.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/117.lean)
 - [erdosproblems.com/117](https://www.erdosproblems.com/117)

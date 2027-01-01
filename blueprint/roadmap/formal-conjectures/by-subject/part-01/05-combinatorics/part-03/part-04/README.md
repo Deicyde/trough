@@ -2,17 +2,25 @@
 navigation: transparent
 ---
 
-# The Ruskey–Savage problem to Open Quantum Problem 35…
+# The largest tanglegram crossing… to Hitting all maximum stable sets…
 
-- [The Ruskey–Savage problem](../../../../../other/part-01/the-ruskey-savage-problem.md)
-- [Monochromatic reachability and rainbow triangles in tournaments](../../../../../other/part-01/monochromatic-reachability-and-rainbow-triangles.md)
-- [Suffix-prefix avoidance bound](../../../../../other/part-01/suffix-prefix-avoidance-bound.md)
-- [Thomassen's conjecture on Hamiltonian line graphs](../../../../../other/part-02/thomassens-conjecture-on-hamiltonian-line-graphs.md)
-- [Negative association in uniform forests](../../../../../other/part-02/negative-association-in-uniform-forests.md)
-- [VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺²](../../../../../other/part-02/vcn-dimension-of-convex-sets-in-rn-rn-1-rn-2.md)
-- [Woodall's conjecture](../../../../../other/part-02/woodalls-conjecture.md)
-- [Conjecture 8.77](../../../../../kourovka/part-01/conjecture-8-77.md)
-- [Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets](../../../../../optimization-constants/taos-optimization-constant-1a-an-autocorrelation.md)
-- [Tao's Optimization Constant 6a / The Union-Closed Sets Conjecture](../../../../../optimization-constants/taos-optimization-constant-6a-the-union-closed-s.md)
-- [Open Quantum Problem 13: Mutually unbiased bases](../../../../../open-quantum-problems/open-quantum-problem-13-mutually-unbiased-bases.md)
-- [Open Quantum Problem 35: existence of absolutely maximally entangled pure states](../../../../../open-quantum-problems/open-quantum-problem-35-existence-of-absolutely.md)
+- [The largest tanglegram crossing number](../../../../../arxiv/part-01/the-largest-tanglegram-crossing-number.md)
+- [Circulant Butson Hadamard matrices](../../../../../arxiv/part-02/circulant-butson-hadamard-matrices.md)
+- [Domination versus edge domination in regular graphs](../../../../../arxiv/part-02/domination-versus-edge-domination-in-regular-gra.md)
+- [The Ryser design conjecture](../../../../../arxiv/part-02/the-ryser-design-conjecture.md)
+- [Ringel's Conjecture and Kotzig's Conjecture for large $n$](../../../../../arxiv/part-02/ringels-conjecture-and-kotzigs-conjecture-for-la.md)
+- [The zero permanent of a random sign matrix](../../../../../arxiv/part-02/the-zero-permanent-of-a-random-sign-matrix.md)
+- [1/2-conjectures on the domination game and claw-free graphs](../../../../../arxiv/part-02/1-2-conjectures-on-the-domination-game-and-claw.md)
+- [Some remarks on hypergraph matching and the Füredi-Kahn-Seymour conjecture](../../../../../arxiv/part-02/some-remarks-on-hypergraph-matching-and-the-fure.md)
+- [Barker sequences](../../../../../arxiv/part-02/barker-sequences.md)
+- [Independent Domination of Regular Graphs, Conjecture 1.6](../../../../../arxiv/part-02/independent-domination-of-regular-graphs-conject.md)
+- [Digit $2$ in base $3$ representation of $2^n$](../../../../../arxiv/part-02/digit-2-in-base-3-representation-of-2-n.md)
+- [New conjectures on algebraic connectivity and the Laplacian spread of graphs](../../../../../arxiv/part-03/new-conjectures-on-algebraic-connectivity-and-th.md)
+- [Weak sequenceability in cyclic groups](../../../../../arxiv/part-03/weak-sequenceability-in-cyclic-groups.md)
+- [On decomposing multigraphs into locally irregular submultigraphs](../../../../../arxiv/part-03/on-decomposing-multigraphs-into-locally-irregula.md)
+- [Extensions and reductions of square-free words](../../../../../arxiv/part-03/extensions-and-reductions-of-square-free-words.md)
+- [The Golomb–Taylor conjecture on singly periodic Costas sequences](../../../../../arxiv/part-03/the-golomb-taylor-conjecture-on-singly-periodic.md)
+- [The continuous periodic tiling conjecture in the plane, and the periodic tiling conjecture](../../../../../arxiv/part-03/the-continuous-periodic-tiling-conjecture-in-the.md)
+- [Splitting matchings and the Ryser–Brualdi–Stein conjecture for multisets](../../../../../arxiv/part-03/splitting-matchings-and-the-ryser-brualdi-stein.md)
+- [Quaternary Legendre pairs](../../../../../arxiv/part-03/quaternary-legendre-pairs.md)
+- [Hitting all maximum stable sets in $P_5$-free graphs](../../../../../arxiv/part-03/hitting-all-maximum-stable-sets-in-p-5-free-grap.md)

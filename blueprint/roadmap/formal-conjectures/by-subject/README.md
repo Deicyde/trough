@@ -52,6 +52,7 @@ The problems by subject: a page per top-level class of the Mathematics Subject C
 
 - [Computer science](part-03/68-computer-science/README.md)
 - [Mechanics of particles and systems](part-03/70-mechanics-of-particles-and-systems/README.md)
+- [Fluid mechanics](part-03/76-fluid-mechanics/README.md)
 - [Optics, electromagnetic theory](part-03/78-optics-electromagnetic-theory/README.md)
 - [Quantum theory](part-03/81-quantum-theory/README.md)
 - [Statistical mechanics, structure of matter](part-03/82-statistical-mechanics-structure-of-matter/README.md)

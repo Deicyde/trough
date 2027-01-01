@@ -22,7 +22,7 @@ statement: formalized
 > - [Wikipedia](https://en.wikipedia.org/wiki/P_versus_NP_problem)
 > - [The Clay Institute](https://www.claymath.org/millennium/p-vs-np/)
 
-*Quoted from [FormalConjectures/Millennium/PvsNP.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/PvsNP.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Millennium/PvsNP.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/PvsNP.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open. It also has 1 API statement, counted here but not shown.
 
@@ -38,7 +38,7 @@ Open: stated without proof.
 theorem P_ne_NP : P ≠ NP
 ```
 
-Category `research open`; AMS [68 Computer science](../by-subject/part-03/68-computer-science/README.md). Declared in [FormalConjectures/Millennium/PvsNP.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/PvsNP.lean#L49).
+Category `research open`; AMS [68 Computer science](../by-subject/part-03/68-computer-science/README.md). Declared in [FormalConjectures/Millennium/PvsNP.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/PvsNP.lean#L49).
 
 ## Depends on
 
@@ -46,5 +46,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Millennium/PvsNP.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/PvsNP.lean)
+- [FormalConjectures/Millennium/PvsNP.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/PvsNP.lean)
 - [The P versus NP Problem](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf)

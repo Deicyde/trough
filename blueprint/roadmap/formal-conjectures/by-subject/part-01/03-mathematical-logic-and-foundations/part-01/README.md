@@ -20,7 +20,7 @@ navigation: transparent
 - [Erdős Problem 638](../../../../erdos-problems/600-699/part-02/erdos-problem-638.md)
 - [Erdős Problem 739](../../../../erdos-problems/700-799/part-02/erdos-problem-739.md)
 - [Erdős Problem 919](../../../../erdos-problems/900-999/part-01/erdos-problem-919.md)
-- [Erdős Problem 965](../../../../erdos-problems/900-999/part-03/erdos-problem-965.md)
+- [Erdős Problem 965](../../../../erdos-problems/900-999/part-04/erdos-problem-965.md)
 - [Erdős Problem 1119](../../../../erdos-problems/1100-1199/part-01/erdos-problem-1119.md)
 - [Erdős Problem 1127](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1127.md)
 - [Erdős Problem 1128](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1128.md)

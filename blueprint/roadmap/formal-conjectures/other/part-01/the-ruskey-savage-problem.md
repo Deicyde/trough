@@ -36,7 +36,7 @@ statement: formalized
 > * [LW26] Lü, H., Wu, T. (2026). "On the complexity of extending prescribed linear forests to
 >   Hamiltonian cycles in hypercubes." [arXiv:2611.11476](https://arxiv.org/abs/2611.11476)
 
-*Quoted from [FormalConjectures/Other/RuskeySavage.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/RuskeySavage.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/RuskeySavage.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/RuskeySavage.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 8 research or textbook statements: 1 open and 7 solved.
 
@@ -54,11 +54,11 @@ theorem ruskey_savage :
         p.IsHamiltonianCycle ∧ M.edgeSet ⊆ p.edgeSet
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/RuskeySavage.lean#L64).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/RuskeySavage.lean#L64).
 
 ## `RuskeySavage.ruskey_savage.variants.perfect`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000059](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000059).
 
 > Every perfect matching of $Q_n$, $n \ge 2$, extends to a Hamiltonian cycle [Fi07]. This was
 > conjectured by Kreweras [Kr96].
@@ -70,11 +70,11 @@ theorem ruskey_savage.variants.perfect (n : ℕ) (hn : 2 ≤ n) (M : (hypercube 
       p.IsHamiltonianCycle ∧ M.edgeSet ⊆ p.edgeSet
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/RuskeySavage.lean#L73).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/RuskeySavage.lean#L74).
 
 ## `RuskeySavage.ruskey_savage.variants.perfect_complete`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000059](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000059).
 
 > The strong form of [Fi07]: every perfect matching of the complete graph on the vertices of
 > $Q_n$, $n \ge 2$, extends to a Hamiltonian cycle whose other edges are edges of $Q_n$
@@ -88,7 +88,7 @@ theorem ruskey_savage.variants.perfect_complete (n : ℕ) (hn : 2 ≤ n)
         p.edgeSet \ M.edgeSet ⊆ (hypercube n).edgeSet
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/RuskeySavage.lean#L83).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/RuskeySavage.lean#L85).
 
 ## `RuskeySavage.ruskey_savage.variants.le_five`
 
@@ -104,11 +104,11 @@ theorem ruskey_savage.variants.le_five (n : ℕ) (hn : 2 ≤ n) (hn' : n ≤ 5)
       p.IsHamiltonianCycle ∧ M.edgeSet ⊆ p.edgeSet
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/RuskeySavage.lean#L93).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/RuskeySavage.lean#L95).
 
 ## `RuskeySavage.ruskey_savage.variants.quadratic`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000003).
 
 > Every matching of $Q_n$, $n \ge 2$, with at most $n^2/16 + n/4$ edges extends to a
 > Hamiltonian cycle [DF19].
@@ -120,7 +120,7 @@ theorem ruskey_savage.variants.quadratic (n : ℕ) (hn : 2 ≤ n) (M : (hypercub
       p.IsHamiltonianCycle ∧ M.edgeSet ⊆ p.edgeSet
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/RuskeySavage.lean#L102).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/RuskeySavage.lean#L105).
 
 ## `RuskeySavage.ruskey_savage.variants.five_directions`
 
@@ -137,11 +137,11 @@ theorem ruskey_savage.variants.five_directions (n : ℕ) (hn : 2 ≤ n)
       p.IsHamiltonianCycle ∧ M.edgeSet ⊆ p.edgeSet
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/RuskeySavage.lean#L111).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/RuskeySavage.lean#L114).
 
 ## `RuskeySavage.ruskey_savage.variants.two_factor`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000018](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000018).
 
 > Every matching of $Q_n$, $n \ge 2$, extends to a $2$-factor, that is, a spanning subgraph
 > in which every vertex has degree $2$ [Fi19].
@@ -153,7 +153,7 @@ theorem ruskey_savage.variants.two_factor (n : ℕ) (hn : 2 ≤ n) (M : (hypercu
       M.edgeSet ⊆ F.edgeSet
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/RuskeySavage.lean#L121).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/RuskeySavage.lean#L125).
 
 ## `RuskeySavage.ruskey_savage.variants.long_cycle`
 
@@ -169,7 +169,7 @@ theorem ruskey_savage.variants.long_cycle (n : ℕ) (hn : 2 ≤ n) (M : (hypercu
       p.IsCycle ∧ M.edgeSet ⊆ p.edgeSet ∧ 2 ^ (n + 1) ≤ 3 * p.length
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 130](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/RuskeySavage.lean#L130).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/RuskeySavage.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/RuskeySavage.lean#L134).
 
 ## Depends on
 
@@ -177,5 +177,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/RuskeySavage.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/RuskeySavage.lean)
+- [FormalConjectures/Other/RuskeySavage.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/RuskeySavage.lean)
 - [Open Problem Garden](https://www.openproblemgarden.org/op/matchings_extends_to_hamilton_cycles_in_hypercubes)

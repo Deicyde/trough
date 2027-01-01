@@ -2,8 +2,15 @@
 navigation: transparent
 ---
 
-# Recurrence for Rule 167… to Four-square conjecture with…
+# Additive decompositions of… to Symmetry of digit sum…
 
+- [Additive decompositions of $\pi(T(n))$](../../../../../oeis/part-01/part-18/additive-decompositions-of-pi-t-n.md)
+- [Additive decompositions of $\pi(\frac{n(n+1)}{2} + 1)$](../../../../../oeis/part-01/part-18/additive-decompositions-of-pi-frac-n-n-1-2-1.md)
+- [Representations of $n$ as $x^2 + \phi(y^2) + \phi(z^2)$](../../../../../oeis/part-01/part-18/representations-of-n-as-x-2-phi-y-2-phi-z-2.md)
+- [Sums of a cube, a square, and a positive triangular number](../../../../../oeis/part-01/part-18/sums-of-a-cube-a-square-and-a-positive-triangula.md)
+- [Sums of a square and three weighted cubes](../../../../../oeis/part-01/part-18/sums-of-a-square-and-three-weighted-cubes.md)
+- [Sums of a triangular number and three weighted cubes](../../../../../oeis/part-01/part-18/sums-of-a-triangular-number-and-three-weighted-c.md)
+- [$a(n) = 9 \cdot \mathrm{A005836}(n) + 5$](../../../../../oeis/part-01/part-18/a-n-9-cdot-a005836-n-5.md)
 - [Recurrence for Rule 167 cellular automaton sequence](../../../../../oeis/part-01/part-18/recurrence-for-rule-167-cellular-automaton-seque.md)
 - [The working set sequence](../../../../../oeis/part-01/part-18/the-working-set-sequence.md)
 - [Maximal run lengths in the second MSB of Tribonacci numbers $T(n)$](../../../../../oeis/part-01/part-18/maximal-run-lengths-in-the-second-msb-of-tribona.md)
@@ -15,12 +22,5 @@ navigation: transparent
 - [Sums of a prime and a squarefree semiprime](../../../../../oeis/part-01/part-18/sums-of-a-prime-and-a-squarefree-semiprime.md)
 - [Sums of a prime with prime index and a semiprime](../../../../../oeis/part-01/part-18/sums-of-a-prime-with-prime-index-and-a-semiprime.md)
 - [Period of $p$-th powers modulo $n$](../../../../../oeis/part-01/part-18/period-of-p-th-powers-modulo-n.md)
-- [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](../../../../../oeis/part-01/part-18/sum-of-a-triangular-number-a-generalized-pentago.md)
-- [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](../../../../../oeis/part-01/part-18/symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)
-- [Step difference bound $a(n+1) - a(n) \in \{1, 2\}$ in mass-redistribution cellular automata](../../../../../oeis/part-01/part-18/step-difference-bound-a-n-1-a-n-in-1-2-in-mass-r.md)
-- [Sum of two squares and two central-binomial-type terms](../../../../../oeis/part-01/part-18/sum-of-two-squares-and-two-central-binomial-type.md)
-- [Sum of two squares, a power of 3, and a power of 5](../../../../../oeis/part-01/part-18/sum-of-two-squares-a-power-of-3-and-a-power-of-5.md)
-- [Maximality of $k = 43$ with restricted digit counts in bases $3 \le b < k$](../../../../../oeis/part-01/part-19/maximality-of-k-43-with-restricted-digit-counts.md)
-- [The 2-4-6-8 Conjecture](../../../../../oeis/part-01/part-19/the-2-4-6-8-conjecture.md)
-- [Vanishing of bases with $b^n \equiv -1 \pmod{2n+1}$ for absolute Euler pseudoprimes](../../../../../oeis/part-01/part-19/vanishing-of-bases-with-b-n-equiv-1-pmod-2n-1-fo.md)
-- [Four-square conjecture with powers of 2, 3, and 5](../../../../../oeis/part-01/part-19/four-square-conjecture-with-powers-of-2-3-and-5.md)
+- [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](../../../../../oeis/part-01/part-19/sum-of-a-triangular-number-a-generalized-pentago.md)
+- [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](../../../../../oeis/part-01/part-19/symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)

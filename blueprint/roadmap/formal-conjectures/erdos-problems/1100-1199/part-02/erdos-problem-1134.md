@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos1134.erdos_1134, Erdos1134.erdos_1134.variants.sublinear, Erdos1134.erdos_1134.variants.klarner
+lean: Erdos1134.erdos_1134, Erdos1134.erdos_1134.variants.sublinear, Erdos1134.erdos_1134.variants.klarner, Erdos1134.erdos_1134.variants.klarner_seed_one
 statement: formalized
 ---
 
@@ -9,6 +9,12 @@ statement: formalized
 
 > *References:*
 > - [erdosproblems.com/1134](https://www.erdosproblems.com/1134)
+> - [Gu82] Guy, R. K., [letter to N. J. A. Sloane (1982)](https://oeis.org/A005658/a005658.pdf#page=2).
+> - [La10] Lagarias, J. C., [*The $3x+1$ Problem: An Overview*](https://arxiv.org/pdf/2111.02635#page=4),
+>   p. 4.
+> - [Ka26] Kalmynin, A., [*Klarner's sequences have density $0$*](https://arxiv.org/pdf/2611.22034#page=4),
+>   Theorems 3 and 4 (2026).
+> - [OEIS A005658](https://oeis.org/A005658)
 > - [La16] Lagarias, Jeffrey C., *Erdős, Klarner, and the $3x+1$ problem*. Amer. Math. Monthly
 >   (2016), 753--776.
 > - [KlRa74] Klarner, D. A. and Rado, R., *Arithmetic properties of certain recursively defined
@@ -19,11 +25,11 @@ statement: formalized
 >   Monthly (1983), 35--38+39--41.
 > - [Gu04] Guy, Richard K., *Unsolved problems in number theory*. (2004), xviii+437.
 
-*Quoted from [FormalConjectures/ErdosProblems/1134.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1134.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1134.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1134.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1134](https://www.erdosproblems.com/1134).
 
-The file states 3 research or textbook statements: 3 solved.
+The file states 4 research or textbook statements: 4 solved. It also has 1 API statement, counted here but not shown.
 
 ## `Erdos1134.erdos_1134`
 
@@ -59,7 +65,7 @@ Solved: stated here; a Lean proof is at [https://github.com/plby/lean-proofs/blo
 theorem erdos_1134 : ¬ 0 < A.lowerDensity
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1134.lean, line 71](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1134.lean#L71).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1134.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1134.lean#L77).
 
 ## `Erdos1134.erdos_1134.variants.sublinear`
 
@@ -73,7 +79,7 @@ theorem erdos_1134.variants.sublinear :
     ∃ C : ℝ, 0 < C ∧ ∀ X : ℕ, ((A ∩ Set.Iic X).ncard : ℝ) ≤ C * (X : ℝ) ^ (19 / 20 : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1134.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1134.lean#L79).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1134.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1134.lean#L85).
 
 ## `Erdos1134.erdos_1134.variants.klarner`
 
@@ -95,7 +101,24 @@ theorem erdos_1134.variants.klarner :
       ∀ x ∈ S, 2 * x ∈ S ∧ 3 * x + 2 ∈ S ∧ 6 * x + 3 ∈ S}).lowerDensity
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1134.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1134.lean#L95).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1134.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1134.lean#L101).
+
+## `Erdos1134.erdos_1134.variants.klarner_seed_one`
+
+Solved: stated here without proof.
+
+> Does the orbit starting from $1$ have positive lower density? Guy [Gu82] gives this
+> starting value and the first terms of OEIS A005658. Lagarias [La10, p. 4] states the question
+> using lower density.
+> Kalmynin [Ka26, Theorem 3] proves lower density zero for the orbit of every seed set of density
+> zero. Taking the singleton $\{1\}$ answers the question. Its bounded counting function also
+> satisfies the hypothesis of [Ka26, Theorem 4], giving natural density zero.
+
+```lean
+theorem erdos_1134.variants.klarner_seed_one : ¬ 0 < (klarnerOrbit 1).lowerDensity
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1134.lean, line 138](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1134.lean#L138).
 
 ## Depends on
 
@@ -103,5 +126,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1134.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/1134.lean)
+- [FormalConjectures/ErdosProblems/1134.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/1134.lean)
 - [erdosproblems.com/1134](https://www.erdosproblems.com/1134)

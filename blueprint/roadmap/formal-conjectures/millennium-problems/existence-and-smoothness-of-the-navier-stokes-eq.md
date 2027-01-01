@@ -44,7 +44,7 @@ statement: formalized
 > the errata is not represented here, since this file formalizes the four prize
 > alternatives rather than the later weak-solution discussion.
 
-*Quoted from [FormalConjectures/Millennium/NavierStokes.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/NavierStokes.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Millennium/NavierStokes.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/NavierStokes.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 2 open and 2 solved. It also has 7 API statements, counted here but not shown.
 
@@ -60,7 +60,7 @@ theorem navier_stokes_existence_and_smoothness_R3 (nu : ℝ) (hnu : nu > 0)
     ∃ v p, NavierStokesExistenceAndSmoothnessRn nu u₀ (f := 0) v p
 ```
 
-Category `research open`; AMS [35 Partial differential equations](../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Millennium/NavierStokes.lean, line 308](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/NavierStokes.lean#L308).
+Category `research open`; AMS [35 Partial differential equations](../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Millennium/NavierStokes.lean, line 308](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/NavierStokes.lean#L308).
 
 ## `NavierStokes.navier_stokes_existence_and_smoothness_periodic`
 
@@ -74,7 +74,7 @@ theorem navier_stokes_existence_and_smoothness_periodic (nu : ℝ) (hnu : nu > 0
     ∃ v p, NavierStokesExistenceAndSmoothnessPeriodic nu u₀ (f := 0) v p
 ```
 
-Category `research open`; AMS [35 Partial differential equations](../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Millennium/NavierStokes.lean, line 315](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/NavierStokes.lean#L315).
+Category `research open`; AMS [35 Partial differential equations](../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Millennium/NavierStokes.lean, line 315](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/NavierStokes.lean#L315).
 
 ## `NavierStokes.navier_stokes_breakdown_R3`
 
@@ -91,7 +91,7 @@ theorem navier_stokes_breakdown_R3 (nu : ℝ) (hnu : nu > 0) :
     ¬ (∃ v p, NavierStokesExistenceAndSmoothnessRn nu u₀ f v p)
 ```
 
-Category `research solved`; AMS [35 Partial differential equations](../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Millennium/NavierStokes.lean, line 329](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/NavierStokes.lean#L329).
+Category `research solved`; AMS [35 Partial differential equations](../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Millennium/NavierStokes.lean, line 329](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/NavierStokes.lean#L329).
 
 ## `NavierStokes.navier_stokes_breakdown_periodic`
 
@@ -108,7 +108,7 @@ theorem navier_stokes_breakdown_periodic (nu : ℝ) (hnu : nu > 0) :
     ¬ (∃ v p, NavierStokesExistenceAndSmoothnessPeriodic nu u₀ f v p)
 ```
 
-Category `research solved`; AMS [35 Partial differential equations](../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Millennium/NavierStokes.lean, line 344](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/NavierStokes.lean#L344).
+Category `research solved`; AMS [35 Partial differential equations](../by-subject/part-02/35-partial-differential-equations/README.md). Declared in [FormalConjectures/Millennium/NavierStokes.lean, line 344](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/NavierStokes.lean#L344).
 
 ## Depends on
 
@@ -116,5 +116,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Millennium/NavierStokes.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Millennium/NavierStokes.lean)
+- [FormalConjectures/Millennium/NavierStokes.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Millennium/NavierStokes.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness)

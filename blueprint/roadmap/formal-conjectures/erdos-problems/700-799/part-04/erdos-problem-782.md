@@ -21,11 +21,11 @@ statement: formalized
 >   of squares II_. [arXiv:1207.1461](https://arxiv.org/abs/1207.1461) (2012).
 > - [So07] Solymosi, J., _Elementary additive combinatorics_. Additive combinatorics (2007), 29-38.
 
-*Quoted from [FormalConjectures/ErdosProblems/782.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/782.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/782.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/782.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/782](https://www.erdosproblems.com/782).
 
-The file states 4 research or textbook statements: 2 open and 2 solved. It also has 1 test statement and 1 API statement, counted here but not shown.
+The file states 4 research or textbook statements: 1 open and 3 solved. It also has 1 test statement and 1 API statement, counted here but not shown.
 
 ## `Erdos782.erdos_782.parts.i`
 
@@ -45,11 +45,11 @@ theorem erdos_782.parts.i :
     ∃ C : ℕ, 0 < C ∧ ∀ k : ℕ, ContainsQuasiProgression {n : ℕ | IsSquare n} C k
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/782.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/782.lean#L87).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/782.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/782.lean#L87).
 
 ## `Erdos782.erdos_782.parts.ii`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000017](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000017).
 
 > Do the squares contain arbitrarily large cubes
 >
@@ -59,14 +59,17 @@ Open: stated without proof.
 > $b_i$ are nonzero integers, as in [BEU26]. Solymosi [So07] conjectured that the answer is no, and
 > Cilleruelo and Granville [CiGr07] observed that the answer is no conditional on the
 > Bombieri-Lang conjecture.
+>
+> The answer is no: Guillabert gave a Lean proof, registered as
+> [PALOMAR-2026-12-09-000017](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000017).
 
 ```lean
 theorem erdos_782.parts.ii :
-    ∀ d : ℕ, ∃ (a : ℤ) (b : Fin d → ℤ),
+    ¬ ∀ d : ℕ, ∃ (a : ℤ) (b : Fin d → ℤ),
       (∀ i, b i ≠ 0) ∧ hilbertCube a b ⊆ {n : ℤ | IsSquare n}
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/782.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/782.lean#L101).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/782.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/782.lean#L106).
 
 ## `Erdos782.erdos_782.variants.no_four_term_ap`
 
@@ -80,7 +83,7 @@ theorem erdos_782.variants.no_four_term_ap :
     Set.IsAPOfLengthFree {n : ℕ | IsSquare n} 4
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/782.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/782.lean#L109).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/782.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/782.lean#L114).
 
 ## `Erdos782.erdos_782.variants.dietmann_elsholtz`
 
@@ -98,7 +101,7 @@ theorem erdos_782.variants.dietmann_elsholtz :
         (d : ℝ) ≤ 7 * Real.log (Real.log N)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/782.lean, line 119](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/782.lean#L119).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/782.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/782.lean#L124).
 
 ## Depends on
 
@@ -106,5 +109,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/782.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/782.lean)
+- [FormalConjectures/ErdosProblems/782.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/782.lean)
 - [erdosproblems.com/782](https://www.erdosproblems.com/782)

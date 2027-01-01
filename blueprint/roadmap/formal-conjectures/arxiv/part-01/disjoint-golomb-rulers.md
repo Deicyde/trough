@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Arxiv.«1405.4535».disjoint_golomb_rulers
+lean: Arxiv.«1405.4535».disjoint_golomb_rulers, Arxiv.«1405.4535».H_succ_le, Arxiv.«1405.4535».regular_of_regular, Arxiv.«1405.4535».H_eq_mul_add_two
 statement: formalized
 ---
 
@@ -17,11 +17,15 @@ statement: formalized
 >   [On Disjoint Golomb Rulers](https://arxiv.org/abs/1405.4535), Conjecture 1.
 > * X. Xu, B. Xiu, C. Fan and M. Liang,
 >   [Some constructive results on Disjoint Golomb Rulers](https://arxiv.org/abs/2409.14409),
->   Conjecture 1.
+>   Conjectures 1, 2, 3 and 5.
+>
+> The declarations for Conjectures 2, 3 and 5 below share the predicates of Conjecture 1. A family
+> is *regular* when the ambient interval of the family has size $I \cdot J$, so the equality
+> $H(I,J) = I \cdot J$ says that a regular family exists.
 
-*Quoted from [FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 1 research or textbook statement: 1 open. It also has 8 test statements and 2 API statements, counted here but not shown.
+The file states 4 research or textbook statements: 4 open. It also has 8 test statements and 2 API statements, counted here but not shown.
 
 ## `Arxiv.«1405.4535».disjoint_golomb_rulers`
 
@@ -37,7 +41,50 @@ theorem disjoint_golomb_rulers :
         ∀ A : Finset ℕ, (∀ a ∈ A, 0 < a) → A.card = N → HasDGRIn I J A
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L133).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [94 Information and communication, circuits](../../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L137).
+
+## `Arxiv.«1405.4535».H_succ_le`
+
+Open: stated without proof.
+
+> **Conjecture 2** of Xu, Xiu, Fan and Liang. $H(I+1,J) \le H(I,J) + J$ for $I \ge 1$ and
+> $J \ge 3$.
+
+```lean
+theorem H_succ_le (I J N M : ℕ) (hI : 1 ≤ I) (hJ : 3 ≤ J)
+    (hN : IsLeastDGRScope I J N) (hM : IsLeastDGRScope (I + 1) J M) :
+    M ≤ N + J
+```
+
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L146).
+
+## `Arxiv.«1405.4535».regular_of_regular`
+
+Open: stated without proof.
+
+> **Conjecture 3** of Xu, Xiu, Fan and Liang. If $H(I_0,J) = I_0 J$, that is, a regular family
+> exists for $(I_0,J)$, then $H(I,J) = IJ$ for every $I > I_0$.
+
+```lean
+theorem regular_of_regular (I₀ J I : ℕ) (h₀ : IsLeastDGRScope I₀ J (I₀ * J)) (hI : I₀ < I) :
+    IsLeastDGRScope I J (I * J)
+```
+
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L154).
+
+## `Arxiv.«1405.4535».H_eq_mul_add_two`
+
+Open: stated without proof.
+
+> **Conjecture 5** of Xu, Xiu, Fan and Liang. $H(I, I+2) = I(I+2)$ for every $I \ge 4$. The paper
+> notes that it holds for $I \in \{4,5,6,7\}$.
+
+```lean
+theorem H_eq_mul_add_two (I : ℕ) (hI : 4 ≤ I) :
+    IsLeastDGRScope I (I + 2) (I * (I + 2))
+```
+
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L161).
 
 ## Depends on
 
@@ -45,5 +92,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean)
+- [FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean)
 - [On Disjoint Golomb Rulers](https://arxiv.org/abs/1405.4535)

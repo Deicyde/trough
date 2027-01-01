@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Digital sum of the Fermat… to A generalized Stern sequence
+# Fibonacci-Collatz sequence to Conjectures associated with…
 
+- [Fibonacci-Collatz sequence](../../../../../oeis/part-01/part-08/fibonacci-collatz-sequence.md)
+- [Sum of squares of nonacci numbers](../../../../../oeis/part-01/part-08/sum-of-squares-of-nonacci-numbers.md)
+- [Riesel Problem](../../../../../oeis/part-01/part-08/riesel-problem.md)
+- [$a(n) = 16n^2 + 1$](../../../../../oeis/part-01/part-08/a-n-16n-2-1.md)
 - [Digital sum of the Fermat number $2^{2^n} + 1$](../../../../../oeis/part-01/part-08/digital-sum-of-the-fermat-number-2-2-n-1.md)
 - [A108306: Expansion of $(3x+1)/(1-3x-3x^2)$](../../../../../oeis/part-01/part-08/a108306-expansion-of-3x-1-1-3x-3x-2.md)
 - [Numbers $n$ such that $\phi(n) = \phi(n + \phi(n))$](../../../../../oeis/part-01/part-08/numbers-n-such-that-phi-n-phi-n-phi-n.md)
@@ -18,9 +22,5 @@ navigation: transparent
 - [Conjectures associated with A109909](../../../../../oeis/part-01/part-08/conjectures-associated-with-a109909.md)
 - [Number of symbols '\*' and '^' to write the canonical prime factorization of n](../../../../../oeis/part-01/part-08/number-of-symbols-and-to-write-the-canonical-pri.md)
 - [$a(n) = \operatorname{lcm}\{1,2,\dots,n\}/\operatorname{denom}(H(n))$](../../../../../oeis/part-01/part-08/a-n-lcm-1-2-dots-n-denom-h-n.md)
-- [Smallest $m > 0$ such that there are no primes between $nm$ and $n(m+1)$ inclusive.](../../../../../oeis/part-01/part-08/smallest-m-0-such-that-there-are-no-primes-betwe.md)
-- [Conjectures associated with A110854](../../../../../oeis/part-01/part-08/conjectures-associated-with-a110854.md)
-- [Integer part of $\mathrm{prime}(n)/\pi(n)$](../../../../../oeis/part-01/part-09/integer-part-of-prime-n-pi-n.md)
-- [Number of refactorable numbers (A033950) $\le 10^n$](../../../../../oeis/part-01/part-09/number-of-refactorable-numbers-a033950-le-10-n.md)
-- [Sequence related to NOR bracketings](../../../../../oeis/part-01/part-09/sequence-related-to-nor-bracketings.md)
-- [A generalized Stern sequence](../../../../../oeis/part-01/part-09/a-generalized-stern-sequence.md)
+- [Smallest $m > 0$ such that there are no primes between $nm$ and $n(m+1)$ inclusive.](../../../../../oeis/part-01/part-09/smallest-m-0-such-that-there-are-no-primes-betwe.md)
+- [Conjectures associated with A110854](../../../../../oeis/part-01/part-09/conjectures-associated-with-a110854.md)

@@ -17,7 +17,7 @@ statement: formalized
 > - Marcin Mazur and Bogdan V. Petrenko,
 >   [On the conjectures of Atiyah and Sutcliffe](https://arxiv.org/abs/1102.4662)
 
-*Quoted from [FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open. It also has 6 test statements, counted here but not shown.
 
@@ -34,7 +34,7 @@ theorem conjecture_one {n : ℕ} (x : Fin n → Point) (hx : Function.Injective 
     LinearIndependent ℂ (pointPolynomial x)
 ```
 
-Category `research open`; AMS [51 Geometry](../../by-subject/part-02/51-geometry/README.md), [70 Mechanics of particles and systems](../../by-subject/part-03/70-mechanics-of-particles-and-systems/README.md). Declared in [FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean#L115).
+Category `research open`; AMS [51 Geometry](../../by-subject/part-02/51-geometry/README.md), [70 Mechanics of particles and systems](../../by-subject/part-03/70-mechanics-of-particles-and-systems/README.md). Declared in [FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean#L115).
 
 ## Depends on
 
@@ -42,5 +42,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean)
+- [FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean)
 - [The Geometry of Point Particles](https://doi.org/10.1098/rspa.2001.0913)

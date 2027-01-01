@@ -51,7 +51,7 @@ statement: formalized
 > * [CLR25] Cornuéjols, G., Liu, S., Ravi, R. (2025). "Approximately packing dijoins via
 >   nowhere-zero flows." *Combinatorica* 45. [arXiv:2311.04337](https://arxiv.org/abs/2311.04337)
 
-*Quoted from [FormalConjectures/Other/WoodallConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/WoodallConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/WoodallConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/WoodallConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 8 research or textbook statements: 1 open and 7 solved. It also has 2 API statements, counted here but not shown.
 
@@ -69,11 +69,11 @@ theorem woodall_conjecture :
       ∃ J : Fin k → Set (V × V), (∀ i, IsDijoin G (J i)) ∧ Pairwise (Disjoint on J)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/WoodallConjecture.lean#L107).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/WoodallConjecture.lean#L107).
 
 ## `WoodallConjecture.woodall_conjecture.variants.two`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000033](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000033).
 
 > The case $k = 2$: if every directed cut has at least two arcs, there are two disjoint
 > dijoins [CLR25, Corollary 2].
@@ -84,7 +84,7 @@ theorem woodall_conjecture.variants.two {V : Type} [Fintype V] (G : Digraph V)
     ∃ J₁ J₂ : Set (V × V), IsDijoin G J₁ ∧ IsDijoin G J₂ ∧ Disjoint J₁ J₂
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 116](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/WoodallConjecture.lean#L116).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/WoodallConjecture.lean#L117).
 
 ## `WoodallConjecture.woodall_conjecture.variants.div_six`
 
@@ -99,7 +99,7 @@ theorem woodall_conjecture.variants.div_six {V : Type} [Fintype V] (G : Digraph 
     ∃ J : Fin (k / 6) → Set (V × V), (∀ i, IsDijoin G (J i)) ∧ Pairwise (Disjoint on J)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/WoodallConjecture.lean#L125).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 126](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/WoodallConjecture.lean#L126).
 
 ## `WoodallConjecture.woodall_conjecture.variants.three_dijoins`
 
@@ -116,11 +116,11 @@ theorem woodall_conjecture.variants.three_dijoins :
       ∃ J : Fin 3 → Set (V × V), (∀ i, IsDijoin G (J i)) ∧ Pairwise (Disjoint on J)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 135](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/WoodallConjecture.lean#L135).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/WoodallConjecture.lean#L136).
 
 ## `WoodallConjecture.woodall_conjecture.variants.dijoin_and_sub_one`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000033](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000033).
 
 > If every directed cut has at least $k \ge 1$ arcs, the arcs contain a dijoin and a disjoint
 > set of arcs meeting every directed cut in at least $k - 1$ arcs [ACZ23].
@@ -132,7 +132,7 @@ theorem woodall_conjecture.variants.dijoin_and_sub_one {V : Type} [Fintype V] (G
       ∀ X, IsDicutShore G X → k - 1 ≤ (J₂ ∩ outArcs G X).ncard
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/WoodallConjecture.lean#L144).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/WoodallConjecture.lean#L146).
 
 ## `WoodallConjecture.woodall_conjecture.variants.source_sink_connected`
 
@@ -149,11 +149,11 @@ theorem woodall_conjecture.variants.source_sink_connected {V : Type} [Fintype V]
     ∃ J : Fin k → Set (V × V), (∀ i, IsDijoin G (J i)) ∧ Pairwise (Disjoint on J)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/WoodallConjecture.lean#L154).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 156](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/WoodallConjecture.lean#L156).
 
 ## `WoodallConjecture.woodall_conjecture.variants.edmonds_giles_false`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000154](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000154).
 
 > **The Edmonds–Giles conjecture is false.** There is a digraph with a set $S$ of arcs meeting
 > every directed cut in at least two arcs such that $S$ does not contain two disjoint dijoins
@@ -168,7 +168,7 @@ theorem woodall_conjecture.variants.edmonds_giles_false :
         IsDijoin G J₂
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/WoodallConjecture.lean#L166).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 169](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/WoodallConjecture.lean#L169).
 
 ## `WoodallConjecture.woodall_conjecture.variants.lucchesi_younger`
 
@@ -185,7 +185,7 @@ theorem woodall_conjecture.variants.lucchesi_younger {V : Type} [Fintype V] (G :
       Pairwise (Disjoint on fun i ↦ outArcs G (X i))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 177](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/WoodallConjecture.lean#L177).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/WoodallConjecture.lean, line 180](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/WoodallConjecture.lean#L180).
 
 ## Depends on
 
@@ -193,5 +193,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/WoodallConjecture.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/WoodallConjecture.lean)
+- [FormalConjectures/Other/WoodallConjecture.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/WoodallConjecture.lean)
 - [Open Problem Garden](https://www.openproblemgarden.org/op/woodalls_conjecture)

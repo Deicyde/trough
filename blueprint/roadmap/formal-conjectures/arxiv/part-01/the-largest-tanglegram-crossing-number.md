@@ -18,7 +18,7 @@ statement: formalized
 >   number*](https://arxiv.org/abs/1709.08119), §6.
 > - [Czabarka, Liu and Székely, *The largest crossing number of tanglegrams*](https://arxiv.org/abs/2307.04309).
 
-*Quoted from [FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open.
 
@@ -38,7 +38,7 @@ theorem maximum_crossing_number (n : ℕ) (hn : 1 ≤ n) :
       maximum_crossing_number.answer n ≤ L.crossingCount
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [92 Biology and other natural sciences](../../by-subject/part-03/92-biology-and-other-natural-sciences/README.md). Declared in [FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean, line 46](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean#L46).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [92 Biology and other natural sciences](../../by-subject/part-03/92-biology-and-other-natural-sciences/README.md). Declared in [FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean, line 46](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean#L46).
 
 ## Depends on
 
@@ -46,6 +46,6 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean)
+- [FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Arxiv/1709.08119/MaximumTangleCrossingNumber.lean)
 - [Anderson et al., *Analogies between the crossing number and the tangle crossing
   number*](https://arxiv.org/abs/1709.08119)

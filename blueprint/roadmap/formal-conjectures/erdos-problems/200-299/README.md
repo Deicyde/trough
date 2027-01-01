@@ -106,6 +106,7 @@ The Erdős problems numbered 200 to 299 that Formal Conjectures states, one arti
 - [Erdős Problem 290](part-05/erdos-problem-290.md)
 - [Erdős Problem 291](part-05/erdos-problem-291.md)
 - [Erdős Problem 292](part-05/erdos-problem-292.md)
+- [Erdős Problem 293](part-05/erdos-problem-293.md)
 - [Erdős Problem 294](part-05/erdos-problem-294.md)
 - [Erdős Problem 295](part-05/erdos-problem-295.md)
 - [Erdős Problem 296](part-05/erdos-problem-296.md)

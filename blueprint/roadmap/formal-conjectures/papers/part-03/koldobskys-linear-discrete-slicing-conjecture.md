@@ -44,7 +44,7 @@ statement: formalized
 >   [doi:10.1090/proc/16753](https://doi.org/10.1090/proc/16753),
 >   [arXiv:2303.15976](https://arxiv.org/abs/2303.15976).
 
-*Quoted from [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 2 open and 2 solved.
 
@@ -76,7 +76,7 @@ theorem koldobsky_discrete_slicing_linear :
               ((K ∩ centralHyperplane y ∩ intLattice n).ncard : ℝ)
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean#L84).
+Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean#L84).
 
 ## `KoldobskyDiscreteSlicing.koldobsky_discrete_slicing_general_lattice`
 
@@ -107,7 +107,7 @@ theorem koldobsky_discrete_slicing_general_lattice :
               ((K ∩ centralHyperplane y ∩ (T '' intLattice n)).ncard : ℝ)
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean#L105).
+Category `research open`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean#L105).
 
 ## `KoldobskyDiscreteSlicing.koldobsky_discrete_slicing_lower_bound`
 
@@ -137,7 +137,7 @@ theorem koldobsky_discrete_slicing_lower_bound :
             ((K ∩ intLattice n).ncard : ℝ)
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean, line 128](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean#L128).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean, line 128](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean#L128).
 
 ## `KoldobskyDiscreteSlicing.koldobsky_discrete_slicing_freyer_henk`
 
@@ -165,7 +165,7 @@ theorem koldobsky_discrete_slicing_freyer_henk :
               ((K ∩ centralHyperplane y ∩ intLattice n).ncard : ℝ)
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean, line 148](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean#L148).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean, line 148](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean#L148).
 
 ## Depends on
 
@@ -173,5 +173,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean)
+- [FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean)
 - [doi:10.1016/j.aim.2013.12.029](https://doi.org/10.1016/j.aim.2013.12.029)

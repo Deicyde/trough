@@ -38,7 +38,7 @@ statement: formalized
 > * [Al17] Alpoge, L. (2017). "Square-root cancellation for the signs of Latin squares."
 >   *Combinatorica* 37, pp. 137--142. [arXiv:1412.7574](https://arxiv.org/abs/1412.7574)
 
-*Quoted from [FormalConjectures/Other/EvenOddLatinSquares.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/EvenOddLatinSquares.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/EvenOddLatinSquares.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/EvenOddLatinSquares.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 8 research or textbook statements: 2 open, 5 solved and 1 textbook result. It also has 2 API statements, counted here but not shown.
 
@@ -53,7 +53,7 @@ Open: stated without proof.
 theorem alon_tarsi (n : ℕ) (hn : Even n) (hpos : 0 < n) : numEven n ≠ numOdd n
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/EvenOddLatinSquares.lean#L90).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/EvenOddLatinSquares.lean#L90).
 
 ## `EvenOddLatinSquares.alon_tarsi.variants.odd`
 
@@ -66,7 +66,7 @@ Textbook result, proved here.
 theorem alon_tarsi.variants.odd (n : ℕ) (hn : Odd n) (h1 : 1 < n) : numEven n = numOdd n
 ```
 
-Category `textbook`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/EvenOddLatinSquares.lean#L96).
+Category `textbook`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/EvenOddLatinSquares.lean#L96).
 
 ## `EvenOddLatinSquares.alon_tarsi.variants.prime_add_one`
 
@@ -80,7 +80,7 @@ theorem alon_tarsi.variants.prime_add_one (p : ℕ) (hp : p.Prime) (hp2 : p ≠ 
     (numEven (p + 1) : ℤ) - numOdd (p + 1) ≡ (-1) ^ ((p + 1) / 2) * p ^ 2 [ZMOD p ^ 3]
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 138](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/EvenOddLatinSquares.lean#L138).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 138](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/EvenOddLatinSquares.lean#L138).
 
 ## `EvenOddLatinSquares.alon_tarsi.variants.prime_sub_one`
 
@@ -94,7 +94,7 @@ theorem alon_tarsi.variants.prime_sub_one (p : ℕ) (hp : p.Prime) :
     numEven (p - 1) ≠ numOdd (p - 1)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/EvenOddLatinSquares.lean#L145).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/EvenOddLatinSquares.lean#L145).
 
 ## `EvenOddLatinSquares.alon_tarsi.variants.small_orders`
 
@@ -109,7 +109,7 @@ theorem alon_tarsi.variants.small_orders :
       numEven 8 = 55019078005712486400 ∧ numOdd 8 = 53756954453370470400
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 151](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/EvenOddLatinSquares.lean#L151).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 151](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/EvenOddLatinSquares.lean#L151).
 
 ## `EvenOddLatinSquares.alon_tarsi.variants.const_diag`
 
@@ -127,7 +127,7 @@ theorem alon_tarsi.variants.const_diag (n : ℕ) (hpos : 0 < n) :
       Nat.card {L : LatinSquare n // (∃ c, ∀ i, L.mat i i = c) ∧ sign L = -1}
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 163](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/EvenOddLatinSquares.lean#L163).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 163](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/EvenOddLatinSquares.lean#L163).
 
 ## `EvenOddLatinSquares.alon_tarsi.variants.const_diag_prime`
 
@@ -142,11 +142,11 @@ theorem alon_tarsi.variants.const_diag_prime (p : ℕ) (hp : p.Prime) :
       Nat.card {L : LatinSquare p // (∃ c, ∀ i, L.mat i i = c) ∧ sign L = -1}
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/EvenOddLatinSquares.lean#L171).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/EvenOddLatinSquares.lean#L171).
 
 ## `EvenOddLatinSquares.alon_tarsi.variants.square_root_cancellation`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000015](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000015).
 
 > **Square-root cancellation.** $|ELS(n) - OLS(n)| \le L(n)^{1/2 + o(1)}$, where $L(n)$ is the
 > number of latin squares of order $n$ [Al17].
@@ -157,7 +157,7 @@ theorem alon_tarsi.variants.square_root_cancellation (ε : ℝ) (hε : 0 < ε) :
       (Fintype.card (LatinSquare n) : ℝ) ^ ((1 : ℝ) / 2 + ε)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 179](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/EvenOddLatinSquares.lean#L179).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Other/EvenOddLatinSquares.lean, line 180](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/EvenOddLatinSquares.lean#L180).
 
 ## Depends on
 
@@ -165,5 +165,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/EvenOddLatinSquares.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Other/EvenOddLatinSquares.lean)
+- [FormalConjectures/Other/EvenOddLatinSquares.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Other/EvenOddLatinSquares.lean)
 - [Open Problem Garden](https://www.openproblemgarden.org/op/even_vs_odd_latin_squares)

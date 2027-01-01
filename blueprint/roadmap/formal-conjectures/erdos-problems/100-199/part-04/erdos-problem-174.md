@@ -20,29 +20,36 @@ statement: formalized
 > - [LRW12] Leader, Imre and Russell, Paul A. and Walters, Mark, *Transitive sets in Euclidean
 >   Ramsey theory*. J. Combin. Theory Ser. A (2012), 382-396.
 >   [arXiv:1012.1350](https://arxiv.org/abs/1012.1350)
+> - [LRW11] Leader, I., Russell, P. A. and Walters, M., *Transitive sets and cyclic quadrilaterals*.
+>   J. Combin. 2 (2011), 457-462. [arXiv:1012.5468](https://arxiv.org/abs/1012.5468)
+> - [OAI26] OpenAI, *A classification of finite Euclidean Ramsey configurations* (2026).
+>   [Preprint](https://github.com/openai/math/blob/main/preprints/A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026/paper.pdf)
 
-*Quoted from [FormalConjectures/ErdosProblems/174.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/174.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/174.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/174.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/174](https://www.erdosproblems.com/174).
 
-The file states 7 research or textbook statements: 3 open and 4 solved. It also has 1 test statement, counted here but not shown.
+The file states 7 research or textbook statements: 1 open and 6 solved. It also has 1 test statement, counted here but not shown.
 
 ## `Erdos174.erdos_174`
 
-Open: stated without proof.
+Solved: stated here without proof.
 
 > A finite set $A\subset \mathbb{R}^n$ is called Ramsey if, for any $k\geq 1$, there exists some
 > $d=d(A,k)$ such that in any $k$-colouring of $\mathbb{R}^d$ there exists a monochromatic copy
 > of $A$. Characterise the Ramsey sets in $\mathbb{R}^n$.
 >
 > A copy of $A$ is a set congruent to $A$, as in [EGMRSS73, p. 344].
+>
+> [OAI26, Theorem 1.1] gives a necessary and sufficient condition over the coordinate
+> field of an isometric copy in its affine span. The criterion uses the original scale.
 
 ```lean
 theorem erdos_174 (n : ℕ) :
     {A : Set (EuclideanSpace ℝ (Fin n)) | IsRamsey A} = erdos_174.answer n
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/174.lean#L80).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/174.lean#L120).
 
 ## `Erdos174.erdos_174.variants.spherical`
 
@@ -56,7 +63,7 @@ theorem erdos_174.variants.spherical {n : ℕ} (A : Set (EuclideanSpace ℝ (Fin
     (hA : IsRamsey A) : EuclideanGeometry.Cospherical A
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/174.lean#L89).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 129](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/174.lean#L129).
 
 ## `Erdos174.erdos_174.variants.graham`
 
@@ -69,11 +76,11 @@ theorem erdos_174.variants.graham {n : ℕ} (A : Set (EuclideanSpace ℝ (Fin n)
     (hA : A.Finite) (hs : EuclideanGeometry.Cospherical A) : IsRamsey A
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/174.lean#L97).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/174.lean#L137).
 
 ## `Erdos174.erdos_174.variants.leader_russell_walters`
 
-Open: stated without proof.
+Solved: stated here without proof.
 
 > Leader, Russell, and Walters [LRW12] have alternatively conjectured that a set is Ramsey if and
 > only if it is 'subtransitive': it can be embedded in some higher-dimensional set on which
@@ -81,14 +88,18 @@ Open: stated without proof.
 >
 > We use the definition of [LRW12]: a subset of a finite set whose symmetry group acts
 > transitively.
+>
+> The results of [OAI26, Corollaries 7.2, 7.4 and 7.5] prove sufficiency and disprove necessity.
+> For transcendental $a$ in $(-1,1)$ the points $(\pm 1,0)$ and $(a,\pm\sqrt{1-a^2})$
+> are Ramsey since they lie on a circle. They are not subtransitive by [LRW11, Corollary 2].
 
 ```lean
-theorem erdos_174.variants.leader_russell_walters {n : ℕ}
-    (A : Set (EuclideanSpace ℝ (Fin n))) (hA : A.Finite) :
-    IsRamsey A ↔ IsSubtransitive A
+theorem erdos_174.variants.leader_russell_walters :
+    ¬ ∀ {n : ℕ} (A : Set (EuclideanSpace ℝ (Fin n))), A.Finite →
+      (IsRamsey A ↔ IsSubtransitive A)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 110](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/174.lean#L110).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/174.lean#L154).
 
 ## `Erdos174.erdos_174.variants.brick`
 
@@ -104,11 +115,11 @@ theorem erdos_174.variants.brick {n : ℕ} (a : Fin n → ℝ) :
     IsRamsey {x : EuclideanSpace ℝ (Fin n) | ∀ i, x i = 0 ∨ x i = a i}
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 122](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/174.lean#L122).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/174.lean#L166).
 
 ## `Erdos174.erdos_174.variants.simplex`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000321&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000321&version=1).
 
 > Sets known to be Ramsey include non-degenerate simplices [FrRo90].
 >
@@ -120,7 +131,7 @@ theorem erdos_174.variants.simplex {n : ℕ} (A : Set (EuclideanSpace ℝ (Fin n
     IsRamsey A
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 132](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/174.lean#L132).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 177](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/174.lean#L177).
 
 ## `Erdos174.erdos_174.variants.trapezoid`
 
@@ -137,7 +148,7 @@ theorem erdos_174.variants.trapezoid (s t h : ℝ) (hh : h ≠ 0) :
       Set (EuclideanSpace ℝ (Fin 2)))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/174.lean#L144).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/174.lean, line 189](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/174.lean#L189).
 
 ## Depends on
 
@@ -145,5 +156,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/174.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/174.lean)
+- [FormalConjectures/ErdosProblems/174.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/174.lean)
 - [erdosproblems.com/174](https://www.erdosproblems.com/174)

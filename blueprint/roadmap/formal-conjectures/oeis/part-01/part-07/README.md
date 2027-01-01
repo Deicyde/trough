@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Conjectures associated with… to Fibonacci-Collatz sequence
+# The Yellowstone permutation to Triangular matchstick numbers…
 
+- [The Yellowstone permutation](the-yellowstone-permutation.md)
+- [Expansion of g.f. $(1+x)(3+x)/(1+6x^2+x^4)$](expansion-of-g-f-1-x-3-x-1-6x-2-x-4.md)
 - [Conjectures associated with A100474](conjectures-associated-with-a100474.md)
 - [Prime-th recurrence with reversal at each step](prime-th-recurrence-with-reversal-at-each-step.md)
 - [Pentanacci $\pi$ sequence](pentanacci-pi-sequence.md)
@@ -13,7 +15,7 @@ navigation: transparent
 - [Floor of sum of $\{n/k\}$](floor-of-sum-of-n-k.md)
 - [$a(0) = 1$, $a(n) = a(n-1)a(n-1) + 2$](a-0-1-a-n-a-n-1-a-n-1-2.md)
 - [Number of decompositions of $2n+1$ into $2p+q$, where $p$ and $q$ are both odd primes](number-of-decompositions-of-2n-1-into-2p-q-where.md)
-- [Fibonacci transform satisfying $|a(n)| = F(n+1)$](fibonacci-transform-satisfying-a-n-f-n-1.md)
+- [A transform of the Fibonacci numbers](a-transform-of-the-fibonacci-numbers.md)
 - [$a(n) = 3a(n-1) + a(n-2) - 3a(n-3)$](a-n-3a-n-1-a-n-2-3a-n-3.md)
 - [Smallest power with base>1 and exponent $n$ without digit 0](smallest-power-with-base-1-and-exponent-n-withou.md)
 - [$a(n) = [x^{2n}] \left(\frac{1 + x}{1 - x}\right)^n$](a-n-x-2n-left-frac-1-x-1-x-right-n.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Conjectures associated with A105210](conjectures-associated-with-a105210.md)
 - [Indicator sequence for 5 Fibonacci numbers with n digits](indicator-sequence-for-5-fibonacci-numbers-with.md)
 - [Triangular matchstick numbers in the class of prime numbers](triangular-matchstick-numbers-in-the-class-of-pr.md)
-- [Imaginary part of $\prod_{k=0}^n (1 + k \cdot i)$, $i = \sqrt{-1}$](imaginary-part-of-prod-k-0-n-1-k-cdot-i-i-sqrt-1.md)
-- [Fibonacci-Collatz sequence](fibonacci-collatz-sequence.md)

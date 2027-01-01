@@ -24,7 +24,7 @@ statement: formalized
 > - [Ga26] Gaspers, S., *Path decompositions of sparse graphs via Gaussian sweeps and faster
 >   exponential algorithms*. [arXiv:2611.05146](https://arxiv.org/abs/2611.05146) (2026).
 
-*Quoted from [FormalConjectures/Wikipedia/CubicPathwidth.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/CubicPathwidth.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/CubicPathwidth.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/CubicPathwidth.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 1 open and 2 solved. It also has 1 test statement, counted here but not shown.
 
@@ -41,7 +41,7 @@ theorem cubic_pathwidth :
     limsup (fun n : ℕ ↦ (maxCubicPathwidth n : ℝ) / n) atTop = cubic_pathwidth.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/CubicPathwidth.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/CubicPathwidth.lean#L83).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/CubicPathwidth.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/CubicPathwidth.lean#L83).
 
 ## `CubicPathwidth.cubic_pathwidth.variants.upper_bound`
 
@@ -57,7 +57,7 @@ theorem cubic_pathwidth.variants.upper_bound :
         (pathwidth G : ℝ) ≤ n / 6 + f n
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/CubicPathwidth.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/CubicPathwidth.lean#L92).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/CubicPathwidth.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/CubicPathwidth.lean#L92).
 
 ## `CubicPathwidth.cubic_pathwidth.variants.lower_bound`
 
@@ -72,7 +72,7 @@ theorem cubic_pathwidth.variants.lower_bound :
       G.IsRegularOfDegree 3 ∧ (0.082 : ℝ) * n ≤ pathwidth G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/CubicPathwidth.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/CubicPathwidth.lean#L103).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/CubicPathwidth.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/CubicPathwidth.lean#L103).
 
 ## Depends on
 
@@ -80,5 +80,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/CubicPathwidth.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Wikipedia/CubicPathwidth.lean)
+- [FormalConjectures/Wikipedia/CubicPathwidth.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Wikipedia/CubicPathwidth.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Pathwidth)

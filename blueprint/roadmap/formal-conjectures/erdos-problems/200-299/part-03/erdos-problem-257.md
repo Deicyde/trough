@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos257.erdos_257, Erdos257.erdos_257.variants.tsum_top_eq, Erdos257.erdos_257.variants.tsum_top, Erdos257.erdos_257.variants.summable_reciprocal_support
+lean: Erdos257.erdos_257, Erdos257.erdos_257.variants.tsum_top_eq, Erdos257.erdos_257.variants.tsum_top, Erdos257.erdos_257.variants.summable_reciprocal_support, Erdos257.erdos_257.variants.finite_prime_weighted_support, Erdos257.erdos_257.variants.arbitrary_weight_mixed_support
 statement: formalized
 ---
 
@@ -9,11 +9,11 @@ statement: formalized
 
 > *Reference:* [erdosproblems.com/257](https://www.erdosproblems.com/257)
 
-*Quoted from [FormalConjectures/ErdosProblems/257.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/257.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/257.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/257.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/257](https://www.erdosproblems.com/257).
 
-The file states 4 research or textbook statements: 1 open, 2 solved and 1 textbook result.
+The file states 6 research or textbook statements: 1 open, 4 solved and 1 textbook result.
 
 ## `Erdos257.erdos_257`
 
@@ -32,7 +32,7 @@ theorem erdos_257 : ∀ (A : Set ℕ), A.Infinite →
     Irrational (∑' n : A, (1 : ℝ) / (2 ^ n.1 - 1))
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/257.lean, line 38](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/257.lean#L38).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/257.lean, line 38](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/257.lean#L38).
 
 ## `Erdos257.erdos_257.variants.tsum_top_eq`
 
@@ -51,7 +51,7 @@ theorem erdos_257.variants.tsum_top_eq :
     ∑' n, 1 / (2 ^ n - 1 : ℝ) = ∑' n, n.divisors.card / (2 ^ n : ℝ)
 ```
 
-Category `textbook`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/257.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/257.lean#L50).
+Category `textbook`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/257.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/257.lean#L50).
 
 ## `Erdos257.erdos_257.variants.tsum_top`
 
@@ -72,7 +72,7 @@ theorem erdos_257.variants.tsum_top :
     Irrational <| ∑' n, n.divisors.card / (2 ^ n : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/257.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/257.lean#L101).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/257.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/257.lean#L101).
 
 ## `Erdos257.erdos_257.variants.summable_reciprocal_support`
 
@@ -101,7 +101,73 @@ theorem erdos_257.variants.summable_reciprocal_support
     Irrational (∑' n : A, 1 / ((b : ℝ) ^ (n : ℕ) - 1))
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/257.lean, line 123](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/257.lean#L123).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/257.lean, line 123](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/257.lean#L123).
+
+## `Erdos257.erdos_257.variants.finite_prime_weighted_support`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-25-000009&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-25-000009&version=1).
+
+> Let $b \ge 2$ be an integer and $A$ an infinite set of positive integers.
+> For a finite nonempty set of primes $P$, put $h_P(a)=\prod_{p\in P}p^{v_p(a)}$.
+> If
+>
+> $$
+> \sum_{a\in A}\frac{h_P(a)}{a(b^{h_P(a)}-1)}\lt \infty,
+> $$
+>
+> then $\sum_{a\in A}1/(b^a-1)$ is irrational. If a positive-integer host $H$
+> has this summable weighted cost at base $2$, the series
+> $\sum_{a\in A}1/(b^a-1)$ is irrational for every infinite subset $A\subseteq H$
+> and every integer base $b\ge 2$.
+>
+> Source: W. Cook, *Reciprocal Mersenne Subseries*, Theorem 1 and its
+> hereditary consequence:
+> https://github.com/wcook04/plectis-erdos/blob/6917e15ec4abc2623512254da93221e446eeb707/docs/papers/full-text/erdos257-mersenne-reasoning-surface.md
+>
+> [Lean adapter](https://github.com/wcook04/plectis-erdos-lean/blob/d1fe386ff1d6f6ca49bbad2e8a309fea2b58cb85/verification/FC257WeightedSupportCurrent/FC6528Solutions.lean#L23-L34)
+
+```lean
+theorem erdos_257.variants.finite_prime_weighted_support :
+    (∀ (b : ℕ) (A : Set ℕ), 2 ≤ b → 0 ∉ A → A.Infinite →
+      erdos_257.variants.finitePrimeWeighted b A →
+        Irrational (∑' a : ℕ,
+          Set.indicator A (fun a => (1 : ℝ) / ((b : ℝ) ^ a - 1)) a)) ∧
+    (∀ H : Set ℕ, 0 ∉ H → erdos_257.variants.finitePrimeWeighted 2 H →
+      ∀ A : Set ℕ, A ⊆ H → A.Infinite →
+        ∀ b : ℕ, 2 ≤ b →
+          Irrational (∑' a : ℕ,
+            Set.indicator A (fun a => (1 : ℝ) / ((b : ℝ) ^ a - 1)) a))
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/257.lean, line 184](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/257.lean#L184).
+
+## `Erdos257.erdos_257.variants.arbitrary_weight_mixed_support`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-25-000009&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-25-000009&version=1).
+
+> Let $E$ be a set of positive integers with summable finite-prime weighted
+> cost at base $2$, and let $V$ admit a `LogBudgetCover`. For every infinite
+> $A\subseteq E\cup V$ and every integer base $b\ge 2$, the series
+>
+> $$
+> \sum_{a\in A}\frac{1}{b^a-1}
+> $$
+>
+> is irrational. These sufficient support classes do not settle arbitrary infinite support.
+> The classical digit-block method is due to Erdős; the mixed cover formulation is
+> formalized in Cook's source, with priority unadjudicated.
+>
+> [Lean adapter](https://github.com/wcook04/plectis-erdos-lean/blob/d1fe386ff1d6f6ca49bbad2e8a309fea2b58cb85/verification/FC257WeightedSupportCurrent/FC6528Solutions.lean#L69-L82)
+
+```lean
+theorem erdos_257.variants.arbitrary_weight_mixed_support
+    (E V : Set ℕ) (hE0 : 0 ∉ E) (hE : erdos_257.variants.finitePrimeWeighted 2 E)
+    (D : LogBudgetCover V) :
+    ∀ A : Set ℕ, A ⊆ E ∪ V → A.Infinite → ∀ b : ℕ, 2 ≤ b →
+      Irrational (erdosSupportSeries b A)
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/257.lean, line 243](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/257.lean#L243).
 
 ## Depends on
 
@@ -109,5 +175,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/257.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/257.lean)
+- [FormalConjectures/ErdosProblems/257.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/257.lean)
 - [erdosproblems.com/257](https://www.erdosproblems.com/257)

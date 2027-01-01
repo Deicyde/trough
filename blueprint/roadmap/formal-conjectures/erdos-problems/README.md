@@ -1,10 +1,10 @@
 # Erdős problems
 
-The 1,111 problem files in [FormalConjectures/ErdosProblems](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems) that state a research or textbook statement, at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), one article each, in sections by hundreds of problem number.
+The 1,115 problem files in [FormalConjectures/ErdosProblems](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems) that state a research or textbook statement, at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), one article each, in sections by hundreds of problem number.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
-Formal Conjectures' [README for this folder](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/README.md) asks contributors to keep each docstring as close as possible to the problem's text on [erdosproblems.com](https://www.erdosproblems.com), and to copy it from the site's LaTeX. Each article links its problem's page there.
+Formal Conjectures' [README for this folder](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/ErdosProblems/README.md) asks contributors to keep each docstring as close as possible to the problem's text on [erdosproblems.com](https://www.erdosproblems.com), and to copy it from the site's LaTeX. Each article links its problem's page there.
 
 - [Problems 1 to 99](1-99/README.md)
 - [Problems 100 to 199](100-199/README.md)
@@ -19,5 +19,3 @@ Formal Conjectures' [README for this folder](https://github.com/google-deepmind/
 - [Problems 1000 to 1099](1000-1099/README.md)
 - [Problems 1100 to 1199](1100-1199/README.md)
 - [Problems 1200 to 1299](1200-1299/README.md)
-
-No article: 1 file here states no research or textbook statement: [Erdős Problem 293](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/ErdosProblems/293.lean).

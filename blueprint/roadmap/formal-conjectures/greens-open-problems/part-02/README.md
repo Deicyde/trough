@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Green's Open Problem 26 to Green's Open Problem 47
+# Green's Open Problem 23 to Green's Open Problem 44
 
+- [Green's Open Problem 23](greens-open-problem-23.md)
+- [Green's Open Problem 24](greens-open-problem-24.md)
+- [Green's Open Problem 25](greens-open-problem-25.md)
 - [Green's Open Problem 26](greens-open-problem-26.md)
 - [Green's Open Problem 27](greens-open-problem-27.md)
 - [Green's Open Problem 28](greens-open-problem-28.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Green's Open Problem 42](greens-open-problem-42.md)
 - [Ben Green's Open Problem 43](ben-greens-open-problem-43.md)
 - [Green's Open Problem 44](greens-open-problem-44.md)
-- [Ben Green's Open Problem 45](ben-greens-open-problem-45.md)
-- [Ben Green's Open Problem 46](ben-greens-open-problem-46.md)
-- [Green's Open Problem 47](greens-open-problem-47.md)

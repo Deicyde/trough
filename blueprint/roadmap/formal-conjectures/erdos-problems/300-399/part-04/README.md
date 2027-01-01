@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Erdős Problem 363 to Erdős Problem 385
+# Erdős Problem 363 to Erdős Problem 384
 
 - [Erdős Problem 363](erdos-problem-363.md)
 - [Erdős Problem 364](erdos-problem-364.md)
@@ -20,7 +20,7 @@ navigation: transparent
 - [Erdős Problem 376](erdos-problem-376.md)
 - [Erdős Problem 377](erdos-problem-377.md)
 - [Erdős Problem 379](erdos-problem-379.md)
+- [Erdős Problem 380](erdos-problem-380.md)
 - [Erdős Problem 382](erdos-problem-382.md)
 - [Erdős Problem 383](erdos-problem-383.md)
 - [Erdős Problem 384](erdos-problem-384.md)
-- [Erdős Problem 385](erdos-problem-385.md)

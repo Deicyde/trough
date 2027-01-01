@@ -4,7 +4,7 @@
 > from all problems without the `category research open` tag
 > (solved, test, API, etc.).
 
-*Quoted from [FormalConjectures/Subsets/FC100SolvedSet1.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Subsets/FC100SolvedSet1.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0.*
+*Quoted from [FormalConjectures/Subsets/FC100SolvedSet1.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Subsets/FC100SolvedSet1.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0.*
 
 The 100 statements the list names, numbered as it lists them, 94 of them linked to their problem's article; the 6 others, without an article here, are listed at the end.
 
@@ -12,20 +12,20 @@ The 100 statements the list names, numbered as it lists them, 94 of them linked 
 
 - [2. `WrittenOnTheWallII.GraphConjecture13.conjecture13` (research solved), in Written on the Wall II - Conjecture 13](../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-13.md)
 - [3. `OpenQuantumProblem35.ame_3_exists` (research solved), in Open Quantum Problem 35: existence of absolutely maximally entangled pure states](../../open-quantum-problems/open-quantum-problem-35-existence-of-absolutely.md)
-- [4. `LychrelNumbers.eventually_palindrome_base10` (API), in Lychrel numbers in base 10](../../wikipedia/part-07/lychrel-numbers-in-base-10.md)
+- [4. `LychrelNumbers.eventually_palindrome_base10` (API), in Lychrel numbers in base 10](../../wikipedia/part-08/lychrel-numbers-in-base-10.md)
 - [5. `Erdos42.example_maximal_sidon` (textbook), in Erdős Problem 42: Maximal Sidon Sets and Disjoint Difference Sets](../../erdos-problems/1-99/part-03/erdos-problem-42-maximal-sidon-sets-and-disjoint.md)
-- [6. `Mathoverflow75792.Reachable.complexity` (test), in Mathoverflow 75792](../../mathoverflow/mathoverflow-75792.md)
+- [6. `Mathoverflow75792.Reachable.complexity` (test), in Mathoverflow 75792](../../mathoverflow/part-01/mathoverflow-75792.md)
 - [7. `OeisA280831.a_0` (test), in The 1680-Conjecture](../../oeis/part-01/part-18/the-1680-conjecture.md)
 - [8. `Erdos141.first_three_odd_primes` (test), in Erdős Problem 141](../../erdos-problems/100-199/part-02/erdos-problem-141.md)
 - [9. `WrittenOnTheWallII.GraphConjecture33.conjecture33` (research solved), in Written on the Wall II - Conjecture 33](../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-33.md)
-- [10. `MonochromaticQuantumGraph.eqSystem4_has_solution_d2` (test), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-03/monochromatic-quantum-graphs-inherited-vertex-co.md)
+- [10. `MonochromaticQuantumGraph.eqSystem4_has_solution_d2` (test), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-04/monochromatic-quantum-graphs-inherited-vertex-co.md)
 - [11. `OeisA228828.a_2` (test), in Numbers $n$ such that $n^2 + \pi(n)$ is prime](../../oeis/part-01/part-14/numbers-n-such-that-n-2-pi-n-is-prime.md)
 - [12. `Erdos399.erdos_399.variants.cambie` (research solved), in Erdős Problem 399](../../erdos-problems/300-399/part-05/erdos-problem-399.md)
 - [13. `Erdos349.exists_t_for_k_disjoint_segments` (research solved), in Erdős Problem 349](../../erdos-problems/300-399/part-03/erdos-problem-349.md)
 - [14. `Erdos686.erdos_686.variants.four_three` (research solved), in Erdős Problem 686](../../erdos-problems/600-699/part-04/erdos-problem-686.md)
 - [15. `OpenQuantumProblem23.hasConstantOverlapSq_singleton` (test), in Open Quantum Problem 23: SIC-POVMs](../../open-quantum-problems/open-quantum-problem-23-sic-povms.md)
 - [17. `Erdos678.lcmInterval_lt_example3` (test), in Erdős Problem 678](../../erdos-problems/600-699/part-04/erdos-problem-678.md)
-- [18. `Gourevitch.gourevitch_series_identity` (research solved), in Gourevitch's series identity](../../papers/part-02/gourevitchs-series-identity.md)
+- [18. `Gourevitch.gourevitch_series_identity` (research solved), in Gourevitch's series identity](../../papers/part-03/gourevitchs-series-identity.md)
 - [19. `WrittenOnTheWallII.GraphConjecture16.conjecture16` (research solved), in Written on the Wall II - Conjecture 16](../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-16.md)
 - [20. `Erdos12.erdos_12.variants.erdos_sarkozy` (research solved), in Erdős Problem 12](../../erdos-problems/1-99/part-01/erdos-problem-12.md)
 - [21. `Mahler32.mahler_conjecture.variants.consequence` (textbook), in Mahler's 3/2 Problem](../../wikipedia/part-08/mahlers-3-2-problem.md)
@@ -33,11 +33,11 @@ The 100 statements the list names, numbered as it lists them, 94 of them linked 
 
 ## [Entries 23 to 43](part-02/README.md)
 
-- [23. `Kaplansky.UnitConjecture.counterexamples.ii` (research solved), in Kaplansky's Conjectures](../../wikipedia/part-06/kaplanskys-conjectures.md)
+- [23. `Kaplansky.UnitConjecture.counterexamples.ii` (research solved), in Kaplansky's Conjectures](../../wikipedia/part-07/kaplanskys-conjectures.md)
 - [24. `Erdos697.erdos_697.parts.i` (research solved), in Erdős Problem 697](../../erdos-problems/600-699/part-05/erdos-problem-697.md)
 - [25. `Erdos61.erdos_61.variants.bnss23` (research solved), in Erdős Problem 61 -- Erdős–Hajnal Conjecture](../../erdos-problems/1-99/part-03/erdos-problem-61-erdos-hajnal-conjecture.md)
 - [26. `Erdos968.erdos_968.variants.sum_abs_diff_isTheta_log_sq` (research solved), in Erdős Problem 968](../../erdos-problems/900-999/part-04/erdos-problem-968.md)
-- [27. `RamanujanTau.ramanujan_petersson` (research solved), in Ramanujan τ-function](../../wikipedia/part-10/ramanujan-function.md)
+- [27. `RamanujanTau.ramanujan_petersson` (research solved), in Ramanujan τ-function](../../wikipedia/part-11/ramanujan-function.md)
 - [28. `Green14.green_14_quadratic` (research solved), in Ben Green's Open Problem 14](../../greens-open-problems/part-01/ben-greens-open-problem-14.md)
 - [29. `Erdos1063.erdos_1063.variants.cambie_upper_bound` (research solved), in Erdős Problem 1063](../../erdos-problems/1000-1099/part-03/erdos-problem-1063.md)
 - [31. `Erdos697.density_exists` (research solved), in Erdős Problem 697](../../erdos-problems/600-699/part-05/erdos-problem-697.md)
@@ -51,7 +51,7 @@ The 100 statements the list names, numbered as it lists them, 94 of them linked 
 - [39. `Erdos41.erdos_41.variants.pairwise` (research solved), in Erdős Problem 41](../../erdos-problems/1-99/part-03/erdos-problem-41.md)
 - [40. `OeisA232174.a_2` (test), in Representations with prime conditions](../../oeis/part-01/part-15/representations-with-prime-conditions.md)
 - [41. `Erdos350.distinctSubsetSums_1_2` (test), in Erdős Problem 350](../../erdos-problems/300-399/part-03/erdos-problem-350.md)
-- [42. `Arxiv.«2602.05192».finiteAdditiveConvolution_monic'` (test), in First Proof, Theorem 4](../../arxiv/part-04/first-proof-theorem-4.md)
+- [42. `Arxiv.«2602.05192».finiteAdditiveConvolution_monic'` (test), in First Proof, Theorem 4](../../arxiv/part-06/first-proof-theorem-4.md)
 - [43. `Erdos295.erdos_295.variants.erdos_straus` (research solved), in Erdős Problem 295](../../erdos-problems/200-299/part-05/erdos-problem-295.md)
 
 ## [Entries 44 to 63](part-03/README.md)
@@ -69,26 +69,26 @@ The 100 statements the list names, numbered as it lists them, 94 of them linked 
 - [54. `Erdos17.isClusterPrime_97_isLeast_non_cluster` (test), in Erdős Problem 17](../../erdos-problems/1-99/part-01/erdos-problem-17.md)
 - [55. `BealConjecture.flt_of_beal_conjecture` (textbook), in Beal conjecture](../../wikipedia/part-01/beal-conjecture.md)
 - [56. `Arxiv.«1609.08688».maximalLength_ge_of_isSquare` (research solved), in The length of an $s$-increasing sequence of $r$-tuples](../../arxiv/part-01/the-length-of-an-s-increasing-sequence-of-r-tupl.md)
-- [57. `RiemannZetaValues.infinite_irrational_at_odd` (research solved), in Particular values of the Riemann zeta function](../../wikipedia/part-10/particular-values-of-the-riemann-zeta-function.md)
+- [57. `RiemannZetaValues.infinite_irrational_at_odd` (research solved), in Particular values of the Riemann zeta function](../../wikipedia/part-12/particular-values-of-the-riemann-zeta-function.md)
 - [58. `AgohGiuga.isWeakGiuga_iff_sum_primeFactors` (research solved), in Agoh-Giuga conjecture](../../wikipedia/part-01/agoh-giuga-conjecture.md)
 - [59. `OeisA6697.count_false_morphism` (API), in Subword complexity of the morphism a → aab, b → b](../../oeis/part-01/part-02/subword-complexity-of-the-morphism-a-aab-b-b.md)
-- [60. `Mathoverflow10799.μ_half_eq_uniform` (test), in Optimal monotone families for the discrete isoperimetric inequality](../../mathoverflow/optimal-monotone-families-for-the-discrete-isope.md)
-- [61. `OeisA67720.a_6` (test), in Conjectures associated with A067720](../../oeis/part-01/part-04/conjectures-associated-with-a067720.md)
+- [60. `Mathoverflow10799.μ_half_eq_uniform` (test), in Optimal monotone families for the discrete isoperimetric inequality](../../mathoverflow/part-01/optimal-monotone-families-for-the-discrete-isope.md)
+- [61. `OeisA67720.a_6` (test), in Conjectures associated with A067720](../../oeis/part-01/part-05/conjectures-associated-with-a067720.md)
 - [62. `OpenQuantumProblem13.Qubit.star_smul_mul_smul` (API), in Open Quantum Problem 13: Mutually unbiased bases](../../open-quantum-problems/open-quantum-problem-13-mutually-unbiased-bases.md)
 - [63. `Erdos920.erdos_920.variants.k_eq_3` (research solved), in Erdős Problem 920](../../erdos-problems/900-999/part-02/erdos-problem-920.md)
 
 ## [Entries 64 to 84](part-04/README.md)
 
 - [64. `Erdos26.erdos_26.variants.rusza` (research solved), in Erdős Problem 26](../../erdos-problems/1-99/part-02/erdos-problem-26.md)
-- [65. `InverseGalois.inverse_galois_problem.variants.symmetric_group` (research solved), in Inverse Galois problem](../../wikipedia/part-06/inverse-galois-problem.md)
+- [65. `InverseGalois.inverse_galois_problem.variants.symmetric_group` (research solved), in Inverse Galois problem](../../wikipedia/part-07/inverse-galois-problem.md)
 - [66. `Erdos1067.erdos_1067.variants.infinite_edge_connectivity` (research solved), in Erdős Problem 1067](../../erdos-problems/1000-1099/part-04/erdos-problem-1067.md)
 - [67. `Erdos1074.erdos_1074.variants.EHSNumbers_init` (test), in Erdős Problem 1074](../../erdos-problems/1000-1099/part-04/erdos-problem-1074.md)
 - [68. `Erdos26.not_isThick_of_finite` (test), in Erdős Problem 26](../../erdos-problems/1-99/part-02/erdos-problem-26.md)
 - [69. `Erdos50.erdos_50_schoenberg` (research solved), in Erdős Problem 50](../../erdos-problems/1-99/part-03/erdos-problem-50.md)
 - [70. `Erdos951.erdos_951.variants.isBeurlingPrimes` (API), in Erdős Problem 951](../../erdos-problems/900-999/part-03/erdos-problem-951.md)
-- [71. `Erdos965.erdos_965.variants.generalization` (research solved), in Erdős Problem 965](../../erdos-problems/900-999/part-03/erdos-problem-965.md)
+- [71. `Erdos965.erdos_965.variants.generalization` (research solved), in Erdős Problem 965](../../erdos-problems/900-999/part-04/erdos-problem-965.md)
 - [72. `Erdos985.erdos_985.variants.two_three_five_primitive_root` (research solved), in Erdős Problem 985](../../erdos-problems/900-999/part-04/erdos-problem-985.md)
-- [73. `PellNumbers.pellNumber_two` (test), in Infinitude of Pell number primes](../../wikipedia/part-09/infinitude-of-pell-number-primes.md)
+- [73. `PellNumbers.pellNumber_two` (test), in Infinitude of Pell number primes](../../wikipedia/part-10/infinitude-of-pell-number-primes.md)
 - [75. `BusyBeaver.sanity_check` (API), in Busy Beaver](../../wikipedia/part-02/busy-beaver.md)
 - [76. `OpenQuantumProblem13.Qubit.firstCol_normSq` (API), in Open Quantum Problem 13: Mutually unbiased bases](../../open-quantum-problems/open-quantum-problem-13-mutually-unbiased-bases.md)
 - [77. `Erdos263.erdos_263.variants.sub_doubly_exponential` (research solved), in Erdős Problem 263](../../erdos-problems/200-299/part-04/erdos-problem-263.md)
@@ -109,12 +109,12 @@ The 100 statements the list names, numbered as it lists them, 94 of them linked 
 - [91. `Erdos494.erdos_494.variants.product` (research solved), in Erdős Problem 494](../../erdos-problems/400-499/part-05/erdos-problem-494.md)
 - [92. `Green29.green_29.variant` (research solved), in Ben Green's Open Problem 29](../../greens-open-problems/part-02/ben-greens-open-problem-29.md)
 - [93. `Erdos865.erdos_865.variants.k2` (research solved), in Erdős Problem 865](../../erdos-problems/800-899/part-04/erdos-problem-865.md)
-- [94. `Hadamard.HadamardConjecture.variants.first_cases` (research solved), in Hadamard's conjecture](../../wikipedia/part-05/hadamards-conjecture.md)
-- [95. `Mathoverflow10799.boundaryCount_univ` (test), in Optimal monotone families for the discrete isoperimetric inequality](../../mathoverflow/optimal-monotone-families-for-the-discrete-isope.md)
+- [94. `Hadamard.HadamardConjecture.variants.first_cases` (research solved), in Hadamard's conjecture](../../wikipedia/part-06/hadamards-conjecture.md)
+- [95. `Mathoverflow10799.boundaryCount_univ` (test), in Optimal monotone families for the discrete isoperimetric inequality](../../mathoverflow/part-01/optimal-monotone-families-for-the-discrete-isope.md)
 - [96. `Erdos457.erdos_457` (research solved), in Erdős Problem 457](../../erdos-problems/400-499/part-03/erdos-problem-457.md)
 - [97. `OpenQuantumProblem23.bb84Family_not_isSICFamily` (test), in Open Quantum Problem 23: SIC-POVMs](../../open-quantum-problems/open-quantum-problem-23-sic-povms.md)
 - [98. `Green32.hasGap_empty` (test), in Green's Open Problem 32](../../greens-open-problems/part-02/greens-open-problem-32.md)
 - [99. `Erdos1052.isUnitaryPerfect_60` (test), in Erdős Problem 1052](../../erdos-problems/1000-1099/part-03/erdos-problem-1052.md)
-- [100. `OeisA67720.a_1` (test), in Conjectures associated with A067720](../../oeis/part-01/part-04/conjectures-associated-with-a067720.md)
+- [100. `OeisA67720.a_1` (test), in Conjectures associated with A067720](../../oeis/part-01/part-05/conjectures-associated-with-a067720.md)
 
-Without an article here: 1. `WrittenOnTheWallII.Test.petersen_size` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/WrittenOnTheWallII/Test.lean)), 16. `WrittenOnTheWallII.Test.house_radius` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/WrittenOnTheWallII/Test.lean)), 30. `WrittenOnTheWallII.Test.petersen_residue` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/WrittenOnTheWallII/Test.lean)), 74. `WrittenOnTheWallII.Test.C6_size` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/WrittenOnTheWallII/Test.lean)), 88. `WrittenOnTheWallII.Test.petersen_szeged` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/WrittenOnTheWallII/Test.lean)), 89. `WrittenOnTheWallII.Test.petersen_radius` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/WrittenOnTheWallII/Test.lean)).
+Without an article here: 1. `WrittenOnTheWallII.Test.petersen_size` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/WrittenOnTheWallII/Test.lean)), 16. `WrittenOnTheWallII.Test.house_radius` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/WrittenOnTheWallII/Test.lean)), 30. `WrittenOnTheWallII.Test.petersen_residue` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/WrittenOnTheWallII/Test.lean)), 74. `WrittenOnTheWallII.Test.C6_size` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/WrittenOnTheWallII/Test.lean)), 88. `WrittenOnTheWallII.Test.petersen_szeged` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/WrittenOnTheWallII/Test.lean)), 89. `WrittenOnTheWallII.Test.petersen_radius` (test, in [FormalConjectures/WrittenOnTheWallII/Test.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/WrittenOnTheWallII/Test.lean)).

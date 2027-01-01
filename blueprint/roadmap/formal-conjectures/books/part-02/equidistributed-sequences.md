@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Equidistribution.isAccumulationPoint_exists_subsequence_tendsto, Equidistribution.isEquidistributedModuloOne_three_halves_pow, Equidistribution.isEquidistributedModuloOne_transcendental_three_halves_pow, Equidistribution.isAccumulationPoint_three_halves_pow_infinite, Equidistribution.isAccumulationPoint_three_halves_pow
+lean: Equidistribution.isAccumulationPoint_exists_subsequence_tendsto, Equidistribution.isEquidistributedModuloOne_three_halves_pow, Equidistribution.isEquidistributedModuloOne_three_halves_pow_iff_dyadic, Equidistribution.isAccumulationPoint_three_halves_pow_eq_Icc_of_equidistributed, Equidistribution.isEquidistributedModuloOne_transcendental_three_halves_pow, Equidistribution.isAccumulationPoint_three_halves_pow_infinite, Equidistribution.isAccumulationPoint_three_halves_pow
 statement: formalized
 ---
 
@@ -21,9 +21,9 @@ statement: formalized
 >   - [Pol79] Pollington, Andrew Douglas. "On the density of sequence $\{n_ {k}\xi\} $."
 >     Illinois Journal of Mathematics 23.4 (1979): 511-515.
 
-*Quoted from [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 5 research or textbook statements: 2 open, 2 solved and 1 textbook result. It also has 1 test statement and 1 API statement, counted here but not shown.
+The file states 7 research or textbook statements: 2 open, 2 solved and 3 textbook results. It also has 1 test statement and 3 API statements, counted here but not shown.
 
 ## `Equidistribution.isAccumulationPoint_exists_subsequence_tendsto`
 
@@ -38,20 +38,53 @@ theorem isAccumulationPoint_exists_subsequence_tendsto
     ∃ (u : ℕ → ℕ), StrictMono u ∧ Filter.atTop.Tendsto (s ∘ u) (𝓝 x)
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L56).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L62).
 
 ## `Equidistribution.isEquidistributedModuloOne_three_halves_pow`
 
 Open: stated without proof.
 
-> The sequence `(3/2)^n` is equidistributed modulo `1`.
+> The sequence $(3/2)^n$ is equidistributed modulo $1$ (Kuipers–Niederreiter, Chapter 1,
+> after Corollary 4.2). This would force every point of $[0,1]$ to be an accumulation point.
 
 ```lean
 theorem isEquidistributedModuloOne_three_halves_pow :
     IsEquidistributedModuloOne (fun n => (3 / 2 : ℝ)^n)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L81).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 86](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L86).
+
+## `Equidistribution.isEquidistributedModuloOne_three_halves_pow_iff_dyadic`
+
+Textbook result, proved here.
+
+> Equidistribution of $(3/2)^n$ is equivalent to testing the residues of $3^n$ modulo
+> $2^n$ at all dyadic thresholds in $[0,1]$.
+
+```lean
+theorem isEquidistributedModuloOne_three_halves_pow_iff_dyadic :
+    (type_of% isEquidistributedModuloOne_three_halves_pow) ↔
+      ∀ k a : ℕ, a ≤ 2 ^ k →
+        Tendsto (fun N : ℕ => (((Finset.range N).filter fun n =>
+          2 ^ k * (3 ^ n % 2 ^ n) ≤ a * 2 ^ n).card : ℝ) / N) atTop (𝓝 ((a : ℝ) / 2 ^ k))
+```
+
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L106).
+
+## `Equidistribution.isAccumulationPoint_three_halves_pow_eq_Icc_of_equidistributed`
+
+Textbook result, proved here.
+
+> Equidistribution of $(3/2)^n$ would give every point of $[0,1]$ as an accumulation
+> point of its fractional parts, including both endpoints.
+
+```lean
+theorem isAccumulationPoint_three_halves_pow_eq_Icc_of_equidistributed
+    (h : type_of% isEquidistributedModuloOne_three_halves_pow) :
+    {x | IsAccumulationPoint x (fun n => Int.fract <| (3 / 2 : ℝ)^n)} = Icc 0 1
+```
+
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [54 General topology](../../by-subject/part-02/54-general-topology/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L118).
 
 ## `Equidistribution.isEquidistributedModuloOne_transcendental_three_halves_pow`
 
@@ -73,7 +106,7 @@ theorem isEquidistributedModuloOne_transcendental_three_halves_pow :
       IsEquidistributedModuloOne (fun n ↦ x * (3 / 2 : ℝ) ^ n)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L96).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 160](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L160).
 
 ## `Equidistribution.isAccumulationPoint_three_halves_pow_infinite`
 
@@ -86,7 +119,7 @@ theorem isAccumulationPoint_three_halves_pow_infinite :
     {x | IsAccumulationPoint x (fun n => Int.fract <| (3 / 2 : ℝ)^n)}.Infinite
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L106).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 170](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L170).
 
 ## `Equidistribution.isAccumulationPoint_three_halves_pow`
 
@@ -100,7 +133,7 @@ theorem isAccumulationPoint_three_halves_pow :
       (fun n => Int.fract <| (3 / 2 : ℝ)^n)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 116](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L116).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean, line 180](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L180).
 
 ## Depends on
 
@@ -108,5 +141,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean)
+- [FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean)
 - [Uniform Distribution of Sequences](https://store.doverpublications.com/products/9780486149998)

@@ -1,0 +1,38 @@
+---
+declaration: theorem
+origin: cited
+lean: Mathoverflow510795.basin_densities
+statement: formalized
+---
+
+# Natural densities of balanced-ternary support orbits
+
+> *References:*
+> - [Butterfly, MathOverflow 510795](https://mathoverflow.net/questions/510795)
+
+*Quoted from [FormalConjectures/Mathoverflow/510795.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Mathoverflow/510795.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
+
+The file states 1 research or textbook statement: 1 open. It also has 1 test statement, counted here but not shown.
+
+## `Mathoverflow510795.basin_densities`
+
+Open: stated without proof.
+
+> Does each of the four nontrivial basins have a natural density?
+
+```lean
+theorem basin_densities :
+    ∀ C ∈ ({ {2, 3}, {6}, {7}, {14, 15} } : Set (Set ℕ)),
+      ∃ d : ℝ, Tendsto (fun N : ℕ ↦ (basinCount C N : ℝ) / N) atTop (𝓝 d)
+```
+
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [37 Dynamical systems and ergodic theory](../../by-subject/part-02/37-dynamical-systems-and-ergodic-theory/README.md). Declared in [FormalConjectures/Mathoverflow/510795.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Mathoverflow/510795.lean#L50).
+
+## Depends on
+
+No dependencies are recorded: this chapter reads Formal Conjectures' source text without running Lean, which edges between statements need.
+
+## Sources
+
+- [FormalConjectures/Mathoverflow/510795.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/Mathoverflow/510795.lean)
+- [Butterfly, MathOverflow 510795](https://mathoverflow.net/questions/510795)

@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: OpenQuantumProblem13.mutuallyUnbiasedBases_dim2, OpenQuantumProblem13.mutuallyUnbiasedBases_dim6_bounds, OpenQuantumProblem13.mutuallyUnbiasedBases_dim6_bounds.variants.upper_five, OpenQuantumProblem13.mutuallyUnbiasedBases_dim6, OpenQuantumProblem13.mutuallyUnbiasedBases_dim10, OpenQuantumProblem13.mutuallyUnbiasedBases_dim12, OpenQuantumProblem13.mutuallyUnbiasedBases_dim14, OpenQuantumProblem13.mutuallyUnbiasedBases_dim15, OpenQuantumProblem13.mutuallyUnbiasedBases
+lean: OpenQuantumProblem13.mutuallyUnbiasedBases_dim2, OpenQuantumProblem13.mutuallyUnbiasedBases_dim6_bounds, OpenQuantumProblem13.mutuallyUnbiasedBases_dim6_bounds.variants.upper_five, OpenQuantumProblem13.mutuallyUnbiasedBases_dim6_bounds.variants.upper_five_orthonormalBasis, OpenQuantumProblem13.mutuallyUnbiasedBases_dim6, OpenQuantumProblem13.mutuallyUnbiasedBases_dim10, OpenQuantumProblem13.mutuallyUnbiasedBases_dim12, OpenQuantumProblem13.mutuallyUnbiasedBases_dim14, OpenQuantumProblem13.mutuallyUnbiasedBases_dim15, OpenQuantumProblem13.mutuallyUnbiasedBases
 statement: formalized
 ---
 
@@ -119,9 +119,9 @@ statement: formalized
 >
 > This is why the theorem `mutuallyUnbiasedBases_dim6` is marked as an open research statement.
 
-*Quoted from [FormalConjectures/OpenQuantumProblems/13.lean](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [b6fe7d85](https://github.com/google-deepmind/formal-conjectures/tree/b6fe7d859c0423d83266ac31f855021101e0bb55), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OpenQuantumProblems/13.lean](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [df4a6158](https://github.com/google-deepmind/formal-conjectures/tree/df4a61587f72e639ee1272640a60f3de749c0c66), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 9 research or textbook statements: 6 open and 3 solved. It also has 2 test statements and 30 API statements, counted here but not shown.
+The file states 10 research or textbook statements: 6 open and 4 solved. It also has 3 test statements and 33 API statements, counted here but not shown.
 
 ## `OpenQuantumProblem13.mutuallyUnbiasedBases_dim2`
 
@@ -133,7 +133,7 @@ Proved here.
 theorem mutuallyUnbiasedBases_dim2 : IsMaxMUBCount 2 3
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 563](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean#L563).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 563](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean#L563).
 
 ## `OpenQuantumProblem13.mutuallyUnbiasedBases_dim6_bounds`
 
@@ -147,7 +147,7 @@ theorem mutuallyUnbiasedBases_dim6_bounds :
     HasMUBs 6 3 ∧ ∀ m : ℕ, HasMUBs 6 m → m ≤ 7
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 571](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean#L571).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 571](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean#L571).
 
 ## `OpenQuantumProblem13.mutuallyUnbiasedBases_dim6_bounds.variants.upper_five`
 
@@ -156,14 +156,33 @@ Solved: stated here; a Lean proof is at [https://github.com/openai/math/blob/adc
 > The upper bound $\mu(6) \le 5$: every family of mutually unbiased bases in $\mathbb{C}^6$
 > has at most five members. This was proved by an internal OpenAI model in September 2026
 > [OAI26a]; see the linked Lean proof. That proof represents each basis as an `OrthonormalBasis`
-> of `EuclideanSpace ℂ (Fin 6)`, which corresponds to the columns of a unitary matrix here.
+> of `EuclideanSpace ℂ (Fin 6)`, which corresponds to the columns of a unitary matrix here; see
+> `mutuallyUnbiasedBases_dim6_upper_five_of_orthonormalBasis`.
 
 ```lean
 theorem mutuallyUnbiasedBases_dim6_bounds.variants.upper_five :
     ∀ m : ℕ, HasMUBs 6 m → m ≤ 5
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 582](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean#L582).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 583](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean#L583).
+
+## `OpenQuantumProblem13.mutuallyUnbiasedBases_dim6_bounds.variants.upper_five_orthonormalBasis`
+
+Solved: stated here without proof.
+
+> The bound $\mu(6) \le 5$ in the form proved in [OAI26a]: a family of orthonormal bases of
+> `EuclideanSpace ℂ (Fin 6)`, in which any two vectors from different bases have an inner product
+> of squared norm $1 / 6$, has at most five members. This is the second part of the linked
+> theorem, with OpenAI's `Attainable` and `IsMUBFamily` unfolded.
+
+```lean
+theorem mutuallyUnbiasedBases_dim6_bounds.variants.upper_five_orthonormalBasis :
+    ∀ n : ℕ, (∃ B : Fin n → OrthonormalBasis (Fin 6) ℂ (EuclideanSpace ℂ (Fin 6)),
+      ∀ r s, r ≠ s → ∀ i j, Complex.normSq (inner ℂ (B r i) (B s j)) = (1 : ℝ) / 6) →
+      n ≤ 5
+```
+
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 592](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean#L592).
 
 ## `OpenQuantumProblem13.mutuallyUnbiasedBases_dim6`
 
@@ -177,7 +196,7 @@ theorem mutuallyUnbiasedBases_dim6 :
     IsMaxMUBCount 6 (mutuallyUnbiasedBases_dim6.answer)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 593](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean#L593).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 647](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean#L647).
 
 ## `OpenQuantumProblem13.mutuallyUnbiasedBases_dim10`
 
@@ -191,7 +210,7 @@ theorem mutuallyUnbiasedBases_dim10 :
     IsMaxMUBCount 10 (mutuallyUnbiasedBases_dim10.answer)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 602](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean#L602).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 656](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean#L656).
 
 ## `OpenQuantumProblem13.mutuallyUnbiasedBases_dim12`
 
@@ -205,7 +224,7 @@ theorem mutuallyUnbiasedBases_dim12 :
     IsMaxMUBCount 12 (mutuallyUnbiasedBases_dim12.answer)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 611](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean#L611).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 665](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean#L665).
 
 ## `OpenQuantumProblem13.mutuallyUnbiasedBases_dim14`
 
@@ -219,7 +238,7 @@ theorem mutuallyUnbiasedBases_dim14 :
     IsMaxMUBCount 14 (mutuallyUnbiasedBases_dim14.answer)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 620](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean#L620).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 674](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean#L674).
 
 ## `OpenQuantumProblem13.mutuallyUnbiasedBases_dim15`
 
@@ -233,7 +252,7 @@ theorem mutuallyUnbiasedBases_dim15 :
     IsMaxMUBCount 15 (mutuallyUnbiasedBases_dim15.answer)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 629](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean#L629).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 683](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean#L683).
 
 ## `OpenQuantumProblem13.mutuallyUnbiasedBases`
 
@@ -247,7 +266,7 @@ theorem mutuallyUnbiasedBases (d : ℕ) (hd : 2 ≤ d) :
     IsMaxMUBCount d (mutuallyUnbiasedBases.answer d)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 638](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean#L638).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../by-subject/part-03/81-quantum-theory/README.md), [94 Information and communication, circuits](../by-subject/part-03/94-information-and-communication-circuits/README.md). Declared in [FormalConjectures/OpenQuantumProblems/13.lean, line 692](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean#L692).
 
 ## Depends on
 
@@ -255,5 +274,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OpenQuantumProblems/13.lean at b6fe7d85](https://github.com/google-deepmind/formal-conjectures/blob/b6fe7d859c0423d83266ac31f855021101e0bb55/FormalConjectures/OpenQuantumProblems/13.lean)
+- [FormalConjectures/OpenQuantumProblems/13.lean at df4a6158](https://github.com/google-deepmind/formal-conjectures/blob/df4a61587f72e639ee1272640a60f3de749c0c66/FormalConjectures/OpenQuantumProblems/13.lean)
 - [https://oqp.iqoqi.oeaw.ac.at/mutually-unbiased-bases](https://oqp.iqoqi.oeaw.ac.at/mutually-unbiased-bases)

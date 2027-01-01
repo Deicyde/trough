@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Normalized convolution of… to Twin primes of the form $(3^n -…
+# Hanna's exponential series for… to Integrality and…
 
+- [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+k}$](../../../../../oeis/part-01/part-12/hannas-exponential-series-for-binom-n-k-1-k-k-2-2.md)
+- [Number of odd primes between $n^2$ and $(n+1)^2$ with $(n/p) = 1$](../../../../../oeis/part-01/part-12/number-of-odd-primes-between-n-2-and-n-1-2-with.md)
+- [Number of $0 \le k < n$ such that $n + k$ and $n + k^2$ are both prime](../../../../../oeis/part-01/part-12/number-of-0-le-k-n-such-that-n-k-and-n-k-2-are-b.md)
+- [Coefficients of $\prod_{k>0} (1 - x^k/k!)$](../../../../../oeis/part-01/part-12/coefficients-of-prod-k-0-1-x-k-k.md)
+- [Number of ways to write $n = x + y$ ($0 < x < y < n$) with $6x \pm 1$ and $6y \pm 1$ prime](../../../../../oeis/part-01/part-12/number-of-ways-to-write-n-x-y-0-x-y-n-with-6x-pm.md)
 - [Normalized convolution of $\binom{6k}{3k}\binom{3k}{k}$](../../../../../oeis/part-01/part-12/normalized-convolution-of-binom-6k-3k-binom-3k-k.md)
 - [Primorial squared plus one](../../../../../oeis/part-01/part-12/primorial-squared-plus-one.md)
 - [Sequence $a(n) = n + \lfloor n r / t \rfloor + \lfloor n s / t \rfloor$](../../../../../oeis/part-01/part-12/sequence-a-n-n-lfloor-n-r-t-rfloor-lfloor-n-s-t.md)
@@ -17,10 +22,5 @@ navigation: transparent
 - [Lerch quotients of odd primes](../../../../../oeis/part-01/part-12/lerch-quotients-of-odd-primes.md)
 - [Position of $n$-th partial sum of the harmonic series when jointly ranked with $\{\log(k+1)\}$](../../../../../oeis/part-01/part-12/position-of-n-th-partial-sum-of-the-harmonic-ser.md)
 - [Expansion of $\sum_{n \ge 0} \frac{(3n)!}{n!^3} \frac{x^{2n}}{(1-x)^{3n+1}}$](../../../../../oeis/part-01/part-12/expansion-of-sum-n-ge-0-frac-3n-n-3-frac-x-2n-1.md)
-- [Least integer $m > 1$ dividing no sum of two distinct primorials up to $P_n$](../../../../../oeis/part-01/part-12/least-integer-m-1-dividing-no-sum-of-two-distinc.md)
-- [Integrality and supercongruences of the factorial ratio $\frac{(6n)! n!}{(3n)! (2n)!^2}$](../../../../../oeis/part-01/part-12/integrality-and-supercongruences-of-the-factoria.md)
-- [Sequence $\frac{(8n)! n!}{(4n)! (3n)! (2n)!}$](../../../../../oeis/part-01/part-12/sequence-frac-8n-n-4n-3n-2n.md)
-- [Balanced walks on a 4-dimensional cubic lattice with neighbor steps](../../../../../oeis/part-01/part-13/balanced-walks-on-a-4-dimensional-cubic-lattice.md)
-- [Partial sums of $(-1)^{k - \Omega(k)}$](../../../../../oeis/part-01/part-13/partial-sums-of-1-k-omega-k.md)
-- [Remainder of $2^{n+2}$ modulo $n$](../../../../../oeis/part-01/part-13/remainder-of-2-n-2-modulo-n.md)
-- [Twin primes of the form $(3^n - k) 2^n \pm 1$](../../../../../oeis/part-01/part-13/twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
+- [Least integer $m > 1$ dividing no sum of two distinct primorials up to $P_n$](../../../../../oeis/part-01/part-13/least-integer-m-1-dividing-no-sum-of-two-distinc.md)
+- [Integrality and supercongruences of the factorial ratio $\frac{(6n)! n!}{(3n)! (2n)!^2}$](../../../../../oeis/part-01/part-13/integrality-and-supercongruences-of-the-factoria.md)
