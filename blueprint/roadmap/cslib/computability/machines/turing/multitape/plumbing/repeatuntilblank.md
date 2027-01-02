@@ -7,7 +7,7 @@ proof: formalized
 
 # Repeating a machine until a tape goes blank
 
-`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RepeatUntilBlank`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean), by Christian Reitwiessner.
+`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RepeatUntilBlank`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean), by Christian Reitwiessner, Aviv Bar Natan.
 
 > `repeatUntilBlank i tm` runs `tm` repeatedly. After each round it reads the cell under the head of
 > work tape `i` and halts if that cell is blank. Each round of a `Turing.MultiTapeTM.TransformsTapes`
@@ -18,9 +18,9 @@ proof: formalized
 >
 > * `Turing.MultiTapeTM.transformsTapes_repeatUntilBlank`: a loop invariant preserved by every round
 >   gives a specification of `repeatUntilBlank i tm`, with time bound `(rounds + 1) * (t + 1)` and
->   space bound `2 * k * s + k`.
+>   the heads within the same cells as in every round.
 
-`Turing.MultiTapeTM.RepeatUntilBlank.blankTest` (definition, [line 34](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean#L34))
+`Turing.MultiTapeTM.RepeatUntilBlank.blankTest` (definition, [line 32](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean#L32))
 
 > The test of tape `i`: it halts if the cell under the head of tape `i` is blank and otherwise
 > stays in its only state, moving no head.
@@ -29,7 +29,7 @@ proof: formalized
 public def RepeatUntilBlank.blankTest (i : Fin k) : MultiTapeTM k Symbol Unit
 ```
 
-`Turing.MultiTapeTM.repeatUntilBlank` (abbreviation, [line 41](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean#L41))
+`Turing.MultiTapeTM.repeatUntilBlank` (abbreviation, [line 39](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean#L39))
 
 > `tm` combined with the test of tape `i`: halting of `tm` goes to the test, which halts the loop
 > if the cell under the head of tape `i` is blank and otherwise restarts `tm`.
@@ -39,38 +39,35 @@ public noncomputable abbrev repeatUntilBlank (i : Fin k) (tm : MultiTapeTM k Sym
     MultiTapeTM k Symbol (State ⊕ Unit)
 ```
 
-`Turing.MultiTapeTM.transformsTapes_repeatUntilBlank` (theorem, [line 99](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean#L99))
+`Turing.MultiTapeTM.transformsTapes_repeatUntilBlank` (theorem, [line 85](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean#L85))
 
 > Let `P n` be a loop invariant after `n` rounds, on the words on the tapes and the word emitted
 > so far. If each round `n < rounds` takes `P n` to `P (n + 1)` and leaves tape `i` non-empty, and
 > the round after that takes `P rounds` to `R` and empties tape `i`, then `repeatUntilBlank i tm`
 > takes `P 0` to `R`.
 >
-> Each of the `rounds + 1` rounds takes at most `t + 1` steps. No head leaves `[-s, s]`, since every
-> round starts with all heads at cell `0` and uses at most `s` cells.
+> Each of the `rounds + 1` rounds takes at most `t + 1` steps. Every round keeps the heads within
+> `cells`, so the whole loop does.
 
 ```lean
 public theorem transformsTapes_repeatUntilBlank (i : Fin k) {tm : MultiTapeTM k Symbol State}
     {P : ℕ → (input : List Symbol) → (Fin k → List Symbol) → List Symbol → Prop}
-    {R : (input : List Symbol) → (Fin k → List Symbol) → List Symbol → Prop} {rounds t s : ℕ}
+    {R : (input : List Symbol) → (Fin k → List Symbol) → List Symbol → Prop} {rounds t : ℕ}
+    {cells : Fin k → Finset ℤ}
     (hround : ∀ n < rounds, ∀ emitted, TransformsTapes tm (fun input ws => P n input ws emitted)
-      (fun input _ ws' e => P (n + 1) input ws' (emitted ++ e) ∧ ws' i ≠ []) t s)
+      (fun input _ ws' e => P (n + 1) input ws' (emitted ++ e) ∧ ws' i ≠ []) t cells)
     (hstop : ∀ emitted, TransformsTapes tm (fun input ws => P rounds input ws emitted)
-      (fun input _ ws' e => R input ws' (emitted ++ e) ∧ ws' i = []) t s) :
+      (fun input _ ws' e => R input ws' (emitted ++ e) ∧ ws' i = []) t cells) :
     TransformsTapes (repeatUntilBlank i tm) (fun input ws => P 0 input ws [])
       (fun input _ ws' emitted => R input ws' emitted)
-      ((rounds + 1) * (t + 1)) (2 * k * s + k)
+      ((rounds + 1) * (t + 1)) cells
 ```
 
 ## Depends on
 
 - [Machines as transformers of tape words](transformstapes.md)
 
-## Proof depends on
-
-- [Head movement along run paths](../tapelemmas.md)
-
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RepeatUntilBlank.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RepeatUntilBlank.json)

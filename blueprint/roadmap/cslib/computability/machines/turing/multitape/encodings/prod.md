@@ -7,7 +7,7 @@ proof: formalized
 
 # Complexity of pairs
 
-`Cslib.Computability.Machines.Turing.MultiTape.Encodings.Prod`, in [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean), by Christian Reitwiessner.
+`Cslib.Computability.Machines.Turing.MultiTape.Encodings.Prod`, in [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean), by Christian Reitwiessner.
 
 > The components of a pair and the first component of a dependent pair are obtained from the code of
 > the pair in linear time and zero space, independently of the encodings of the components. A pair
@@ -22,7 +22,7 @@ proof: formalized
 >   computable dependent pair.
 > * `Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_mk`: pairing two computable functions.
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_fst` (theorem, [line 39](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean#L39))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_fst` (theorem, [line 39](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean#L39))
 
 > The first component of a computable pair is computable within the same bounds.
 
@@ -33,7 +33,7 @@ theorem ComputableInTimeAndSpace.prod_fst {f : γ → α × β} {encIn : γ ↪ 
     ComputableInTimeAndSpace (fun x => (f x).1) encIn enc₁ t s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_snd` (theorem, [line 46](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean#L46))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_snd` (theorem, [line 46](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean#L46))
 
 > The second component of a computable pair is computable within the same bounds.
 
@@ -44,7 +44,7 @@ theorem ComputableInTimeAndSpace.prod_snd {f : γ → α × β} {encIn : γ ↪ 
     ComputableInTimeAndSpace (fun x => (f x).2) encIn enc₂ t s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.sigma_fst` (theorem, [line 53](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean#L53))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.sigma_fst` (theorem, [line 53](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean#L53))
 
 > The first component of a computable dependent pair is computable within the same bounds.
 
@@ -56,10 +56,10 @@ theorem ComputableInTimeAndSpace.sigma_fst {δ : α → Type*} {encδ : ∀ a, �
     ComputableInTimeAndSpace (fun x => (f x).1) encIn enc₁ t s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_mk` (theorem, [line 63](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean#L63))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.prod_mk` (theorem, [line 63](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean#L63))
 
 > Pairing two computable functions is computable in time `4 * t₁ + t₂ + 4` and space
-> `3 * (s₁ + s₂)`: the first machine runs with its output delimited, the input is rewound, and the
+> `s₁ + s₂`: the first machine runs with its output delimited, the input is rewound, and the
 > second machine appends its output.
 
 ```lean
@@ -67,7 +67,7 @@ theorem ComputableInTimeAndSpace.prod_mk {f₁ : γ → α} {f₂ : γ → β} {
     {t₁ t₂ s₁ s₂ : γ → ℕ} (h₁ : ComputableInTimeAndSpace f₁ encIn enc₁ t₁ s₁)
     (h₂ : ComputableInTimeAndSpace f₂ encIn enc₂ t₂ s₂) :
     ComputableInTimeAndSpace (fun x => (f₁ x, f₂ x)) encIn (encProd enc₁ enc₂)
-      (fun x => 4 * t₁ x + t₂ x + 4) (fun x => 3 * (s₁ x + s₂ x))
+      (fun x => 4 * t₁ x + t₂ x + 4) (fun x => s₁ x + s₂ x)
 ```
 
 ## Depends on
@@ -82,5 +82,5 @@ theorem ComputableInTimeAndSpace.prod_mk {f₁ : γ → α} {f₂ : γ → β} {
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Prod.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Encodings.Prod.json)

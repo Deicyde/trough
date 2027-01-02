@@ -7,7 +7,7 @@ proof: formalized
 
 # Complexity of basic operations on natural numbers
 
-`Cslib.Computability.Machines.Turing.MultiTape.Encodings.Nat`, in [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean), by Christian Reitwiessner.
+`Cslib.Computability.Machines.Turing.MultiTape.Encodings.Nat`, in [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean), by Christian Reitwiessner.
 
 > Relative to the binary encoding `Cslib.Encoding.encNat`, which has the least significant bit
 > first, the successor, the predecessor, halving, the parity and the test for zero are computable in
@@ -38,7 +38,7 @@ proof: formalized
 
 > ### The successor on codes
 
-`Cslib.Encoding.bitsSucc` (definition, [line 53](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L53))
+`Cslib.Encoding.bitsSucc` (definition, [line 53](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L53))
 
 > The successor on binary words, least significant bit first.
 
@@ -46,13 +46,13 @@ proof: formalized
 def bitsSucc : List Bool → List Bool
 ```
 
-`Cslib.Encoding.length_bitsSucc_le` (theorem, [line 58](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L58))
+`Cslib.Encoding.length_bitsSucc_le` (theorem, [line 58](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L58))
 
 ```lean
 theorem length_bitsSucc_le (w : List Bool) : (bitsSucc w).length ≤ w.length + 1
 ```
 
-`Cslib.Encoding.bitsSucc_encNat` (theorem, [line 62](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L62))
+`Cslib.Encoding.bitsSucc_encNat` (theorem, [line 62](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L62))
 
 > `bitsSucc` is the successor on codes of natural numbers.
 
@@ -62,7 +62,7 @@ theorem bitsSucc_encNat (n : ℕ) : bitsSucc (encNat n) = encNat (n + 1)
 
 > ### The predecessor on codes
 
-`Cslib.Encoding.bitsPred` (definition, [line 80](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L80))
+`Cslib.Encoding.bitsPred` (definition, [line 80](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L80))
 
 > The predecessor on binary words, least significant bit first, with the empty word and hence
 > zero mapped to itself. A borrow that reaches the last bit removes it, so that codes without leading
@@ -76,13 +76,13 @@ theorem bitsSucc_encNat (n : ℕ) : bitsSucc (encNat n) = encNat (n + 1)
 def bitsPred : List Bool → List Bool
 ```
 
-`Cslib.Encoding.length_bitsPred_le` (theorem, [line 86](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L86))
+`Cslib.Encoding.length_bitsPred_le` (theorem, [line 86](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L86))
 
 ```lean
 theorem length_bitsPred_le (w : List Bool) : (bitsPred w).length ≤ w.length
 ```
 
-`Cslib.Encoding.bitsPred_encNat` (theorem, [line 90](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L90))
+`Cslib.Encoding.bitsPred_encNat` (theorem, [line 90](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L90))
 
 > `bitsPred` is the predecessor on codes of natural numbers.
 
@@ -92,7 +92,7 @@ theorem bitsPred_encNat (n : ℕ) : bitsPred (encNat n) = encNat (n - 1)
 
 > ### Machines
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_succ` (theorem, [line 125](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L125))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_succ` (theorem, [line 125](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L125))
 
 > Taking the successor of a computable number adds at most one step and uses the same space.
 
@@ -102,7 +102,7 @@ theorem ComputableInTimeAndSpace.nat_succ
     ComputableInTimeAndSpace (fun x => f x + 1) encIn encNat (fun x => t x + 1) s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_pred` (theorem, [line 169](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L169))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_pred` (theorem, [line 169](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L169))
 
 > Taking the predecessor of a computable number adds at most one step and uses the same space.
 
@@ -112,7 +112,7 @@ theorem ComputableInTimeAndSpace.nat_pred
     ComputableInTimeAndSpace (fun x => f x - 1) encIn encNat (fun x => t x + 1) s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_div_two` (theorem, [line 178](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L178))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_div_two` (theorem, [line 178](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L178))
 
 > Halving a computable number preserves both bounds: it drops the least significant bit.
 
@@ -122,7 +122,7 @@ theorem ComputableInTimeAndSpace.nat_div_two
     ComputableInTimeAndSpace (fun x => f x / 2) encIn encNat t s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_bodd` (theorem, [line 187](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L187))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_bodd` (theorem, [line 187](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L187))
 
 > Taking the parity of a computable number adds at most one step and uses the same space.
 
@@ -132,7 +132,7 @@ theorem ComputableInTimeAndSpace.nat_bodd
     ComputableInTimeAndSpace (fun x => (f x).bodd) encIn encBool (fun x => t x + 1) s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_decide_eq_zero` (theorem, [line 197](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L197))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.nat_decide_eq_zero` (theorem, [line 197](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L197))
 
 > Testing a computable number for zero adds at most one step and uses the same space: only the
 > first bit of its code is inspected.
@@ -143,7 +143,7 @@ theorem ComputableInTimeAndSpace.nat_decide_eq_zero
     ComputableInTimeAndSpace (fun x => decide (f x = 0)) encIn encBool (fun x => t x + 1) s
 ```
 
-`Turing.MultiTapeTM.computableInTimeAndSpace_nat_decide_eq_zero` (theorem, [line 210](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L210))
+`Turing.MultiTapeTM.computableInTimeAndSpace_nat_decide_eq_zero` (theorem, [line 210](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean#L210))
 
 > The test for zero is computable in constant time and zero space, since it is constant except
 > on zero.
@@ -166,5 +166,5 @@ theorem computableInTimeAndSpace_nat_decide_eq_zero :
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Encodings.Nat.json)

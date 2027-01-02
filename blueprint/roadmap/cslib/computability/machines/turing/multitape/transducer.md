@@ -7,7 +7,7 @@ proof: formalized
 
 # Turing machine simulation of finite sequential and subsequential transducers
 
-`Cslib.Computability.Machines.Turing.MultiTape.Transducer`, in [Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean), by Christian Reitwiessner.
+`Cslib.Computability.Machines.Turing.MultiTape.Transducer`, in [Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean), by Christian Reitwiessner.
 
 > A function on Boolean words computed by a finite sequential or
 > subsequential transducer is computable by a multitape Turing machine in zero work space
@@ -16,7 +16,7 @@ proof: formalized
 > The construction reads the input with the identity machine and transduces its output.
 > Sequential transducers use the same construction with empty final output.
 
-`Turing.MultiTapeTM.computableInTimeAndSpace_of_subsequential` (theorem, [line 31](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L31))
+`Turing.MultiTapeTM.computableInTimeAndSpace_of_subsequential` (theorem, [line 31](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L31))
 
 > A function on binary words realized by a finite subsequential transducer is computable
 > in time linear in the input and output lengths and in zero work space.
@@ -29,7 +29,7 @@ theorem computableInTimeAndSpace_of_subsequential {State : Type} [Finite State]
       (fun w => w.length + (f w).length + 1) (fun _ => 0)
 ```
 
-`Turing.MultiTapeTM.computableInTimeAndSpace_of_sequential` (theorem, [line 42](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L42))
+`Turing.MultiTapeTM.computableInTimeAndSpace_of_sequential` (theorem, [line 42](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L42))
 
 > A function realized by a finite sequential transducer has the same time and space bounds
 > as its subsequential extension with empty final output.
@@ -54,5 +54,5 @@ theorem computableInTimeAndSpace_of_sequential {State : Type} [Finite State]
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Transducer.json)

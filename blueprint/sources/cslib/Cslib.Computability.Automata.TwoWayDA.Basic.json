@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
  "module": "Cslib.Computability.Automata.TwoWayDA.Basic",
  "file": "Cslib/Computability/Automata/TwoWayDA/Basic.lean",
  "public": [
@@ -19,11 +19,12 @@
   {"name": "Cslib.Automata.TwoWayDA.tape_zero", "kind": "theorem", "line": 161},
   {"name": "Cslib.Automata.TwoWayDA.tape_succ_lt", "kind": "theorem", "line": 166},
   {"name": "Cslib.Automata.TwoWayDA.tape_last", "kind": "theorem", "line": 172},
-  {"name": "Cslib.Automata.TwoWayDA.run_zero", "kind": "theorem", "line": 178},
-  {"name": "Cslib.Automata.TwoWayDA.run_succ", "kind": "theorem", "line": 184},
-  {"name": "Cslib.Automata.TwoWayDA.step_of_isHalted", "kind": "theorem", "line": 190},
-  {"name": "Cslib.Automata.TwoWayDA.run_eq_of_isHalted_of_le", "kind": "theorem", "line": 197},
-  {"name": "Cslib.Automata.TwoWayDA.accepts_iff_of_isHalted", "kind": "theorem", "line": 207}
+  {"name": "Cslib.Automata.TwoWayDA.tape_append_of_le", "kind": "theorem", "line": 177},
+  {"name": "Cslib.Automata.TwoWayDA.run_zero", "kind": "theorem", "line": 183},
+  {"name": "Cslib.Automata.TwoWayDA.run_succ", "kind": "theorem", "line": 189},
+  {"name": "Cslib.Automata.TwoWayDA.step_of_isHalted", "kind": "theorem", "line": 195},
+  {"name": "Cslib.Automata.TwoWayDA.run_eq_of_isHalted_of_le", "kind": "theorem", "line": 202},
+  {"name": "Cslib.Automata.TwoWayDA.accepts_iff_of_isHalted", "kind": "theorem", "line": 212}
  ],
  "private": [],
  "missing": [],

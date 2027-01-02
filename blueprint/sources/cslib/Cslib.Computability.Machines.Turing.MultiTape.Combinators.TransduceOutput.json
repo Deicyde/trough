@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
  "module": "Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput",
  "file": "Cslib/Computability/Machines/Turing/MultiTape/Combinators/TransduceOutput.lean",
  "public": [
@@ -10,10 +10,10 @@
   {"name": "Turing.MultiTapeTM.TransduceOutput.Control", "kind": "structure", "line": 63},
   {"name": "Turing.MultiTapeTM.TransduceOutput.nextState", "kind": "def", "line": 82},
   {"name": "Turing.MultiTapeTM.transduceOutput", "kind": "def", "line": 97},
-  {"name": "Turing.MultiTapeTM.ComputesInTimeAndSpace.transduceOutput", "kind": "theorem", "line": 288},
-  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput", "kind": "theorem", "line": 307},
-  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput_length", "kind": "theorem", "line": 319},
-  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput_add", "kind": "theorem", "line": 332}
+  {"name": "Turing.MultiTapeTM.ComputesInTimeAndSpace.transduceOutput", "kind": "theorem", "line": 261},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput", "kind": "theorem", "line": 280},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput_length", "kind": "theorem", "line": 292},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.transduceOutput_add", "kind": "theorem", "line": 305}
  ],
  "private": [],
  "missing": [],

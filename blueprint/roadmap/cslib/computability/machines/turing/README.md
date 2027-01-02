@@ -1,6 +1,6 @@
 # Turing
 
-33 modules under `Cslib/Computability/Machines/Turing/`, with 382 public declarations.
+34 modules under `Cslib/Computability/Machines/Turing/`, with 358 public declarations.
 
 - [MultiTape](multitape/README.md)
 - [SingleTape](singletape/README.md)

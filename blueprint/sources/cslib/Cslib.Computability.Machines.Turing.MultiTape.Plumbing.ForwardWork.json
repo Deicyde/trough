@@ -2,17 +2,14 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
  "module": "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ForwardWork",
  "file": "Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ForwardWork.lean",
  "public": [
   {"name": "Turing.MultiTapeTM.forwardWork", "kind": "def", "line": 41},
-  {"name": "Turing.MultiTapeTM.runFrom_forwardWork", "kind": "theorem", "line": 72},
-  {"name": "Turing.MultiTapeTM.workTapePos_runFrom_forwardWork", "kind": "theorem", "line": 83}
+  {"name": "Turing.MultiTapeTM.transformsWithinCells_forwardWork", "kind": "theorem", "line": 51}
  ],
- "private": [
-  {"name": "Turing.MultiTapeTM.ForwardWork.runFrom_walk", "kind": "lemma", "line": 53}
- ],
+ "private": [],
  "missing": [],
  "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
 }

@@ -7,7 +7,7 @@ proof: formalized
 
 # Lupanov's block construction
 
-`Cslib.Computability.Circuit.Boolean.LupanovConstruction`, in [Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean), by Samuel Schlesinger.
+`Cslib.Computability.Circuit.Boolean.LupanovConstruction`, in [Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean), by Samuel Schlesinger.
 
 > This file is the finite, parametrised core of Lupanov's upper bound. Its purpose is to give a
 > gate budget `bound k d s` that is valid for every Boolean function on `k + d` inputs and every
@@ -77,7 +77,7 @@ proof: formalized
 
 > ### The bound
 
-`Cslib.Circuits.Boolean.Lupanov.bound` (definition, [line 263](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean#L263))
+`Cslib.Circuits.Boolean.Lupanov.bound` (definition, [line 263](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean#L263))
 
 > Gate budget for `k` address bits, `d` data bits, and blocks of `s` rows, as spent by
 > `synthesis`. In order: the shared minterms; then for each of the `2 ^ k / s + 1` blocks
@@ -91,7 +91,7 @@ proof: formalized
 def bound (k d s : ℕ) : ℕ
 ```
 
-`Cslib.Circuits.Boolean.Lupanov.synthesis` (theorem, [line 270](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean#L270))
+`Cslib.Circuits.Boolean.Lupanov.synthesis` (theorem, [line 270](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean#L270))
 
 > Every Boolean function on `k + d` inputs can be built from the input projections within
 > `bound k d s` gates: build all minterms, then the disjunction over block-pattern pairs of
@@ -114,5 +114,5 @@ theorem synthesis (f : BooleanFunction (k + d)) (hs : 0 < s) :
 
 ## Sources
 
-- [Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean)
+- [Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Circuit/Boolean/LupanovConstruction.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Circuit.Boolean.LupanovConstruction.json)

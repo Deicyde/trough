@@ -1,0 +1,18 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
+ "module": "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.BetaReduction",
+ "file": "Cslib/Languages/LambdaCalculus/Unscoped/Untyped/BetaReduction.lean",
+ "public": [
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Beta", "kind": "inductive", "line": 39},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.BetaStar.appL", "kind": "theorem", "line": 53},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.BetaStar.appR", "kind": "theorem", "line": 57},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.BetaStar.app", "kind": "theorem", "line": 61},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.BetaStar.abs", "kind": "theorem", "line": 66}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

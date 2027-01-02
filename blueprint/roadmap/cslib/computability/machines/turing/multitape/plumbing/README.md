@@ -1,6 +1,6 @@
 # Plumbing
 
-12 modules under `Cslib/Computability/Machines/Turing/MultiTape/Plumbing/`, with 107 public declarations.
+12 modules under `Cslib/Computability/Machines/Turing/MultiTape/Plumbing/`, with 85 public declarations.
 
 - [A machine that clears a work tape](clearwork.md)
 - [Extending a machine with additional work tapes](extendtapes.md)
@@ -13,4 +13,4 @@
 - [Sequential composition of machines on shared tapes](sequential.md)
 - [Tidy](tidy/README.md)
 - [Machines as transformers of tape words](transformstapes.md)
-- [Tapes holding words and configurations of such tapes](wordscfg.md)
+- [Tapes holding words](wordscfg.md)

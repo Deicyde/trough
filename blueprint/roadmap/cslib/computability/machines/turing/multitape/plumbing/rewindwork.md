@@ -1,13 +1,13 @@
 ---
 catalog: module
-lean: Turing.MultiTapeTM.RewindWorkState, Turing.MultiTapeTM.rewindWork, Turing.MultiTapeTM.runFrom_rewindWork, Turing.MultiTapeTM.runFrom_rewindWork_none, Turing.MultiTapeTM.runFrom_rewindWork_erase, Turing.MultiTapeTM.workTapePos_runFrom_rewindWork
+lean: Turing.MultiTapeTM.RewindWorkState, Turing.MultiTapeTM.rewindWork, Turing.MultiTapeTM.transformsWithinCells_rewindWork
 statement: formalized
 proof: formalized
 ---
 
 # A machine that rewinds a work-tape head
 
-`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RewindWork`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean), by Christian Reitwiessner, Samuel Schlesinger.
+`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RewindWork`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean), by Christian Reitwiessner, Samuel Schlesinger, Aviv Bar Natan.
 
 > A machine that moves the head of its work tape to the left end of its contents and halts. It
 > optionally writes a certain symbol to or clears the cells it moves over while traveling to the
@@ -21,19 +21,17 @@ proof: formalized
 >
 > This is a one-tape machine; to rewind tape `i` of a `k`-tape machine, place it there with
 > `Turing.MultiTapeTM.tapeEmb` and transport its run with
-> `Turing.MultiTapeTM.runFrom_tapeEmb`. The input head, the output and every other tape are then
-> untouched by construction.
+> `Turing.MultiTapeTM.TransformsWithinCells.extendTapes`. The input head, the output and every other
+> tape are then untouched by construction.
 >
 > ## Main results
 >
 > * `Turing.MultiTapeTM.rewindWork`: the one-tape machine that rewinds its head to the start of its
 >   word.
-> * `Turing.MultiTapeTM.runFrom_rewindWork`: its run from the initial state, with the special cases
->   `Turing.MultiTapeTM.runFrom_rewindWork_none` (nothing is written) and
->   `Turing.MultiTapeTM.runFrom_rewindWork_erase` (the whole word is erased).
-> * `Turing.MultiTapeTM.workTapePos_runFrom_rewindWork`: the rewound head stays within `[-1, p]`.
+> * `Turing.MultiTapeTM.transformsWithinCells_rewindWork`: the run of `rewindWork` from the initial
+>   state, with the head staying within `[-1, p]`.
 
-`Turing.MultiTapeTM.RewindWorkState` (inductive type, [line 46](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean#L46))
+`Turing.MultiTapeTM.RewindWorkState` (inductive type, [line 44](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean#L44))
 
 > The control states of the work-tape-rewinding machine: `start` takes one unconditional step
 > left, `scan` walks left towards the start of the word.
@@ -45,7 +43,7 @@ public inductive RewindWorkState : Type
   deriving DecidableEq
 ```
 
-`Turing.MultiTapeTM.rewindWork` (definition, [line 57](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean#L57))
+`Turing.MultiTapeTM.rewindWork` (definition, [line 55](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean#L55))
 
 > The one-tape rewinding machine. In state `start` it moves its head left, unconditionally, and
 > enters state `scan`. In state `scan` it writes `write` over a symbol and moves left, staying in
@@ -57,67 +55,28 @@ public def rewindWork (Symbol : Type*) (write : Option (Option Symbol) := none) 
     MultiTapeTM 1 Symbol RewindWorkState
 ```
 
-`Turing.MultiTapeTM.runFrom_rewindWork` (theorem, [line 128](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean#L128))
+`Turing.MultiTapeTM.transformsWithinCells_rewindWork` (theorem, [line 124](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean#L124))
 
 > **The run of the one-tape machine that rewinds its head.** Started with the tape holding a word
-> `w` and the head at a position `p ≤ w.length` — inside the word or at the frontier just past it —
-> after `p + 2` steps the machine has halted with the head back at position `0`, `write` applied to
-> the cells `0, …, p - 1` and nothing else changed.
+> `w` and the head at a position `p ≤ w.length`, the machine halts after `p + 2` steps with the head
+> back at position `0`, `write` applied to the cells `0, …, p - 1` and nothing else changed. The
+> head stays within `[-1, p]`.
 
 ```lean
-public theorem runFrom_rewindWork (write : Option (Option Symbol)) (ip : Fin (input.length + 2))
-    (t : ℤ → Option Symbol) (out : List Symbol) {w : List Symbol} (hw : t = tapeOfList w) {p : ℕ}
-    (hp : p ≤ w.length) :
-    (rewindWork Symbol write).runFrom
-        ⟨some (rewindWork Symbol write).q₀, ip, fun _ => t, fun _ => (p : ℤ), out⟩ (p + 2) =
-      ⟨none, ip, fun _ z => if 0 ≤ z ∧ z < p then write.getD (t z) else t z, fun _ => 0, out⟩
-```
-
-`Turing.MultiTapeTM.runFrom_rewindWork_none` (theorem, [line 140](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean#L140))
-
-> **Rewinding without writing** changes nothing but the position of the head.
-
-```lean
-public theorem runFrom_rewindWork_none (ip : Fin (input.length + 2)) (t : ℤ → Option Symbol)
-    (out : List Symbol) {w : List Symbol} (hw : t = tapeOfList w) {p : ℕ} (hp : p ≤ w.length) :
-    (rewindWork Symbol).runFrom
-        ⟨some (rewindWork Symbol).q₀, ip, fun _ => t, fun _ => (p : ℤ), out⟩ (p + 2) =
-      ⟨none, ip, fun _ => t, fun _ => 0, out⟩
-```
-
-`Turing.MultiTapeTM.runFrom_rewindWork_erase` (theorem, [line 148](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean#L148))
-
-> **Rewinding while erasing** from the frontier of the word leaves the tape blank.
-
-```lean
-public theorem runFrom_rewindWork_erase (ip : Fin (input.length + 2)) (t : ℤ → Option Symbol)
-    (out : List Symbol) {w : List Symbol} (hw : t = tapeOfList w) :
-    (rewindWork Symbol (some none)).runFrom
-        ⟨some (rewindWork Symbol (some none)).q₀, ip, fun _ => t, fun _ => (w.length : ℤ), out⟩
-        (w.length + 2) =
-      ⟨none, ip, fun _ _ => none, fun _ => 0, out⟩
-```
-
-`Turing.MultiTapeTM.workTapePos_runFrom_rewindWork` (theorem, [line 165](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean#L165))
-
-> At every step, the head is within `[-1, p]`: it walks from its start `p ≤ w.length` down to
-> `-1` and back to `0`, where it stays.
-
-```lean
-public theorem workTapePos_runFrom_rewindWork (write : Option (Option Symbol))
-    (ip : Fin (input.length + 2)) (t : ℤ → Option Symbol) (out : List Symbol) {w : List Symbol}
-    (hw : t = tapeOfList w) {p : ℕ} (hp : p ≤ w.length) (m : ℕ) :
-    ((rewindWork Symbol write).runFrom
-        ⟨some (rewindWork Symbol write).q₀, ip, fun _ => t, fun _ => (p : ℤ), out⟩
-        m).workTapePos 0 ∈ Set.Icc (-1) (p : ℤ)
+public theorem transformsWithinCells_rewindWork (write : Option (Option Symbol))
+    (ip : Fin (input.length + 2)) (out : List Symbol) {w : List Symbol} {p : ℕ}
+    (hp : p ≤ w.length) {t' : ℤ → Option Symbol}
+    (ht' : ∀ z, t' z = if 0 ≤ z ∧ z < p then write.getD (tapeOfList w z) else tapeOfList w z) :
+    (rewindWork Symbol write).TransformsWithinCells ⟨ip, fun _ => tapeOfList w, fun _ => p, out⟩
+      ⟨ip, fun _ => t', fun _ => 0, out⟩ (p + 2) fun _ => Finset.Icc (-1) (p : ℤ)
 ```
 
 ## Depends on
 
-- [Deterministic Multi-Tape Turing Machines](../deterministic.md)
-- [Tapes holding words and configurations of such tapes](wordscfg.md)
+- [Tapes holding words](wordscfg.md)
+- [Transforming tapes within given cells](../space/transformswithincells.md)
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RewindWork.json)

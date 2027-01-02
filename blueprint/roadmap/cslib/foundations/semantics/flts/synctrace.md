@@ -7,7 +7,7 @@ proof: formalized
 
 # Synchronising traces
 
-`Cslib.Foundations.Semantics.FLTS.SyncTrace`, in [Cslib/Foundations/Semantics/FLTS/SyncTrace.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean), by Fabrizio Montesi.
+`Cslib.Foundations.Semantics.FLTS.SyncTrace`, in [Cslib/Foundations/Semantics/FLTS/SyncTrace.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean), by Fabrizio Montesi.
 
 > This module defines synchronising traces for `FLTS`.
 >
@@ -19,7 +19,7 @@ proof: formalized
 >
 > * [M. V. Volkov, *Synchronization of finite automata*][Volkov2022], Proposition 2.1.
 
-`Cslib.FLTS.IsSyncTrace` (definition, [line 33](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean#L33))
+`Cslib.FLTS.IsSyncTrace` (definition, [line 33](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean#L33))
 
 > A trace `μs` is synchronising if following it from any two states leads to the same state.
 
@@ -27,7 +27,7 @@ proof: formalized
 def IsSyncTrace (flts : FLTS State Label) (μs : List Label) : Prop
 ```
 
-`Cslib.FLTS.HasSyncTrace` (definition, [line 37](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean#L37))
+`Cslib.FLTS.HasSyncTrace` (definition, [line 37](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean#L37))
 
 > `flts` is synchronising, i.e., it has at least one synchronising trace.
 
@@ -35,7 +35,7 @@ def IsSyncTrace (flts : FLTS State Label) (μs : List Label) : Prop
 def HasSyncTrace (flts : FLTS State Label) : Prop
 ```
 
-`Cslib.FLTS.PairwiseHasSyncTrace` (definition, [line 41](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean#L41))
+`Cslib.FLTS.PairwiseHasSyncTrace` (definition, [line 41](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean#L41))
 
 > Every pair of states can be merged by some trace, which may depend on the pair.
 
@@ -43,7 +43,7 @@ def HasSyncTrace (flts : FLTS State Label) : Prop
 def PairwiseHasSyncTrace (flts : FLTS State Label) : Prop
 ```
 
-`Cslib.FLTS.hasSyncTrace_iff_pairwiseHasSyncTrace` (theorem, [line 62](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean#L62))
+`Cslib.FLTS.hasSyncTrace_iff_pairwiseHasSyncTrace` (theorem, [line 62](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean#L62))
 
 > A finite-state `FLTS` has a synchronising trace iff every pair of states can be merged
 > by some trace. This is the pairwise synchronisation criterion of Liu and Černý;
@@ -60,5 +60,5 @@ theorem hasSyncTrace_iff_pairwiseHasSyncTrace [Finite State] (flts : FLTS State 
 
 ## Sources
 
-- [Cslib/Foundations/Semantics/FLTS/SyncTrace.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean)
+- [Cslib/Foundations/Semantics/FLTS/SyncTrace.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/FLTS/SyncTrace.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Semantics.FLTS.SyncTrace.json)

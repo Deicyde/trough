@@ -7,7 +7,7 @@ proof: formalized
 
 # A machine that clears a work tape
 
-`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ClearWork`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean), by Christian Reitwiessner.
+`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ClearWork`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean), by Christian Reitwiessner.
 
 > `clearWork Symbol` erases the word on its work tape and returns the head to the start. It never
 > moves the input head and never outputs. It is the sequential composition of two one-tape machines:
@@ -29,7 +29,7 @@ proof: formalized
 > * `Turing.MultiTapeTM.transformsTapes_clearWork_tapeEmb`: placed on tape `i` of a `k`-tape machine
 >   it does so on that tape and leaves every other tape unchanged.
 
-`Turing.MultiTapeTM.clearWork` (definition, [line 46](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean#L46))
+`Turing.MultiTapeTM.clearWork` (definition, [line 45](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean#L45))
 
 > The one-tape machine that clears its tape: it moves to the end of the word and erases it on
 > the way back.
@@ -39,31 +39,31 @@ public noncomputable def clearWork (Symbol : Type*) :
     MultiTapeTM 1 Symbol (Unit ⊕ RewindWorkState)
 ```
 
-`Turing.MultiTapeTM.transformsTapes_clearWork` (theorem, [line 52](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean#L52))
+`Turing.MultiTapeTM.transformsTapes_clearWork` (theorem, [line 51](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean#L51))
 
 > **The machine that clears its work tape** replaces the word on it by the empty word, in at most
-> `3 * (w.length + 1)` steps and `w.length + 2` cells.
+> `3 * (w.length + 1)` steps and with its head within `[-1, w.length]`.
 
 ```lean
 public theorem transformsTapes_clearWork (w : List Symbol) :
     TransformsTapes (clearWork Symbol) (fun _ ws => ws 0 = w)
       (fun _ _ ws' emitted => ws' = (fun _ => []) ∧ emitted = [])
-      (3 * (w.length + 1)) (w.length + 2)
+      (3 * (w.length + 1)) fun _ => .Icc (-1) w.length
 ```
 
 > ### Clearing one of several work tapes
 
-`Turing.MultiTapeTM.transformsTapes_clearWork_tapeEmb` (theorem, [line 87](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean#L87))
+`Turing.MultiTapeTM.transformsTapes_clearWork_tapeEmb` (theorem, [line 70](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean#L70))
 
 > **The machine that clears a work tape**, placed on tape `i` of a `k`-tape machine, replaces the
 > word on that tape by the empty word and leaves every other tape unchanged, in at most
-> `3 * (w.length + 1)` steps and `w.length + 1 + k` cells.
+> `3 * (w.length + 1)` steps, with the head of tape `i` within `[-1, w.length]`.
 
 ```lean
 public theorem transformsTapes_clearWork_tapeEmb (i : Fin k) (w : List Symbol) :
     TransformsTapes ((clearWork Symbol).extendTapes (tapeEmb i)) (fun _ ws => ws i = w)
       (fun _ ws ws' emitted => ws' = Function.update ws i [] ∧ emitted = [])
-      (3 * (w.length + 1)) (w.length + 1 + k)
+      (3 * (w.length + 1)) (Function.update (fun _ => {0}) i (.Icc (-1) w.length))
 ```
 
 ## Depends on
@@ -75,5 +75,5 @@ public theorem transformsTapes_clearWork_tapeEmb (i : Fin k) (w : List Symbol) :
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ClearWork.json)

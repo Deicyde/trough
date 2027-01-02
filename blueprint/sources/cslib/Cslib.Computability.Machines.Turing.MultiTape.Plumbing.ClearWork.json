@@ -2,13 +2,13 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
  "module": "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ClearWork",
  "file": "Cslib/Computability/Machines/Turing/MultiTape/Plumbing/ClearWork.lean",
  "public": [
-  {"name": "Turing.MultiTapeTM.clearWork", "kind": "def", "line": 46},
-  {"name": "Turing.MultiTapeTM.transformsTapes_clearWork", "kind": "theorem", "line": 52},
-  {"name": "Turing.MultiTapeTM.transformsTapes_clearWork_tapeEmb", "kind": "theorem", "line": 87}
+  {"name": "Turing.MultiTapeTM.clearWork", "kind": "def", "line": 45},
+  {"name": "Turing.MultiTapeTM.transformsTapes_clearWork", "kind": "theorem", "line": 51},
+  {"name": "Turing.MultiTapeTM.transformsTapes_clearWork_tapeEmb", "kind": "theorem", "line": 70}
  ],
  "private": [],
  "missing": [],

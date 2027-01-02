@@ -7,7 +7,7 @@ proof: formalized
 
 # Word-RAM programs, states, and input conventions
 
-`Cslib.Computability.Machines.WordRAM.Defs`, in [Cslib/Computability/Machines/WordRAM/Defs.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean), by Erik Demaine, Samuel Schlesinger.
+`Cslib.Computability.Machines.WordRAM.Defs`, in [Cslib/Computability/Machines/WordRAM/Defs.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean), by Erik Demaine, Samuel Schlesinger.
 
 > Defines width-independent instructions (`Instr`, `Program`) and `w`-bit machine states (`Data`,
 > `State`) for the bounded-word RAM, adapted from [MIT–ULB CompGeom Group][Tromino2025].
@@ -24,7 +24,7 @@ proof: formalized
 
 > ## Branch conditions, instructions, and programs
 
-`Cslib.WordRAM.Cond` (inductive type, [line 40](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L40))
+`Cslib.WordRAM.Cond` (inductive type, [line 40](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L40))
 
 > Branch conditions comparing two registers.
 
@@ -37,7 +37,7 @@ inductive Cond (r : ℕ) where
   deriving DecidableEq, Repr
 ```
 
-`Cslib.WordRAM.Instr` (inductive type, [line 49](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L49))
+`Cslib.WordRAM.Instr` (inductive type, [line 49](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L49))
 
 > Flat word-RAM instructions over operation signature `σ` and `r` registers. Jump and branch
 > targets are zero-based instruction indices.
@@ -61,7 +61,7 @@ inductive Instr (σ : Signature.{u}) (r : ℕ) where
   | halt (reg : Fin r)
 ```
 
-`Cslib.WordRAM.Instr.const` (abbreviation, [line 84](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L84))
+`Cslib.WordRAM.Instr.const` (abbreviation, [line 84](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L84))
 
 > Load a literal via a nullary ALU instruction. Both standard semantics fault if it overflows.
 
@@ -69,7 +69,7 @@ inductive Instr (σ : Signature.{u}) (r : ℕ) where
 abbrev Instr.const (dst : Fin r) (val : ℕ) : Instr standardSignature r
 ```
 
-`Cslib.WordRAM.Instr.bin` (abbreviation, [line 88](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L88))
+`Cslib.WordRAM.Instr.bin` (abbreviation, [line 88](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L88))
 
 > Apply binary operation `f` of `standardSignature` to registers `i` and `j`, writing to `dst`.
 
@@ -77,7 +77,7 @@ abbrev Instr.const (dst : Fin r) (val : ℕ) : Instr standardSignature r
 abbrev Instr.bin (f : BinOp) (dst i j : Fin r) : Instr standardSignature r
 ```
 
-`Cslib.WordRAM.Instr.width` (abbreviation, [line 92](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L92))
+`Cslib.WordRAM.Instr.width` (abbreviation, [line 92](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L92))
 
 > Write the word width `w` into register `dst` under `standardSignature`.
 
@@ -85,7 +85,7 @@ abbrev Instr.bin (f : BinOp) (dst i j : Fin r) : Instr standardSignature r
 abbrev Instr.width (dst : Fin r) : Instr standardSignature r
 ```
 
-`Cslib.WordRAM.Program` (abbreviation, [line 97](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L97))
+`Cslib.WordRAM.Program` (abbreviation, [line 97](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L97))
 
 > A flat word-RAM program over operation signature `σ` and `r` registers is a list of instructions
 > indexed by the program counter.
@@ -96,7 +96,7 @@ abbrev Program (σ : Signature.{u}) (r : ℕ)
 
 > ## Data, states, and input convention
 
-`Cslib.WordRAM.Data` (structure, [line 103](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L103))
+`Cslib.WordRAM.Data` (structure, [line 103](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L103))
 
 > Register file and indirectly addressed memory of a `w`-bit machine with `r` registers.
 
@@ -108,7 +108,7 @@ structure Data (w r : ℕ) where
   mem : BitVec w → BitVec w
 ```
 
-`Cslib.WordRAM.Data.setReg` (definition, [line 111](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L111))
+`Cslib.WordRAM.Data.setReg` (definition, [line 111](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L111))
 
 > Update register `i` to `val`.
 
@@ -116,7 +116,7 @@ structure Data (w r : ℕ) where
 def Data.setReg (x : Data w r) (i : Fin r) (val : BitVec w) : Data w r
 ```
 
-`Cslib.WordRAM.Data.setMem` (definition, [line 116](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L116))
+`Cslib.WordRAM.Data.setMem` (definition, [line 116](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L116))
 
 > Update memory address `addr` to `val`.
 
@@ -124,7 +124,7 @@ def Data.setReg (x : Data w r) (i : Fin r) (val : BitVec w) : Data w r
 def Data.setMem (x : Data w r) (addr val : BitVec w) : Data w r
 ```
 
-`Cslib.WordRAM.State` (structure, [line 121](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L121))
+`Cslib.WordRAM.State` (structure, [line 121](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L121))
 
 > A `w`-bit machine state: the program counter and the register/memory data.
 
@@ -136,7 +136,7 @@ structure State (w r : ℕ) where
   data : Data w r
 ```
 
-`Cslib.WordRAM.Cond.Holds` (definition, [line 129](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L129))
+`Cslib.WordRAM.Cond.Holds` (definition, [line 129](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L129))
 
 > Whether a branch condition holds of the register file.
 
@@ -144,7 +144,7 @@ structure State (w r : ℕ) where
 def Cond.Holds : Cond r → Data w r → Prop
 ```
 
-`Cslib.WordRAM.Data.init` (definition, [line 143](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L143))
+`Cslib.WordRAM.Data.init` (definition, [line 143](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L143))
 
 > Initial machine data for an input word list `input : List (BitVec w)` with
 > `input.length < 2 ^ w`: all registers `0#w`, `BitVec.ofNat w input.length` at memory address `0#w`,
@@ -154,7 +154,7 @@ def Cond.Holds : Cond r → Data w r → Prop
 def Data.init (input : List (BitVec w)) (hlen : input.length < 2 ^ w) : Data w r
 ```
 
-`Cslib.WordRAM.State.init` (definition, [line 149](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L149))
+`Cslib.WordRAM.State.init` (definition, [line 149](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L149))
 
 > Initial machine state for an input word list: program counter `0` and `Data.init input hlen`.
 
@@ -162,7 +162,7 @@ def Data.init (input : List (BitVec w)) (hlen : input.length < 2 ^ w) : Data w r
 def State.init (input : List (BitVec w)) (hlen : input.length < 2 ^ w) : State w r
 ```
 
-`Cslib.WordRAM.Data.init_mem_zero` (theorem, [line 160](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L160))
+`Cslib.WordRAM.Data.init_mem_zero` (theorem, [line 160](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L160))
 
 > Memory address `0#w` holds `BitVec.ofNat w input.length` in `Data.init`.
 
@@ -171,7 +171,7 @@ theorem Data.init_mem_zero {input : List (BitVec w)} (hlen : input.length < 2 ^ 
     (Data.init input hlen : Data w r).mem 0#w = BitVec.ofNat w input.length
 ```
 
-`Cslib.WordRAM.Data.init_mem_of_ne_zero` (theorem, [line 165](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L165))
+`Cslib.WordRAM.Data.init_mem_of_ne_zero` (theorem, [line 165](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L165))
 
 > Any nonzero address `a` holds `input[a.toNat - 1]?.getD 0#w` in `Data.init`.
 
@@ -181,7 +181,7 @@ theorem Data.init_mem_of_ne_zero {input : List (BitVec w)} (hlen : input.length 
     (Data.init input hlen : Data w r).mem a = input[a.toNat - 1]?.getD 0#w
 ```
 
-`Cslib.WordRAM.Data.init_mem_ofNat_succ` (theorem, [line 172](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L172))
+`Cslib.WordRAM.Data.init_mem_ofNat_succ` (theorem, [line 172](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L172))
 
 > For `a + 1 < 2 ^ w`, memory address `BitVec.ofNat w (a + 1)` holds `input[a]?.getD 0#w` in
 > `Data.init`.
@@ -192,7 +192,7 @@ theorem Data.init_mem_ofNat_succ {input : List (BitVec w)} (hlen : input.length 
     (Data.init input hlen : Data w r).mem (BitVec.ofNat w (a + 1)) = input[a]?.getD 0#w
 ```
 
-`Cslib.WordRAM.Data.init_mem_ofNat_succ_of_lt` (theorem, [line 182](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean#L182))
+`Cslib.WordRAM.Data.init_mem_ofNat_succ_of_lt` (theorem, [line 182](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean#L182))
 
 > For `a < input.length`, memory address `BitVec.ofNat w (a + 1)` holds `input[a]` in
 > `Data.init`.
@@ -209,5 +209,5 @@ theorem Data.init_mem_ofNat_succ_of_lt {input : List (BitVec w)} (hlen : input.l
 
 ## Sources
 
-- [Cslib/Computability/Machines/WordRAM/Defs.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/WordRAM/Defs.lean)
+- [Cslib/Computability/Machines/WordRAM/Defs.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/WordRAM/Defs.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Machines.WordRAM.Defs.json)

@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
  "module": "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
  "file": "Cslib/Computability/Machines/Turing/MultiTape/Plumbing/WordsCfg.lean",
  "public": [
@@ -13,11 +13,7 @@
   {"name": "Turing.tapeOfList_eq_none_iff", "kind": "lemma", "line": 51},
   {"name": "Turing.tapeOfList_nil", "kind": "lemma", "line": 57},
   {"name": "Turing.tapeOfList_zero", "kind": "lemma", "line": 62},
-  {"name": "Turing.wordsCfg", "kind": "def", "line": 70},
-  {"name": "Turing.mapState_wordsCfg", "kind": "lemma", "line": 76},
-  {"name": "Turing.withState_wordsCfg", "kind": "lemma", "line": 82},
-  {"name": "Turing.prependOutput_wordsCfg", "kind": "lemma", "line": 88},
-  {"name": "Turing.Cfg.init_eq_wordsCfg", "kind": "lemma", "line": 93}
+  {"name": "Turing.Tapes.words", "kind": "def", "line": 70}
  ],
  "private": [],
  "missing": [],

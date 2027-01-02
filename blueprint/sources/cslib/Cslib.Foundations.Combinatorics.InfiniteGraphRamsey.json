@@ -2,12 +2,13 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
  "module": "Cslib.Foundations.Combinatorics.InfiniteGraphRamsey",
  "file": "Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean",
  "public": [
-  {"name": "Cslib.infinite_pigeonhole_principle", "kind": "theorem", "line": 30},
-  {"name": "Cslib.infinite_graph_ramsey", "kind": "theorem", "line": 124}
+  {"name": "Cslib.infinite_pigeonhole_principle", "kind": "theorem", "line": 34},
+  {"name": "Cslib.infinite_graph_ramsey", "kind": "theorem", "line": 128},
+  {"name": "Cslib.infinite_graph_ramsey_of_finite_cover", "kind": "theorem", "line": 155}
  ],
  "private": [],
  "missing": [],

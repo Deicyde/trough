@@ -7,11 +7,11 @@ proof: formalized
 
 # HasWellFormed
 
-`Cslib.Foundations.Syntax.HasWellFormed`, in [Cslib/Foundations/Syntax/HasWellFormed.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Syntax/HasWellFormed.lean), by Fabrizio Montesi.
+`Cslib.Foundations.Syntax.HasWellFormed`, in [Cslib/Foundations/Syntax/HasWellFormed.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Syntax/HasWellFormed.lean), by Fabrizio Montesi.
 
 > Notation typeclass for well-formedness.
 
-`Cslib.HasWellFormed` (class, [line 18](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Syntax/HasWellFormed.lean#L18))
+`Cslib.HasWellFormed` (class, [line 18](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Syntax/HasWellFormed.lean#L18))
 
 > Typeclass for types equipped with a well-formedness predicate.
 
@@ -27,5 +27,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Syntax/HasWellFormed.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Syntax/HasWellFormed.lean)
+- [Cslib/Foundations/Syntax/HasWellFormed.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Syntax/HasWellFormed.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Syntax.HasWellFormed.json)

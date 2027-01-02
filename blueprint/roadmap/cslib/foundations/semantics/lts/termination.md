@@ -7,11 +7,11 @@ proof: formalized
 
 # Termination of LTS
 
-`Cslib.Foundations.Semantics.LTS.Termination`, in [Cslib/Foundations/Semantics/LTS/Termination.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean), by Fabrizio Montesi.
+`Cslib.Foundations.Semantics.LTS.Termination`, in [Cslib/Foundations/Semantics/LTS/Termination.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean), by Fabrizio Montesi.
 
 > This module relates global execution bounds, well-founded termination, and acyclicity.
 
-`Cslib.LTS.Bounded.toTerminating` (theorem, [line 32](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean#L32))
+`Cslib.LTS.Bounded.toTerminating` (theorem, [line 32](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean#L32))
 
 > Bounded LTSs are terminating.
 
@@ -19,7 +19,7 @@ proof: formalized
 theorem Bounded.toTerminating (h : lts.Bounded) : lts.Terminating
 ```
 
-`Cslib.LTS.bounded_terminating` (instance, [line 52](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean#L52))
+`Cslib.LTS.bounded_terminating` (instance, [line 52](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean#L52))
 
 > A bounded LTS is available as a terminating LTS through typeclass inference.
 
@@ -27,7 +27,7 @@ theorem Bounded.toTerminating (h : lts.Bounded) : lts.Terminating
 instance bounded_terminating [lts.Bounded] : lts.Terminating
 ```
 
-`Cslib.LTS.Terminating.toAcyclic` (theorem, [line 56](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean#L56))
+`Cslib.LTS.Terminating.toAcyclic` (theorem, [line 56](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean#L56))
 
 > Terminating LTSs are acyclic.
 
@@ -35,7 +35,7 @@ instance bounded_terminating [lts.Bounded] : lts.Terminating
 theorem Terminating.toAcyclic (h : lts.Terminating) : lts.Acyclic
 ```
 
-`Cslib.LTS.terminating_acyclic` (instance, [line 60](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean#L60))
+`Cslib.LTS.terminating_acyclic` (instance, [line 60](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean#L60))
 
 > A terminating LTS is available as an acyclic LTS through typeclass inference.
 
@@ -43,7 +43,7 @@ theorem Terminating.toAcyclic (h : lts.Terminating) : lts.Acyclic
 instance terminating_acyclic [lts.Terminating] : lts.Acyclic
 ```
 
-`Cslib.LTS.Acyclic.toBoundedUpTo` (theorem, [line 65](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean#L65))
+`Cslib.LTS.Acyclic.toBoundedUpTo` (theorem, [line 65](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean#L65))
 
 > On a finite state space, an acyclic LTS has execution length strictly less than the number of
 > states.
@@ -53,7 +53,7 @@ theorem Acyclic.toBoundedUpTo [Finite State] (h : lts.Acyclic) :
     lts.BoundedUpTo (Nat.card State)
 ```
 
-`Cslib.LTS.Acyclic.toBounded` (theorem, [line 78](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean#L78))
+`Cslib.LTS.Acyclic.toBounded` (theorem, [line 78](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean#L78))
 
 > On a finite state space, acyclic LTSs are bounded.
 
@@ -61,7 +61,7 @@ theorem Acyclic.toBoundedUpTo [Finite State] (h : lts.Acyclic) :
 theorem Acyclic.toBounded [Finite State] (h : lts.Acyclic) : lts.Bounded
 ```
 
-`Cslib.LTS.Acyclic.toTerminating` (theorem, [line 82](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean#L82))
+`Cslib.LTS.Acyclic.toTerminating` (theorem, [line 82](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean#L82))
 
 > On a finite state space, acyclic LTSs are terminating.
 
@@ -69,7 +69,7 @@ theorem Acyclic.toBounded [Finite State] (h : lts.Acyclic) : lts.Bounded
 theorem Acyclic.toTerminating [Finite State] (h : lts.Acyclic) : lts.Terminating
 ```
 
-`Cslib.LTS.MayTerminate` (definition, [line 87](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean#L87))
+`Cslib.LTS.MayTerminate` (definition, [line 87](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean#L87))
 
 > A state 'may terminate' if it can reach a terminated state. The definition of `Terminated`
 > is a parameter.
@@ -78,7 +78,7 @@ theorem Acyclic.toTerminating [Finite State] (h : lts.Acyclic) : lts.Terminating
 def MayTerminate (s : State) : Prop
 ```
 
-`Cslib.LTS.Stuck` (definition, [line 91](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean#L91))
+`Cslib.LTS.Stuck` (definition, [line 91](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean#L91))
 
 > A state 'is stuck' if it is not terminated and cannot go forward. The definition of `Terminated`
 > is a parameter.
@@ -98,5 +98,5 @@ def Stuck (s : State) : Prop
 
 ## Sources
 
-- [Cslib/Foundations/Semantics/LTS/Termination.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Termination.lean)
+- [Cslib/Foundations/Semantics/LTS/Termination.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Termination.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Semantics.LTS.Termination.json)

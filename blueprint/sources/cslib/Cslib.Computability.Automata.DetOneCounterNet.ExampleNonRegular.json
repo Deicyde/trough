@@ -1,0 +1,26 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
+ "module": "Cslib.Computability.Automata.DetOneCounterNet.ExampleNonRegular",
+ "file": "Cslib/Computability/Automata/DetOneCounterNet/ExampleNonRegular.lean",
+ "public": [
+  {"name": "Cslib.DetOneCounterNet.Example.S", "kind": "inductive", "line": 22},
+  {"name": "Cslib.DetOneCounterNet.Example.anbmLang", "kind": "def", "line": 28},
+  {"name": "Cslib.DetOneCounterNet.Example.anbm_not_regular", "kind": "theorem", "line": 30},
+  {"name": "Cslib.DetOneCounterNet.Example.Q", "kind": "inductive", "line": 60},
+  {"name": "Cslib.DetOneCounterNet.Example.anbm", "kind": "def", "line": 67},
+  {"name": "Cslib.DetOneCounterNet.Example.accumulating_a", "kind": "theorem", "line": 83},
+  {"name": "Cslib.DetOneCounterNet.Example.spending_b", "kind": "theorem", "line": 92},
+  {"name": "Cslib.DetOneCounterNet.Example.stays_in_qa", "kind": "theorem", "line": 102},
+  {"name": "Cslib.DetOneCounterNet.Example.cannot_go_from_qb_to_qa", "kind": "theorem", "line": 130},
+  {"name": "Cslib.DetOneCounterNet.Example.counter_decreases_from_b", "kind": "theorem", "line": 147},
+  {"name": "Cslib.DetOneCounterNet.Example.stays_in_qb", "kind": "theorem", "line": 164},
+  {"name": "Cslib.DetOneCounterNet.Example.from_a_to_b", "kind": "theorem", "line": 198},
+  {"name": "Cslib.DetOneCounterNet.Example.a_n_b_m_language", "kind": "theorem", "line": 249}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

@@ -2,14 +2,14 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
  "module": "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Concatenate",
  "file": "Cslib/Computability/Machines/Turing/MultiTape/Combinators/Concatenate.lean",
  "public": [
   {"name": "Turing.MultiTapeTM.concatenate", "kind": "def", "line": 31},
-  {"name": "Turing.MultiTapeTM.ComputesInTimeAndSpace.concatenate", "kind": "theorem", "line": 74},
-  {"name": "Turing.MultiTapeTM.ComputesFunInTimeAndSpace.concatenate", "kind": "theorem", "line": 101},
-  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.concatenate", "kind": "theorem", "line": 116}
+  {"name": "Turing.MultiTapeTM.ComputesInTimeAndSpace.concatenate", "kind": "theorem", "line": 40},
+  {"name": "Turing.MultiTapeTM.ComputesFunInTimeAndSpace.concatenate", "kind": "theorem", "line": 74},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.concatenate", "kind": "theorem", "line": 89}
  ],
  "private": [],
  "missing": [],

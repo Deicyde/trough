@@ -7,7 +7,7 @@ proof: formalized
 
 # Relativization of a relation algebra
 
-`Cslib.Foundations.RelationAlgebra.Relativization`, in [Cslib/Foundations/RelationAlgebra/Relativization.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/RelationAlgebra/Relativization.lean), by Thomas Waring.
+`Cslib.Foundations.RelationAlgebra.Relativization`, in [Cslib/Foundations/RelationAlgebra/Relativization.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/RelationAlgebra/Relativization.lean), by Thomas Waring.
 
 > This file provides a relation algebra instance on `Set.Iic a`, for `a : α` a symmetric and
 > transitive element of a relation algebra.
@@ -17,7 +17,7 @@ proof: formalized
 > - [S. Givant, *Introduction to Relation Algebras: Relation Algebras, Volume 1*][Givant2017a],
 > chapter 10.
 
-`Set.Iic.instRelationAlgebra` (instance, [line 41](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/RelationAlgebra/Relativization.lean#L41))
+`Set.Iic.instRelationAlgebra` (instance, [line 41](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/RelationAlgebra/Relativization.lean#L41))
 
 > The **Relativization** of a relation algebra to a symmetric and transitive element `a`.
 
@@ -26,7 +26,7 @@ instance _root_.Set.Iic.instRelationAlgebra (a : α) [IsRelSymm a] [IsRelTrans a
     RelationAlgebra (Set.Iic a)
 ```
 
-`Cslib.RelationAlgebraHom.restrictIic` (definition, [line 63](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/RelationAlgebra/Relativization.lean#L63))
+`Cslib.RelationAlgebraHom.restrictIic` (definition, [line 63](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/RelationAlgebra/Relativization.lean#L63))
 
 > A homomorphism from `α` to `β` restricts to the relativization. If `b` is reducibly equal to
 > `f a`, then `f.restrictIic (refl a)` can find the required instances on `b` by synthesis.
@@ -37,7 +37,7 @@ def RelationAlgebraHom.restrictIic (f : RelationAlgebraHom α β) {a : α} [IsRe
     RelationAlgebraHom (Iic a) (Iic b)
 ```
 
-`Cslib.RelationAlgebraEquiv.restrictIic` (definition, [line 78](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/RelationAlgebra/Relativization.lean#L78))
+`Cslib.RelationAlgebraEquiv.restrictIic` (definition, [line 78](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/RelationAlgebra/Relativization.lean#L78))
 
 > An equivalence between `α` and `β` restricts to the relativization. If `b` is reducibly equal to
 > `f a`, then `e.restrictIic (refl a)` can find the required instances on `b` by synthesis.
@@ -59,5 +59,5 @@ def RelationAlgebraEquiv.restrictIic (e : RelationAlgebraEquiv α β) {a : α} [
 
 ## Sources
 
-- [Cslib/Foundations/RelationAlgebra/Relativization.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/RelationAlgebra/Relativization.lean)
+- [Cslib/Foundations/RelationAlgebra/Relativization.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/RelationAlgebra/Relativization.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.RelationAlgebra.Relativization.json)

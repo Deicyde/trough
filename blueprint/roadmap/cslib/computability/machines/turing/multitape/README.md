@@ -1,6 +1,6 @@
 # MultiTape
 
-30 modules under `Cslib/Computability/Machines/Turing/MultiTape/`, with 341 public declarations.
+31 modules under `Cslib/Computability/Machines/Turing/MultiTape/`, with 317 public declarations.
 
 - [Combinators](combinators/README.md)
 - [Bounds on the number of reachable configurations in bounded space](configbound.md)
@@ -9,6 +9,6 @@
 - [Encodings](encodings/README.md)
 - [Nondeterministic Multi-Tape Turing Machines](nondeterministic.md)
 - [Plumbing](plumbing/README.md)
-- [Space usage of multi-tape Turing machines](space.md)
+- [Space](space/README.md)
 - [Head movement along run paths](tapelemmas.md)
 - [Turing machine simulation of finite sequential and subsequential transducers](transducer.md)

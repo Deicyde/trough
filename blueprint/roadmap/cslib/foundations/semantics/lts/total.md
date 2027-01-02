@@ -7,13 +7,13 @@ proof: formalized
 
 # Total LTS
 
-`Cslib.Foundations.Semantics.LTS.Total`, in [Cslib/Foundations/Semantics/LTS/Total.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean), by Ching-Tsun Chou, Fabrizio Montesi.
+`Cslib.Foundations.Semantics.LTS.Total`, in [Cslib/Foundations/Semantics/LTS/Total.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean), by Ching-Tsun Chou, Fabrizio Montesi.
 
 > This file proves some theorems about total LTSs (`LTS.Total`), and
 > defines a "totalize" construction that converts any LTS into a total LTS by adding a sink state.
 > The construction only adds the missing transitions.
 
-`Cslib.LTS.chooseFLTS` (definition, [line 29](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L29))
+`Cslib.LTS.chooseFLTS` (definition, [line 29](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L29))
 
 > Choose an FLTS that is a "sub-LTS" of a total LTS.
 
@@ -21,7 +21,7 @@ proof: formalized
 noncomputable def chooseFLTS (lts : LTS State Label) [h : lts.Total] : FLTS State Label
 ```
 
-`Cslib.LTS.Total.chooseFLTS` (theorem, [line 33](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L33))
+`Cslib.LTS.Total.chooseFLTS` (theorem, [line 33](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L33))
 
 > The FLTS chosen by `chooseFLTS` always provides legal transitions.
 
@@ -30,7 +30,7 @@ theorem Total.chooseFLTS (lts : LTS State Label) [h : lts.Total] (s : State) (μ
     lts.Tr s μ (lts.chooseFLTS.tr s μ)
 ```
 
-`Cslib.LTS.chooseOmegaExecution` (definition, [line 39](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L39))
+`Cslib.LTS.chooseOmegaExecution` (definition, [line 39](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L39))
 
 > `chooseOmegaExecution` builds an infinite execution of a total LTS from any starting state
 > and over any infinite sequence of labels.
@@ -40,7 +40,7 @@ noncomputable def chooseOmegaExecution (lts : LTS State Label) [lts.Total]
     (s : State) (μs : ωSequence Label) : ℕ → State
 ```
 
-`Cslib.LTS.Total.omegaExecution_exists` (theorem, [line 46](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L46))
+`Cslib.LTS.Total.omegaExecution_exists` (theorem, [line 46](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L46))
 
 > If a LTS is total, then there exists an infinite execution from any starting state and
 > over any infinite sequence of labels.
@@ -50,7 +50,7 @@ theorem Total.omegaExecution_exists [h : lts.Total] (s : State) (μs : ωSequenc
     ∃ ss, lts.OmegaExecution ss μs ∧ ss 0 = s
 ```
 
-`Cslib.LTS.Total.traces_eq_univ` (theorem, [line 53](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L53))
+`Cslib.LTS.Total.traces_eq_univ` (theorem, [line 53](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L53))
 
 > In a total LTS, every state has all traces.
 
@@ -58,7 +58,7 @@ theorem Total.omegaExecution_exists [h : lts.Total] (s : State) (μs : ωSequenc
 theorem Total.traces_eq_univ [lts.Total] (s : State) : lts.traces s = Set.univ
 ```
 
-`Cslib.LTS.Total.extend_omegaExecution` (theorem, [line 62](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L62))
+`Cslib.LTS.Total.extend_omegaExecution` (theorem, [line 62](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L62))
 
 > If a LTS is total, then any finite execution can be extended to an infinite execution,
 > provided that the label type is inbabited.
@@ -69,7 +69,7 @@ theorem Total.extend_omegaExecution [Inhabited Label] [ht : lts.Total]
     ∃ μs ss, lts.OmegaExecution ss (μl ++ω μs) ∧ ss 0 = s ∧ ss μl.length = s'
 ```
 
-`Cslib.LTS.totalize` (definition, [line 70](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L70))
+`Cslib.LTS.totalize` (definition, [line 70](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L70))
 
 > `totalize` constructs a total LTS from any given LTS by adding a sink state (`none`).
 
@@ -77,7 +77,7 @@ theorem Total.extend_omegaExecution [Inhabited Label] [ht : lts.Total]
 def totalize (lts : LTS State Label) : LTS (Option State) Label
 ```
 
-`Cslib.LTS.totalize.instTotal` (instance, [line 80](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L80))
+`Cslib.LTS.totalize.instTotal` (instance, [line 80](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L80))
 
 > The LTS constructed by `totalize` is indeed total.
 
@@ -85,7 +85,7 @@ def totalize (lts : LTS State Label) : LTS (Option State) Label
 instance instTotal : lts.totalize.Total
 ```
 
-`Cslib.LTS.totalize.nonsink_tr_iff` (theorem, [line 88](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L88))
+`Cslib.LTS.totalize.nonsink_tr_iff` (theorem, [line 88](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L88))
 
 > In `totalize`, the transitions between non-sink states correspond exactly to
 > the transitions in the original LTS.
@@ -95,7 +95,7 @@ theorem nonsink_tr_iff {μ : Label} {s s' : State} :
     lts.totalize.Tr (some s) μ (some s') ↔ lts.Tr s μ s'
 ```
 
-`Cslib.LTS.totalize.nonsink_tr_sink_iff` (theorem, [line 94](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L94))
+`Cslib.LTS.totalize.nonsink_tr_sink_iff` (theorem, [line 94](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L94))
 
 > In `totalize`, a non-sink state moves to the sink exactly when it has no derivative for the
 > label.
@@ -105,7 +105,7 @@ theorem nonsink_tr_sink_iff {s : State} {μ : Label} :
     lts.totalize.Tr (some s) μ none ↔ ¬lts.HasOutLabel s μ
 ```
 
-`Cslib.LTS.totalize.sink_tr_iff` (theorem, [line 99](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L99))
+`Cslib.LTS.totalize.sink_tr_iff` (theorem, [line 99](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L99))
 
 > In `totalize`, the only derivative of the sink is the sink itself.
 
@@ -113,7 +113,7 @@ theorem nonsink_tr_sink_iff {s : State} {μ : Label} :
 theorem sink_tr_iff {μ : Label} {s' : Option State} : lts.totalize.Tr none μ s' ↔ s' = none
 ```
 
-`Cslib.LTS.totalize.instDeterministic` (instance, [line 106](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L106))
+`Cslib.LTS.totalize.instDeterministic` (instance, [line 106](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L106))
 
 > `totalize` preserves determinism.
 >
@@ -124,7 +124,7 @@ theorem sink_tr_iff {μ : Label} {s' : Option State} : lts.totalize.Tr none μ s
 instance instDeterministic [lts.Deterministic] : lts.totalize.Deterministic
 ```
 
-`Cslib.LTS.totalize.sink_mtr_iff` (theorem, [line 112](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L112))
+`Cslib.LTS.totalize.sink_mtr_iff` (theorem, [line 112](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L112))
 
 > In `totalize`, the sink cannot be left.
 
@@ -133,7 +133,7 @@ theorem sink_mtr_iff {μs : List Label} {s' : Option State} :
     lts.totalize.MTr none μs s' ↔ s' = none
 ```
 
-`Cslib.LTS.totalize.no_sink_to_nonsink` (theorem, [line 117](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L117))
+`Cslib.LTS.totalize.no_sink_to_nonsink` (theorem, [line 117](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L117))
 
 > In `totalize`, there is no finite execution from the sink state to any non-sink state.
 
@@ -142,7 +142,7 @@ theorem no_sink_to_nonsink {μs : List Label} {s' : State} :
     ¬ lts.totalize.MTr none μs (some s')
 ```
 
-`Cslib.LTS.totalize.nonsink_mtr_iff` (theorem, [line 124](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean#L124))
+`Cslib.LTS.totalize.nonsink_mtr_iff` (theorem, [line 124](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean#L124))
 
 > In `totalize`, the multistep transitions between non-sink states correspond exactly to
 > the multistep transitions in the original LTS.
@@ -159,5 +159,5 @@ theorem nonsink_mtr_iff {μs : List Label} {s s' : State} :
 
 ## Sources
 
-- [Cslib/Foundations/Semantics/LTS/Total.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Semantics/LTS/Total.lean)
+- [Cslib/Foundations/Semantics/LTS/Total.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Semantics/LTS/Total.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Foundations.Semantics.LTS.Total.json)

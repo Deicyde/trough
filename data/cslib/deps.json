@@ -1,14 +1,14 @@
 {"stats":
- {"theorems_with_proof": 13540,
-  "theorems": 13540,
-  "statement_edges": 980,
-  "requested": 5688,
-  "proof_edges": 291,
-  "private": 59,
-  "modules": 356,
+ {"theorems_with_proof": 14039,
+  "theorems": 14039,
+  "statement_edges": 1017,
+  "requested": 5897,
+  "proof_edges": 313,
+  "private": 58,
+  "modules": 368,
   "missing": 0},
  "schema": "trough-library-deps/v1",
- "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
  "private":
  ["HuntingtonAlgebra.bot_sup",
   "HuntingtonAlgebra.bot_sup_bot",
@@ -37,12 +37,11 @@
   "Turing.MultiTapeTM.Copy.runFrom_scan",
   "Turing.MultiTapeTM.Copy.step_halt",
   "Turing.MultiTapeTM.Copy.step_scan",
-  "Turing.MultiTapeTM.ForwardWork.runFrom_walk",
   "Turing.MultiTapeTM.RepeatUntilBlank.exists_round",
   "Turing.MultiTapeTM.RepeatUntilBlank.step_check",
-  "Turing.MultiTapeTM.Rewind.runFrom_walk",
+  "Turing.MultiTapeTM.Rewind.runsWithinCells_walk",
   "Turing.MultiTapeTM.Rewind.step_eq",
-  "Turing.MultiTapeTM.RewindWork.runFrom_scan",
+  "Turing.MultiTapeTM.RewindWork.runsWithinCells_scan",
   "Turing.MultiTapeTM.RewindWork.step_scan_none",
   "Turing.MultiTapeTM.RewindWork.step_scan_some",
   "Turing.MultiTapeTM.RewindWork.step_start",
@@ -83,6 +82,14 @@
   "Cslib.MachineLearning.PACLearning.VCDimension":
   {"statement": ["Cslib.MachineLearning.PACLearning.Defs"], "proof": []},
   "Cslib.MachineLearning.PACLearning.Defs": {"statement": [], "proof": []},
+  "Cslib.Logics.Propositional.NaturalDeduction.Semantics":
+  {"statement":
+   ["Cslib.Foundations.Logic.InferenceSystem.Basic",
+    "Cslib.Foundations.Logic.InferenceSystem.Defs",
+    "Cslib.Foundations.Logic.Operators",
+    "Cslib.Logics.Propositional.Defs",
+    "Cslib.Logics.Propositional.NaturalDeduction.Basic"],
+   "proof": ["Cslib.Logics.Propositional.NaturalDeduction.Lemmas"]},
   "Cslib.Logics.Propositional.NaturalDeduction.Lemmas":
   {"statement":
    ["Cslib.Foundations.Logic.InferenceSystem.Basic",
@@ -232,6 +239,18 @@
     "Cslib.Logics.Modal.Basic",
     "Cslib.Logics.Modal.Semantics"],
    "proof": ["Cslib.Logics.Modal.Unary.Basic"]},
+  "Cslib.Logics.DescriptionLogic.ALC.Basic":
+  {"statement":
+   ["Cslib.Foundations.Data.PFunctor.Basic",
+    "Cslib.Foundations.Logic.InferenceSystem.Defs",
+    "Cslib.Foundations.Logic.Operators",
+    "Cslib.Foundations.Semantics.Frame.Basic",
+    "Cslib.Foundations.Syntax.Congruence",
+    "Cslib.Logics.Modal.Basic",
+    "Cslib.Logics.Modal.Denotation",
+    "Cslib.Logics.Modal.LogicalEquivalence",
+    "Cslib.Logics.Modal.Semantics"],
+   "proof": ["Cslib.Logics.Modal.Unary.Basic"]},
   "Cslib.Logics.BTL.Basic":
   {"statement":
    ["Cslib.Foundations.Data.PFunctor.Basic",
@@ -278,6 +297,26 @@
     "Cslib.Languages.Mech.Common.Basic",
     "Cslib.Languages.Mech.Common.Expr.Basic"],
    "proof": []},
+  "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.ParallelReduction":
+  {"statement":
+   ["Cslib.Foundations.Syntax.HasSubstitution",
+    "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.Basic",
+    "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.BetaReduction"],
+   "proof": []},
+  "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.ChurchRosser":
+  {"statement":
+   ["Cslib.Foundations.Relation.Defs",
+    "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.Basic",
+    "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.BetaReduction",
+    "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.ParallelReduction"],
+   "proof": ["Cslib.Foundations.Relation.Basic", "Cslib.Foundations.Relation.Confluence"]},
+  "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.BetaReduction":
+  {"statement":
+   ["Cslib.Foundations.Syntax.HasSubstitution",
+    "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.Basic"],
+   "proof": []},
+  "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.Basic":
+  {"statement": ["Cslib.Foundations.Syntax.HasSubstitution"], "proof": []},
   "Cslib.Languages.LambdaCalculus.Named.Untyped.Rename":
   {"statement": ["Cslib.Languages.LambdaCalculus.Named.Untyped.Basic"], "proof": []},
   "Cslib.Languages.LambdaCalculus.Named.Untyped.Basic":
@@ -735,7 +774,7 @@
    ["Cslib.Foundations.RelationAlgebra.Basic",
     "Cslib.Foundations.RelationAlgebra.Hom",
     "Cslib.Foundations.RelationAlgebra.Pi"],
-   "proof": []},
+   "proof": ["Cslib.Foundations.Combinatorics.InfiniteGraphRamsey"]},
   "Cslib.Foundations.RelationAlgebra.Relativization":
   {"statement":
    ["Cslib.Foundations.RelationAlgebra.Basic",
@@ -761,7 +800,7 @@
    "proof": ["Cslib.Foundations.Order.Residual"]},
   "Cslib.Foundations.RelationAlgebra.Hom":
   {"statement": ["Cslib.Foundations.Data.SetRel", "Cslib.Foundations.RelationAlgebra.Basic"],
-   "proof": []},
+   "proof": ["Cslib.Foundations.Order.Residual"]},
   "Cslib.Foundations.RelationAlgebra.Group":
   {"statement":
    ["Cslib.Foundations.RelationAlgebra.AtomStructure",
@@ -769,7 +808,7 @@
     "Cslib.Foundations.RelationAlgebra.Hom",
     "Cslib.Foundations.RelationAlgebra.Representation",
     "Cslib.Foundations.RelationAlgebra.SpecialElements"],
-   "proof": ["Cslib.Foundations.RelationAlgebra.Pi"]},
+   "proof": []},
   "Cslib.Foundations.RelationAlgebra.Confluence":
   {"statement":
    ["Cslib.Foundations.Relation.Defs",
@@ -807,6 +846,7 @@
   {"statement": ["Cslib.Foundations.Relation.Defs"], "proof": []},
   "Cslib.Foundations.Relation.Attr": {"statement": [], "proof": []},
   "Cslib.Foundations.Order.Residual": {"statement": [], "proof": []},
+  "Cslib.Foundations.Order.RelSeries": {"statement": [], "proof": []},
   "Cslib.Foundations.Order.Huntington": {"statement": [], "proof": []},
   "Cslib.Foundations.Order.Heyting": {"statement": [], "proof": []},
   "Cslib.Foundations.Order.FixedPoints": {"statement": [], "proof": []},
@@ -879,7 +919,8 @@
   {"statement": ["Cslib.Foundations.Control.Monad.Free"], "proof": []},
   "Cslib.Foundations.Control.Monad.Free":
   {"statement": ["Cslib.Foundations.Control.Monad.IsMonadHom"], "proof": []},
-  "Cslib.Foundations.Combinatorics.InfiniteGraphRamsey": {"statement": [], "proof": []},
+  "Cslib.Foundations.Combinatorics.InfiniteGraphRamsey":
+  {"statement": [], "proof": ["Cslib.Foundations.Data.Nat.Segment"]},
   "Cslib.Crypto.Protocols.SecretSharing.Shamir.Polynomial": {"statement": [], "proof": []},
   "Cslib.Crypto.Protocols.SecretSharing.Shamir":
   {"statement":
@@ -998,9 +1039,17 @@
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"],
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.Basic"],
    "proof": []},
-  "Cslib.Computability.Machines.Turing.MultiTape.Space":
+  "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells":
+  {"statement":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
+    "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
+    "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic"],
+   "proof":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Space.Basic",
+    "Cslib.Foundations.Order.RelSeries"]},
+  "Cslib.Computability.Machines.Turing.MultiTape.Space.Basic":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic"],
@@ -1011,18 +1060,16 @@
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"],
-   "proof": []},
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells"],
+   "proof":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
+    "Cslib.Foundations.Order.RelSeries"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.Tidy.Defs":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.TransformsTapes",
-    "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"],
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells"],
    "proof": []},
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.Sequential":
   {"statement":
@@ -1030,23 +1077,28 @@
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.TransformsTapes",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"],
-   "proof": ["Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg"]},
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells"],
+   "proof":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
+    "Cslib.Foundations.Order.RelSeries"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RewindWork":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg"],
-   "proof": []},
+    "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells"],
+   "proof":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
+    "Cslib.Foundations.Order.RelSeries"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RewindInput":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ExtendTapes",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"],
-   "proof": []},
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells"],
+   "proof":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
+    "Cslib.Foundations.Order.RelSeries"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RepeatUntilBlank":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
@@ -1055,15 +1107,15 @@
     "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.TransformsTapes"],
    "proof":
    ["Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space",
-    "Cslib.Computability.Machines.Turing.MultiTape.TapeLemmas"]},
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells",
+    "Cslib.Foundations.Order.RelSeries"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.OutputToTape":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"],
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.Basic"],
    "proof": []},
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.InputFromTape":
   {"statement":
@@ -1071,23 +1123,27 @@
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"],
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.Basic"],
    "proof": []},
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ForwardWork":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg"],
-   "proof": []},
+    "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells"],
+   "proof":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
+    "Cslib.Foundations.Order.RelSeries"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ExtendTapes":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.TransformsTapes",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"],
-   "proof": ["Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg"]},
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells"],
+   "proof":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
+    "Cslib.Foundations.Order.RelSeries"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ClearWork":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
@@ -1098,11 +1154,13 @@
     "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.TransformsTapes"],
    "proof":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
-    "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"]},
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic":
-  {"statement": ["Cslib.Computability.Machines.Turing.MultiTape.Configuration"], "proof": []},
+  {"statement":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
+    "Cslib.Foundations.Order.RelSeries"],
+   "proof": []},
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Sum":
   {"statement":
    ["Cslib.Computability.Encoding.Basic",
@@ -1166,7 +1224,7 @@
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"],
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.Basic"],
    "proof": []},
   "Cslib.Computability.Machines.Turing.MultiTape.Configuration": {"statement": [], "proof": []},
   "Cslib.Computability.Machines.Turing.MultiTape.ConfigBound":
@@ -1174,7 +1232,7 @@
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"],
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.Basic"],
    "proof": ["Cslib.Computability.Machines.Turing.MultiTape.TapeLemmas"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Combinators.TransduceOutput":
   {"statement":
@@ -1184,13 +1242,15 @@
     "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
     "Cslib.Foundations.Semantics.FLTS.Basic"],
-   "proof": ["Cslib.Computability.Machines.Turing.MultiTape.Space"]},
+   "proof":
+   ["Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells",
+    "Cslib.Foundations.Order.RelSeries"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Id":
   {"statement": ["Cslib.Computability.Machines.Turing.MultiTape.Deterministic"],
    "proof":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"]},
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.Basic"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Concatenate":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
@@ -1200,14 +1260,14 @@
    "proof":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space",
-    "Cslib.Foundations.Data.Fin.Tuple"]},
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells",
+    "Cslib.Foundations.Order.RelSeries"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Combinators.AlmostConstant":
   {"statement": ["Cslib.Computability.Machines.Turing.MultiTape.Deterministic"],
    "proof":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
     "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
-    "Cslib.Computability.Machines.Turing.MultiTape.Space"]},
+    "Cslib.Computability.Machines.Turing.MultiTape.Space.Basic"]},
   "Cslib.Computability.Languages.SyntacticMonoid":
   {"statement":
    ["Cslib.Computability.Languages.Congruences.Basic",
@@ -1226,6 +1286,7 @@
     "Cslib.Computability.Automata.DA.Basic",
     "Cslib.Computability.Automata.EpsilonNA.Basic",
     "Cslib.Computability.Automata.NA.Basic",
+    "Cslib.Computability.Automata.TwoWayDA.Basic",
     "Cslib.Computability.Automata.TwoWayNA.Basic",
     "Cslib.Computability.Languages.Congruences.Basic",
     "Cslib.Computability.Languages.LanguageHom"],
@@ -1240,6 +1301,8 @@
     "Cslib.Computability.Automata.NA.Reverse",
     "Cslib.Computability.Automata.NA.ToDA",
     "Cslib.Computability.Automata.NA.ToEpsilonNA",
+    "Cslib.Computability.Automata.TwoWayDA.OfDA",
+    "Cslib.Computability.Automata.TwoWayDA.ToDA",
     "Cslib.Computability.Automata.TwoWayNA.ComplToNA",
     "Cslib.Computability.Automata.TwoWayNA.OfNA",
     "Cslib.Computability.Languages.KleeneAlgorithm",
@@ -1613,6 +1676,13 @@
     "Cslib.Computability.Automata.TwoWayDA.Basic",
     "Cslib.Computability.Automata.TwoWayNA.Basic"],
    "proof": ["Cslib.Computability.Automata.NA.Basic", "Cslib.Foundations.Semantics.LTS.Basic"]},
+  "Cslib.Computability.Automata.TwoWayDA.ToDA":
+  {"statement":
+   ["Cslib.Computability.Automata.Acceptors.Acceptor",
+    "Cslib.Computability.Automata.DA.Basic",
+    "Cslib.Computability.Automata.TwoWayDA.Basic",
+    "Cslib.Foundations.Semantics.FLTS.Basic"],
+   "proof": []},
   "Cslib.Computability.Automata.TwoWayDA.OfDA":
   {"statement":
    ["Cslib.Computability.Automata.Acceptors.Acceptor",
@@ -1814,6 +1884,25 @@
     "Cslib.Computability.Automata.NA.Basic",
     "Cslib.Foundations.Semantics.LTS.Basic",
     "Cslib.Foundations.Semantics.LTS.HasTau"],
+   "proof": []},
+  "Cslib.Computability.Automata.DetOneCounterNet.OfDA":
+  {"statement":
+   ["Cslib.Computability.Automata.Acceptors.Acceptor",
+    "Cslib.Computability.Automata.DA.Basic",
+    "Cslib.Computability.Automata.DetOneCounterNet.Basic",
+    "Cslib.Foundations.Semantics.FLTS.Basic"],
+   "proof": []},
+  "Cslib.Computability.Automata.DetOneCounterNet.ExampleNonRegular":
+  {"statement":
+   ["Cslib.Computability.Automata.Acceptors.Acceptor",
+    "Cslib.Computability.Automata.DetOneCounterNet.Basic",
+    "Cslib.Foundations.Semantics.FLTS.Basic"],
+   "proof":
+   ["Cslib.Computability.Languages.Congruences.Basic",
+    "Cslib.Computability.Languages.MyhillNerode"]},
+  "Cslib.Computability.Automata.DetOneCounterNet.Basic":
+  {"statement":
+   ["Cslib.Computability.Automata.Acceptors.Acceptor", "Cslib.Foundations.Semantics.FLTS.Basic"],
    "proof": []},
   "Cslib.Computability.Automata.DA.Transducer":
   {"statement":
@@ -2020,6 +2109,9 @@
   "Cslib.Computability.Automata.DA.Reachable",
   "Cslib.Computability.Automata.DA.ToNA",
   "Cslib.Computability.Automata.DA.Transducer",
+  "Cslib.Computability.Automata.DetOneCounterNet.Basic",
+  "Cslib.Computability.Automata.DetOneCounterNet.ExampleNonRegular",
+  "Cslib.Computability.Automata.DetOneCounterNet.OfDA",
   "Cslib.Computability.Automata.EpsilonNA.Basic",
   "Cslib.Computability.Automata.EpsilonNA.OfRegularExpression",
   "Cslib.Computability.Automata.EpsilonNA.ThompsonConstruction",
@@ -2045,6 +2137,7 @@
   "Cslib.Computability.Automata.Transducers.Transducer",
   "Cslib.Computability.Automata.TwoWayDA.Basic",
   "Cslib.Computability.Automata.TwoWayDA.OfDA",
+  "Cslib.Computability.Automata.TwoWayDA.ToDA",
   "Cslib.Computability.Automata.TwoWayDA.ToTwoWayNA",
   "Cslib.Computability.Automata.TwoWayNA.Basic",
   "Cslib.Computability.Automata.TwoWayNA.ComplToNA",
@@ -2131,7 +2224,8 @@
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.Tidy.Defs",
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.TransformsTapes",
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.WordsCfg",
-  "Cslib.Computability.Machines.Turing.MultiTape.Space",
+  "Cslib.Computability.Machines.Turing.MultiTape.Space.Basic",
+  "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells",
   "Cslib.Computability.Machines.Turing.MultiTape.TapeLemmas",
   "Cslib.Computability.Machines.Turing.MultiTape.Transducer",
   "Cslib.Computability.Machines.Turing.SingleTape.Defs",
@@ -2212,6 +2306,7 @@
   "Cslib.Foundations.Order.FixedPoints",
   "Cslib.Foundations.Order.Heyting",
   "Cslib.Foundations.Order.Huntington",
+  "Cslib.Foundations.Order.RelSeries",
   "Cslib.Foundations.Order.Residual",
   "Cslib.Foundations.Relation.Attr",
   "Cslib.Foundations.Relation.Basic",
@@ -2311,6 +2406,10 @@
   "Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquivVariants",
   "Cslib.Languages.LambdaCalculus.Named.Untyped.Basic",
   "Cslib.Languages.LambdaCalculus.Named.Untyped.Rename",
+  "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.Basic",
+  "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.BetaReduction",
+  "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.ChurchRosser",
+  "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.ParallelReduction",
   "Cslib.Languages.Mech.Choreography.Basic",
   "Cslib.Languages.Mech.Common.Basic",
   "Cslib.Languages.Mech.Common.Expr.Basic",
@@ -2320,6 +2419,7 @@
   "Cslib.Languages.StatefulProcesses.Basic",
   "Cslib.Languages.StatefulProcesses.Network",
   "Cslib.Logics.BTL.Basic",
+  "Cslib.Logics.DescriptionLogic.ALC.Basic",
   "Cslib.Logics.HML.Basic",
   "Cslib.Logics.Kleene.Basic",
   "Cslib.Logics.LinearLogic.CLL.Basic",
@@ -2340,6 +2440,7 @@
   "Cslib.Logics.Propositional.Defs",
   "Cslib.Logics.Propositional.NaturalDeduction.Basic",
   "Cslib.Logics.Propositional.NaturalDeduction.Lemmas",
+  "Cslib.Logics.Propositional.NaturalDeduction.Semantics",
   "Cslib.MachineLearning.PACLearning.Defs",
   "Cslib.MachineLearning.PACLearning.VCDimension",
   "Cslib.MachineLearning.PACLearning.VersionSpace",

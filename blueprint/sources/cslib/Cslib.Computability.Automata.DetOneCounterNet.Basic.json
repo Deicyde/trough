@@ -1,0 +1,29 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
+ "module": "Cslib.Computability.Automata.DetOneCounterNet.Basic",
+ "file": "Cslib/Computability/Automata/DetOneCounterNet/Basic.lean",
+ "public": [
+  {"name": "Cslib.DetOneCounterNet", "kind": "structure", "line": 43},
+  {"name": "Cslib.DetOneCounterNet.toNatFLTS", "kind": "def", "line": 59},
+  {"name": "Cslib.DetOneCounterNet.toIntFLTS", "kind": "def", "line": 72},
+  {"name": "Cslib.DetOneCounterNet.reaching", "kind": "def", "line": 83},
+  {"name": "Cslib.DetOneCounterNet.effect", "kind": "def", "line": 91},
+  {"name": "Cslib.DetOneCounterNet.generalized_reaching_effect", "kind": "theorem", "line": 97},
+  {"name": "Cslib.DetOneCounterNet.out_some_in_some", "kind": "theorem", "line": 109},
+  {"name": "Cslib.DetOneCounterNet.in_none_out_none", "kind": "theorem", "line": 118},
+  {"name": "Cslib.DetOneCounterNet.concat_reaching", "kind": "theorem", "line": 126},
+  {"name": "Cslib.DetOneCounterNet.concat_effect", "kind": "theorem", "line": 133},
+  {"name": "Cslib.DetOneCounterNet.mtr_valid_reaching", "kind": "theorem", "line": 140},
+  {"name": "Cslib.DetOneCounterNet.mtr_valid_effect", "kind": "theorem", "line": 153},
+  {"name": "Cslib.DetOneCounterNet.effect_bound", "kind": "theorem", "line": 166},
+  {"name": "Cslib.DetOneCounterNet.monotonicity", "kind": "theorem", "line": 175},
+  {"name": "Cslib.DetOneCounterNet.FinAcc", "kind": "structure", "line": 195},
+  {"name": "Cslib.DetOneCounterNet.FinAcc.accepts_valid", "kind": "theorem", "line": 216}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

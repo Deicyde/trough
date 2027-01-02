@@ -7,7 +7,7 @@ proof: formalized
 
 # Deterministic Finite Automata as Two-Way Deterministic Automata
 
-`Cslib.Computability.Automata.TwoWayDA.OfDA`, in [Cslib/Computability/Automata/TwoWayDA/OfDA.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/OfDA.lean), by Ehab Saade, Mohamd Assi.
+`Cslib.Computability.Automata.TwoWayDA.OfDA`, in [Cslib/Computability/Automata/TwoWayDA/OfDA.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/OfDA.lean), by Ehab Saade, Mohamd Assi.
 
 > Every one-way deterministic finite automaton (`DA.FinAcc`) embeds directly into a `TwoWayDA`
 > (`DA.FinAcc.toTwoWayDA`) with the exact same state type by always moving the head one cell to the
@@ -19,7 +19,7 @@ proof: formalized
 > This file proves that the two automata recognise the exact same language
 > (`TwoWayDA.accepts_toTwoWayDA_iff`, `TwoWayDA.language_toTwoWayDA`).
 
-`Cslib.Automata.DA.FinAcc.toTwoWayDA` (definition, [line 33](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/OfDA.lean#L33))
+`Cslib.Automata.DA.FinAcc.toTwoWayDA` (definition, [line 33](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/OfDA.lean#L33))
 
 > Embeds a one-way deterministic finite automaton `da` as a `TwoWayDA` with the same state type,
 > always moving its head one cell to the right.
@@ -28,7 +28,7 @@ proof: formalized
 def DA.FinAcc.toTwoWayDA (da : DA.FinAcc State Symbol) : TwoWayDA State Symbol
 ```
 
-`Cslib.Automata.TwoWayDA.run_toTwoWayDA_prefix` (theorem, [line 46](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/OfDA.lean#L46))
+`Cslib.Automata.TwoWayDA.run_toTwoWayDA_prefix` (theorem, [line 46](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/OfDA.lean#L46))
 
 > After `i + 1` steps on `input` (for `i ≤ input.length`), `da.toTwoWayDA` is at position
 > `i + 1` in the state reached by `da` after reading the first `i` symbols of `input`.
@@ -39,7 +39,7 @@ theorem run_toTwoWayDA_prefix (da : DA.FinAcc State Symbol) (input : List Symbol
     da.toTwoWayDA.run input (i + 1) = ⟨da.mtr da.start (input.take i), ⟨i + 1, by lia⟩⟩
 ```
 
-`Cslib.Automata.TwoWayDA.run_toTwoWayDA_halt` (theorem, [line 60](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/OfDA.lean#L60))
+`Cslib.Automata.TwoWayDA.run_toTwoWayDA_halt` (theorem, [line 60](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/OfDA.lean#L60))
 
 > After `input.length + 2` steps, `da.toTwoWayDA` halts in the state `da.mtr da.start input`.
 
@@ -48,7 +48,7 @@ theorem run_toTwoWayDA_halt (da : DA.FinAcc State Symbol) (input : List Symbol) 
     da.toTwoWayDA.run input (input.length + 2) = ⟨da.mtr da.start input, Fin.last _⟩
 ```
 
-`Cslib.Automata.TwoWayDA.accepts_toTwoWayDA_iff` (theorem, [line 68](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/OfDA.lean#L68))
+`Cslib.Automata.TwoWayDA.accepts_toTwoWayDA_iff` (theorem, [line 68](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/OfDA.lean#L68))
 
 > A one-way DFA and its two-way embedding accept the same words.
 
@@ -57,7 +57,7 @@ theorem accepts_toTwoWayDA_iff (da : DA.FinAcc State Symbol) (input : List Symbo
     Accepts da.toTwoWayDA input ↔ Accepts da input
 ```
 
-`Cslib.Automata.TwoWayDA.language_toTwoWayDA` (theorem, [line 76](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/OfDA.lean#L76))
+`Cslib.Automata.TwoWayDA.language_toTwoWayDA` (theorem, [line 76](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/OfDA.lean#L76))
 
 > A one-way DFA and its two-way embedding recognise the same language.
 
@@ -73,5 +73,5 @@ theorem language_toTwoWayDA (da : DA.FinAcc State Symbol) :
 
 ## Sources
 
-- [Cslib/Computability/Automata/TwoWayDA/OfDA.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/OfDA.lean)
+- [Cslib/Computability/Automata/TwoWayDA/OfDA.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/OfDA.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Automata.TwoWayDA.OfDA.json)

@@ -7,11 +7,11 @@ proof: formalized
 
 # HasAlphaEquiv
 
-`Cslib.Foundations.Syntax.HasAlphaEquiv`, in [Cslib/Foundations/Syntax/HasAlphaEquiv.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Syntax/HasAlphaEquiv.lean), by Fabrizio Montesi.
+`Cslib.Foundations.Syntax.HasAlphaEquiv`, in [Cslib/Foundations/Syntax/HasAlphaEquiv.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Syntax/HasAlphaEquiv.lean), by Fabrizio Montesi.
 
 > Notation typeclass for α-equivalence.
 
-`Cslib.HasAlphaEquiv` (class, [line 18](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Syntax/HasAlphaEquiv.lean#L18))
+`Cslib.HasAlphaEquiv` (class, [line 18](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Syntax/HasAlphaEquiv.lean#L18))
 
 > Typeclass for the α-equivalence notation `x =α y`.
 
@@ -27,5 +27,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Foundations/Syntax/HasAlphaEquiv.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Syntax/HasAlphaEquiv.lean)
+- [Cslib/Foundations/Syntax/HasAlphaEquiv.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Syntax/HasAlphaEquiv.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Syntax.HasAlphaEquiv.json)

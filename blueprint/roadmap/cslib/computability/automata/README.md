@@ -1,9 +1,10 @@
 # Automata
 
-39 modules under `Cslib/Computability/Automata/`, with 308 public declarations.
+43 modules under `Cslib/Computability/Automata/`, with 366 public declarations.
 
 - [Acceptors](acceptors/README.md)
 - [DA](da/README.md)
+- [DetOneCounterNet](detonecounternet/README.md)
 - [EpsilonNA](epsilonna/README.md)
 - [NA](na/README.md)
 - [Transducers](transducers/README.md)

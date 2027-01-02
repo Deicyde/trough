@@ -7,12 +7,12 @@ proof: formalized
 
 # Deterministic automaton corresponding to a right congruence
 
-`Cslib.Computability.Automata.DA.Congr`, in [Cslib/Computability/Automata/DA/Congr.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/DA/Congr.lean), by Ching-Tsun Chou.
+`Cslib.Computability.Automata.DA.Congr`, in [Cslib/Computability/Automata/DA/Congr.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/DA/Congr.lean), by Ching-Tsun Chou.
 
-`Language.RightCongruence.toDA` (definition, [line 27](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/DA/Congr.lean#L27))
+`Language.RightCongruence.toDA` (definition, [line 27](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/DA/Congr.lean#L27))
 
 > Every right congruence gives rise to a DA whose states are the equivalence classes of
-> the right congruence, whose start state is the empty word, and whose transition functiuon
+> the right congruence, whose start state is the empty word, and whose transition function
 > is concatenation on the right of the input symbol. Note that the transition function is
 > well-defined only because `c` is a right congruence.
 
@@ -20,7 +20,7 @@ proof: formalized
 def RightCongruence.toDA [c : RightCongruence Symbol] : Automata.DA (Quotient c.eq) Symbol
 ```
 
-`Cslib.Automata.DA.congr_mtr_eq` (theorem, [line 47](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/DA/Congr.lean#L47))
+`Cslib.Automata.DA.congr_mtr_eq` (theorem, [line 47](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/DA/Congr.lean#L47))
 
 > After consuming a finite word `xs`, `c.toDA` reaches the state `⟦ xs ⟧` which is
 > the equivalence class of `xs`.
@@ -30,7 +30,7 @@ theorem congr_mtr_eq {xs : List Symbol} :
     c.toDA.mtr c.toDA.start xs = ⟦ xs ⟧
 ```
 
-`Cslib.Automata.DA.congr_mtr_append` (theorem, [line 58](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/DA/Congr.lean#L58))
+`Cslib.Automata.DA.congr_mtr_append` (theorem, [line 58](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/DA/Congr.lean#L58))
 
 > After consuming a finite word `ys` from the state `⟦ xs ⟧`, `c.toDA` reaches
 > the state `⟦ xs ++ ys ⟧`.
@@ -40,7 +40,7 @@ theorem congr_mtr_append {xs ys : List Symbol} :
     c.toDA.mtr ⟦ xs ⟧ ys = ⟦ xs ++ ys ⟧
 ```
 
-`Cslib.Automata.DA.FinAcc.congr_language_eq` (theorem, [line 70](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/DA/Congr.lean#L70))
+`Cslib.Automata.DA.FinAcc.congr_language_eq` (theorem, [line 70](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/DA/Congr.lean#L70))
 
 > The language of `c.toDA` with a single accepting state `s` is exactly
 > the equivalence class corresponding to `s`.
@@ -56,5 +56,5 @@ theorem congr_language_eq {a : Quotient c.eq} : language (FinAcc.mk c.toDA {a}) 
 
 ## Sources
 
-- [Cslib/Computability/Automata/DA/Congr.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/DA/Congr.lean)
+- [Cslib/Computability/Automata/DA/Congr.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/DA/Congr.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Automata.DA.Congr.json)

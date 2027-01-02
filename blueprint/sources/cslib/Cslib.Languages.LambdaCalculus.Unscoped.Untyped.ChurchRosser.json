@@ -1,0 +1,16 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
+ "module": "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.ChurchRosser",
+ "file": "Cslib/Languages/LambdaCalculus/Unscoped/Untyped/ChurchRosser.lean",
+ "public": [
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.diamond_par", "kind": "theorem", "line": 37},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.confluent_beta", "kind": "theorem", "line": 42},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.churchRosser_beta", "kind": "theorem", "line": 48}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

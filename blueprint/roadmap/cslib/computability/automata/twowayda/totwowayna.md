@@ -7,7 +7,7 @@ proof: formalized
 
 # Deterministic Two-Way Automata as Nondeterministic Two-Way Automata
 
-`Cslib.Computability.Automata.TwoWayDA.ToTwoWayNA`, in [Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean), by Ehab Saade, Mohamd Assi.
+`Cslib.Computability.Automata.TwoWayDA.ToTwoWayNA`, in [Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean), by Ehab Saade, Mohamd Assi.
 
 > This file bridges the endmarker-based deterministic model (`TwoWayDA`, following [Kozen1997]) and
 > the endmarker-free nondeterministic model (`TwoWayNA`, following [Vardi1989]).
@@ -37,7 +37,7 @@ proof: formalized
 > * [Dexter C. Kozen, *Automata and Computability*, Lectures 17–18][Kozen1997]
 > * [Moshe Y. Vardi, *A Note on the Reduction of Two-Way Automata to One-Way Automata*][Vardi1989]
 
-`Cslib.Automata.TwoWayDA.Direction.toSignType` (definition, [line 50](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean#L50))
+`Cslib.Automata.TwoWayDA.Direction.toSignType` (definition, [line 50](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean#L50))
 
 > Maps a `TwoWayDA` head direction to the corresponding `SignType` move of a `TwoWayNA`.
 
@@ -45,7 +45,7 @@ proof: formalized
 def Direction.toSignType : Direction → SignType
 ```
 
-`Cslib.Automata.TwoWayDA.toTwoWayNA` (definition, [line 58](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean#L58))
+`Cslib.Automata.TwoWayDA.toTwoWayNA` (definition, [line 58](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean#L58))
 
 > Views a deterministic two-way automaton `a` as a `TwoWayNA` over
 > `TwoWayDA.TapeSymbol Symbol`.
@@ -54,7 +54,7 @@ def Direction.toSignType : Direction → SignType
 def toTwoWayNA (a : TwoWayDA State Symbol) : TwoWayNA State (TapeSymbol Symbol)
 ```
 
-`Cslib.Automata.TwoWayDA.tapeWord` (definition, [line 66](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean#L66))
+`Cslib.Automata.TwoWayDA.tapeWord` (definition, [line 66](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean#L66))
 
 > The endmarker-delimited tape word `⊢ input ⊣`.
 
@@ -62,7 +62,7 @@ def toTwoWayNA (a : TwoWayDA State Symbol) : TwoWayNA State (TapeSymbol Symbol)
 def tapeWord (input : List Symbol) : List (TapeSymbol Symbol)
 ```
 
-`Cslib.Automata.TwoWayDA.accepts_iff_toTwoWayNA` (theorem, [line 152](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean#L152))
+`Cslib.Automata.TwoWayDA.accepts_iff_toTwoWayNA` (theorem, [line 152](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean#L152))
 
 > A `TwoWayDA` accepts `input` iff `a.toTwoWayNA` accepts `tapeWord input`.
 
@@ -78,5 +78,5 @@ theorem accepts_iff_toTwoWayNA (a : TwoWayDA State Symbol) (input : List Symbol)
 
 ## Sources
 
-- [Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean)
+- [Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Automata/TwoWayDA/ToTwoWayNA.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Automata.TwoWayDA.ToTwoWayNA.json)

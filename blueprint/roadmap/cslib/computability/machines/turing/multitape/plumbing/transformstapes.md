@@ -1,27 +1,26 @@
 ---
 catalog: module
-lean: Turing.MultiTapeTM.TransformsTapes, Turing.MultiTapeTM.TransformsTapes.imp, Turing.MultiTapeTM.TransformsTapes.mono, Turing.MultiTapeTM.transformsTapes_iff_nil_output, Turing.MultiTapeTM.nop, Turing.MultiTapeTM.step_nop, Turing.MultiTapeTM.runFrom_nop_one, Turing.MultiTapeTM.transformsTapes_nop
+lean: Turing.MultiTapeTM.TransformsTapes, Turing.MultiTapeTM.TransformsTapes.imp, Turing.MultiTapeTM.nop, Turing.MultiTapeTM.step_nop, Turing.MultiTapeTM.transformsTapes_nop
 statement: formalized
 proof: formalized
 ---
 
 # Machines as transformers of tape words
 
-`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.TransformsTapes`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean), by Christian Reitwiessner, Samuel Schlesinger.
+`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.TransformsTapes`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean), by Christian Reitwiessner, Samuel Schlesinger, Aviv Bar Natan.
 
 > The interface through which combinators use machines: a machine reads words from its work tapes
 > and leaves words on them. A combinator composing such machines talks about words only, never about
 > individual cells, head positions or the set of tapes a machine has touched.
 >
-> Configurations are described by *equalities*: `wordsCfg input q ws out` is the configuration whose
-> work tape `i` holds exactly the word `ws i` (contents `tapeOfList (ws i)`, head at the start), with
-> the input head at the start of the input and output `out`. A specification
-> `TransformsTapes tm P Q t s` says: started on word-holding tapes satisfying `P`, the machine has a
-> run path to the halted *normal form* `wordsCfg input none ws' (out ++ emitted)` (every head reset
-> to its initial position, tapes blank outside their words, the word `emitted` appended to the
-> output it was handed), with the new words related to the old ones by `Q`, taking at most `t` steps
-> and visiting at most `s` work-tape cells. The time and space are those of the path, so
-> specifications compose by joining their paths.
+> Tapes are described by *equalities*: `Tapes.words input ws out` are the tapes whose work tape `i`
+> holds exactly the word `ws i` (contents `tapeOfList (ws i)`, head at the start), with the input
+> head at the start of the input and output `out`. A specification
+> `TransformsTapes tm P Q t cells` says: started on word-holding tapes satisfying `P`, the machine
+> transforms them (`Turing.MultiTapeTM.TransformsWithinCells`) into the *normal form*
+> `Tapes.words input ws' (out ++ emitted)` (every head reset to its initial position, tapes blank
+> outside their words, the word `emitted` appended to the output it was handed), with the new words
+> related to the old ones by `Q`, in at most `t` steps and with its heads within `cells`.
 > Requiring this normal form is what lets specifications compose by rewriting: the halting
 > configuration of one machine is already a valid start for the next, so which words survived a step
 > is read off the equation, not re-established cell by cell.
@@ -32,6 +31,7 @@ proof: formalized
 >
 > ## Main definitions
 >
+> * `Turing.Tapes.words`: the tapes holding given words.
 > * `Turing.MultiTapeTM.TransformsTapes`: the specification format described above.
 > * `Turing.MultiTapeTM.nop`: the machine that does nothing.
 >
@@ -39,30 +39,28 @@ proof: formalized
 >
 > * `Turing.MultiTapeTM.TransformsTapes.imp`: strengthen the precondition, weaken the postcondition
 >   and raise the bounds.
-> * `Turing.MultiTapeTM.transformsTapes_iff_nil_output`: the generality in the ambient output is
->   free, so a concrete machine need only be run with no prior output.
 > * `Turing.MultiTapeTM.transformsTapes_nop`: `nop` leaves every word as it was, the first machine of
 >   the interface and the check that the format is inhabited as intended.
 
-`Turing.MultiTapeTM.TransformsTapes` (definition, [line 68](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L68))
+`Turing.MultiTapeTM.TransformsTapes` (definition, [line 66](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L66))
 
-> `TransformsTapes tm P Q t s`: started in its initial state on tapes holding words `ws` that
-> satisfy the precondition `P`, the machine has a run path of at most `t` steps, visiting at most `s`
-> work-tape cells, to the halted configuration whose tapes hold words `ws'` and which has appended
-> `emitted` to the output it was handed, with `Q input ws ws' emitted`.
+> `TransformsTapes tm P Q t cells`: started in its initial state on tapes holding words `ws` that
+> satisfy the precondition `P`, the machine halts after at most `t` steps on tapes holding words
+> `ws'`, having appended `emitted` to the output it was handed, with `Q input ws ws' emitted`. Its
+> heads stay within `cells`.
 >
-> The bounds are numbers; a specification whose bounds depend on the data is a *family*
-> `∀ j, TransformsTapes tm (P j) (Q j) (t j) (s j)` over one fixed machine.
+> The bounds do not depend on the data; a specification whose bounds do is a *family*
+> `∀ j, TransformsTapes tm (P j) (Q j) (t j) (cells j)` over one fixed machine.
 
 ```lean
 def TransformsTapes (tm : MultiTapeTM k Symbol State)
     (P : (input : List Symbol) → (Fin k → List Symbol) → Prop)
     (Q : (input : List Symbol) → (Fin k → List Symbol) → (Fin k → List Symbol) →
       List Symbol → Prop)
-    (t s : ℕ) : Prop
+    (t : ℕ) (cells : Fin k → Finset ℤ) : Prop
 ```
 
-`Turing.MultiTapeTM.TransformsTapes.imp` (theorem, [line 80](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L80))
+`Turing.MultiTapeTM.TransformsTapes.imp` (theorem, [line 77](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L77))
 
 > A `TransformsTapes` statement can be read with a stronger precondition, a weaker postcondition
 > and larger bounds.
@@ -72,47 +70,14 @@ theorem TransformsTapes.imp {tm : MultiTapeTM k Symbol State}
     {P P' : (input : List Symbol) → (Fin k → List Symbol) → Prop}
     {Q Q' : (input : List Symbol) → (Fin k → List Symbol) → (Fin k → List Symbol) →
       List Symbol → Prop}
-    {t s t' s' : ℕ} (h : TransformsTapes tm P Q t s)
+    {t t' : ℕ} {cells cells' : Fin k → Finset ℤ} (h : TransformsTapes tm P Q t cells)
     (hP : ∀ input ws, P' input ws → P input ws)
     (hQ : ∀ input ws ws' emitted, P' input ws → Q input ws ws' emitted → Q' input ws ws' emitted)
-    (ht : t ≤ t') (hs : s ≤ s') :
-    TransformsTapes tm P' Q' t' s'
+    (ht : t ≤ t') (hcells : cells ≤ cells') :
+    TransformsTapes tm P' Q' t' cells'
 ```
 
-`Turing.MultiTapeTM.TransformsTapes.mono` (theorem, [line 95](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L95))
-
-> A `TransformsTapes` statement can be read with larger bounds.
-
-```lean
-theorem TransformsTapes.mono {tm : MultiTapeTM k Symbol State}
-    {P : (input : List Symbol) → (Fin k → List Symbol) → Prop}
-    {Q : (input : List Symbol) → (Fin k → List Symbol) → (Fin k → List Symbol) →
-      List Symbol → Prop}
-    {t s t' s' : ℕ} (h : TransformsTapes tm P Q t s) (ht : t ≤ t') (hs : s ≤ s') :
-    TransformsTapes tm P Q t' s'
-```
-
-`Turing.MultiTapeTM.transformsTapes_iff_nil_output` (theorem, [line 110](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L110))
-
-> **The ambient output is a concern of sequencing, not of machines.** A specification holds for
-> every prior output as soon as it holds for none, because a machine never reads what it has already
-> written. This is where that generality is discharged, once, rather than by every caller: a concrete
-> machine enters the interface by proving the right-hand side.
->
-> The only consumer of the generality is `Turing.MultiTapeTM.transformsTapes_seq`, which runs the
-> second machine after the first has emitted.
-
-```lean
-theorem transformsTapes_iff_nil_output {tm : MultiTapeTM k Symbol State}
-    {P : (input : List Symbol) → (Fin k → List Symbol) → Prop}
-    {Q : (input : List Symbol) → (Fin k → List Symbol) → (Fin k → List Symbol) →
-      List Symbol → Prop} {t s : ℕ} :
-    TransformsTapes tm P Q t s ↔ ∀ input ws, P input ws → ∃ ws' emitted, Q input ws ws' emitted ∧
-      ∃ p : tm.RunPath input, p.head = wordsCfg input (some tm.q₀) ws [] ∧
-        p.last = wordsCfg input none ws' emitted ∧ p.time ≤ t ∧ p.space ≤ s
-```
-
-`Turing.MultiTapeTM.nop` (definition, [line 130](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L130))
+`Turing.MultiTapeTM.nop` (definition, [line 94](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L94))
 
 > The machine that does nothing: it halts on its first step, leaving the configuration
 > unchanged.
@@ -121,42 +86,34 @@ theorem transformsTapes_iff_nil_output {tm : MultiTapeTM k Symbol State}
 def nop (k : ℕ) (Symbol : Type*) : MultiTapeTM k Symbol Unit
 ```
 
-`Turing.MultiTapeTM.step_nop` (lemma, [line 136](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L136))
+`Turing.MultiTapeTM.step_nop` (lemma, [line 100](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L100))
 
 > A single step of `nop` halts and leaves the words alone.
 
 ```lean
 lemma step_nop (ws : Fin k → List Symbol) (out : List Symbol) :
-    (nop k Symbol).step (wordsCfg input (some ()) ws out) = wordsCfg input none ws out
+    (nop k Symbol).step ((Tapes.words input ws out).cfg (some ())) =
+      (Tapes.words input ws out).cfg none
 ```
 
-`Turing.MultiTapeTM.runFrom_nop_one` (lemma, [line 143](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L143))
-
-> `nop` reaches its halting configuration after exactly one step.
-
-```lean
-lemma runFrom_nop_one (ws : Fin k → List Symbol) (out : List Symbol) :
-    (nop k Symbol).runFrom (wordsCfg input (some ()) ws out) 1 = wordsCfg input none ws out
-```
-
-`Turing.MultiTapeTM.transformsTapes_nop` (theorem, [line 150](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L150))
+`Turing.MultiTapeTM.transformsTapes_nop` (theorem, [line 109](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean#L109))
 
 > **The machine that does nothing** halts in one step, leaving every word as it was and emitting
-> nothing. Its heads never move, so it visits one cell per tape. This is the first machine of the
-> interface: it checks that the specification format is inhabited exactly as intended.
+> nothing. Its heads never move. This is the first machine of the interface: it checks that the
+> specification format is inhabited exactly as intended.
 
 ```lean
 theorem transformsTapes_nop (k : ℕ) (Symbol : Type*) :
     TransformsTapes (nop k Symbol) (fun _ _ => True)
-      (fun _ ws ws' emitted => ws' = ws ∧ emitted = []) 1 k
+      (fun _ ws ws' emitted => ws' = ws ∧ emitted = []) 1 fun _ => {0}
 ```
 
 ## Depends on
 
-- [Deterministic Multi-Tape Turing Machines](../deterministic.md)
-- [Tapes holding words and configurations of such tapes](wordscfg.md)
+- [Tapes holding words](wordscfg.md)
+- [Transforming tapes within given cells](../space/transformswithincells.md)
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/TransformsTapes.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Plumbing.TransformsTapes.json)

@@ -1,0 +1,15 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
+ "module": "Cslib.Computability.Automata.DetOneCounterNet.OfDA",
+ "file": "Cslib/Computability/Automata/DetOneCounterNet/OfDA.lean",
+ "public": [
+  {"name": "Cslib.Automata.DA.FinAcc.toDetOneCounterNet", "kind": "def", "line": 26},
+  {"name": "Cslib.Automata.DA.FinAcc.toDetOneCounterNet_language_eq", "kind": "theorem", "line": 34}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

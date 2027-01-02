@@ -2,22 +2,19 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
  "module": "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.RewindWork",
  "file": "Cslib/Computability/Machines/Turing/MultiTape/Plumbing/RewindWork.lean",
  "public": [
-  {"name": "Turing.MultiTapeTM.RewindWorkState", "kind": "inductive", "line": 46},
-  {"name": "Turing.MultiTapeTM.rewindWork", "kind": "def", "line": 57},
-  {"name": "Turing.MultiTapeTM.runFrom_rewindWork", "kind": "theorem", "line": 128},
-  {"name": "Turing.MultiTapeTM.runFrom_rewindWork_none", "kind": "theorem", "line": 140},
-  {"name": "Turing.MultiTapeTM.runFrom_rewindWork_erase", "kind": "theorem", "line": 148},
-  {"name": "Turing.MultiTapeTM.workTapePos_runFrom_rewindWork", "kind": "theorem", "line": 165}
+  {"name": "Turing.MultiTapeTM.RewindWorkState", "kind": "inductive", "line": 44},
+  {"name": "Turing.MultiTapeTM.rewindWork", "kind": "def", "line": 55},
+  {"name": "Turing.MultiTapeTM.transformsWithinCells_rewindWork", "kind": "theorem", "line": 124}
  ],
  "private": [
-  {"name": "Turing.MultiTapeTM.RewindWork.step_start", "kind": "lemma", "line": 71},
-  {"name": "Turing.MultiTapeTM.RewindWork.step_scan_some", "kind": "lemma", "line": 79},
-  {"name": "Turing.MultiTapeTM.RewindWork.step_scan_none", "kind": "lemma", "line": 87},
-  {"name": "Turing.MultiTapeTM.RewindWork.runFrom_scan", "kind": "lemma", "line": 95}
+  {"name": "Turing.MultiTapeTM.RewindWork.step_start", "kind": "lemma", "line": 69},
+  {"name": "Turing.MultiTapeTM.RewindWork.step_scan_some", "kind": "lemma", "line": 77},
+  {"name": "Turing.MultiTapeTM.RewindWork.step_scan_none", "kind": "lemma", "line": 85},
+  {"name": "Turing.MultiTapeTM.RewindWork.runsWithinCells_scan", "kind": "lemma", "line": 94}
  ],
  "missing": [],
  "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."

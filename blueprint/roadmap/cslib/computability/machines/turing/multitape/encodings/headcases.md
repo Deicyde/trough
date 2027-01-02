@@ -7,7 +7,7 @@ proof: formalized
 
 # Complexity of operations on the first bit of a Boolean word
 
-`Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases`, in [Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean), by Christian Reitwiessner.
+`Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases`, in [Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean), by Christian Reitwiessner.
 
 > A multitape Turing machine computes `headCases e g keep` in linear time and zero work space.
 > This function is useful when reading a sum tag or the least significant bit of a number.
@@ -28,7 +28,7 @@ proof: formalized
 > * `Turing.MultiTapeTM.ComputableInTimeAndSpace.cons` prepends one bit to computable output
 >   in time at most `2 * t + 1` and with the same space bound.
 
-`Cslib.Encoding.headCases` (definition, [line 41](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean#L41))
+`Cslib.Encoding.headCases` (definition, [line 41](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean#L41))
 
 > Return `e` on empty input. Otherwise replace the first bit `b` with `g b` and
 > copy the tail if `keep b` is true.
@@ -37,7 +37,7 @@ proof: formalized
 def headCases (e : List Bool) (g : Bool → List Bool) (keep : Bool → Bool) : List Bool → List Bool
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.headCases` (theorem, [line 95](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean#L95))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.headCases` (theorem, [line 95](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean#L95))
 
 > Apply `headCases e g keep` to a computable output. Replacements on the copying branches
 > contribute to the time factor, and replacements on the discarding branches or on empty output
@@ -53,7 +53,7 @@ theorem ComputableInTimeAndSpace.headCases {α β γ : Type*} {f : α → β} {f
     ComputableInTimeAndSpace f' encIn encOut' (fun a => max 1 m * t a + l) s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.headCases_add` (theorem, [line 110](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean#L110))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.headCases_add` (theorem, [line 110](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean#L110))
 
 > If the copying branches replace the first bit with at most one bit, only the final output
 > adds to the time bound.
@@ -68,7 +68,7 @@ theorem ComputableInTimeAndSpace.headCases_add {α β γ : Type*} {f : α → β
     ComputableInTimeAndSpace f' encIn encOut' (fun a => t a + l) s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.cons` (theorem, [line 121](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean#L121))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.cons` (theorem, [line 121](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean#L121))
 
 > Prepending one bit to the output of a computable function takes time at most `2 * t + 1`
 > and preserves its space bound.
@@ -91,5 +91,5 @@ theorem ComputableInTimeAndSpace.cons {α β γ : Type*} {f : α → β} {f' : �
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/HeadCases.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases.json)

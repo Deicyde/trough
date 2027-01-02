@@ -1,0 +1,32 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
+ "module": "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.Basic",
+ "file": "Cslib/Languages/LambdaCalculus/Unscoped/Untyped/Basic.lean",
+ "public": [
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term", "kind": "inductive", "line": 54},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.incre", "kind": "def", "line": 67},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.subst", "kind": "def", "line": 73},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.decre", "kind": "def", "line": 81},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.sub", "kind": "def", "line": 87},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.sub_def", "kind": "lemma", "line": 94},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.incre_zero", "kind": "theorem", "line": 98},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.decre_incre", "kind": "theorem", "line": 102},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.var_sub_self", "kind": "theorem", "line": 106},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.var_sub_of_lt", "kind": "theorem", "line": 110},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.var_sub_of_gt", "kind": "theorem", "line": 115},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.incre_incre", "kind": "theorem", "line": 120},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.incre_comm", "kind": "theorem", "line": 125},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.incre_comm_zero", "kind": "theorem", "line": 131},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.abs_sub", "kind": "theorem", "line": 137},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.app_sub", "kind": "theorem", "line": 142},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.incre_sub", "kind": "theorem", "line": 151},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.sub_incre", "kind": "theorem", "line": 165},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.sub_comm", "kind": "theorem", "line": 180}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

@@ -7,7 +7,7 @@ proof: formalized
 
 # Weighted P/T nets
 
-`Cslib.Computability.PetriNet.Basic`, in [Cslib/Computability/PetriNet/Basic.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean), by Franck Cassez.
+`Cslib.Computability.PetriNet.Basic`, in [Cslib/Computability/PetriNet/Basic.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean), by Franck Cassez.
 
 > Provides basic definitions for a weighted place/transition net (weighted P/T
 > net for short)
@@ -78,7 +78,7 @@ proof: formalized
 
 > ## Nets and markings
 
-`Cslib.PetriNet.WeightedNet` (structure, [line 95](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L95))
+`Cslib.PetriNet.WeightedNet` (structure, [line 95](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L95))
 
 > A weighted P/T net represented by its pre- and post-incidence functions.
 >
@@ -94,7 +94,7 @@ structure WeightedNet (P : Type*) (T : Type*) where
   post : P → T → ℕ
 ```
 
-`Cslib.PetriNet.Marking` (abbreviation, [line 104](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L104))
+`Cslib.PetriNet.Marking` (abbreviation, [line 104](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L104))
 
 > A marking assigns a token count to each place.
 >
@@ -106,7 +106,7 @@ abbrev Marking (P : Type*)
 
 > ## Enabledness and firing
 
-`Cslib.PetriNet.WeightedNet.Enabled` (definition, [line 114](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L114))
+`Cslib.PetriNet.WeightedNet.Enabled` (definition, [line 114](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L114))
 
 > A transition `t` is enabled when every place `p` contains at least the number of
 > tokens required by `pre p t`.
@@ -115,7 +115,7 @@ abbrev Marking (P : Type*)
 def Enabled (net : WeightedNet P T) (m : Marking P) (t : T) : Prop
 ```
 
-`Cslib.PetriNet.WeightedNet.firingResult` (definition, [line 127](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L127))
+`Cslib.PetriNet.WeightedNet.firingResult` (definition, [line 127](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L127))
 
 > The marking obtained by applying the token update of transition `t` to
 > `src`.
@@ -132,14 +132,14 @@ def Enabled (net : WeightedNet P T) (m : Marking P) (t : T) : Prop
 def firingResult (net : WeightedNet P T) (src : Marking P) (t : T) : Marking P
 ```
 
-`Cslib.PetriNet.WeightedNet.firingResult_apply` (theorem, [line 131](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L131))
+`Cslib.PetriNet.WeightedNet.firingResult_apply` (theorem, [line 131](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L131))
 
 ```lean
 theorem firingResult_apply (net : WeightedNet P T) (src : Marking P) (t : T) (p : P) :
     net.firingResult src t p = src p - net.pre p t + net.post p t
 ```
 
-`Cslib.PetriNet.WeightedNet.firingResult_add` (theorem, [line 138](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L138))
+`Cslib.PetriNet.WeightedNet.firingResult_add` (theorem, [line 138](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L138))
 
 > For an enabled transition, adding tokens to the source adds the same
 > tokens to the firing result.
@@ -150,7 +150,7 @@ theorem firingResult_add (h : net.Enabled m t) (d : Marking P) :
     net.firingResult (m + d) t = net.firingResult m t + d
 ```
 
-`Cslib.PetriNet.WeightedNet.IsDead` (definition, [line 146](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L146))
+`Cslib.PetriNet.WeightedNet.IsDead` (definition, [line 146](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L146))
 
 > A marking `m` is dead when no transition is enabled in `m`.
 
@@ -158,7 +158,7 @@ theorem firingResult_add (h : net.Enabled m t) (d : Marking P) :
 def IsDead (net : WeightedNet P T) (m : Marking P) : Prop
 ```
 
-`Cslib.PetriNet.WeightedNet.Fires` (definition, [line 153](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L153))
+`Cslib.PetriNet.WeightedNet.Fires` (definition, [line 153](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L153))
 
 > The one-step firing relation of the `net`.
 >
@@ -169,7 +169,7 @@ def IsDead (net : WeightedNet P T) (m : Marking P) : Prop
 def Fires (net : WeightedNet P T) (m : Marking P) (t : T) (m' : Marking P) : Prop
 ```
 
-`Cslib.PetriNet.WeightedNet.Fires.eq_firingResult` (theorem, [line 158](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L158))
+`Cslib.PetriNet.WeightedNet.Fires.eq_firingResult` (theorem, [line 158](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L158))
 
 > The target of a valid firing is the marking computed by
 > `firingResult`.
@@ -179,7 +179,7 @@ theorem Fires.eq_firingResult {m' : Marking P} {t : T}
     (h : net.Fires m t m') : m' = net.firingResult m t
 ```
 
-`Cslib.PetriNet.WeightedNet.enabled_iff_fires_firingResult` (theorem, [line 164](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L164))
+`Cslib.PetriNet.WeightedNet.enabled_iff_fires_firingResult` (theorem, [line 164](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L164))
 
 > A transition is enabled exactly when it can fire to its computed result.
 
@@ -188,7 +188,7 @@ theorem enabled_iff_fires_firingResult (net : WeightedNet P T) (m : Marking P) (
     net.Enabled m t ↔ net.Fires m t (net.firingResult m t)
 ```
 
-`Cslib.PetriNet.WeightedNet.fires_is_deterministic` (theorem, [line 173](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean#L173))
+`Cslib.PetriNet.WeightedNet.fires_is_deterministic` (theorem, [line 173](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean#L173))
 
 > Firing a transition from a marking has a unique result.
 
@@ -203,5 +203,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Computability/PetriNet/Basic.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/PetriNet/Basic.lean)
+- [Cslib/Computability/PetriNet/Basic.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/PetriNet/Basic.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Computability.PetriNet.Basic.json)

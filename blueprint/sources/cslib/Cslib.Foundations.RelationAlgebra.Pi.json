@@ -2,16 +2,18 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "2fd7d7788ee10402f3598be5e1a4254e8b5dbee2",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
  "module": "Cslib.Foundations.RelationAlgebra.Pi",
  "file": "Cslib/Foundations/RelationAlgebra/Pi.lean",
  "public": [
   {"name": "Cslib.Pi.instRelationAlgebra", "kind": "instance", "line": 24},
   {"name": "Cslib.RelationAlgebraHom.pi", "kind": "def", "line": 35},
   {"name": "Cslib.RelationAlgebraHom.pi_apply", "kind": "theorem", "line": 45},
-  {"name": "Cslib.RelationAlgebraHom.eval", "kind": "def", "line": 50},
-  {"name": "Cslib.RelationAlgebraHom.eval_apply", "kind": "theorem", "line": 59},
-  {"name": "Cslib.RelationAlgebraHom.piEquiv", "kind": "def", "line": 65}
+  {"name": "Cslib.RelationAlgebraHom.injective_pi_iff", "kind": "theorem", "line": 48},
+  {"name": "Cslib.RelationAlgebraHom.injective_pi_iff_forall_map_eq_bot", "kind": "theorem", "line": 52},
+  {"name": "Cslib.RelationAlgebraHom.eval", "kind": "def", "line": 58},
+  {"name": "Cslib.RelationAlgebraHom.eval_apply", "kind": "theorem", "line": 67},
+  {"name": "Cslib.RelationAlgebraHom.piEquiv", "kind": "def", "line": 73}
  ],
  "private": [],
  "missing": [],

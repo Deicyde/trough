@@ -1,13 +1,13 @@
 ---
 catalog: module
-lean: RelSeries.exists_of_mem_map, RelSeries.mem_or_mem_of_mem_smash, RelSeries.exists_of_segments, Turing.MultiTapeNTM, Turing.MultiTapeNTM.Step, Turing.MultiTapeNTM.step_of_halt, Turing.MultiTapeNTM.initCfg, Turing.MultiTapeNTM.stepRel, Turing.MultiTapeNTM.runningStepRel, Turing.MultiTapeNTM.RunPath, Turing.MultiTapeNTM.RunPath.map, Turing.MultiTapeNTM.RunPath.length_output_mono, Turing.MultiTapeNTM.RunPath.last_eq_of_head_halted, Turing.MultiTapeNTM.RunPath.last_eq_of_halted, Turing.MultiTapeNTM.RunPath.time, Turing.MultiTapeNTM.RunPath.exists_running, Turing.MultiTapeNTM.ComputationPath, Turing.MultiTapeNTM.ComputationPath.time, Turing.MultiTapeNTM.RunsInTime, Turing.MultiTapeNTM.RunsInTime.mono, Turing.MultiTapeNTM.Adapter, Turing.MultiTapeNTM.Adapter.mapState, Turing.MultiTapeNTM.Follows, Turing.MultiTapeNTM.Follows.step, Turing.MultiTapeNTM.Follows.runningStepHom, Turing.MultiTapeNTM.Follows.stepHom, Turing.MultiTapeNTM.prependOutputHom
+lean: Turing.MultiTapeNTM, Turing.MultiTapeNTM.Step, Turing.MultiTapeNTM.step_of_halt, Turing.MultiTapeNTM.initCfg, Turing.MultiTapeNTM.stepRel, Turing.MultiTapeNTM.RunPath, Turing.MultiTapeNTM.RunPath.map, Turing.MultiTapeNTM.RunPath.length_output_mono, Turing.MultiTapeNTM.RunPath.last_eq_of_head_halted, Turing.MultiTapeNTM.RunPath.last_eq_of_halted, Turing.MultiTapeNTM.RunPath.time, Turing.MultiTapeNTM.RunsWithinCells, Turing.MultiTapeNTM.ComputationPath, Turing.MultiTapeNTM.ComputationPath.time, Turing.MultiTapeNTM.RunsInTime, Turing.MultiTapeNTM.RunsInTime.mono, Turing.MultiTapeNTM.Adapter, Turing.MultiTapeNTM.Adapter.mapState, Turing.MultiTapeNTM.Follows, Turing.MultiTapeNTM.Follows.step, Turing.MultiTapeNTM.Follows.stepReflHom, Turing.MultiTapeNTM.Follows.stepHom, Turing.MultiTapeNTM.prependOutputHom
 statement: formalized
 proof: formalized
 ---
 
 # Nondeterministic Multi-Tape Turing Machines
 
-`Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic`, in [Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean), by Aviv Bar Natan.
+`Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic`, in [Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean), by Aviv Bar Natan.
 
 > Defines nondeterministic Turing machines with a read-only input tape, `k` work tapes and one
 > write-only output tape, their computation paths, and time bounds.
@@ -35,10 +35,12 @@ proof: formalized
 > * `MultiTapeNTM`: the machine, an initial state and a transition relation
 > * `Step`: the one-step relation on configurations
 > * `RunPath`: finite relation series of steps
+> * `RunsWithinCells`: a run between two configurations during which the work heads stay within
+>   given cells, defined as `SetRel.ReachesWithin` for the step relation
 > * `ComputationPath`: a run path starting at the initial configuration
 > * `Adapter`, `Follows`: a machine follows another when it performs each of its transitions,
 >   reading and acting through an adapter
-> * `Follows.step`, `Follows.runningStepHom`, `Follows.stepHom`: a configuration map that agrees with
+> * `Follows.step`, `Follows.stepReflHom`, `Follows.stepHom`: a configuration map that agrees with
 >   the adapter maps steps to steps, so it is a homomorphism of step relations and maps run paths
 > * `RunsInTime`: every computation path of at least the given length ends in a halted
 >   configuration
@@ -48,42 +50,7 @@ proof: formalized
 > * [C. Papadimitriou, *Computational Complexity*][Papadimitriou94]
 > * [M. Sipser, *Introduction to the Theory of Computation*][Sipser2013]
 
-`RelSeries.exists_of_mem_map` (lemma, [line 62](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L62))
-
-> A member of a mapped series is the image of a member.
-
-```lean
-lemma exists_of_mem_map {p : RelSeries r} {f : r.Hom s} {b : β} (hb : b ∈ p.map f) :
-    ∃ a ∈ p, f a = b
-```
-
-`RelSeries.mem_or_mem_of_mem_smash` (lemma, [line 68](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L68))
-
-> A member of two joined series lies on one of them.
-
-```lean
-lemma mem_or_mem_of_mem_smash {p q : RelSeries r} {h : p.last = q.head} {a : α}
-    (ha : a ∈ p.smash q h) : a ∈ p ∨ a ∈ q
-```
-
-`RelSeries.exists_of_segments` (lemma, [line 78](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L78))
-
-> Construct a path from segments where every element satisfies a property `Q`, by induction on
-> the number of segments. The boundary invariant `Boundary i b t` holds after `i` segments, when the
-> path ends at `b` and has total length `t`. Each new segment must preserve `Q` throughout and
-> establish the next boundary invariant with its length added to `t`.
-
-```lean
-lemma exists_of_segments {n : ℕ} {start : α}
-    {Boundary : Fin (n + 1) → α → ℕ → Prop} {Q : α → Prop}
-    (hstart : Boundary 0 start 0) (hQ : Q start)
-    (step : ∀ i : Fin n, ∀ b t, Boundary i.castSucc b t → ∃ q : RelSeries r, q.head = b ∧
-      Boundary i.succ q.last (t + q.length) ∧ ∀ x ∈ q, Q x) :
-    ∃ p : RelSeries r, p.head = start ∧ Boundary (Fin.last n) p.last p.length ∧
-      ∀ x ∈ p, Q x
-```
-
-`Turing.MultiTapeNTM` (structure, [line 109](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L109))
+`Turing.MultiTapeNTM` (structure, [line 68](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L68))
 
 > A nondeterministic multi-tape Turing machine with `k` work tapes over the alphabet of
 > `Option Symbol` (where `none` is the blank symbol). Neither `Symbol` nor `State` is required to be
@@ -99,7 +66,7 @@ structure MultiTapeNTM (k : ℕ) (Symbol State : Type*) where
     (action : Action k Symbol State) : Prop
 ```
 
-`Turing.MultiTapeNTM.Step` (definition, [line 124](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L124))
+`Turing.MultiTapeNTM.Step` (definition, [line 83](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L83))
 
 > The one-step relation on configurations. A halted configuration steps only to itself. A running
 > configuration steps by applying any action related to its state and read symbols by `Tr`.
@@ -108,7 +75,7 @@ structure MultiTapeNTM (k : ℕ) (Symbol State : Type*) where
 def Step (ntm : MultiTapeNTM k Symbol State) (c₁ c₂ : Cfg k Symbol State input) : Prop
 ```
 
-`Turing.MultiTapeNTM.step_of_halt` (lemma, [line 131](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L131))
+`Turing.MultiTapeNTM.step_of_halt` (lemma, [line 90](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L90))
 
 > A halted configuration steps only to itself.
 
@@ -117,7 +84,7 @@ lemma step_of_halt {c c' : Cfg k Symbol State input} (h : c.Halted) :
     ntm.Step c c' ↔ c' = c
 ```
 
-`Turing.MultiTapeNTM.initCfg` (definition, [line 137](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L137))
+`Turing.MultiTapeNTM.initCfg` (definition, [line 96](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L96))
 
 > The initial configuration corresponding to an input string.
 
@@ -126,7 +93,7 @@ def initCfg (ntm : MultiTapeNTM k Symbol State) (input : List Symbol) :
     Cfg k Symbol State input
 ```
 
-`Turing.MultiTapeNTM.stepRel` (abbreviation, [line 142](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L142))
+`Turing.MultiTapeNTM.stepRel` (abbreviation, [line 101](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L101))
 
 > The one-step relation on configurations for `input`, as a set of pairs.
 
@@ -135,16 +102,7 @@ abbrev stepRel (ntm : MultiTapeNTM k Symbol State) (input : List Symbol) :
     SetRel (Cfg k Symbol State input) (Cfg k Symbol State input)
 ```
 
-`Turing.MultiTapeNTM.runningStepRel` (abbreviation, [line 147](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L147))
-
-> The steps of `ntm` from running configurations: the steps within a run until it halts.
-
-```lean
-abbrev runningStepRel (ntm : MultiTapeNTM k Symbol State) (input : List Symbol) :
-    SetRel (Cfg k Symbol State input) (Cfg k Symbol State input)
-```
-
-`Turing.MultiTapeNTM.RunPath` (abbreviation, [line 152](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L152))
+`Turing.MultiTapeNTM.RunPath` (abbreviation, [line 106](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L106))
 
 > A nonempty list of configurations joined by steps of `ntm`.
 
@@ -152,7 +110,7 @@ abbrev runningStepRel (ntm : MultiTapeNTM k Symbol State) (input : List Symbol) 
 abbrev RunPath (ntm : MultiTapeNTM k Symbol State) (input : List Symbol)
 ```
 
-`Turing.MultiTapeNTM.RunPath.map` (abbreviation, [line 159](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L159))
+`Turing.MultiTapeNTM.RunPath.map` (abbreviation, [line 113](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L113))
 
 > A run path mapped along a step-preserving map of configurations: `RelSeries.map`, typed as a
 > run path of the target machine.
@@ -163,7 +121,7 @@ abbrev map {k' : ℕ} {State' : Type*} {input' : List Symbol} {ntm' : MultiTapeN
     ntm'.RunPath input'
 ```
 
-`Turing.MultiTapeNTM.RunPath.length_output_mono` (lemma, [line 165](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L165))
+`Turing.MultiTapeNTM.RunPath.length_output_mono` (lemma, [line 119](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L119))
 
 > The output only grows along a run path.
 
@@ -172,7 +130,7 @@ lemma length_output_mono (p : ntm.RunPath input) :
     Monotone fun i ↦ (p i).output.length
 ```
 
-`Turing.MultiTapeNTM.RunPath.last_eq_of_head_halted` (lemma, [line 173](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L173))
+`Turing.MultiTapeNTM.RunPath.last_eq_of_head_halted` (lemma, [line 127](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L127))
 
 > Once a run path is halted, its configuration stays unchanged.
 
@@ -180,7 +138,7 @@ lemma length_output_mono (p : ntm.RunPath input) :
 lemma last_eq_of_head_halted (p : ntm.RunPath input) (h : p.head.Halted) : p.last = p.head
 ```
 
-`Turing.MultiTapeNTM.RunPath.last_eq_of_halted` (lemma, [line 182](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L182))
+`Turing.MultiTapeNTM.RunPath.last_eq_of_halted` (lemma, [line 136](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L136))
 
 > The last configuration equals any earlier halted configuration.
 
@@ -189,7 +147,7 @@ lemma last_eq_of_halted (p : ntm.RunPath input) (i : Fin (p.length + 1))
     (h : (p i).Halted) : p.last = p i
 ```
 
-`Turing.MultiTapeNTM.RunPath.time` (definition, [line 187](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L187))
+`Turing.MultiTapeNTM.RunPath.time` (definition, [line 141](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L141))
 
 > The number of steps taken by a run path.
 
@@ -197,18 +155,17 @@ lemma last_eq_of_halted (p : ntm.RunPath input) (i : Fin (p.length + 1))
 def time (p : ntm.RunPath input) : ℕ
 ```
 
-`Turing.MultiTapeNTM.RunPath.exists_running` (lemma, [line 191](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L191))
+`Turing.MultiTapeNTM.RunsWithinCells` (abbreviation, [line 147](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L147))
 
-> A path that ends halted runs from its head to its last configuration in running steps, up to
-> its first halted configuration.
+> `ntm` runs from `c` to `c'` in at most `t` steps, with the head of each work tape `i` staying
+> within `cells i`.
 
 ```lean
-lemma exists_running (p : ntm.RunPath input) (h : p.last.Halted) :
-    ∃ q : RelSeries (ntm.runningStepRel input), q.head = p.head ∧ q.last = p.last ∧
-      q.length ≤ p.length ∧ ∀ c ∈ q, c ∈ p
+abbrev RunsWithinCells (ntm : MultiTapeNTM k Symbol State) (c c' : Cfg k Symbol State input)
+    (t : ℕ) (cells : Fin k → Finset ℤ) : Prop
 ```
 
-`Turing.MultiTapeNTM.ComputationPath` (structure, [line 205](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L205))
+`Turing.MultiTapeNTM.ComputationPath` (structure, [line 152](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L152))
 
 > A run path starting at the initial configuration for `input`.
 
@@ -219,7 +176,7 @@ structure ComputationPath (ntm : MultiTapeNTM k Symbol State) (input : List Symb
   head_eq : toRunPath.head = ntm.initCfg input
 ```
 
-`Turing.MultiTapeNTM.ComputationPath.time` (definition, [line 213](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L213))
+`Turing.MultiTapeNTM.ComputationPath.time` (definition, [line 160](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L160))
 
 > The number of steps taken by a computation path.
 
@@ -227,7 +184,7 @@ structure ComputationPath (ntm : MultiTapeNTM k Symbol State) (input : List Symb
 def time (p : ntm.ComputationPath input) : ℕ
 ```
 
-`Turing.MultiTapeNTM.RunsInTime` (definition, [line 219](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L219))
+`Turing.MultiTapeNTM.RunsInTime` (definition, [line 166](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L166))
 
 > Every computation path on `input` of at least `t` steps ends in a halted configuration.
 > A path ending in a stuck configuration must have fewer than `t` steps.
@@ -236,7 +193,7 @@ def time (p : ntm.ComputationPath input) : ℕ
 def RunsInTime (ntm : MultiTapeNTM k Symbol State) (input : List Symbol) (t : ℕ) : Prop
 ```
 
-`Turing.MultiTapeNTM.RunsInTime.mono` (lemma, [line 223](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L223))
+`Turing.MultiTapeNTM.RunsInTime.mono` (lemma, [line 170](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L170))
 
 > A time bound can be increased.
 
@@ -247,7 +204,7 @@ lemma RunsInTime.mono {input : List Symbol} {t t' : ℕ}
 
 > ### Following a machine
 
-`Turing.MultiTapeNTM.Adapter` (structure, [line 234](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L234))
+`Turing.MultiTapeNTM.Adapter` (structure, [line 181](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L181))
 
 > How a machine with `k'` work tapes and states `State'` performs the transitions of a machine
 > with `k` work tapes and states `State`. A transition turns the symbols under the heads into an
@@ -263,7 +220,7 @@ structure Adapter (k k' : ℕ) (Symbol State State' : Type*) where
   action : HeadSymbols k' Symbol → Action k Symbol State → Action k' Symbol State'
 ```
 
-`Turing.MultiTapeNTM.Adapter.mapState` (definition, [line 242](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L242))
+`Turing.MultiTapeNTM.Adapter.mapState` (definition, [line 189](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L189))
 
 > The adapter that relabels the states through `φ` and reads and acts on the same tapes.
 
@@ -272,7 +229,7 @@ def Adapter.mapState {State' : Type*} (φ : Option State → Option State') :
     Adapter k k Symbol State State'
 ```
 
-`Turing.MultiTapeNTM.Follows` (definition, [line 248](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L248))
+`Turing.MultiTapeNTM.Follows` (definition, [line 195](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L195))
 
 > `ntm'` follows `ntm` through `adapter`, in state `state q` while `ntm` is in state `q`: whatever
 > `ntm` may do in `q` on what `adapter` reads, `ntm'` may do the adapted action in `state q`.
@@ -283,7 +240,7 @@ def Follows {k' : ℕ} {State' : Type*} (ntm' : MultiTapeNTM k' Symbol State')
     (adapter : Adapter k k' Symbol State State') : Prop
 ```
 
-`Turing.MultiTapeNTM.Follows.step` (lemma, [line 263](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L263))
+`Turing.MultiTapeNTM.Follows.step` (lemma, [line 210](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L210))
 
 > **A follower mirrors a step.** If `ntm'` follows `ntm`, and the map `f` relabels the state of
 > `c` through `state`, reads through `adapter` what `c` reads, and carries the action of a step from
@@ -299,27 +256,29 @@ lemma step (h : ntm'.Follows ntm state adapter)
     ntm'.Step (f c) (f c')
 ```
 
-`Turing.MultiTapeNTM.Follows.runningStepHom` (definition, [line 282](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L282))
+`Turing.MultiTapeNTM.Follows.stepReflHom` (definition, [line 231](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L231))
 
-> **A follower mirrors the running steps.** If `ntm'` follows `ntm`, and `f` sends a configuration
-> in state `q` to one in state `state q`, from which `adapter` reads what the configuration reads and
-> on which each adapted action acts as the action acts on the configuration, then `f` maps each
-> running step of `ntm` to a step of `ntm'`.
+> **A follower mirrors the steps, up to stutters.** If `ntm'` follows `ntm`, and `f` sends a
+> configuration in state `q` to one in state `state q`, from which `adapter` reads what the
+> configuration reads and on which each adapted action acts as the action acts on the configuration,
+> then `f` maps each running step of `ntm` to a step of `ntm'`. The target is
+> `SetRel.id ∪ ntm'.stepRel` because `f` may send a halted configuration, which steps to itself, to a
+> running one.
 
 ```lean
-def runningStepHom (h : ntm'.Follows ntm state adapter)
+def stepReflHom (h : ntm'.Follows ntm state adapter)
     (f : Cfg k Symbol State input → Cfg k' Symbol State' input')
     (hstate : ∀ c q, c.state = some q → (f c).state = some (state q))
     (hread : ∀ c, adapter.read (f c).headSymbols = c.headSymbols)
     (haction : ∀ c action,
       (adapter.action (f c).headSymbols action).apply (f c) = f (action.apply c)) :
-    (ntm.runningStepRel input).Hom (ntm'.stepRel input')
+    (ntm.stepRel input).Hom (SetRel.id ∪ ntm'.stepRel input')
 ```
 
-`Turing.MultiTapeNTM.Follows.stepHom` (definition, [line 294](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L294))
+`Turing.MultiTapeNTM.Follows.stepHom` (definition, [line 246](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L246))
 
-> **A follower mirrors the steps.** As `runningStepHom`, for an `f` that relabels every state
-> through `state`, so that it also keeps halted configurations halted.
+> **A follower mirrors the steps.** As `stepReflHom`, for an `f` that relabels every state
+> through `state`, so that it keeps halted configurations halted and maps every step to a step.
 
 ```lean
 def stepHom (h : ntm'.Follows ntm state adapter)
@@ -331,7 +290,7 @@ def stepHom (h : ntm'.Follows ntm state adapter)
     (ntm.stepRel input).Hom (ntm'.stepRel input')
 ```
 
-`Turing.MultiTapeNTM.prependOutputHom` (definition, [line 307](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L307))
+`Turing.MultiTapeNTM.prependOutputHom` (definition, [line 259](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean#L259))
 
 > A machine never reads its output tape, so prepending a word to the output preserves steps.
 
@@ -343,8 +302,9 @@ def prependOutputHom (ntm : MultiTapeNTM k Symbol State) (pre : List Symbol) :
 ## Depends on
 
 - [Configurations of Multi-Tape Turing Machines](configuration.md)
+- [Reachability in a bounded number of steps](../../../../foundations/order/relseries.md)
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Nondeterministic.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic.json)

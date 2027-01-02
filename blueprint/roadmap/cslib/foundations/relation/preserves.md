@@ -7,9 +7,9 @@ proof: formalized
 
 # Relations: preservation of properties
 
-`Cslib.Foundations.Relation.Preserves`, in [Cslib/Foundations/Relation/Preserves.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Relation/Preserves.lean), by Fabrizio Montesi.
+`Cslib.Foundations.Relation.Preserves`, in [Cslib/Foundations/Relation/Preserves.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Relation/Preserves.lean), by Fabrizio Montesi.
 
-`Relation.preserves_reflGen_iff` (theorem, [line 21](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Relation/Preserves.lean#L21))
+`Relation.preserves_reflGen_iff` (theorem, [line 21](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Relation/Preserves.lean#L21))
 
 > A predicate preserved by a relation is also preserved by its reflexive closure.
 
@@ -17,7 +17,7 @@ proof: formalized
 theorem preserves_reflGen_iff : Preserves (ReflGen r) P  ↔ Preserves r P
 ```
 
-`Relation.preserves_transGen_iff` (theorem, [line 25](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Relation/Preserves.lean#L25))
+`Relation.preserves_transGen_iff` (theorem, [line 25](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Relation/Preserves.lean#L25))
 
 > A predicate preserved by a relation is also preserved by its transitive closure.
 
@@ -25,7 +25,7 @@ theorem preserves_reflGen_iff : Preserves (ReflGen r) P  ↔ Preserves r P
 theorem preserves_transGen_iff : Preserves (TransGen r) P ↔ Preserves r P
 ```
 
-`Relation.preserves_reflTransGen_iff` (theorem, [line 34](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Relation/Preserves.lean#L34))
+`Relation.preserves_reflTransGen_iff` (theorem, [line 34](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Relation/Preserves.lean#L34))
 
 > A predicate is preserved by a relation iff it is preserves by its reflexive and transitive
 > closure.
@@ -40,5 +40,5 @@ theorem preserves_reflTransGen_iff : Preserves (ReflTransGen r) P ↔ Preserves 
 
 ## Sources
 
-- [Cslib/Foundations/Relation/Preserves.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Foundations/Relation/Preserves.lean)
+- [Cslib/Foundations/Relation/Preserves.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Foundations/Relation/Preserves.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.Relation.Preserves.json)

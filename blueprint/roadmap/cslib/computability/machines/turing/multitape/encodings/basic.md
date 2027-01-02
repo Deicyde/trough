@@ -7,7 +7,7 @@ proof: formalized
 
 # Machines on encoded values
 
-`Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic`, in [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean), by Christian Reitwiessner.
+`Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic`, in [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean), by Christian Reitwiessner.
 
 > Machines see only code words, and the machines for the default encodings of `Cslib.Encoding`
 > usually do not depend on the encodings of the components of a value. The complexity of a function
@@ -24,7 +24,7 @@ proof: formalized
 >   `Turing.MultiTapeTM.ComputableInTimeAndSpace.congr_out`: the output type and encoding of a
 >   computable function can be replaced by ones that yield the same code words.
 
-`Turing.MultiTapeTM.ComputesFunInTimeAndSpace.of_realizes` (theorem, [line 43](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L43))
+`Turing.MultiTapeTM.ComputesFunInTimeAndSpace.of_realizes` (theorem, [line 43](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L43))
 
 > A machine that computes a function `g` on Boolean words computes every function on encoded
 > values that `g` realizes, within the bounds of `g` taken at the code word of the input.
@@ -36,7 +36,7 @@ theorem ComputesFunInTimeAndSpace.of_realizes {k : ℕ} {State : Type*}
     tm.ComputesFunInTimeAndSpace encIn encOut f (fun a => t (encIn a)) (fun a => s (encIn a))
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.of_realizes` (theorem, [line 51](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L51))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.of_realizes` (theorem, [line 51](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L51))
 
 > A function on encoded values that is realized by a computable function `g` on Boolean words is
 > computable within the bounds of `g`, taken at the code word of the input.
@@ -47,7 +47,7 @@ theorem ComputableInTimeAndSpace.of_realizes (hg : ComputableInTimeAndSpace g en
     ComputableInTimeAndSpace f encIn encOut (fun a => t (encIn a)) (fun a => s (encIn a))
 ```
 
-`Turing.MultiTapeTM.ComputesFunInTimeAndSpace.congr_out` (theorem, [line 59](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L59))
+`Turing.MultiTapeTM.ComputesFunInTimeAndSpace.congr_out` (theorem, [line 59](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L59))
 
 > A machine that computes `f` computes every `f'` whose values have the same code words,
 > possibly with another output type and encoding, within the same bounds.
@@ -61,7 +61,7 @@ theorem ComputesFunInTimeAndSpace.congr_out {k : ℕ} {Symbol State : Type*}
     tm.ComputesFunInTimeAndSpace encIn encOut' f' t s
 ```
 
-`Turing.MultiTapeTM.ComputableInTimeAndSpace.congr_out` (theorem, [line 69](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L69))
+`Turing.MultiTapeTM.ComputableInTimeAndSpace.congr_out` (theorem, [line 69](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean#L69))
 
 > If `f` is computable, then so is every `f'` whose values have the same code words, possibly
 > with another output type and encoding, within the same bounds.
@@ -80,5 +80,5 @@ theorem ComputableInTimeAndSpace.congr_out {f : α → β} {f' : α → γ} {enc
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic.json)

@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
+ "module": "Cslib.Computability.Machines.Turing.MultiTape.Space.TransformsWithinCells",
+ "file": "Cslib/Computability/Machines/Turing/MultiTape/Space/TransformsWithinCells.lean",
+ "public": [
+  {"name": "Turing.MultiTapeTM.TransformsWithinCells", "kind": "def", "line": 50},
+  {"name": "Turing.MultiTapeTM.TransformsWithinCells.mono", "kind": "lemma", "line": 59},
+  {"name": "Turing.MultiTapeTM.TransformsWithinCells.prependOutput", "kind": "lemma", "line": 65},
+  {"name": "Turing.MultiTapeTM.computesInTimeAndSpace_iff_transformsWithinCells", "kind": "theorem", "line": 75}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

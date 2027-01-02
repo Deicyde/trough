@@ -1,6 +1,6 @@
 # RelationAlgebra
 
-12 modules under `Cslib/Foundations/RelationAlgebra/`, with 458 public declarations.
+12 modules under `Cslib/Foundations/RelationAlgebra/`, with 478 public declarations.
 
 - [Atom structures](atomstructure.md)
 - [Relation algebras](basic.md)

@@ -1,0 +1,22 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
+ "module": "Cslib.Languages.LambdaCalculus.Unscoped.Untyped.ParallelReduction",
+ "file": "Cslib/Languages/LambdaCalculus/Unscoped/Untyped/ParallelReduction.lean",
+ "public": [
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Par", "kind": "inductive", "line": 47},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.par_refl", "kind": "theorem", "line": 58},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.beta_subset_par", "kind": "theorem", "line": 65},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.par_subset_betaStar", "kind": "theorem", "line": 73},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.incre_par", "kind": "theorem", "line": 82},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.par_subst", "kind": "lemma", "line": 97},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.Term.dev", "kind": "def", "line": 114},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.par_dev", "kind": "theorem", "line": 121},
+  {"name": "Cslib.LambdaCalculus.Unscoped.Untyped.par_to_dev", "kind": "theorem", "line": 129}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

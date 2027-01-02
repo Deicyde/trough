@@ -1,0 +1,32 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "f93429fcd5d6efdb7ebc76456201630594ff5db7",
+ "module": "Cslib.Foundations.Order.RelSeries",
+ "file": "Cslib/Foundations/Order/RelSeries.lean",
+ "public": [
+  {"name": "RelSeries.exists_of_id_union", "kind": "lemma", "line": 47},
+  {"name": "RelSeries.StaysWithin", "kind": "def", "line": 58},
+  {"name": "SetRel.Reaches", "kind": "def", "line": 69},
+  {"name": "SetRel.Reaches.refl", "kind": "lemma", "line": 75},
+  {"name": "SetRel.Reaches.single", "kind": "lemma", "line": 79},
+  {"name": "SetRel.Reaches.trans", "kind": "lemma", "line": 84},
+  {"name": "SetRel.Reaches.mono", "kind": "lemma", "line": 90},
+  {"name": "SetRel.Reaches.mapRefl", "kind": "lemma", "line": 96},
+  {"name": "SetRel.ReachesWithin", "kind": "def", "line": 105},
+  {"name": "SetRel.reachesWithin_iff", "kind": "theorem", "line": 110},
+  {"name": "SetRel.ReachesWithin.head_mem", "kind": "lemma", "line": 121},
+  {"name": "SetRel.ReachesWithin.last_mem", "kind": "lemma", "line": 125},
+  {"name": "SetRel.ReachesWithin.refl", "kind": "lemma", "line": 130},
+  {"name": "SetRel.ReachesWithin.single", "kind": "lemma", "line": 134},
+  {"name": "SetRel.ReachesWithin.trans", "kind": "lemma", "line": 138},
+  {"name": "SetRel.ReachesWithin.head", "kind": "lemma", "line": 144},
+  {"name": "SetRel.ReachesWithin.mapRefl", "kind": "lemma", "line": 150},
+  {"name": "SetRel.ReachesWithin.map", "kind": "lemma", "line": 157},
+  {"name": "SetRel.ReachesWithin.mono", "kind": "lemma", "line": 162}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

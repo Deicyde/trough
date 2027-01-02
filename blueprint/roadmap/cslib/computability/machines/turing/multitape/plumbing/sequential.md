@@ -1,13 +1,13 @@
 ---
 catalog: module
-lean: Turing.MultiTapeTM.seq, Turing.MultiTapeTM.exists_runPath_seq, Turing.MultiTapeTM.transformsTapes_seq
+lean: Turing.MultiTapeTM.seq, Turing.MultiTapeTM.TransformsWithinCells.seq, Turing.MultiTapeTM.transformsTapes_seq
 statement: formalized
 proof: formalized
 ---
 
 # Sequential composition of machines on shared tapes
 
-`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.Sequential`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean), by Christian Reitwiessner, Samuel Schlesinger.
+`Cslib.Computability.Machines.Turing.MultiTape.Plumbing.Sequential`, in [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean), by Christian Reitwiessner, Samuel Schlesinger, Aviv Bar Natan.
 
 > `seq tm₀ tm₁` behaves like `tm₀` until `tm₀` would halt, at which point it continues as `tm₁`,
 > started in its initial state on the tapes as `tm₀` left them. The state space is
@@ -15,18 +15,18 @@ proof: formalized
 > of the second, so the handoff costs no extra step.
 >
 > At the specification level this is `transformsTapes_seq`: transformations compose, with the time
-> and space bounds adding. The postcondition of `TransformsTapes` is what makes the proof direct:
-> the first machine halts in a full `wordsCfg`, which is exactly a starting configuration for the
-> second.
+> bounds adding. The postcondition of `TransformsTapes` is what makes the proof direct:
+> the first machine halts on `Tapes.words`, which are exactly starting tapes for the second.
 >
 > ## Main results
 >
 > * `Turing.MultiTapeTM.seq`: the composed machine.
-> * `Turing.MultiTapeTM.exists_runPath_seq`: run paths compose, and the composed path visits only
->   cells that the two paths visit.
-> * `Turing.MultiTapeTM.transformsTapes_seq`: transformations compose, bounds adding.
+> * `Turing.MultiTapeTM.TransformsWithinCells.seq`: transformations of tapes compose, and their
+>   times add up.
+> * `Turing.MultiTapeTM.transformsTapes_seq`: the same for `TransformsTapes`, when the postcondition
+>   of the first machine implies the precondition of the second.
 
-`Turing.MultiTapeTM.seq` (abbreviation, [line 43](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean#L43))
+`Turing.MultiTapeTM.seq` (abbreviation, [line 43](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean#L43))
 
 > The sequential composition of `tm₀` and `tm₁`: it behaves like `tm₀` until `tm₀` would halt,
 > at which point it switches to the initial state of `tm₁` and behaves like `tm₁`. The switch is
@@ -37,27 +37,24 @@ noncomputable abbrev seq (tm₀ : MultiTapeTM k Symbol State₀) (tm₁ : MultiT
     MultiTapeTM k Symbol (State₀ ⊕ State₁)
 ```
 
-`Turing.MultiTapeTM.exists_runPath_seq` (theorem, [line 53](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean#L53))
+`Turing.MultiTapeTM.TransformsWithinCells.seq` (theorem, [line 52](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean#L52))
 
-> **Sequential composition of runs.** A run path of `tm₀` to a halted configuration and a run path
-> of `tm₁` started where `tm₀` halted combine into a run path of `seq`: the first path up to its first
-> halted configuration, followed by the second. Time and space are bounded by the sums of the
-> component bounds, and the composed path visits only cells that they visit.
+> **Sequential composition of runs.** If `tm₀` transforms `d` into `d'` and `tm₁` transforms
+> `d'` into `d''`, both within `cells`, then `seq tm₀ tm₁` transforms `d` into `d''` within `cells`,
+> with the time bounds adding.
 
 ```lean
-theorem exists_runPath_seq {p₀ : tm₀.RunPath input} (h₀ : p₀.last.Halted)
-    {p₁ : tm₁.RunPath input} (h₁ : p₁.head = p₀.last.withState (some tm₁.q₀)) :
-    ∃ p : (tm₀.seq tm₁).RunPath input, p.head = p₀.head.mapState (handOver tm₁.q₀) ∧
-      p.last = p₁.last.mapState (Option.map .inr) ∧ p.length ≤ p₀.length + p₁.length ∧
-      p.space ≤ p₀.space + p₁.space ∧
-      ∀ i, p.visitedByTapeHead i ⊆ p₀.visitedByTapeHead i ∪ p₁.visitedByTapeHead i
+theorem TransformsWithinCells.seq {d d' d'' : Tapes k Symbol input} {t₀ t₁ : ℕ}
+    {cells : Fin k → Finset ℤ} (h₀ : tm₀.TransformsWithinCells d d' t₀ cells)
+    (h₁ : tm₁.TransformsWithinCells d' d'' t₁ cells) :
+    (tm₀.seq tm₁).TransformsWithinCells d d'' (t₀ + t₁) cells
 ```
 
-`Turing.MultiTapeTM.transformsTapes_seq` (theorem, [line 79](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean#L79))
+`Turing.MultiTapeTM.transformsTapes_seq` (theorem, [line 63](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean#L63))
 
 > **Sequential composition of transformations.** If the postcondition of the first
 > transformation implies the precondition of the second, the composed machine performs the two
-> transformations one after the other, with the time and space bounds adding and the emitted words
+> transformations one after the other, with the time bounds adding and the emitted words
 > concatenating.
 
 ```lean
@@ -65,13 +62,13 @@ theorem transformsTapes_seq
     {P₀ P₁ : (input : List Symbol) → (Fin k → List Symbol) → Prop}
     {Q₀ Q₁ : (input : List Symbol) → (Fin k → List Symbol) → (Fin k → List Symbol) →
       List Symbol → Prop}
-    {t₀ s₀ t₁ s₁ : ℕ}
-    (h₀ : TransformsTapes tm₀ P₀ Q₀ t₀ s₀) (h₁ : TransformsTapes tm₁ P₁ Q₁ t₁ s₁)
+    {t₀ t₁ : ℕ} {cells : Fin k → Finset ℤ}
+    (h₀ : TransformsTapes tm₀ P₀ Q₀ t₀ cells) (h₁ : TransformsTapes tm₁ P₁ Q₁ t₁ cells)
     (hmid : ∀ input ws ws' e, P₀ input ws → Q₀ input ws ws' e → P₁ input ws') :
     TransformsTapes (tm₀.seq tm₁) P₀
       (fun input ws ws'' e => ∃ ws' e₀ e₁, Q₀ input ws ws' e₀ ∧ Q₁ input ws' ws'' e₁ ∧
         e = e₀ ++ e₁)
-      (t₀ + t₁) (s₀ + s₁)
+      (t₀ + t₁) cells
 ```
 
 ## Depends on
@@ -80,5 +77,5 @@ theorem transformsTapes_seq
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean at 2fd7d778](https://github.com/leanprover/cslib/blob/2fd7d7788ee10402f3598be5e1a4254e8b5dbee2/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean at f93429fc](https://github.com/leanprover/cslib/blob/f93429fcd5d6efdb7ebc76456201630594ff5db7/Cslib/Computability/Machines/Turing/MultiTape/Plumbing/Sequential.lean)
 - [Declaration ledger](../../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Plumbing.Sequential.json)
