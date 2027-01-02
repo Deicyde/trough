@@ -7,7 +7,7 @@ proof: formalized
 
 # Conversions between `Float32` and `Float`
 
-`Batteries.Data.Float.Convert`, in [Batteries/Data/Float/Convert.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Convert.lean).
+`Batteries.Data.Float.Convert`, in [Batteries/Data/Float/Convert.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Convert.lean).
 
 > Core's `Float32.toFloat` and `Float.toFloat32` are opaque external functions, so they have no
 > logical model and don't reduce in the kernel. The conversions here work on the bit patterns with
@@ -21,7 +21,7 @@ proof: formalized
 > Since the logical model of Lean's floats has a single canonical `NaN`, every `NaN` input is
 > mapped to the canonical quiet `NaN` of the target format, and its sign and payload are not kept.
 
-`Float32.toFloatExact` (definition, [line 32](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Convert.lean#L32))
+`Float32.toFloatExact` (definition, [line 32](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Convert.lean#L32))
 
 > Converts a `Float32` to a `Float`. The conversion is exact: every binary32 value is a binary64
 > value. `NaN` is mapped to the canonical `NaN`.
@@ -32,7 +32,7 @@ proof: formalized
 public def toFloatExact (x : Float32) : Float
 ```
 
-`Float.toFloat32RN` (definition, [line 57](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Convert.lean#L57))
+`Float.toFloat32RN` (definition, [line 57](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Convert.lean#L57))
 
 > Converts a `Float` to a `Float32`, rounding to nearest with ties to even. Values of magnitude at
 > least `2 ^ 128 - 2 ^ 103` overflow to infinity, and results below the normal range are rounded
@@ -50,5 +50,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Data/Float/Convert.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Convert.lean)
+- [Batteries/Data/Float/Convert.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Convert.lean)
 - [Declaration ledger](../../../../../sources/batteries/Batteries.Data.Float.Convert.json)

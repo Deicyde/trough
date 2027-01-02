@@ -1,0 +1,23 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "Batteries",
+ "repo": "leanprover-community/batteries",
+ "rev": "16e5a1e07ac6a260797ded8a9ec8e492f96295aa",
+ "module": "Batteries.Data.Float.Lemmas.Pack",
+ "file": "Batteries/Data/Float/Lemmas/Pack.lean",
+ "public": [
+  {"name": "Float.Model.UnpackedFloat.Canonical", "kind": "def", "line": 24},
+  {"name": "Float.Model.UnpackedFloat.unpack_pack_finite", "kind": "theorem", "line": 29},
+  {"name": "Float.Model.UnpackedFloat.canonical_unpack", "kind": "theorem", "line": 97},
+  {"name": "Float.Model.UnpackedFloat.unpack_pack_zero", "kind": "theorem", "line": 136},
+  {"name": "Float.Model.UnpackedFloat.unpack_pack_infinity", "kind": "theorem", "line": 145},
+  {"name": "Float.Model.UnpackedFloat.unpack_pack_notANumber", "kind": "theorem", "line": 150},
+  {"name": "Float.Model.UnpackedFloat.unpack_pack_overflow", "kind": "theorem", "line": 162},
+  {"name": "Float.Model.UnpackedFloat.exponent_le_of_unpack", "kind": "theorem", "line": 170},
+  {"name": "Float.Model.UnpackedFloat.unpack_pack_of_isFinite", "kind": "theorem", "line": 198},
+  {"name": "Float.Model.UnpackedFloat.isFinite_of_unpack_pack", "kind": "theorem", "line": 212}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

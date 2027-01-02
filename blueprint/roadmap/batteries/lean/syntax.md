@@ -7,9 +7,9 @@ proof: formalized
 
 # Helper functions for working with typed syntaxes
 
-`Batteries.Lean.Syntax`, in [Batteries/Lean/Syntax.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/Syntax.lean), by Gabriel Ebner.
+`Batteries.Lean.Syntax`, in [Batteries/Lean/Syntax.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/Syntax.lean), by Gabriel Ebner.
 
-`Lean.TSyntax.replaceM` (definition, [line 24](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/Syntax.lean#L24))
+`Lean.TSyntax.replaceM` (definition, [line 24](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/Syntax.lean#L24))
 
 > Applies the given function to every subsyntax.
 >
@@ -26,5 +26,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Lean/Syntax.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/Syntax.lean)
+- [Batteries/Lean/Syntax.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/Syntax.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Lean.Syntax.json)

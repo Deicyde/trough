@@ -7,14 +7,14 @@ proof: formalized
 
 # Code action for `@[deprecated]` replacements
 
-`Batteries.CodeAction.Deprecated`, in [Batteries/CodeAction/Deprecated.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/CodeAction/Deprecated.lean), by Mario Carneiro.
+`Batteries.CodeAction.Deprecated`, in [Batteries/CodeAction/Deprecated.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/CodeAction/Deprecated.lean), by Mario Carneiro.
 
 > This is an opt-in mechanism for making machine-applicable `@[deprecated]` definitions. When enabled
 > (by setting the `machineApplicableDeprecated` tag attribute), a code action will be triggered
 > whenever the deprecation lint also fires, allowing the user to replace the usage of the deprecated
 > constant.
 
-`Batteries.CodeAction.deprecatedCodeActionProvider` (definition, [line 33](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/CodeAction/Deprecated.lean#L33))
+`Batteries.CodeAction.deprecatedCodeActionProvider` (definition, [line 33](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/CodeAction/Deprecated.lean#L33))
 
 > A code action which applies replacements for `@[deprecated]` definitions.
 
@@ -28,5 +28,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/CodeAction/Deprecated.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/CodeAction/Deprecated.lean)
+- [Batteries/CodeAction/Deprecated.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/CodeAction/Deprecated.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.CodeAction.Deprecated.json)

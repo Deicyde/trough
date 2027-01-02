@@ -7,14 +7,14 @@ proof: formalized
 
 # Control for `lemma` command
 
-`Batteries.Tactic.Lemma`, in [Batteries/Tactic/Lemma.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/Lemma.lean), by Johan Commelin, Damiano Testa.
+`Batteries.Tactic.Lemma`, in [Batteries/Tactic/Lemma.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/Lemma.lean), by Johan Commelin, Damiano Testa.
 
 > The `lemma` command exists in `Mathlib`, but not in `Std`.
 >
 > This file enforces the convention by introducing a code-action
 > to replace `lemma` by `theorem`.
 
-`Batteries.Tactic.Lemma.checkLangLemmaCmd` (definition, [line 33](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/Lemma.lean#L33))
+`Batteries.Tactic.Lemma.checkLangLemmaCmd` (definition, [line 33](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/Lemma.lean#L33))
 
 > Check whether `lang.lemmaCmd` option is enabled
 
@@ -22,7 +22,7 @@ proof: formalized
 def checkLangLemmaCmd (o : Options) : Bool
 ```
 
-`Batteries.Tactic.Lemma.elabLemma` (definition, [line 41](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/Lemma.lean#L41))
+`Batteries.Tactic.Lemma.elabLemma` (definition, [line 41](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/Lemma.lean#L41))
 
 > Elaborator for the `lemma` command, if the option `lang.lemmaCmd` is false the command
 > emits a warning and code action instructing the user to use `theorem` instead.
@@ -37,5 +37,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Tactic/Lemma.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/Lemma.lean)
+- [Batteries/Tactic/Lemma.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/Lemma.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Tactic.Lemma.json)

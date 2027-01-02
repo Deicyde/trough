@@ -7,9 +7,9 @@ proof: formalized
 
 # Running external commands
 
-`Batteries.Lean.IO.Process`, in [Batteries/Lean/IO/Process.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/IO/Process.lean), by Kim Morrison.
+`Batteries.Lean.IO.Process`, in [Batteries/Lean/IO/Process.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/IO/Process.lean), by Kim Morrison.
 
-`IO.Process.runCmdWithInput'` (definition, [line 22](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/IO/Process.lean#L22))
+`IO.Process.runCmdWithInput'` (definition, [line 22](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/IO/Process.lean#L22))
 
 > Pipe `input` into stdin of the spawned process,
 > then return `(exitCode, stdout, stdErr)` upon completion.
@@ -19,7 +19,7 @@ def runCmdWithInput' (cmd : String) (args : Array String)
     (input : String := "") (throwFailure := true) : IO Output
 ```
 
-`IO.Process.runCmdWithInput` (definition, [line 42](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/IO/Process.lean#L42))
+`IO.Process.runCmdWithInput` (definition, [line 42](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/IO/Process.lean#L42))
 
 > Pipe `input` into stdin of the spawned process,
 > then return the entire content of stdout as a `String` upon completion.
@@ -35,5 +35,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Lean/IO/Process.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/IO/Process.lean)
+- [Batteries/Lean/IO/Process.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/IO/Process.lean)
 - [Declaration ledger](../../../../sources/batteries/Batteries.Lean.IO.Process.json)

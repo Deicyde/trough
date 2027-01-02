@@ -7,7 +7,7 @@ proof: formalized
 
 # Bool
 
-`Batteries.Data.Bool`, in [Batteries/Data/Bool.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Bool.lean), by Chad Sharp.
+`Batteries.Data.Bool`, in [Batteries/Data/Bool.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Bool.lean), by Chad Sharp.
 
 > This file contains `WellFoundedRelation` instances `Bool`.
 >
@@ -15,7 +15,7 @@ proof: formalized
 > provide versions for both < and >. If you need instances, you may use the WellFoundedLT and
 > WellFoundedGT classes available in Mathlib.
 
-`Bool.lt_wfRel` (definition, [line 20](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Bool.lean#L20))
+`Bool.lt_wfRel` (definition, [line 20](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Bool.lean#L20))
 
 > Boolean '<' is well founded
 
@@ -23,7 +23,7 @@ proof: formalized
 def Bool.lt_wfRel : WellFoundedRelation Bool
 ```
 
-`Bool.gt_wfRel` (definition, [line 28](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Bool.lean#L28))
+`Bool.gt_wfRel` (definition, [line 28](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Bool.lean#L28))
 
 > Boolean '>' is well founded
 
@@ -37,5 +37,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Data/Bool.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Bool.lean)
+- [Batteries/Data/Bool.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Bool.lean)
 - [Declaration ledger](../../../../sources/batteries/Batteries.Data.Bool.json)

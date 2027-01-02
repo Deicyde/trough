@@ -7,7 +7,7 @@ proof: formalized
 
 # Extensions to the `case` tactic
 
-`Batteries.Tactic.Case`, in [Batteries/Tactic/Case.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/Case.lean), by Kyle Miller.
+`Batteries.Tactic.Case`, in [Batteries/Tactic/Case.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/Case.lean), by Kyle Miller.
 
 > Adds a variant of `case` that looks for a goal with a particular type, rather than a goal
 > with a particular tag.
@@ -15,7 +15,7 @@ proof: formalized
 >
 > Also adds `case'` extensions.
 
-`Batteries.Tactic.findGoalOfPatt` (definition, [line 122](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/Case.lean#L122))
+`Batteries.Tactic.findGoalOfPatt` (definition, [line 122](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/Case.lean#L122))
 
 > Find the first goal among those matching `tag` whose type unifies with `patt`.
 > The `renameI` array consists of names to use to rename inaccessibles.
@@ -29,7 +29,7 @@ def findGoalOfPatt (gs : List MVarId)
     TacticM (MVarId × List MVarId × List MVarId)
 ```
 
-`Batteries.Tactic.processCasePattBody` (definition, [line 159](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/Case.lean#L159))
+`Batteries.Tactic.processCasePattBody` (definition, [line 159](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/Case.lean#L159))
 
 > Given a `casePattBody`, either give a synthetic hole or a tactic sequence
 > (along with the syntax for the `=>`).
@@ -40,7 +40,7 @@ def processCasePattBody (stx : TSyntax ``casePattTac) :
     TacticM (Term ⊕ (Syntax × TSyntax ``Parser.Tactic.tacticSeq))
 ```
 
-`Batteries.Tactic.evalCase` (definition, [line 168](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/Case.lean#L168))
+`Batteries.Tactic.evalCase` (definition, [line 168](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/Case.lean#L168))
 
 > Implementation for `case` and `case'`.
 
@@ -59,5 +59,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Tactic/Case.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/Case.lean)
+- [Batteries/Tactic/Case.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/Case.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Tactic.Case.json)

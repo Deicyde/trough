@@ -7,9 +7,9 @@ proof: formalized
 
 # FloatArray
 
-`Batteries.Data.FloatArray`, in [Batteries/Data/FloatArray.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/FloatArray.lean), by François G. Dorais.
+`Batteries.Data.FloatArray`, in [Batteries/Data/FloatArray.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/FloatArray.lean), by François G. Dorais.
 
-`FloatArray.mapMUnsafe` (definition, [line 21](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/FloatArray.lean#L21))
+`FloatArray.mapMUnsafe` (definition, [line 21](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/FloatArray.lean#L21))
 
 > Unsafe optimized implementation of `mapM`.
 >
@@ -20,7 +20,7 @@ proof: formalized
 unsafe def mapMUnsafe [Monad m] (a : FloatArray) (f : Float → m Float) : m FloatArray
 ```
 
-`FloatArray.mapM` (definition, [line 36](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/FloatArray.lean#L36))
+`FloatArray.mapM` (definition, [line 36](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/FloatArray.lean#L36))
 
 > `mapM f a` applies the monadic function `f` to each element of the array.
 
@@ -28,7 +28,7 @@ unsafe def mapMUnsafe [Monad m] (a : FloatArray) (f : Float → m Float) : m Flo
 def mapM [Monad m] (a : FloatArray) (f : Float → m Float) : m FloatArray
 ```
 
-`FloatArray.map` (definition, [line 44](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/FloatArray.lean#L44))
+`FloatArray.map` (definition, [line 44](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/FloatArray.lean#L44))
 
 > `map f a` applies the function `f` to each element of the array.
 
@@ -42,5 +42,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Data/FloatArray.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/FloatArray.lean)
+- [Batteries/Data/FloatArray.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/FloatArray.lean)
 - [Declaration ledger](../../../../sources/batteries/Batteries.Data.FloatArray.json)

@@ -1,14 +1,14 @@
 {"stats":
- {"theorems_with_proof": 6616,
-  "theorems": 6616,
-  "statement_edges": 74,
-  "requested": 3156,
-  "proof_edges": 35,
+ {"theorems_with_proof": 7035,
+  "theorems": 7035,
+  "statement_edges": 75,
+  "requested": 3248,
+  "proof_edges": 39,
   "private": 67,
-  "modules": 206,
+  "modules": 209,
   "missing": 1},
  "schema": "trough-library-deps/v1",
- "rev": "5da06888b1dbd455c80946ed0e5cf438795979c5",
+ "rev": "16e5a1e07ac6a260797ded8a9ec8e492f96295aa",
  "private":
  ["Batteries.BinaryHeap.InSubtree",
   "Batteries.BinaryHeap.InSubtree.le",
@@ -235,9 +235,18 @@
   "Batteries.Data.FloatArray": {"statement": [], "proof": []},
   "Batteries.Data.Float.Scale": {"statement": ["Batteries.Data.Float.Bits"], "proof": []},
   "Batteries.Data.Float.Rat": {"statement": ["Batteries.Data.Float.Basic"], "proof": []},
+  "Batteries.Data.Float.Lemmas.Round": {"statement": [], "proof": []},
+  "Batteries.Data.Float.Lemmas.Pack":
+  {"statement": [], "proof": ["Batteries.Data.Float.Lemmas.Basic"]},
   "Batteries.Data.Float.Lemmas.Order":
   {"statement": [],
    "proof": ["Batteries.Data.Float.Lemmas.Arithmetic", "Batteries.Data.Float.Lemmas.Basic"]},
+  "Batteries.Data.Float.Lemmas.Finite":
+  {"statement": ["Batteries.Data.Float.Lemmas.Pack"],
+   "proof":
+   ["Batteries.Data.Float.Lemmas.Arithmetic",
+    "Batteries.Data.Float.Lemmas.Basic",
+    "Batteries.Data.Float.Lemmas.Order"]},
   "Batteries.Data.Float.Lemmas.Basic": {"statement": [], "proof": []},
   "Batteries.Data.Float.Lemmas.Arithmetic":
   {"statement": [], "proof": ["Batteries.Data.Float.Lemmas.Basic"]},
@@ -405,7 +414,10 @@
   "Batteries.Data.Float.Lemmas",
   "Batteries.Data.Float.Lemmas.Arithmetic",
   "Batteries.Data.Float.Lemmas.Basic",
+  "Batteries.Data.Float.Lemmas.Finite",
   "Batteries.Data.Float.Lemmas.Order",
+  "Batteries.Data.Float.Lemmas.Pack",
+  "Batteries.Data.Float.Lemmas.Round",
   "Batteries.Data.Float.Rat",
   "Batteries.Data.Float.Scale",
   "Batteries.Data.FloatArray",

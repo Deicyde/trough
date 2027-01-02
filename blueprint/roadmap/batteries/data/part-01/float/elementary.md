@@ -7,7 +7,7 @@ proof: formalized
 
 # Elementary functions for `Float` and `Float32` missing from core
 
-`Batteries.Data.Float.Elementary`, in [Batteries/Data/Float/Elementary.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Elementary.lean).
+`Batteries.Data.Float.Elementary`, in [Batteries/Data/Float/Elementary.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Elementary.lean).
 
 > * `hypot x y`, `sqrt (x * x + y * y)` without undue overflow or underflow, as in IEEE 754-2019
 >   §9.2 and C. It uses only arithmetic with a logical model.
@@ -22,7 +22,7 @@ proof: formalized
 > * \[Higham2002\] N. J. Higham, _Accuracy and Stability of Numerical Algorithms_, 2nd ed., SIAM,
 >   2002.
 
-`Float.hypotCore` (definition, [line 35](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Elementary.lean#L35))
+`Float.hypotCore` (definition, [line 35](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Elementary.lean#L35))
 
 > `sqrt (a * a + b * b)` for `a ≥ b ≥ 0` in a range where the squares neither overflow nor
 > underflow, with the fused multiply-add correction step of \[Borges2020\], which makes the result
@@ -32,7 +32,7 @@ proof: formalized
 public def hypotCore (a b : Float) : Float
 ```
 
-`Float.hypot` (definition, [line 46](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Elementary.lean#L46))
+`Float.hypot` (definition, [line 46](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Elementary.lean#L46))
 
 > `sqrt (x * x + y * y)` without undue overflow or underflow, nearly always correctly rounded
 > \[Borges2020\]. As in \[IEEE754, 9.2\] and C, the result is `inf` when either argument is infinite,
@@ -43,7 +43,7 @@ public def hypotCore (a b : Float) : Float
 public def hypot (x y : Float) : Float
 ```
 
-`Float.expm1` (definition, [line 64](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Elementary.lean#L64))
+`Float.expm1` (definition, [line 64](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Elementary.lean#L64))
 
 > `exp x - 1`, accurate also when `x` is small, by Kahan's method \[Higham2002, §1.14.1\]:
 > `exp x - 1 = (u - 1) * (x / log u)` with `u = fl(exp x)`, since the rounding error of `u`
@@ -53,13 +53,13 @@ public def hypot (x y : Float) : Float
 public def expm1 (x : Float) : Float
 ```
 
-`Float32.hypotCore` (definition, [line 74](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Elementary.lean#L74))
+`Float32.hypotCore` (definition, [line 74](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Elementary.lean#L74))
 
 ```lean
 public def hypotCore (a b : Float32) : Float32
 ```
 
-`Float32.hypot` (definition, [line 85](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Elementary.lean#L85))
+`Float32.hypot` (definition, [line 85](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Elementary.lean#L85))
 
 > `sqrt (x * x + y * y)` without undue overflow or underflow, nearly always correctly rounded
 > \[Borges2020\]. As in \[IEEE754, 9.2\] and C, the result is `inf` when either argument is infinite,
@@ -70,7 +70,7 @@ public def hypotCore (a b : Float32) : Float32
 public def hypot (x y : Float32) : Float32
 ```
 
-`Float32.expm1` (definition, [line 98](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Elementary.lean#L98))
+`Float32.expm1` (definition, [line 98](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Elementary.lean#L98))
 
 ```lean
 public def expm1 (x : Float32) : Float32
@@ -83,5 +83,5 @@ public def expm1 (x : Float32) : Float32
 
 ## Sources
 
-- [Batteries/Data/Float/Elementary.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Elementary.lean)
+- [Batteries/Data/Float/Elementary.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Elementary.lean)
 - [Declaration ledger](../../../../../sources/batteries/Batteries.Data.Float.Elementary.json)

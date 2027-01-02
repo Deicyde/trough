@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "Batteries",
  "repo": "leanprover-community/batteries",
- "rev": "5da06888b1dbd455c80946ed0e5cf438795979c5",
+ "rev": "16e5a1e07ac6a260797ded8a9ec8e492f96295aa",
  "module": "Batteries.Data.BitVec.Lemmas",
  "file": "Batteries/Data/BitVec/Lemmas.lean",
  "public": [

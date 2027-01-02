@@ -1,8 +1,8 @@
 # Float
 
-11 modules under `Batteries/Data/Float/`, with 297 public declarations.
+14 modules under `Batteries/Data/Float/`, with 358 public declarations.
 
-This module declares nothing public by name, so it has no article: [`Batteries.Data.Float.Lemmas`](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Data/Float/Lemmas.lean).
+This module declares nothing public by name, so it has no article: [`Batteries.Data.Float.Lemmas`](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Data/Float/Lemmas.lean).
 
 - [Float/Basic](basic.md)
 - [Bit-level utilities for `Float` and `Float32`](bits.md)

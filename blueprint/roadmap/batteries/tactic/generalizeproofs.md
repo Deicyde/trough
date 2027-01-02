@@ -7,7 +7,7 @@ proof: formalized
 
 # The `generalize_proofs` tactic
 
-`Batteries.Tactic.GeneralizeProofs`, in [Batteries/Tactic/GeneralizeProofs.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean), by Alex J. Best, Kyle Miller.
+`Batteries.Tactic.GeneralizeProofs`, in [Batteries/Tactic/GeneralizeProofs.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean), by Alex J. Best, Kyle Miller.
 
 > Generalize any proofs occurring in the goal or in chosen hypotheses,
 > replacing them by local hypotheses.
@@ -30,7 +30,7 @@ proof: formalized
 > One difference is that it the tactic tries to propagate expected types so that
 > we get `1 < [1, 2].length` in the above example rather than `1 < Nat.succ 1`.
 
-`Batteries.Tactic.GeneralizeProofs.Config` (structure, [line 52](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L52))
+`Batteries.Tactic.GeneralizeProofs.Config` (structure, [line 52](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L52))
 
 > Configuration for the `generalize_proofs` tactic.
 
@@ -47,7 +47,7 @@ structure Config where
   debug : Bool := false
 ```
 
-`Batteries.Tactic.GeneralizeProofs.GState` (structure, [line 67](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L67))
+`Batteries.Tactic.GeneralizeProofs.GState` (structure, [line 67](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L67))
 
 > State for the `MGen` monad.
 
@@ -57,7 +57,7 @@ structure GState where
   propToFVar : ExprMap Expr
 ```
 
-`Batteries.Tactic.GeneralizeProofs.MGen` (abbreviation, [line 73](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L73))
+`Batteries.Tactic.GeneralizeProofs.MGen` (abbreviation, [line 73](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L73))
 
 > Monad used to generalize proofs.
 > Carries `Mathlib.Tactic.GeneralizeProofs.Config` and `Mathlib.Tactic.GeneralizeProofs.State`.
@@ -66,7 +66,7 @@ structure GState where
 abbrev MGen
 ```
 
-`Batteries.Tactic.GeneralizeProofs.MGen.insertFVar` (definition, [line 76](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L76))
+`Batteries.Tactic.GeneralizeProofs.MGen.insertFVar` (definition, [line 76](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L76))
 
 > Inserts a prop/fvar pair into the `propToFVar` map.
 
@@ -74,7 +74,7 @@ abbrev MGen
 def MGen.insertFVar (prop fvar : Expr) : MGen Unit
 ```
 
-`Batteries.Tactic.GeneralizeProofs.AContext` (structure, [line 80](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L80))
+`Batteries.Tactic.GeneralizeProofs.AContext` (structure, [line 80](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L80))
 
 > Context for the `MAbs` monad.
 
@@ -93,7 +93,7 @@ structure AContext where
   config : Config
 ```
 
-`Batteries.Tactic.GeneralizeProofs.AState` (structure, [line 94](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L94))
+`Batteries.Tactic.GeneralizeProofs.AState` (structure, [line 94](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L94))
 
 > State for the `MAbs` monad.
 
@@ -106,7 +106,7 @@ structure AState where
   propToProof : ExprMap Expr := {}
 ```
 
-`Batteries.Tactic.GeneralizeProofs.MAbs` (abbreviation, [line 107](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L107))
+`Batteries.Tactic.GeneralizeProofs.MAbs` (abbreviation, [line 107](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L107))
 
 > Monad used to abstract proofs, to prepare for generalization.
 > Has a cache (of expr/type? pairs),
@@ -117,7 +117,7 @@ structure AState where
 abbrev MAbs
 ```
 
-`Batteries.Tactic.GeneralizeProofs.MGen.runMAbs` (definition, [line 110](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L110))
+`Batteries.Tactic.GeneralizeProofs.MGen.runMAbs` (definition, [line 110](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L110))
 
 > Runs `MAbs` in `MGen`. Returns the value and the `generalizations`.
 
@@ -125,7 +125,7 @@ abbrev MAbs
 def MGen.runMAbs {α : Type} (mx : MAbs α) : MGen (α × Array (Expr × Expr))
 ```
 
-`Batteries.Tactic.GeneralizeProofs.MAbs.findProof?` (definition, [line 120](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L120))
+`Batteries.Tactic.GeneralizeProofs.MAbs.findProof?` (definition, [line 120](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L120))
 
 > Finds a proof of `prop` by looking at `propToFVar` and `propToProof`.
 
@@ -133,7 +133,7 @@ def MGen.runMAbs {α : Type} (mx : MAbs α) : MGen (α × Array (Expr × Expr))
 def MAbs.findProof? (prop : Expr) : MAbs (Option Expr)
 ```
 
-`Batteries.Tactic.GeneralizeProofs.MAbs.insertProof` (definition, [line 129](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L129))
+`Batteries.Tactic.GeneralizeProofs.MAbs.insertProof` (definition, [line 129](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L129))
 
 > Generalize `prop`, where `proof` is its proof.
 
@@ -141,7 +141,7 @@ def MAbs.findProof? (prop : Expr) : MAbs (Option Expr)
 def MAbs.insertProof (prop pf : Expr) : MAbs Unit
 ```
 
-`Batteries.Tactic.GeneralizeProofs.MAbs.withLocal` (definition, [line 145](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L145))
+`Batteries.Tactic.GeneralizeProofs.MAbs.withLocal` (definition, [line 145](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L145))
 
 > Runs `x` with an additional local variable.
 
@@ -149,7 +149,7 @@ def MAbs.insertProof (prop pf : Expr) : MAbs Unit
 def MAbs.withLocal {α : Type} (fvar : Expr) (x : MAbs α) : MAbs α
 ```
 
-`Batteries.Tactic.GeneralizeProofs.MAbs.withRecurse` (definition, [line 149](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L149))
+`Batteries.Tactic.GeneralizeProofs.MAbs.withRecurse` (definition, [line 149](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L149))
 
 > Runs `x` with an increased recursion depth and the initial local context, clearing `fvars`.
 
@@ -157,7 +157,7 @@ def MAbs.withLocal {α : Type} (fvar : Expr) (x : MAbs α) : MAbs α
 def MAbs.withRecurse {α : Type} (x : MAbs α) : MAbs α
 ```
 
-`Batteries.Tactic.GeneralizeProofs.appArgExpectedTypes` (definition, [line 158](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L158))
+`Batteries.Tactic.GeneralizeProofs.appArgExpectedTypes` (definition, [line 158](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L158))
 
 > Computes expected types for each argument to `f`,
 > given that the type of `mkAppN f args` is supposed to be `ty?`
@@ -168,7 +168,7 @@ def appArgExpectedTypes (f : Expr) (args : Array Expr) (ty? : Option Expr) :
     MetaM (Array (Option Expr))
 ```
 
-`Batteries.Tactic.GeneralizeProofs.mkLambdaFVarsUsedOnly` (definition, [line 200](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L200))
+`Batteries.Tactic.GeneralizeProofs.mkLambdaFVarsUsedOnly` (definition, [line 200](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L200))
 
 > Does `mkLambdaFVars fvars e` but
 > 1. zeta reduces let bindings
@@ -179,7 +179,7 @@ def appArgExpectedTypes (f : Expr) (args : Array Expr) (ty? : Option Expr) :
 def mkLambdaFVarsUsedOnly (fvars : Array Expr) (e : Expr) : MetaM (Array Expr × Expr)
 ```
 
-`Batteries.Tactic.GeneralizeProofs.abstractProofs` (definition, [line 231](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L231))
+`Batteries.Tactic.GeneralizeProofs.abstractProofs` (definition, [line 231](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L231))
 
 > Abstract proofs occurring in the expression.
 > A proof is _abstracted_ if it is of the form `f a b ...` where `a b ...` are bound variables
@@ -197,7 +197,7 @@ def mkLambdaFVarsUsedOnly (fvars : Array Expr) (e : Expr) : MetaM (Array Expr ×
 partial def abstractProofs (e : Expr) (ty? : Option Expr) : MAbs Expr
 ```
 
-`Batteries.Tactic.GeneralizeProofs.initialPropToFVar` (definition, [line 334](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L334))
+`Batteries.Tactic.GeneralizeProofs.initialPropToFVar` (definition, [line 334](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L334))
 
 > Create a mapping of all propositions in the local context to their fvars.
 
@@ -205,7 +205,7 @@ partial def abstractProofs (e : Expr) (ty? : Option Expr) : MAbs Expr
 def initialPropToFVar : MetaM (ExprMap Expr)
 ```
 
-`Batteries.Tactic.GeneralizeProofs.withGeneralizedProofs` (definition, [line 353](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L353))
+`Batteries.Tactic.GeneralizeProofs.withGeneralizedProofs` (definition, [line 353](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L353))
 
 > Generalizes the proofs in the type `e` and runs `k` in a local context with these propositions.
 > This continuation `k` is passed
@@ -221,7 +221,7 @@ partial def withGeneralizedProofs {α : Type} (e : Expr) (ty? : Option Expr)
     MGen α
 ```
 
-`Batteries.Tactic.GeneralizeProofs.generalizeProofsCore` (definition, [line 388](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L388))
+`Batteries.Tactic.GeneralizeProofs.generalizeProofsCore` (definition, [line 388](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L388))
 
 > Main loop for `Lean.MVarId.generalizeProofs`.
 > The `fvars` array is the array of fvars to generalize proofs for,
@@ -236,7 +236,7 @@ partial def generalizeProofsCore
     MGen (Array Expr × MVarId)
 ```
 
-`Lean.MVarId.generalizeProofs` (definition, [line 474](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean#L474))
+`Lean.MVarId.generalizeProofs` (definition, [line 474](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean#L474))
 
 > Generalize proofs in the hypotheses `fvars` and, if `target` is true, the target.
 > Returns the fvars for the generalized proofs and the new goal.
@@ -266,5 +266,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Tactic/GeneralizeProofs.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/GeneralizeProofs.lean)
+- [Batteries/Tactic/GeneralizeProofs.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/GeneralizeProofs.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Tactic.GeneralizeProofs.json)

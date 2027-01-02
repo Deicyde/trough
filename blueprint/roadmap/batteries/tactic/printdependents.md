@@ -7,14 +7,14 @@ proof: formalized
 
 # `#print dependents` command
 
-`Batteries.Tactic.PrintDependents`, in [Batteries/Tactic/PrintDependents.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/PrintDependents.lean), by Mario Carneiro.
+`Batteries.Tactic.PrintDependents`, in [Batteries/Tactic/PrintDependents.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/PrintDependents.lean), by Mario Carneiro.
 
 > This is a variation on `#print axioms` where one instead specifies the axioms to avoid,
 > and it prints a list of all the theorems in the file that depend on that axiom, and the list
 > of all theorems directly referenced that are "to blame" for this dependency. Useful for debugging
 > unexpected dependencies.
 
-`Batteries.Tactic.CollectDependents.State` (structure, [line 28](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/PrintDependents.lean#L28))
+`Batteries.Tactic.CollectDependents.State` (structure, [line 28](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/PrintDependents.lean#L28))
 
 > Collects the result of a `CollectDependents` query.
 
@@ -26,7 +26,7 @@ structure State where
   result : NameMap Bool := {}
 ```
 
-`Batteries.Tactic.CollectDependents.M` (abbreviation, [line 35](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/PrintDependents.lean#L35))
+`Batteries.Tactic.CollectDependents.M` (abbreviation, [line 35](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/PrintDependents.lean#L35))
 
 > The monad used by `CollectDependents`.
 
@@ -34,7 +34,7 @@ structure State where
 abbrev M
 ```
 
-`Batteries.Tactic.CollectDependents.mkState` (definition, [line 43](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/PrintDependents.lean#L43))
+`Batteries.Tactic.CollectDependents.mkState` (definition, [line 43](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/PrintDependents.lean#L43))
 
 > Constructs the initial state, marking the constants in `cs`. The result of `collect` will say
 > whether a given declaration depends transitively on one of these constants.
@@ -45,7 +45,7 @@ abbrev M
 def mkState (cs : Array (Name × Bool)) (otherAxiom := true) : State
 ```
 
-`Batteries.Tactic.CollectDependents.collect` (definition, [line 47](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/PrintDependents.lean#L47))
+`Batteries.Tactic.CollectDependents.collect` (definition, [line 47](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/PrintDependents.lean#L47))
 
 > Collect the results for a given constant.
 
@@ -59,5 +59,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Tactic/PrintDependents.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Tactic/PrintDependents.lean)
+- [Batteries/Tactic/PrintDependents.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Tactic/PrintDependents.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Tactic.PrintDependents.json)

@@ -7,9 +7,9 @@ proof: formalized
 
 # SavedState
 
-`Batteries.Lean.Meta.SavedState`, in [Batteries/Lean/Meta/SavedState.lean](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/Meta/SavedState.lean), by Jannis Limperg.
+`Batteries.Lean.Meta.SavedState`, in [Batteries/Lean/Meta/SavedState.lean](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/Meta/SavedState.lean), by Jannis Limperg.
 
-`Lean.Meta.SavedState.runMetaM` (definition, [line 19](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/Meta/SavedState.lean#L19))
+`Lean.Meta.SavedState.runMetaM` (definition, [line 19](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/Meta/SavedState.lean#L19))
 
 > Run the action `x` in state `s`. Returns the result of `x` and the state after
 > `x` was executed. The global state remains unchanged.
@@ -19,7 +19,7 @@ def runMetaM (s : Meta.SavedState) (x : MetaM α) :
     MetaM (α × Meta.SavedState)
 ```
 
-`Lean.Meta.SavedState.runMetaM'` (definition, [line 27](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/Meta/SavedState.lean#L27))
+`Lean.Meta.SavedState.runMetaM'` (definition, [line 27](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/Meta/SavedState.lean#L27))
 
 > Run the action `x` in state `s`. Returns the result of `x`. The global state
 > remains unchanged.
@@ -28,7 +28,7 @@ def runMetaM (s : Meta.SavedState) (x : MetaM α) :
 def runMetaM' (s : Meta.SavedState) (x : MetaM α) : MetaM α
 ```
 
-`Lean.Meta.getIntroducedExprMVars` (definition, [line 37](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/Meta/SavedState.lean#L37))
+`Lean.Meta.getIntroducedExprMVars` (definition, [line 37](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/Meta/SavedState.lean#L37))
 
 > Returns the mvars that are not declared in `preState`, but declared and
 > unassigned in `postState`. Delayed-assigned mvars are considered assigned.
@@ -38,7 +38,7 @@ def getIntroducedExprMVars (preState postState : SavedState) :
     MetaM (Array MVarId)
 ```
 
-`Lean.Meta.getAssignedExprMVars` (definition, [line 47](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/Meta/SavedState.lean#L47))
+`Lean.Meta.getAssignedExprMVars` (definition, [line 47](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/Meta/SavedState.lean#L47))
 
 > Returns the mvars that are declared but unassigned in `preState`, and
 > assigned in `postState`. Delayed-assigned mvars are considered assigned.
@@ -55,5 +55,5 @@ def getAssignedExprMVars (preState postState : SavedState) :
 
 ## Sources
 
-- [Batteries/Lean/Meta/SavedState.lean at 5da06888](https://github.com/leanprover-community/batteries/blob/5da06888b1dbd455c80946ed0e5cf438795979c5/Batteries/Lean/Meta/SavedState.lean)
+- [Batteries/Lean/Meta/SavedState.lean at 16e5a1e0](https://github.com/leanprover-community/batteries/blob/16e5a1e07ac6a260797ded8a9ec8e492f96295aa/Batteries/Lean/Meta/SavedState.lean)
 - [Declaration ledger](../../../../sources/batteries/Batteries.Lean.Meta.SavedState.json)

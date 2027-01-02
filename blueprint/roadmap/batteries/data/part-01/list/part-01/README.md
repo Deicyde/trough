@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# ArrayMap to List Permutations
+# ArrayMap to Pairwise relations on a list
 
 - [ArrayMap](arraymap.md)
 - [Definitions on `List`](basic.md)
@@ -10,4 +10,3 @@ navigation: transparent
 - [Interleaving lists](interleave.md)
 - [Lemmas about `List`](lemmas.md)
 - [Pairwise relations on a list](pairwise.md)
-- [List Permutations](perm.md)
