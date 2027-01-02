@@ -2,7 +2,7 @@
 
 58 modules under `CompPoly/Univariate/NTTFast/`, with 661 public declarations.
 
-This module declares nothing public by name, so it has no article: [`CompPoly.Univariate.NTTFast.Correctness`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Correctness.lean).
+This module declares nothing public by name, so it has no article: [`CompPoly.Univariate.NTTFast.Correctness`](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Univariate/NTTFast/Correctness.lean).
 
 - [Bounds-proved radix-four DIF butterflies](butterfly.md)
 - [The column-parallel transform on field arrays](columns.md)

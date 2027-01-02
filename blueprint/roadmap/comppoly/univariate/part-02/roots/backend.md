@@ -7,14 +7,14 @@ proof: formalized
 
 # Finite-Field Root Backend
 
-`CompPoly.Univariate.Roots.Backend`, in [CompPoly/Univariate/Roots/Backend.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/Roots/Backend.lean), by Valerii Huhnin.
+`CompPoly.Univariate.Roots.Backend`, in [CompPoly/Univariate/Roots/Backend.lean](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Univariate/Roots/Backend.lean), by Valerii Huhnin.
 
 > Executable field-root extraction over finite fields. The public operation
 > handles zero, constant, and linear cases explicitly, computes the finite-field
 > root product modulo the input polynomial, splits the product into linear
 > factors, then validates and deduplicates candidates against the original input.
 
-`CompPoly.CPolynomial.Roots.FiniteField.rootsInFiniteFieldWith` (definition, [line 31](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/Roots/Backend.lean#L31))
+`CompPoly.CPolynomial.Roots.FiniteField.rootsInFiniteFieldWith` (definition, [line 31](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Univariate/Roots/Backend.lean#L31))
 
 > Executable roots of a univariate polynomial over a finite field.
 
@@ -25,7 +25,7 @@ def rootsInFiniteFieldWith {F : Type*} [Field F] [BEq F] [LawfulBEq F]
     (p : CPolynomial F) : Array F
 ```
 
-`CompPoly.CPolynomial.Roots.FiniteField.rootsInFiniteField` (definition, [line 47](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/Roots/Backend.lean#L47))
+`CompPoly.CPolynomial.Roots.FiniteField.rootsInFiniteField` (definition, [line 47](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Univariate/Roots/Backend.lean#L47))
 
 > Executable roots using the default raw multiplication and monic-remainder backends.
 
@@ -42,5 +42,5 @@ def rootsInFiniteField {F : Type*} [Field F] [BEq F] [LawfulBEq F]
 
 ## Sources
 
-- [CompPoly/Univariate/Roots/Backend.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/Roots/Backend.lean)
+- [CompPoly/Univariate/Roots/Backend.lean at 7f9b9477](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Univariate/Roots/Backend.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Univariate.Roots.Backend.json)

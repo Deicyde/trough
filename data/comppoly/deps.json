@@ -1,14 +1,14 @@
 {"stats":
- {"theorems_with_proof": 21340,
-  "theorems": 21340,
-  "statement_edges": 1759,
-  "requested": 7834,
-  "proof_edges": 843,
+ {"theorems_with_proof": 21347,
+  "theorems": 21347,
+  "statement_edges": 1761,
+  "requested": 7852,
+  "proof_edges": 848,
   "private": 23,
-  "modules": 485,
+  "modules": 486,
   "missing": 0},
  "schema": "trough-library-deps/v1",
- "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
+ "rev": "7f9b947728fb98a8d8d582218588ac047e623bb4",
  "private":
  ["CompPoly.CPolynomial.NTTFast.Packed.Unrolled.Dialect",
   "CompPoly.CPolynomial.NTTFast.Packed.Unrolled.add",
@@ -82,6 +82,9 @@
    ["CompPoly.Univariate.Basic", "CompPoly.Univariate.Raw.Core", "CompPoly.Univariate.Raw.Ops"],
    "proof": ["CompPoly.Data.Array.Lemmas"]},
   "CompPoly.Univariate.ToPoly": {"statement": [], "proof": []},
+  "CompPoly.Univariate.Size":
+  {"statement": ["CompPoly.Univariate.Basic", "CompPoly.Univariate.Raw.Core"],
+   "proof": ["CompPoly.Univariate.Raw.Ops", "CompPoly.Univariate.Raw.Size"]},
   "CompPoly.Univariate.Roots.Splitter":
   {"statement":
    ["CompPoly.Univariate.Basic",
@@ -318,6 +321,7 @@
     "CompPoly.Univariate.Raw.Modular",
     "CompPoly.Univariate.Raw.Ops",
     "CompPoly.Univariate.Roots.Correctness",
+    "CompPoly.Univariate.Size",
     "CompPoly.Univariate.ToPoly.Equiv",
     "CompPoly.Univariate.ToPoly.Impl"]},
   "CompPoly.Univariate.Roots.LasVegas.Correctness": {"statement": [], "proof": []},
@@ -1131,7 +1135,7 @@
   "CompPoly.Univariate.Linear":
   {"statement":
    ["CompPoly.Univariate.Basic", "CompPoly.Univariate.Raw.Core", "CompPoly.Univariate.Raw.Ops"],
-   "proof": []},
+   "proof": ["CompPoly.Univariate.Size"]},
   "CompPoly.Univariate.LagrangeArray":
   {"statement": ["CompPoly.Univariate.Basic", "CompPoly.Univariate.Lagrange"],
    "proof": ["CompPoly.Univariate.ToPoly.Core", "CompPoly.Univariate.ToPoly.Impl"]},
@@ -1172,10 +1176,10 @@
    ["CompPoly.Data.Array.Lemmas",
     "CompPoly.ToMathlib.Order.WithBot",
     "CompPoly.Univariate.DivisionCorrectness",
-    "CompPoly.Univariate.Linear",
     "CompPoly.Univariate.Raw.Division",
     "CompPoly.Univariate.Raw.Ops",
     "CompPoly.Univariate.Raw.Proofs",
+    "CompPoly.Univariate.Size",
     "CompPoly.Univariate.ToPoly.Degree",
     "CompPoly.Univariate.ToPoly.Equiv",
     "CompPoly.Univariate.ToPoly.Impl"]},
@@ -1205,8 +1209,8 @@
    "proof":
    ["CompPoly.Univariate.DivisionCorrectness",
     "CompPoly.Univariate.Raw.Core",
+    "CompPoly.Univariate.Size",
     "CompPoly.Univariate.ToPoly.Degree",
-    "CompPoly.Univariate.ToPoly.Equiv",
     "CompPoly.Univariate.ToPoly.Impl"]},
   "CompPoly.Univariate.Context":
   {"statement":
@@ -2781,6 +2785,7 @@
     "CompPoly.Univariate.ToPoly.Core"],
    "proof":
    ["CompPoly.Bivariate.GuruswamiSudan.Root.Common.Lemmas",
+    "CompPoly.Univariate.Size",
     "CompPoly.Univariate.ToPoly.Equiv",
     "CompPoly.Univariate.ToPoly.Impl"]},
   "CompPoly.Bivariate.GuruswamiSudan.Root.RothRuckenstein.Correctness":
@@ -3989,6 +3994,7 @@
   "CompPoly.Univariate.Roots.SmoothSubgroup.Basic",
   "CompPoly.Univariate.Roots.SmoothSubgroup.Correctness",
   "CompPoly.Univariate.Roots.Splitter",
+  "CompPoly.Univariate.Size",
   "CompPoly.Univariate.ToPoly",
   "CompPoly.Univariate.ToPoly.Core",
   "CompPoly.Univariate.ToPoly.Degree",

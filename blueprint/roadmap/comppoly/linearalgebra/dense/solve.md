@@ -7,7 +7,7 @@ proof: formalized
 
 # Gaussian elimination for square systems
 
-`CompPoly.LinearAlgebra.Dense.Solve`, in [CompPoly/LinearAlgebra/Dense/Solve.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/LinearAlgebra/Dense/Solve.lean), by Quang Dao.
+`CompPoly.LinearAlgebra.Dense.Solve`, in [CompPoly/LinearAlgebra/Dense/Solve.lean](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/LinearAlgebra/Dense/Solve.lean), by Quang Dao.
 
 > `solveLinearMulti` solves several systems with the same coefficient matrix in one
 > Gauss-Jordan reduction. `solveLinear` handles a single right-hand side.
@@ -20,7 +20,7 @@ proof: formalized
 > Each step materializes both blocks as vectors of vectors. This lets the evaluator read
 > each entry directly without recomputing earlier row operations.
 
-`CompPoly.DenseMatrix.solveLinearMulti` (definition, [line 200](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/LinearAlgebra/Dense/Solve.lean#L200))
+`CompPoly.DenseMatrix.solveLinearMulti` (definition, [line 200](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/LinearAlgebra/Dense/Solve.lean#L200))
 
 > Solve `∑ w, A i w * X j w = B j i` for all `j` in one Gauss-Jordan reduction.
 > The first index of `B` and `X` selects the right-hand side. Return `none` if `A` is singular.
@@ -31,7 +31,7 @@ def solveLinearMulti [Zero F] [Mul F] [Sub F] [Inv F] [DecidableEq F]
     Option (Fin M → Fin N → F)
 ```
 
-`CompPoly.DenseMatrix.solveLinearMulti_spec` (theorem, [line 206](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/LinearAlgebra/Dense/Solve.lean#L206))
+`CompPoly.DenseMatrix.solveLinearMulti_spec` (theorem, [line 206](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/LinearAlgebra/Dense/Solve.lean#L206))
 
 > For an injective coefficient matrix, the solver returns the given simultaneous solution.
 
@@ -43,7 +43,7 @@ theorem solveLinearMulti_spec [DivisionRing F] [DecidableEq F]
     solveLinearMulti A B = some X
 ```
 
-`CompPoly.DenseMatrix.solveLinearMulti_of_singular` (theorem, [line 214](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/LinearAlgebra/Dense/Solve.lean#L214))
+`CompPoly.DenseMatrix.solveLinearMulti_of_singular` (theorem, [line 214](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/LinearAlgebra/Dense/Solve.lean#L214))
 
 > A singular matrix yields no result, even when all right-hand sides are consistent.
 
@@ -54,7 +54,7 @@ theorem solveLinearMulti_of_singular [DivisionRing F] [DecidableEq F]
     solveLinearMulti A B = none
 ```
 
-`CompPoly.DenseMatrix.solveLinear` (definition, [line 224](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/LinearAlgebra/Dense/Solve.lean#L224))
+`CompPoly.DenseMatrix.solveLinear` (definition, [line 224](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/LinearAlgebra/Dense/Solve.lean#L224))
 
 > Solve a square system with one right-hand side. Return `none` if `A` is singular.
 
@@ -64,7 +64,7 @@ def solveLinear [Zero F] [Mul F] [Sub F] [Inv F] [DecidableEq F]
     Option (Fin N → F)
 ```
 
-`CompPoly.DenseMatrix.solveLinear_spec` (theorem, [line 230](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/LinearAlgebra/Dense/Solve.lean#L230))
+`CompPoly.DenseMatrix.solveLinear_spec` (theorem, [line 230](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/LinearAlgebra/Dense/Solve.lean#L230))
 
 > For an injective coefficient matrix, `solveLinear` recovers the given solution.
 
@@ -75,7 +75,7 @@ theorem solveLinear_spec [DivisionRing F] [DecidableEq F] (A : Fin N → Fin N �
     solveLinear A b = some x
 ```
 
-`CompPoly.DenseMatrix.solveLinear_of_singular` (theorem, [line 238](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/LinearAlgebra/Dense/Solve.lean#L238))
+`CompPoly.DenseMatrix.solveLinear_of_singular` (theorem, [line 238](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/LinearAlgebra/Dense/Solve.lean#L238))
 
 > A singular matrix yields no result for any right-hand side.
 
@@ -92,5 +92,5 @@ Its statements use no other CompPoly module's declarations.
 
 ## Sources
 
-- [CompPoly/LinearAlgebra/Dense/Solve.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/LinearAlgebra/Dense/Solve.lean)
+- [CompPoly/LinearAlgebra/Dense/Solve.lean at 7f9b9477](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/LinearAlgebra/Dense/Solve.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.LinearAlgebra.Dense.Solve.json)

@@ -2,7 +2,7 @@
 
 35 modules under `CompPoly/LinearAlgebra/PolynomialMatrix/`, with 531 public declarations.
 
-These modules declare nothing public by name, so they have no article: [`CompPoly.LinearAlgebra.PolynomialMatrix.Approximant`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/LinearAlgebra/PolynomialMatrix/Approximant.lean) and [`CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/LinearAlgebra/PolynomialMatrix/MuldersStorjohannCorrectness.lean).
+These modules declare nothing public by name, so they have no article: [`CompPoly.LinearAlgebra.PolynomialMatrix.Approximant`](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/LinearAlgebra/PolynomialMatrix/Approximant.lean) and [`CompPoly.LinearAlgebra.PolynomialMatrix.MuldersStorjohannCorrectness`](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/LinearAlgebra/PolynomialMatrix/MuldersStorjohannCorrectness.lean).
 
 - [Approximant](approximant/README.md)
 - [Polynomial Rows and Matrices](basic.md)

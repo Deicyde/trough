@@ -1,7 +1,7 @@
 {
  "repo": "Verified-zkEVM/CompPoly",
- "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
- "date": "2026-12-16T13:38:28Z",
+ "rev": "7f9b947728fb98a8d8d582218588ac047e623bb4",
+ "date": "2027-01-01T10:10:38Z",
  "toolchain": "v4.37.0",
  "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
  "license": "Apache-2.0"

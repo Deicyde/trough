@@ -1,6 +1,6 @@
 {
  "schema": "trough-comppoly/v1",
- "rev": "565d0759ea4a8e6541f833fa170937f22390bf00",
+ "rev": "7f9b947728fb98a8d8d582218588ac047e623bb4",
  "readme": [
   "A formally verified library for computable polynomial operations over finite fields and general rings, supporting univariate, multivariate, multilinear, and bivariate polynomials."
  ],
@@ -5700,7 +5700,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_val_coeff_ofArray",
      "kind": "theorem",
-     "line": 27,
+     "line": 28,
      "doc": "",
      "statement": "theorem cpoly_val_coeff_ofArray {R : Type*} [Zero R] [BEq R] [LawfulBEq R]\n    (coeffs : Array R) (i : Nat) :\n    (CPolynomial.ofArray coeffs).val.coeff i = coeffs.getD i 0",
      "sorry": false
@@ -5708,7 +5708,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_coeff_eq_zero_of_size_le",
      "kind": "theorem",
-     "line": 33,
+     "line": 34,
      "doc": "",
      "statement": "theorem cpoly_coeff_eq_zero_of_size_le {R : Type*} [Zero R]\n    (p : CPolynomial R) {i : Nat} (h : p.val.size ≤ i) : p.coeff i = 0",
      "sorry": false
@@ -5716,7 +5716,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_size_eq_natDegree_succ_of_ne_zero",
      "kind": "theorem",
-     "line": 39,
+     "line": 38,
      "doc": "",
      "statement": "theorem cpoly_size_eq_natDegree_succ_of_ne_zero {R : Type*} [Zero R]\n    {p : CPolynomial R} (hp : p ≠ 0) :\n    p.val.size = p.natDegree + 1",
      "sorry": false
@@ -5724,7 +5724,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_coeff_natDegree_ne_zero_of_ne_zero",
      "kind": "theorem",
-     "line": 53,
+     "line": 43,
      "doc": "",
      "statement": "theorem cpoly_coeff_natDegree_ne_zero_of_ne_zero {R : Type*}\n    [Semiring R] [BEq R] [LawfulBEq R] [Nontrivial R]\n    {p : CPolynomial R} (hp : p ≠ 0) :\n    p.coeff p.natDegree ≠ 0",
      "sorry": false
@@ -5732,7 +5732,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_coeff_dropXPower",
      "kind": "theorem",
-     "line": 62,
+     "line": 52,
      "doc": "",
      "statement": "theorem cpoly_coeff_dropXPower {R : Type*} [Zero R]\n    (p : CPolynomial R) (n i : Nat) :\n    (CPolynomial.dropXPower p n).coeff i = p.coeff (i + n)",
      "sorry": false
@@ -5740,7 +5740,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_toPoly_eq_X_pow_mul_dropXPower_of_coeff_eq_zero_lt",
      "kind": "theorem",
-     "line": 73,
+     "line": 63,
      "doc": "",
      "statement": "theorem cpoly_toPoly_eq_X_pow_mul_dropXPower_of_coeff_eq_zero_lt {R : Type*}\n    [Semiring R] [BEq R] [LawfulBEq R] (p : CPolynomial R) (n : Nat)\n    (hzero : ∀ i, i < n → p.coeff i = 0) :\n    p.toPoly = Polynomial.X ^ n * (CPolynomial.dropXPower p n).toPoly",
      "sorry": false
@@ -5748,7 +5748,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_coeff_divXPower",
      "kind": "theorem",
-     "line": 89,
+     "line": 79,
      "doc": "",
      "statement": "theorem cbivar_coeff_divXPower {R : Type*} [Zero R] [BEq R] [LawfulBEq R]\n    (Q : CBivariate R) (n i j : Nat) :\n    CBivariate.coeff (CBivariate.divXPower Q n) i j = CBivariate.coeff Q (i + n) j",
      "sorry": false
@@ -5756,7 +5756,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_coeffY_divXPower",
      "kind": "theorem",
-     "line": 112,
+     "line": 102,
      "doc": "",
      "statement": "theorem cbivar_coeffY_divXPower {R : Type*} [Zero R] [BEq R] [LawfulBEq R]\n    (Q : CBivariate R) (n j : Nat) :\n    (CBivariate.divXPower Q n).val.coeff j = CPolynomial.dropXPower (Q.val.coeff j) n",
      "sorry": false
@@ -5764,7 +5764,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_coeff_eq_zero_of_y_size_le",
      "kind": "theorem",
-     "line": 122,
+     "line": 112,
      "doc": "",
      "statement": "theorem cbivar_coeff_eq_zero_of_y_size_le {R : Type*} [Zero R]\n    (Q : CBivariate R) {i j : Nat} (hj : Q.val.size ≤ j) :\n    CBivariate.coeff Q i j = 0",
      "sorry": false
@@ -5772,7 +5772,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.initialCoefficientPolynomial_coeff_fold",
      "kind": "theorem",
-     "line": 133,
+     "line": 123,
      "doc": "",
      "statement": "theorem initialCoefficientPolynomial_coeff_fold {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] [DecidableEq F]\n    (Q : CBivariate F) (j : Nat) :\n    ∀ (ys : List Nat) (out : CPolynomial F),\n      ys.Nodup →\n        (List.foldl\n          (fun out y ↦ out + CPolynomial.monomial y (CBivariate.coeff Q 0 y))\n          out ys).coeff j =\n          out.coeff j + if j ∈ ys then CBivariate.coeff Q 0 j else 0",
      "sorry": false
@@ -5780,7 +5780,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.initialCoefficientPolynomial_coeff_of_lt",
      "kind": "theorem",
-     "line": 163,
+     "line": 153,
      "doc": "",
      "statement": "theorem initialCoefficientPolynomial_coeff_of_lt {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] [DecidableEq F]\n    (Q : CBivariate F) {j : Nat} (hj : j < Q.val.size) :\n    (initialCoefficientPolynomial Q).coeff j = CBivariate.coeff Q 0 j",
      "sorry": false
@@ -5788,7 +5788,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_xAdicOrder?_some_coeff_ne",
      "kind": "theorem",
-     "line": 173,
+     "line": 163,
      "doc": "",
      "statement": "theorem cpoly_xAdicOrder?_some_coeff_ne {R : Type*} [Zero R] [BEq R] [LawfulBEq R]\n    {p : CPolynomial R} {i : Nat} (h : CPolynomial.xAdicOrder? p = some i) :\n    p.coeff i ≠ 0",
      "sorry": false
@@ -5796,7 +5796,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_xAdicOrder?_some_coeff_eq_zero_of_lt",
      "kind": "theorem",
-     "line": 180,
+     "line": 170,
      "doc": "",
      "statement": "theorem cpoly_xAdicOrder?_some_coeff_eq_zero_of_lt {R : Type*}\n    [Zero R] [BEq R] [LawfulBEq R]\n    {p : CPolynomial R} {order i : Nat}\n    (h : CPolynomial.xAdicOrder? p = some order) (hi : i < order) :\n    p.coeff i = 0",
      "sorry": false
@@ -5804,7 +5804,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_xAdicOrder?_none_eq_zero",
      "kind": "theorem",
-     "line": 195,
+     "line": 185,
      "doc": "",
      "statement": "theorem cpoly_xAdicOrder?_none_eq_zero {R : Type*} [Zero R] [BEq R] [LawfulBEq R]\n    {p : CPolynomial R} (h : CPolynomial.xAdicOrder? p = none) : p = 0",
      "sorry": false
@@ -5812,7 +5812,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.xAdicStep",
      "kind": "def",
-     "line": 217,
+     "line": 207,
      "doc": "",
      "statement": "def xAdicStep {R : Type*} [Zero R] [BEq R]\n    (Q : CBivariate R) (best : Option Nat) (y : Nat) : Option Nat",
      "sorry": false
@@ -5820,7 +5820,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.xAdicWitness",
      "kind": "def",
-     "line": 226,
+     "line": 216,
      "doc": "",
      "statement": "def xAdicWitness {R : Type*} [Zero R] (Q : CBivariate R)\n    (best : Option Nat) : Prop",
      "sorry": false
@@ -5828,7 +5828,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_xAdicOrder?_step_witness",
      "kind": "theorem",
-     "line": 230,
+     "line": 220,
      "doc": "",
      "statement": "theorem cbivar_xAdicOrder?_step_witness {R : Type*}\n    [Zero R] [BEq R] [LawfulBEq R]\n    (Q : CBivariate R) (best : Option Nat) {y : Nat}\n    (hw : xAdicWitness Q best) (hy : y < Q.val.size) :\n    xAdicWitness Q (xAdicStep Q best y)",
      "sorry": false
@@ -5836,7 +5836,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_xAdicOrder?_fold_witness",
      "kind": "theorem",
-     "line": 273,
+     "line": 263,
      "doc": "",
      "statement": "theorem cbivar_xAdicOrder?_fold_witness {R : Type*}\n    [Zero R] [BEq R] [LawfulBEq R]\n    (Q : CBivariate R) :\n    ∀ (ys : List Nat) (best : Option Nat),\n      xAdicWitness Q best →\n        (∀ y, y ∈ ys → y < Q.val.size) →\n          xAdicWitness Q (List.foldl (xAdicStep Q) best ys)",
      "sorry": false
@@ -5844,7 +5844,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_xAdicOrder?_some_exists",
      "kind": "theorem",
-     "line": 293,
+     "line": 283,
      "doc": "",
      "statement": "theorem cbivar_xAdicOrder?_some_exists {R : Type*}\n    [Zero R] [BEq R] [LawfulBEq R]\n    {Q : CBivariate R} {order : Nat} (h : CBivariate.xAdicOrder? Q = some order) :\n    ∃ y, y < Q.val.size ∧ CBivariate.coeff Q order y ≠ 0",
      "sorry": false
@@ -5852,7 +5852,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_xAdicOrder?_step_some_le_best",
      "kind": "theorem",
-     "line": 308,
+     "line": 298,
      "doc": "",
      "statement": "theorem cbivar_xAdicOrder?_step_some_le_best {R : Type*}\n    [Zero R] [BEq R] (Q : CBivariate R) {best : Option Nat} {current result y : Nat}\n    (hbest : best = some current) (hstep : xAdicStep Q best y = some result) :\n    result ≤ current",
      "sorry": false
@@ -5860,7 +5860,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_xAdicOrder?_step_some_le_row",
      "kind": "theorem",
-     "line": 325,
+     "line": 315,
      "doc": "",
      "statement": "theorem cbivar_xAdicOrder?_step_some_le_row {R : Type*}\n    [Zero R] [BEq R] (Q : CBivariate R) {best : Option Nat} {rowOrder result y : Nat}\n    (hrow : CPolynomial.xAdicOrder? (Q.val.coeff y) = some rowOrder)\n    (hstep : xAdicStep Q best y = some result) :\n    result ≤ rowOrder",
      "sorry": false
@@ -5868,7 +5868,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_xAdicOrder?_fold_some_le_best",
      "kind": "theorem",
-     "line": 341,
+     "line": 331,
      "doc": "",
      "statement": "theorem cbivar_xAdicOrder?_fold_some_le_best {R : Type*}\n    [Zero R] [BEq R] (Q : CBivariate R) :\n    ∀ (ys : List Nat) (best : Option Nat) (current result : Nat),\n      best = some current →\n        List.foldl (xAdicStep Q) best ys = some result →\n          result ≤ current",
      "sorry": false
@@ -5876,7 +5876,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_xAdicOrder?_fold_some_le_row",
      "kind": "theorem",
-     "line": 372,
+     "line": 362,
      "doc": "",
      "statement": "theorem cbivar_xAdicOrder?_fold_some_le_row {R : Type*}\n    [Zero R] [BEq R] (Q : CBivariate R) :\n    ∀ (ys : List Nat) (best : Option Nat) (result y rowOrder : Nat),\n      List.foldl (xAdicStep Q) best ys = some result →\n        y ∈ ys →\n          CPolynomial.xAdicOrder? (Q.val.coeff y) = some rowOrder →\n            result ≤ rowOrder",
      "sorry": false
@@ -5884,7 +5884,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_xAdicOrder?_some_coeff_eq_zero_of_lt",
      "kind": "theorem",
-     "line": 412,
+     "line": 402,
      "doc": "",
      "statement": "theorem cbivar_xAdicOrder?_some_coeff_eq_zero_of_lt {R : Type*}\n    [Zero R] [BEq R] [LawfulBEq R]\n    {Q : CBivariate R} {order i y : Nat}\n    (h : CBivariate.xAdicOrder? Q = some order) (hi : i < order) :\n    CBivariate.coeff Q i y = 0",
      "sorry": false
@@ -5892,7 +5892,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_toPoly_eq_C_X_pow_mul_divXPower_of_xAdicOrder",
      "kind": "theorem",
-     "line": 435,
+     "line": 425,
      "doc": "",
      "statement": "theorem cbivar_toPoly_eq_C_X_pow_mul_divXPower_of_xAdicOrder {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] [DecidableEq F]\n    {Q : CBivariate F} {order : Nat} (horder : CBivariate.xAdicOrder? Q = some order) :\n    CBivariate.toPoly Q =\n      Polynomial.C (Polynomial.X ^ order : Polynomial F) *\n        CBivariate.toPoly (CBivariate.divXPower Q order)",
      "sorry": false
@@ -5900,7 +5900,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_xAdicOrder?_fold_none",
      "kind": "theorem",
-     "line": 451,
+     "line": 441,
      "doc": "",
      "statement": "theorem cbivar_xAdicOrder?_fold_none {R : Type*}\n    [Zero R] [BEq R] (Q : CBivariate R) :\n    ∀ (ys : List Nat) (best : Option Nat),\n      List.foldl (xAdicStep Q) best ys = none →\n        best = none ∧ ∀ y, y ∈ ys → CPolynomial.xAdicOrder? (Q.val.coeff y) = none",
      "sorry": false
@@ -5908,7 +5908,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cbivar_xAdicOrder?_none_eq_zero",
      "kind": "theorem",
-     "line": 485,
+     "line": 475,
      "doc": "",
      "statement": "theorem cbivar_xAdicOrder?_none_eq_zero {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {Q : CBivariate F} (h : CBivariate.xAdicOrder? Q = none) : Q = 0",
      "sorry": false
@@ -5916,7 +5916,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_dropXPower_add",
      "kind": "theorem",
-     "line": 502,
+     "line": 492,
      "doc": "",
      "statement": "theorem cpoly_dropXPower_add {R : Type*} [Zero R]\n    (p : CPolynomial R) (m n : Nat) :\n    CPolynomial.dropXPower (CPolynomial.dropXPower p m) n =\n      CPolynomial.dropXPower p (m + n)",
      "sorry": false
@@ -5924,7 +5924,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.dropXPower_eq_C_add_X_mul_dropXPower_succ",
      "kind": "theorem",
-     "line": 515,
+     "line": 505,
      "doc": "",
      "statement": "theorem dropXPower_eq_C_add_X_mul_dropXPower_succ {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    (p : CPolynomial F) (depth : Nat) :\n    CPolynomial.dropXPower p depth =\n      CPolynomial.C (p.coeff depth) +\n        CPolynomial.X * CPolynomial.dropXPower p (depth + 1)",
      "sorry": false
@@ -5932,7 +5932,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.polynomial_monomial_substitution_term",
      "kind": "theorem",
-     "line": 539,
+     "line": 529,
      "doc": "",
      "statement": "theorem polynomial_monomial_substitution_term {F : Type*} [Field F]\n    (a coeff : F) (p : Polynomial F) (x y t : Nat) :\n    Polynomial.monomial x coeff *\n        ((Polynomial.X * p) ^ t * Polynomial.C a ^ (y - t) *\n          Polynomial.C (Nat.choose y t : F)) =\n      Polynomial.monomial (x + t) (coeff * (Nat.choose y t : F) * a ^ (y - t)) *\n        p ^ t",
      "sorry": false
@@ -5940,7 +5940,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.polynomial_monomial_substitution_sum",
      "kind": "theorem",
-     "line": 553,
+     "line": 543,
      "doc": "",
      "statement": "theorem polynomial_monomial_substitution_sum {F : Type*} [Field F]\n    (a coeff : F) (p : Polynomial F) (x y : Nat) :\n    (∑ t ∈ Finset.range (y + 1),\n        Polynomial.monomial (x + t) (coeff * (Nat.choose y t : F) * a ^ (y - t)) *\n          p ^ t) =\n      Polynomial.monomial x coeff * (Polynomial.C a + Polynomial.X * p) ^ y",
      "sorry": false
@@ -5948,7 +5948,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.foldl_cpoly_toPoly_add",
      "kind": "theorem",
-     "line": 568,
+     "line": 558,
      "doc": "",
      "statement": "theorem foldl_cpoly_toPoly_add {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    (f : Nat → CPolynomial F) :\n    ∀ (xs : List Nat) (acc : CPolynomial F) (accPoly : Polynomial F),\n      acc.toPoly = accPoly →\n        (xs.foldl (fun acc x ↦ acc + f x) acc).toPoly =\n          xs.foldl (fun acc x ↦ acc + (f x).toPoly) accPoly",
      "sorry": false
@@ -5956,7 +5956,7 @@
     {
      "name": "CompPoly.GuruswamiSudan.cpoly_monomial_substitution_sum",
      "kind": "theorem",
-     "line": 586,
+     "line": 576,
      "doc": "",
      "statement": "theorem cpoly_monomial_substitution_sum {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] [DecidableEq F]\n    (a coeff : F) (p : CPolynomial F) (x y : Nat) :\n    (List.range' 0 (y + 1)).foldl\n        (fun acc t ↦\n          acc + CPolynomial.monomial (x + t)\n            (coeff * (Nat.choose y t : F) * a ^ (y - t)) * p ^ t)\n        0 =\n      CPolynomial.monomial x coeff * (CPolynomial.C a + CPolynomial.X * p) ^ y",
      "sorry": false
@@ -52346,19 +52346,19 @@
     {
      "name": "CompPoly.CPolynomial.DegreeLT",
      "kind": "abbrev",
-     "line": 67,
+     "line": 68,
      "doc": "`DegreeLT R n` is the type of computable polynomials of degree less than `n`. It is a\nreducible name for the subtype `↥(degreeLT n)`, so the instances on that subtype apply to it.\nAt `n = 0` it contains only the zero polynomial.",
      "statement": "abbrev DegreeLT (R : Type*) [Zero R] (n : ℕ) : Type _",
      "sorry": false
     },
     {
-     "line": 70,
+     "line": 71,
      "note": "### Closure under ring operations"
     },
     {
      "name": "CompPoly.CPolynomial.neg_mem_degreeLT",
      "kind": "theorem",
-     "line": 73,
+     "line": 74,
      "doc": "`degreeLT n` is closed under negation.",
      "statement": "theorem neg_mem_degreeLT {R : Type*} [Ring R] [BEq R] [LawfulBEq R] {n : ℕ} {p : CPolynomial R}\n    (hp : p ∈ degreeLT (R := R) n) : -p ∈ degreeLT (R := R) n",
      "sorry": false
@@ -52374,31 +52374,31 @@
     {
      "name": "CompPoly.CPolynomial.mul_mem_degreeLT",
      "kind": "theorem",
-     "line": 90,
+     "line": 89,
      "doc": "The product of a polynomial of degree less than `m` and a polynomial of degree less than `n`\nhas degree less than `m + n - 1`. The bound also holds when `m` or `n` is zero, because a factor\nis then zero.",
      "statement": "theorem mul_mem_degreeLT {R : Type*} [Semiring R] [BEq R] [LawfulBEq R] {m n : ℕ}\n    {p q : CPolynomial R} (hp : p ∈ degreeLT (R := R) m) (hq : q ∈ degreeLT (R := R) n) :\n    p * q ∈ degreeLT (R := R) (m + n - 1)",
      "sorry": false
     },
     {
-     "line": 107,
+     "line": 95,
      "note": "### Division by a monic polynomial"
     },
     {
      "name": "CompPoly.CPolynomial.divByMonic_mem_degreeLT",
      "kind": "theorem",
-     "line": 111,
+     "line": 99,
      "doc": "The quotient of a polynomial of degree less than `n` by a monic polynomial `q` has degree\nless than `n - q.natDegree`. If `q.natDegree ≥ n`, the quotient is zero.",
      "statement": "theorem divByMonic_mem_degreeLT {R : Type*} [CommRing R] [BEq R] [LawfulBEq R] [Nontrivial R]\n    {n : ℕ} {p q : CPolynomial R} (hq : q.monic) (hp : p ∈ degreeLT (R := R) n) :\n    p.divByMonic q ∈ degreeLT (R := R) (n - q.natDegree)",
      "sorry": false
     },
     {
-     "line": 130,
+     "line": 118,
      "note": "### Changing the cutoff"
     },
     {
      "name": "CompPoly.CPolynomial.DegreeLT.castLE",
      "kind": "def",
-     "line": 135,
+     "line": 123,
      "doc": "`castLE h p` is the polynomial of `p`, viewed at the cutoff `m ≥ n`. It is computable and\nkeeps the underlying polynomial. Use it to move a quotient at cutoff `n - q.natDegree` or an\ninterpolant at cutoff `s.card` to a named cutoff.",
      "statement": "def castLE {R : Type*} [Zero R] {n m : ℕ} (h : n ≤ m) (p : DegreeLT R n) : DegreeLT R m",
      "sorry": false
@@ -52406,19 +52406,19 @@
     {
      "name": "CompPoly.CPolynomial.DegreeLT.val_castLE",
      "kind": "theorem",
-     "line": 140,
+     "line": 128,
      "doc": "The polynomial of `castLE h p` is the polynomial of `p`.",
      "statement": "theorem val_castLE {R : Type*} [Zero R] {n m : ℕ} (h : n ≤ m) (p : DegreeLT R n) :\n    (castLE h p).1 = p.1",
      "sorry": false
     },
     {
-     "line": 144,
+     "line": 132,
      "note": "### The Mathlib view"
     },
     {
      "name": "CompPoly.CPolynomial.DegreeLT.toPoly",
      "kind": "def",
-     "line": 152,
+     "line": 140,
      "doc": "The Mathlib view of a polynomial of degree less than `n`, as an element of\n`Polynomial.degreeLT R n`. It is noncomputable and serves only in proofs.",
      "statement": "noncomputable def toPoly (p : DegreeLT R n) : Polynomial.degreeLT R n",
      "sorry": false
@@ -52426,7 +52426,7 @@
     {
      "name": "CompPoly.CPolynomial.DegreeLT.coe_toPoly",
      "kind": "theorem",
-     "line": 157,
+     "line": 145,
      "doc": "Coercing `p.toPoly` to `Polynomial R` gives `p.1.toPoly`.",
      "statement": "theorem coe_toPoly (p : DegreeLT R n) : (p.toPoly : R[X]) = p.1.toPoly",
      "sorry": false
@@ -52434,7 +52434,7 @@
     {
      "name": "CompPoly.CPolynomial.DegreeLT.toPoly_injective",
      "kind": "theorem",
-     "line": 161,
+     "line": 149,
      "doc": "The Mathlib view is injective.",
      "statement": "theorem toPoly_injective : Function.Injective (toPoly (R := R) (n := n))",
      "sorry": false
@@ -52442,7 +52442,7 @@
     {
      "name": "CompPoly.CPolynomial.DegreeLT.toPoly_surjective",
      "kind": "theorem",
-     "line": 166,
+     "line": 154,
      "doc": "Every Mathlib polynomial of degree less than `n` is the view of a computable one.",
      "statement": "theorem toPoly_surjective : Function.Surjective (toPoly (R := R) (n := n))",
      "sorry": false
@@ -52450,19 +52450,19 @@
     {
      "name": "CompPoly.CPolynomial.DegreeLT.eval_eq_eval_toPoly",
      "kind": "theorem",
-     "line": 173,
+     "line": 161,
      "doc": "Evaluating a polynomial of degree less than `n` agrees with evaluating its Mathlib view.",
      "statement": "theorem eval_eq_eval_toPoly (p : DegreeLT R n) (z : R) :\n    p.1.eval z = (p.toPoly : R[X]).eval z",
      "sorry": false
     },
     {
-     "line": 180,
+     "line": 168,
      "note": "### Interpolation and division into the carrier"
     },
     {
      "name": "CompPoly.CPolynomial.DegreeLT.interpolate",
      "kind": "def",
-     "line": 184,
+     "line": 172,
      "doc": "The Lagrange interpolant of the values `y` at the nodes `x` on `s`, as a polynomial of degree\nless than `#s`. The nodes must be injective on `s`. The interpolant is computable.",
      "statement": "def interpolate {R : Type*} [Field R] [BEq R] [LawfulBEq R] {ι : Type*} [DecidableEq ι]\n    (s : Finset ι) (x : ι → R) (hx : Set.InjOn x s) (y : ι → R) : DegreeLT R s.card",
      "sorry": false
@@ -52470,7 +52470,7 @@
     {
      "name": "CompPoly.CPolynomial.DegreeLT.val_interpolate",
      "kind": "theorem",
-     "line": 190,
+     "line": 178,
      "doc": "The polynomial of `DegreeLT.interpolate s x hx y` is `CLagrange.interpolate s x y`.",
      "statement": "theorem val_interpolate {R : Type*} [Field R] [BEq R] [LawfulBEq R] {ι : Type*} [DecidableEq ι]\n    (s : Finset ι) (x : ι → R) (hx : Set.InjOn x s) (y : ι → R) :\n    (interpolate s x hx y).1 = CLagrange.interpolate s x y",
      "sorry": false
@@ -52478,7 +52478,7 @@
     {
      "name": "CompPoly.CPolynomial.DegreeLT.divByMonic",
      "kind": "def",
-     "line": 197,
+     "line": 185,
      "doc": "The quotient of `p` by a monic polynomial `q`, as a polynomial of degree less than\n`n - q.natDegree`. The quotient is computable.",
      "statement": "def divByMonic {R : Type*} [CommRing R] [BEq R] [LawfulBEq R] [Nontrivial R] {n : ℕ}\n    (p : DegreeLT R n) (q : CPolynomial R) (hq : q.monic) : DegreeLT R (n - q.natDegree)",
      "sorry": false
@@ -52486,7 +52486,7 @@
     {
      "name": "CompPoly.CPolynomial.DegreeLT.val_divByMonic",
      "kind": "theorem",
-     "line": 203,
+     "line": 191,
      "doc": "The polynomial of `p.divByMonic q hq` is `p.1.divByMonic q`.",
      "statement": "theorem val_divByMonic {R : Type*} [CommRing R] [BEq R] [LawfulBEq R] [Nontrivial R] {n : ℕ}\n    (p : DegreeLT R n) (q : CPolynomial R) (hq : q.monic) :\n    (p.divByMonic q hq).1 = p.1.divByMonic q",
      "sorry": false
@@ -52700,7 +52700,7 @@
     {
      "name": "CompPoly.CPolynomial.xgcdAux",
      "kind": "def",
-     "line": 42,
+     "line": 43,
      "doc": "Extended euclidean algorithm on `p, q`.\n\nStops when `r.natDegree < threshold`, `r = 0`, or fuel `n` exhausted.\n\nIf `threshold > 0` then `xgcdAux` need not compute the greatest common divisor.\n\nPotential optimization: the raw long division behind `r' / r` already computes\n`r' - (r' / r) * r` but it's not exposed through `CPolynomial R`.",
      "statement": "def xgcdAux [Field R] [BEq R] [LawfulBEq R]\n    (threshold n : ℕ) (r s t r' s' t' : CPolynomial R) :\n    CPolynomial R × CPolynomial R × CPolynomial R",
      "sorry": false
@@ -52708,19 +52708,19 @@
     {
      "name": "CompPoly.CPolynomial.xgcd",
      "kind": "def",
-     "line": 66,
+     "line": 67,
      "doc": "Extended euclidean algorithm for `(p, q)`.\n\nReturns `(r, s, t)` with `r = s * p + t * q`.\n\nWith the default `threshold = 0` returns the gcd of `p` and `q`.\nWith `threshold > 0` stops when `r.natDegree < threshold`.\n\nIf `threshold > 0` then `xgcdAux` need not compute the greatest common divisor.",
      "statement": "def xgcd [Field R] [BEq R] [LawfulBEq R]\n    (p q : CPolynomial R) (threshold : ℕ := 0) :\n    CPolynomial R × CPolynomial R × CPolynomial R",
      "sorry": false
     },
     {
-     "line": 71,
+     "line": 72,
      "note": "### Bezout-identity correctness"
     },
     {
      "name": "CompPoly.CPolynomial.Bezout",
      "kind": "def",
-     "line": 74,
+     "line": 75,
      "doc": "Bezout predicate on a triple `(r, s, t)`: `r = s * p + t * q`.",
      "statement": "def Bezout [Semiring R] [BEq R] [LawfulBEq R] (p q : CPolynomial R) :\n    CPolynomial R × CPolynomial R × CPolynomial R → Prop",
      "sorry": false
@@ -52728,7 +52728,7 @@
     {
      "name": "CompPoly.CPolynomial.xgcdAux_bezout",
      "kind": "theorem",
-     "line": 79,
+     "line": 80,
      "doc": "`xgcdAux` preserves the Bezout identity.",
      "statement": "theorem xgcdAux_bezout [Field R] [BEq R] [LawfulBEq R]\n    (p q : CPolynomial R) (threshold n : ℕ)\n    {r r' : CPolynomial R} {s t s' t'}\n    (h : Bezout p q (r, s, t)) (h' : Bezout p q (r', s', t')) :\n    Bezout p q (xgcdAux threshold n r s t r' s' t')",
      "sorry": false
@@ -52736,19 +52736,19 @@
     {
      "name": "CompPoly.CPolynomial.xgcd_bezout",
      "kind": "theorem",
-     "line": 92,
+     "line": 93,
      "doc": "The output of `xgcd` is a Bezout triple for `(p, q)`.",
      "statement": "theorem xgcd_bezout [Field R] [BEq R] [LawfulBEq R]\n    (p q : CPolynomial R) (threshold : ℕ) :\n    Bezout p q (xgcd p q threshold)",
      "sorry": false
     },
     {
-     "line": 99,
+     "line": 100,
      "note": "# `xgcd` correctness (threshold 0)\n\nCorrectness theorems for `xgcd` with the default threshold 0."
     },
     {
      "name": "CompPoly.CPolynomial.xgcdAux_toPoly_eq_gcd",
      "kind": "lemma",
-     "line": 111,
+     "line": 112,
      "doc": "The gcd component of CompPoly's `xgcdAux` at threshold `0` coincides with\nMathlib's `EuclideanDomain.gcd`.",
      "statement": "lemma xgcdAux_toPoly_eq_gcd\n    [Field R] [BEq R] [LawfulBEq R] [DecidableEq R]\n    (n : ℕ) (r r' s t s' t' : CPolynomial R)\n    (hn : r.toPoly.degree < n) :\n    (xgcdAux 0 n r s t r' s' t').1.toPoly =\n      EuclideanDomain.gcd r.toPoly r'.toPoly",
      "sorry": false
@@ -52756,7 +52756,7 @@
     {
      "name": "CompPoly.CPolynomial.xgcd_toPoly_eq_gcd",
      "kind": "theorem",
-     "line": 133,
+     "line": 134,
      "doc": "The gcd component of CompPoly's `xgcd` at threshold `0`\ncoincides with Mathlib's `EuclideanDomain.gcd`.",
      "statement": "theorem xgcd_toPoly_eq_gcd [Field R] [BEq R] [LawfulBEq R] [DecidableEq R] (p q : CPolynomial R) :\n    (xgcd p q).1.toPoly = EuclideanDomain.gcd p.toPoly q.toPoly",
      "sorry": false
@@ -52764,7 +52764,7 @@
     {
      "name": "CompPoly.CPolynomial.xgcdAux_toPoly_eq_xgcdAux",
      "kind": "lemma",
-     "line": 141,
+     "line": 142,
      "doc": "CompPoly's `xgcdAux` at threshold `0` coincides with\nMathlib's `EuclideanDomain.xgcdAux`.",
      "statement": "lemma xgcdAux_toPoly_eq_xgcdAux\n    [Field R] [BEq R] [LawfulBEq R] [DecidableEq R]\n    (n : ℕ) (r s t r' s' t' : CPolynomial R)\n    (hn : r.toPoly.degree < n) :\n    Prod.map (·.toPoly) (·.map (·.toPoly) (·.toPoly))\n      (xgcdAux 0 n r s t r' s' t') =\n      EuclideanDomain.xgcdAux r.toPoly s.toPoly t.toPoly r'.toPoly s'.toPoly t'.toPoly",
      "sorry": false
@@ -52772,19 +52772,19 @@
     {
      "name": "CompPoly.CPolynomial.xgcd_toPoly_eq_xgcd",
      "kind": "theorem",
-     "line": 167,
+     "line": 168,
      "doc": "The Bezout component of CompPoly's `xgcd` coincides with\nMathlib's `EuclideanDomain.xgcd`.",
      "statement": "theorem xgcd_toPoly_eq_xgcd\n    [Field R] [BEq R] [LawfulBEq R] [DecidableEq R]\n    (p q : CPolynomial R) :\n    (xgcd p q).2.map (·.toPoly) (·.toPoly) =\n      EuclideanDomain.xgcd p.toPoly q.toPoly",
      "sorry": false
     },
     {
-     "line": 180,
+     "line": 181,
      "note": "### Normalized `xgcd`"
     },
     {
      "name": "CompPoly.CPolynomial.normXgcd",
      "kind": "def",
-     "line": 184,
+     "line": 185,
      "doc": "CompPoly's `xgcd p q` scaled by the inverse leading coefficient\nof the gcd component, normalizing it to monic.",
      "statement": "def normXgcd [Field R] [BEq R] [LawfulBEq R]\n    (p q : CPolynomial R) (threshold : ℕ := 0) :\n    CPolynomial R × CPolynomial R × CPolynomial R",
      "sorry": false
@@ -52792,7 +52792,7 @@
     {
      "name": "CompPoly.CPolynomial.normXgcd_bezout",
      "kind": "theorem",
-     "line": 192,
+     "line": 193,
      "doc": "The normalized extended-gcd output satisfies the Bezout identity.",
      "statement": "theorem normXgcd_bezout [Field R] [BEq R] [LawfulBEq R]\n    (p q : CPolynomial R) (threshold : ℕ) :\n    Bezout p q (normXgcd p q threshold)",
      "sorry": false
@@ -52800,7 +52800,7 @@
     {
      "name": "CompPoly.CPolynomial.normXgcd_fst_toPoly",
      "kind": "theorem",
-     "line": 206,
+     "line": 207,
      "doc": "The gcd component of CompPoly's `normXgcd` is the normalization\nof Mathlib's `EuclideanDomain.gcd`",
      "statement": "theorem normXgcd_fst_toPoly\n    [Field R] [BEq R] [LawfulBEq R] [DecidableEq R]\n    (p q : CPolynomial R) :\n    (normXgcd p q).1.toPoly = normalize (EuclideanDomain.gcd p.toPoly q.toPoly)",
      "sorry": false
@@ -52808,7 +52808,7 @@
     {
      "name": "CompPoly.CPolynomial.monicNormalize_toPoly_eq_normalize",
      "kind": "theorem",
-     "line": 225,
+     "line": 226,
      "doc": "Monic normalization of computable polynomials agrees with Mathlib normalization.",
      "statement": "theorem monicNormalize_toPoly_eq_normalize\n    [Field R] [BEq R] [LawfulBEq R] [DecidableEq R]\n    (p : CPolynomial R) :\n    (CPolynomial.monicNormalize p).toPoly = normalize p.toPoly",
      "sorry": false
@@ -52816,7 +52816,7 @@
     {
      "name": "CompPoly.CPolynomial.gcdMonic_toPoly_eq_normalize_gcd",
      "kind": "theorem",
-     "line": 317,
+     "line": 318,
      "doc": "The specialized monic gcd has the normalized Mathlib gcd as its `toPoly`\nimage.",
      "statement": "theorem gcdMonic_toPoly_eq_normalize_gcd\n    [Field R] [BEq R] [LawfulBEq R] [DecidableEq R]\n    (p q : CPolynomial R) :\n    (CPolynomial.gcdMonic p q).toPoly =\n      normalize (EuclideanDomain.gcd p.toPoly q.toPoly)",
      "sorry": false
@@ -52824,7 +52824,7 @@
     {
      "name": "CompPoly.CPolynomial.gcdMonic_eq_normXgcd_fst",
      "kind": "theorem",
-     "line": 338,
+     "line": 339,
      "doc": "The specialized monic gcd agrees with the gcd component of normalized\nextended gcd.",
      "statement": "theorem gcdMonic_eq_normXgcd_fst\n    [Field R] [BEq R] [LawfulBEq R] [DecidableEq R]\n    (p q : CPolynomial R) :\n    CPolynomial.gcdMonic p q = (CPolynomial.normXgcd p q).1",
      "sorry": false
@@ -52832,7 +52832,7 @@
     {
      "name": "CompPoly.CPolynomial.normXgcd_snd_toPoly",
      "kind": "theorem",
-     "line": 349,
+     "line": 350,
      "doc": "The Bezout component of `normXgcd` under `toPoly` is Mathlib's\n`EuclideanDomain.xgcd` scaled by the inverse leading coefficient\nof the gcd",
      "statement": "theorem normXgcd_snd_toPoly\n    [Field R] [BEq R] [LawfulBEq R] [DecidableEq R]\n    (p q : CPolynomial R) :\n    (normXgcd p q).2.map (·.toPoly) (·.toPoly) =\n      (EuclideanDomain.gcd p.toPoly q.toPoly).leadingCoeff⁻¹ •\n        EuclideanDomain.xgcd p.toPoly q.toPoly",
      "sorry": false
@@ -52840,19 +52840,19 @@
     {
      "name": "CompPoly.CPolynomial.normXgcd_fst_comm",
      "kind": "theorem",
-     "line": 360,
+     "line": 361,
      "doc": "`normXgcd` is commutative for the gcd component",
      "statement": "theorem normXgcd_fst_comm\n    [Field R] [BEq R] [LawfulBEq R] [DecidableEq R]\n    (p q : CPolynomial R) :\n    (normXgcd p q).1 = (normXgcd q p).1",
      "sorry": false
     },
     {
-     "line": 379,
+     "line": 380,
      "note": "## Stop specification for positive thresholds\n\n`BezoutDegreeInvariant` is the invariant of the partial-EEA (`xgcd`) loop: each non-stop\nstep preserves it (`BezoutDegreeInvariant.step`), and at the stopping threshold it yields\nthe output specification `BezoutStopSpec` (`xgcd_stopSpec`).\n\nThis is the classical degree theory of the extended Euclidean algorithm — the row identity\n`deg t + deg r' = deg g₀` and the complementary cofactor bound at the stop — i.e. the\ncontract behind rational-function reconstruction and Reed-Solomon decoding."
     },
     {
      "name": "CompPoly.BezoutDegreeInvariant",
      "kind": "structure",
-     "line": 395,
+     "line": 396,
      "doc": "Loop invariant of one partial-EEA (`xgcd`) step.",
      "statement": "structure BezoutDegreeInvariant [Ring F] (g₀ g₁ : F[X]) (threshold : ℕ)\n    (r s t r' s' t' : F[X]) : Prop where\n  bez : r = s * g₀ + t * g₁\n  bez' : r' = s' * g₀ + t' * g₁\n  det : IsUnit (s' * t - s * t')\n  degt : t'.degree < t.degree\n  degr : r.degree < r'.degree\n  thr : threshold ≤ r'.degree",
      "sorry": false
@@ -52860,7 +52860,7 @@
     {
      "name": "CompPoly.BezoutDegreeInvariantOf",
      "kind": "abbrev",
-     "line": 406,
+     "line": 407,
      "doc": "`BezoutDegreeInvariant` on the `toPoly` images of a `CPolynomial` reference pair `g₀, g₁` and\nthe two state triples `(r, s, t)`, `(r', s', t')`.",
      "statement": "abbrev BezoutDegreeInvariantOf [Ring F] (g₀ g₁ : CPolynomial F) (threshold : ℕ)\n    (r s t r' s' t' : CPolynomial F) : Prop",
      "sorry": false
@@ -52868,7 +52868,7 @@
     {
      "name": "CompPoly.BezoutDegreeInvariant.degree_complement",
      "kind": "lemma",
-     "line": 412,
+     "line": 413,
      "doc": "`BezoutDegreeInvariant` implies `deg t + deg r' = deg g₀`.",
      "statement": "lemma BezoutDegreeInvariant.degree_complement [CommRing F] [NoZeroDivisors F] [Nontrivial F]\n    {g₀ g₁ : F[X]} {threshold : ℕ} {r s t r' s' t' : F[X]}\n    (h : BezoutDegreeInvariant g₀ g₁ threshold r s t r' s' t') :\n    t.degree + r'.degree = g₀.degree",
      "sorry": false
@@ -52876,7 +52876,7 @@
     {
      "name": "CompPoly.BezoutDegreeInvariant.step",
      "kind": "lemma",
-     "line": 432,
+     "line": 433,
      "doc": "A non-stop Euclidean step preserves the invariant.",
      "statement": "lemma BezoutDegreeInvariant.step [Field F]\n    {g₀ g₁ : F[X]} {threshold : ℕ} {r s t r' s' t' : F[X]}\n    (h : BezoutDegreeInvariant g₀ g₁ threshold r s t r' s' t') (hr : r ≠ 0)\n    (hstop : ¬ r.natDegree < threshold) :\n    BezoutDegreeInvariant\n      g₀ g₁ threshold (r' - r' / r * r) (s' - r' / r * s) (t' - r' / r * t) r s t",
      "sorry": false
@@ -52884,7 +52884,7 @@
     {
      "name": "CompPoly.BezoutStopSpec",
      "kind": "structure",
-     "line": 446,
+     "line": 447,
      "doc": "Stop spec of the partial EEA: `R = S g₀ + T g₁`, residue degree below `threshold`,\nand the cofactor `T` nonzero with complementary degree `deg T + threshold ≤ deg g₀`.",
      "statement": "structure BezoutStopSpec [Semiring F] (g₀ g₁ : F[X]) (threshold : ℕ) (R S T : F[X]) : Prop where\n  bez : R = S * g₀ + T * g₁\n  resDeg : R.natDegree < threshold\n  cofDeg : T.degree + threshold ≤ g₀.degree\n  cofNe : T ≠ 0",
      "sorry": false
@@ -52892,7 +52892,7 @@
     {
      "name": "CompPoly.BezoutStopSpecOf",
      "kind": "abbrev",
-     "line": 454,
+     "line": 455,
      "doc": "`BezoutStopSpec` on the `toPoly` images of a `CPolynomial` reference pair `g₀, g₁` and\nresult triple.",
      "statement": "abbrev BezoutStopSpecOf [Semiring F] (g₀ g₁ : CPolynomial F) (threshold : ℕ)\n    (result : CPolynomial F × CPolynomial F × CPolynomial F) : Prop",
      "sorry": false
@@ -52900,7 +52900,7 @@
     {
      "name": "CompPoly.xgcdAux_stopSpec_of_invariant",
      "kind": "lemma",
-     "line": 460,
+     "line": 461,
      "doc": "`BezoutDegreeInvariant` implies `xgcdAux`'s output satisfies the stop spec.",
      "statement": "lemma xgcdAux_stopSpec_of_invariant\n    [Field F] [BEq F] [LawfulBEq F] (g₀ g₁ : CPolynomial F) (threshold : ℕ) (hthr : 1 ≤ threshold)\n    (hg₀ : g₀.toPoly ≠ 0) :\n    ∀ (n : ℕ) (r s t r' s' t' : CPolynomial F),\n      BezoutDegreeInvariantOf g₀ g₁ threshold r s t r' s' t' →\n      r.natDegree < n →\n      BezoutStopSpecOf g₀ g₁ threshold (xgcdAux threshold n r s t r' s' t')",
      "sorry": false
@@ -52908,7 +52908,7 @@
     {
      "name": "CompPoly.xgcd_stopSpec",
      "kind": "lemma",
-     "line": 488,
+     "line": 489,
      "doc": "`xgcd`'s output satisfies the stop spec.",
      "statement": "lemma xgcd_stopSpec\n    [Field F] [BEq F] [LawfulBEq F] (g₀ g₁ : CPolynomial F) (threshold : ℕ)\n    (hdeg : g₁.degree < g₀.degree)\n    (hthr : 1 ≤ threshold) (hthr' : threshold ≤ g₀.degree) :\n    BezoutStopSpecOf g₀ g₁ threshold (xgcd g₀ g₁ threshold)",
      "sorry": false
@@ -53382,7 +53382,7 @@
     {
      "name": "CompPoly.CPolynomial.lcoeff",
      "kind": "def",
-     "line": 34,
+     "line": 35,
      "doc": "This is an R-linear function that returns the coefficient of X^n.",
      "statement": "def lcoeff (n : ℕ) : (CPolynomial R) →ₗ[R] R",
      "sorry": false
@@ -53390,7 +53390,7 @@
     {
      "name": "CompPoly.CPolynomial.lcoeff_apply",
      "kind": "theorem",
-     "line": 41,
+     "line": 42,
      "doc": "Applying `lcoeff n` returns the coefficient of degree `n`.",
      "statement": "theorem lcoeff_apply (n : ℕ) (p : CPolynomial R) : lcoeff n p = coeff p n",
      "sorry": false
@@ -53398,7 +53398,7 @@
     {
      "name": "CompPoly.CPolynomial.degreeLE",
      "kind": "def",
-     "line": 51,
+     "line": 52,
      "doc": "The set of `CPolynomial R` consisting of polynomials of degree ≤ `n`.",
      "statement": "def degreeLE (n : WithBot ℕ) : Set (CPolynomial R)",
      "sorry": false
@@ -53406,7 +53406,7 @@
     {
      "name": "CompPoly.CPolynomial.degreeLT",
      "kind": "def",
-     "line": 55,
+     "line": 56,
      "doc": "The set of `CPolynomial R` consisting of polynomials of degree < `n`.",
      "statement": "def degreeLT (n : ℕ) : Set (CPolynomial R)",
      "sorry": false
@@ -53414,7 +53414,7 @@
     {
      "name": "CompPoly.CPolynomial.mem_degreeLE",
      "kind": "theorem",
-     "line": 59,
+     "line": 60,
      "doc": "Membership in `degreeLE` is the corresponding degree bound.",
      "statement": "theorem mem_degreeLE {n : WithBot ℕ} {p : CPolynomial R} :\n    p ∈ degreeLE (R := R) n ↔ p.degree ≤ n",
      "sorry": false
@@ -53422,7 +53422,7 @@
     {
      "name": "CompPoly.CPolynomial.mem_degreeLT",
      "kind": "theorem",
-     "line": 64,
+     "line": 65,
      "doc": "Membership in `degreeLT` is the corresponding strict degree bound.",
      "statement": "theorem mem_degreeLT {n : ℕ} {p : CPolynomial R} :\n    p ∈ degreeLT (R := R) n ↔ p.degree < n",
      "sorry": false
@@ -53430,7 +53430,7 @@
     {
      "name": "CompPoly.CPolynomial.mem_degreeLT_iff_size_le",
      "kind": "theorem",
-     "line": 69,
+     "line": 70,
      "doc": "`degreeLT n` is exactly the bounded-size carrier storing at most `n` coefficients.",
      "statement": "theorem mem_degreeLT_iff_size_le {n : ℕ} {p : CPolynomial R} :\n    p ∈ degreeLT (R := R) n ↔ p.val.size ≤ n",
      "sorry": false
@@ -53438,7 +53438,7 @@
     {
      "name": "CompPoly.CPolynomial.zero_mem_degreeLT",
      "kind": "theorem",
-     "line": 78,
+     "line": 75,
      "doc": "The zero polynomial has bounded degree for every cutoff.",
      "statement": "theorem zero_mem_degreeLT (n : ℕ) : (0 : CPolynomial R) ∈ degreeLT (R := R) n",
      "sorry": false
@@ -53446,7 +53446,7 @@
     {
      "name": "CompPoly.CPolynomial.ofFn_mem_degreeLT",
      "kind": "theorem",
-     "line": 89,
+     "line": 86,
      "doc": "`ofFn` on `n` coefficients has degree below `n`.",
      "statement": "theorem ofFn_mem_degreeLT {n : ℕ} (f : Fin n → R) : ofFn f ∈ degreeLT (R := R) n",
      "sorry": false
@@ -53454,7 +53454,7 @@
     {
      "name": "CompPoly.CPolynomial.ofFn_coeff_of_mem_degreeLT",
      "kind": "theorem",
-     "line": 95,
+     "line": 92,
      "doc": "A polynomial of degree below `n` is `ofFn` of its first `n` coefficients.",
      "statement": "theorem ofFn_coeff_of_mem_degreeLT {n : ℕ} {p : CPolynomial R} (hp : p ∈ degreeLT (R := R) n) :\n    ofFn (fun i : Fin n => coeff p i) = p",
      "sorry": false
@@ -53462,7 +53462,7 @@
     {
      "name": "CompPoly.CPolynomial.ofFnEquiv",
      "kind": "def",
-     "line": 109,
+     "line": 106,
      "doc": "`ofFnEquiv n` is the equivalence, through `ofFn`, from the coefficient vectors `Fin n → R` to\nthe polynomials of degree below `n`. Its inverse reads the first `n` coefficients. Both directions\nare executable.",
      "statement": "def ofFnEquiv (n : ℕ) : (Fin n → R) ≃ ↥(degreeLT (R := R) n)",
      "sorry": false
@@ -53470,7 +53470,7 @@
     {
      "name": "CompPoly.CPolynomial.ofFnEquiv_apply_val",
      "kind": "theorem",
-     "line": 117,
+     "line": 114,
      "doc": "The polynomial that `ofFnEquiv n` assigns to `f` is `ofFn f`.",
      "statement": "theorem ofFnEquiv_apply_val (n : ℕ) (f : Fin n → R) : (ofFnEquiv n f).val = ofFn f",
      "sorry": false
@@ -53478,7 +53478,7 @@
     {
      "name": "CompPoly.CPolynomial.ofFnEquiv_symm_apply",
      "kind": "theorem",
-     "line": 122,
+     "line": 119,
      "doc": "The inverse of `ofFnEquiv n` reads the first `n` coefficients.",
      "statement": "theorem ofFnEquiv_symm_apply (n : ℕ) (p : ↥(degreeLT (R := R) n)) (i : Fin n) :\n    (ofFnEquiv n).symm p i = p.val.coeff i",
      "sorry": false
@@ -53486,7 +53486,7 @@
     {
      "name": "CompPoly.CPolynomial.instFintypeDegreeLT",
      "kind": "instance",
-     "line": 138,
+     "line": 135,
      "doc": "Over a finite coefficient type, the polynomials of degree below `n` form a finite type.\n\nThe enumeration converts each coefficient function `Fin n → R` to a polynomial with `ofFn`.\nAt `n = 0` it lists only the zero polynomial.\n\nDownstream `by decide` can count small concrete enumerations. Use compiled evaluation such as\n`#guard` to test predicates that inspect the polynomials. For proofs about such searches, use the\nquantifier lemmas in `CompPoly.Univariate.ToPoly.Degree`.\n\nThe enumeration uses `BEq R` to trim trailing zeros. When the `BEq R` instance changes,\nthe subtype stays definitionally equal, but its enumerations may require a proof of equality.\n`card_degreeLT` applies to any enumeration.",
      "statement": "instance instFintypeDegreeLT [Fintype R] (n : ℕ) : Fintype ↥(degreeLT (R := R) n)",
      "sorry": false
@@ -53494,7 +53494,7 @@
     {
      "name": "CompPoly.CPolynomial.card_degreeLT",
      "kind": "theorem",
-     "line": 145,
+     "line": 142,
      "doc": "Over a finite coefficient type, there are `card R ^ n` polynomials of degree below `n`.\nThe statement holds for every `Fintype` instance on `↥(degreeLT n)`.",
      "statement": "theorem card_degreeLT [Zero R] [Fintype R] (n : ℕ) [Fintype ↥(degreeLT (R := R) n)] :\n    Fintype.card ↥(degreeLT (R := R) n) = Fintype.card R ^ n",
      "sorry": false
@@ -53502,7 +53502,7 @@
     {
      "name": "CompPoly.CPolynomial.add_mem_degreeLT",
      "kind": "theorem",
-     "line": 155,
+     "line": 152,
      "doc": "`degreeLT n` is closed under addition.",
      "statement": "theorem add_mem_degreeLT {n : ℕ} {p q : CPolynomial R}\n    (hp : p ∈ degreeLT (R := R) n) (hq : q ∈ degreeLT (R := R) n) :\n    p + q ∈ degreeLT (R := R) n",
      "sorry": false
@@ -53510,7 +53510,7 @@
     {
      "name": "CompPoly.CPolynomial.nsmul_mem_degreeLT",
      "kind": "theorem",
-     "line": 166,
+     "line": 159,
      "doc": "`degreeLT n` is closed under additive scalar multiplication.",
      "statement": "theorem nsmul_mem_degreeLT {n m : ℕ} {p : CPolynomial R}\n    (hp : p ∈ degreeLT (R := R) n) :\n    m • p ∈ degreeLT (R := R) n",
      "sorry": false
@@ -53518,7 +53518,7 @@
     {
      "name": "CompPoly.CPolynomial.smul_mem_degreeLT",
      "kind": "theorem",
-     "line": 177,
+     "line": 166,
      "doc": "`degreeLT n` is closed under semiring scalar multiplication.",
      "statement": "theorem smul_mem_degreeLT {n : ℕ} (r : R) {p : CPolynomial R}\n    (hp : p ∈ degreeLT (R := R) n) :\n    r • p ∈ degreeLT (R := R) n",
      "sorry": false
@@ -53526,7 +53526,7 @@
     {
      "name": "CompPoly.CPolynomial.degreeLTCoeffs",
      "kind": "def",
-     "line": 259,
+     "line": 244,
      "doc": "The first `n` coefficients on `degreeLT n` form a computable linear map to `Fin n → R`.",
      "statement": "def degreeLTCoeffs (n : ℕ) : ↥(degreeLT (R := R) n) →ₗ[R] (Fin n → R)",
      "sorry": false
@@ -53534,7 +53534,7 @@
     {
      "name": "CompPoly.CPolynomial.degreeLTCoeffs_apply",
      "kind": "theorem",
-     "line": 272,
+     "line": 257,
      "doc": "Applying `degreeLTCoeffs` returns the corresponding bounded coefficient.",
      "statement": "theorem degreeLTCoeffs_apply (n : ℕ) (p : ↥(degreeLT (R := R) n)) (i : Fin n) :\n    degreeLTCoeffs n p i = coeff p.1 i",
      "sorry": false
@@ -53542,7 +53542,7 @@
     {
      "name": "CompPoly.CPolynomial.ofFnEquiv_symm_eq_degreeLTCoeffs",
      "kind": "theorem",
-     "line": 277,
+     "line": 262,
      "doc": "The inverse of `ofFnEquiv` is the coefficient linear map.",
      "statement": "theorem ofFnEquiv_symm_eq_degreeLTCoeffs (n : ℕ) :\n    ((ofFnEquiv (R := R) n).symm : ↥(degreeLT (R := R) n) → (Fin n → R)) =\n      degreeLTCoeffs n",
      "sorry": false
@@ -64958,7 +64958,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.finiteFieldRootProductWith_lasVegasSplitterInput",
      "kind": "theorem",
-     "line": 34,
+     "line": 35,
      "doc": "",
      "statement": "theorem finiteFieldRootProductWith_lasVegasSplitterInput {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    (M : CPolynomial.Raw.MulContext F) (D : CPolynomial.Raw.ModContext F)\n    (ctx : FiniteFieldContext F) {p : CPolynomial F} (hp : p ≠ 0) :\n    lasVegasSplitterInput ctx.q (finiteFieldRootProductWith M D ctx p)",
      "sorry": false
@@ -64966,7 +64966,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.finiteFieldRootProduct_lasVegasSplitterInput",
      "kind": "theorem",
-     "line": 43,
+     "line": 44,
      "doc": "Default-backend field-root products satisfy the Las Vegas splitter input predicate.",
      "statement": "theorem finiteFieldRootProduct_lasVegasSplitterInput {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    (ctx : FiniteFieldContext F) {p : CPolynomial F} (hp : p ≠ 0) :\n    lasVegasSplitterInput ctx.q (finiteFieldRootProduct ctx p)",
      "sorry": false
@@ -64974,7 +64974,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.eval_reduceModWith_eq_self_of_root",
      "kind": "theorem",
-     "line": 50,
+     "line": 51,
      "doc": "",
      "statement": "theorem eval_reduceModWith_eq_self_of_root {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    (D : CPolynomial.Raw.ModContext F)\n    {modulus h : CPolynomial F} {a : F}\n    (hroot : CPolynomial.eval a modulus = 0) :\n    CPolynomial.eval a (reduceModWith D modulus h) = CPolynomial.eval a h",
      "sorry": false
@@ -64982,7 +64982,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.eval_powModWith_eq_pow",
      "kind": "theorem",
-     "line": 72,
+     "line": 73,
      "doc": "",
      "statement": "theorem eval_powModWith_eq_pow {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    (M : CPolynomial.Raw.MulContext F) (D : CPolynomial.Raw.ModContext F)\n    {modulus base : CPolynomial F} {a : F}\n    (hroot : CPolynomial.eval a modulus = 0) (n : Nat) :\n    CPolynomial.eval a (powModWith M D modulus base n) = CPolynomial.eval a base ^ n",
      "sorry": false
@@ -64990,7 +64990,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.nontrivialProperChildren_mem_of_mem",
      "kind": "theorem",
-     "line": 86,
+     "line": 87,
      "doc": "",
      "statement": "theorem nontrivialProperChildren_mem_of_mem {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F} {children : Array (CPolynomial F)}\n    (hmem : child ∈ children.toList)\n    (hproper : isNontrivialProperChild parent child = true) :\n    child ∈ (nontrivialProperChildren parent children).toList",
      "sorry": false
@@ -64998,7 +64998,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.proper_of_mem_nontrivialProperChildren",
      "kind": "theorem",
-     "line": 95,
+     "line": 96,
      "doc": "",
      "statement": "theorem proper_of_mem_nontrivialProperChildren {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F} {children : Array (CPolynomial F)}\n    (hmem : child ∈ (nontrivialProperChildren parent children).toList) :\n    isNontrivialProperChild parent child = true",
      "sorry": false
@@ -65006,7 +65006,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.mem_eraseDups_fold",
      "kind": "lemma",
-     "line": 105,
+     "line": 106,
      "doc": "",
      "statement": "lemma mem_eraseDups_fold {α : Type*} [BEq α] [LawfulBEq α]\n    (a : α) : ∀ (xs : List α) (out : Array α),\n      a ∈ List.foldl (fun out x ↦ if x ∈ out then out else out.push x) out xs →\n        a ∈ out ∨ a ∈ xs",
      "sorry": false
@@ -65014,7 +65014,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.mem_of_mem_eraseDups",
      "kind": "lemma",
-     "line": 131,
+     "line": 132,
      "doc": "",
      "statement": "lemma mem_of_mem_eraseDups {α : Type*} [BEq α] [LawfulBEq α]\n    {xs : Array α} {a : α} (h : a ∈ xs.eraseDups) : a ∈ xs",
      "sorry": false
@@ -65022,7 +65022,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.mem_eraseDups_fold_of_mem",
      "kind": "lemma",
-     "line": 139,
+     "line": 140,
      "doc": "",
      "statement": "lemma mem_eraseDups_fold_of_mem {α : Type*} [BEq α] [LawfulBEq α]\n    (a : α) : ∀ (xs : List α) (out : Array α),\n      a ∈ out ∨ a ∈ xs →\n        a ∈ List.foldl (fun out x ↦ if x ∈ out then out else out.push x) out xs",
      "sorry": false
@@ -65030,7 +65030,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.mem_eraseDups_of_mem",
      "kind": "lemma",
-     "line": 171,
+     "line": 172,
      "doc": "",
      "statement": "lemma mem_eraseDups_of_mem {α : Type*} [BEq α] [LawfulBEq α]\n    {xs : Array α} {a : α} (h : a ∈ xs) : a ∈ xs.eraseDups",
      "sorry": false
@@ -65038,7 +65038,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.middle_proper_of_triple_eraseDups_filter_size_ge_two_of_not_left",
      "kind": "theorem",
-     "line": 178,
+     "line": 179,
      "doc": "",
      "statement": "theorem middle_proper_of_triple_eraseDups_filter_size_ge_two_of_not_left {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent left middle right : CPolynomial F}\n    (hleft : ¬ isNontrivialProperChild parent left = true)\n    (hsize : 2 ≤ (nontrivialProperChildren parent #[left, middle, right]).eraseDups.size) :\n    isNontrivialProperChild parent middle = true",
      "sorry": false
@@ -65046,7 +65046,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.right_proper_of_triple_eraseDups_filter_size_ge_two_of_not_left",
      "kind": "theorem",
-     "line": 190,
+     "line": 191,
      "doc": "",
      "statement": "theorem right_proper_of_triple_eraseDups_filter_size_ge_two_of_not_left {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent left middle right : CPolynomial F}\n    (hleft : ¬ isNontrivialProperChild parent left = true)\n    (hsize : 2 ≤ (nontrivialProperChildren parent #[left, middle, right]).eraseDups.size) :\n    isNontrivialProperChild parent right = true",
      "sorry": false
@@ -65054,7 +65054,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.right_proper_of_triple_eraseDups_filter_size_ge_two_of_not_middle",
      "kind": "theorem",
-     "line": 204,
+     "line": 205,
      "doc": "",
      "statement": "theorem right_proper_of_triple_eraseDups_filter_size_ge_two_of_not_middle {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent left middle right : CPolynomial F}\n    (hmiddle : ¬ isNontrivialProperChild parent middle = true)\n    (hsize : 2 ≤ (nontrivialProperChildren parent #[left, middle, right]).eraseDups.size) :\n    isNontrivialProperChild parent right = true",
      "sorry": false
@@ -65062,7 +65062,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.left_proper_of_pair_filter_size_ge_two",
      "kind": "theorem",
-     "line": 218,
+     "line": 219,
      "doc": "",
      "statement": "theorem left_proper_of_pair_filter_size_ge_two {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent left right : CPolynomial F}\n    (hsize : 2 ≤ (nontrivialProperChildren parent #[left, right]).size) :\n    isNontrivialProperChild parent left = true",
      "sorry": false
@@ -65070,7 +65070,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.right_proper_of_pair_filter_size_ge_two",
      "kind": "theorem",
-     "line": 229,
+     "line": 230,
      "doc": "",
      "statement": "theorem right_proper_of_pair_filter_size_ge_two {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent left right : CPolynomial F}\n    (hsize : 2 ≤ (nontrivialProperChildren parent #[left, right]).size) :\n    isNontrivialProperChild parent right = true",
      "sorry": false
@@ -65078,7 +65078,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.third_proper_of_triple_filter_size_ge_two_of_not_left",
      "kind": "theorem",
-     "line": 242,
+     "line": 243,
      "doc": "",
      "statement": "theorem third_proper_of_triple_filter_size_ge_two_of_not_left {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent left middle right : CPolynomial F}\n    (hleft : ¬ isNontrivialProperChild parent left = true)\n    (hsize : 2 ≤ (nontrivialProperChildren parent #[left, middle, right]).size) :\n    isNontrivialProperChild parent right = true",
      "sorry": false
@@ -65086,7 +65086,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.quotientAfterChild_root_of_not_child_root",
      "kind": "theorem",
-     "line": 256,
+     "line": 257,
      "doc": "",
      "statement": "theorem quotientAfterChild_root_of_not_child_root {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F} {a : F}\n    (hdiv : child.toPoly ∣ parent.toPoly)\n    (hparent : CPolynomial.eval a parent = 0)\n    (hchild : CPolynomial.eval a child ≠ 0) :\n    CPolynomial.eval a (quotientAfterChild parent child) = 0",
      "sorry": false
@@ -65094,31 +65094,31 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.val_size_eq_natDegree_add_one_of_ne_zero",
      "kind": "theorem",
-     "line": 270,
+     "line": 271,
      "doc": "",
-     "statement": "theorem val_size_eq_natDegree_add_one_of_ne_zero {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p : CPolynomial F} (hp : p ≠ 0) :\n    p.val.size = p.natDegree + 1",
+     "statement": "theorem val_size_eq_natDegree_add_one_of_ne_zero {F : Type*}\n    [Zero F]\n    {p : CPolynomial F} (hp : p ≠ 0) :\n    p.val.size = p.natDegree + 1",
      "sorry": false
     },
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.val_size_le_of_toPoly_natDegree_le",
      "kind": "theorem",
-     "line": 283,
+     "line": 277,
      "doc": "",
-     "statement": "theorem val_size_le_of_toPoly_natDegree_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p q : CPolynomial F} (hq : q ≠ 0)\n    (hdegree : p.toPoly.natDegree ≤ q.toPoly.natDegree) :\n    p.val.size ≤ q.val.size",
+     "statement": "theorem val_size_le_of_toPoly_natDegree_le {F : Type*}\n    [Semiring F] [BEq F] [LawfulBEq F]\n    {p q : CPolynomial F} (hq : q ≠ 0)\n    (hdegree : p.toPoly.natDegree ≤ q.toPoly.natDegree) :\n    p.val.size ≤ q.val.size",
      "sorry": false
     },
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.val_size_lt_of_toPoly_degree_lt",
      "kind": "theorem",
-     "line": 297,
+     "line": 286,
      "doc": "",
-     "statement": "theorem val_size_lt_of_toPoly_degree_lt {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p q : CPolynomial F} (hq : q ≠ 0)\n    (hdegree : p.toPoly.degree < q.toPoly.degree) :\n    p.val.size < q.val.size",
+     "statement": "theorem val_size_lt_of_toPoly_degree_lt {F : Type*}\n    [Semiring F] [BEq F] [LawfulBEq F]\n    {p q : CPolynomial F} (hq : q ≠ 0)\n    (hdegree : p.toPoly.degree < q.toPoly.degree) :\n    p.val.size < q.val.size",
      "sorry": false
     },
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.monicNormalize_size_le_self",
      "kind": "theorem",
-     "line": 323,
+     "line": 295,
      "doc": "",
      "statement": "theorem monicNormalize_size_le_self {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] (p : CPolynomial F) :\n    (CPolynomial.monicNormalize p).val.size ≤ p.val.size",
      "sorry": false
@@ -65126,7 +65126,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.polynomial_natDegree_le_of_degree_le",
      "kind": "theorem",
-     "line": 351,
+     "line": 323,
      "doc": "",
      "statement": "theorem polynomial_natDegree_le_of_degree_le {F : Type*} [Field F]\n    {p q : Polynomial F} (hq : q ≠ 0) (hdegree : p.degree ≤ q.degree) :\n    p.natDegree ≤ q.natDegree",
      "sorry": false
@@ -65134,7 +65134,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.quotientAfterChild_size_le_parent",
      "kind": "theorem",
-     "line": 360,
+     "line": 332,
      "doc": "",
      "statement": "theorem quotientAfterChild_size_le_parent {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F} (hparent : parent ≠ 0) :\n    (quotientAfterChild parent child).val.size ≤ parent.val.size",
      "sorry": false
@@ -65142,7 +65142,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.toPoly_ne_one_of_ne_one",
      "kind": "theorem",
-     "line": 379,
+     "line": 351,
      "doc": "",
      "statement": "theorem toPoly_ne_one_of_ne_one {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p : CPolynomial F} (hp : p ≠ 1) :\n    p.toPoly ≠ 1",
      "sorry": false
@@ -65150,7 +65150,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.eq_of_toPoly_eq",
      "kind": "theorem",
-     "line": 389,
+     "line": 361,
      "doc": "",
      "statement": "theorem eq_of_toPoly_eq {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] {p q : CPolynomial F}\n    (hpoly : p.toPoly = q.toPoly) : p = q",
      "sorry": false
@@ -65158,7 +65158,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.eq_of_monic_toPoly_dvd_of_natDegree_le",
      "kind": "theorem",
-     "line": 396,
+     "line": 368,
      "doc": "",
      "statement": "theorem eq_of_monic_toPoly_dvd_of_natDegree_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] {p q : CPolynomial F}\n    (hp : p.toPoly.Monic) (hq : q.toPoly.Monic)\n    (hdvd : p.toPoly ∣ q.toPoly)\n    (hdegree : q.toPoly.natDegree ≤ p.toPoly.natDegree) :\n    q = p",
      "sorry": false
@@ -65166,7 +65166,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.monicNormalize_toPoly_degree_pos_of_proper",
      "kind": "theorem",
-     "line": 405,
+     "line": 377,
      "doc": "",
      "statement": "theorem monicNormalize_toPoly_degree_pos_of_proper {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent p : CPolynomial F}\n    (hproper : isNontrivialProperChild parent (CPolynomial.monicNormalize p) = true) :\n    0 < (CPolynomial.monicNormalize p).toPoly.degree",
      "sorry": false
@@ -65174,7 +65174,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.quotientAfterChild_size_lt_parent_of_monicNormalize_proper",
      "kind": "theorem",
-     "line": 426,
+     "line": 398,
      "doc": "",
      "statement": "theorem quotientAfterChild_size_lt_parent_of_monicNormalize_proper {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent childSource : CPolynomial F} (hparent : parent ≠ 0)\n    (hproper :\n      isNontrivialProperChild parent (CPolynomial.monicNormalize childSource) = true) :\n    (quotientAfterChild parent (CPolynomial.monicNormalize childSource)).val.size <\n      parent.val.size",
      "sorry": false
@@ -65182,7 +65182,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.div_ne_zero_of_dvd_of_ne_zero",
      "kind": "theorem",
-     "line": 447,
+     "line": 419,
      "doc": "",
      "statement": "theorem div_ne_zero_of_dvd_of_ne_zero {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F}\n    (hdiv : child.toPoly ∣ parent.toPoly) (hparent : parent ≠ 0)\n    (hchild : child ≠ 0) :\n    CPolynomial.div parent child ≠ 0",
      "sorry": false
@@ -65190,7 +65190,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.quotientAfterChild_ne_zero_of_dvd",
      "kind": "theorem",
-     "line": 476,
+     "line": 448,
      "doc": "",
      "statement": "theorem quotientAfterChild_ne_zero_of_dvd {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F}\n    (hdiv : child.toPoly ∣ parent.toPoly) (hparent : parent ≠ 0) :\n    quotientAfterChild parent child ≠ 0",
      "sorry": false
@@ -65198,7 +65198,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.quotientAfterChild_toPoly_dvd_parent",
      "kind": "theorem",
-     "line": 493,
+     "line": 465,
      "doc": "",
      "statement": "theorem quotientAfterChild_toPoly_dvd_parent {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F}\n    (hdiv : child.toPoly ∣ parent.toPoly) :\n    (quotientAfterChild parent child).toPoly ∣ parent.toPoly",
      "sorry": false
@@ -65206,7 +65206,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.child_quotient_natDegree_le_parent",
      "kind": "theorem",
-     "line": 521,
+     "line": 493,
      "doc": "",
      "statement": "theorem child_quotient_natDegree_le_parent {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F}\n    (hproper : isNontrivialProperChild parent child = true)\n    (hdiv : child.toPoly ∣ parent.toPoly) (hparent : parent ≠ 0) :\n    child.toPoly.natDegree + (quotientAfterChild parent child).toPoly.natDegree ≤\n      parent.toPoly.natDegree",
      "sorry": false
@@ -65214,7 +65214,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.splitWork",
      "kind": "def",
-     "line": 575,
+     "line": 547,
      "doc": "",
      "statement": "noncomputable def splitWork {F : Type*} [Field F] [BEq F] [LawfulBEq F]\n    (p : CPolynomial F) : Nat",
      "sorry": false
@@ -65222,7 +65222,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.stackWork",
      "kind": "def",
-     "line": 579,
+     "line": 551,
      "doc": "",
      "statement": "noncomputable def stackWork {F : Type*} [Field F] [BEq F] [LawfulBEq F] :\n    List (CPolynomial F) → Nat",
      "sorry": false
@@ -65230,7 +65230,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normSplitWork",
      "kind": "def",
-     "line": 584,
+     "line": 556,
      "doc": "",
      "statement": "noncomputable def normSplitWork {F : Type*} [Field F] [BEq F] [LawfulBEq F]\n    (p : CPolynomial F) : Nat",
      "sorry": false
@@ -65238,7 +65238,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normStackWork",
      "kind": "def",
-     "line": 588,
+     "line": 560,
      "doc": "",
      "statement": "noncomputable def normStackWork {F : Type*} [Field F] [BEq F] [LawfulBEq F] :\n    List (CPolynomial F) → Nat",
      "sorry": false
@@ -65246,7 +65246,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.stackWork_append",
      "kind": "theorem",
-     "line": 593,
+     "line": 565,
      "doc": "",
      "statement": "theorem stackWork_append {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] :\n    ∀ xs ys : List (CPolynomial F),\n      stackWork (xs ++ ys) = stackWork xs + stackWork ys",
      "sorry": false
@@ -65254,7 +65254,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.stackWork_push",
      "kind": "theorem",
-     "line": 606,
+     "line": 578,
      "doc": "",
      "statement": "theorem stackWork_push {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    (out : Array (CPolynomial F)) (x : CPolynomial F) :\n    stackWork (out.push x).toList = stackWork out.toList + splitWork x",
      "sorry": false
@@ -65262,7 +65262,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.stackWork_eraseDups_fold_le",
      "kind": "theorem",
-     "line": 614,
+     "line": 586,
      "doc": "",
      "statement": "theorem stackWork_eraseDups_fold_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] :\n    ∀ (xs : List (CPolynomial F)) (out : Array (CPolynomial F)),\n      stackWork (List.foldl\n          (fun out x ↦ if x ∈ out then out else out.push x) out xs).toList ≤\n        stackWork out.toList + stackWork xs",
      "sorry": false
@@ -65270,7 +65270,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.stackWork_eraseDups_le",
      "kind": "theorem",
-     "line": 637,
+     "line": 609,
      "doc": "",
      "statement": "theorem stackWork_eraseDups_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    (xs : Array (CPolynomial F)) :\n    stackWork xs.eraseDups.toList ≤ stackWork xs.toList",
      "sorry": false
@@ -65278,7 +65278,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.stackWork_eraseDups_triple_dup_right_le",
      "kind": "theorem",
-     "line": 646,
+     "line": 618,
      "doc": "",
      "statement": "theorem stackWork_eraseDups_triple_dup_right_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    (x y : CPolynomial F) :\n    stackWork (#[x, y, y].eraseDups).toList ≤ splitWork x + splitWork y",
      "sorry": false
@@ -65286,7 +65286,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normStackWork_append",
      "kind": "theorem",
-     "line": 658,
+     "line": 630,
      "doc": "",
      "statement": "theorem normStackWork_append {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] :\n    ∀ xs ys : List (CPolynomial F),\n      normStackWork (xs ++ ys) = normStackWork xs + normStackWork ys",
      "sorry": false
@@ -65294,7 +65294,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.monicNormalize_toPoly_natDegree_eq",
      "kind": "theorem",
-     "line": 671,
+     "line": 643,
      "doc": "",
      "statement": "theorem monicNormalize_toPoly_natDegree_eq {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] (p : CPolynomial F) :\n    (CPolynomial.monicNormalize p).toPoly.natDegree = p.toPoly.natDegree",
      "sorry": false
@@ -65302,7 +65302,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.monicNormalize_zero",
      "kind": "theorem",
-     "line": 691,
+     "line": 663,
      "doc": "",
      "statement": "theorem monicNormalize_zero {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] :\n    CPolynomial.monicNormalize (0 : CPolynomial F) = 0",
      "sorry": false
@@ -65310,7 +65310,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.splitWork_monicNormalize_eq",
      "kind": "theorem",
-     "line": 698,
+     "line": 670,
      "doc": "",
      "statement": "theorem splitWork_monicNormalize_eq {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] (p : CPolynomial F) :\n    splitWork (CPolynomial.monicNormalize p) = splitWork p",
      "sorry": false
@@ -65318,7 +65318,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normSplitWork_eq_splitWork",
      "kind": "theorem",
-     "line": 704,
+     "line": 676,
      "doc": "",
      "statement": "theorem normSplitWork_eq_splitWork {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] (p : CPolynomial F) :\n    normSplitWork p = splitWork p",
      "sorry": false
@@ -65326,7 +65326,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normStackWork_eq_stackWork",
      "kind": "theorem",
-     "line": 710,
+     "line": 682,
      "doc": "",
      "statement": "theorem normStackWork_eq_stackWork {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] :\n    ∀ xs : List (CPolynomial F), normStackWork xs = stackWork xs",
      "sorry": false
@@ -65334,7 +65334,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.splitWork_pos_of_natDegree_pos",
      "kind": "theorem",
-     "line": 720,
+     "line": 692,
      "doc": "",
      "statement": "theorem splitWork_pos_of_natDegree_pos {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p : CPolynomial F} (hdegree : 0 < p.toPoly.natDegree) :\n    1 ≤ splitWork p",
      "sorry": false
@@ -65342,7 +65342,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normSplitWork_pos_of_monicNormalize_ne_zero_ne_one",
      "kind": "theorem",
-     "line": 727,
+     "line": 699,
      "doc": "",
      "statement": "theorem normSplitWork_pos_of_monicNormalize_ne_zero_ne_one {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p : CPolynomial F}\n    (hzero : CPolynomial.monicNormalize p ≠ 0)\n    (hone : CPolynomial.monicNormalize p ≠ 1) :\n    1 ≤ normSplitWork p",
      "sorry": false
@@ -65350,7 +65350,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.monicNormalize_toPoly_monic_of_ne_zero",
      "kind": "theorem",
-     "line": 748,
+     "line": 720,
      "doc": "",
      "statement": "theorem monicNormalize_toPoly_monic_of_ne_zero {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F] {p : CPolynomial F} (hp : p ≠ 0) :\n    (CPolynomial.monicNormalize p).toPoly.Monic",
      "sorry": false
@@ -65358,7 +65358,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.splitWork_pos_of_monic_ne_zero_ne_one",
      "kind": "theorem",
-     "line": 755,
+     "line": 727,
      "doc": "",
      "statement": "theorem splitWork_pos_of_monic_ne_zero_ne_one {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p : CPolynomial F} (hmonic : p.toPoly.Monic)\n    (_hzero : p ≠ 0) (hone : p ≠ 1) :\n    1 ≤ splitWork p",
      "sorry": false
@@ -65366,7 +65366,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.toPoly_natDegree_pos_of_monic_ne_zero_ne_one",
      "kind": "theorem",
-     "line": 764,
+     "line": 736,
      "doc": "",
      "statement": "theorem toPoly_natDegree_pos_of_monic_ne_zero_ne_one {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p : CPolynomial F} (hmonic : p.toPoly.Monic)\n    (_hzero : p ≠ 0) (hone : p ≠ 1) :\n    0 < p.toPoly.natDegree",
      "sorry": false
@@ -65374,7 +65374,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normSplitWork_pos_of_monic_ne_zero_ne_one",
      "kind": "theorem",
-     "line": 772,
+     "line": 744,
      "doc": "",
      "statement": "theorem normSplitWork_pos_of_monic_ne_zero_ne_one {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p : CPolynomial F} (hmonic : p.toPoly.Monic)\n    (hzero : p ≠ 0) (hone : p ≠ 1) :\n    1 ≤ normSplitWork p",
      "sorry": false
@@ -65382,7 +65382,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.quotientAfterChild_toPoly_monic_of_dvd",
      "kind": "theorem",
-     "line": 780,
+     "line": 752,
      "doc": "",
      "statement": "theorem quotientAfterChild_toPoly_monic_of_dvd {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F}\n    (hparentMonic : parent.toPoly.Monic)\n    (hdiv : child.toPoly ∣ parent.toPoly) (hparent : parent ≠ 0) :\n    (quotientAfterChild parent child).toPoly.Monic",
      "sorry": false
@@ -65390,7 +65390,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.eq_of_monic_dvd_of_val_size_le",
      "kind": "theorem",
-     "line": 798,
+     "line": 770,
      "doc": "",
      "statement": "theorem eq_of_monic_dvd_of_val_size_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {divisor parent : CPolynomial F}\n    (hdivisorMonic : divisor.toPoly.Monic) (hparentMonic : parent.toPoly.Monic)\n    (hdiv : divisor.toPoly ∣ parent.toPoly)\n    (hdivisor : divisor ≠ 0) (hparent : parent ≠ 0)\n    (hsize : parent.val.size ≤ divisor.val.size) :\n    parent = divisor",
      "sorry": false
@@ -65398,7 +65398,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.eq_of_not_proper_of_monic_dvd",
      "kind": "theorem",
-     "line": 812,
+     "line": 784,
      "doc": "",
      "statement": "theorem eq_of_not_proper_of_monic_dvd {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F}\n    (hchildMonic : child.toPoly.Monic) (hparentMonic : parent.toPoly.Monic)\n    (hdiv : child.toPoly ∣ parent.toPoly)\n    (hchildNe : child ≠ 0) (hparentNe : parent ≠ 0) (hchildNotOne : child ≠ 1)\n    (hnotProper : ¬ isNontrivialProperChild parent child = true) :\n    parent = child",
      "sorry": false
@@ -65406,7 +65406,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normStackReady",
      "kind": "def",
-     "line": 828,
+     "line": 800,
      "doc": "",
      "statement": "def normStackReady {F : Type*} [Field F] [BEq F] [LawfulBEq F]\n    (stack : List (CPolynomial F)) : Prop",
      "sorry": false
@@ -65414,7 +65414,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normStackReady_tail",
      "kind": "theorem",
-     "line": 832,
+     "line": 804,
      "doc": "",
      "statement": "theorem normStackReady_tail {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {g : CPolynomial F} {stack : List (CPolynomial F)}\n    (hready : normStackReady (g :: stack)) :\n    normStackReady stack",
      "sorry": false
@@ -65422,7 +65422,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normStackReady_append",
      "kind": "theorem",
-     "line": 840,
+     "line": 812,
      "doc": "",
      "statement": "theorem normStackReady_append {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {xs ys : List (CPolynomial F)}\n    (hxs : normStackReady xs) (hys : normStackReady ys) :\n    normStackReady (xs ++ ys)",
      "sorry": false
@@ -65430,7 +65430,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normStackWork_pos_of_mem",
      "kind": "theorem",
-     "line": 851,
+     "line": 823,
      "doc": "",
      "statement": "theorem normStackWork_pos_of_mem {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {stack : List (CPolynomial F)} {p : CPolynomial F}\n    (hready : normStackReady stack) (hmem : p ∈ stack) :\n    1 ≤ normStackWork stack",
      "sorry": false
@@ -65438,7 +65438,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normSplitWork_pos_ready",
      "kind": "theorem",
-     "line": 872,
+     "line": 844,
      "doc": "",
      "statement": "theorem normSplitWork_pos_ready {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p : CPolynomial F} (hpos : 1 ≤ normSplitWork p) :\n    CPolynomial.monicNormalize p ≠ 0 ∧ CPolynomial.monicNormalize p ≠ 1",
      "sorry": false
@@ -65446,7 +65446,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normStackWork_tail_le_of_cons_le",
      "kind": "theorem",
-     "line": 886,
+     "line": 858,
      "doc": "",
      "statement": "theorem normStackWork_tail_le_of_cons_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {fuel : Nat} {g : CPolynomial F} {stack : List (CPolynomial F)}\n    (hwork : normStackWork (g :: stack) ≤ fuel + 1)\n    (hpos : 1 ≤ normSplitWork g) :\n    normStackWork stack ≤ fuel",
      "sorry": false
@@ -65454,7 +65454,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.normStackWork_split_stack_le",
      "kind": "theorem",
-     "line": 895,
+     "line": 867,
      "doc": "",
      "statement": "theorem normStackWork_split_stack_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {fuel : Nat} {g : CPolynomial F} {stack : List (CPolynomial F)}\n    {children : Array (CPolynomial F)}\n    (hwork : normStackWork (g :: stack) ≤ fuel + 1)\n    (hpos : 1 ≤ normSplitWork g)\n    (hchildren : stackWork children.toList ≤ normSplitWork g - 1) :\n    normStackWork (children.toList ++ stack) ≤ fuel",
      "sorry": false
@@ -65462,7 +65462,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.monicNormalize_toPoly_natDegree_pos_of_proper",
      "kind": "theorem",
-     "line": 908,
+     "line": 880,
      "doc": "",
      "statement": "theorem monicNormalize_toPoly_natDegree_pos_of_proper {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent p : CPolynomial F}\n    (hproper : isNontrivialProperChild parent (CPolynomial.monicNormalize p) = true) :\n    0 < (CPolynomial.monicNormalize p).toPoly.natDegree",
      "sorry": false
@@ -65470,7 +65470,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.splitWork_pair_le_of_natDegree_sum_le",
      "kind": "theorem",
-     "line": 916,
+     "line": 888,
      "doc": "",
      "statement": "theorem splitWork_pair_le_of_natDegree_sum_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent left right : CPolynomial F}\n    (hleft : 0 < left.toPoly.natDegree)\n    (hright : 0 < right.toPoly.natDegree)\n    (hsum : left.toPoly.natDegree + right.toPoly.natDegree ≤\n      parent.toPoly.natDegree) :\n    splitWork left + splitWork right ≤ splitWork parent - 1",
      "sorry": false
@@ -65478,7 +65478,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.splitWork_triple_le_of_natDegree_sum_le",
      "kind": "theorem",
-     "line": 927,
+     "line": 899,
      "doc": "",
      "statement": "theorem splitWork_triple_le_of_natDegree_sum_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent left middle right : CPolynomial F}\n    (hleft : 0 < left.toPoly.natDegree)\n    (hmiddle : 0 < middle.toPoly.natDegree)\n    (hright : 0 < right.toPoly.natDegree)\n    (hsum : left.toPoly.natDegree + middle.toPoly.natDegree +\n      right.toPoly.natDegree ≤ parent.toPoly.natDegree) :\n    splitWork left + (splitWork middle + (splitWork right + 0)) ≤\n      splitWork parent - 1",
      "sorry": false
@@ -65486,7 +65486,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.splitWork_triple_le_of_first_two_pos_natDegree_sum_le",
      "kind": "theorem",
-     "line": 940,
+     "line": 912,
      "doc": "",
      "statement": "theorem splitWork_triple_le_of_first_two_pos_natDegree_sum_le {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent left middle right : CPolynomial F}\n    (hleft : 0 < left.toPoly.natDegree)\n    (hmiddle : 0 < middle.toPoly.natDegree)\n    (hsum : left.toPoly.natDegree + middle.toPoly.natDegree +\n      right.toPoly.natDegree ≤ parent.toPoly.natDegree) :\n    splitWork left + (splitWork middle + (splitWork right + 0)) ≤\n      splitWork parent - 1",
      "sorry": false
@@ -65494,7 +65494,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.proper_child_of_proper_intermediate",
      "kind": "theorem",
-     "line": 955,
+     "line": 927,
      "doc": "",
      "statement": "theorem proper_child_of_proper_intermediate {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent intermediate child : CPolynomial F}\n    (hproper : isNontrivialProperChild intermediate child = true)\n    (hsize : intermediate.val.size ≤ parent.val.size) :\n    isNontrivialProperChild parent child = true",
      "sorry": false
@@ -65502,7 +65502,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.child_ne_zero_of_proper",
      "kind": "theorem",
-     "line": 965,
+     "line": 937,
      "doc": "",
      "statement": "theorem child_ne_zero_of_proper {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F}\n    (hproper : isNontrivialProperChild parent child = true) :\n    child ≠ 0",
      "sorry": false
@@ -65510,7 +65510,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.child_ne_one_of_root",
      "kind": "theorem",
-     "line": 974,
+     "line": 946,
      "doc": "",
      "statement": "theorem child_ne_one_of_root {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {child : CPolynomial F} {a : F} (hroot : CPolynomial.eval a child = 0) :\n  child ≠ 1",
      "sorry": false
@@ -65518,7 +65518,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.proper_child_of_ne_zero_root_size_lt",
      "kind": "theorem",
-     "line": 983,
+     "line": 955,
      "doc": "",
      "statement": "theorem proper_child_of_ne_zero_root_size_lt {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F} {a : F}\n    (hchild : child ≠ 0) (hroot : CPolynomial.eval a child = 0)\n    (hsize : child.val.size < parent.val.size) :\n    isNontrivialProperChild parent child = true",
      "sorry": false
@@ -65526,7 +65526,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.child_size_le_fuel_of_proper_of_parent_size_le_succ",
      "kind": "theorem",
-     "line": 992,
+     "line": 964,
      "doc": "",
      "statement": "theorem child_size_le_fuel_of_proper_of_parent_size_le_succ {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F} {fuel : Nat}\n    (hproper : isNontrivialProperChild parent child = true)\n    (hparent : parent.val.size ≤ fuel + 1) :\n    child.val.size ≤ fuel",
      "sorry": false
@@ -65534,7 +65534,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.split_child_or_quotient_root",
      "kind": "theorem",
-     "line": 1002,
+     "line": 974,
      "doc": "",
      "statement": "theorem split_child_or_quotient_root {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {parent child : CPolynomial F} {a : F}\n    (hdiv : child.toPoly ∣ parent.toPoly)\n    (hparent : CPolynomial.eval a parent = 0) :\n    (isNontrivialProperChild parent child = true ∧ CPolynomial.eval a child = 0) ∨\n      CPolynomial.eval a (quotientAfterChild parent child) = 0",
      "sorry": false
@@ -65542,7 +65542,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.gcdMonic_ne_zero_left",
      "kind": "theorem",
-     "line": 1020,
+     "line": 992,
      "doc": "The monic gcd with a nonzero left argument is nonzero.",
      "statement": "theorem gcdMonic_ne_zero_left {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    {p : CPolynomial F} (r : CPolynomial F) (hp : p ≠ 0) :\n    CPolynomial.gcdMonic p r ≠ 0",
      "sorry": false
@@ -65550,7 +65550,7 @@
     {
      "name": "CompPoly.CPolynomial.Roots.FiniteField.eval_monicNormalize_gcdMonic_eq_zero_iff",
      "kind": "theorem",
-     "line": 1032,
+     "line": 1004,
      "doc": "A root of the monic gcd is exactly a common root of both arguments.",
      "statement": "theorem eval_monicNormalize_gcdMonic_eq_zero_iff {F : Type*}\n    [Field F] [BEq F] [LawfulBEq F]\n    (p r : CPolynomial F) (z : F) :\n    CPolynomial.eval z (CPolynomial.monicNormalize (CPolynomial.gcdMonic p r)) = 0 ↔\n      CPolynomial.eval z p = 0 ∧ CPolynomial.eval z r = 0",
      "sorry": false
@@ -67712,6 +67712,160 @@
      "line": 48,
      "doc": "`X^exponent mod modulus`, lifted back to canonical polynomials.",
      "statement": "def xPowModWith {F : Type*} [Field F] [BEq F] [LawfulBEq F]\n    (M : CPolynomial.Raw.MulContext F) (D : CPolynomial.Raw.ModContext F)\n    (modulus : CPolynomial F) (exponent : Nat) : CPolynomial F",
+     "sorry": false
+    }
+   ]
+  },
+  {
+   "module": "CompPoly.Univariate.Size",
+   "file": "CompPoly/Univariate/Size.lean",
+   "copyright": "ArkLib Contributors",
+   "authors": "Alexander Hicks, Devon Tuma",
+   "title": "Stored sizes of canonical polynomials",
+   "doc": "The number of stored coefficients is at most `d` exactly when the degree is below `d`.\nThis works at `d = 0` because the zero polynomial has degree `⊥`. Its natural degree\nis zero, so the corresponding test with `natDegree` requires a positive cap.\nFor arithmetic operations, trimming can shorten the arrays returned by raw operations.\n\nThe bounds on constants, subtraction, linear factors, degree and multiplication adapt\nArkLib's `ToCompPoly/Univariate/Size.lean` under Apache 2.0.",
+   "items": [
+    {
+     "name": "CompPoly.CPolynomial.size_eq_val_size",
+     "kind": "theorem",
+     "line": 31,
+     "doc": "The size counts the entries of the underlying coefficient array.",
+     "statement": "theorem size_eq_val_size [Zero R] (p : CPolynomial R) : p.size = p.val.size",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_le_iff_degree_lt",
+     "kind": "theorem",
+     "line": 34,
+     "doc": "A degree cutoff bounds the stored size even when the cutoff is zero.",
+     "statement": "theorem size_le_iff_degree_lt [Zero R] (p : CPolynomial R) {d : ℕ} :\n    p.val.size ≤ d ↔ p.degree < d",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.degree_lt_size",
+     "kind": "theorem",
+     "line": 39,
+     "doc": "The stored size is a strict upper bound on the degree, including for zero.",
+     "statement": "theorem degree_lt_size [Zero R] (p : CPolynomial R) : p.degree < p.val.size",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.natDegree_eq_size_sub_one",
+     "kind": "theorem",
+     "line": 43,
+     "doc": "The natural degree uses truncated subtraction for the empty array.",
+     "statement": "theorem natDegree_eq_size_sub_one [Zero R] (p : CPolynomial R) :\n    p.natDegree = p.val.size - 1",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_eq_zero_iff",
+     "kind": "theorem",
+     "line": 48,
+     "doc": "Exactly the zero polynomial has an empty coefficient array.",
+     "statement": "theorem size_eq_zero_iff [Zero R] (p : CPolynomial R) : p.val.size = 0 ↔ p = 0",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_eq_natDegree_add_one_iff",
+     "kind": "theorem",
+     "line": 52,
+     "doc": "The zero polynomial is the only exception to counting one more slot than the degree.",
+     "statement": "theorem size_eq_natDegree_add_one_iff [Zero R] (p : CPolynomial R) :\n    p.val.size = p.natDegree + 1 ↔ p ≠ 0",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_le_iff_natDegree_lt",
+     "kind": "theorem",
+     "line": 58,
+     "doc": "For a positive cap, testing the array length suffices to test the degree.",
+     "statement": "theorem size_le_iff_natDegree_lt [Zero R] (p : CPolynomial R) {d : ℕ}\n    (hd : 0 < d) : p.val.size ≤ d ↔ p.natDegree < d",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_le_of_natDegree_lt",
+     "kind": "theorem",
+     "line": 64,
+     "doc": "A strict natural-degree bound bounds the stored coefficient count.",
+     "statement": "theorem size_le_of_natDegree_lt [Zero R] (p : CPolynomial R) {d : ℕ}\n    (h : p.natDegree < d) : p.val.size ≤ d",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_le_natDegree_add_one",
+     "kind": "theorem",
+     "line": 69,
+     "doc": "A canonical coefficient array has at most one more entry than its natural degree.",
+     "statement": "theorem size_le_natDegree_add_one [Zero R] (p : CPolynomial R) :\n    p.val.size ≤ p.natDegree + 1",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_C_le",
+     "kind": "theorem",
+     "line": 74,
+     "doc": "A canonical constant stores at most one coefficient.",
+     "statement": "theorem size_C_le [Zero R] [BEq R] [LawfulBEq R] (x : R) :\n    (C x).val.size ≤ 1",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_add_le",
+     "kind": "theorem",
+     "line": 79,
+     "doc": "A sum stores at most as many coefficients as its longer summand.",
+     "statement": "theorem size_add_le [Semiring R] [BEq R] [LawfulBEq R]\n    (p q : CPolynomial R) : (p + q).val.size ≤ max p.val.size q.val.size",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_nsmul_le",
+     "kind": "theorem",
+     "line": 84,
+     "doc": "Repeated addition can drop trailing coefficients but cannot add slots.",
+     "statement": "theorem size_nsmul_le [Semiring R] [BEq R] [LawfulBEq R]\n    (n : ℕ) (p : CPolynomial R) : (n • p).val.size ≤ p.val.size",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_smul_le",
+     "kind": "theorem",
+     "line": 89,
+     "doc": "Scaling the coefficients does not increase the stored size.",
+     "statement": "theorem size_smul_le [Semiring R] [BEq R] [LawfulBEq R]\n    (r : R) (p : CPolynomial R) : (r • p).val.size ≤ p.val.size",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_neg",
+     "kind": "theorem",
+     "line": 94,
+     "doc": "Negation preserves the coefficient count.",
+     "statement": "theorem size_neg [Ring R] [BEq R] [LawfulBEq R] (p : CPolynomial R) :\n    (-p).val.size = p.val.size",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_sub_le",
+     "kind": "theorem",
+     "line": 99,
+     "doc": "Canonical subtraction stores at most the larger input size.",
+     "statement": "theorem size_sub_le [Ring R] [BEq R] [LawfulBEq R]\n    (p q : CPolynomial R) : (p - q).val.size ≤ max p.val.size q.val.size",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_X",
+     "kind": "theorem",
+     "line": 105,
+     "doc": "The variable polynomial stores its zero constant and unit linear coefficient.",
+     "statement": "theorem size_X [Semiring R] [BEq R] [LawfulBEq R] [Nontrivial R] :\n    (X : CPolynomial R).val.size = 2",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_X_sub_C_le",
+     "kind": "theorem",
+     "line": 109,
+     "doc": "A linear monic factor stores at most two coefficients.",
+     "statement": "theorem size_X_sub_C_le [Ring R] [BEq R] [LawfulBEq R]\n    [Nontrivial R] (x : R) : (X - C x).val.size ≤ 2",
+     "sorry": false
+    },
+    {
+     "name": "CompPoly.CPolynomial.size_mul_le",
+     "kind": "theorem",
+     "line": 114,
+     "doc": "Canonical multiplication stores no more coefficients than its padded convolution.",
+     "statement": "theorem size_mul_le [Semiring R] [BEq R] [LawfulBEq R]\n    (p q : CPolynomial R) : (p * q).val.size ≤ p.val.size + q.val.size - 1",
      "sorry": false
     }
    ]

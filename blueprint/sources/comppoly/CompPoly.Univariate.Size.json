@@ -1,0 +1,31 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "7f9b947728fb98a8d8d582218588ac047e623bb4",
+ "module": "CompPoly.Univariate.Size",
+ "file": "CompPoly/Univariate/Size.lean",
+ "public": [
+  {"name": "CompPoly.CPolynomial.size_eq_val_size", "kind": "theorem", "line": 31},
+  {"name": "CompPoly.CPolynomial.size_le_iff_degree_lt", "kind": "theorem", "line": 34},
+  {"name": "CompPoly.CPolynomial.degree_lt_size", "kind": "theorem", "line": 39},
+  {"name": "CompPoly.CPolynomial.natDegree_eq_size_sub_one", "kind": "theorem", "line": 43},
+  {"name": "CompPoly.CPolynomial.size_eq_zero_iff", "kind": "theorem", "line": 48},
+  {"name": "CompPoly.CPolynomial.size_eq_natDegree_add_one_iff", "kind": "theorem", "line": 52},
+  {"name": "CompPoly.CPolynomial.size_le_iff_natDegree_lt", "kind": "theorem", "line": 58},
+  {"name": "CompPoly.CPolynomial.size_le_of_natDegree_lt", "kind": "theorem", "line": 64},
+  {"name": "CompPoly.CPolynomial.size_le_natDegree_add_one", "kind": "theorem", "line": 69},
+  {"name": "CompPoly.CPolynomial.size_C_le", "kind": "theorem", "line": 74},
+  {"name": "CompPoly.CPolynomial.size_add_le", "kind": "theorem", "line": 79},
+  {"name": "CompPoly.CPolynomial.size_nsmul_le", "kind": "theorem", "line": 84},
+  {"name": "CompPoly.CPolynomial.size_smul_le", "kind": "theorem", "line": 89},
+  {"name": "CompPoly.CPolynomial.size_neg", "kind": "theorem", "line": 94},
+  {"name": "CompPoly.CPolynomial.size_sub_le", "kind": "theorem", "line": 99},
+  {"name": "CompPoly.CPolynomial.size_X", "kind": "theorem", "line": 105},
+  {"name": "CompPoly.CPolynomial.size_X_sub_C_le", "kind": "theorem", "line": 109},
+  {"name": "CompPoly.CPolynomial.size_mul_le", "kind": "theorem", "line": 114}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

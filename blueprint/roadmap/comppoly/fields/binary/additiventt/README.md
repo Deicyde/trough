@@ -2,7 +2,7 @@
 
 11 modules under `CompPoly/Fields/Binary/AdditiveNTT/`, with 296 public declarations.
 
-This module declares nothing public by name, so it has no article: [`CompPoly.Fields.Binary.AdditiveNTT.AdditiveNTT`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/AdditiveNTT.lean).
+This module declares nothing public by name, so it has no article: [`CompPoly.Fields.Binary.AdditiveNTT.AdditiveNTT`](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/AdditiveNTT.lean).
 
 - [Additive NTT Algorithm](algorithm.md)
 - [Additive NTT Correctness](correctness.md)

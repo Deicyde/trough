@@ -7,7 +7,7 @@ proof: formalized
 
 # Multiplication by `X` in the novel polynomial basis
 
-`CompPoly.Fields.Binary.AdditiveNTT.MulX`, in [CompPoly/Fields/Binary/AdditiveNTT/MulX.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean), by Quang Dao.
+`CompPoly.Fields.Binary.AdditiveNTT.MulX`, in [CompPoly/Fields/Binary/AdditiveNTT/MulX.lean](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean), by Quang Dao.
 
 > In the novel polynomial basis of [LCH14], each set bit `l` of `w` contributes a factor
 > `Ŵ_l` to `X_w`. Since `X = β 0 · Ŵ_0`, multiplying by `X` starts at the lowest bit.
@@ -23,7 +23,7 @@ proof: formalized
 > * [Lin, S.-J., Chung, W.-H., and Han, Y. S., *Novel polynomial basis and its application
 >     to Reed-Solomon erasure codes*][LCH14]
 
-`AdditiveNTT.Coset.novelBasisRatio` (definition, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L39))
+`AdditiveNTT.Coset.novelBasisRatio` (definition, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L39))
 
 > The coefficient of `Ŵ_{l+1}` in the expansion of `Ŵ_l²`.
 
@@ -31,7 +31,7 @@ proof: formalized
 def novelBasisRatio (β : ℕ → F) (l : ℕ) : F
 ```
 
-`AdditiveNTT.Coset.normalized_sq_eq` (theorem, [line 43](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L43))
+`AdditiveNTT.Coset.normalized_sq_eq` (theorem, [line 43](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L43))
 
 > Squaring a normalized subspace polynomial gives a linear combination of it and the next.
 
@@ -42,7 +42,7 @@ theorem normalized_sq_eq [CharP F 2] {β : ℕ → F} {c l : ℕ} (hβ : Indepen
       normalized β l x + novelBasisRatio β l * normalized β (l + 1) x
 ```
 
-`AdditiveNTT.Coset.novelBasisRatio_cantor` (theorem, [line 55](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L55))
+`AdditiveNTT.Coset.novelBasisRatio_cantor` (theorem, [line 55](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L55))
 
 > On a Cantor basis, both normalization factors equal one.
 
@@ -51,7 +51,7 @@ theorem novelBasisRatio_cantor [CharP F 2] {β : ℕ → F} {l : ℕ} (hβ : IsC
     novelBasisRatio β l = 1
 ```
 
-`AdditiveNTT.Coset.novelBasisMulWTerms` (definition, [line 64](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L64))
+`AdditiveNTT.Coset.novelBasisMulWTerms` (definition, [line 64](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L64))
 
 > Carry expansion of `Ŵ_l · X_w` as pairs of indices and coefficients.
 > In characteristic 2, when `Independent β c`, `fuel + l = c`, and `w + 2 ^ l < 2 ^ c`, the
@@ -62,7 +62,7 @@ theorem novelBasisRatio_cantor [CharP F 2] {β : ℕ → F} {l : ℕ} (hβ : IsC
 def novelBasisMulWTerms (β : ℕ → F) : (fuel l w : ℕ) → List (ℕ × F)
 ```
 
-`AdditiveNTT.Coset.novelBasisMulXColumn` (definition, [line 78](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L78))
+`AdditiveNTT.Coset.novelBasisMulXColumn` (definition, [line 78](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L78))
 
 > Carry expansion of `X · X_w` scaled by `X = β 0 · Ŵ_0`, with fuel `c`.
 > In characteristic 2, when `Independent β c` and `w + 1 < 2 ^ c`, every term has index
@@ -75,7 +75,7 @@ def novelBasisMulWTerms (β : ℕ → F) : (fuel l w : ℕ) → List (ℕ × F)
 def novelBasisMulXColumn (β : ℕ → F) (c w : ℕ) : List (ℕ × F)
 ```
 
-`AdditiveNTT.Coset.novelBasisMulXMatrix` (definition, [line 83](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L83))
+`AdditiveNTT.Coset.novelBasisMulXMatrix` (definition, [line 83](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L83))
 
 > Column `w` gives the coefficients of `X · X_w` with indices below `2 ^ c`, dropping the
 > overflow term of index `2 ^ c` in column `2 ^ c - 1`.
@@ -84,7 +84,7 @@ def novelBasisMulXColumn (β : ℕ → F) (c w : ℕ) : List (ℕ × F)
 def novelBasisMulXMatrix (c : ℕ) (β : ℕ → F) : Matrix (Fin (2 ^ c)) (Fin (2 ^ c)) F
 ```
 
-`AdditiveNTT.Coset.novelBasisMulXLin` (definition, [line 87](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L87))
+`AdditiveNTT.Coset.novelBasisMulXLin` (definition, [line 87](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L87))
 
 > Multiplication by `X` on novel-basis coefficients, truncated to `2 ^ c` terms.
 
@@ -93,7 +93,7 @@ def novelBasisMulXLin (c : ℕ) (β : ℕ → F) :
     (Fin (2 ^ c) → F) →ₗ[F] (Fin (2 ^ c) → F)
 ```
 
-`AdditiveNTT.Coset.novelBasisMulX_eval` (theorem, [line 223](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L223))
+`AdditiveNTT.Coset.novelBasisMulX_eval` (theorem, [line 223](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean#L223))
 
 > In characteristic two, if the first `c` basis elements are independent and the last
 > coefficient is zero, the shifted coefficients evaluate to `x` times the original value.
@@ -112,5 +112,5 @@ theorem novelBasisMulX_eval [CharP F 2] {β : ℕ → F} {c : ℕ} (hβ : Indepe
 
 ## Sources
 
-- [CompPoly/Fields/Binary/AdditiveNTT/MulX.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean)
+- [CompPoly/Fields/Binary/AdditiveNTT/MulX.lean at 7f9b9477](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Fields/Binary/AdditiveNTT/MulX.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.Binary.AdditiveNTT.MulX.json)

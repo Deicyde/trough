@@ -7,7 +7,7 @@ proof: formalized
 
 # Useful Notation
 
-`CompPoly.Data.MvPolynomial.Notation`, in [CompPoly/Data/MvPolynomial/Notation.lean](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/MvPolynomial/Notation.lean), by Quang Dao.
+`CompPoly.Data.MvPolynomial.Notation`, in [CompPoly/Data/MvPolynomial/Notation.lean](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Data/MvPolynomial/Notation.lean), by Quang Dao.
 
 > We define notation `R[X σ]` to be `MvPolynomial σ R`.
 >
@@ -15,7 +15,7 @@ proof: formalized
 >   `Fintype.piFinset (fun (_ : Fin n) => s)`. This matches the intuition that `s ^ᶠ n`
 >   is the set of all tuples of length `n` with elements in `s`.
 
-`MvPolynomial.finOneEquiv` (definition, [line 33](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/MvPolynomial/Notation.lean#L33))
+`MvPolynomial.finOneEquiv` (definition, [line 33](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Data/MvPolynomial/Notation.lean#L33))
 
 > Equivalence between `MvPolynomial (Fin 1) R` and `Polynomial R`
 
@@ -29,5 +29,5 @@ Its statements use no other CompPoly module's declarations.
 
 ## Sources
 
-- [CompPoly/Data/MvPolynomial/Notation.lean at 565d0759](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Data/MvPolynomial/Notation.lean)
+- [CompPoly/Data/MvPolynomial/Notation.lean at 7f9b9477](https://github.com/Verified-zkEVM/CompPoly/blob/7f9b947728fb98a8d8d582218588ac047e623bb4/CompPoly/Data/MvPolynomial/Notation.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Data.MvPolynomial.Notation.json)
